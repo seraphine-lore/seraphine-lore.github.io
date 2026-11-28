@@ -5,13 +5,34 @@ interface Props {
   title: string;
   description: string;
   pageType?: 'home' | 'article';
+  headline?: string;
+  breadcrumbLabel?: string;
+  investigationChild?: boolean;
 }
 
-const { title, description, pageType = 'article' } = Astro.props;
+const { title, description, pageType = 'article', headline = title, breadcrumbLabel = headline, investigationChild = false } = Astro.props;
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const siteTitle = title.includes('HUNTtheTRUTH') ? title : `${title} | HUNTtheTRUTH`;
+const homeUrl = new URL(root, Astro.site).href;
+const publisher = { '@type': 'Organization', '@id': `${homeUrl}#publisher`, name: 'HUNTtheTRUTH', url: homeUrl };
+const website = { '@type': 'WebSite', '@id': `${homeUrl}#website`, name: 'HUNTtheTRUTH', url: homeUrl, inLanguage: 'en-GB', publisher: { '@id': publisher['@id'] } };
+const breadcrumbs = [
+  { name: 'Home', url: homeUrl },
+  ...(investigationChild ? [{ name: 'Full investigation', url: new URL(href('seraphine-lore-misinformation-investigation/'), Astro.site).href }] : []),
+  { name: breadcrumbLabel, url: canonical },
+];
+const graph = pageType === 'home' ? [publisher, website] : [publisher, website, {
+  '@type': 'Article', '@id': `${canonical}#article`, headline, description, url: canonical,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+  isPartOf: { '@id': website['@id'] }, publisher: { '@id': publisher['@id'] }, inLanguage: 'en-GB',
+}, {
+  '@type': 'BreadcrumbList', itemListElement: breadcrumbs.map((crumb, index) => ({
+    '@type': 'ListItem', position: index + 1, name: crumb.name, item: crumb.url,
+  })),
+}];
+const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
 ---
 <!doctype html>
 <html lang="en-GB">
@@ -30,6 +51,7 @@ const siteTitle = title.includes('HUNTtheTRUTH') ? title : `${title} | HUNTtheTR
     <link rel="canonical" href={canonical} />
     <link rel="sitemap" href={href('sitemap-index.xml')} />
     <title>{siteTitle}</title>
+    <script type="application/ld+json" set:html={structuredData} />
   </head>
   <body class={pageType}>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -47,7 +69,20 @@ const siteTitle = title.includes('HUNTtheTRUTH') ? title : `${title} | HUNTtheTR
         </nav>
       </div>
     </header>
-    <main id="main"><slot /></main>
+    <main id="main">
+      {pageType !== 'home' && (
+        <nav class="container site-breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            {breadcrumbs.map((crumb, index) => (
+              <li>
+                {index === breadcrumbs.length - 1 ? <span aria-current="page">{crumb.name}</span> : <a href={crumb.url}>{crumb.name}</a>}
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )}
+      <slot />
+    </main>
     <footer class="footer">
       <div class="footer-topline"></div>
       <div class="container footer-grid">
@@ -96,3 +131,11 @@ const siteTitle = title.includes('HUNTtheTRUTH') ? title : `${title} | HUNTtheTR
     </script>
   </body>
 </html>
+
+<style>
+  .site-breadcrumbs { padding-block: 1rem; font-size: .875rem; }
+  .site-breadcrumbs ol { display: flex; flex-wrap: wrap; gap: .35rem .65rem; list-style: none; padding: 0; margin: 0; }
+  .site-breadcrumbs li { display: inline-flex; align-items: baseline; gap: .65rem; }
+  .site-breadcrumbs li + li::before { content: '›'; opacity: .65; }
+  .site-breadcrumbs a { text-decoration: underline; text-underline-offset: .2em; }
+</style>
