@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "dev": "node scripts/generate-influencer-pages.mjs && astro dev",
+    "build": "node scripts/generate-influencer-pages.mjs && astro build",
     "preview": "astro preview"
   },
   "dependencies": {
