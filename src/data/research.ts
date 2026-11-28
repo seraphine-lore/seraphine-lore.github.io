@@ -393,6 +393,53 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
+        "heading": "Does using a Brackern crystal necessarily cause suffering?",
+        "paragraphs": [
+          "Skarner’s historical biography and Dreamsong establish suffering associated with the theft of Brackern life stones. Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a> describes her connection with a particular crystal. Neither account establishes a universal mechanism whereby every use of Hextech necessarily inflicts pain on its inhabitant.",
+          "The suffering associated with the extraction and industrial exploitation of Brackern crystals does not establish that every subsequent interaction with a crystal necessarily causes suffering. Seraphine’s particular relationship is characterised by communication, guidance and an emotional connection. Assuming that she actively harms the consciousness within her crystal requires evidence of that specific mechanism — not merely evidence that Hextech contains Brackern souls."
+        ],
+        "table": {
+          "headers": [
+            "Claim",
+            "Evidential status"
+          ],
+          "rows": [
+            [
+              "Forced extraction causes Brackern suffering",
+              "Explicitly established"
+            ],
+            [
+              "Stolen crystals communicate distress to Skarner",
+              "Explicitly established"
+            ],
+            [
+              "Every use of Hextech causes its inhabitant pain",
+              "Not established by the cited accounts"
+            ],
+            [
+              "Seraphine’s use of her crystal causes additional suffering",
+              "Not established"
+            ],
+            [
+              "Her crystal communicates kindly with her",
+              "Explicitly established"
+            ],
+            [
+              "Her crystal helps develop her abilities",
+              "Explicitly established"
+            ],
+            [
+              "Seraphine acts upon the Brackern’s message",
+              "Supported by narrative evidence"
+            ],
+            [
+              "Seraphine’s healing and shielding abilities could benefit the crystal",
+              "Plausible interpretation; unconfirmed in lore"
+            ]
+          ]
+        }
+      },
+      {
         "heading": "The narrative foundation for a Brackern protest singer",
         "paragraphs": [
           "Giving expression to Brackern suffering, carrying forward their warning against hatred and seeking to hear their voice establish a foundation for future advocacy. A protest-singer storyline would be a potential development of these existing elements rather than a wholly unrelated replacement.",
