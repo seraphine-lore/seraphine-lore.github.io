@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Checkout source
         uses: actions/checkout@v7
+      - name: Generate influencer evidence pages
+        run: node scripts/generate-influencer-pages.mjs
       - name: Build and upload Astro site
         uses: withastro/action@v6
         with:
