@@ -1,0 +1,14 @@
+---
+import SiteLayout from './SiteLayout.astro';
+import '../styles/report.css';
+const { frontmatter, headings = [] } = Astro.props;
+---
+<SiteLayout title={frontmatter.title} description={frontmatter.description}>
+  <header class="simple-hero report-hero"><div class="container narrow"><p class="eyebrow">INFLUENCER CROSS-EXAMINATION · {frontmatter.name}</p><h1>{frontmatter.h1}</h1><p>{frontmatter.description}</p></div></header>
+  <div class="container report-shell">
+    <nav class="report-related" aria-label="Research navigation"><a href="/">Home</a><a href="/seraphine-lore-misinformation-investigation/">Full investigation</a><a href="/seraphine-original-lore/">Original lore</a><a href="/sources/">Sources</a></nav>
+    <nav class="report-toc" id="contents" aria-label="On this page"><h2>Evidence contents</h2><ul>{headings.filter((heading: {depth:number})=>heading.depth===2).map((heading: {slug:string;text:string})=><li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul></nav>
+    <article class="report-body"><slot /></article>
+    <div class="report-end-link"><a href="#contents">↑ Back to contents</a></div>
+  </div>
+</SiteLayout>
