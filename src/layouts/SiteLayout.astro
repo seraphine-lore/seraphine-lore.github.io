@@ -14,12 +14,12 @@ const { title, description, pageType = 'article', headline = title, breadcrumbLa
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
-const siteTitle = title.includes('HUNTtheTRUTH') ? title : `${title} | HUNTtheTRUTH`;
+const siteTitle = title.replace(/\s*\|\s*HUNTtheTRUTH\s*$/i, '');
 const homeUrl = new URL(root, Astro.site).href;
 const imageSlug = pageType === 'home' ? 'home' : Astro.url.pathname.split('/').filter(Boolean).pop();
 const ogImage = new URL(href(`og/${imageSlug}.png`), Astro.site).href;
-const publisher = { '@type': 'Organization', '@id': `${homeUrl}#publisher`, name: 'HUNTtheTRUTH', url: homeUrl };
-const website = { '@type': 'WebSite', '@id': `${homeUrl}#website`, name: 'HUNTtheTRUTH', url: homeUrl, inLanguage: 'en-GB', publisher: { '@id': publisher['@id'] } };
+const publisher = { '@type': 'Organization', '@id': `${homeUrl}#publisher`, name: 'Seraphine Lore', url: homeUrl, sameAs: ['https://github.com/seraphine-lore'] };
+const website = { '@type': 'WebSite', '@id': `${homeUrl}#website`, name: 'Seraphine Lore', alternateName: 'seraphine-lore', url: homeUrl, inLanguage: 'en-GB', publisher: { '@id': publisher['@id'] } };
 const breadcrumbs = [
   { name: 'Home', url: homeUrl },
   ...(investigationChild ? [{ name: 'Full investigation', url: new URL(href('seraphine-lore-misinformation-investigation/'), Astro.site).href }] : []),
@@ -46,6 +46,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
     <meta name="theme-color" content="#080e19" />
     <meta name="description" content={description} />
     <meta property="og:title" content={siteTitle} />
+    <meta property="og:site_name" content="Seraphine Lore" />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={pageType === 'home' ? 'website' : 'article'} />
     <meta property="og:url" content={canonical} />
