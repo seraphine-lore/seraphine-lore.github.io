@@ -3,7 +3,7 @@ import SiteLayout from './SiteLayout.astro';
 import '../styles/report.css';
 const { frontmatter, headings = [] } = Astro.props;
 ---
-<SiteLayout title={frontmatter.title} description={frontmatter.description}>
+<SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1} breadcrumbLabel={frontmatter.name} investigationChild={true}>
   <header class="simple-hero report-hero"><div class="container narrow"><p class="eyebrow">INFLUENCER CROSS-EXAMINATION · {frontmatter.name}</p><h1>{frontmatter.h1}</h1><p>{frontmatter.description}</p></div></header>
   <div class="container report-shell">
     <nav class="report-related" aria-label="Research navigation"><a href="/">Home</a><a href="/seraphine-lore-misinformation-investigation/">Full investigation</a><a href="/seraphine-original-lore/">Original lore</a><a href="/sources/">Sources</a></nav>
