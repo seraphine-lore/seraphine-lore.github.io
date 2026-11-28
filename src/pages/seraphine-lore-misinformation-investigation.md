@@ -253,6 +253,8 @@ Read together, revisions #5 and #6 demonstrate that the Brackern are included in
 
 TBSkyen omitted all three interconnected revisions from his January 2021 comparison. NickyBoi likewise omitted their combined significance in Skooch's 14 November 2020 video (03:34–04:02), asserting that the Brackern aspect was removed entirely and dismissing Seraphine's elegy as insufficient.
 
+**Dedicated influencer examinations:** [Necrit](/seraphine-necrit/) · [TBSkyen](/seraphine-tbskyen/) · [NickyBoi](/seraphine-nickyboi/) · [Skooch](/seraphine-skooch/) · [ProGuides](/seraphine-proguides/)
+
 ### Influencer cross-examination: comparing claims with Riot's original evidence
 
 The following dated videos are compared against Riot's material available at the time. 
