@@ -16,6 +16,8 @@ const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const siteTitle = title.includes('HUNTtheTRUTH') ? title : `${title} | HUNTtheTRUTH`;
 const homeUrl = new URL(root, Astro.site).href;
+const imageSlug = pageType === 'home' ? 'home' : Astro.url.pathname.split('/').filter(Boolean).pop();
+const ogImage = new URL(href(`og/${imageSlug}.png`), Astro.site).href;
 const publisher = { '@type': 'Organization', '@id': `${homeUrl}#publisher`, name: 'HUNTtheTRUTH', url: homeUrl };
 const website = { '@type': 'WebSite', '@id': `${homeUrl}#website`, name: 'HUNTtheTRUTH', url: homeUrl, inLanguage: 'en-GB', publisher: { '@id': publisher['@id'] } };
 const breadcrumbs = [
@@ -24,7 +26,7 @@ const breadcrumbs = [
   { name: breadcrumbLabel, url: canonical },
 ];
 const graph = pageType === 'home' ? [publisher, website] : [publisher, website, {
-  '@type': 'Article', '@id': `${canonical}#article`, headline, description, url: canonical,
+  '@type': 'Article', '@id': `${canonical}#article`, headline, description, url: canonical, image: ogImage,
   mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
   isPartOf: { '@id': website['@id'] }, publisher: { '@id': publisher['@id'] }, inLanguage: 'en-GB',
 }, {
@@ -47,7 +49,14 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
     <meta property="og:description" content={description} />
     <meta property="og:type" content={pageType === 'home' ? 'website' : 'article'} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={headline} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={headline} />
     <link rel="canonical" href={canonical} />
     <link rel="sitemap" href={href('sitemap-index.xml')} />
     <title>{siteTitle}</title>
