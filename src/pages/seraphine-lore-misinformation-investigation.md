@@ -823,6 +823,104 @@ That is the distinction this investigation draws: criticism of Riot's execution 
 
 **Why this counterexample matters:** An evidence-based investigation must distinguish incomplete source use from a false allegation about a character's motives, and distinguish strong disagreement with Riot's creative choices from uncritical reinforcement of community hostility. ProGuides illustrates that distinction: constructive, relatively balanced criticism, including an explicit challenge to the hate bandwagon, alongside one identifiable lore omission. Its inclusion as a positive counterexample strengthens the investigation's consistent evidential standard.
 
+### Influencers’ public admissions: player harassment, commercial incentives and the irony of “hatred left unchecked”
+
+The preceding cross-examinations establish what the influencers presented, what they omitted and how their conclusions compare with Riot's original narrative. Their subsequent public statements establish something further: the hostility was no longer an abstract argument about a fictional character. Influencers themselves reported its consequences, acknowledged the audience incentives surrounding the controversy and, in NickyBoi's case, explicitly acknowledged his contribution to the cycle of hatred.
+
+#### Acknowledging the hatred: TBSkyen and NickyBoi
+
+**TBSkyen — 18 June 2021.** In *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts* (YouTube ID: `htpGH8LQ6tg`), he states at 00:00–00:07:
+
+> the discourse around her is frankly toxic
+
+At 00:35–00:39:
+
+> when i get comments about seraphine there's like an 80 percent chance that i have to delete them because they contain some kind of slur or violent insult
+
+Yet immediately before that acknowledgement, at 00:28–00:34:
+
+> her lore is also a bit of a mess accidentally implying that she's abusing the soul of one of skarner's people to power her career which had to be fixed with a hasty retcon
+
+The same video condemns gendered hostility while repeating the career-exploitation interpretation. Five months earlier, on 27 January 2021, TBSkyen had compared only three of six substantive biography revisions, excluding the three directly relevant to Seraphine's response to suffering, continuing concern and motivation. By the 29 November 2026 evidence capture, the Short had approximately 936,000 views and 70,000 likes. The 80 percent figure is his own account of comments he receives, not an independently measured community-wide statistic.
+
+[Dedicated TBSkyen cross-examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/) · [All six biography revisions](/seraphine-lore-changes/).
+
+**NickyBoi — 6 January 2022.** Having characterised Seraphine as a “narcissistic, selfish sociopath” on 24 October 2020 (10:47–11:32), whilst displaying artwork originating from Riot's developer article explaining her empathy, NickyBoi subsequently wrote:
+
+> It’s been nothing but a viscous cycle of hate for well over a year now, something I can’t help but feel I helped encouraged
+
+> The sheer amount of hatred festered from that video keeps me up at night sometimes
+
+> I have seriously considered deleting my seraphine video on multiple occasions
+
+These are not allegations attributed to an anonymous commenter. They are his own public acknowledgement of the hostility surrounding his video and his perceived contribution to it.
+
+[Original Twitter thread — 6 January 2022](https://x.com/NickyBoiYT/status/1478992366577012736) · [NickyBoi cross-examination](/seraphine-nickyboi/).
+
+#### To power whose career? Compare their own words with the original lore
+
+**Seraphine's original biography, 13 October 2020:**
+
+> because to her, everyone matters—especially those who are struggling.
+
+**Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), 12 October 2020:** Rayla Heide describes the intended character as “deeply empathetic”. Daniel Couts explains the Brackern connection:
+
+> Song is important to the brackern, and that song continues from their crystals.
+
+**Seraphine's [original voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History):**
+
+> The brackern fuel our city, our future. All I can do is sing their elegy.
+
+**Skarner's 2016 [Dreamsong](https://leagueoflegends.fandom.com/wiki/Dreamsong):**
+
+> I sing for my dead kin, so they know what they stole.
+
+Skarner sings to communicate the suffering of his people. Seraphine sings their elegy. The original material supplies a narrative connection between their characterisations, not evidence that Seraphine's underlying motivation was personal financial gain.
+
+The 29 October 2020 revisions omitted from TBSkyen's January comparison make the connection even more explicit:
+
+| Revision | Published narrative evidence |
+| --- | --- |
+| #3 | Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish. |
+| #5 | Seraphine hoped the crystal’s voice would be among them. |
+| #6 | because to her, everyone deserves to be heard—especially those who are struggling. |
+
+Now compare the influencers' own statements about their real-world audience incentives.
+
+**TBSkyen — 12 October 2020 (07:38–10:18):**
+
+> I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.
+
+**Skooch — 14 November 2020 (09:58–10:13):**
+
+> I know that I have milked her for every single view I can
+
+He describes the subject as “the freest content”.
+
+The expanded thirteen-video evidence sample accumulated approximately 6,675,260 cumulative views, including the June 2021 Short. The original twelve-video 2020 publication sample remains separately identifiable.
+
+**The satire writes itself: the fictional character's supposed career-driven motivation is unsupported by the cited narrative, while the real influencers' audience and monetisation incentives are documented in their own statements.** Their words establish the incentive and reach; they do not establish private revenue figures or a shared secret commercial plan.
+
+[How Seraphine helped the Brackern and Skarner](/seraphine-helped-brackern-skarner/) · [Skooch cross-examination](/seraphine-skooch/).
+
+#### Real players, real consequences
+
+NickyBoi's 6 January 2022 thread explicitly distinguishes his hatred of a fictional champion from hostility towards her players:
+
+> I still hate Seraphine and everything she stands for, but ffs leave her players alone, accept that there are people who like her
+
+TBSkyen's June 2021 Short likewise acknowledges slurs and violent insults and condemns them. These statements matter because they demonstrate that the hostility had become visible to the influencers themselves. NickyBoi expressly acknowledges his perceived contribution; TBSkyen documents the toxicity he encountered whilst repeating the disputed interpretation; Skooch expressly acknowledges his use of the subject to generate views. These are distinct admissions, not interchangeable claims of causation.
+
+Condemning harassment does not correct a misleading account of the source material. Nor does criticism of Riot's execution justify presenting unsupported motives as established characterisation. The public acknowledgements must be read alongside the evidence omissions already documented in this investigation.
+
+Seraphine's revised biography of 29 October 2020:
+
+> Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.
+
+The Brackern's warning concerned the consequences of hatred. The community's treatment of Seraphine, and the influencers' own subsequent descriptions of that hostility, demonstrate the irony of overlooking that warning whilst claiming to defend the Brackern.
+
+**The fictional girl sang their elegy. The real commentators generated millions of views from the controversy, and one of them publicly acknowledged feeling responsible for encouraging the cycle of hate.**
+
 ### 4. Controversy in the pandemic-era attention economy
 
 The controversy emerged during the COVID-19 period, when online entertainment and influencer visibility were important features of gaming culture. The [attention economy](https://en.wikipedia.org/wiki/Attention_economy) describes competition for audience attention. Controversy can generate strong engagement. Skooch explicitly acknowledges in his 14 November 2020 video (09:58–10:13) that he had “milked her for every single view I can”, describing the subject as “the freest content”. This directly documents the audience incentive behind repeated coverage, alongside his criticism of Riot's commercialisation.
