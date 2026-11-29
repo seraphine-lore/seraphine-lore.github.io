@@ -179,7 +179,7 @@ Approximate views recorded November 2026; cumulative views are not unique viewer
 
 **Combined approximate views:** ≈5,739,260 across twelve videos in this register, including approximately 1,952,196 across Skooch's four videos. The two additional Skooch view counts are rounded.
 
-**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). The expanded 14-video sample totals approximately **7,006,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
+**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). **Part 3 — 18 June 2021:** TBSkyen Shorts, *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*, approximately 825,000 views and 41,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/). The expanded 15-video sample totals approximately **7,831,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
 
 ### Evidence baseline for influencer cross-examinations — original developer intent and subsequent biography revisions
 
@@ -746,6 +746,50 @@ The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combin
 
 [Dedicated Part 2 cross-examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/) · [Part 1 cross-examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/).
 
+#### TBSkyen — 18 June 2021: Seraphine looks out of place in Piltover and Zaun (Part 3)
+
+**Video:** TBSkyen Shorts — *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*. Published 18 June 2021. Approximately 825,000 views and 41,000 likes, recorded 29 November 2026 from the investigator's metadata screenshot. The supplied screenshot at 00:27 captures both the official concept artwork and the acknowledgement of Seraphine's driving motivation.
+
+**Hatred left unchecked — the satire writes itself.** The original biography of 13 October 2020 states: “The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.” The revised biography of 29 October 2020 states: “Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”
+
+| Timestamp | Claim or evidence presented |
+| --- | --- |
+| 00:05–00:13 | Seraphine exists primarily as a vehicle for K/DA; the champion's design allegedly worked backwards from the skin. |
+| 00:15–00:24 | Criticises the perceived lack of Piltover and Zaun influence in her final design. |
+| 00:25–00:29 | Explicitly identifies love for her home cities as her driving motivation. The on-screen subtitle is visible at 00:27. |
+| 00:27–00:33 | Displays official Seraphine concept artwork and praises alternative designs for connecting her to her home culture. |
+| 00:34–00:44 | Criticises the overlap with Sona's long hair and floating movement. |
+| 00:45–00:53 | Acknowledges that the final design successfully communicates a bubbly, positive pop star who wants people to get along. |
+
+**The same-day trilogy — to power whose career?**
+
+| Short | TBSkyen's own words |
+| --- | --- |
+| Part 1 — 00:28–00:34 | “accidentally implying that she's abusing the soul of one of skarner's people to power her career” |
+| Part 2 — 00:26–00:31 | “she starts performing hoping to heal the city she loves” |
+| Part 3 — subtitle visible at 00:27 | “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” |
+
+All three Shorts were published on 18 June 2021. TBSkyen identifies Seraphine's altruistic motivation twice on the very day he repeats the career-exploitation interpretation. His criticism of the implications of Riot's writing cannot establish that personal advancement is her underlying motivation. The original biography of 13 October 2020 states: “because to her, everyone matters—especially those who are struggling.” Her original [voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) states: “The brackern fuel our city, our future. All I can do is sing their elegy.”
+
+**The same source-selection pattern as NickyBoi.** At 00:27, the screenshot shows artwork labelled “Official Seraphine concept art”, identified by the investigator as originating from Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020). At 00:29–00:33, TBSkyen remarks: “especially when her concept art shows versions that clearly understand the importance of connecting her to her home culture”. The article containing that artwork also explains Seraphine's empathy, her connection to the Brackern, the importance of their song and the distinction between inability to rescue the trapped souls and indifference towards them. Compare the [NickyBoi cross-examination](/seraphine-nickyboi/). The artwork overlap establishes a shared source for the visual material; it does not alone establish which route he obtained it through or that he read the accompanying text.
+
+**K/DA and regional design.** The same developer article records Rayla Heide's initial pitch of a singer from Piltover and Zaun, Anna Nikonova's regional design considerations, and the platform's role in differentiating Seraphine's silhouette and enabling expressive animations. Those documented considerations are relevant to the assertion that Runeterra Seraphine was an afterthought and to the comparison with Sona. Criticism of the final visual design is distinct from the claim that the underlying regional considerations were absent.
+
+**The champion designed to address hostility.** Riot's 12 October 2020 gameplay discussion explains Jeevun Sidhu's motivation to encourage cooperation rather than hostility between teammates. Compare Part 1, at 00:35–00:39: “when i get comments about seraphine there's like an 80 percent chance that i have to delete them because they contain some kind of slur or violent insult”. The champion designed around cooperation became the subject of the hostility her design sought to address. The Brackern's warning about hatred left unchecked, in both October 2020 biographies, predates these acknowledgements.
+
+**Cumulative source omissions.** In his 27 January 2021 review, TBSkyen compared only three of six biography changes, omitting #3 (“Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”), #5 (“Seraphine hoped the crystal’s voice would be among them.”) and #6 (“because to her, everyone deserves to be heard—especially those who are struggling.”). The June trilogy adds the explicit acknowledgements of her altruistic motivation, the protest-singer potential and the use of official concept artwork to that earlier record.
+
+| Short | Approximate views | Approximate likes |
+| --- | ---: | ---: |
+| Part 1 | 936,000 | 70,000 |
+| Part 2 | 331,000 | 24,000 |
+| Part 3 | 825,000 | 41,000 |
+| **Combined** | **2,092,000** | **135,000** |
+
+The figures are rounded display counts captured on 29 November 2026.
+
+[Part 3 — dedicated cross-examination and visual evidence](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) · [Part 2](/tbskyen-seraphines-lore-makes-her-toothless-part-2/) · [Part 1](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/).
+
 #### TBSkyen — 4 November 2026: Patreon outreach and response
 
 The investigator contacted TBSkyen through Patreon, sharing a music recommendation and a [Reddit discussion](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) introduced as a “Prequel to our (hopeful) discussion”.
@@ -871,7 +915,7 @@ Yet immediately before that acknowledgement, at 00:28–00:34:
 
 The same video condemns gendered hostility while repeating the career-exploitation interpretation. Five months earlier, on 27 January 2021, TBSkyen had compared only three of six substantive biography revisions, excluding the three directly relevant to Seraphine's response to suffering, continuing concern and motivation. By the 29 November 2026 evidence capture, the Short had approximately 936,000 views and 70,000 likes. The 80 percent figure is his own account of comments he receives, not an independently measured community-wide statistic.
 
-In Part 2, published on the same day, TBSkyen describes her purpose at 00:26–00:31: “she starts performing hoping to heal the city she loves”. His own narration supplies the altruistic motive missing from his Part 1 career framing.
+In Part 2, published on the same day, TBSkyen describes her purpose at 00:26–00:31: “she starts performing hoping to heal the city she loves”. His own narration supplies the altruistic motive missing from his Part 1 career framing. In Part 3, also published on 18 June 2021, he identifies love for her home cities as her driving motivation whilst displaying official concept artwork originating from the developer article containing the omitted narrative context. [Part 3 — Seraphine looks out of place in Piltover and Zaun](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/).
 
 [Dedicated TBSkyen cross-examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) · [All six biography revisions](/seraphine-lore-changes/). · [Part 2 — Seraphine's lore makes her toothless](/tbskyen-seraphines-lore-makes-her-toothless-part-2/).
 
@@ -927,7 +971,7 @@ Now compare the influencers' own statements about their real-world audience ince
 
 He describes the subject as “the freest content”.
 
-The expanded fourteen-video evidence sample accumulated approximately 7,006,260 cumulative views, including both June 2021 Shorts. The original twelve-video 2020 publication sample remains separately identifiable.
+The expanded fifteen-video evidence sample accumulated approximately 7,831,260 cumulative views, including all three June 2021 Shorts. The original twelve-video 2020 publication sample remains separately identifiable.
 
 **The satire writes itself: the fictional character's supposed career-driven motivation is unsupported by the cited narrative, while the real influencers' audience and monetisation incentives are documented in their own statements.** Their words establish the incentive and reach; they do not establish private revenue figures or a shared secret commercial plan.
 
