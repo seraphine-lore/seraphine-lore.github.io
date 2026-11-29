@@ -11,6 +11,7 @@ export type ResearchPage = {
   description: string;
   eyebrow: string;
   lead: string;
+  featuredImage?: { src: string; alt: string; caption?: string };
   sections: Section[];
   references: Array<{ label: string; url: string }>;
   related: string[];
@@ -26,6 +27,190 @@ const riotRedPosts = 'https://www.surrenderat20.net/2020/10/red-post-collection-
 const wikipedia = 'https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)';
 
 export const pages: ResearchPage[] = [
+  {
+    "slug": "tbskyen-seraphine-looks-out-of-place",
+    "title": "TBSkyen’s “Seraphine Looks Out of Place in Piltover and Zaun” — Selective Evidence and Contradictory Claims",
+    "description": "TBSkyen’s third Seraphine Short displays official concept art and explicitly acknowledges her altruistic motivation, contradicting the career-exploitation framing in his first Short.",
+    "eyebrow": "INFLUENCER CROSS-EXAMINATION · 18 JUNE 2021",
+    "lead": "In <em>Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts</em>, TBSkyen displays official Seraphine concept artwork and describes love for her home cities as her driving motivation. Compare that acknowledgement with the career-exploitation interpretation presented in Part 1, published on the very same day.",
+    "featuredImage": {
+      "src": "/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png",
+      "alt": "TBSkyen’s Part 3 Short paused at 00:27, showing official Seraphine concept art and subtitles identifying love for her home cities as her driving motivation.",
+      "caption": "Exhibit A — TBSkyen Shorts, 18 June 2021, 00:27. Official Seraphine concept artwork from Riot’s Champion Insights: Seraphine, displayed alongside the acknowledgement of her motivation. Screenshot supplied by the investigator, 29 November 2026."
+    },
+    "sections": [
+      {
+        "heading": "Hatred left unchecked — the satire writes itself",
+        "paragraphs": [
+          "Seraphine’s original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q>",
+          "Revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
+          "Both versions predate the June 2021 Shorts. Part 1 acknowledges disproportionate hostility, whilst Parts 2 and 3 acknowledge the character’s altruistic motivation."
+        ]
+      },
+      {
+        "heading": "Video evidence — 18 June 2021",
+        "table": {
+          "headers": [
+            "Evidence field",
+            "Recorded detail"
+          ],
+          "rows": [
+            [
+              "Title",
+              "Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts"
+            ],
+            [
+              "Channel",
+              "TBSkyen Shorts"
+            ],
+            [
+              "Published",
+              "18 June 2021"
+            ],
+            [
+              "Views",
+              "≈825,000"
+            ],
+            [
+              "Likes",
+              "≈41,000"
+            ],
+            [
+              "Capture date",
+              "29 November 2026"
+            ],
+            [
+              "Visual evidence",
+              "00:27 — official Seraphine concept art and on-screen subtitle"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Publication and engagement figures are taken from the supplied YouTube screenshot. The wording at 00:27 is preserved from the on-screen subtitle rather than the imperfect automated transcript."
+        ]
+      },
+      {
+        "heading": "Three Shorts — the same-day contradiction",
+        "table": {
+          "headers": [
+            "Part",
+            "TBSkyen’s own words"
+          ],
+          "rows": [
+            [
+              "Part 1 — 00:28–00:34",
+              "“accidentally implying that she's abusing the soul of one of skarner's people to power her career”"
+            ],
+            [
+              "Part 2 — 00:26–00:31",
+              "“she starts performing hoping to heal the city she loves”"
+            ],
+            [
+              "Part 3 — 00:25–00:29; subtitle visible at 00:27",
+              "“And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.”"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "The first statement is an interpretation of the implications of Riot’s writing. The next two explicitly identify an altruistic driving motivation. The interpretation therefore cannot be presented as if it establishes career advancement as Seraphine’s underlying motive.",
+          "The original biography states: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over says: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q> See the <a href=\"/seraphine-helped-brackern-skarner/\">original narrative evidence</a>."
+        ]
+      },
+      {
+        "heading": "The concept artwork and the original developer article",
+        "paragraphs": [
+          "At 00:27, the video displays material labelled “Official Seraphine concept art”. The investigator identifies this as artwork from Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\"><em>Champion Insights: Seraphine</em></a>, published on 12 October 2020.",
+          "At 00:29–00:33, TBSkyen discusses the alternative designs: <q>especially when her concept art shows versions that clearly understand the importance of connecting her to her home culture</q>.",
+          "Riot’s developer article discusses not only regional design but also Seraphine’s empathy, Brackern song, her connection to the crystal and her inability to rescue the trapped souls. These are directly relevant to Part 1’s interpretation. The use of the artwork is another instance of the selective-source pattern examined in the <a href=\"/seraphine-nickyboi/\">NickyBoi cross-examination</a>; the route by which the artwork was obtained does not establish that the presenter read every passage."
+        ]
+      },
+      {
+        "heading": "K/DA, regional design and Sona — what Riot actually documented",
+        "paragraphs": [
+          "At 00:05–00:13, TBSkyen suggests that Seraphine exists primarily as a vehicle for K/DA and that the champion’s design was developed backwards from the skin.",
+          "In Champion Insights, narrative writer Rayla “Jellbug” Heide explicitly states that <q>the first pitch in my head was that she was a singer from Piltover and Zaun.</q> This is direct evidence of the writer’s initial Runeterra conception, rather than proof of the complete production chronology across every team.",
+          "Concept artist Anna “Newmilky” Nikonova also describes the deliberate effort to connect Seraphine and her music to the cities and their technology. The article explains that the platform was introduced to differentiate her silhouette and enable expressive animations. Disliking the final result is a legitimate aesthetic judgement; it is not evidence that those design considerations were absent."
+        ]
+      },
+      {
+        "heading": "The champion designed to address hostility",
+        "paragraphs": [
+          "In the same 12 October 2020 article, gameplay designer Jeevun “Jag” Sidhu recalls a period when he thought <q>everyone hated each other when they played League</q>. He explains that Seraphine’s design was intended to address that problem by rewarding cooperation.",
+          "On 18 June 2021, Part 1 acknowledges: <q>when i get comments about seraphine there's like an 80 percent chance that i have to delete them because they contain some kind of slur or violent insult</q>.",
+          "The irony is that a champion designed around empathy and cooperation became the subject of precisely the kind of hostility her design sought to address. Meanwhile, the same trilogy repeated a career-exploitation interpretation alongside explicit acknowledgements of her altruistic motivation."
+        ]
+      },
+      {
+        "heading": "The reach of the trilogy",
+        "table": {
+          "headers": [
+            "Short",
+            "Views",
+            "Likes"
+          ],
+          "rows": [
+            [
+              "Part 1 — The Seraphine hate is wildly disproportionate",
+              "936,000",
+              "70,000"
+            ],
+            [
+              "Part 2 — Seraphine’s lore makes her toothless",
+              "331,000",
+              "24,000"
+            ],
+            [
+              "Part 3 — Seraphine looks out of place in Piltover and Zaun",
+              "825,000",
+              "41,000"
+            ],
+            [
+              "Total (approximate)",
+              "2,092,000",
+              "135,000"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Figures captured 29 November 2026; displayed counts are rounded. All three Shorts were published on 18 June 2021.",
+          "The evidence concerns the public claims and their relationship to published narrative sources, not an objection to criticism of the character’s visual design."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Original lore and source chronology",
+        "url": "/seraphine-original-lore/"
+      },
+      {
+        "label": "Six biography revisions",
+        "url": "/seraphine-lore-changes/"
+      },
+      {
+        "label": "Part 1 — The Seraphine hate is wildly disproportionate",
+        "url": "/tbskyen-seraphine-hate-is-wildly-disproportionate/"
+      },
+      {
+        "label": "Part 2 — Seraphine’s lore makes her toothless",
+        "url": "/tbskyen-seraphine-lore-makes-her-toothless/"
+      },
+      {
+        "label": "Full TBSkyen cross-examination",
+        "url": "/seraphine-tbskyen/"
+      }
+    ],
+    "related": [
+      "tbskyen-seraphine-hate-is-wildly-disproportionate",
+      "tbskyen-seraphine-lore-makes-her-toothless",
+      "seraphine-helped-brackern-skarner",
+      "seraphine-misinformation",
+      "seraphine-lore-changes"
+    ]
+  },
   {
     "slug": "tbskyen-seraphine-lore-makes-her-toothless",
     "title": "TBSkyen’s “Seraphine’s Lore Makes Her Toothless” — Part 2 Contradicts Part 1",
