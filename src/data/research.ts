@@ -424,6 +424,14 @@ export const pages: ResearchPage[] = [
           "Figures captured 29 November 2026; displayed counts are rounded. All three Shorts were published on 18 June 2021.",
           "The evidence concerns the public claims and their relationship to published narrative sources, not an objection to criticism of the character’s visual design."
         ]
+      },
+      {
+        "heading": "Six years later — the same personal-gain interpretation",
+        "paragraphs": [
+          "On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.",
+          "The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."
+        ]
       }
     ],
     "references": [
@@ -455,6 +463,7 @@ export const pages: ResearchPage[] = [
     "related": [
       "tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1",
       "tbskyen-seraphines-lore-makes-her-toothless-part-2",
+      "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
       "seraphine-helped-brackern-skarner",
       "seraphine-misinformation",
       "seraphine-lore-changes"
@@ -513,22 +522,33 @@ export const pages: ResearchPage[] = [
         }
       },
       {
-        "heading": "Part 1 versus Part 2 — to power whose career?",
+        "heading": "Three Shorts — to power whose career?",
         "paragraphs": [
-          "Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
-          "Both Shorts were published on 18 June 2021. In Part 1 (00:28–00:34), TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>. In Part 2 (00:26–00:31), he narrates her motivation: <q>she starts performing hoping to heal the city she loves</q>.",
-          "Her original biography of 13 October 2020 establishes: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q> His own narration identifies an altruistic purpose rather than career advancement as her underlying motivation.",
-          "The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined, captured 29 November 2026. See <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a> and <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>."
+          "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>",
+          "On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.",
+          "The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>",
+          "Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.",
+          "The trilogy accumulated approximately 2,092,000 views and 135,000 likes combined, captured 29 November 2026.",
+          "Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."
         ],
         "table": {
           "headers": [
-            "Part 1 — 00:28–00:34",
-            "Part 2 — 00:26–00:31"
+            "Short and timestamp",
+            "TBSkyen's own words"
           ],
           "rows": [
             [
-              "“she's abusing the soul of one of skarner's people to power her career” (within his statement about accidental implications)",
+              "Part 1 — 00:28–00:34",
+              "“accidentally implying that she's abusing the soul of one of skarner's people to power her career”"
+            ],
+            [
+              "Part 2 — 00:26–00:31",
               "“she starts performing hoping to heal the city she loves”"
+            ],
+            [
+              "Part 3 — subtitle at 00:27",
+              "“a love of the cities she calls her home is the driving force that motivates her”"
             ]
           ]
         }
@@ -599,7 +619,8 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "Wanting Riot to develop Seraphine into a more politically influential protest singer is a creative criticism. It does not establish the career-driven motivation suggested in Part 1. His own Part 2 narration supplies the contrary purpose: <q>she starts performing hoping to heal the city she loves</q>.",
           "TBSkyen, 12 October 2020 (07:38–10:18): <q>I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.</q> Skooch, 14 November 2020 (09:58–10:13): <q>I know that I have milked her for every single view I can</q>.",
-          "<strong>The fictional singer's alleged selfish motivation lacks supporting narrative evidence. The real commentators' audience incentives are documented in their own words.</strong>"
+          "<strong>The fictional singer's alleged selfish motivation lacks supporting narrative evidence. The real commentators' audience incentives are documented in their own words.</strong>",
+          "The expanded sample includes a later retrospective as downstream propagation evidence, not original release-period coverage."
         ],
         "table": {
           "headers": [
@@ -612,16 +633,24 @@ export const pages: ResearchPage[] = [
               "5,739,260"
             ],
             [
-              "Part 1 (18 June 2021)",
+              "TBSkyen Part 1 (18 June 2021)",
               "936,000"
             ],
             [
-              "Part 2 (18 June 2021)",
+              "TBSkyen Part 2 (18 June 2021)",
               "331,000"
             ],
             [
-              "Expanded 14-video sample",
-              "7,006,260"
+              "TBSkyen Part 3 (18 June 2021)",
+              "825,000"
+            ],
+            [
+              "Craisze downstream retrospective (11 October 2026)",
+              "61,000"
+            ],
+            [
+              "Expanded 16-video sample",
+              "7,892,260"
             ]
           ]
         }
@@ -635,7 +664,9 @@ export const pages: ResearchPage[] = [
           "<a href=\"/seraphine-helped-brackern-skarner/\">Seraphine helped the Brackern and Skarner</a>",
           "<a href=\"/seraphine-lore-changes/\">All six biography revisions</a>",
           "<a href=\"/seraphine-misinformation/\">Seraphine misinformation explained</a>",
-          "<a href=\"/sources/\">Primary-source register</a>"
+          "<a href=\"/sources/\">Primary-source register</a>",
+          "<a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3 — Seraphine looks out of place in Piltover and Zaun</a>",
+          "<a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze — Seraphine Six Years Later</a>"
         ]
       }
     ],
@@ -659,6 +690,8 @@ export const pages: ResearchPage[] = [
     ],
     "related": [
       "tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1",
+      "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
+      "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
       "seraphine-helped-brackern-skarner",
       "seraphine-lore-changes",
       "seraphine-misinformation",
@@ -733,22 +766,33 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
-        "heading": "Part 1 versus Part 2 — to power whose career?",
+        "heading": "Three Shorts — to power whose career?",
         "paragraphs": [
-          "Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
-          "Both Shorts were published on 18 June 2021. In Part 1 (00:28–00:34), TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>. In Part 2 (00:26–00:31), he narrates her motivation: <q>she starts performing hoping to heal the city she loves</q>.",
-          "Her original biography of 13 October 2020 establishes: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q> His own narration identifies an altruistic purpose rather than career advancement as her underlying motivation.",
-          "The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined, captured 29 November 2026. See <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a> and <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>."
+          "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>",
+          "On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.",
+          "The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>",
+          "Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.",
+          "The trilogy accumulated approximately 2,092,000 views and 135,000 likes combined, captured 29 November 2026.",
+          "Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."
         ],
         "table": {
           "headers": [
-            "Part 1 — 00:28–00:34",
-            "Part 2 — 00:26–00:31"
+            "Short and timestamp",
+            "TBSkyen's own words"
           ],
           "rows": [
             [
-              "“she's abusing the soul of one of skarner's people to power her career” (within his statement about accidental implications)",
+              "Part 1 — 00:28–00:34",
+              "“accidentally implying that she's abusing the soul of one of skarner's people to power her career”"
+            ],
+            [
+              "Part 2 — 00:26–00:31",
               "“she starts performing hoping to heal the city she loves”"
+            ],
+            [
+              "Part 3 — subtitle at 00:27",
+              "“a love of the cities she calls her home is the driving force that motivates her”"
             ]
           ]
         }
@@ -786,7 +830,8 @@ export const pages: ResearchPage[] = [
           "On 12 October 2020, TBSkyen publicly acknowledged (07:38–10:18): <q>I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.</q>",
           "On 14 November 2020, Skooch explicitly acknowledged (09:58–10:13): <q>I know that I have milked her for every single view I can</q>, describing the subject as <q>the freest content</q>. See the <a href=\"/seraphine-skooch/\">Skooch cross-examination</a>.",
           "The irony is that Seraphine was repeatedly accused of exploiting sentient beings to advance her fictional career, whilst the influencers covering her controversy accumulated millions of real views.",
-          "<strong>The fictional character's alleged career-driven motivation lacks supporting narrative evidence. The real influencers' audience and monetisation incentives are documented in their own statements.</strong>"
+          "<strong>The fictional character's alleged career-driven motivation lacks supporting narrative evidence. The real influencers' audience and monetisation incentives are documented in their own statements.</strong>",
+          "The expanded sample includes a later retrospective as downstream propagation evidence, not original release-period coverage."
         ],
         "table": {
           "headers": [
@@ -799,16 +844,24 @@ export const pages: ResearchPage[] = [
               "5,739,260"
             ],
             [
-              "TBSkyen Short (18 June 2021)",
+              "TBSkyen Part 1 (18 June 2021)",
               "936,000"
             ],
             [
-              "Part 2 (18 June 2021)",
+              "TBSkyen Part 2 (18 June 2021)",
               "331,000"
             ],
             [
-              "Expanded 14-video sample",
-              "7,006,260"
+              "TBSkyen Part 3 (18 June 2021)",
+              "825,000"
+            ],
+            [
+              "Craisze downstream retrospective (11 October 2026)",
+              "61,000"
+            ],
+            [
+              "Expanded 16-video sample",
+              "7,892,260"
             ]
           ]
         }
@@ -835,7 +888,9 @@ export const pages: ResearchPage[] = [
           "<a href=\"/seraphine-skooch/\">Skooch — selective evidence and influencer amplification</a>",
           "<a href=\"/seraphine-controversy/\">Seraphine controversy</a>",
           "<a href=\"/seraphine-lore-changes/\">All six biography revisions</a>",
-          "<a href=\"/sources/\">Primary-source register</a>"
+          "<a href=\"/sources/\">Primary-source register</a>",
+          "<a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3 — Seraphine looks out of place in Piltover and Zaun</a>",
+          "<a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze — Seraphine Six Years Later</a>"
         ],
         "paragraphs": [
           "Evidence basis: investigator-supplied YouTube metadata screenshot and timestamped transcript captured 29 November 2026. View counts are approximate cumulative views, not unique viewers. No private revenue figures are established."
@@ -866,6 +921,8 @@ export const pages: ResearchPage[] = [
     ],
     "related": [
       "tbskyen-seraphines-lore-makes-her-toothless-part-2",
+      "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
+      "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
       "seraphine-misinformation",
       "seraphine-helped-brackern-skarner",
       "seraphine-controversy",
@@ -951,6 +1008,19 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
+        "heading": "Hatred left unchecked — from the original lore to later commentary",
+        "paragraphs": [
+          "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>",
+          "On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.",
+          "On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.",
+          "The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>",
+          "Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.",
+          "Academic analysis of virtual influencers and commercial strategy does not independently substantiate historical lore claims.",
+          "Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."
+        ]
+      },
+      {
         "heading": "Commercial criticism versus lore misinformation",
         "paragraphs": [
           "A negative reaction to the marketing campaign can provide context for later reception without establishing that every critic was motivated by that reaction. The <a href=\"/seraphine-release-controversy/\">release chronology</a> and <a href=\"/seraphine-lore-misinformation-investigation/\">full investigation</a> examine how specific lore claims compare with the official evidence."
@@ -976,6 +1046,8 @@ export const pages: ResearchPage[] = [
       }
     ],
     "related": [
+      "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
+      "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
       "league-of-legends-business-model",
       "seraphine-release-controversy",
       "seraphine-controversy",
@@ -1029,6 +1101,19 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
+        "heading": "Hatred left unchecked — from the original lore to later commentary",
+        "paragraphs": [
+          "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>",
+          "On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.",
+          "On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.",
+          "The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>",
+          "Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.",
+          "The 2021 and 2026 evidence documents subsequent propagation rather than causes of the initial October 2020 backlash.",
+          "Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."
+        ]
+      },
+      {
         "heading": "From legitimate criticism to misinformation",
         "paragraphs": [
           "The investigation distinguishes commercial criticism from factual claims about Seraphine knowingly exploiting sentient beings. Repeated accusations, selective use of official material and influencer cross-references reinforced that interpretation. The underlying primary evidence was available before the champion’s release. Read the <a href=\"/seraphine-lore-misinformation-investigation/\">full cross-examinations</a> and <a href=\"/seraphine-misinformation/\">analysis of misinformation propagation</a>."
@@ -1054,6 +1139,8 @@ export const pages: ResearchPage[] = [
       }
     ],
     "related": [
+      "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
+      "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
       "league-of-legends-business-model",
       "seraphine-marketing-controversy",
       "seraphine-controversy",
@@ -1090,6 +1177,19 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
+        "heading": "Hatred left unchecked — from the original lore to later commentary",
+        "paragraphs": [
+          "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>",
+          "On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.",
+          "On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.",
+          "The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>",
+          "Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.",
+          "The meme's premise should be compared with the original communication and elegy evidence.",
+          "Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."
+        ]
+      },
+      {
         "heading": "How misinformation reinforced the controversy",
         "paragraphs": [
           "The documented influencer examinations omitted crucial developer context, including the distinction between inability and unwillingness to save the Brackern. Later examinations also omitted interconnected biography revisions. The <a href=\"/seraphine-lore-misinformation-investigation/\">full investigation</a> compares those claims with dated primary sources, timestamps and documented influencer cross-references.",
@@ -1116,6 +1216,8 @@ export const pages: ResearchPage[] = [
       }
     ],
     "related": [
+      "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
+      "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
       "seraphine-skarner",
       "seraphine-helped-brackern-skarner",
       "seraphine-skarner-brackern-retcon",
@@ -1393,31 +1495,52 @@ export const pages: ResearchPage[] = [
             [
               "TBSkyen — 18 June 2021",
               "232",
-              "Part 1 repeats the career-exploitation implication; Part 2 narrates that she starts performing hoping to heal the city she loves and calls her abilities a natural fit for a protest singer."
+              "Part 1 repeats the career-exploitation implication; Part 2 narrates that she starts performing hoping to heal the city she loves and calls her abilities a natural fit for a protest singer. Part 3 identifies love for her home cities as her driving motivation and displays official concept art identified as originating in Champion Insights."
             ]
           ]
         }
       },
       {
-        "heading": "Part 1 versus Part 2 — to power whose career?",
+        "heading": "Three Shorts — to power whose career?",
         "paragraphs": [
-          "Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
-          "Both Shorts were published on 18 June 2021. In Part 1 (00:28–00:34), TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>. In Part 2 (00:26–00:31), he narrates her motivation: <q>she starts performing hoping to heal the city she loves</q>.",
-          "Her original biography of 13 October 2020 establishes: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q> His own narration identifies an altruistic purpose rather than career advancement as her underlying motivation.",
-          "The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined, captured 29 November 2026. See <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a> and <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>."
+          "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>",
+          "On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.",
+          "The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>",
+          "Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.",
+          "The trilogy accumulated approximately 2,092,000 views and 135,000 likes combined, captured 29 November 2026.",
+          "Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."
         ],
         "table": {
           "headers": [
-            "Part 1 — 00:28–00:34",
-            "Part 2 — 00:26–00:31"
+            "Short and timestamp",
+            "TBSkyen's own words"
           ],
           "rows": [
             [
-              "“she's abusing the soul of one of skarner's people to power her career” (within his statement about accidental implications)",
+              "Part 1 — 00:28–00:34",
+              "“accidentally implying that she's abusing the soul of one of skarner's people to power her career”"
+            ],
+            [
+              "Part 2 — 00:26–00:31",
               "“she starts performing hoping to heal the city she loves”"
+            ],
+            [
+              "Part 3 — subtitle at 00:27",
+              "“a love of the cities she calls her home is the driving force that motivates her”"
             ]
           ]
         }
+      },
+      {
+        "heading": "October 2026 — the same claim six years later",
+        "paragraphs": [
+          "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>",
+          "On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.",
+          "The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>",
+          "Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."
+        ]
       },
       {
         "heading": "The fundamental contradiction",
@@ -1439,7 +1562,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Further reading",
         "paragraphs": [
-          "<strong>Misinformation investigation</strong><br><a href=\"/seraphine-lore-misinformation-investigation/\">Full misinformation investigation</a><br><a href=\"/seraphine-misinformation/\">Seraphine misinformation explained</a><br><a href=\"/seraphine-necrit/\">Necrit — Primary-source cross-examination</a><br><a href=\"/seraphine-tbskyen/\">TBSkyen — Brackern claims and omitted evidence</a><br><a href=\"/seraphine-nickyboi/\">NickyBoi — Cherry-picking and the hate train</a><br><a href=\"/seraphine-skooch/\">Skooch — Selective evidence and influencer amplification</a><br><a href=\"/seraphine-proguides/\">ProGuides — Balanced criticism and omitted evidence</a><br><a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">TBSkyen — Part 1</a><br><a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">TBSkyen — Part 2</a>",
+          "<strong>Misinformation investigation</strong><br><a href=\"/seraphine-lore-misinformation-investigation/\">Full misinformation investigation</a><br><a href=\"/seraphine-misinformation/\">Seraphine misinformation explained</a><br><a href=\"/seraphine-necrit/\">Necrit — Primary-source cross-examination</a><br><a href=\"/seraphine-tbskyen/\">TBSkyen — Brackern claims and omitted evidence</a><br><a href=\"/seraphine-nickyboi/\">NickyBoi — Cherry-picking and the hate train</a><br><a href=\"/seraphine-skooch/\">Skooch — Selective evidence and influencer amplification</a><br><a href=\"/seraphine-proguides/\">ProGuides — Balanced criticism and omitted evidence</a><br><a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">TBSkyen — Part 1</a><br><a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">TBSkyen — Part 2</a><br><a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">TBSkyen — Part 3</a><br><a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze — Seraphine Six Years Later</a>",
           "<strong>Supporting lore and historical evidence</strong><br><a href=\"/seraphine-original-lore/\">Seraphine's original lore</a><br><a href=\"/seraphine-skarner/\">Seraphine and Skarner</a><br><a href=\"/seraphine-brackern/\">Seraphine and the Brackern</a><br><a href=\"/seraphine-lore-changes/\">All six biography revisions</a><br><a href=\"/seraphine-skarner-brackern-retcon/\">#JusticeForSkarner and the Brackern retcon</a><br><a href=\"/skarnerphine/\">Skarnerphine</a><br><a href=\"/sources/\">Primary-source register</a>"
         ]
       }
@@ -1487,6 +1610,8 @@ export const pages: ResearchPage[] = [
       }
     ],
     "related": [
+      "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
+      "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
       "skarnerphine",
       "seraphine-original-lore",
       "seraphine-skarner",
@@ -1523,6 +1648,7 @@ export const pages: ResearchPage[] = [
         "On 28 October 2020, Riot co-founder Marc Merrill stated: <q>ah, that wasn't cool and was supposed to have been removed from the IP =p it will be fixed</q>. <a href=\"https://x.com/MarcMerrill/status/1321595282878996482\">Original Twitter statement</a>.",
         'The wording establishes that removal was already intended when Merrill responded, supporting the distinction between intended characterisation and released material.'
       ] },
+      {"heading":"Later retellings and the original source chronology","paragraphs":["Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>","On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.","On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."]},
       { heading: 'Why these dates matter', paragraphs: [
         'The test for a historical claim is the evidence <strong>available when that claim was made</strong>. The 12 October developer article was already public before several prominent reactions, whereas the 29 October revisions cannot fairly be expected to appear in earlier videos.',
         'This account addresses the <strong>original 2020</strong> material. Current biographies and later changes to Skarner should not silently replace the record from the release period.'
@@ -1555,6 +1681,7 @@ export const pages: ResearchPage[] = [
         'On 29 October 2020, gameplay designer Jeevun “Jag” Sidhu explained that the recorded lines had been removed because they did not fit the story the team was telling. The original developer statement and the shipped dialogue should be examined together, rather than treating either as the entire record.',
         "On 29 October 2020, <a href=\"https://twitter.com/JeevunSidhu/status/1321936795597066241\">Jeevun Sidhu stated</a>: <q>She absolutely would do her best to give the Brackern a voice if she knew what she was dealing with.</q>"
       ] },
+      {"heading":"The original Brackern evidence and later interpretations","paragraphs":["Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>","Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>","On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.","On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."]},
       { heading: 'After the original lore', paragraphs: [
         'Later revisions to Skarner and the Brackern changed how Hextech’s history fits contemporary Runeterra continuity. Those developments are relevant to <strong>modern canon</strong>, but they do not change what the October 2020 developers had already published.'
       ] }
@@ -1624,6 +1751,19 @@ export const pages: ResearchPage[] = [
           "In <a href=\"https://www.leagueoflegends.com/en-ph/news/dev/tl-dw-champs-lore-more-dev-update/\">October 2023</a>, Riot also confirmed a unified storytelling direction and said future updates would reconcile changes affecting champions including Skarner, Seraphine and Camille.",
           "The new Skarner arrived in <a href=\"https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-7-notes/\">patch 14.7 in April 2024</a>. His <a href=\"https://www.leagueoflegends.com/en-sg/champions/skarner/\">current biography</a> places him as an ancient protector of Ixtal. His original purpose of rescuing Brackern life crystals stolen by humans no longer drives that characterisation.",
           "That was not a resolution of the old Brackern-exploitation storyline. The relevant crystal-based conflict was replaced, removing the original narrative basis of a Seraphine–Skarner connection."
+        ]
+      },
+      {
+        "heading": "Hatred left unchecked — from the original lore to later commentary",
+        "paragraphs": [
+          "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>",
+          "On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.",
+          "On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.",
+          "The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>",
+          "Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.",
+          "The later reinterpretations do not establish that either the 2021 trilogy or the 2026 retrospective caused Riot's earlier lore changes.",
+          "Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."
         ]
       },
       {
@@ -1729,7 +1869,11 @@ export const pages: ResearchPage[] = [
         "url": "https://www.leagueoflegends.com/en-au/news/game-updates/voting-results-champion-update-thematic-revamp/"
       }
     ],
-    "related": ["skarnerphine", "seraphine-helped-brackern-skarner", 
+    "related": [
+      "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
+      "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
+      "skarnerphine",
+      "seraphine-helped-brackern-skarner",
       "seraphine-skarner",
       "seraphine-brackern",
       "seraphine-lore-changes",
@@ -1752,6 +1896,7 @@ export const pages: ResearchPage[] = [
         'A Hextech crystal could contain an exploited Brackern soul, while the singer hearing it could still have been written as empathetic. Those propositions are not mutually exclusive. The question is whether the released story communicated the ethical conflict effectively.',
         'The October 2020 backlash frequently collapsed these separate issues into a simple character verdict. A more precise reading compares (1) the setting’s treatment of Brackern souls, (2) what Seraphine perceived, (3) what the dialogue implied, and (4) the developer explanation of her motives.'
       ] },
+      {"heading":"The crystal's song versus the personal-gain interpretation","paragraphs":["Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>","Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>","On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.","On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."]},
       { heading: 'What changed', paragraphs: [
         'On 29 October 2020, Riot revised the biography to make the crystal’s communication less direct and to state Seraphine’s hope that the crystal’s voice would be among the voices she could hear. These changes are documented side by side in the biography revision analysis.',
         'The original material should remain the baseline for assessing videos and community posts published <em>before</em> those changes.',
@@ -1780,6 +1925,7 @@ export const pages: ResearchPage[] = [
         ['6. Final statement', 'Everyone matters — especially those struggling.', 'Everyone deserves to be heard — especially those struggling.']
       ] } },
       {"heading":"Hatred left unchecked — the revisions TBSkyen omitted","paragraphs":["The revised biography of 29 October 2020 states: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>","On 27 January 2021, TBSkyen compared three of six changes, omitting #3, #5 and #6: the elegy, <q>Seraphine hoped the crystal’s voice would be among them.</q> and <q>because to her, everyone deserves to be heard—especially those who are struggling.</q>","Part 1 (18 June 2021, 00:28–00:34): TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>.","Part 2, published the same day (00:26–00:31): <q>she starts performing hoping to heal the city she loves</q>.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q>","His Part 2 narration also calls her abilities <q>the world's most natural fit for a protest singer</q> (00:32–00:42), despite his earlier omission of the narrative foundations for that direction.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1 — The Seraphine hate is wildly disproportionate</a> and <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2 — Seraphine's lore makes her toothless</a>."]},
+      {"heading":"The omitted revisions recur in six-year retrospectives","paragraphs":["Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>","On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.","TBSkyen's January 2021 review omitted revisions #3, #5 and #6. Craisze narrates revision #3 as original lore at 15:03–15:21 whilst not presenting #5 and #6 in the supplied transcript.","Revision #5: <q>Seraphine hoped the crystal’s voice would be among them.</q> Revision #6: <q>because to her, everyone deserves to be heard—especially those who are struggling.</q>","On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."]},
       { heading: 'What partial retcon comparisons leave out', paragraphs: [
         'Changes 1 and 2 limit how clearly Seraphine can comprehend the crystal. Change 3 reframes the warning as a song. Change 4 alters how the stage’s relationship to the crystal is described. Change 5 gives explicit expression to her continuing hope of hearing the crystal. Change 6 changes the closing statement about why she sings.',
         'These changes belong in their historical context: they cannot be retroactively used to judge a video published on 13 October, but they are directly relevant to videos evaluating the revisions after 29 October.'
@@ -1816,6 +1962,7 @@ export const pages: ResearchPage[] = [
       {"heading":"How influencers fuelled Seraphine lore misinformation","table":{"headers":["Influencer","Documented finding"],"rows":[["Skooch","16 October: omitted Champion Insights from his comparison of K/DA and Runeterra material. 14 November: acknowledged generating views through repeated coverage and endorsed NickyBoi."],["NickyBoi","24 October: used artwork originating in the developer article while calling Seraphine a sociopath. 14 November: dismissed her elegy and claimed the Brackern aspect was removed entirely."],["Necrit","Repeatedly narrated evidence of struggle and motivation before discounting it. 4 November: compared only two of six biography revisions."],["TBSkyen","27 January 2021: 90 days after the revisions, compared three of six changes while accusing Riot of introducing plausible deniability."],["ProGuides","Balanced counterexample: challenged the Sona-copy narrative and cited Riot’s design explanation, but omitted the same article’s inability-to-save explanation."]]},"paragraphs":["The <a href=\"/seraphine-lore-misinformation-investigation/\">full misinformation investigation</a> provides dated cross-examinations, exact timestamps, source comparisons and cumulative plausible-deniability assessments."]},
       {"heading":"Why is Seraphine still controversial years later?","paragraphs":["Influencer recommendations and collaborations can make dependent interpretations appear independently corroborated. The investigation documents circular reporting and evidence laundering through repeated claims that omit the original developer explanation.","The November 2026 search and AI audit records prominent secondary commentary in results for Seraphine lore and controversy queries. Wikipedia.org also went approximately six years without citing Riot’s original 12 October developer article. These are subsequent mechanisms of propagation, not causes of the original 2020 backlash.","See <a href=\"/seraphine-misinformation/\">how Seraphine lore misinformation spread through influencer narratives, Google AI and Wikipedia</a> for the detailed evidence."]},
       {"heading":"Hatred left unchecked — the same-day contradiction","paragraphs":["The revised biography of 29 October 2020 states: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>","Part 1 (18 June 2021, 00:28–00:34): TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>.","Part 2, published the same day (00:26–00:31): <q>she starts performing hoping to heal the city she loves</q>.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q>","In Part 1, TBSkyen acknowledges that <q>the discourse around her is frankly toxic</q> (00:00–00:07), and describes deleting comments containing slurs or violent insults (00:35–00:39). His acknowledgement of the hostility does not correct the incomplete career-exploitation framing. Both Shorts together reached approximately 1,267,000 views and 94,000 likes, captured 29 November 2026.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1 — The Seraphine hate is wildly disproportionate</a> and <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2 — Seraphine's lore makes her toothless</a>."]},
+      {"heading":"From the 2021 trilogy to the 2026 retrospective","paragraphs":["Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>","On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.","On 11 October 2026, Craisze's retrospective reused historical influencer clips (12:32–13:25) and Reddit commentary (15:52–16:02), then asserted (15:29–15:35) that Seraphine acts <q>to build her own fame and success</q>. At 20:17–20:26, the same essay condemns fandom hatred. This is dated downstream evidence of the recurrence of the earlier interpretation, not independent confirmation of it.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>","Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>","Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."]},
       { heading: 'When several criticisms become one bandwagon narrative', paragraphs: [
         'Community backlash is an established part of Seraphine’s release history. The truth of every interpretation circulating within that backlash is a separate evidential question.',
         "In public posts dated 6 January 2022, NickyBoi described <q>a viscous cycle of hate for well over a year</q> and said he felt he had <q>helped encouraged</q> it. He urged readers to <q>leave her players alone, accept that there are people who like her</q>. He also stated: <q>The sheer amount of hatred festered from that video keeps me up at night sometimes</q>. <a href=\"https://x.com/NickyBoiYT/status/1478992366577012736\">Original Twitter thread — 6 January 2022</a>.",
@@ -1838,6 +1985,7 @@ export const pages: ResearchPage[] = [
         'The omitted evidence was on <strong>Riot’s official League of Legends website</strong> before the influencer videos. Skooch did not include it in his promotional comparison; NickyBoi used its artwork but not its narrative explanations; T B Skyen and Necrit omitted its critical context; and ProGuides cited design passages without the explanation that inability to save the Brackern souls was not indifference. The dated evidence appears in the individual influencer audits below.'
       ] },
       {"heading":"Hatred left unchecked — the influencers' own words","paragraphs":["The revised biography of 29 October 2020 states: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>","Part 1 (18 June 2021, 00:28–00:34): TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>.","Part 2, published the same day (00:26–00:31): <q>she starts performing hoping to heal the city she loves</q>.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q>","In Part 1 (00:35–00:39), TBSkyen acknowledges: <q>when i get comments about seraphine there's like an 80 percent chance that i have to delete them because they contain some kind of slur or violent insult</q>. In his own Part 2 narration, he acknowledges the altruistic motivation missing from the career-exploitation framing.","On 14 November 2020 (09:58–10:13), Skooch stated: <q>I know that I have milked her for every single view I can</q>. On 12 October 2020 (07:38–10:18), TBSkyen acknowledged: <q>I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.</q>","The fictional character's alleged selfish motivation lacks support in the cited narrative. The commentators' audience incentives are documented in their own words.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1 — The Seraphine hate is wildly disproportionate</a> and <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2 — Seraphine's lore makes her toothless</a>."]},
+      {"heading":"TBSkyen and NickyBoi — the same artwork-source pattern","paragraphs":["Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>","On 18 June 2021, TBSkyen repeated the career-exploitation interpretation in Part 1 (00:28–00:34), but in Part 2 (00:26–00:31) said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified by the investigator as originating in the same Riot developer article containing the omitted narrative explanations.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>","Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>","Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."]},
       { heading: 'NickyBoi: concept art used, narrative context excluded', paragraphs: [
         'In his 24 October 2020 video, at approximately 10:47–11:32, NickyBoi characterises Seraphine as a “narcissistic, selfish sociopath”. The video also uses concept art originating in Riot’s 12 October <em>Champion Insights</em> article, yet does not represent its accompanying explanation of empathy, Brackern song and the distinction between inability to save trapped souls and not caring about them.',
         'That is a concrete same-document omission: material useful to a visual-design critique appears, while contrary narrative context published with it does not. The audit treats selective presentation as strongly supported; the route by which the influencer obtained the artwork is not directly established. NickyBoi, 24 October 2020 — YouTube ID: bDa0p_xx_KA.',
@@ -1900,6 +2048,7 @@ export const pages: ResearchPage[] = [
         'Use publication dates, original wording and archived versions wherever possible. A current biography is not a historical snapshot of its October 2020 predecessor. Nor should a later retcon be treated as if it were available to a commentator writing before the revision.',
         'When evaluating disputed interpretations, distinguish an original developer statement, an in-universe biography, recorded voice-over, contemporary criticism and a later retelling. These are different categories of evidence.'
       ] },
+      {"heading":"Supplementary video evidence — 18 June 2021 trilogy","paragraphs":["<a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">The Seraphine hate is wildly disproportionate (Part 1)</a> — approximately 936,000 views and 70,000 likes; <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Seraphine's lore makes her toothless (Part 2)</a> — approximately 331,000 views and 24,000 likes; <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Seraphine looks out of place in Piltover and Zaun (Part 3)</a> — approximately 825,000 views and 41,000 likes. Captured 29 November 2026.","Part 3 visual evidence: investigator-supplied screenshot at 00:27, with official concept art and the on-screen acknowledgement of her altruistic motivation. The image file is pending upload."]},
       {"heading":"Downstream evidence — October 2026 retrospective","paragraphs":["Craisze, <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes on 29 November 2026. <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Timestamped examination</a>.","Evidence: investigator-supplied metadata screenshot and transcript covering the video through 22:37. Exact historical clip attributions, full bibliography and video identifier are not yet established."]},
       { heading: 'Video claims, primary-source gaps and Wikipedia revisions', paragraphs: [
         'The wider audit analyses influencer videos with dated transcripts and timecodes, alongside the League Wiki and Wikipedia revision histories. For a given claim, the important question is which original source supports it and whether intervening summaries accurately preserve its meaning.',
