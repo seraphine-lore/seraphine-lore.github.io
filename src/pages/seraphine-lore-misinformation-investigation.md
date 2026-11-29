@@ -179,6 +179,8 @@ Approximate views recorded November 2026; cumulative views are not unique viewer
 
 **Combined approximate views:** ≈5,739,260 across twelve videos in this register, including approximately 1,952,196 across Skooch's four videos. The two additional Skooch view counts are rounded.
 
+**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/). The expanded 13-video sample totals approximately **6,675,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
+
 ### Evidence baseline for influencer cross-examinations — original developer intent and subsequent biography revisions
 
 **12 October 2020 — Champion Insights: Seraphine.** Complete context relevant to characterisation, motivation, Brackern and the design rationale. [Original Riot developer article](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).
@@ -694,6 +696,34 @@ The extended research window, repeated examinations, demonstrated familiarity wi
 
 **Cross-examination questions for each influencer:** (1) What did they actually claim or imply about Seraphine's knowledge and motivations? (2) Which biography/voice-line passages did they present? (3) Did they acknowledge the Brackern's song, Seraphine's connection to it, her inability to save the souls and Riot's stated empathy-centred intent? (4) Did they distinguish disagreement with Riot's execution from assertions about what Riot intended? (5) Did their framing treat the biography alone as the entire available Runeterra development record? Use verified short quotations only where wording matters, otherwise timestamped summaries.
 
+#### TBSkyen — 18 June 2021: The Seraphine hate is wildly disproportionate
+
+**Video:** TBSkyen Shorts — *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*. Published 18 June 2021. YouTube ID: `htpGH8LQ6tg`. Approximately 936,000 views and 70,000 likes, recorded 29 November 2026 from the investigator's metadata screenshot and supplied timestamped transcript.
+
+**00:00–00:07 — explicit acknowledgement of toxicity:** “the discourse around her is frankly toxic”.
+
+**00:28–00:34 — repeated career-exploitation interpretation:** “her lore is also a bit of a mess accidentally implying that she's abusing the soul of one of skarner's people to power her career which had to be fixed with a hasty retcon”.
+
+**00:35–00:39 — acknowledgement of slurs and violent insults:** “when i get comments about seraphine there's like an 80 percent chance that i have to delete them because they contain some kind of slur or violent insult”. This is TBSkyen's account of his comments, not an independently measured rate.
+
+**00:41–00:49 — disproportionate hostility:** He contrasts Seraphine's treatment with champions whose stories contain far worse conduct and identifies the gendered slurs directed towards a female character. At 00:55–00:58 he explicitly condemns such comments.
+
+**Cross-examination — whose career?** The original biography of 13 October 2020 explicitly establishes Seraphine's motivation: “because to her, everyone matters—especially those who are struggling.” Her [original voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) states: “The brackern fuel our city, our future. All I can do is sing their elegy.” Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October 2020, establishes: “Song is important to the brackern, and that song continues from their crystals.” The cited narrative does not establish personal financial gain or career advancement as her underlying motivation.
+
+Five months earlier, TBSkyen's 27 January 2021 review compared only three of six biography changes, omitting the three interconnected revisions of 29 October 2020:
+
+- **#3:** “Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”
+- **#5:** “Seraphine hoped the crystal’s voice would be among them.”
+- **#6:** “because to her, everyone deserves to be heard—especially those who are struggling.”
+
+The June Short therefore documents continued repetition of the career-exploitation interpretation after his incomplete comparison, despite his explicit recognition of the disproportionate hostility surrounding the character.
+
+**The satire writes itself:** TBSkyen acknowledged on 12 October 2020 (07:38–10:18), “I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.” Skooch acknowledged on 14 November 2020 (09:58–10:13), “I know that I have milked her for every single view I can”, describing the subject as “the freest content”. The fictional character's alleged career-driven motivation lacks supporting narrative evidence; the real influencers' audience and monetisation incentives are documented in their own statements. The Short's engagement figures establish its reach, not its revenue or private motivation.
+
+**Hatred left unchecked:** Compare TBSkyen's acknowledgement of slurs and violent insults with the crystal's elegy and NickyBoi's 6 January 2022 public statement: “The sheer amount of hatred festered from that video keeps me up at night sometimes”. TBSkyen's condemnation of such hostility is relevant counterevidence to any assertion that he encouraged those particular insults. His acknowledgement does not resolve the documented primary-source omissions and repeated career-exploitation framing.
+
+[Read the dedicated cross-examination: TBSkyen’s “The Seraphine Hate Is Wildly Disproportionate”](/tbskyen-seraphine-hate-is-wildly-disproportionate/).
+
 #### TBSkyen — 4 November 2026: Patreon outreach and response
 
 The investigator contacted TBSkyen through Patreon, sharing a music recommendation and a [Reddit discussion](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) introduced as a “Prequel to our (hopeful) discussion”.
@@ -796,6 +826,8 @@ That is the distinction this investigation draws: criticism of Riot's execution 
 ### 4. Controversy in the pandemic-era attention economy
 
 The controversy emerged during the COVID-19 period, when online entertainment and influencer visibility were important features of gaming culture. The [attention economy](https://en.wikipedia.org/wiki/Attention_economy) describes competition for audience attention. Controversy can generate strong engagement. Skooch explicitly acknowledges in his 14 November 2020 video (09:58–10:13) that he had “milked her for every single view I can”, describing the subject as “the freest content”. This directly documents the audience incentive behind repeated coverage, alongside his criticism of Riot's commercialisation.
+
+TBSkyen's June 2021 Short, [The Seraphine hate is wildly disproportionate](/tbskyen-seraphine-hate-is-wildly-disproportionate/), subsequently acknowledged slurs and violent insults (00:35–00:39) while repeating the claim that Seraphine was abusing a Brackern soul “to power her career” (00:28–00:34). His earlier public acknowledgement of using parasocial relationships to attract Patreon subscribers and Skooch's explicit acknowledgement of generating views provide the documented comparison with the fictional career-exploitation allegation.
 
 Parasocial relationships can influence perceived trust. [Social proof](https://en.wikipedia.org/wiki/Social_proof), the bandwagon effect, [confirmation bias](https://en.wikipedia.org/wiki/Confirmation_bias), the [illusory truth effect](https://en.wikipedia.org/wiki/Illusory_truth_effect) and [information cascades](https://en.wikipedia.org/wiki/Information_cascade) describe ways perceived consensus can form or intensify.
 
