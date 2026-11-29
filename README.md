@@ -1,6 +1,6 @@
 # Seraphine Lore — HUNTtheTRUTH
 
-Independent, source-led research website based on the latest HUNTtheTRUTH Confluence investigation reviewed on 26 November 2026. The reader-facing pages separate Riot's original October 2020 sources, the subsequent lore revisions, contemporary criticism and the later search/AI information-provenance investigation.
+Independent, source-led research website with contributions from a cross-functional product team spanning engineering, product and design, based on the HUNTtheTRUTH investigation. The reader-facing pages separate Riot's original October 2020 sources, the subsequent lore revisions, contemporary criticism and the later search/AI information-provenance investigation.
 
 ## Repository and URL
 
