@@ -22,6 +22,12 @@ For a manually maintained history of site changes, see [CHANGELOG.md](CHANGELOG.
 | `/seraphine-controversy/` | Reasons for the release backlash |
 | `/seraphine-misinformation/` | Creators, wiki, search and AI provenance |
 | `/sources/` | Source register |
+| `/seraphine-youtube/` | Chronological YouTube evidence index linking every examined video |
+| Creator-prefixed full-title routes | Individual video cross-examinations |
+
+## Video evidence architecture
+
+`src/data/videos.json` records the individual video titles, routes, dates, available audience figures and source-section prefixes. `scripts/generate-influencer-pages.mjs` generates the YouTube index and individual Markdown video articles from the central investigation, in addition to the consolidated influencer pages. Four existing dedicated research articles keep their established routes and are included in the same index without creating duplicate pages. The audience sample is distinct from the full list of examined videos.
 
 ## Build locally
 
