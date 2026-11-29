@@ -450,7 +450,7 @@ export const pages: ResearchPage[] = [
               "Supported by narrative evidence"
             ],
             [
-              "Seraphine’s healing and shielding abilities could benefit the crystal",
+              "Seraphine’s healing, shielding and soul-song abilities could benefit Brackern souls within her vicinity, including the consciousness inhabiting her own crystal.",
               "Supported by her established gameplay abilities and original narrative characterisation. Garen’s silence mechanic similarly reflects his narrative role in combating magic. Daniel “Istogaiden” Couts — Champion Insights: Seraphine (12 October 2020): “She can hear your soul’s song and sing it back to you in a way that other artists can’t.”"
             ]
           ]
