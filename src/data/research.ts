@@ -293,29 +293,29 @@ export const pages: ResearchPage[] = [
         "table": {
           "headers": [
             "Narrative element",
-            "Skarner — Dreamsong (2016)",
+            "Skarner — Dreamsong and narrative Q&A (2016)",
             "Seraphine — original lore (2020)"
           ],
           "rows": [
             [
               "SING",
-              "Sings for his dead kin",
-              "Sings their elegy"
+              "“I sing for my dead kin, so they know what they stole.”",
+              "“The brackern fuel our city, our future. All I can do is sing their elegy.”"
             ],
             [
               "HEAR",
-              "Humans cannot hear his song",
-              "First person to hear Brackern souls in Hextech"
+              "“The softskins do not sing back. They do not seem to hear me” (excerpt)",
+              "“Seraphine's the first person who can hear the brackern in these crystals.”"
             ],
             [
               "SONG",
-              "Communicates through melody",
-              "Perceives emotions and Brackern communication as music"
+              "“Their minds reach out to each other and sing over great distances” — Rayla Heide, 2016 Q&A",
+              "“Song is important to the brackern, and that song continues from their crystals.” — Champion Insights"
             ],
             [
               "ELEGY",
-              "Grieves the theft and suffering of his people",
-              "Carries their warning against unchecked hatred into her music"
+              "“I sing for my dead kin, so they know what they stole.”",
+              "“Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.” — revised biography, 29 October 2020"
             ]
           ]
         }
