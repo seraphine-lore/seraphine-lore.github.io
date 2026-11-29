@@ -8,7 +8,7 @@ type TocEntry = { label: string; heading: string };
 type TocGroup = { title: string; note?: string; links: TocEntry[] };
 
 const { frontmatter, headings = [] } = Astro.props as {
-  frontmatter: { title: string; description: string; featuredImage?: { src: string; alt: string; caption?: string } };
+  frontmatter: { title: string; h1?: string; description: string; featuredImage?: { src: string; alt: string; caption?: string } };
   headings?: ReportHeading[];
 };
 
@@ -90,11 +90,11 @@ const sections = tocGroups.map((group, index) => ({
   }),
 })).filter((section) => section.links.length > 0);
 ---
-<SiteLayout title={frontmatter.title} description={frontmatter.description} headline="Seraphine Lore Misinformation: A Product Engineer Investigates Six Years of Influencer Narratives" breadcrumbLabel="Full investigation">
+<SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1 ?? frontmatter.title} breadcrumbLabel="Full investigation">
   <header class="simple-hero report-hero">
     <div class="container narrow">
       <p class="eyebrow">HUNTTHETRUTH · RIOT’S OFFICIAL LORE OMITTED FROM INFLUENCER NARRATIVES</p>
-      <h1>Seraphine Lore Misinformation: A Product Engineer Investigates Six Years of Influencer Narratives</h1>
+      <h1>{frontmatter.h1 ?? frontmatter.title}</h1>
       <p>The Truth Is Never What It Seems</p>
       <FeaturedImage image={frontmatter.featuredImage} />
     </div>
