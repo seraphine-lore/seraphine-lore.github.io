@@ -1131,7 +1131,7 @@ The first acknowledgement is a concrete, contemporary example of an AI response 
 
 This case complements the Google AI Overview captures of 26 November 2026 and the October 2026 Craisze retrospective: secondary interpretations remain present in contemporary explanations of the controversy six years after release. The screenshot documents the AI's acknowledgement; the preceding answers are not visible in this capture.
 
-**Evidence classification:** AI output and self-correction; screenshot retained by the investigator for the visual evidence register.
+**Evidence classification:** AI output and self-correction. Screenshot destination: `public/OSINT/LLm/claude-seraphine-youtube-video-contamination.png`. The screenshot is configured for inline display in the [misinformation article](/seraphine-misinformation/) once the binary is uploaded.
 
 ### 8. Six years later, the original evidence still exists
 
