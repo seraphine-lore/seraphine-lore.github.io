@@ -1008,6 +1008,24 @@ Parasocial relationships can influence perceived trust. [Social proof](https://e
 
 **A community can become more confident in an interpretation without becoming better informed about its original evidence.**
 
+#### Comparative audience analysis — Seraphine versus 2XKO
+
+One optional champion within League of Legends versus an entire standalone Riot game reaching the end of active development. The investigator's illustrative product-scope estimate is less than 0.05% of the broader optional content offering; it is not an audited content-inventory measure.
+
+Riot's 20 August 2026 announcement identified December as the end of active development. Its [12 November patch notes](https://2xko.riotgames.com/en-gb/news/game-updates/2xko-patch-notes-1-3-3b-november-12-2026/) confirmed the final patch before that endpoint and continued matchmaking server availability.
+
+| Sample | Videos | Approximate cumulative views |
+| --- | ---: | ---: |
+| 2XKO — initial cancellation-related coverage | 13 | 625,333 |
+| 2XKO — additional Dopey Short | 1 | 287,000 |
+| 2XKO — expanded | 14 | 912,333 |
+| Seraphine — original 2020 sample | 12 | 5,739,260 |
+| Seraphine — expanded 2020–2026 sample | 17 | 8,211,050 |
+
+The original Seraphine sample accumulated approximately **6.29 times** the views of the expanded 2XKO sample. These selected samples have different accumulation periods; the comparison demonstrates their recorded audience scale, not total topic-wide coverage or unique viewers. The 2XKO aggregate comes from the 29 November 2026 comparison record; the complete individual video evidence register remains outstanding.
+
+[Read the dedicated Seraphine versus 2XKO product-scope and attention-economy analysis](/seraphine-vs-2xko/).
+
 ### 5. When popular opinion masquerades as proof
 
 [*Argumentum ad populum*](https://en.wikipedia.org/wiki/Argumentum_ad_populum): Popularity does not establish truth. Repeated interpretations do not constitute independent corroboration.
