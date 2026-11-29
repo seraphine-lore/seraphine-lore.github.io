@@ -10,5 +10,8 @@ export default defineConfig({
   integrations: [sitemap()],
   redirects: {
     '/investigation': '/seraphine-lore-misinformation-investigation/',
+    '/tbskyen-seraphine-hate-is-wildly-disproportionate': '/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/',
+    '/tbskyen-seraphine-lore-makes-her-toothless': '/tbskyen-seraphines-lore-makes-her-toothless-part-2/',
+    '/tbskyen-seraphine-looks-out-of-place': '/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/',
   },
 });
