@@ -161,24 +161,26 @@ We now go into the meat of the findings, enjoy:
 
 ### Influencer video metadata — chronological evidence register
 
-Approximate views recorded November 2026; cumulative views are not unique viewers.
+Approximate views recorded November 2026; cumulative views are not unique viewers. Every title links to its individual evidence examination. [Browse the complete YouTube evidence index](/seraphine-youtube/).
 
 | Influencer | Video title | Published | Views | Notes |
 | --- | --- | --- | --- | --- |
-| Skooch | The Most CRINGE Thing Riot Has Done | 12 Oct 2020 | ≈500,000 | Commercial and parasocial marketing criticism; contextual evidence, not lore misinformation |
-| T B Skyen | Let's think out loud about Seraphine and what she's selling for 28 minutes | 12 Oct 2020 | ≈147,639 | Commercialisation and potential parasocial hypocrisy; transcript pending |
-| T B Skyen | seraphine's stage is canonically powered by the souls of the innocent | 13 Oct 2020 | ≈209,062 | Skarner/Seraphine thumbnail; Brackern controversy |
-| T B Skyen | ok but now let's try to be CONSTRUCTIVE about seraphine | 14 Oct 2020 | ≈153,938 | Constructive criticism; lore relevance pending transcript |
-| Necrit | Rift News: Seraphine Backlash, Ranked Rewards & New Skins | 14 Oct 2020 | ≈215,095 | Early backlash coverage; transcript pending |
-| Skooch | How Seraphine got WORSE | 16 Oct 2020 | ≈286,181 | Biography comparison omits Champion Insights |
-| Necrit | Was Seraphine Forced Into Runeterra? | 18 Oct 2020 | ≈378,859 | Influencer cross-references: description links to Skooch's video and T B Skyen's channel |
-| ProGuides Challenger League of Legends Guides | Why SO MANY League Players HATE Seraphine (Design, Kit, Lore) - League of Legends | 24 Oct 2020 | 352,390 | Transcript audited: cites and uses Champion Insights for K/DA distinction and stage concepts, but omits its Brackern inability-to-save explanation in lore criticism. See detailed audit. |
-| NickyBoi | Original Seraphine criticism video (exact title pending) | 24 Oct 2020 | ≈2,000,000 | Uses Champion Insights artwork; recommends Skooch |
-| Necrit | They Changed Seraphine's Lore - Is it Better? | 4 Nov 2020 | ≈330,081 | Lore revision commentary; transcript pending |
-| Skooch | My Final Thoughts On Seraphine | 6 Nov 2020 | ≈246,015 | Recommends NickyBoi; acknowledges developers lacked malicious intentions |
-| Skooch (with NickyBoi) | Can we talk about this? Seraphine | 14 Nov 2020 | ≈920,000 | Direct collaboration; post-revision lore claims; explicit acknowledgement of views incentive |
+| Skooch | [The Most CRINGE Thing Riot Has Done](/skooch-the-most-cringe-thing-riot-has-done/) | 12 Oct 2020 | ≈500,000 | Commercial and parasocial marketing criticism; contextual evidence, not lore misinformation |
+| T B Skyen | [Let's think out loud about Seraphine and what she's selling for 28 minutes](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/) | 12 Oct 2020 | ≈147,639 | Commercialisation and potential parasocial hypocrisy; transcript pending |
+| T B Skyen | [seraphine's stage is canonically powered by the souls of the innocent](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/) | 13 Oct 2020 | ≈209,062 | Skarner/Seraphine thumbnail; Brackern controversy |
+| T B Skyen | [ok but now let's try to be CONSTRUCTIVE about seraphine](/tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine/) | 14 Oct 2020 | ≈153,938 | Constructive criticism; lore relevance pending transcript |
+| Necrit | [Rift News: Seraphine Backlash, Ranked Rewards & New Skins](/necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins/) | 14 Oct 2020 | ≈215,095 | Early backlash coverage; transcript pending |
+| Skooch | [How Seraphine got WORSE](/skooch-how-seraphine-got-worse/) | 16 Oct 2020 | ≈286,181 | Biography comparison omits Champion Insights |
+| Necrit | [Was Seraphine Forced Into Runeterra?](/necrit-was-seraphine-forced-into-runeterra/) | 18 Oct 2020 | ≈378,859 | Influencer cross-references: description links to Skooch's video and T B Skyen's channel |
+| ProGuides Challenger League of Legends Guides | [Why SO MANY League Players HATE Seraphine (Design, Kit, Lore) - League of Legends](/proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends/) | 24 Oct 2020 | 352,390 | Transcript audited: cites and uses Champion Insights for K/DA distinction and stage concepts, but omits its Brackern inability-to-save explanation in lore criticism. See detailed audit. |
+| NickyBoi | [Why Seraphine is Everything Wrong with Modern League of Legends](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) | 24 Oct 2020 | ≈2,000,000 | Uses Champion Insights artwork; recommends Skooch |
+| Necrit | [They Changed Seraphine's Lore - Is it Better?](/necrit-they-changed-seraphines-lore-is-it-better/) | 4 Nov 2020 | ≈330,081 | Lore revision commentary; transcript pending |
+| Skooch | [My Final Thoughts On Seraphine](/skooch-my-final-thoughts-on-seraphine/) | 6 Nov 2020 | ≈246,015 | Recommends NickyBoi; acknowledges developers lacked malicious intentions |
+| Skooch (with NickyBoi) | [Can we talk about this? Seraphine](/skooch-can-we-talk-about-this-seraphine/) | 14 Nov 2020 | ≈920,000 | Direct collaboration; post-revision lore claims; explicit acknowledgement of views incentive |
 
 **Combined approximate views:** ≈5,739,260 across twelve videos in this register, including approximately 1,952,196 across Skooch's four videos. The two additional Skooch view counts are rounded.
+
+**Additional revision review — 27 January 2021:** TBSkyen, *What's the deal with Seraphine? || character review (League of Legends)*. [Dedicated examination](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/). This review is examined separately and is not included in the quantified audience sample.
 
 **Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). **Part 3 — 18 June 2021:** TBSkyen Shorts, *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*, approximately 825,000 views and 41,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/). **Downstream evidence — 11 October 2026:** Craisze, *Seraphine Six Years Later: An academic retrospective on how everything went wrong*, approximately 61,000 views and 1,300 likes (captured 29 November 2026). [Dedicated examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/). The expanded 16-video sample totals approximately **7,892,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
 
