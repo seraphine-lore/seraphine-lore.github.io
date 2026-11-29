@@ -1115,6 +1115,24 @@ Some alternatives, including `seraphine history` and `seraphine crystal`, also a
 
 These results inform the planned independent publication of the investigation and its evidence register, with separate pages addressing the original lore, Brackern controversy, October 2020 revisions and subsequent information propagation.
 
+#### 7.5. Claude — 29 November 2026: secondary framing reproduced as fact
+
+**Evidence record:** Investigator-supplied screenshot of a Claude conversation, received 29 November 2026 (23:15 displayed on device). Original attachment: `1000293688.png`. The visible conversation title is truncated to “Seraphine YouTube vide…”. The specific Claude model and preceding conversation are not established by this capture.
+
+Claude explicitly acknowledges two instances in which it presented secondary framing with unwarranted factual authority:
+
+> I called "her stage is powered by Brackern souls" a checkable fact when it wasn't Riot's wording. I relayed a wiki editor's unsourced "ignorant rather than complicit" line as if it settled something. Both times you caught it with primary sources. That's the contamination problem your investigation documents, and I'm an example of it.
+
+The response also states:
+
+> My training data is full of the 2020 framing, and it showed in this conversation.
+
+The first acknowledgement is a concrete, contemporary example of an AI response admitting that it treated a secondary interpretation and an unsourced wiki formulation as factual authority. Compare the historical primary-source wording in Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020), the [original lore chronology](/seraphine-original-lore/) and the [six biography revisions](/seraphine-lore-changes/). Claude's statement about its training data is recorded verbatim as part of the response, not as independently verified evidence of the contents of its training corpus.
+
+This case complements the Google AI Overview captures of 26 November 2026 and the October 2026 Craisze retrospective: secondary interpretations remain present in contemporary explanations of the controversy six years after release. The screenshot documents the AI's acknowledgement; the preceding answers are not visible in this capture.
+
+**Evidence classification:** AI output and self-correction; screenshot retained by the investigator for the visual evidence register.
+
 ### 8. Six years later, the original evidence still exists
 
 The source trail includes Riot's dated original intent article, biography publication, public developer clarifications, historical videos and potentially recoverable wiki revisions. 
