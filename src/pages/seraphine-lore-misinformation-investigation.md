@@ -179,7 +179,7 @@ Approximate views recorded November 2026; cumulative views are not unique viewer
 
 **Combined approximate views:** ≈5,739,260 across twelve videos in this register, including approximately 1,952,196 across Skooch's four videos. The two additional Skooch view counts are rounded.
 
-**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/). The expanded 13-video sample totals approximately **6,675,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
+**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-lore-makes-her-toothless/). The expanded 14-video sample totals approximately **7,006,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
 
 ### Evidence baseline for influencer cross-examinations — original developer intent and subsequent biography revisions
 
@@ -724,6 +724,28 @@ The June Short therefore documents continued repetition of the career-exploitati
 
 [Read the dedicated cross-examination: TBSkyen’s “The Seraphine Hate Is Wildly Disproportionate”](/tbskyen-seraphine-hate-is-wildly-disproportionate/).
 
+#### TBSkyen — 18 June 2021: Seraphine's lore makes her toothless (Part 2)
+
+**Video:** TBSkyen Shorts — *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*. Published 18 June 2021. Approximately 331,000 views and 24,000 likes, recorded 29 November 2026 from the investigator's metadata screenshot and supplied timestamped transcript.
+
+**Hatred left unchecked — the satire writes itself.** The original biography of 13 October 2020 states: “The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.” The revised biography of 29 October 2020 states: “Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”
+
+| Timestamp | TBSkyen's own narration | Significance |
+| --- | --- | --- |
+| 00:12–00:16 | “while she doesn't quite know what she's found its songs help guide her and learn to manage her senses” | Acknowledges limited comprehension and the Brackern's guidance. |
+| 00:19–00:26 | “she decides to try and do something about it through music” | Acknowledges her response to division rather than indifference. |
+| 00:26–00:31 | “she starts performing hoping to heal the city she loves” | Identifies an altruistic purpose for performing. |
+| 00:32–00:42 | “a singer with the ability to make people feel solidarity with one another is the world's most natural fit for a protest singer” | Recognises the potential of her established abilities. |
+| 00:50–00:52 | “seraphine should be important but Riot made her toothless” | Criticises the extent of her political influence rather than establishing a selfish motivation. |
+
+**Part 1 versus Part 2 — published the same day:** In Part 1 (00:28–00:34), he describes the lore as “accidentally implying that she's abusing the soul of one of skarner's people to power her career”. In Part 2 (00:26–00:31), he states that “she starts performing hoping to heal the city she loves”. His own narration undermines the career-exploitation framing. The original biography of 13 October 2020 expressly establishes her motivation: “because to her, everyone matters—especially those who are struggling.” Her original voice-over: “The brackern fuel our city, our future. All I can do is sing their elegy.”
+
+**The protest-singer foundations:** On 27 January 2021, he compared only three of six biography revisions. The omitted changes of 29 October 2020 establish the crystal's elegy (#3), “Seraphine hoped the crystal’s voice would be among them.” (#5), and “because to her, everyone deserves to be heard—especially those who are struggling.” (#6). His proposed protest-singer direction builds upon the narrative foundations he omitted. Wanting further political development is a creative criticism, not evidence of personal gain or indifference.
+
+The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined as of the 29 November 2026 capture. Quotations use the supplied transcript, with obvious character and place-name recognition errors normalised.
+
+[Dedicated Part 2 cross-examination](/tbskyen-seraphine-lore-makes-her-toothless/) · [Part 1 cross-examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/).
+
 #### TBSkyen — 4 November 2026: Patreon outreach and response
 
 The investigator contacted TBSkyen through Patreon, sharing a music recommendation and a [Reddit discussion](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) introduced as a “Prequel to our (hopeful) discussion”.
@@ -825,6 +847,12 @@ That is the distinction this investigation draws: criticism of Riot's execution 
 
 ### Influencers’ public admissions: player harassment, commercial incentives and the irony of “hatred left unchecked”
 
+**Original biography — 13 October 2020:** “The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.”
+
+**Revised biography — 29 October 2020:** “Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”
+
+The Brackern's warning predates the public acknowledgements below.
+
 The preceding cross-examinations establish what the influencers presented, what they omitted and how their conclusions compare with Riot's original narrative. Their subsequent public statements establish something further: the hostility was no longer an abstract argument about a fictional character. Influencers themselves reported its consequences, acknowledged the audience incentives surrounding the controversy and, in NickyBoi's case, explicitly acknowledged his contribution to the cycle of hatred.
 
 #### Acknowledging the hatred: TBSkyen and NickyBoi
@@ -843,7 +871,9 @@ Yet immediately before that acknowledgement, at 00:28–00:34:
 
 The same video condemns gendered hostility while repeating the career-exploitation interpretation. Five months earlier, on 27 January 2021, TBSkyen had compared only three of six substantive biography revisions, excluding the three directly relevant to Seraphine's response to suffering, continuing concern and motivation. By the 29 November 2026 evidence capture, the Short had approximately 936,000 views and 70,000 likes. The 80 percent figure is his own account of comments he receives, not an independently measured community-wide statistic.
 
-[Dedicated TBSkyen cross-examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/) · [All six biography revisions](/seraphine-lore-changes/).
+In Part 2, published on the same day, TBSkyen describes her purpose at 00:26–00:31: “she starts performing hoping to heal the city she loves”. His own narration supplies the altruistic motive missing from his Part 1 career framing.
+
+[Dedicated TBSkyen cross-examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/) · [All six biography revisions](/seraphine-lore-changes/). · [Part 2 — Seraphine's lore makes her toothless](/tbskyen-seraphine-lore-makes-her-toothless/).
 
 **NickyBoi — 6 January 2022.** Having characterised Seraphine as a “narcissistic, selfish sociopath” on 24 October 2020 (10:47–11:32), whilst displaying artwork originating from Riot's developer article explaining her empathy, NickyBoi subsequently wrote:
 
@@ -897,7 +927,7 @@ Now compare the influencers' own statements about their real-world audience ince
 
 He describes the subject as “the freest content”.
 
-The expanded thirteen-video evidence sample accumulated approximately 6,675,260 cumulative views, including the June 2021 Short. The original twelve-video 2020 publication sample remains separately identifiable.
+The expanded fourteen-video evidence sample accumulated approximately 7,006,260 cumulative views, including both June 2021 Shorts. The original twelve-video 2020 publication sample remains separately identifiable.
 
 **The satire writes itself: the fictional character's supposed career-driven motivation is unsupported by the cited narrative, while the real influencers' audience and monetisation incentives are documented in their own statements.** Their words establish the incentive and reach; they do not establish private revenue figures or a shared secret commercial plan.
 
