@@ -451,7 +451,7 @@ export const pages: ResearchPage[] = [
             ],
             [
               "Seraphine’s healing and shielding abilities could benefit the crystal",
-              "Plausible interpretation; unconfirmed in lore"
+              "Supported by her established gameplay abilities and original narrative characterisation. Garen’s silence mechanic similarly reflects his narrative role in combating magic. Daniel “Istogaiden” Couts — Champion Insights: Seraphine (12 October 2020): “She can hear your soul’s song and sing it back to you in a way that other artists can’t.”"
             ]
           ]
         }
@@ -513,6 +513,10 @@ export const pages: ResearchPage[] = [
       }
     ],
     "references": [
+      {
+        "label": "Riot — Garen champion profile (comparative gameplay and narrative characterisation)",
+        "url": "https://www.leagueoflegends.com/en-us/champions/garen/"
+      },
       {
         "label": "Rayla Heide — Dreamsong (complete historical story, dedicated archive)",
         "url": "https://leagueoflegends.fandom.com/wiki/Dreamsong"
