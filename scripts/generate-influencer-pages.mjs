@@ -30,7 +30,7 @@ const config = [
     "TBSkyen’s Seraphine Lore Misinformation",
     "TBSkyen’s Seraphine Lore Misinformation: Brackern Claims and Omitted Evidence",
     "Cross-examining TBSkyen’s Seraphine character reviews, Brackern exploitation accusations and omitted Riot lore evidence through dated primary sources.",
-    "TBSkyen’s January 2021 review recognised the intended empathy but compared only three of six biography changes. The evidence traces four videos and the subsequent Patreon outreach.",
+    "TBSkyen’s January 2021 review recognised the intended empathy but compared only three of six biography changes. His June 2021 Short acknowledged disproportionate hostility whilst repeating the career-exploitation interpretation. The evidence traces five videos and the subsequent Patreon outreach.",
     [
       [
         "T B Skyen — 12 October",
@@ -47,6 +47,10 @@ const config = [
       [
         "TBSkyen — 27 January",
         "What's the deal with Seraphine? || character review (League of Legends)"
+      ],
+      [
+        "TBSkyen — 18 June 2021",
+        "The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts"
       ],
       [
         "TBSkyen — 4 November",
