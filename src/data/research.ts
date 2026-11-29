@@ -29,6 +29,125 @@ const wikipedia = 'https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)';
 
 export const pages: ResearchPage[] = [
   {
+    "slug": "seraphine-vs-2xko",
+    "title": "Seraphine vs 2XKO: How One League of Legends Champion Attracted More YouTube Views Than an Entire Riot Game",
+    "description": "Compare 5.7 million sampled YouTube views surrounding Seraphine's 2020 controversy with approximately one million covering 2XKO's end of active development — one optional champion versus an entire Riot game.",
+    "eyebrow": "COMPARATIVE AUDIENCE ANALYSIS · 29 NOVEMBER 2026",
+    "lead": "One optional champion within an existing free-to-play product versus an entire standalone Riot game reaching the end of active development. The original 12-video Seraphine sample accumulated approximately 5.7 million views, compared with fewer than one million across the expanded 14-video 2XKO sample.",
+    "sections": [
+      {
+        "heading": "One optional feature versus an entire standalone product",
+        "paragraphs": [
+          "Seraphine is one playable champion within League of Legends. Players can choose other champions; purchasing her cosmetics is optional. 2XKO is an entire standalone free-to-play fighting game with its own gameplay systems, roster, art, infrastructure and development team.",
+          "From a product-development perspective, the contrast is one small optional component of a much larger product versus a decision affecting the development of an entire product. The investigator's illustrative comparison describes Seraphine as less than 0.05% of the broader optional content offering, versus the whole of 2XKO. The percentage is an estimate of relative scope, not an audited content-inventory measurement: there is no defined common denominator for champions, skins, features or production effort.",
+          "The question is not whether the games have comparable player populations. It is why a controversy about one optional champion generated such substantial recorded attention relative to coverage of a full product's end of active development."
+        ]
+      },
+      {
+        "heading": "What Riot officially announced about 2XKO",
+        "paragraphs": [
+          "Riot's <a href=\"https://2xko.riotgames.com/en-gb/news/announcements/\">20 August 2026 announcement</a>, <em>2XKO Active Development Will End in December 2026</em>, set out the end of active development and continued server availability. In its <a href=\"https://2xko.riotgames.com/en-gb/news/game-updates/2xko-patch-notes-1-3-3b-november-12-2026/\">12 November 2026 patch notes</a>, Riot confirmed: <q>This will be the last patch before our end of active development</q>. It also confirmed that matchmaking servers would remain online until further notice.",
+          "The comparison concerns the termination of active development, not a claim that the game or its servers had already shut down."
+        ]
+      },
+      {
+        "heading": "Recorded audience comparison — 12 Seraphine videos versus 14 2XKO videos",
+        "table": {
+          "headers": [
+            "Evidence sample",
+            "Videos",
+            "Approximate cumulative views"
+          ],
+          "rows": [
+            [
+              "2XKO — initial cancellation-related coverage",
+              "13",
+              "625,333"
+            ],
+            [
+              "Dopey — additional 2XKO Short",
+              "1",
+              "287,000"
+            ],
+            [
+              "2XKO — expanded sample",
+              "14",
+              "912,333"
+            ],
+            [
+              "Seraphine — original 2020 coverage",
+              "12",
+              "5,739,260"
+            ],
+            [
+              "Seraphine — expanded 2020–2026 investigation",
+              "17",
+              "8,211,050"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "The original Seraphine sample alone accumulated approximately <strong>6.29 times</strong> the views of the expanded 2XKO sample, even after including Dopey's Short. Against the initial 13-video 2XKO sample, the figure is approximately 9.18 times. The expanded Seraphine investigation totals approximately 9.00 times the expanded 2XKO sample.",
+          "In round terms: less than one million sampled views about the end of active development of an entire game, versus more than 5.7 million sampled views about one optional champion's release controversy. The later 2021–2026 Seraphine videos are kept separately identifiable rather than used to inflate the original release-period comparison."
+        ]
+      },
+      {
+        "heading": "The attention economy — whose career benefited?",
+        "paragraphs": [
+          "Skooch's 14 November 2020 video (09:58–10:13) explicitly acknowledges: <q>I know that I have milked her for every single view I can</q>, describing the topic as <q>the freest content</q>. TBSkyen's 12 October 2020 video (07:38–10:18) acknowledges: <q>I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.</q>",
+          "Meanwhile, the original biography of 13 October 2020 states Seraphine's motivation: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a> was published before the backlash and provides the context omitted from the career-exploitation narrative.",
+          "The audience comparison illustrates the scale of the commercial attention surrounding the controversy. The creators' own statements establish their acknowledged audience incentives; the view counts do not establish individual earnings or prove intent in every video.",
+          "Read the <a href=\"/seraphine-skooch/\">Skooch examination</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen examination</a> and <a href=\"/seraphine-youtube/\">complete Seraphine video evidence index</a>."
+        ]
+      },
+      {
+        "heading": "Product feedback, scope and information quality",
+        "paragraphs": [
+          "For cross-functional product teams, audience volume is not a substitute for evidence of a product defect. Legitimate criticism of gameplay, commercial strategy and creative execution should be separated from historical claims about a fictional character. A high-engagement narrative can dominate feedback even when important evidence contradicts it.",
+          "The Seraphine case documents genuine QA problems alongside the omission of published authorial intent. Riot's original Brackern storyline was ultimately replaced. The project examines the distinction between accurate feedback and repeated unsupported interpretation, not a claim that the audience counts caused any specific product decision."
+        ]
+      },
+      {
+        "heading": "Evidence basis and comparison boundaries",
+        "paragraphs": [
+          "The 2XKO figures are taken from the investigator's 29 November 2026 comparison record; the original 13-video aggregate and additional Dopey Short are preserved separately. Individual 2XKO video titles, counts and screenshot filenames have not yet been recovered in full for publication. The Seraphine figures are taken from the investigation's video evidence register.",
+          "These are selected video samples, not exhaustive topic-wide totals or matched-age cohorts. The 2020 Seraphine videos have had a longer period to accumulate views than the 2026 2XKO coverage. View counts include repeat viewing, and the audiences and genres differ. The comparison measures the recorded scale of these samples; it does not measure unique viewers, relative public approval or overall game popularity."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — 2XKO announcements (20 August 2026 end-of-active-development announcement)",
+        "url": "https://2xko.riotgames.com/en-gb/news/announcements/"
+      },
+      {
+        "label": "Riot — 2XKO Patch Notes 1.3.3b (12 November 2026)",
+        "url": "https://2xko.riotgames.com/en-gb/news/game-updates/2xko-patch-notes-1-3-3b-november-12-2026/"
+      },
+      {
+        "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Seraphine YouTube evidence index",
+        "url": "/seraphine-youtube/"
+      },
+      {
+        "label": "Full investigation",
+        "url": "/seraphine-lore-misinformation-investigation/"
+      }
+    ],
+    "related": [
+      "league-of-legends-business-model",
+      "seraphine-marketing-controversy",
+      "seraphine-release-controversy",
+      "seraphine-controversy",
+      "seraphine-misinformation",
+      "seraphine-helped-brackern-skarner",
+      "sources"
+    ]
+  },
+  {
     "slug": "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
     "title": "Craisze’s “Seraphine Six Years Later: An Academic Retrospective on How Everything Went Wrong” — Six Years of Misinformation Propagation",
     "description": "A timestamped audit of Craisze’s October 2026 Seraphine academic retrospective, its reuse of historical influencer clips and Reddit, and the original Riot evidence contradicting its personal-gain narrative.",
@@ -955,6 +1074,12 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "Seraphine’s 2020 launch combined a fictional social media persona, a K/DA collaboration and a premium cosmetic. These commercial choices are legitimate subjects of criticism. They do not, by themselves, establish the motives of the fictional Runeterra character. The <a href=\"/seraphine-marketing-controversy/\">marketing controversy</a> and <a href=\"/seraphine-lore-misinformation-investigation/\">full misinformation investigation</a> examine those questions separately."
         ]
+      },
+      {
+        "heading": "One optional champion versus a standalone Riot game",
+        "paragraphs": [
+          "The <a href=\"/seraphine-vs-2xko/\">Seraphine versus 2XKO audience comparison</a> contrasts approximately 5.7 million recorded views across 12 original Seraphine videos with 912,333 across 14 sampled 2XKO videos discussing the end of active development. It illustrates the difference between controversy about an optional champion and coverage of an entire product."
+        ]
       }
     ],
     "references": [
@@ -974,7 +1099,8 @@ export const pages: ResearchPage[] = [
     "related": [
       "seraphine-marketing-controversy",
       "seraphine-release-controversy",
-      "seraphine-controversy"
+      "seraphine-controversy",
+      "seraphine-vs-2xko"
     ]
   },
   {
