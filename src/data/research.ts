@@ -464,44 +464,96 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
-        "heading": "What the influencer examinations omitted",
+        "heading": "How influencers cherry-picked evidence concerning Seraphine and the Brackern",
+        "paragraphs": [
+          "Riot published <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a> on 12 October 2020, explicitly establishing Seraphine's empathy, the cultural importance of song to the Brackern and the distinction between being unable to save them and being indifferent towards their suffering.",
+          "Yet these fundamental aspects of her characterisation were repeatedly omitted or discounted throughout the influencer coverage.",
+          "<strong>Original primary-source omissions</strong>"
+        ],
         "table": {
           "headers": [
-            "Publication",
+            "Influencer",
+            "Evidence presented",
+            "Evidence omitted or discounted"
+          ],
+          "rows": [
+            [
+              "TBSkyen — 13 October 2020",
+              "Original biography and controversial Skarner voice line. Claimed Seraphine “doesn't seem to give a shit” (11:45–12:55).",
+              "Riot's explanation of her inability to rescue the Brackern, the importance of their songs and her empathetic relationship with them."
+            ],
+            [
+              "Skooch — 16 October 2020",
+              "Compared extensive K/DA promotional material against the short Runeterra biography (05:13–06:58).",
+              "An entire official developer article establishing her Runeterra characterisation, magical abilities, motivations and relationship with the Brackern."
+            ],
+            [
+              "Necrit — 18 October 2020",
+              "Narrated her emotional distress, guidance from the Brackern and efforts to reconcile the cities. Subsequently claimed “absolutely no struggle in her story” (approximately 11:32) and “She just doesn't have a motivation” (14:26–15:24).",
+              "Discounted the narrative evidence he had personally presented, alongside Riot's original developer explanation."
+            ],
+            [
+              "NickyBoi — 24 October 2020",
+              "Used concept artwork originating from Champion Insights whilst characterising Seraphine as a “narcissistic, selfish sociopath” (10:47–11:32).",
+              "The narrative explanations within the very same article from which the artwork originated, including her empathy, Brackern song and inability to rescue them."
+            ],
+            [
+              "ProGuides — 24 October 2020",
+              "Used Champion Insights to explain K/DA and alternative stage designs. Suggested Seraphine should undertake a Brackern rescue mission (12:41–13:14).",
+              "The same article's explanation that she could not save the trapped souls. This was a material omission within an otherwise more balanced examination."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Continued cherry-picking following Riot's biography revisions",
+        "paragraphs": [
+          "On 29 October 2020, Riot published <a href=\"/seraphine-lore-changes/\">six substantive biography revisions</a>. Three were particularly relevant to Seraphine's relationship with the Brackern:",
+          "These interconnected revisions establish mourning, continuing concern for the Brackern and Seraphine's motivation to give others a voice."
+        ],
+        "points": [
+          "<strong>#3:</strong> <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
+          "<strong>#5:</strong> <q>Seraphine hoped the crystal’s voice would be among them.</q>",
+          "<strong>#6:</strong> <q>because to her, everyone deserves to be heard—especially those who are struggling.</q>"
+        ],
+        "table": {
+          "headers": [
+            "Influencer",
             "Days since revisions",
-            "Finding"
+            "Selective presentation"
           ],
           "rows": [
             [
               "Necrit — 4 November 2020",
               "6",
-              "Compared two of six revisions; narrated related evidence of continuing concern in Standing Room Only."
+              "Compared only 2 of 6 revisions, omitting the three interconnected changes from his biography comparison, despite narrating related evidence of continuing concern in Standing Room Only."
             ],
             [
               "Skooch — 6 November 2020",
               "8",
-              "Amplified pre-revision criticism without supplying the revised context."
+              "Recommended NickyBoi's pre-revision analysis without supplying the revised narrative context."
             ],
             [
               "NickyBoi and Skooch — 14 November 2020",
               "16",
-              "Presented and dismissed the elegy; claimed the Brackern aspect was removed entirely."
+              "Claimed the Brackern aspect had been removed entirely. Presented Seraphine's elegy (03:50–04:02) but dismissed it on the premise that she could instead liberate the Brackern."
             ],
             [
               "TBSkyen — 27 January 2021",
               "90",
-              "Compared three of six revisions, omitting #3, #5 and #6 while proposing a protest-singer direction."
+              "Compared only 3 of 6 revisions, omitting #3, #5 and #6 whilst spending approximately one minute (17:57–18:57) satirising revision #4. The omitted material already established the narrative foundation for the protest-singer direction he had proposed on 14 October 2020."
             ]
           ]
-        },
-        "paragraphs": [
-          "The <a href=\"/seraphine-lore-misinformation-investigation/\">full misinformation investigation</a> documents the individual cross-examinations, timestamps and primary-source comparisons."
-        ]
+        }
       },
       {
-        "heading": "Related influencer cross-examinations",
+        "heading": "The fundamental contradiction",
         "paragraphs": [
-          "Read the relevant individual cross-examinations: <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>."
+          "Skarner's 2016 <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>: <q>I sing for my dead kin, so they know what they stole.</q>",
+          "Seraphine's original <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q>",
+          "Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">original developer article (12 October 2020)</a>: <q>Song is important to the brackern, and that song continues from their crystals.</q>",
+          "The influencers' selective presentation excluded or discounted the very narrative elements connecting Seraphine's abilities and motivation to Skarner's established struggle.",
+          "The resulting portrayal of Seraphine as indifferent towards the Brackern stands in direct opposition to the original characterisation documented above."
         ]
       },
       {
@@ -509,6 +561,13 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "The original lore connected Seraphine to the people Skarner sought to save. Her ability to hear their song and give expression to their suffering offered a narrative route towards addressing their communication problem. Later changes to Skarner’s lore replaced that original foundation. See <a href=\"/seraphine-skarner-brackern-retcon/\">#JusticeForSkarner and Riot’s retcon</a> for the chronology.",
           "Skarner's <em>Dreamsong</em>: <q>I sing for my dead kin, so they know what they stole.</q> Seraphine's original voice-over: <q>All I can do is sing their elegy.</q> Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q> The irony of #JusticeForSkarner is that the hatred directed towards Seraphine echoed the very warning communicated by the Brackern themselves. The subsequent retcon removed the original narrative foundation through which Seraphine could help address Skarner's established communication struggle."
+        ]
+      },
+      {
+        "heading": "Further reading",
+        "paragraphs": [
+          "<strong>Misinformation investigation</strong><br><a href=\"/seraphine-lore-misinformation-investigation/\">Full misinformation investigation</a><br><a href=\"/seraphine-misinformation/\">Seraphine misinformation explained</a><br><a href=\"/seraphine-necrit/\">Necrit — Primary-source cross-examination</a><br><a href=\"/seraphine-tbskyen/\">TBSkyen — Brackern claims and omitted evidence</a><br><a href=\"/seraphine-nickyboi/\">NickyBoi — Cherry-picking and the hate train</a><br><a href=\"/seraphine-skooch/\">Skooch — Selective evidence and influencer amplification</a><br><a href=\"/seraphine-proguides/\">ProGuides — Balanced criticism and omitted evidence</a>",
+          "<strong>Supporting lore and historical evidence</strong><br><a href=\"/seraphine-original-lore/\">Seraphine's original lore</a><br><a href=\"/seraphine-skarner/\">Seraphine and Skarner</a><br><a href=\"/seraphine-brackern/\">Seraphine and the Brackern</a><br><a href=\"/seraphine-lore-changes/\">All six biography revisions</a><br><a href=\"/seraphine-skarner-brackern-retcon/\">#JusticeForSkarner and the Brackern retcon</a><br><a href=\"/skarnerphine/\">Skarnerphine</a><br><a href=\"/sources/\">Primary-source register</a>"
         ]
       }
     ],
