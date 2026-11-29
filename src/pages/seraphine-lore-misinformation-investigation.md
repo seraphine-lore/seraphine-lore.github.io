@@ -179,7 +179,7 @@ Approximate views recorded November 2026; cumulative views are not unique viewer
 
 **Combined approximate views:** ≈5,739,260 across twelve videos in this register, including approximately 1,952,196 across Skooch's four videos. The two additional Skooch view counts are rounded.
 
-**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). **Part 3 — 18 June 2021:** TBSkyen Shorts, *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*, approximately 825,000 views and 41,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/). The expanded 15-video sample totals approximately **7,831,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
+**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). **Part 3 — 18 June 2021:** TBSkyen Shorts, *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*, approximately 825,000 views and 41,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/). **Downstream evidence — 11 October 2026:** Craisze, *Seraphine Six Years Later: An academic retrospective on how everything went wrong*, approximately 61,000 views and 1,300 likes (captured 29 November 2026). [Dedicated examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/). The expanded 16-video sample totals approximately **7,892,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
 
 ### Evidence baseline for influencer cross-examinations — original developer intent and subsequent biography revisions
 
@@ -971,7 +971,7 @@ Now compare the influencers' own statements about their real-world audience ince
 
 He describes the subject as “the freest content”.
 
-The expanded fifteen-video evidence sample accumulated approximately 7,831,260 cumulative views, including all three June 2021 Shorts. The original twelve-video 2020 publication sample remains separately identifiable.
+The expanded sixteen-video evidence sample accumulated approximately 7,892,260 cumulative views, including all three June 2021 Shorts and the October 2026 downstream retrospective. The retrospective is examined as subsequent source propagation rather than original release-period coverage. The original twelve-video 2020 publication sample remains separately identifiable.
 
 **The satire writes itself: the fictional character's supposed career-driven motivation is unsupported by the cited narrative, while the real influencers' audience and monetisation incentives are documented in their own statements.** Their words establish the incentive and reach; they do not establish private revenue figures or a shared secret commercial plan.
 
@@ -1016,6 +1016,46 @@ Parasocial relationships can influence perceived trust. [Social proof](https://e
 The Skooch–NickyBoi relationship provides a concrete example: reciprocal recommendations on 24 October and 6 November were followed by NickyBoi delivering the lore segment in Skooch's 14 November video (01:23–04:02), with Skooch repeating its framing and endorsing NickyBoi's video (08:28–08:48; 10:13–11:23). Counting these as independent confirmations would double-count a shared narrative.
 
 **Ten articles are not necessarily ten independent sources of canon evidence.**
+
+### Downstream misinformation propagation — Craisze, 11 October 2026
+
+**Video:** *Seraphine Six Years Later: An academic retrospective on how everything went wrong*, Craisze, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes at the 29 November 2026 evidence capture. The description states that the essay was originally written for an aesthetics and storytelling class as part of the creator's master's degree in global cross-media cultures.
+
+**Hatred left unchecked — six years later.** The original biography of 13 October 2020 states: “The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.” The revised biography of 29 October 2020 states: “Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”
+
+At 15:14–15:21, Craisze narrates the crystal's elegy. Seconds later, at 15:29–15:35:
+
+> Seraphine heard their anguish, and instead of helping them, she is using it to unite the people of Zaun and Piltover and to build her own fame and success.
+
+At 20:17–20:26, Craisze states:
+
+> I despise the hatred that this fandom has ingrained in them.
+
+The same retrospective thus acknowledges the Brackern's warning, repeats the personal-gain interpretation and condemns fandom hatred.
+
+| Timestamp | Source-dependency finding |
+| --- | --- |
+| 12:32–12:40 | Historical clip calls Seraphine a “money-hungry demon”. |
+| 12:42–12:50 | Historical clip questions the source of her money. |
+| 12:52–13:13 | Historical clip presents “well, but how can this benefit me?” as her first reaction. |
+| 14:58–15:02 | Craisze explicitly refers to the earlier creators before presenting the lore explanation. |
+| 15:29–15:35 | The essay itself adopts the fame-and-success interpretation. |
+| 15:52–16:02 | A Reddit comment is quoted to explain the lore revisions. |
+| 16:08–16:12 | Attributes the rewriting entirely to audience reception. |
+| 16:38–16:47 | Presents her in-universe lore as fundamentally misaligned with the marketed personality. |
+| 20:17–20:26 | Explicit condemnation of fandom hatred and toxicity. |
+
+**Original versus revised biography.** At 15:03–15:21 the essay describes the account as her original lore whilst narrating the revised elegy wording. The other interconnected revisions — “Seraphine hoped the crystal’s voice would be among them.” (#5) and “because to her, everyone deserves to be heard—especially those who are struggling.” (#6) — do not appear in the supplied transcript.
+
+**Cross-examination of the personal-gain claim.** Seraphine's original biography explicitly states: “because to her, everyone matters—especially those who are struggling.” Her original voice-over states: “The brackern fuel our city, our future. All I can do is sing their elegy.” Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) was published on 12 October 2020, before the original biography and subsequent backlash. It establishes her empathy, the connection to the Brackern, the distinction between being unable to rescue them and indifference, and explicitly states: “Song is important to the brackern, and that song continues from their crystals.”
+
+The retrospective's use of academic literature to discuss marketing and parasocial relationships does not independently substantiate the historical lore claims it inherits. The transcript does not explicitly discuss Riot's contrary narrative explanations. The original 2020 source was available before the influencer interpretations on which the 2026 retrospective draws.
+
+**Six-year propagation — direct evidence.** The historical clips and the explicit reference to their creators establish a concrete dependency on earlier commentary; the Reddit quotation further documents secondary-source reuse. Alongside the contemporary November 2026 social-media discourse, Google and AI source-attribution captures and Wikipedia source-omission analysis, this establishes the persistence of the framing over six years. It does not establish a causal link from this specific essay to the subsequent Twitter discussion or a particular AI training dataset.
+
+This is downstream evidence, analytically separate from the original release-period influencer sample. The creator's explicit condemnation of hostility is preserved. Attribution of each historical clip, the video's identifier and the full bibliography remain outstanding; the analysis is grounded in the supplied screenshot and transcript through 22:37.
+
+[Read the dedicated Craisze examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
 ### 7. SEO, search retrieval and AI
 
