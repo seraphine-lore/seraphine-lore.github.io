@@ -28,6 +28,255 @@ const wikipedia = 'https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)';
 
 export const pages: ResearchPage[] = [
   {
+    "slug": "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
+    "title": "Craisze’s “Seraphine Six Years Later: An Academic Retrospective on How Everything Went Wrong” — Six Years of Misinformation Propagation",
+    "description": "A timestamped audit of Craisze’s October 2026 Seraphine academic retrospective, its reuse of historical influencer clips and Reddit, and the original Riot evidence contradicting its personal-gain narrative.",
+    "eyebrow": "DOWNSTREAM MISINFORMATION PROPAGATION · 11 OCTOBER 2026",
+    "lead": "Six years after Riot published the original Seraphine developer explanation, Craisze’s <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em> reuses historical influencer accusations and Reddit commentary to reconstruct the controversy. The supplied transcript documents the recurrence of the personal-gain narrative in a video described as originating in master's-level coursework.",
+    "sections": [
+      {
+        "heading": "Hatred left unchecked — six years later",
+        "paragraphs": [
+          "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q>",
+          "Revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
+          "At 15:14–15:21, Craisze narrates the crystal's elegy about unchecked hatred. At 15:29–15:35, the essay presents Seraphine as using the Brackern's anguish <q>to build her own fame and success</q>. At 20:17–20:26, the creator states: <q>I despise the hatred that this fandom has ingrained in them.</q> The warning, the personal-gain interpretation and the subsequent condemnation of toxicity appear in the same retrospective."
+        ]
+      },
+      {
+        "heading": "Video evidence — 11 October 2026",
+        "table": {
+          "headers": [
+            "Evidence field",
+            "Recorded detail"
+          ],
+          "rows": [
+            [
+              "Title",
+              "Seraphine Six Years Later: An academic retrospective on how everything went wrong"
+            ],
+            [
+              "Creator",
+              "Craisze"
+            ],
+            [
+              "Published",
+              "11 October 2026"
+            ],
+            [
+              "Duration",
+              "22:38"
+            ],
+            [
+              "Views",
+              "≈61,000"
+            ],
+            [
+              "Likes",
+              "≈1,300"
+            ],
+            [
+              "Capture date",
+              "29 November 2026"
+            ],
+            [
+              "Academic context",
+              "Description states the essay was originally written for an aesthetics and storytelling class as part of the creator's master's degree in global cross-media cultures."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Metadata comes from the investigator's supplied screenshot; the analysis uses the supplied transcript covering the video through 22:37. The academic context is the creator's own description, not an independently established institutional endorsement."
+        ]
+      },
+      {
+        "heading": "How historical influencer accusations enter the retrospective",
+        "table": {
+          "headers": [
+            "Timestamp",
+            "Evidence",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "12:32–12:40",
+              "Historical clip: “A baseless money-hungry demon”",
+              "Moral and financial accusation introduced through earlier commentary."
+            ],
+            [
+              "12:42–12:50",
+              "Historical clip questions the source of her money.",
+              "Repeats the financial-motivation framing."
+            ],
+            [
+              "12:52–13:13",
+              "Historical clip: “well, but how can this benefit me?”",
+              "Presents alleged selfishness as the character's first reaction."
+            ],
+            [
+              "14:58–15:02",
+              "“as we saw by the creators I showed earlier”",
+              "Explicitly refers back to the montage before narrating the lore."
+            ],
+            [
+              "15:29–15:35",
+              "“to build her own fame and success”",
+              "Adopts the personal-gain interpretation in the essay's own narration."
+            ],
+            [
+              "15:52–16:02",
+              "Quotes a Redditor's comparison of the original and revised lore.",
+              "Another secondary interpretation is used to reconstruct the primary material."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "The exact identities and original timestamps of each historical clip remain to be established. The essay's reuse of the clips and explicit reference back to their creators are directly documented in the supplied transcript. This is source dependency, not independent corroboration."
+        ]
+      },
+      {
+        "heading": "Original lore versus revised lore — a concrete version error",
+        "table": {
+          "headers": [
+            "13 October 2020 — original",
+            "29 October 2020 — revised"
+          ],
+          "rows": [
+            [
+              "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+              "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "At 15:03–15:21, Craisze introduces the account as Seraphine's original lore but uses the elegy wording introduced in the revised biography. The distinction is material because the same revision introduced the explicit hope of hearing the crystal and changed her closing motivation.",
+          "Revision #5: <q>Seraphine hoped the crystal’s voice would be among them.</q> Revision #6: <q>because to her, everyone deserves to be heard—especially those who are struggling.</q> Neither passage is presented in the supplied transcript. Compare the <a href=\"/seraphine-lore-changes/\">six identified biography revisions</a>."
+        ]
+      },
+      {
+        "heading": "To build her own fame and success? Compare the primary evidence",
+        "paragraphs": [
+          "Craisze, 15:29–15:35: <q>Seraphine heard their anguish, and instead of helping them, she is using it to unite the people of Zaun and Piltover and to build her own fame and success.</q>",
+          "The original biography of 13 October 2020 explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q> Her original <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q>",
+          "Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a> was published on 12 October 2020 and explicitly describes her empathy, her relationship with the Brackern and the distinction between inability to rescue them and indifference. It states: <q>Song is important to the brackern, and that song continues from their crystals.</q>",
+          "The supplied transcript does not explicitly discuss these developer explanations. The evidence for uniting the cities does not establish the additional claim of personal fame as her driving motive. See <a href=\"/seraphine-helped-brackern-skarner/\">the Brackern advocacy evidence</a>."
+        ]
+      },
+      {
+        "heading": "Academic marketing criticism versus historical lore evidence",
+        "paragraphs": [
+          "The essay discusses virtual influencers, parasocial relationships, commercialisation and transmedial storytelling, including works attributed in the transcript to Block and Lovegrove and Ivanescu. These theoretical frameworks address a different evidential question from whether a specific historical narrative claim is accurate.",
+          "At 16:08–16:12 and 16:38–16:47, the essay describes the lore revisions as entirely driven by audience reception and presents the original Runeterra character as fundamentally misaligned with the marketing persona. Riot's 12 October developer explanation predates the release backlash and already establishes empathy. The separate voice-line correction and the six biography edits should not be conflated with a complete reversal of that original intended personality.",
+          "At 13:36–13:45 and 16:49–16:54, the essay treats the Sona comparison as near identity; the earlier montage includes both negative comparisons and a contrasting positive observation about the pop-star concept. Criticism of gameplay and marketing is distinct from evidence establishing historical lore claims. The complete bibliography and any citations visible only on screen remain unexamined."
+        ]
+      },
+      {
+        "heading": "The same irony as TBSkyen — six years later",
+        "paragraphs": [
+          "TBSkyen's 18 June 2021 trilogy acknowledges disproportionate hostility, repeats a career-exploitation interpretation and twice identifies Seraphine's altruistic motivation. In Part 1 he describes comments containing slurs and violent insults; in Part 2 he states <q>she starts performing hoping to heal the city she loves</q>; in Part 3 the on-screen subtitle describes love for her home cities as her driving motivation.",
+          "Craisze's 2026 essay likewise condemns fandom hatred at 20:17–20:26, after repeating the unsupported fame-and-success interpretation at 15:29–15:35. The creator's condemnation of toxicity is explicit; the problem examined here is the persistence of the underlying historical claim, not an assertion that the creator endorses harassment.",
+          "Compare <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/seraphine-nickyboi/\">NickyBoi's 2022 public acknowledgement</a>."
+        ]
+      },
+      {
+        "heading": "Six-year propagation — a dated downstream example",
+        "table": {
+          "headers": [
+            "Period",
+            "Documented evidence"
+          ],
+          "rows": [
+            [
+              "October–November 2020",
+              "Original Riot sources, subsequent influencer interpretations and incomplete revision comparisons."
+            ],
+            [
+              "18 June 2021",
+              "TBSkyen trilogy repeats the career-exploitation interpretation whilst acknowledging altruistic motivation and toxicity."
+            ],
+            [
+              "6 January 2022",
+              "NickyBoi publicly reflects on his perceived contribution to hostility."
+            ],
+            [
+              "11 October 2026",
+              "Craisze's retrospective reuses historical commentary and Reddit, repeating personal-gain framing."
+            ],
+            [
+              "November 2026",
+              "The investigation records continued Twitter/X discussion, search and AI source attribution, and Wikipedia's historical primary-source omission."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "The 2026 video is an observable example of old commentary being reused six years later. It complements the investigation's contemporary social and search evidence without establishing that the video caused the later Twitter discussion, or that a particular AI system trained on it.",
+          "See <a href=\"/seraphine-misinformation/\">the wider misinformation propagation analysis</a> and <a href=\"/seraphine-lore-misinformation-investigation/\">the complete investigation</a>."
+        ]
+      },
+      {
+        "heading": "Audience evidence — expanded 16-video sample",
+        "table": {
+          "headers": [
+            "Sample",
+            "Approximate cumulative views"
+          ],
+          "rows": [
+            [
+              "Original 12-video 2020 publication sample",
+              "5,739,260"
+            ],
+            [
+              "TBSkyen trilogy — 18 June 2021",
+              "2,092,000"
+            ],
+            [
+              "Craisze retrospective — 11 October 2026",
+              "61,000"
+            ],
+            [
+              "Expanded 16-video sample",
+              "7,892,260"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "The original 2020 sample remains separately identifiable. Counts are cumulative views, not unique viewers; the later retrospective is downstream evidence, not part of the original 2020 release controversy."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Original and revised biography comparison",
+        "url": "/seraphine-lore-changes/"
+      },
+      {
+        "label": "Historical Seraphine voice-over record",
+        "url": "https://wiki.leagueoflegends.com/en-us/Seraphine/History"
+      },
+      {
+        "label": "NickyBoi — 6 January 2022 public acknowledgement",
+        "url": "https://x.com/NickyBoiYT/status/1478992366577012736"
+      },
+      {
+        "label": "Full investigation",
+        "url": "/seraphine-lore-misinformation-investigation/"
+      }
+    ],
+    "related": [
+      "seraphine-misinformation",
+      "seraphine-controversy",
+      "seraphine-lore-changes",
+      "seraphine-helped-brackern-skarner",
+      "tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1",
+      "tbskyen-seraphines-lore-makes-her-toothless-part-2",
+      "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
+      "sources"
+    ]
+  },
+  {
     "slug": "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
     "title": "TBSkyen’s “Seraphine Looks Out of Place in Piltover and Zaun” — Selective Evidence and Contradictory Claims",
     "description": "TBSkyen’s third Seraphine Short displays official concept art and explicitly acknowledges her altruistic motivation, contradicting the career-exploitation framing in his first Short.",
@@ -1614,6 +1863,7 @@ export const pages: ResearchPage[] = [
         'Selective use of a published source can give a characterisation an apparent evidential basis while excluding passages that complicate it. Repeated presentations by popular commentators can create social proof, especially when a later narrator points approvingly to earlier critics. The documented Necrit–Skyen–Skooch cross-references are a concrete example of this reinforcement network.',
         'A influencer’s influence and the emotional intensity of a criticism do not independently validate the underlying factual claim. The report analyses this mechanism as selective framing, argument from popularity and an information cascade. Claims of deliberately coordinated social engineering require evidence of the specific intent or coordination; repetition and cross-reference alone do not establish that.'
       ] },
+      {"heading":"Six years later — Craisze's academic retrospective","paragraphs":["On 11 October 2026, Craisze published <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, described as originating in a master's degree class. The video had approximately 61,000 views and 1,300 likes at the 29 November capture.","At 12:32–13:25 it uses historical influencer clips; at 14:58–15:02 it explicitly refers back to the creators before narrating the lore; at 15:52–16:02 it quotes a Redditor. At 15:29–15:35 the creator claims Seraphine uses the Brackern <q>to build her own fame and success</q>. Compare the original biography: <q>because to her, everyone matters—especially those who are struggling.</q>","The essay narrates the crystal's elegy about hatred left unchecked at 15:14–15:21 whilst describing the revised text as original lore. At 20:17–20:26, Craisze states: <q>I despise the hatred that this fandom has ingrained in them.</q> This is a documented downstream example of recurring lore claims and acknowledged toxicity, separate from the original 2020 release controversy.","<a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Read the complete Craisze retrospective cross-examination</a>."]},
       { heading: 'From YouTube commentary to Google AI citations — and Wikipedia’s missing source', paragraphs: [
         'The concern is source dependency. Several accounts repeating one original interpretation do not become several independent pieces of evidence. The investigation tracks recurring claims through community references, Wikipedia and later retrieval and citation by search and AI systems.',
         'In Google Search captures dated 26 November 2026, results for <em>seraphine lore</em>, <em>seraphine skarner</em>, <em>seraphine original lore</em> and <em>why is seraphine controversial</em> prominently surfaced secondary commentary and Reddit discussion. Source displays attributed material to T B Skyen and Necrit, while Riot’s particular 12 October developer article was not visibly identified in those captured results.',
@@ -1650,6 +1900,7 @@ export const pages: ResearchPage[] = [
         'Use publication dates, original wording and archived versions wherever possible. A current biography is not a historical snapshot of its October 2020 predecessor. Nor should a later retcon be treated as if it were available to a commentator writing before the revision.',
         'When evaluating disputed interpretations, distinguish an original developer statement, an in-universe biography, recorded voice-over, contemporary criticism and a later retelling. These are different categories of evidence.'
       ] },
+      {"heading":"Downstream evidence — October 2026 retrospective","paragraphs":["Craisze, <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes on 29 November 2026. <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Timestamped examination</a>.","Evidence: investigator-supplied metadata screenshot and transcript covering the video through 22:37. Exact historical clip attributions, full bibliography and video identifier are not yet established."]},
       { heading: 'Video claims, primary-source gaps and Wikipedia revisions', paragraphs: [
         'The wider audit analyses influencer videos with dated transcripts and timecodes, alongside the League Wiki and Wikipedia revision histories. For a given claim, the important question is which original source supports it and whether intervening summaries accurately preserve its meaning.',
         'The source links below provide the initial documentary trail. For the complete historical claim comparisons, see the original-lore, revision-history and misinformation articles linked from this page.'
