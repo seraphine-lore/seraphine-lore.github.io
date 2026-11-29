@@ -27,6 +27,180 @@ const wikipedia = 'https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)';
 
 export const pages: ResearchPage[] = [
   {
+    "slug": "tbskyen-seraphine-hate-is-wildly-disproportionate",
+    "title": "TBSkyen’s “The Seraphine Hate Is Wildly Disproportionate” — The Irony of Influencer Misinformation",
+    "description": "TBSkyen acknowledged disproportionate Seraphine hatred in June 2021 while repeating the Brackern career-exploitation narrative after omitting three significant biography revisions.",
+    "eyebrow": "INFLUENCER CROSS-EXAMINATION · 18 JUNE 2021",
+    "lead": "TBSkyen’s Short <em>The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts</em>, published on 18 June 2021, acknowledges the disproportionate hostility surrounding Seraphine whilst repeating a career-exploitation interpretation that his earlier examinations failed to substantiate against Riot’s original narrative evidence.",
+    "sections": [
+      {
+        "heading": "TBSkyen acknowledges the hate train — 18 June 2021",
+        "paragraphs": [
+          "At 00:00–00:07, TBSkyen states: <q>the discourse around her is frankly toxic</q>.",
+          "At 00:35–00:39, he acknowledges: <q>when i get comments about seraphine there's like an 80 percent chance that i have to delete them because they contain some kind of slur or violent insult</q>.",
+          "The 80% figure is his own account of his comments, not an independently measured rate. The video accumulated approximately 936,000 views and 70,000 likes, recorded on 29 November 2026."
+        ],
+        "table": {
+          "headers": [
+            "Evidence field",
+            "Recorded detail"
+          ],
+          "rows": [
+            [
+              "Title",
+              "The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts"
+            ],
+            [
+              "Channel",
+              "TBSkyen Shorts"
+            ],
+            [
+              "Published",
+              "18 June 2021"
+            ],
+            [
+              "Video ID",
+              "htpGH8LQ6tg"
+            ],
+            [
+              "Views",
+              "≈936,000"
+            ],
+            [
+              "Likes",
+              "≈70,000"
+            ],
+            [
+              "Capture date",
+              "29 November 2026"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Repeating the unsupported personal-gain narrative",
+        "paragraphs": [
+          "Despite recognising disproportionate hostility, TBSkyen repeats the following interpretation at 00:28–00:34: <q>her lore is also a bit of a mess accidentally implying that she's abusing the soul of one of skarner's people to power her career which had to be fixed with a hasty retcon</q>.",
+          "<strong>To power her career?</strong> Seraphine's original biography, published on 13 October 2020, explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Her <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">original voice-over</a> establishes her response to Brackern suffering: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q>",
+          "Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a>, published on 12 October 2020, establishes: <q>Song is important to the brackern, and that song continues from their crystals.</q> No cited narrative evidence establishes personal financial gain or career advancement as her underlying motivation. See <a href=\"/seraphine-helped-brackern-skarner/\">how Seraphine helped the Brackern and Skarner</a>."
+        ]
+      },
+      {
+        "heading": "The three revisions he omitted",
+        "paragraphs": [
+          "In January 2021, TBSkyen compared only three of six biography revisions. The following three changes, published on 29 October 2020, were omitted from his comparison.",
+          "Five months after that incomplete comparison, he continued repeating the career-exploitation interpretation. See the <a href=\"/seraphine-lore-changes/\">complete six-change comparison</a> and <a href=\"/seraphine-tbskyen/\">TBSkyen cross-examination</a>."
+        ],
+        "table": {
+          "headers": [
+            "Revision",
+            "Omitted evidence"
+          ],
+          "rows": [
+            [
+              "#3",
+              "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish."
+            ],
+            [
+              "#5",
+              "Seraphine hoped the crystal’s voice would be among them."
+            ],
+            [
+              "#6",
+              "because to her, everyone deserves to be heard—especially those who are struggling."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The satire writes itself: whose career benefited?",
+        "paragraphs": [
+          "On 12 October 2020, TBSkyen publicly acknowledged (07:38–10:18): <q>I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.</q>",
+          "On 14 November 2020, Skooch explicitly acknowledged (09:58–10:13): <q>I know that I have milked her for every single view I can</q>, describing the subject as <q>the freest content</q>. See the <a href=\"/seraphine-skooch/\">Skooch cross-examination</a>.",
+          "The irony is that Seraphine was repeatedly accused of exploiting sentient beings to advance her fictional career, whilst the influencers covering her controversy accumulated millions of real views.",
+          "<strong>The fictional character's alleged career-driven motivation lacks supporting narrative evidence. The real influencers' audience and monetisation incentives are documented in their own statements.</strong>"
+        ],
+        "table": {
+          "headers": [
+            "Evidence sample",
+            "Approximate cumulative views"
+          ],
+          "rows": [
+            [
+              "Original 12-video sample (2020 publications)",
+              "5,739,260"
+            ],
+            [
+              "TBSkyen Short (18 June 2021)",
+              "936,000"
+            ],
+            [
+              "Expanded 13-video sample",
+              "6,675,260"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Hatred left unchecked",
+        "paragraphs": [
+          "TBSkyen, 18 June 2021 (00:41–00:45): <q>there are champions with much worse lore who commit star wars crimes and their stories and people aren't coming for them like this</q>. He explicitly condemns slurs and violent insults in his comments (00:55–00:58).",
+          "Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
+          "<a href=\"https://x.com/NickyBoiYT/status/1478992366577012736\">NickyBoi, 6 January 2022</a>: <q>The sheer amount of hatred festered from that video keeps me up at night sometimes</q>.",
+          "The very hatred the Brackern warned Seraphine about became a defining feature of the community's treatment of her character.",
+          "<strong>Perhaps the influencers were the real “Seraphine” all along.</strong>"
+        ]
+      },
+      {
+        "heading": "Further reading",
+        "points": [
+          "<a href=\"/seraphine-lore-misinformation-investigation/\">Full Seraphine lore misinformation investigation</a>",
+          "<a href=\"/seraphine-misinformation/\">Seraphine misinformation explained</a>",
+          "<a href=\"/seraphine-tbskyen/\">TBSkyen — full cross-examination</a>",
+          "<a href=\"/seraphine-helped-brackern-skarner/\">Seraphine did help the Brackern and Skarner</a>",
+          "<a href=\"/seraphine-nickyboi/\">NickyBoi — cherry-picking and the hate train</a>",
+          "<a href=\"/seraphine-skooch/\">Skooch — selective evidence and influencer amplification</a>",
+          "<a href=\"/seraphine-controversy/\">Seraphine controversy</a>",
+          "<a href=\"/seraphine-lore-changes/\">All six biography revisions</a>",
+          "<a href=\"/sources/\">Primary-source register</a>"
+        ],
+        "paragraphs": [
+          "Evidence basis: investigator-supplied YouTube metadata screenshot and timestamped transcript captured 29 November 2026. View counts are approximate cumulative views, not unique viewers. No private revenue figures are established."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Historical Seraphine voice-over record",
+        "url": "https://wiki.leagueoflegends.com/en-us/Seraphine/History"
+      },
+      {
+        "label": "Original and revised biography comparison",
+        "url": "/seraphine-lore-changes/"
+      },
+      {
+        "label": "NickyBoi — public acknowledgement (6 January 2022)",
+        "url": "https://x.com/NickyBoiYT/status/1478992366577012736"
+      },
+      {
+        "label": "Complete video cross-examinations and source comparisons",
+        "url": "/seraphine-lore-misinformation-investigation/"
+      }
+    ],
+    "related": [
+      "seraphine-misinformation",
+      "seraphine-helped-brackern-skarner",
+      "seraphine-controversy",
+      "seraphine-lore-changes",
+      "sources"
+    ]
+  },
+  {
     "slug": "league-of-legends-business-model",
     "title": "League of Legends’ Business Model: How Riot Games Makes Money",
     "description": "How does League of Legends make money? Explore Riot Games’ free-to-play business model, cosmetics, skins, champion IP and K/DA marketing.",
