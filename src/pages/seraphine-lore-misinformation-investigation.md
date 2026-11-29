@@ -1133,6 +1133,40 @@ This case complements the Google AI Overview captures of 26 November 2026 and th
 
 **Evidence classification:** AI output and self-correction. Screenshot destination: `public/OSINT/LLm/claude-seraphine-youtube-video-contamination.png`. The screenshot is configured for inline display in the [misinformation article](/seraphine-misinformation/) once the binary is uploaded.
 
+#### 7.6. Reddit — November 2026: visibility of evidence-based corrections
+
+**Incident record:** Investigator-supplied screenshots captured on 29 November 2026, including a [public r/ShadowBan discussion](https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg) and the investigator's Twitter/X commentary dated 22 November 2026. The Reddit discussion displays an age of eight days at capture (approximately 21 November). The exact Reddit comment timestamps and X post permalinks are not visible in the supplied screenshots.
+
+During the Seraphine investigation, the investigator reported that a Reddit account used to share links to official sources had been shadowbanned. The screenshots include a subsequent public post showing the account-ban notice, “This account has been banned”, and an r/ShadowBan thread showing a **High** Contributor Quality Score (CQS) badge.
+
+In the Reddit discussion, the investigator described sharing links to official lore sources when making evidence-based corrections, rather than posting links in rapid succession.
+
+The responding r/ShadowBan contributor, Wombat_7379, whose flair explicitly states “Not an Admin”, identified external links and possible user spam reports as potential explanations. They did not establish the actual trigger. Following an independent third-party profile inspection, they added:
+
+> Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.
+
+The contributor also asked whether the investigator was using a VPN. The investigator's subsequent reply reported resolution and explicitly recorded:
+
+> INCIDENT RESOLVED.
+>
+> Root cause: Undetermined.
+
+The investigator's X posts document the reported ban, High CQS, 36 achievements, contributor activity, unanswered support tickets and concern that international travel might have affected moderation. These are the investigator's public statements; the screenshots do not establish the actual reason for the restriction or independently verify the support-ticket history.
+
+**The irony:** the wider investigation examines how popular secondary interpretations gain visibility through engagement and repetition, whilst the investigator reported losing visibility when posting links to official primary sources. The High CQS badge, independent community profile inspection and reported restoration make this a relevant example of the difficulties of disseminating corrections. No Reddit administrative determination or evidence of coordinated reporting is available in this record.
+
+**Evidence register — original screenshot filenames:**
+
+| Attachment | Captured material |
+| --- | --- |
+| `1000293696.png` | Reddit discussion: investigator's account of official-source linking, High CQS badge and initial moderation explanation. |
+| `1000293697.png` | Reddit discussion: alternative possible explanations and third-party profile inspection finding no apparent spam. |
+| `1000293698.png` | Reddit discussion: reported incident resolution and undetermined root cause. |
+| `1000293699.png` | Twitter/X post dated 22 November showing the Reddit account-ban notice. |
+| `1000293700.png` | Twitter/X commentary on CQS, contributor activity, support tickets and possible travel-related filtering. |
+
+Original source: [r/ShadowBan discussion](https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg). All five screenshots are retained by the investigator for later visual evidence publication.
+
 ### 8. Six years later, the original evidence still exists
 
 The source trail includes Riot's dated original intent article, biography publication, public developer clarifications, historical videos and potentially recoverable wiki revisions. 
