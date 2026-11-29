@@ -27,12 +27,224 @@ const wikipedia = 'https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)';
 
 export const pages: ResearchPage[] = [
   {
+    "slug": "tbskyen-seraphine-lore-makes-her-toothless",
+    "title": "TBSkyen’s “Seraphine’s Lore Makes Her Toothless” — Part 2 Contradicts Part 1",
+    "description": "Compare TBSkyen’s Seraphine lore makes her toothless Short with his same-day career-exploitation framing, the original Brackern lore and omitted biography revisions.",
+    "eyebrow": "INFLUENCER CROSS-EXAMINATION · 18 JUNE 2021",
+    "lead": "In <em>Seraphine's lore makes her toothless (Part 2) || design hot take #shorts</em>, TBSkyen himself describes Seraphine's altruistic motivation, Brackern guidance and ability to create solidarity. These details undermine the career-exploitation framing in his Part 1 Short published the same day.",
+    "sections": [
+      {
+        "heading": "Hatred left unchecked — the satire writes itself",
+        "paragraphs": [
+          "Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
+          "The original biography of 13 October 2020 already stated: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> The warning predated both Shorts."
+        ]
+      },
+      {
+        "heading": "Video evidence — 18 June 2021",
+        "paragraphs": [
+          "The title and engagement figures are recorded from the investigator's screenshot of 29 November 2026. Quotations below use the supplied timestamped transcript; obvious speech-recognition errors in character and place names are normalised."
+        ],
+        "table": {
+          "headers": [
+            "Evidence field",
+            "Recorded detail"
+          ],
+          "rows": [
+            [
+              "Title",
+              "Seraphine's lore makes her toothless (Part 2) || design hot take #shorts"
+            ],
+            [
+              "Channel",
+              "TBSkyen Shorts"
+            ],
+            [
+              "Published",
+              "18 June 2021"
+            ],
+            [
+              "Views",
+              "≈331,000"
+            ],
+            [
+              "Likes",
+              "≈24,000"
+            ],
+            [
+              "Capture date",
+              "29 November 2026"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Part 1 versus Part 2 — to power whose career?",
+        "paragraphs": [
+          "Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
+          "Both Shorts were published on 18 June 2021. In Part 1 (00:28–00:34), TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>. In Part 2 (00:26–00:31), he narrates her motivation: <q>she starts performing hoping to heal the city she loves</q>.",
+          "Her original biography of 13 October 2020 establishes: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q> His own narration identifies an altruistic purpose rather than career advancement as her underlying motivation.",
+          "The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined, captured 29 November 2026. See <a href=\"/tbskyen-seraphine-hate-is-wildly-disproportionate/\">Part 1</a> and <a href=\"/tbskyen-seraphine-lore-makes-her-toothless/\">Part 2</a>."
+        ],
+        "table": {
+          "headers": [
+            "Part 1 — 00:28–00:34",
+            "Part 2 — 00:26–00:31"
+          ],
+          "rows": [
+            [
+              "“she's abusing the soul of one of skarner's people to power her career” (within his statement about accidental implications)",
+              "“she starts performing hoping to heal the city she loves”"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What TBSkyen himself establishes in Part 2",
+        "table": {
+          "headers": [
+            "Timestamp",
+            "Transcript evidence",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "00:12–00:16",
+              "“while she doesn't quite know what she's found its songs help guide her and learn to manage her senses”",
+              "Acknowledges limited comprehension and Brackern guidance."
+            ],
+            [
+              "00:19–00:26",
+              "“she decides to try and do something about it through music”",
+              "Acknowledges her response to division rather than indifference."
+            ],
+            [
+              "00:32–00:42",
+              "“a singer with the ability to make people feel solidarity with one another is the world's most natural fit for a protest singer”",
+              "Recognises the potential of her established abilities."
+            ],
+            [
+              "00:50–00:52",
+              "“seraphine should be important but Riot made her toothless”",
+              "Criticises the extent of her political influence, rather than establishing a selfish motive."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a>, 12 October 2020, establishes: <q>Song is important to the brackern, and that song continues from their crystals.</q> Her <a href=\"/seraphine-helped-brackern-skarner/\">original characterisation already connects to Skarner's communication struggle</a>."
+        ]
+      },
+      {
+        "heading": "The protest-singer foundations he omitted",
+        "paragraphs": [
+          "On 27 January 2021, TBSkyen compared only three of six biography revisions. The three omitted changes of 29 October 2020 establish the following narrative foundations:"
+        ],
+        "table": {
+          "headers": [
+            "Revision",
+            "Omitted evidence"
+          ],
+          "rows": [
+            [
+              "#3",
+              "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish."
+            ],
+            [
+              "#5",
+              "Seraphine hoped the crystal’s voice would be among them."
+            ],
+            [
+              "#6",
+              "because to her, everyone deserves to be heard—especially those who are struggling."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The contradiction — whose career benefited?",
+        "paragraphs": [
+          "Wanting Riot to develop Seraphine into a more politically influential protest singer is a creative criticism. It does not establish the career-driven motivation suggested in Part 1. His own Part 2 narration supplies the contrary purpose: <q>she starts performing hoping to heal the city she loves</q>.",
+          "TBSkyen, 12 October 2020 (07:38–10:18): <q>I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.</q> Skooch, 14 November 2020 (09:58–10:13): <q>I know that I have milked her for every single view I can</q>.",
+          "<strong>The fictional singer's alleged selfish motivation lacks supporting narrative evidence. The real commentators' audience incentives are documented in their own words.</strong>"
+        ],
+        "table": {
+          "headers": [
+            "Evidence sample",
+            "Approximate cumulative views"
+          ],
+          "rows": [
+            [
+              "Original 12-video sample (2020 publications)",
+              "5,739,260"
+            ],
+            [
+              "Part 1 (18 June 2021)",
+              "936,000"
+            ],
+            [
+              "Part 2 (18 June 2021)",
+              "331,000"
+            ],
+            [
+              "Expanded 14-video sample",
+              "7,006,260"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Further reading",
+        "points": [
+          "<a href=\"/tbskyen-seraphine-hate-is-wildly-disproportionate/\">Part 1 — The Seraphine hate is wildly disproportionate</a>",
+          "<a href=\"/seraphine-tbskyen/\">Full TBSkyen cross-examination</a>",
+          "<a href=\"/seraphine-lore-misinformation-investigation/\">Full misinformation investigation</a>",
+          "<a href=\"/seraphine-helped-brackern-skarner/\">Seraphine helped the Brackern and Skarner</a>",
+          "<a href=\"/seraphine-lore-changes/\">All six biography revisions</a>",
+          "<a href=\"/seraphine-misinformation/\">Seraphine misinformation explained</a>",
+          "<a href=\"/sources/\">Primary-source register</a>"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Historical biography comparison",
+        "url": "/seraphine-lore-changes/"
+      },
+      {
+        "label": "Historical voice-over",
+        "url": "https://wiki.leagueoflegends.com/en-us/Seraphine/History"
+      },
+      {
+        "label": "Full investigation — timestamped evidence",
+        "url": "/seraphine-lore-misinformation-investigation/"
+      }
+    ],
+    "related": [
+      "tbskyen-seraphine-hate-is-wildly-disproportionate",
+      "seraphine-helped-brackern-skarner",
+      "seraphine-lore-changes",
+      "seraphine-misinformation",
+      "sources"
+    ]
+  },
+  {
     "slug": "tbskyen-seraphine-hate-is-wildly-disproportionate",
     "title": "TBSkyen’s “The Seraphine Hate Is Wildly Disproportionate” — The Irony of Influencer Misinformation",
     "description": "TBSkyen acknowledged disproportionate Seraphine hatred in June 2021 while repeating the Brackern career-exploitation narrative after omitting three significant biography revisions.",
     "eyebrow": "INFLUENCER CROSS-EXAMINATION · 18 JUNE 2021",
     "lead": "TBSkyen’s Short <em>The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts</em>, published on 18 June 2021, acknowledges the disproportionate hostility surrounding Seraphine whilst repeating a career-exploitation interpretation that his earlier examinations failed to substantiate against Riot’s original narrative evidence.",
     "sections": [
+      {
+        "heading": "Hatred left unchecked — the satire writes itself",
+        "paragraphs": [
+          "Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
+          "The original warning predates both Shorts: <q>The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.</q> — 13 October 2020."
+        ]
+      },
       {
         "heading": "TBSkyen acknowledges the hate train — 18 June 2021",
         "paragraphs": [
@@ -87,6 +299,27 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
+        "heading": "Part 1 versus Part 2 — to power whose career?",
+        "paragraphs": [
+          "Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
+          "Both Shorts were published on 18 June 2021. In Part 1 (00:28–00:34), TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>. In Part 2 (00:26–00:31), he narrates her motivation: <q>she starts performing hoping to heal the city she loves</q>.",
+          "Her original biography of 13 October 2020 establishes: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q> His own narration identifies an altruistic purpose rather than career advancement as her underlying motivation.",
+          "The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined, captured 29 November 2026. See <a href=\"/tbskyen-seraphine-hate-is-wildly-disproportionate/\">Part 1</a> and <a href=\"/tbskyen-seraphine-lore-makes-her-toothless/\">Part 2</a>."
+        ],
+        "table": {
+          "headers": [
+            "Part 1 — 00:28–00:34",
+            "Part 2 — 00:26–00:31"
+          ],
+          "rows": [
+            [
+              "“she's abusing the soul of one of skarner's people to power her career” (within his statement about accidental implications)",
+              "“she starts performing hoping to heal the city she loves”"
+            ]
+          ]
+        }
+      },
+      {
         "heading": "The three revisions he omitted",
         "paragraphs": [
           "In January 2021, TBSkyen compared only three of six biography revisions. The following three changes, published on 29 October 2020, were omitted from his comparison.",
@@ -136,8 +369,12 @@ export const pages: ResearchPage[] = [
               "936,000"
             ],
             [
-              "Expanded 13-video sample",
-              "6,675,260"
+              "Part 2 (18 June 2021)",
+              "331,000"
+            ],
+            [
+              "Expanded 14-video sample",
+              "7,006,260"
             ]
           ]
         }
@@ -155,6 +392,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Further reading",
         "points": [
+          "<a href=\"/tbskyen-seraphine-lore-makes-her-toothless/\">Part 2 — Seraphine's lore makes her toothless</a>",
           "<a href=\"/seraphine-lore-misinformation-investigation/\">Full Seraphine lore misinformation investigation</a>",
           "<a href=\"/seraphine-misinformation/\">Seraphine misinformation explained</a>",
           "<a href=\"/seraphine-tbskyen/\">TBSkyen — full cross-examination</a>",
@@ -193,6 +431,7 @@ export const pages: ResearchPage[] = [
       }
     ],
     "related": [
+      "tbskyen-seraphine-lore-makes-her-toothless",
       "seraphine-misinformation",
       "seraphine-helped-brackern-skarner",
       "seraphine-controversy",
@@ -716,6 +955,32 @@ export const pages: ResearchPage[] = [
               "TBSkyen — 27 January 2021",
               "90",
               "Compared only 3 of 6 revisions, omitting #3, #5 and #6 whilst spending approximately one minute (17:57–18:57) satirising revision #4. The omitted material already established the narrative foundation for the protest-singer direction he had proposed on 14 October 2020."
+            ],
+            [
+              "TBSkyen — 18 June 2021",
+              "232",
+              "Part 1 repeats the career-exploitation implication; Part 2 narrates that she starts performing hoping to heal the city she loves and calls her abilities a natural fit for a protest singer."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Part 1 versus Part 2 — to power whose career?",
+        "paragraphs": [
+          "Seraphine's revised biography, 29 October 2020: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q>",
+          "Both Shorts were published on 18 June 2021. In Part 1 (00:28–00:34), TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>. In Part 2 (00:26–00:31), he narrates her motivation: <q>she starts performing hoping to heal the city she loves</q>.",
+          "Her original biography of 13 October 2020 establishes: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q> His own narration identifies an altruistic purpose rather than career advancement as her underlying motivation.",
+          "The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined, captured 29 November 2026. See <a href=\"/tbskyen-seraphine-hate-is-wildly-disproportionate/\">Part 1</a> and <a href=\"/tbskyen-seraphine-lore-makes-her-toothless/\">Part 2</a>."
+        ],
+        "table": {
+          "headers": [
+            "Part 1 — 00:28–00:34",
+            "Part 2 — 00:26–00:31"
+          ],
+          "rows": [
+            [
+              "“she's abusing the soul of one of skarner's people to power her career” (within his statement about accidental implications)",
+              "“she starts performing hoping to heal the city she loves”"
             ]
           ]
         }
@@ -740,7 +1005,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Further reading",
         "paragraphs": [
-          "<strong>Misinformation investigation</strong><br><a href=\"/seraphine-lore-misinformation-investigation/\">Full misinformation investigation</a><br><a href=\"/seraphine-misinformation/\">Seraphine misinformation explained</a><br><a href=\"/seraphine-necrit/\">Necrit — Primary-source cross-examination</a><br><a href=\"/seraphine-tbskyen/\">TBSkyen — Brackern claims and omitted evidence</a><br><a href=\"/seraphine-nickyboi/\">NickyBoi — Cherry-picking and the hate train</a><br><a href=\"/seraphine-skooch/\">Skooch — Selective evidence and influencer amplification</a><br><a href=\"/seraphine-proguides/\">ProGuides — Balanced criticism and omitted evidence</a>",
+          "<strong>Misinformation investigation</strong><br><a href=\"/seraphine-lore-misinformation-investigation/\">Full misinformation investigation</a><br><a href=\"/seraphine-misinformation/\">Seraphine misinformation explained</a><br><a href=\"/seraphine-necrit/\">Necrit — Primary-source cross-examination</a><br><a href=\"/seraphine-tbskyen/\">TBSkyen — Brackern claims and omitted evidence</a><br><a href=\"/seraphine-nickyboi/\">NickyBoi — Cherry-picking and the hate train</a><br><a href=\"/seraphine-skooch/\">Skooch — Selective evidence and influencer amplification</a><br><a href=\"/seraphine-proguides/\">ProGuides — Balanced criticism and omitted evidence</a><br><a href=\"/tbskyen-seraphine-hate-is-wildly-disproportionate/\">TBSkyen — Part 1</a><br><a href=\"/tbskyen-seraphine-lore-makes-her-toothless/\">TBSkyen — Part 2</a>",
           "<strong>Supporting lore and historical evidence</strong><br><a href=\"/seraphine-original-lore/\">Seraphine's original lore</a><br><a href=\"/seraphine-skarner/\">Seraphine and Skarner</a><br><a href=\"/seraphine-brackern/\">Seraphine and the Brackern</a><br><a href=\"/seraphine-lore-changes/\">All six biography revisions</a><br><a href=\"/seraphine-skarner-brackern-retcon/\">#JusticeForSkarner and the Brackern retcon</a><br><a href=\"/skarnerphine/\">Skarnerphine</a><br><a href=\"/sources/\">Primary-source register</a>"
         ]
       }
