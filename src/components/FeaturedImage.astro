@@ -1,0 +1,24 @@
+---
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+interface Props {
+  image?: { src: string; alt: string; caption?: string };
+}
+
+const { image } = Astro.props;
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+const publicPath = image?.src.replace(/^\/+/, '');
+const available = Boolean(publicPath && existsSync(resolve(process.cwd(), 'public', publicPath)));
+---
+{image && available && (
+  <figure class="featured-evidence">
+    <img src={`${root}${publicPath}`} alt={image.alt} decoding="async" />
+    {image.caption && <figcaption>{image.caption}</figcaption>}
+  </figure>
+)}
+<style>
+  .featured-evidence { margin: 2rem auto 0; max-width: 740px; }
+  .featured-evidence img { display: block; width: auto; max-width: 100%; max-height: 540px; height: auto; margin-inline: auto; object-fit: contain; border: 1px solid var(--line); }
+  .featured-evidence figcaption { margin-top: .9rem; color: #b9c3cc; font-size: .9rem; line-height: 1.65; text-align: left; }
+</style>
