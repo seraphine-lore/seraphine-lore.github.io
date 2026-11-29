@@ -213,7 +213,7 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
-        "heading": "Audience evidence — expanded 16-video sample",
+        "heading": "Audience evidence — expanded 17-video sample",
         "table": {
           "headers": [
             "Sample",
@@ -232,10 +232,8 @@ export const pages: ResearchPage[] = [
               "Craisze retrospective — 11 October 2026",
               "61,000"
             ],
-            [
-              "Expanded 16-video sample",
-              "7,892,260"
-            ]
+            ["TBSkyen January 2021 review (recorded 21 November 2026)", "318,790"],
+            ["Expanded 17-video sample", "8,211,050"]
           ]
         },
         "paragraphs": [
@@ -648,10 +646,8 @@ export const pages: ResearchPage[] = [
               "Craisze downstream retrospective (11 October 2026)",
               "61,000"
             ],
-            [
-              "Expanded 16-video sample",
-              "7,892,260"
-            ]
+            ["TBSkyen January 2021 review (recorded 21 November 2026)", "318,790"],
+            ["Expanded 17-video sample", "8,211,050"]
           ]
         }
       },
@@ -859,10 +855,8 @@ export const pages: ResearchPage[] = [
               "Craisze downstream retrospective (11 October 2026)",
               "61,000"
             ],
-            [
-              "Expanded 16-video sample",
-              "7,892,260"
-            ]
+            ["TBSkyen January 2021 review (recorded 21 November 2026)", "318,790"],
+            ["Expanded 17-video sample", "8,211,050"]
           ]
         }
       },
@@ -2044,7 +2038,7 @@ export const pages: ResearchPage[] = [
         ['28–29 Oct 2020', 'Developer clarifications', 'Responses concerning material removed from the story and dialogue.'],
         ['29 Oct 2020', 'Standing Room Only', 'Official colour story showing Seraphine, audience experiences and limits of her ambitions.']
       ] } },
-      {"heading":"Complete YouTube video evidence register","paragraphs":["The <a href=\"/seraphine-youtube/\">YouTube evidence index</a> links to all 17 examined videos, including 16 in the quantified audience sample. Each individual page records the title, publication date, available engagement figures and the corresponding cross-examination. The January 2021 review is separate from the quantified sample."]},
+      {"heading":"Complete YouTube video evidence register","paragraphs":["The <a href=\"/seraphine-youtube/\">YouTube evidence index</a> links to all 17 examined videos, all included in the quantified audience sample. Each individual page records the title, publication date, available engagement figures and the corresponding cross-examination. The January 2021 review contributes 318,790 views, recorded on 21 November 2026."]},
       { heading: 'Historical comparison rules', paragraphs: [
         'Use publication dates, original wording and archived versions wherever possible. A current biography is not a historical snapshot of its October 2020 predecessor. Nor should a later retcon be treated as if it were available to a commentator writing before the revision.',
         'When evaluating disputed interpretations, distinguish an original developer statement, an in-universe biography, recorded voice-over, contemporary criticism and a later retelling. These are different categories of evidence.'
