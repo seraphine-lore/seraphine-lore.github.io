@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 const root = new URL('../src/pages/', import.meta.url);
 const source = readFileSync(new URL('seraphine-lore-misinformation-investigation.md', root), 'utf8');
+const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'));
 const config = [
   [
     "necrit",
@@ -142,7 +143,91 @@ function extract(prefix) {
 for(const [slug,name,title,h1,description,lead,sections] of config){
  const frontmatter = {layout:'../layouts/InfluencerLayout.astro',title, h1,description,name};
  const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n');
- const body=sections.map(([prefix,heading])=>'## '+heading+'\n\n'+extract(prefix)).join('\n\n');
- const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/). The following cross-examinations are drawn from the [full investigation](/seraphine-lore-misinformation-investigation/).\n\n'+body+'\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
+ const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n':'')+extract(prefix); }).join('\n\n');
+ const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/). The following cross-examinations are drawn from the [full investigation](/seraphine-lore-misinformation-investigation/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
  writeFileSync(new URL('seraphine-'+slug+'.md',root),content);
 }
+
+const indexSlug = 'seraphine-youtube';
+const dateLabel = value => new Intl.DateTimeFormat('en-GB', { day:'numeric', month:'long', year:'numeric', timeZone:'UTC' }).format(new Date(value+'T00:00:00Z'));
+const viewsLabel = video => video.views === null ? 'Not recorded in the audience sample' : 'Approximately '+video.views.toLocaleString('en-GB');
+const tableText = value => String(value).replaceAll('|', '\\|');
+const videoLink = video => '['+tableText(video.title)+'](/'+video.slug+'/)';
+const writeMarkdown = (slug, frontmatter, body) => {
+  const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+body+'\n';
+  writeFileSync(new URL(slug+'.md',root),content);
+};
+if(new Set(videos.map(v=>v.slug)).size!==videos.length) throw new Error('Duplicate video evidence routes');
+for(const video of videos) {
+  // Validate even the four established research pages against their original report sections.
+  const evidence = extract(video.section);
+  if(video.existing) continue;
+  const creatorLinks=video.creatorSlugs.map(slug=>{
+    const item=config.find(item=>item[0]===slug);
+    if(!item) throw new Error('Missing creator: '+slug);
+    return '['+item[1]+' consolidated examination](/seraphine-'+slug+'/)';
+  });
+  const related=videos.filter(v=>v.slug!==video.slug && v.creatorSlugs.some(slug=>video.creatorSlugs.includes(slug)));
+  const frontmatter={
+    layout:'../layouts/InfluencerLayout.astro',
+    title:video.creator+' — '+video.title+' | Seraphine evidence',
+    h1:video.creator+' — '+video.title,
+    description:video.summary,
+    name:video.creator,
+    evidenceKind:'video',
+    breadcrumbLabel:video.title,
+  };
+  const metadata=[
+    '| Evidence field | Recorded detail |',
+    '| --- | --- |',
+    '| Original video title | '+tableText(video.title)+' |',
+    '| Creator | '+video.creator+' |',
+    '| Published | '+dateLabel(video.published)+' |',
+    '| Views | '+viewsLabel(video)+' |',
+    '| Evidence category | '+video.category+' |',
+  ];
+  if(video.likes !== undefined) metadata.push('| Likes | Approximately '+video.likes.toLocaleString('en-GB')+' |');
+  const body=[
+    '## Video evidence',
+    metadata.join('\n'),
+    'The engagement figures are those recorded in the investigation, not live counts or unique viewers.',
+    '## Primary-source cross-examination',
+    evidence,
+    '## Continue the evidence trail',
+    '[YouTube evidence index](/seraphine-youtube/) · [Full investigation](/seraphine-lore-misinformation-investigation/) · [Original lore](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Source register](/sources/)',
+    creatorLinks.join(' · '),
+    related.length?'### Other videos from the same creator\n\n'+related.map(v=>'- '+videoLink(v)).join('\n'):'',
+  ].filter(Boolean).join('\n\n');
+  writeMarkdown(video.slug,frontmatter,body);
+}
+const groups=[
+  ['October–November 2020 — original release coverage', videos.filter(v=>v.published.startsWith('2020'))],
+  ['January–June 2021 — subsequent reviews and Shorts', videos.filter(v=>v.published.startsWith('2021'))],
+  ['October 2026 — downstream misinformation propagation', videos.filter(v=>v.published.startsWith('2026'))],
+];
+const sampled=videos.filter(v=>v.sample);
+const sampleTotal=sampled.reduce((sum,v)=>sum+v.views,0);
+const initial=sampled.filter(v=>v.published.startsWith('2020'));
+const initialTotal=initial.reduce((sum,v)=>sum+v.views,0);
+const indexBody=[
+  'A chronological reference map of the YouTube videos examined in HUNTtheTRUTH. Each title links to our own timestamped evidence and primary-source comparison, not to the original YouTube upload. Commercial criticism, lore claims, subsequent revision reviews and later source propagation are distinguished.',
+  '**'+videos.length+' examined videos · '+sampled.length+' in the quantified audience sample · approximately '+sampleTotal.toLocaleString('en-GB')+' cumulative views.** The original '+initial.length+'-video 2020 sample accounts for approximately '+initialTotal.toLocaleString('en-GB')+' views. The January 2021 review has no recorded audience figure in this sample and remains separately identifiable.',
+  ...groups.map(([heading,items])=>'## '+heading+'\n\n'+[
+    '| Published | Creator | Video and examination | Recorded views | Evidence focus |',
+    '| --- | --- | --- | --- | --- |',
+    ...items.map(v=>'| '+dateLabel(v.published)+' | '+v.creator+' | '+videoLink(v)+' | '+(v.views===null?'Not recorded':'≈'+v.views.toLocaleString('en-GB'))+' | '+tableText(v.category)+' |'),
+  ].join('\n')),
+  '## Consolidated creator examinations',
+  config.map(([slug,name])=>'- ['+name+'](/seraphine-'+slug+'/)').join('\n')+'\n- [Craisze — downstream retrospective](/'+videos.find(v=>v.creator==='Craisze').slug+'/)',
+  '## Original sources and historical context',
+  '[Champion Insights: Seraphine — Riot, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Original lore](/seraphine-original-lore/) · [All six biography revisions](/seraphine-lore-changes/) · [Brackern evidence](/seraphine-helped-brackern-skarner/) · [Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)',
+].join('\n\n');
+writeMarkdown(indexSlug,{
+  layout:'../layouts/InfluencerLayout.astro',
+  title:'Seraphine YouTube: Video Evidence and Lore Misinformation',
+  h1:'Seraphine YouTube: Video Evidence and Lore Misinformation',
+  description:'A chronological index of the YouTube videos examined in the Seraphine lore investigation, with individual video titles, recorded audience figures and primary-source cross-examinations.',
+  name:'YouTube evidence',
+  evidenceKind:'video-index',
+  breadcrumbLabel:'YouTube evidence',
+},indexBody);
