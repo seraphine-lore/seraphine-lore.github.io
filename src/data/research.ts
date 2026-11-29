@@ -283,6 +283,43 @@ export const pages: ResearchPage[] = [
     "eyebrow": "BRACKERN SONG · ELEGY · ADVOCACY",
     "lead": "Seraphine’s original 2020 lore establishes more than her ability to hear the Brackern. Their song helps shape her purpose, and her own elegy gives expression to their suffering. <strong>Helping does not exclusively mean rescuing.</strong> Riot explicitly distinguished her inability to free trapped souls from indifference.",
     "sections": [
+      {
+        "heading": "SING, HEAR, SONG, ELEGY — the connection between Dreamsong and Seraphine",
+        "paragraphs": [
+          "Rayla Heide’s <a href=\"https://leagueoflegends.fandom.com/wiki/Dreamsong\">Dreamsong</a>, preserved in a <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\">contemporary archive dated 12 May 2016</a>, establishes that Skarner sings to communicate his people's suffering, but the humans cannot hear him. His first response is an attempt at communication, rather than violence.",
+          "<a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine (12 October 2020)</a>, under Sing Your Soul’s Song, establishes that Seraphine is the first person able to hear the Brackern within Hextech crystals. It also explains that she transforms the songs she hears, including suffering, into music for those around her. This is the missing link between Skarner’s communication struggle and Seraphine’s original purpose.",
+          "The revised biography's elegy and her original voice-over reinforce this connection. Skarner wants humanity to understand what was taken from his people; Seraphine can hear their songs and gives expression to their suffering through music. The two characterisations complement one another."
+        ],
+        "table": {
+          "headers": [
+            "Narrative element",
+            "Skarner — Dreamsong (2016)",
+            "Seraphine — original lore (2020)"
+          ],
+          "rows": [
+            [
+              "SING",
+              "Sings for his dead kin",
+              "Sings their elegy"
+            ],
+            [
+              "HEAR",
+              "Humans cannot hear his song",
+              "First person to hear Brackern souls in Hextech"
+            ],
+            [
+              "SONG",
+              "Communicates through melody",
+              "Perceives emotions and Brackern communication as music"
+            ],
+            [
+              "ELEGY",
+              "Grieves the theft and suffering of his people",
+              "Carries their warning against unchecked hatred into her music"
+            ]
+          ]
+        }
+      },
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>."]},
       {
         "heading": "The original connection to Skarner and his people",
@@ -301,7 +338,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Skarner’s struggle to communicate with humanity — established in 2016",
         "paragraphs": [
-          "In <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\"><em>Dreamsong</em>, published on 12 May 2016</a>, Skarner attempts to convey the suffering of his people to humans: <q>I sing for my dead kin, so they know what they stole.</q> His attempt fails: <q>The softskins do not sing back. They do not seem to hear me</q>. Unable to reach them through his usual means of communication, he ultimately responds with violence.",
+          "In <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\"><em>Dreamsong</em>, published on 12 May 2016</a>, Skarner attempts to convey the suffering of his people to humans: <q>I sing for my dead kin, so they know what they stole.</q> His attempt fails: <q>The softskins do not sing back. They do not seem to hear me</q> (excerpt). Unable to reach them through his usual means of communication, he ultimately responds with violence.",
           "In the <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html\">Shurima narrative Q&A archived on 15 May 2016</a>, Rayla “Jellbug” Heide confirmed she wrote Skarner’s story and explained: <q>Skarner certainly had trouble communicating with humans.</q> She described Brackern life stones as enabling telepathic communication through emotions, images and thoughts expressed as melody. She also suggested that humans might eventually hear Skarner’s song mentally. The surviving woman in Dreamsong was not a champion, but could communicate her encounter to others."
         ]
       },
@@ -490,6 +527,7 @@ export const pages: ResearchPage[] = [
       }
     ],
     "references": [
+      {"label":"Rayla Heide — Dreamsong (complete historical story, dedicated archive)","url":"https://leagueoflegends.fandom.com/wiki/Dreamsong"},
       {"label":"Riot — Skarner biography and Dreamsong (12 May 2016, contemporary archive)","url":"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html"},
       {"label":"Rayla Heide — Shurima narrative Q&A (15 May 2016 archive)","url":"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html"},
       {
