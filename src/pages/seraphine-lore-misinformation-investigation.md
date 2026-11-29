@@ -179,7 +179,7 @@ Approximate views recorded November 2026; cumulative views are not unique viewer
 
 **Combined approximate views:** ≈5,739,260 across twelve videos in this register, including approximately 1,952,196 across Skooch's four videos. The two additional Skooch view counts are rounded.
 
-**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-lore-makes-her-toothless/). The expanded 14-video sample totals approximately **7,006,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
+**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). The expanded 14-video sample totals approximately **7,006,260 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable; the expanded sample is not a count of all examined videos.
 
 ### Evidence baseline for influencer cross-examinations — original developer intent and subsequent biography revisions
 
@@ -722,7 +722,7 @@ The June Short therefore documents continued repetition of the career-exploitati
 
 **Hatred left unchecked:** Compare TBSkyen's acknowledgement of slurs and violent insults with the crystal's elegy and NickyBoi's 6 January 2022 public statement: “The sheer amount of hatred festered from that video keeps me up at night sometimes”. TBSkyen's condemnation of such hostility is relevant counterevidence to any assertion that he encouraged those particular insults. His acknowledgement does not resolve the documented primary-source omissions and repeated career-exploitation framing.
 
-[Read the dedicated cross-examination: TBSkyen’s “The Seraphine Hate Is Wildly Disproportionate”](/tbskyen-seraphine-hate-is-wildly-disproportionate/).
+[Read the dedicated cross-examination: TBSkyen’s “The Seraphine Hate Is Wildly Disproportionate”](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/).
 
 #### TBSkyen — 18 June 2021: Seraphine's lore makes her toothless (Part 2)
 
@@ -744,7 +744,7 @@ The June Short therefore documents continued repetition of the career-exploitati
 
 The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined as of the 29 November 2026 capture. Quotations use the supplied transcript, with obvious character and place-name recognition errors normalised.
 
-[Dedicated Part 2 cross-examination](/tbskyen-seraphine-lore-makes-her-toothless/) · [Part 1 cross-examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/).
+[Dedicated Part 2 cross-examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/) · [Part 1 cross-examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/).
 
 #### TBSkyen — 4 November 2026: Patreon outreach and response
 
@@ -873,7 +873,7 @@ The same video condemns gendered hostility while repeating the career-exploitati
 
 In Part 2, published on the same day, TBSkyen describes her purpose at 00:26–00:31: “she starts performing hoping to heal the city she loves”. His own narration supplies the altruistic motive missing from his Part 1 career framing.
 
-[Dedicated TBSkyen cross-examination](/tbskyen-seraphine-hate-is-wildly-disproportionate/) · [All six biography revisions](/seraphine-lore-changes/). · [Part 2 — Seraphine's lore makes her toothless](/tbskyen-seraphine-lore-makes-her-toothless/).
+[Dedicated TBSkyen cross-examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) · [All six biography revisions](/seraphine-lore-changes/). · [Part 2 — Seraphine's lore makes her toothless](/tbskyen-seraphines-lore-makes-her-toothless-part-2/).
 
 **NickyBoi — 6 January 2022.** Having characterised Seraphine as a “narcissistic, selfish sociopath” on 24 October 2020 (10:47–11:32), whilst displaying artwork originating from Riot's developer article explaining her empathy, NickyBoi subsequently wrote:
 
@@ -955,7 +955,7 @@ The Brackern's warning concerned the consequences of hatred. The community's tre
 
 The controversy emerged during the COVID-19 period, when online entertainment and influencer visibility were important features of gaming culture. The [attention economy](https://en.wikipedia.org/wiki/Attention_economy) describes competition for audience attention. Controversy can generate strong engagement. Skooch explicitly acknowledges in his 14 November 2020 video (09:58–10:13) that he had “milked her for every single view I can”, describing the subject as “the freest content”. This directly documents the audience incentive behind repeated coverage, alongside his criticism of Riot's commercialisation.
 
-TBSkyen's June 2021 Short, [The Seraphine hate is wildly disproportionate](/tbskyen-seraphine-hate-is-wildly-disproportionate/), subsequently acknowledged slurs and violent insults (00:35–00:39) while repeating the claim that Seraphine was abusing a Brackern soul “to power her career” (00:28–00:34). His earlier public acknowledgement of using parasocial relationships to attract Patreon subscribers and Skooch's explicit acknowledgement of generating views provide the documented comparison with the fictional career-exploitation allegation.
+TBSkyen's June 2021 Short, [The Seraphine hate is wildly disproportionate](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/), subsequently acknowledged slurs and violent insults (00:35–00:39) while repeating the claim that Seraphine was abusing a Brackern soul “to power her career” (00:28–00:34). His earlier public acknowledgement of using parasocial relationships to attract Patreon subscribers and Skooch's explicit acknowledgement of generating views provide the documented comparison with the fictional career-exploitation allegation.
 
 Parasocial relationships can influence perceived trust. [Social proof](https://en.wikipedia.org/wiki/Social_proof), the bandwagon effect, [confirmation bias](https://en.wikipedia.org/wiki/Confirmation_bias), the [illusory truth effect](https://en.wikipedia.org/wiki/Illusory_truth_effect) and [information cascades](https://en.wikipedia.org/wiki/Information_cascade) describe ways perceived consensus can form or intensify.
 
