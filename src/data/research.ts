@@ -279,9 +279,9 @@ export const pages: ResearchPage[] = [
   {
     "slug": "seraphine-helped-brackern-skarner",
     "title": "Seraphine Did Help the Brackern and Skarner — The Facts",
-    "description": "Seraphine’s Brackern elegy, Skarner’s family, the warning against unchecked hatred and the three interconnected 2020 lore revisions explain how she gave voice to suffering.",
+    "description": "Skarner’s 2016 Dreamsong and Seraphine’s 2020 lore complement each other: he struggles to communicate Brackern suffering, while she hears their song and sings their elegy.",
     "eyebrow": "BRACKERN SONG · ELEGY · ADVOCACY",
-    "lead": "Seraphine’s original 2020 lore establishes more than her ability to hear the Brackern. Their song helps shape her purpose, and her own elegy gives expression to their suffering. <strong>Helping does not exclusively mean rescuing.</strong> Riot explicitly distinguished her inability to free trapped souls from indifference.",
+    "lead": "Skarner’s 2016 <em>Dreamsong</em> establishes his struggle to communicate the suffering of his people to humanity through song. Riot’s <em>Champion Insights: Seraphine</em>, published on 12 October 2020, establishes that Seraphine is the first person capable of hearing the Brackern within Hextech crystals. <strong>Skarner wanted humanity to hear his people; Seraphine could hear them and sing their elegy.</strong> Her efforts to unite Piltover and Zaun also reflect the Brackern’s warning against unchecked hatred. Their original characterisations complemented one another: Seraphine gave expression to the suffering Skarner struggled to communicate.",
     "sections": [
       {
         "heading": "SING, HEAR, SONG, ELEGY — the connection between Dreamsong and Seraphine",
@@ -320,7 +320,6 @@ export const pages: ResearchPage[] = [
           ]
         }
       },
-      {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>."]},
       {
         "heading": "The original connection to Skarner and his people",
         "paragraphs": [
@@ -332,7 +331,7 @@ export const pages: ResearchPage[] = [
         "heading": "Why song matters to the Brackern",
         "paragraphs": [
           "Narrative writer Daniel “Istogaiden” Couts explained: <q>Song is important to the brackern, and that song continues from their crystals.</q> Song is therefore not merely Seraphine’s chosen artistic medium: it is also a means of connection with the Brackern themselves.",
-          "Riot’s original developer explanation distinguishes her inability to save trapped souls from indifference to them."
+          "Riot’s original developer explanation distinguishes her inability to save trapped souls from indifference to them. Physical liberation and giving expression to suffering are distinct forms of help."
         ]
       },
       {
@@ -345,36 +344,9 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Seraphine’s abilities address Skarner’s fundamental struggle",
         "paragraphs": [
-          "Four years later, Jellbug contributed to Seraphine’s characterisation in Champion Insights. Skarner’s story established the difficulty of conveying Brackern suffering to humanity; Seraphine’s ability to perceive emotions as music and hear their crystals provides a narrative means of addressing that difficulty. The shared writer and complementary communication mechanics establish a concrete connection between the two original characterisations."
-        ],
-        "table": {
-          "headers": [
-            "Skarner — 2016",
-            "Seraphine — 2020"
-          ],
-          "rows": [
-            [
-              "Sings for his dead kin",
-              "Sings the Brackern’s elegy"
-            ],
-            [
-              "Struggles to reach human minds",
-              "Hears Brackern songs"
-            ],
-            [
-              "Communicates through emotion and melody",
-              "Perceives emotions as music"
-            ],
-            [
-              "Experiences the devastation caused by violence",
-              "Carries forward the warning against unchecked hatred"
-            ],
-            [
-              "Seeks recognition and recovery of his people",
-              "Hopes to hear her crystal’s voice; believes everyone deserves to be heard"
-            ]
-          ]
-        }
+          "Four years later, Jellbug contributed to Seraphine’s characterisation in Champion Insights. Skarner’s story established the difficulty of conveying Brackern suffering to humanity; Seraphine’s ability to perceive emotions as music and hear their crystals provides a narrative means of addressing that difficulty. The shared writer and complementary communication mechanics establish a concrete connection between the two original characterisations.",
+          "The revised biography also establishes that Seraphine hopes to hear her crystal’s voice and believes everyone deserves to be heard. Her original biography explicitly grounds her motivation in the belief that everyone matters, especially those who are struggling. These details reinforce the direct quotations above."
+        ]
       },
       {
         "heading": "Could Skarner communicate with Seraphine through her crystal?",
@@ -428,6 +400,13 @@ export const pages: ResearchPage[] = [
         },
         "paragraphs": [
           "These revisions, published on 29 October 2020, collectively address knowledge, response to suffering and motivation. See the <a href=\"/seraphine-lore-changes/\">complete six-change comparison</a>."
+        ]
+      },
+      {
+        "heading": "Was Seraphine motivated by fame or personal gain?",
+        "paragraphs": [
+          "The original biography of 13 October 2020 explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q> The 29 October revision reinforces that purpose by emphasising that everyone deserves to be heard.",
+          "Performing on a stage and attracting an audience are means of reaching people. Neither establishes that wealth or fame is her underlying motivation. The Brackern’s song, her elegy and her efforts to address division provide direct narrative evidence of her purpose."
         ]
       },
       {
@@ -520,16 +499,32 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
+        "heading": "Related influencer cross-examinations",
+        "paragraphs": [
+          "Read the relevant individual cross-examinations: <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>."
+        ]
+      },
+      {
         "heading": "The irony of #JusticeForSkarner",
         "paragraphs": [
-          "The original lore connected Seraphine to the people Skarner sought to save. Her ability to hear their song and give expression to their suffering offered a narrative route towards addressing their communication problem. Later changes to Skarner’s lore replaced that original foundation. See <a href=\"/seraphine-skarner-brackern-retcon/\">#JusticeForSkarner and Riot’s retcon</a> for the chronology."
+          "The original lore connected Seraphine to the people Skarner sought to save. Her ability to hear their song and give expression to their suffering offered a narrative route towards addressing their communication problem. Later changes to Skarner’s lore replaced that original foundation. See <a href=\"/seraphine-skarner-brackern-retcon/\">#JusticeForSkarner and Riot’s retcon</a> for the chronology.",
+          "The central irony of #JusticeForSkarner is that the original Seraphine narrative offered a means of addressing Skarner’s established communication struggle. The hostility directed towards that characterisation echoed the very warning against unchecked hatred conveyed by her crystal. The later retcon removed the narrative foundation that could have allowed their stories to converge."
         ]
       }
     ],
     "references": [
-      {"label":"Rayla Heide — Dreamsong (complete historical story, dedicated archive)","url":"https://leagueoflegends.fandom.com/wiki/Dreamsong"},
-      {"label":"Riot — Skarner biography and Dreamsong (12 May 2016, contemporary archive)","url":"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html"},
-      {"label":"Rayla Heide — Shurima narrative Q&A (15 May 2016 archive)","url":"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html"},
+      {
+        "label": "Rayla Heide — Dreamsong (complete historical story, dedicated archive)",
+        "url": "https://leagueoflegends.fandom.com/wiki/Dreamsong"
+      },
+      {
+        "label": "Riot — Skarner biography and Dreamsong (12 May 2016, contemporary archive)",
+        "url": "https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html"
+      },
+      {
+        "label": "Rayla Heide — Shurima narrative Q&A (15 May 2016 archive)",
+        "url": "https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html"
+      },
       {
         "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
         "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
@@ -555,7 +550,8 @@ export const pages: ResearchPage[] = [
         "url": "/seraphine-lore-misinformation-investigation/"
       }
     ],
-    "related": ["skarnerphine", 
+    "related": [
+      "skarnerphine",
       "seraphine-original-lore",
       "seraphine-skarner",
       "seraphine-brackern",
