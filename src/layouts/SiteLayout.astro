@@ -4,13 +4,14 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description: string;
-  pageType?: 'home' | 'article';
+  pageType?: 'home' | 'article' | 'collection';
   headline?: string;
   breadcrumbLabel?: string;
   investigationChild?: boolean;
+  youtubeChild?: boolean;
 }
 
-const { title, description, pageType = 'article', headline = title, breadcrumbLabel = headline, investigationChild = false } = Astro.props;
+const { title, description, pageType = 'article', headline = title, breadcrumbLabel = headline, investigationChild = false, youtubeChild = false } = Astro.props;
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
@@ -23,10 +24,11 @@ const website = { '@type': 'WebSite', '@id': `${homeUrl}#website`, name: 'Seraph
 const breadcrumbs = [
   { name: 'Home', url: homeUrl },
   ...(investigationChild ? [{ name: 'Full investigation', url: new URL(href('seraphine-lore-misinformation-investigation/'), Astro.site).href }] : []),
+  ...(youtubeChild ? [{ name: 'YouTube evidence', url: new URL(href('seraphine-youtube/'), Astro.site).href }] : []),
   { name: breadcrumbLabel, url: canonical },
 ];
 const graph = pageType === 'home' ? [publisher, website] : [publisher, website, {
-  '@type': 'Article', '@id': `${canonical}#article`, headline, description, url: canonical, image: ogImage,
+  '@type': pageType === 'collection' ? 'CollectionPage' : 'Article', '@id': `${canonical}#${pageType === 'collection' ? 'collection' : 'article'}`, headline, description, url: canonical, image: ogImage,
   mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
   isPartOf: { '@id': website['@id'] }, publisher: { '@id': publisher['@id'] }, inLanguage: 'en-GB',
 }, {
@@ -48,7 +50,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
     <meta property="og:title" content={siteTitle} />
     <meta property="og:site_name" content="Seraphine Lore" />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content={pageType === 'home' ? 'website' : 'article'} />
+    <meta property="og:type" content={pageType === 'article' ? 'article' : 'website'} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:type" content="image/png" />
@@ -63,7 +65,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
     <title>{siteTitle}</title>
     <script type="application/ld+json" set:html={structuredData} />
   </head>
-  <body class={pageType}>
+  <body class={pageType === 'collection' ? 'article' : pageType}>
     <a class="skip-link" href="#main">Skip to main content</a>
     <header class="topbar">
       <div class="topbar-inner">
@@ -75,6 +77,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
           <a href={href('seraphine-controversy/')}>Why is Seraphine controversial?</a>
           <a href={href('seraphine-original-lore/')}>Original lore</a>
           <a href={href('seraphine-skarner/')}>Seraphine &amp; Skarner</a>
+          <a href={href('seraphine-youtube/')}>YouTube evidence</a>
           <a href={href('sources/')}>Sources</a>
         </nav>
       </div>
@@ -107,6 +110,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
           <a href={href('seraphine-misinformation/')}>How Seraphine lore misinformation spread</a>
           <a href={href('seraphine-controversy/')}>Why is Seraphine controversial?</a>
           <strong>Influencer cross-examinations</strong>
+          <a href={href('seraphine-youtube/')}><strong>Complete YouTube video evidence</strong></a>
           <a href={href('seraphine-necrit/')}>Necrit — Seraphine lore investigation</a>
           <a href={href('seraphine-tbskyen/')}>TBSkyen — Seraphine lore investigation</a>
           <a href={href('seraphine-nickyboi/')}>NickyBoi — Seraphine lore investigation</a>
