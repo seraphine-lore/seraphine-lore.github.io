@@ -36,6 +36,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
           <p class="eyebrow">{String(index+1).padStart(2, '0')}</p>
           <h2>{section.heading}</h2>
           {section.paragraphs?.map((paragraph) => <p set:html={paragraph} />)}
+          <FeaturedImage image={section.image} />
           {section.points && <ul class="research-points">{section.points.map((point) => <li set:html={point} />)}</ul>}
           {section.table && (
             <div class="table-scroll" role="region" tabindex="0" aria-label={section.heading}>
