@@ -1,6 +1,7 @@
 ---
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Lore Misinformation: Influencer Bias, Google AI and Wikipedia | HUNTtheTRUTH"
+h1: "Seraphine Lore Misinformation: A Cross-Functional Product Team Investigates Six Years of Influencer Narratives"
 description: "Riot published Seraphine’s empathy and Brackern lore on League’s official website before the backlash. Cross-examination of YouTube omissions, Google AI citations and Wikipedia’s six-year gap."
 ---
 
@@ -11,7 +12,7 @@ Why did even the official League Wiki state a possible interpretation as fact…
 
 And likewise - how did ***even Wikipedia***, one of the highest authority of SEO rankings…. not mention the primary source of lore despite it *literally* being on League of Legend’s official website?
 
-I've been investigating the controversy surrounding Seraphine's original lore since her October 2020 release. Context - I’m a Product Engineer (so use tools like Jira which is what Riot also uses) and my other SWE friends also helped research and peer review this via said tool (they don’t play League). 
+I've been investigating the controversy surrounding Seraphine's original lore since her October 2020 release. I’m a Product Engineer, and friends across engineering, product and design have contributed to the research and peer review, bringing a cross-functional product team perspective to this independent investigation. Our contributors include software engineering friends who do not play League. We use tools such as Jira to organise and review the evidence.
 
 What started as an examination of Riot's original characterisation developed into a wider investigation into how misleading interpretations can become accepted as fact through influencers, repeated community narratives, selective use of primary sources and, more recently, AI-generated answers which can e.g. mislead new or casual players. 
 
