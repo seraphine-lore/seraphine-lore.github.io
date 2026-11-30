@@ -54,29 +54,25 @@ An independent, source-led investigation by a cross-functional product team span
 
 The shared evidence component exposes these pillars across five consolidated creator pages, 17 individual video pages and the YouTube index. Sources are evaluated against the date of each video; subsequent material is not counted as an earlier omission.
 
-## Background: how the controversy began
+## Background
 
-Riot Games introduced Seraphine in October 2020 following an extensive K/DA marketing campaign. Criticism of her launch skin, marketing, gameplay similarities to Sona and place in Runeterra formed the backdrop to a separate and more consequential allegation: that Seraphine knowingly exploited the souls of Skarner's people, the Brackern, to advance her own career.
+Riot introduced Seraphine in October 2020 following its K/DA marketing campaign. Criticism of marketing, skin pricing, gameplay and narrative execution accompanied an allegation that Seraphine knowingly exploited Brackern souls for her career.
 
-On **12 October 2020**, before the original biography and the subsequent influencer lore criticism, Riot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on the official League of Legends website. It explained her intended empathy, her relationship with the Brackern crystal, the cultural significance of their song and the distinction between being unable to rescue the trapped souls and being indifferent to their suffering.
-
-The original biography of 13 October 2020 explicitly established her motivation:
+Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020) establishes her intended empathy, her ability to hear the Brackern and her relationship with their song. The original biography (13 October 2020) states:
 
 > because to her, everyone matters—especially those who are struggling.
 
-Her original voice-over likewise states:
+Her original voice-over states:
 
 > The brackern fuel our city, our future. All I can do is **sing** their **elegy**.
 
-Compare Skarner's 2016 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/):
+Skarner's 2016 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) states:
 
 > I **sing** for my dead kin, so they know what they stole.
 
-Riot's awkward execution, including the disputed Skarner encounter voice line, was a genuine quality-assurance failure. Riot's original sources establish empathy and altruism as the intended characterisation. The investigation examines how that distinction was lost when prominent YouTube commentators omitted, selectively presented or discounted contemporaneous primary evidence.
+The investigation distinguishes Riot's documented quality-assurance failure, including the disputed Skarner encounter dialogue, from the intended narrative established by its contemporary primary sources.
 
-## Why investigate this six years later?
-
-The controversy did not end with Riot's October 2020 corrections. The same historical interpretation continued to circulate through influencer cross-references, community discussions, subsequent retrospectives, wiki articles, search engines and AI-generated answers.
+## Propagation chronology
 
 | Date | Documented development |
 | --- | --- |
@@ -89,65 +85,44 @@ The controversy did not end with Riot's October 2020 corrections. The same histo
 | 21–22 October 2026 | A renewed Twitter discussion raises the role of influencer misinformation; a widely engaged response repeats the historical negative interpretation. |
 | November 2026 | The investigation documents Google Search and AI source attribution and Wikipedia's six-year omission of Riot's original developer article. |
 
-### The Twitter trend that prompted the investigation
+### The 2026 resurgence
 
-On 21 October 2026, [@goldendoggyxx](https://x.com/goldendoggyxx/status/2112944215269265494) questioned the role of influential YouTubers in spreading misinformation about Seraphine's original characterisation.
+The [21 October 2026 X discussion](https://x.com/goldendoggyxx/status/2112944215269265494) and [22 October response](https://x.com/deicideares/status/2113284073640845328), which attracted more than 10,000 likes, prompted the investigation. The original-source correction was subsequently acknowledged but attracted considerably less engagement.
 
-The following day, [@deicideares](https://x.com/deicideares/status/2113284073640845328) repeated the familiar negative perception in a response that attracted more than 10,000 likes. As documented in the investigation, the original-source correction was subsequently acknowledged, yet the correction and acknowledgement received far less engagement.
+Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIWNxx6w), described by its creator as master's-level coursework, provides a dated example of historical source dependency:
 
-That disparity illustrates why popularity is not a measure of evidential accuracy. It also demonstrates that the original controversy remained relevant to the community six years after release.
-
-### The 2026 academic retrospective: historical misinformation reused
-
-Craisze's [*Seraphine Six Years Later: An academic retrospective on how everything went wrong*](https://www.youtube.com/watch?v=mFYmIWNxx6w), published 11 October 2026, is a particularly direct example of downstream source dependency. The creator describes the essay as originating in master's-level coursework; the investigation examines its historical claims against the original source record.
-
-- **12:32–13:25:** Presents historical influencer accusations.
-- **14:58–15:02:** Refers back to those creators before explaining the lore.
-- **15:14–15:21:** Narrates the revised Brackern elegy whilst describing the account as the original lore.
-- **15:29–15:35:** Claims Seraphine uses their anguish to build her own fame and success.
-- **15:52–16:02:** Uses a Reddit interpretation to explain the revisions.
-- **20:17–20:26:** Condemns fandom hatred.
-
-The timestamped transcript does not explicitly discuss Riot's contrary developer explanations. It also omits two interconnected revisions concerning Seraphine's hope of hearing the crystal and her belief that everyone deserves to be heard. The historical lore claims inherited from YouTube and Reddit must be compared with the original Riot sources.
-
-This is the mechanism the project examines: circular reporting, source dependency and the risk of treating perceived consensus as proof (argumentum ad populum). The retrospective and October Twitter trend are separate, dated examples of the continuing propagation of the same interpretation.
+| Timestamp | Finding |
+| --- | --- |
+| 12:32–13:25 | Historical influencer accusations |
+| 14:58–15:02 | Reference back to the creators before explaining the lore |
+| 15:14–15:21 | Revised Brackern elegy presented as original lore |
+| 15:29–15:35 | Claim that Seraphine uses their anguish to build her own fame and success |
+| 15:52–16:02 | Reddit interpretation used to explain the revisions |
+| 20:17–20:26 | Condemnation of fandom hatred |
 
 **[Read the full Craisze cross-examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).**
 
-## Real players, real consequences — the irony of the controversy
+## Documented irony and community consequences
 
-The controversy targets a fictional character, but its consequences affect real, sentient players. The [player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/) documents reports from 2020 to 2026: champion-select bans, verbal abuse, deliberate gameplay disruption, sexist insults and bullying for liking or playing Seraphine.
-
-A player commenting under Craisze’s October 2026 retrospective described enjoying the champion and being bullied for liking her. The investigator reported a similar experience in his household. This is the human consequence of the controversy six years after release.
-
-| Criticism / claim | Documented irony |
+| Criticism / claim | Documented contrast |
 | --- | --- |
 | Riot profits from attention and parasocial relationships | TBSkyen describes leveraging his own parasocial relationship to attract Patreon subscribers (12 October 2020, 07:38–10:18). |
-| Seraphine allegedly exploits suffering for her career | Skooch acknowledges that he has “milked her for every single view I can” (14 November 2020, 09:58–10:13). Riot’s original biography explicitly establishes her motivation as helping others. |
-| Seraphine is characterised as a selfish sociopath | NickyBoi displays concept artwork from Riot’s original developer article, then presents that characterisation; the article establishes deep empathy. On 6 January 2022 he publicly expresses concern that he contributed to the hate cycle and asks people to leave her players alone. |
-| The controversy is disproportionate and toxic | TBSkyen reports deleting comments containing slurs or violent insults (18 June 2021, 00:35–00:39), while the same Short repeats the career-exploitation framing. The other two Shorts acknowledge her altruistic motivation. |
-| The six-year retrospective condemns fandom hatred | Craisze condemns hostility at 20:17–20:26, after repeating the fame-and-success interpretation at 15:29–15:35. A player reports bullying in the comments of that very video. |
-| The original narrative warns about unchecked hatred | Skarner’s Dreamsong and the revised Seraphine biography establish song as a response to suffering. The latter’s crystal sings an elegy about what unchecked hatred can accomplish — a striking parallel with the documented treatment of real players. |
+| Seraphine allegedly exploits suffering for her career | Skooch acknowledges that he has “milked her for every single view I can” (14 November 2020, 09:58–10:13). Riot's original biography establishes her motivation as helping others. |
+| Seraphine is characterised as a selfish sociopath | NickyBoi displays concept artwork from Riot's developer article establishing deep empathy, then presents that characterisation. On 6 January 2022 he acknowledges his perceived contribution to the hate cycle and asks people to leave her players alone. |
+| The controversy is disproportionate and toxic | TBSkyen reports deleting comments containing slurs or violent insults (18 June 2021, 00:35–00:39), while repeating the career-exploitation framing. His other two Shorts acknowledge her altruistic motivation. |
+| The six-year retrospective condemns fandom hatred | Craisze condemns hostility at 20:17–20:26, after repeating the fame-and-success interpretation at 15:29–15:35. A player reports bullying in the comments of that video; the investigator reports a similar experience in his household. |
+| The original narrative warns about unchecked hatred | Dreamsong and Seraphine's revised biography establish song as a response to suffering. The crystal sings an elegy about what unchecked hatred can accomplish, paralleling the documented treatment of real players. |
 
-### Correction dissemination — YouTube, 30 November 2026
+[Player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)
 
-Six new screenshots record the investigator’s attempts to post the primary-source-based Wikipedia and League Wiki correction list under [Craisze’s retrospective](https://www.youtube.com/watch?v=mFYmIWNxx6w). At 15:37 the long reply is visible; at 15:38 the visible replacement reply reports repeated deletion. The investigator reports that the correction list repeatedly disappears. The moderation mechanism remains unidentified.
+### Visibility of evidence-based corrections
 
-The captures also record audience criticism from Golden Doggy, using the YouTube handle @typicalphathom. See the [Craisze examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) for the evidence register and six exhibit placements.
-
-Evidence directory: `public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/`. Six image uploads remain pending.
-
-### Reddit visibility recurrence — 30 November 2026
-
-Ten new captures extend the earlier Reddit incident. The account displays 1.5k karma, 440 contributions, 36 achievements and a Top 1% Commenter achievement dated 2 November. The Seraphine investigation QA request and several unrelated posts display removal indicators. The investigator reports a continuing restriction following the earlier reported restoration.
-
-**[Dedicated Reddit shadowban case study and exhibit sequence](https://seraphine-lore.github.io/seraphine-reddit-shadowban/)** · [Screenshot manifest and SHA-256 checksums](https://seraphine-lore.github.io/OSINT/reddit-shadowban/manifest.json).
-
-The evidence manifest is in `public/OSINT/reddit-shadowban/manifest.json`. Image uploads are tracked separately.
+- **YouTube, 30 November 2026:** Six screenshots document the correction-list reply under Craisze's retrospective, its subsequent absence from the visible comment view and the investigator's report of repeated deletion. The captures also record criticism from Golden Doggy (@typicalphathom). [Evidence and exhibits](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
+- **Reddit, November 2026:** Two reported account restrictions, separated by a reported restoration. Community contributor Wombat_7379 inspected the profile using a third-party service and stated: “I’m not seeing anything at all in your content that looks spammy.” The account displayed a High Contributor Quality Score, 1.5k karma, 440 contributions, 36 achievements and a Top 1% Commenter achievement dated 2 November. Removal indicators affected the Seraphine proofreading request and unrelated posts. [Dedicated case study and 15 exhibits](https://seraphine-lore.github.io/seraphine-reddit-shadowban/) · [Original Reddit discussion](https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg) · [Evidence manifest](https://seraphine-lore.github.io/OSINT/reddit-shadowban/manifest.json).
 
 ## Reference remediation — delivery milestone, 30 November 2026
 
-**Delivery status:** the investigator reports submitting the Wikipedia corrections and applying the League of Legends Wiki historical biography corrections. The Wikipedia retrospective submission was made after acknowledging an automated self-published-source warning. Submission is complete; permanent revision IDs, persistence of the edits and independent editorial acceptance remain to be verified.
+**Status — 30 November 2026:** Wikipedia corrections submitted and League of Legends Wiki historical biography corrections reported applied. Permanent revision links and persistence remain to be checked.
 
 - [Wikipedia — Seraphine, Controversies](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies) · [Wikipedia revision history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history)
 - [League of Legends Wiki — The Starry-Eyed Songstress, change log](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log) · [League Wiki revision history](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history)
@@ -179,32 +154,19 @@ The evidence manifest is in `public/OSINT/reddit-shadowban/manifest.json`. Image
 | The unsourced framing of the revision as making Seraphine “ignorant rather than complicit” treated an editorial interpretation as an established explanation | Replace the unsupported framing with the documented historical record: character intent, player versus character knowledge, and Sidhu's explicit conditional advocacy statement. |
 | Historical context and revision comparison incomplete | Add Dreamsong, the 2016 narrative Q&A, original elegy dialogue, all six biography changes and Standing Room Only, while preserving the historical biography versions. |
 
-The distinction is material: **a cited opinion is evidence that the opinion was expressed, not proof that its underlying factual assertion is correct.** Reporting a controversy, or repeating a claim across dependent sources, is not independent corroboration. The remediation preserves documented criticism while restoring the contemporary primary evidence needed to assess claims about canon, chronology and character motivation. For the likeness allegations and regional reception, contemporary reporting and original public statements supplement the Riot narrative sources.
+**A cited opinion is evidence that the opinion was expressed, not proof that its underlying factual assertion is correct.** The corrections restore contemporary sources while preserving attributed criticism.
 
-The public wiki histories document the reference edits; the repository records the engineering and evidence infrastructure supporting them.
+## Research scope and methodology
 
-## Research scope and objectives
+The investigation applies historical source comparison, OSINT, timestamped video analysis, product-development reasoning and peer review to:
 
-The project investigates:
+- Original narrative, developer intent, published dialogue and biography revisions.
+- Influencer source selection, incomplete comparisons, contradictory claims and cross-references.
+- Circular reporting and information propagation through community discussions, wikis, search engines and AI answers.
+- Product QA, remediation and the consequences of inaccurate feedback.
+- Harassment of real players and creator acknowledgements.
 
-- **Historical source integrity:** what Riot actually published in October 2020, including the original biography, developer explanations, voice-over, clarifications and six revisions.
-- **Influencer source selection:** omissions, contradictions, incomplete revision comparisons, use of concept artwork without its accompanying narrative context, and cross-promotion between creators.
-- **Information propagation:** bandwagon effects, argumentum ad populum, circular reporting and the reuse of dependent secondary sources as apparent independent corroboration.
-- **Search and AI provenance:** the original sources visible or absent in captured search results, AI-generated answers and Wikipedia citation history.
-- **Product development consequences:** the distinction between legitimate product feedback, QA failures and inaccurate claims that can distort feedback about a product or fictional IP.
-- **Community consequences:** the documented hostility towards real players and public acknowledgements by creators, rather than whether a fictional character is personally liked or disliked.
-
-Skin pricing, commercial strategy, K/DA marketing, gameplay balance, aesthetic preferences and subjective writing quality are relevant background, not questions this project seeks to settle. Criticism of Riot's product decisions remains legitimate. The central question is whether factual claims about the historical characterisation are supported by the available evidence.
-
-## Research methodology
-
-The cross-functional team applies source analysis, open-source intelligence (OSINT), product-development reasoning, historical version comparison and peer review.
-
-The evidence is organised by publication date, source, timestamp, quotation, claim and corresponding primary-source material. Original and revised lore are kept separate. Influencer interpretations, contemporary feedback and subsequent retellings are identified by their respective evidential roles. The same claim repeated by multiple dependent sources is not counted as independent corroboration.
-
-As of the current evidence registry, the project examines **17 videos across six creators**, with approximately **8.21 million cumulative recorded views**. The original 12-video 2020 publication sample remains separately identifiable from the 2021 reviews and the 2026 retrospective. Recorded engagement figures are approximate cumulative views.
-
-The investigation examines how inaccurate historical claims survive, acquire apparent authority and affect real communities.
+Evidence is organised by source, publication date, relevant timestamp, quotation and historical version. Dependent sources are identified to avoid counting repeated interpretations as independent corroboration. Engagement figures are cumulative snapshots; the original 2020 sample is recorded separately from later videos.
 
 ## Explore the evidence
 
@@ -262,35 +224,32 @@ The investigation is managed as a research and software delivery initiative. The
 
 This analogy explains the distinction between intent, execution, feedback and remediation. 
 
-### Technical delivery and acceptance
+### Delivery status
 
-**Technical delivery** means implementing a research capability in the repository, integrating it into the existing information architecture and making its evidence available through the static publishing pipeline. A commit is an implementation milestone; acceptance and release verification are separate stages.
-
-| Workstream (epic-style) | Current repository delivery | Outstanding acceptance / next increment |
+| Workstream | Delivered | Remaining work |
 | --- | --- | --- |
-| Historical evidence | Seven shared pillars, interactive six-revision viewer with word-level comparison and ten reusable source provenance cards | Historical source archive; browser acceptance |
-| Influencer audit | 17 individual video routes, five consolidated creator routes, evidence index and filterable matrix | Review unresolved matrix cells; browser interaction and accessibility checks |
-| Information integrity | Craisze, Google AI, Wikipedia, Claude, Reddit visibility and YouTube correction-list visibility evidence documented | Dedicated AI evidence index, original-source archive and remaining evidence recovery |
-| Community and commercial context | Player harassment chronology (seven dated Reddit threads, YouTube player account and creator acknowledgements), Wild Rift, marketing, release and 2XKO comparative articles | Recover individual 2XKO source records, additional harassment evidence and source metadata |
-| Website engineering | Static routes, shared layouts, build-time generation, social previews, navigation and site-wide evidence search | Further shareable finding anchors; browser and regression testing |
-| Technical SEO | Canonicals, sitemap integration, robots.txt, structured data and Search Console verification | Monitor sitemap processing and indexing; review search queries and distinct search intent |
-| League Wiki historical correction | 30 November 2026: corrections reported applied to *The Starry-Eyed Songstress* changelog, including removal of unsupported complicity framing and addition of contemporary primary sources | Record permanent revision link, verify rendering and capture evidence |
-| Wikipedia reference remediation | 30 November 2026: lead, Appearances, Reception and Controversies corrections submitted; attributed 2026 retrospective submitted with public evidence links | Verify permanent revisions, persistence, reference rendering and independent editorial review |
-| Publication housekeeping | Textual evidence and screenshot placement prepared where documented | Upload original images, remaining wiki updates, source-link checks and final QA |
+| Historical evidence | Seven shared pillars, six-revision viewer and ten provenance cards | Historical primary-source archive |
+| Influencer audit | 17 video routes, five consolidated creator routes, evidence index and filterable matrix | Further shareable finding anchors |
+| Information integrity | Craisze, Google AI, Wikipedia, Claude, Reddit and YouTube visibility evidence | Dedicated AI evidence index |
+| Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
+| Website engineering | Static routes, shared layouts, social previews and website-wide search | Final regression, mobile and accessibility checks |
+| Technical SEO | Canonicals, sitemap, robots.txt and structured data | Favicon, search indexing and agreed dedicated research routes |
+| Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted | Verify permanent revisions |
+| Evidence publication | Evidence registers, image placements and manifests | Upload original images, check links and redirects, reconcile changelog |
 
 ### Definition of Done
 
-- **Research:** exact quotation, source URL, publication date and timestamp where applicable; historical version distinguished; documented fact, inference and unresolved evidence classified correctly.
-- **Engineering:** canonical data reused; relevant page and navigation changes implemented; no duplicate routes; build and affected functionality checked.
-- **Quality:** acceptance criteria verified, with regression, mobile and accessibility checks proportionate to the change; outstanding verification explicitly recorded.
-- **Publication:** relevant internal links and metadata maintained; evidence images and external source references available where required; changelog records the delivered change.
+- **Research:** source URL, accurate quotation, publication date and relevant timecode; historical versions identified.
+- **Engineering:** reusable evidence data, consistent navigation, working routes and build.
+- **Quality:** acceptance criteria and affected functionality checked.
+- **Publication:** source references, evidence images and changelog up to date.
 
 ### Remaining delivery sequence
 
-1. Complete remaining interactive research capabilities: evidence archive, further granular shareable anchors and AI evidence index.
-2. Resolve outstanding substantive evidence: individual 2XKO video records, Craisze clip attributions and bibliography (original video URL now recorded), exact publication timestamps and additional documented community incidents.
-3. Extend distinct SEO research routes as justified by source material and actual search intent; monitor Search Console.
-4. Final housekeeping: upload original evidence screenshots, verify submitted Wikipedia and League Wiki revisions, complete cross-link and redirect audit, accessibility/mobile checks and final regression checks.
+1. Historical primary-source archive.
+2. Dedicated AI evidence index, shareable finding anchors and agreed additional research routes.
+3. Technical SEO housekeeping.
+4. Final publication housekeeping: image uploads, wiki revision links, link and redirect audit, regression, accessibility and mobile checks, and changelog reconciliation.
 
 ### Historical lore comparison and primary-source provenance
 
@@ -303,7 +262,7 @@ The shared navigation includes a local search bar covering structured research s
 
 ## Website architecture
 
-The public research website is built with Astro, TypeScript and Markdown and hosted through GitHub Pages.
+The website uses Astro, TypeScript and Markdown, with GitHub Actions publishing to GitHub Pages.
 
 | Component | Responsibility |
 | --- | --- |
