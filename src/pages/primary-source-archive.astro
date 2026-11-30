@@ -1,6 +1,8 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import archive from '../data/archives/primary-sources-v1.json';
+import { provenance } from '../data/provenance';
+const additions = provenance.filter(source => !archive.sources.some(record => record.id === source.id));
 const title = 'Historical Primary-Source Archive: Seraphine and Skarner Lore';
 const description = 'Versioned extracts of Riot Games lore, developer statements and all six October 2020 Seraphine biography changes, with original source links.';
 const recordLink = (id: string) => '#archive-' + id;
@@ -18,6 +20,7 @@ const recordLink = (id: string) => '#archive-' + id;
     <aside class="toc" aria-label="Archive contents">
       <p class="eyebrow">SOURCE RECORDS</p>
       {archive.sources.map(source => <a href={recordLink(source.id)}>{source.title}</a>)}
+      {additions.map(source => <a href={recordLink(source.id)}>{source.title}</a>)}
       <a href="#archive-revisions">Six biography changes</a>
       <a href="#archive-provenance">Archive provenance</a>
     </aside>
@@ -32,6 +35,7 @@ const recordLink = (id: string) => '#archive-' + id;
           <p><a href={source.url}>Original source / historical record</a>{'historyUrl' in source && source.historyUrl && <> · <a href={source.historyUrl}>Revision history</a></>}{'additionalSourceUrls' in source && source.additionalSourceUrls?.map(url => <> · <a href={url}>Contemporary Reddit dissemination</a></>)}{'analysisUrl' in source && source.analysisUrl && <> · <a href={source.analysisUrl}>Research analysis</a></>} · <a href={recordLink(source.id)}>Permalink</a></p>
         </section>
       ))}
+      {additions.map(source => <section class="research-section archive-record" id={"archive-" + source.id}><p class="eyebrow">{source.date} · {source.kind}</p><h2>{source.title}</h2><p><strong>{source.author}</strong> · {source.publisher}</p><p>{source.significance}</p><p><a href={source.url}>Original source / historical record</a>{source.analysisUrl && <> · <a href={source.analysisUrl}>Research analysis</a></>} · <a href={recordLink(source.id)}>Permalink</a></p></section>)}
       <section class="research-section" id="archive-revisions">
         <h2>Historical biography comparison — all six changes</h2>
         <p>{archive.biographyComparison.originalDate} → {archive.biographyComparison.revisedDate}. Ellipses indicate surrounding text.</p>

@@ -571,8 +571,7 @@ export const pages: ResearchPage[] = [
       "seraphine-original-lore",
       "seraphine-standing-room-only",
       "seraphine-lore-changes",
-      "sources"
-    ]
+      "sources", "skarner-biography", "seraphine-champion-theme-song"]
   },
   {
     "slug": "seraphine-standing-room-only",
@@ -2824,8 +2823,7 @@ export const pages: ResearchPage[] = [
       "seraphine-brackern",
       "seraphine-lore-changes",
       "seraphine-skarner-brackern-retcon",
-      "seraphine-misinformation"
-    ]
+      "seraphine-misinformation", "skarner-biography", "seraphine-champion-theme-song"]
   },
   {
     slug: 'seraphine-original-lore',
@@ -2862,7 +2860,7 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [ { label: 'Riot — Champion Insights: Seraphine (12 October 2020)', url: insights }, { label: 'Riot — Seraphine publication archive (dated entries)', url: riotArchive }, { label: 'Riot — current Seraphine biography (not a preserved 2020 snapshot)', url: biography }, { label: 'Jeevun Sidhu — original October 2020 statement', url: sidhu } ],
-    related: ["league-of-legends-business-model", "seraphine-marketing-controversy", "seraphine-release-controversy", "seraphine-helped-brackern-skarner", 'seraphine-skarner', 'seraphine-lore-changes', 'sources', "seraphine-champion-insights", "seraphine-personality", "seraphine-voice-lines", "seraphine-champion-biography", "seraphine-champion-theme-song"]
+    related: ["league-of-legends-business-model", "seraphine-marketing-controversy", "seraphine-release-controversy", "seraphine-helped-brackern-skarner", 'seraphine-skarner', 'seraphine-lore-changes', 'sources', "seraphine-champion-insights", "seraphine-personality", "seraphine-voice-lines", "seraphine-champion-biography", "seraphine-champion-theme-song", "skarner-biography"]
   },
   {
     slug: 'seraphine-skarner',
@@ -2894,7 +2892,7 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [ { label: 'Riot — Champion Insights: Seraphine', url: insights }, { label: 'Riot — official Seraphine publication timeline', url: riotArchive }, { label: 'League Wiki — historical Seraphine voice lines', url: voiceHistory }, { label: 'Jeevun Sidhu — 29 October 2020 statement', url: sidhu } ],
-    related: ["skarnerphine", "seraphine-helped-brackern-skarner", 'seraphine-skarner-brackern-retcon', 'seraphine-original-lore', 'seraphine-brackern', 'seraphine-lore-changes']
+    related: ["skarnerphine", "seraphine-helped-brackern-skarner", 'seraphine-skarner-brackern-retcon', 'seraphine-original-lore', 'seraphine-brackern', 'seraphine-lore-changes', "skarner-biography", "seraphine-champion-theme-song"]
   },
   {
     "slug": "seraphine-skarner-brackern-retcon",
@@ -3086,8 +3084,7 @@ export const pages: ResearchPage[] = [
       "seraphine-brackern",
       "seraphine-lore-changes",
       "seraphine-misinformation",
-      "sources"
-    ]
+      "sources", "skarner-biography", "seraphine-champion-theme-song"]
   },
   {
     slug: 'seraphine-brackern',
@@ -3112,7 +3109,7 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [ {label:'Riot — Champion Insights: Seraphine',url:insights},{label:'Riot — Seraphine biography',url:biography},{label:'Riot — publication dates',url:riotArchive} ],
-    related: ["seraphine-helped-brackern-skarner", 'seraphine-skarner', 'seraphine-lore-changes', 'sources']
+    related: ["seraphine-helped-brackern-skarner", 'seraphine-skarner', 'seraphine-lore-changes', 'sources', "skarner-biography", "seraphine-champion-theme-song"]
   },
   {
     slug: 'seraphine-lore-changes',
@@ -3317,7 +3314,7 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [{label:'6 January 2022 — NickyBoi on hostility following his Seraphine video',url:'https://x.com/NickyBoiYT/status/1478992366577012736'},{label:'12 October 2020 — Champion Insights: Seraphine',url:insights},{label:'13 October 2020 — official publication archive',url:riotArchive},{label:'Seraphine biography — official Riot URL',url:biography},{label:'29 October 2020 — Standing Room Only',url:standing},{label:'29 October 2020 — Jeevun Sidhu statement',url:sidhu},{label:'October 2020 — Riot statement collection',url:riotRedPosts},{label:'Historical Seraphine voice lines',url:voiceHistory},{label:'Wikipedia — Seraphine article and edit history',url:wikipedia}],
-    related: ['seraphine-original-lore', 'seraphine-lore-changes', 'seraphine-misinformation', "seraphine-champion-insights", "seraphine-voice-lines", "seraphine-champion-biography", "seraphine-champion-theme-song"]
+    related: ['seraphine-original-lore', 'seraphine-lore-changes', 'seraphine-misinformation', "seraphine-champion-insights", "seraphine-voice-lines", "seraphine-champion-biography", "seraphine-champion-theme-song", "skarner-biography"]
   },
   {
     "slug": "seraphine-champion-insights",
@@ -3386,7 +3383,7 @@ export const pages: ResearchPage[] = [
           ]
         },
         "paragraphs": [
-          "<a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Compare all 17 videos in the seven-pillar evidence matrix</a>."
+          "<a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Compare all 17 videos in the eight-pillar evidence matrix</a>."
         ]
       },
       {
@@ -3880,8 +3877,7 @@ export const pages: ResearchPage[] = [
       "seraphine-personality",
       "seraphine-voice-lines",
       "seraphine-champion-theme-song",
-      "seraphine-standing-room-only"
-    ]
+      "seraphine-standing-room-only", "skarner-biography"]
   },
   {
     "slug": "seraphine-champion-theme-song",
@@ -3974,7 +3970,7 @@ export const pages: ResearchPage[] = [
         "heading": "Primary-source relevance to the misinformation investigation",
         "paragraphs": [
           "The theme belongs to the official release-period source record from 29 October 2020 onwards. Its publication date is preserved separately from the earlier developer article and biography. Riot’s 2021 and 2023 composer articles document the relationship between music and characterisation.",
-          "<a href=\"/seraphine-champion-insights/\">Champion Insights evidence</a> · <a href=\"/seraphine-misinformation/\">Six-year misinformation investigation</a> · <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Existing seven-pillar influencer evidence matrix</a>."
+          "<a href=\"/seraphine-champion-insights/\">Champion Insights evidence</a> · <a href=\"/seraphine-misinformation/\">Six-year misinformation investigation</a> · <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Existing eight-pillar influencer evidence matrix</a>."
         ]
       }
     ],
@@ -4019,7 +4015,98 @@ export const pages: ResearchPage[] = [
       "seraphine-standing-room-only",
       "seraphine-kda",
       "seraphine-original-lore",
-      "sources"
+      "sources", "skarner-biography"]
+  },
+  {
+    "slug": "skarner-biography",
+    "title": "Skarner Biography — The Crystal Vanguard: Original Brackern Lore (2016–2020)",
+    "description": "Skarner’s historical Shuriman biography, ancestral crystals, human theft, Dreamsong and Seraphine’s original narrative connection before the 2024 rework.",
+    "eyebrow": "OG SKARNER · HISTORICAL BIOGRAPHY",
+    "lead": "Skarner’s historical Crystal Vanguard biography establishes a Shuriman Brackern devoted to protecting his people. Riot’s May 2016 narrative and Dreamsong document the crystal bond, ancestral consciousness, suffering and his search for his stolen kin.",
+    "sections": [
+      {
+        "heading": "The historical Crystal Vanguard biography",
+        "paragraphs": [
+          "Riot’s 12 May 2016 biography and Dreamsong are preserved in the <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\">contemporary Surrender at 20 archive</a>. The <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Skarner\">League Wiki historical record</a> records subsequent revisions, including June 2019. This page examines the Shuriman narrative relevant to Seraphine’s 2020 release."
+        ]
+      },
+      {
+        "heading": "Brackern life crystals and ancestral consciousness",
+        "paragraphs": [
+          "The 2016 biography describes crystalline scorpions whose life stones retain the consciousness of earlier generations. A young Brackern seeks a stone to bond with, inheriting memories and magic. Skarner’s search ends when an ancient consciousness calls to him; during the bonding ritual its presence comforts him."
+        ]
+      },
+      {
+        "heading": "Hibernation, theft and Skarner’s purpose",
+        "paragraphs": [
+          "The Brackern retreat underground to survive magical destruction. Humans later steal their stones, leaving Skarner to discover damaged crystals and companions unable to awaken. His mission is to protect his kin and recover those taken from their home.",
+          "<a href=\"https://universe.leagueoflegends.com/en_US/story/champion/camille/\">Camille’s historical biography</a> documents Clan Ferros’s harvesting of Brackern crystals. Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a> identifies Skarner’s family among the souls whose songs continue from Hextech crystals."
+        ]
+      },
+      {
+        "heading": "Dreamsong and the human intermediary",
+        "paragraphs": [
+          "Rayla Heide’s <a href=\"https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/\">Dreamsong</a> depicts Skarner attempting to communicate his suffering through song before his anger overwhelms him. In the <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html\">May 2016 narrative Q&A</a>, Heide identifies the surviving woman as a human capable of passing on his dreamsong and explains the species’ shared emotional communication.",
+          "<a href=\"/skarner-dreamsong/\">Read the nine-theme Dreamsong comparison</a>."
+        ]
+      },
+      {
+        "heading": "Seraphine’s connection to the original narrative",
+        "paragraphs": [
+          "Riot’s 12 October 2020 developer article establishes Seraphine’s ability to hear Brackern souls and her empathetic connection with their song. Her original elegy gives expression to their suffering. <a href=\"https://twitter.com/JeevunSidhu/status/1321936795597066241\">Jeevun Sidhu’s 29 October clarification</a> establishes her intended advocacy.",
+          "<a href=\"/seraphine-helped-brackern-skarner/\">Brackern advocacy evidence</a> · <a href=\"/seraphine-champion-biography/\">Original Seraphine biography</a> · <a href=\"/seraphine-champion-theme-song/\">Official champion theme</a>."
+        ]
+      },
+      {
+        "heading": "Historical continuity and the 2024 rework",
+        "paragraphs": [
+          "Riot’s 2024 rework replaced the historical Shuriman Crystal Vanguard narrative with Skarner’s Ixtal storyline. The historical source record is preserved separately for assessing claims made about Seraphine in 2020.",
+          "<a href=\"/seraphine-skarner-brackern-retcon/\">Read the documented Skarner retcon chronology</a>."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Skarner biography and Dreamsong, contemporary archive (12 May 2016)",
+        "url": "https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html"
+      },
+      {
+        "label": "League Wiki — historical Skarner biography versions",
+        "url": "https://wiki.leagueoflegends.com/en-us/Universe:Skarner"
+      },
+      {
+        "label": "Riot — Dreamsong",
+        "url": "https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/"
+      },
+      {
+        "label": "Rayla Heide — 2016 narrative Q&A",
+        "url": "https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html"
+      },
+      {
+        "label": "Riot — Champion Insights: Seraphine",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Riot — historical Camille biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/camille/"
+      },
+      {
+        "label": "Riot — Patch 14.7",
+        "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-7-notes/"
+      },
+      {
+        "label": "Jeevun Sidhu — 29 October 2020 clarification",
+        "url": "https://twitter.com/JeevunSidhu/status/1321936795597066241"
+      }
+    ],
+    "related": [
+      "skarner-dreamsong",
+      "seraphine-skarner",
+      "seraphine-brackern",
+      "seraphine-helped-brackern-skarner",
+      "seraphine-skarner-brackern-retcon",
+      "seraphine-champion-biography",
+      "seraphine-champion-theme-song"
     ]
   }
 ];

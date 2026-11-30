@@ -1486,5 +1486,43 @@
       "id": "finding-primary-source-relevance-to-the-misinformation-investigation",
       "legacy": 6
     }
+  ],
+  "skarner-biography": [
+    {
+      "heading": "The historical Crystal Vanguard biography",
+      "occurrence": 1,
+      "id": "finding-the-historical-crystal-vanguard-biography",
+      "legacy": 1
+    },
+    {
+      "heading": "Brackern life crystals and ancestral consciousness",
+      "occurrence": 1,
+      "id": "finding-brackern-life-crystals-and-ancestral-consciousness",
+      "legacy": 2
+    },
+    {
+      "heading": "Hibernation, theft and Skarner’s purpose",
+      "occurrence": 1,
+      "id": "finding-hibernation-theft-and-skarners-purpose",
+      "legacy": 3
+    },
+    {
+      "heading": "Dreamsong and the human intermediary",
+      "occurrence": 1,
+      "id": "finding-dreamsong-and-the-human-intermediary",
+      "legacy": 4
+    },
+    {
+      "heading": "Seraphine’s connection to the original narrative",
+      "occurrence": 1,
+      "id": "finding-seraphines-connection-to-the-original-narrative",
+      "legacy": 5
+    },
+    {
+      "heading": "Historical continuity and the 2024 rework",
+      "occurrence": 1,
+      "id": "finding-historical-continuity-and-the-2024-rework",
+      "legacy": 6
+    }
   ]
 }
