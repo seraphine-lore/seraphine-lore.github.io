@@ -1,5 +1,7 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
+import BiographyRevisionViewer from '../components/BiographyRevisionViewer.astro';
+import SourceProvenance from '../components/SourceProvenance.astro';
 import FeaturedImage from '../components/FeaturedImage.astro';
 import DreamsongEvidence from '../components/DreamsongEvidence.astro';
 import DreamsongNarrativeContext from '../components/DreamsongNarrativeContext.astro';
@@ -10,6 +12,8 @@ export function getStaticPaths() {
 }
 interface Props { page: ResearchPage }
 const { page } = Astro.props;
+const isRevision = page.slug === 'seraphine-lore-changes';
+const isSources = page.slug === 'sources';
 const video = videos.find((entry) => entry.slug === page.slug);
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
@@ -29,12 +33,16 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
     <aside class="toc" aria-label="On this page">
       <p class="eyebrow">ON THIS PAGE</p>
       {video ? <a href="#dreamsong-primary-source-evidence">Seven primary-source evidence pillars — OG Skarner and Seraphine</a> : <a href="#dreamsong-narrative-context">Dreamsong, Seraphine and the human intermediary</a>}
+      {isRevision && <a href="#biography-revision-viewer">Interactive biography comparison</a>}
+      {isSources && <a href="#primary-source-provenance">Primary-source provenance</a>}
       {page.sections.map((section, index) => <a href={`#section-${index+1}`}>{section.heading}</a>)}
       <a href="#references">Sources</a>
       <a href="#related">Continue reading</a>
     </aside>
     <article class="article-body research-article">
       {video && <DreamsongEvidence />}
+      {isRevision && <BiographyRevisionViewer />}
+      {isSources && <SourceProvenance />}
       {page.sections.map((section, index) => (
         <section class="research-section" id={`section-${index+1}`}>
           <p class="eyebrow">{String(index+1).padStart(2, '0')}</p>

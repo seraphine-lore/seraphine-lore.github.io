@@ -1,4 +1,5 @@
 ---
+import SourceProvenance from './SourceProvenance.astro';
 import { pages } from '../data/research';
 
 const advocacy = pages.find((page) => page.slug === 'seraphine-helped-brackern-skarner');
@@ -88,7 +89,7 @@ if (!revisions.table || !interconnected.table) throw new Error('Missing biograph
       <tbody>{interconnected.table.rows.map((row) => <tr>{row.map((value, index) => index === 0 ? <th scope="row">{value}</th> : <td>{value}</td>)}</tr>)}</tbody>
     </table>
   </div>
-  <p>Necrit’s 4 November 2020 comparison covered two of six changes; TBSkyen’s 27 January 2021 comparison covered three of six. Both omitted the interconnected changes #3, #5 and #6. Read the <a href="/seraphine-lore-changes/">complete historical revision comparison</a>.</p>
+  <p>Necrit’s 4 November 2020 comparison covered two of six changes; TBSkyen’s 27 January 2021 comparison covered three of six. Both omitted the interconnected changes #3, #5 and #6. Read the <a href="/seraphine-lore-changes/#biography-revision-viewer">complete interactive historical revision comparison</a>.</p>
   <h3>7. Standing Room Only — 29 October 2020</h3>
   <p>Daniel Couts’s official colour story depicts stage fright, self-doubt and Seraphine’s empathy for Schala and Roland. Her concert provides a temporary shared experience, not a complete solution to Piltover and Zaun’s problems.</p>
   <blockquote><p>I don’t need to solve everything. I’m not here for that. Neither are they, and that’s okay.</p></blockquote>
@@ -99,4 +100,5 @@ if (!revisions.table || !interconnected.table) throw new Error('Missing biograph
   <p><a href="https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/">Standing Room Only — original Riot colour story</a> · <a href="/necrit-they-changed-seraphines-lore-is-it-better/">Necrit’s detailed colour-story cross-examination</a></p>
   <p><strong>Chronology:</strong> The 28–29 October statements, revisions and colour story are assessed against each video’s publication date. The individual examinations distinguish omission, partial coverage, acknowledged but discounted evidence and material that was not yet published.</p>
   <p><a href="/seraphine-youtube/#influencer-evidence-matrix">Compare all 17 videos in the interactive influencer evidence matrix</a></p>
+  <SourceProvenance ids={['champion-insights', 'sidhu', 'revised-biography']} compact />
 </section>

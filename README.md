@@ -259,7 +259,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 | Workstream (epic-style) | Current repository delivery | Outstanding acceptance / next increment |
 | --- | --- | --- |
-| Historical evidence | Seven shared pillars, six-revision register and Brackern advocacy comparison | Interactive revision viewer; source archive and provenance components |
+| Historical evidence | Seven shared pillars, interactive six-revision viewer with word-level comparison and ten reusable source provenance cards | Historical source archive; browser acceptance |
 | Influencer audit | 17 individual video routes, five consolidated creator routes, evidence index and filterable matrix | Review unresolved matrix cells; browser interaction and accessibility checks |
 | Information integrity | Craisze, Google AI, Wikipedia, Claude, Reddit visibility and YouTube correction-list visibility evidence documented | Dedicated AI evidence index, original-source archive and remaining evidence recovery |
 | Community and commercial context | Player harassment chronology (seven dated Reddit threads, YouTube player account and creator acknowledgements), Wild Rift, marketing, release and 2XKO comparative articles | Recover individual 2XKO source records, additional harassment evidence and source metadata |
@@ -278,10 +278,15 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 ### Remaining delivery sequence
 
-1. Complete interactive research capabilities: six-revision comparison, provenance cards, search, evidence archive, granular shareable anchors and AI evidence index.
+1. Complete remaining interactive research capabilities: search, evidence archive, further granular shareable anchors and AI evidence index.
 2. Resolve outstanding substantive evidence: individual 2XKO video records, Craisze clip attributions and bibliography (original video URL now recorded), exact publication timestamps and additional documented community incidents.
 3. Extend distinct SEO research routes as justified by source material and actual search intent; monitor Search Console.
 4. Final housekeeping: upload original evidence screenshots, verify submitted Wikipedia and League Wiki revisions, complete cross-link and redirect audit, accessibility/mobile checks and final regression checks.
+
+### Historical lore comparison and primary-source provenance
+
+- [Interactive six-revision biography viewer](https://seraphine-lore.github.io/seraphine-lore-changes/#biography-revision-viewer) — original versus revised wording, word-level highlighting, individual revision anchors and Necrit/TBSkyen coverage.
+- [Primary-source provenance library](https://seraphine-lore.github.io/sources/#primary-source-provenance) — ten source cards, publishers, quotations, historical links and stable source anchors. Selected cards are shared across the influencer evidence pages.
 
 ## Website architecture
 
@@ -294,6 +299,9 @@ The public research website is built with Astro, TypeScript and Markdown and hos
 | `src/data/videos.json` | Centralised video titles, dates, routes, engagement figures and source-section references |
 | `scripts/generate-influencer-pages.mjs` | Generates individual video articles, the YouTube evidence index and consolidated creator articles |
 | `src/components/DreamsongEvidence.astro` | Shared seven-pillar historical evidence, using the existing research data |
+| `src/components/BiographyRevisionViewer.astro` | Interactive six-change word-level comparison and creator coverage |
+| `src/components/SourceProvenance.astro` | Reusable primary-source cards and stable source anchors |
+| `src/data/provenance.ts` | Central source provenance registry |
 | `src/components/InfluencerEvidenceMatrix.astro` | Interactive video-by-evidence comparison with creator and finding filters |
 | `src/pages/[slug].astro` | Static generation of structured research articles, including existing video pages |
 | `public/robots.txt` | Crawler access and canonical sitemap discovery |
