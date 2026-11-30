@@ -40,12 +40,16 @@ const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 
   <section class="evidence-section section-space" id="four-layers">
     <div class="container">
-      <div class="section-heading centre"><p class="eyebrow">THE EVIDENCE</p><h2>Four parts of the evidence trail</h2><span class="ornament">◆</span></div>
-      <div class="pillars">
-        <article class="pillar"><span class="pillar-number">I</span><div class="pillar-line"></div><h3>OFFICIAL RIOT SOURCE</h3><p>Published on the League website on 12 October 2020, before the influencer videos.</p><span class="pillar-meta">12 OCTOBER 2020</span></article>
-        <article class="pillar"><span class="pillar-number">II</span><div class="pillar-line"></div><h3>EXECUTION</h3><p>The disputed Skarner voice line, six biography revisions and Riot’s corrections.</p><span class="pillar-meta">OCTOBER 2020</span></article>
-        <article class="pillar"><span class="pillar-number">III</span><div class="pillar-line"></div><h3>INFLUENCER OMISSIONS</h3><p>Which influencers omitted Riot’s published explanations and contradicted their own sources.</p><span class="pillar-meta">INFLUENCER COVERAGE</span></article>
-        <article class="pillar"><span class="pillar-number">IV</span><div class="pillar-line"></div><h3>PROPAGATION</h3><p>Influencer cross-references, a 2026 academic retrospective, Google and AI source cards — and Wikipedia’s six-year Riot citation gap.</p><span class="pillar-meta">2020–2026</span></article>
+      <div class="section-heading centre"><p class="eyebrow">THE EVIDENCE</p><h2>From original lore to six years of misinformation</h2><p>Eight stages of the investigation — historical foundations, documented omissions, propagation, human consequences and source remediation.</p><span class="ornament">◆</span></div>
+      <div class="pillars evidence-trail">
+        <a class="pillar evidence-stage" href={href('skarner-dreamsong/')}><span class="pillar-number">I</span><div class="pillar-line"></div><h3>THE ORIGINAL NARRATIVE</h3><p>Skarner’s 2016 Dreamsong and Rayla Heide’s narrative Q&amp;A establish the Brackern’s emotional communication, song, suffering and human intermediary. Seraphine’s original characterisation builds on those foundations.</p><span class="pillar-meta">2016–2020</span><span class="evidence-stage-arrow" aria-hidden="true">↗</span></a>
+        <a class="pillar evidence-stage" href={href('seraphine-original-lore/')}><span class="pillar-number">II</span><div class="pillar-line"></div><h3>RIOT’S PUBLISHED INTENT</h3><p>Champion Insights (12 October 2020), the original biography, elegy voice-over, Standing Room Only and official champion theme establish empathy, emotional hearing and the desire to uplift others — not personal fame.</p><span class="pillar-meta">OCTOBER 2020</span><span class="evidence-stage-arrow" aria-hidden="true">↗</span></a>
+        <a class="pillar evidence-stage" href={href('seraphine-lore-changes/')}><span class="pillar-number">III</span><div class="pillar-line"></div><h3>THE QA FAILURE</h3><p>The disputed Skarner dialogue, Marc Merrill’s acknowledgement, Jeevun Sidhu’s clarification and all six biography revisions distinguish defective implementation from intended characterisation. Revisions 3, 5 and 6 preserve mourning, listening and inclusive motivation.</p><span class="pillar-meta">28–29 OCTOBER 2020</span><span class="evidence-stage-arrow" aria-hidden="true">↗</span></a>
+        <a class="pillar evidence-stage" href={href('seraphine-youtube/')}><span class="pillar-number">IV</span><div class="pillar-line"></div><h3>SELECTIVE SOURCE USE</h3><p>Necrit compared two of six changes; TBSkyen compared three. NickyBoi displayed Riot’s concept art before calling Seraphine a sociopath. ProGuides cited the developer article for design while omitting its rescue explanation. Skooch omitted it from his promotional comparison.</p><span class="pillar-meta">17 VIDEOS · 8 HISTORICAL PILLARS</span><span class="evidence-stage-arrow" aria-hidden="true">↗</span></a>
+        <a class="pillar evidence-stage" href={href('seraphine-misinformation/')}><span class="pillar-number">V</span><div class="pillar-line"></div><h3>THE AMPLIFICATION MACHINE</h3><p>Creators recommended one another, collaborated and repeated the exploitation narrative after corrections were available. Skooch acknowledged exploiting the subject for views; TBSkyen documented his Patreon incentives. Their coverage is not independent corroboration.</p><span class="pillar-meta">2020–2021 · 8.21M RECORDED VIEWS</span><span class="evidence-stage-arrow" aria-hidden="true">↗</span></a>
+        <a class="pillar evidence-stage" href={href('seraphine-ai-misinformation/')}><span class="pillar-number">VI</span><div class="pillar-line"></div><h3>SIX YEARS OF SOURCE CONTAMINATION</h3><p>Craisze’s 2026 retrospective reused historical clips and Reddit interpretation, confused original and revised lore, and repeated the fame accusation. Wikipedia omitted Riot’s developer article for six years; Google AI and Claude reproduced secondary framing.</p><span class="pillar-meta">2020–2026</span><span class="evidence-stage-arrow" aria-hidden="true">↗</span></a>
+        <a class="pillar evidence-stage" href={href('seraphine-player-harassment/')}><span class="pillar-number">VII</span><div class="pillar-line"></div><h3>REAL PLAYERS, REAL DAMAGE</h3><p>TBSkyen reported slurs and violent insults; NickyBoi acknowledged his perceived contribution to the hate cycle. Players reported bullying, discriminatory abuse and targeted bans. A 2026 custom skin explicitly drew on punitive imagery from 2021.</p><span class="pillar-meta">2020–2026 · HUMAN AND CULTURAL CONSEQUENCES</span><span class="evidence-stage-arrow" aria-hidden="true">↗</span></a>
+        <a class="pillar evidence-stage" href={href('primary-source-archive/')}><span class="pillar-number">VIII</span><div class="pillar-line"></div><h3>EVIDENCE-LED REMEDIATION</h3><p>The eight-pillar evidence matrix classifies 136 video–source intersections. The six-revision comparison, source archive and wiki corrections restore the historical record; the League Wiki edit received independent community acknowledgement.</p><span class="pillar-meta">NOVEMBER 2026 · SOURCE REMEDIATION</span><span class="evidence-stage-arrow" aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
@@ -158,13 +162,19 @@ const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
     </div>
   </section>
 
-  <section class="section-space"><div class="container"><div class="section-heading centre"><p class="eyebrow">INDIVIDUAL EVIDENCE</p><h2>Influencer cross-examinations</h2></div><div class="chapter-grid">
-    <a class="chapter" href={href('seraphine-necrit/')}><h3>Necrit</h3><p>Seraphine lore claims, dated evidence and primary-source comparison.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
-    <a class="chapter" href={href('seraphine-tbskyen/')}><h3>TBSkyen</h3><p>Seraphine lore claims, dated evidence and primary-source comparison.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
-    <a class="chapter" href={href('seraphine-nickyboi/')}><h3>NickyBoi</h3><p>Seraphine lore claims, dated evidence and primary-source comparison.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
-    <a class="chapter" href={href('seraphine-skooch/')}><h3>Skooch</h3><p>Seraphine lore claims, dated evidence and primary-source comparison.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
-    <a class="chapter" href={href('seraphine-proguides/')}><h3>ProGuides</h3><p>Seraphine lore claims, dated evidence and primary-source comparison.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
-  </div></div></section>
+  <section class="section-space" id="influencer-cross-examinations">
+    <div class="container">
+      <div class="section-heading centre"><p class="eyebrow">INDIVIDUAL EVIDENCE · SIX CREATORS</p><h2>Influencer cross-examinations</h2><p>Specific omissions, contradictions and source dependencies — each linked to its dated evidence.</p></div>
+      <div class="chapter-grid creator-grid">
+        <a class="chapter creator-card" href={href('seraphine-necrit/')}><h3>Necrit</h3><p>Compared just two of six biography revisions, omitting the elegy, hope of hearing the crystal and inclusive listening objective. Narrated Standing Room Only’s evidence of struggle and altruism, then discounted its significance. His November review also omitted Riot’s official champion theme.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a class="chapter creator-card" href={href('seraphine-tbskyen/')}><h3>TBSkyen</h3><p>Compared only three of six revisions. Repeated the career-exploitation accusation in Part 1 while acknowledging toxic comments; Parts 2 and 3 identify her altruistic motivation. Part 3 also displays artwork from Riot’s omitted developer explanation. His own coverage undermines the accusation.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a class="chapter creator-card" href={href('seraphine-nickyboi/')}><h3>NickyBoi</h3><p>Displayed Riot’s concept artwork at 10:07, then labelled its explicitly empathy-driven character a narcissistic, selfish sociopath at 10:47–11:32. Later claimed the Brackern aspect was removed despite revisions retaining it, and publicly acknowledged his perceived contribution to the hate cycle.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a class="chapter creator-card" href={href('seraphine-skooch/')}><h3>Skooch</h3><p>Contrasted K/DA promotion with the Runeterra biography while excluding Riot’s substantial developer article. Recommended NickyBoi, then collaborated with him after the corrections were available. Explicitly acknowledged exploiting Seraphine coverage for every view he could obtain.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a class="chapter creator-card" href={href('seraphine-proguides/')}><h3>ProGuides</h3><p>Explicitly consulted Champion Insights for the K/DA distinction and platform designs, then omitted the same article’s explanation that Seraphine could not rescue the trapped souls when criticising her lack of a rescue mission. Its challenge to the Sona-copy bandwagon makes this selective use particularly clear.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a class="chapter creator-card" href={href('craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/')}><h3>Craisze</h3><p>An academic retrospective in name, but its lore argument reuses the earlier influencers and a Reddit interpretation. Presents revised wording as original, omits key revisions and repeats the unsupported fame accusation. Six years of available evidence go unexamined; the investigation identifies no discussion of Legends of Runeterra’s 2022 characterisation.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
 
   <section class="section-space chapters" id="chapters">
     <div class="container">
@@ -183,3 +193,19 @@ const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
     </div>
   </section>
 </SiteLayout>
+
+<style>
+  .evidence-trail { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .evidence-stage { text-decoration: none; min-width: 0; min-height: 0; padding: 25px 20px 20px; transition: background .2s; }
+  .evidence-stage:hover { background: var(--panel-2); }
+  .evidence-stage h3 { letter-spacing: .08em; line-height: 1.45; }
+  .evidence-stage p { overflow-wrap: anywhere; }
+  .evidence-stage .pillar-meta { line-height: 1.6; letter-spacing: .09em; }
+  .evidence-stage-arrow { color: var(--gold); margin-top: 8px; }
+  .creator-card { display: flex; flex-direction: column; min-height: 0; padding: 26px; }
+  .creator-card h3 { margin: 0 0 14px; }
+  .creator-card p { display: block; overflow: visible; -webkit-line-clamp: unset; margin: 0 0 20px; }
+  .creator-card .chapter-arrow { position: static; margin-top: auto; align-self: flex-end; }
+  @media (max-width: 1050px) { .evidence-trail { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { .evidence-trail { grid-template-columns: 1fr; } }
+</style>
