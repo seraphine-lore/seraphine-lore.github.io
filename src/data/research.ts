@@ -2171,7 +2171,7 @@ export const pages: ResearchPage[] = [
         "url": "https://www.leagueoflegends.com/en-us/champions/garen/"
       },
       {
-        "label": "Rayla Heide — Dreamsong (complete historical story, dedicated archive)",
+        "label": "Riot — Dreamsong by Rayla Heide (official archived story)",
         "url": "https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/"
       },
       {
