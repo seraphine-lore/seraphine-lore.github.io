@@ -2,7 +2,7 @@
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 ---
 <div class="site-search" data-site-search data-index={root + 'search-index.json'}>
-  <form role="search" class="search-form">
+  <form role="search" aria-label="Site research" class="search-form">
     <label for="research-search" class="search-label">Search research</label>
     <div class="search-input-row">
       <input id="research-search" type="search" name="q" placeholder="Search articles, videos, sources…" autocomplete="off" maxlength="150" aria-controls="research-search-results" />
@@ -117,13 +117,13 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 </script>
 <style is:global>
 .site-search { position:relative; width:min(1170px,calc(100% - 48px)); margin:0 auto; padding:.2rem 0 .85rem; }
-.search-form { max-width:680px; margin-left:auto; }
-.search-label { display:block; font-size:.75rem; color:var(--muted); font-weight:600; margin-bottom:.25rem; }
+.search-form { max-width:680px; margin-inline:auto; }
+.search-label { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
 .search-input-row { display:flex; gap:.5rem; }
 .search-input-row input { flex:1; min-width:0; width:100%; padding:.6rem .8rem; background:var(--panel); border:1px solid var(--line); border-radius:.35rem; font:inherit; color:var(--ink); }
 .site-search button { padding:.5rem .8rem; border:1px solid var(--line); border-radius:.35rem; font:inherit; color:var(--ink); background:var(--panel-2); cursor:pointer; }
 .site-search :is(button,input):focus-visible { outline:2px solid var(--gold-pale); outline-offset:2px; }
-.search-panel { position:absolute; right:0; top:100%; width:min(680px,100%); max-height:min(65vh,560px); overflow:auto; overscroll-behavior:contain; background:var(--panel); border:1px solid var(--line); border-radius:.4rem; box-shadow:0 12px 28px rgba(0,0,0,.45); padding:.7rem; z-index:20; }
+.search-panel { position:absolute; left:50%; transform:translateX(-50%); top:100%; width:min(680px,100%); max-height:min(65vh,560px); overflow:auto; overscroll-behavior:contain; background:var(--panel); border:1px solid var(--line); border-radius:.4rem; box-shadow:0 12px 28px rgba(0,0,0,.45); padding:.7rem; z-index:20; }
 .search-panel[hidden], .site-search button[hidden] { display:none; }
 .search-panel-header { display:flex; align-items:center; justify-content:space-between; gap:.5rem; }
 .search-panel-header p { margin:0; font-size:.85rem; color:var(--muted); }
