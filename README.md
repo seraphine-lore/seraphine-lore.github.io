@@ -8,11 +8,11 @@ An independent, source-led investigation by a cross-functional product team span
 
 ## Player harassment — the human consequences
 
-**The treatment of real players is a central issue in this investigation.** Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 acknowledgement of his perceived contribution to the hate cycle reinforce the importance of investigating the source material behind the controversy.
+**The treatment of real, sentient players is a central issue in this investigation.** Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 acknowledgement of his perceived contribution to the hate cycle reinforce the importance of investigating the source material behind the controversy.
 
 **[Read the Seraphine player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)**
 
-## Investigation at a glance — 30 November 2026
+## Investigation at a glance
 
 | Measure | Recorded evidence |
 | --- | --- |
@@ -38,7 +38,7 @@ An independent, source-led investigation by a cross-functional product team span
 | Acknowledged evidence can be discounted | Necrit's colour-story examination narrates personal struggle and altruistic motivation but discounts them in his conclusion. Standing Room Only also establishes the limited scope of Seraphine's intervention and her continuing concern for the crystal. |
 | Attention incentives and player hostility are documented | Skooch acknowledges exploiting the topic for views; TBSkyen describes parasocial monetisation and later reports deleting comments containing slurs or violent insults. NickyBoi's January 2022 thread acknowledges his perceived contribution to the hate cycle and asks people to leave players alone. |
 | Downstream propagation remains observable | Craisze's October 2026 retrospective uses historical influencer clips and Reddit commentary, narrates revised wording as original lore and repeats the personal-fame interpretation. November Google AI captures, the Wikipedia citation audit and Claude's 29 November self-correction document further source-provenance problems. |
-| Dissemination of corrections has its own evidence trail | The November Reddit restriction recurred after reported restoration. Ten further captures on 30 November preserve removed-post indicators, the Seraphine QA request, historical engagement and contributor achievements. The YouTube correction-list visibility incident is also documented. [Evidence and exhibits](https://seraphine-lore.github.io/seraphine-reddit-shadowban/). |
+| Dissemination of corrections has its own evidence trail | The November Reddit restriction recurred after reported restoration. Ten further captures preserve removed-post indicators, the Seraphine QA request, historical engagement and contributor achievements. The YouTube correction-list visibility incident is also documented. [Evidence and exhibits](https://seraphine-lore.github.io/seraphine-reddit-shadowban/). |
 | Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation in an established market where Mobile Legends already commanded a substantial audience. |
 | Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The selected samples have different accumulation periods. |
 
@@ -111,18 +111,18 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 | Seraphine is characterised as a selfish sociopath | NickyBoi displays concept artwork from Riot's developer article establishing deep empathy, then presents that characterisation. On 6 January 2022 he acknowledges his perceived contribution to the hate cycle and asks people to leave her players alone. |
 | The controversy is disproportionate and toxic | TBSkyen reports deleting comments containing slurs or violent insults (18 June 2021, 00:35–00:39), while repeating the career-exploitation framing. His other two Shorts acknowledge her altruistic motivation. |
 | The six-year retrospective condemns fandom hatred | Craisze condemns hostility at 20:17–20:26, after repeating the fame-and-success interpretation at 15:29–15:35. A player reports bullying in the comments of that video; the investigator reports a similar experience in his household. |
-| The original narrative warns about unchecked hatred | Dreamsong and Seraphine's revised biography establish song as a response to suffering. The crystal sings an elegy about what unchecked hatred can accomplish, paralleling the documented treatment of real players. |
+| The original narrative warns about unchecked hatred | Dreamsong and Seraphine's revised biography establish song as a response to suffering. The crystal sings an elegy about what unchecked hatred can accomplish, paralleling the documented treatment of real, sentient players. |
 
 [Player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)
 
 ### Visibility of evidence-based corrections
 
-- **YouTube, 30 November 2026:** Six screenshots document the correction-list reply under Craisze's retrospective, its subsequent absence from the visible comment view and the investigator's report of repeated deletion. The captures also record criticism from Golden Doggy (@typicalphathom). [Evidence and exhibits](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
+- **YouTube:** Six screenshots document the correction-list reply under Craisze's retrospective, its subsequent absence from the visible comment view and the investigator's report of repeated deletion. The captures also record criticism from Golden Doggy (@typicalphathom). [Evidence and exhibits](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 - **Reddit, November 2026:** Two reported account restrictions, separated by a reported restoration. Community contributor Wombat_7379 inspected the profile using a third-party service and stated: “I’m not seeing anything at all in your content that looks spammy.” The account displayed a High Contributor Quality Score, 1.5k karma, 440 contributions, 36 achievements and a Top 1% Commenter achievement dated 2 November. Removal indicators affected the Seraphine proofreading request and unrelated posts. [Dedicated case study and 15 exhibits](https://seraphine-lore.github.io/seraphine-reddit-shadowban/) · [Original Reddit discussion](https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg) · [Evidence manifest](https://seraphine-lore.github.io/OSINT/reddit-shadowban/manifest.json).
 
-## Reference remediation — delivery milestone, 30 November 2026
+## Reference remediation
 
-**Status — 30 November 2026:** Wikipedia corrections submitted and League of Legends Wiki historical biography corrections reported applied. Permanent revision links and persistence remain to be checked.
+**Status:** Wikipedia corrections submitted and League of Legends Wiki historical biography corrections reported applied. Permanent revision links and persistence remain to be checked.
 
 - [Wikipedia — Seraphine, Controversies](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies) · [Wikipedia revision history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history)
 - [League of Legends Wiki — The Starry-Eyed Songstress, change log](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log) · [League Wiki revision history](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history)
@@ -164,7 +164,7 @@ The investigation applies historical source comparison, OSINT, timestamped video
 - Influencer source selection, incomplete comparisons, contradictory claims and cross-references.
 - Circular reporting and information propagation through community discussions, wikis, search engines and AI answers.
 - Product QA, remediation and the consequences of inaccurate feedback.
-- Harassment of real players and creator acknowledgements.
+- Harassment of real, sentient players and creator acknowledgements.
 
 Evidence is organised by source, publication date, relevant timestamp, quotation and historical version. Dependent sources are identified to avoid counting repeated interpretations as independent corroboration. Engagement figures are cumulative snapshots; the original 2020 sample is recorded separately from later videos.
 

@@ -695,7 +695,7 @@ export const pages: ResearchPage[] = [
     "title": "Seraphine Player Harassment: Six Years of Bullying, Abuse and Influencer Acknowledgements",
     "description": "First-hand Seraphine player harassment accounts from Reddit and YouTube, 2020–2026, alongside TBSkyen’s June 2021 and NickyBoi’s January 2022 acknowledgements.",
     "eyebrow": "COMMUNITY CONSEQUENCES · 2020–2026",
-    "lead": "Disliking a fictional champion is not the same as targeting real players. The Seraphine controversy provides documented examples of prominent commentators acknowledging hostility in their own communities and, in one case, their perceived contribution to it.",
+    "lead": "Disliking a fictional champion is not the same as targeting real, sentient players. The Seraphine controversy provides documented examples of prominent commentators acknowledging hostility in their own communities and, in one case, their perceived contribution to it.",
     "sections": [
       {
         "heading": "18 June 2021 — TBSkyen acknowledges toxic discourse",

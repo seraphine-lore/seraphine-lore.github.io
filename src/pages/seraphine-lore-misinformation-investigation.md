@@ -18,13 +18,13 @@ What started as an examination of Riot's original characterisation developed int
 
 **The issue isn't that people dislike or even hated a video game character.**
 
-Unfortunately, my investigation has also uncovered something more concerning: the controversy shows how real players became targets of hostility, and at least one influencer later **publicly acknowledged feeling that he had helped encourage such results.**
+Unfortunately, my investigation has also uncovered something more concerning: the controversy shows how real, sentient players became targets of hostility, and at least one influencer later **publicly acknowledged feeling that he had helped encourage such results.**
 
 That's part of why I wanted to share these findings with the wider League community.
 
 It's perfectly fine to hate Seraphine, Teemo, Yasuo, Yone, or any other champion. My personal most disliked champ is Yuumi purely from a gameplay perspective. 
 
-We all have characters we can't stand. But there's a difference between disliking a champion and allowing that dislike to turn into a [bandwagon](https://en.wikipedia.org/wiki/Bandwagon_effect) where people who enjoy playing them become targets. At the end of the day Riot is a business not a charity, this is F2P psychology, literally content is optional; you can simply ignore something you don’t like without harassing other real players for them having their preferences.
+We all have characters we can't stand. But there's a difference between disliking a champion and allowing that dislike to turn into a [bandwagon](https://en.wikipedia.org/wiki/Bandwagon_effect) where people who enjoy playing them become targets. At the end of the day Riot is a business not a charity, this is F2P psychology, literally content is optional; you can simply ignore something you don’t like without harassing other real, sentient players for them having their preferences.
 
 When influential voices reinforce those attitudes, and audiences begin treating their opinions as established facts; the consequences can extend well beyond the game itself.
 
@@ -1017,7 +1017,7 @@ The expanded seventeen-video evidence sample accumulated approximately 8,211,050
 
 [How Seraphine helped the Brackern and Skarner](/seraphine-helped-brackern-skarner/) · [Skooch cross-examination](/seraphine-skooch/).
 
-#### Real players, real consequences
+#### Real, sentient players, real consequences
 
 [Dedicated Seraphine harassment evidence article](/seraphine-player-harassment/).
 
