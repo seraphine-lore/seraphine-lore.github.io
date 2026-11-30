@@ -9,6 +9,7 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [sitemap()],
   redirects: {
+    '/seraphine-harassment': '/seraphine-player-harassment/',
     '/investigation': '/seraphine-lore-misinformation-investigation/',
     '/tbskyen-seraphine-hate-is-wildly-disproportionate': '/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/',
     '/tbskyen-seraphine-lore-makes-her-toothless': '/tbskyen-seraphines-lore-makes-her-toothless-part-2/',

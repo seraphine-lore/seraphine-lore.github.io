@@ -418,21 +418,21 @@ export const pages: ResearchPage[] = [
       "seraphine-release-controversy",
       "seraphine-vs-2xko",
       "seraphine-controversy",
-      "seraphine-harassment",
+      "seraphine-player-harassment",
       "seraphine-original-lore"
     ]
   },
   {
-    "slug": "seraphine-harassment",
-    "title": "Seraphine Harassment: The Hate Train, Player Abuse and Influencer Acknowledgements",
-    "description": "Documented Seraphine player harassment and toxic discourse, including NickyBoi’s January 2022 acknowledgement, TBSkyen’s June 2021 comments and the original Brackern warning about unchecked hatred.",
+    "slug": "seraphine-player-harassment",
+    "title": "Seraphine Player Harassment: Six Years of Bullying, Abuse and Influencer Acknowledgements",
+    "description": "First-hand Seraphine player harassment accounts from Reddit and YouTube, 2020–2026, alongside TBSkyen’s June 2021 and NickyBoi’s January 2022 acknowledgements.",
     "eyebrow": "COMMUNITY CONSEQUENCES · 2020–2026",
     "lead": "Disliking a fictional champion is not the same as targeting real players. The Seraphine controversy provides documented examples of prominent commentators acknowledging hostility in their own communities and, in one case, their perceived contribution to it.",
     "sections": [
       {
         "heading": "18 June 2021 — TBSkyen acknowledges toxic discourse",
         "paragraphs": [
-          "In <a href=\"https://www.youtube.com/watch?v=htpGH8LQ6tg\">The Seraphine hate is wildly disproportionate (Part 1)</a>, at 00:00–00:07 TBSkyen describes the discourse as frankly toxic. At 00:35–00:39 he estimates that approximately 80% of the Seraphine comments he receives require deletion because of slurs or violent insults. This is his own account, not a measured community-wide harassment rate.",
+          "In <a href=\"https://www.youtube.com/watch?v=htpGH8LQ6tg\">The Seraphine hate is wildly disproportionate (Part 1)</a>, at 00:00–00:07 TBSkyen describes the discourse as frankly toxic. At 00:35–00:39 he estimates that approximately 80% of the Seraphine comments he receives require deletion because of slurs or violent insults. The percentage refers to comments he personally receives.",
           "At 00:28–00:34 the same Short repeats the disputed career-exploitation framing. The investigation separates that narrative claim from his explicit condemnation of harassment. Read the <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">timestamped examination</a>."
         ]
       },
@@ -440,7 +440,7 @@ export const pages: ResearchPage[] = [
         "heading": "6 January 2022 — NickyBoi’s public acknowledgement",
         "paragraphs": [
           "In his <a href=\"https://x.com/NickyBoiYT/status/1478992366577012736\">January 2022 public thread</a>, NickyBoi describes a prolonged cycle of hatred and expresses concern that he contributed to it. He says he had considered deleting his Seraphine video and explicitly asks people to leave her players alone.",
-          "The statement is direct evidence of his own retrospective assessment and opposition to player harassment. It is not an admission that he directed individual threats or a quantified measure of how much abuse his video caused. Compare his original <a href=\"/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/\">24 October 2020 video examination</a> and the <a href=\"/seraphine-nickyboi/\">consolidated cross-examination</a>."
+          "The statement documents his retrospective assessment of his contribution to the hate cycle and his opposition to player harassment. Compare his original <a href=\"/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/\">24 October 2020 video examination</a> and the <a href=\"/seraphine-nickyboi/\">consolidated cross-examination</a>."
         ]
       },
       {
@@ -448,6 +448,71 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "Craisze’s 11 October 2026 retrospective condemns fandom hatred at 20:17–20:26, while repeating a disputed historical personal-fame interpretation at 15:29–15:35. The <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">full cross-examination</a> distinguishes its contemporary condemnation of hostility from its historical source dependencies."
         ]
+      },
+      {
+        "heading": "2020–2026 — first-hand Reddit player accounts",
+        "paragraphs": [
+          "The public record contains recurring reports of verbal abuse, champion-select bans, gameplay disruption and discriminatory comments. TBSkyen’s June 2021 statement and NickyBoi’s January 2022 acknowledgement connect the release-period discussions to the subsequent player accounts."
+        ],
+        "table": {
+          "headers": [
+            "Date",
+            "Reported experience"
+          ],
+          "rows": [
+            [
+              "30 October 2020",
+              "Reports champion-select bans, verbal harassment and criticism for buying her skin."
+            ],
+            [
+              "6 May 2022",
+              "Reports repeated champion-specific toxicity; replies describe teammates banning her when hovered."
+            ],
+            [
+              "19 March 2023",
+              "Reports bans and trolling in normal games; replies describe sexist, homophobic and transphobic comments."
+            ],
+            [
+              "8 March 2024",
+              "Surviving replies describe sexist insults; original post deleted."
+            ],
+            [
+              "21 July 2025",
+              "Poster reports sexist abuse and heightened scrutiny when playing Seraphine."
+            ],
+            [
+              "26 December 2025",
+              "Poster reports sexist remarks, sexuality-based insults and gameplay disruption when choosing mid/APC."
+            ],
+            [
+              "30 March 2026",
+              "Poster reports being singled out as a scapegoat for playing Seraphine."
+            ]
+          ]
+        },
+        "points": [
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/jl4et7/\">30 October 2020 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/\">6 May 2022 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/11vff99/\">19 March 2023 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/\">8 March 2024 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/\">21 July 2025 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/\">26 December 2025 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/\">30 March 2026 — original Reddit discussion</a>"
+        ]
+      },
+      {
+        "heading": "November 2026 — a player reports bullying for liking Seraphine",
+        "paragraphs": [
+          "A screenshot supplied on 30 November 2026 records a public comment under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and a relative age of one month.",
+          "<q>I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)</q>",
+          "The investigator’s replies express sympathy and report a similar experience in his household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
+          "Original attachment: 1000294381.png. Screenshot destination: public/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png."
+        ],
+        "image": {
+          "src": "/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png",
+          "alt": "YouTube comment describing bullying for liking Seraphine.",
+          "caption": "Player account under Craisze’s October 2026 retrospective. Screenshot supplied 30 November 2026 (1000294381.png)."
+        }
       },
       {
         "heading": "Hatred left unchecked — the original Brackern message",
@@ -460,12 +525,20 @@ export const pages: ResearchPage[] = [
         "heading": "Evidence, reach and remaining research",
         "paragraphs": [
           "The 17 examined videos account for approximately 8.21 million recorded cumulative views.",
-          "Specific player accounts and allegations of threats require original public records, dates and context before inclusion in the evidence register. This article documents the currently established public acknowledgements rather than presenting unverified individual incidents as fact.",
+          "The dated player accounts document recurring reports of harassment from release through November 2026.",
           "Criticism of Riot’s design and commercial decisions remains legitimate. The investigation asks readers to assess the original evidence and avoid targeting players, developers or commentators."
         ]
       }
     ],
     "references": [
+      {"label":"Reddit — 30 October 2020","url":"https://www.reddit.com/r/SeraphineMains/comments/jl4et7/"},
+      {"label":"Reddit — 6 May 2022","url":"https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/"},
+      {"label":"Reddit — 19 March 2023","url":"https://www.reddit.com/r/SeraphineMains/comments/11vff99/"},
+      {"label":"Reddit — 8 March 2024","url":"https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/"},
+      {"label":"Reddit — 21 July 2025","url":"https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/"},
+      {"label":"Reddit — 26 December 2025","url":"https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/"},
+      {"label":"Reddit — 30 March 2026","url":"https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/"},
+      {"label":"Craisze — original video and comment section","url":"https://www.youtube.com/watch?v=mFYmIWNxx6w"},
       {
         "label": "TBSkyen — The Seraphine hate is wildly disproportionate (18 June 2021)",
         "url": "https://www.youtube.com/watch?v=htpGH8LQ6tg"
@@ -492,6 +565,7 @@ export const pages: ResearchPage[] = [
       }
     ],
     "related": [
+      "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
       "seraphine-controversy",
       "seraphine-misinformation",
       "seraphine-helped-brackern-skarner",
@@ -771,6 +845,20 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
+        "heading": "November 2026 — a player reports bullying for liking Seraphine",
+        "paragraphs": [
+          "A screenshot supplied on 30 November 2026 records a public comment under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and a relative age of one month.",
+          "<q>I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)</q>",
+          "The investigator’s replies express sympathy and report a similar experience in his household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
+          "Original attachment: 1000294381.png. Screenshot destination: public/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png."
+        ],
+        "image": {
+          "src": "/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png",
+          "alt": "YouTube comment describing bullying for liking Seraphine.",
+          "caption": "Player account under Craisze’s October 2026 retrospective. Screenshot supplied 30 November 2026 (1000294381.png)."
+        }
+      },
+      {
         "heading": "Six-year propagation — a dated downstream example",
         "table": {
           "headers": [
@@ -835,6 +923,7 @@ export const pages: ResearchPage[] = [
       }
     ],
     "references": [
+      {"label":"Craisze — original video (11 October 2026)","url":"https://www.youtube.com/watch?v=mFYmIWNxx6w"},
       {
         "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
         "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
@@ -857,6 +946,7 @@ export const pages: ResearchPage[] = [
       }
     ],
     "related": [
+      "seraphine-player-harassment",
       "seraphine-misinformation",
       "seraphine-controversy",
       "seraphine-lore-changes",
@@ -2658,6 +2748,26 @@ export const pages: ResearchPage[] = [
       {"heading":"Dreamsong — official archive and 2016 developer clarification","paragraphs":["<a href=\"https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/\">Riot’s official archived story</a> · <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html\">May 2016 developer Q&A</a> · <a href=\"/skarner-dreamsong/\">Expanded narrative comparison</a>. The source record includes the unnamed survivor, emotional interconnectedness, reciprocal song, healing and hatred.","A <a href=\"https://www.reddit.com/r/loreofleague/comments/jb3jfb\">14 October 2020 r/loreofleague discussion</a> explicitly invokes Dreamsong and the Brackern’s shared singing during debate about Seraphine’s characterisation. It predates several examined influencer videos. The thread is a dated example of community interpretation, not a primary lore source. The currently retrievable search excerpt establishes the Dreamsong reference; the complete thread requires archival recovery."]},
       {"heading":"AI output evidence — Claude, 29 November 2026","paragraphs":["Investigator-supplied screenshot, original attachment 1000293688.png, received 29 November 2026. Claude acknowledges treating a secondary description of Seraphine's stage as a checkable fact and relaying an unsourced wiki formulation as if it resolved the issue.","Evidence category: captured AI output and acknowledgement of earlier errors; screenshot filename: public/OSINT/LLm/claude-seraphine-youtube-video-contamination.png. Binary upload pending. The capture records the visible response.","See <a href=\"/seraphine-misinformation/\">the misinformation and AI source-provenance analysis</a>."]},
       {"heading":"Platform visibility evidence — Reddit, November 2026","paragraphs":["<a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Original r/ShadowBan discussion</a>. Five investigator-supplied screenshots, 1000293696.png–1000293700.png, received 29 November 2026, document the reported restriction, High CQS badge, community profile inspection, reported restoration and related X commentary. Root cause undetermined. Visual evidence upload deferred. X post permalinks are not visible in the screenshots."]},
+      {
+        "heading": "Player harassment — public testimony and Reddit chronology",
+        "paragraphs": [
+          "30 November 2026: screenshot 1000294381.png records a report of bullying in the comments of <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s video</a>. <a href=\"/seraphine-player-harassment/\">Full player harassment evidence register</a>."
+        ],
+        "points": [
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/jl4et7/\">30 October 2020 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/\">6 May 2022 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/11vff99/\">19 March 2023 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/\">8 March 2024 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/\">21 July 2025 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/\">26 December 2025 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/\">30 March 2026 — original Reddit discussion</a>"
+        ],
+        "image": {
+          "src": "/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png",
+          "alt": "YouTube comment describing bullying for liking Seraphine.",
+          "caption": "Player account under Craisze’s October 2026 retrospective. Screenshot supplied 30 November 2026 (1000294381.png)."
+        }
+      },
       { heading: 'Video claims, primary-source gaps and Wikipedia revisions', paragraphs: [
         'The wider audit analyses influencer videos with dated transcripts and timecodes, alongside the League Wiki and Wikipedia revision histories. For a given claim, the important question is which original source supports it and whether intervening summaries accurately preserve its meaning.',
         'The source links below provide the initial documentary trail. For the complete historical claim comparisons, see the original-lore, revision-history and misinformation articles linked from this page.'

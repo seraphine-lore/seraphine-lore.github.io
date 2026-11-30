@@ -183,7 +183,7 @@ The investigation examines how inaccurate historical claims survive, acquire app
 | Six-year propagation | [How Seraphine lore misinformation spread](https://seraphine-lore.github.io/seraphine-misinformation/) |
 | Interactive evidence comparison | [Seven-pillar influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix) |
 | Mobile launch and competition | [Seraphine in Wild Rift](https://seraphine-lore.github.io/seraphine-wild-rift/) |
-| Community consequences | [Seraphine harassment](https://seraphine-lore.github.io/seraphine-harassment/) |
+| Community consequences | [Seraphine player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) |
 | Comparative audience analysis | [Seraphine versus 2XKO](https://seraphine-lore.github.io/seraphine-vs-2xko/) |
 | Commercial context | [Business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Marketing](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) |
 | OG Skarner story and human intermediary | [Dreamsong — nine further narrative parallels](https://seraphine-lore.github.io/skarner-dreamsong/) |
@@ -233,7 +233,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Historical evidence | Seven shared pillars, six-revision register and Brackern advocacy comparison | Interactive revision viewer; source archive and provenance components |
 | Influencer audit | 17 individual video routes, five consolidated creator routes, evidence index and filterable matrix | Review unresolved matrix cells; browser interaction and accessibility checks |
 | Information integrity | Craisze, Google AI, Wikipedia, Claude and Reddit visibility evidence documented | Dedicated AI evidence index, original-source archive and remaining evidence recovery |
-| Community and commercial context | Harassment, Wild Rift, marketing, release and 2XKO comparative articles | Recover individual 2XKO source records, additional harassment evidence and source metadata |
+| Community and commercial context | Player harassment chronology (seven dated Reddit threads, YouTube player account and creator acknowledgements), Wild Rift, marketing, release and 2XKO comparative articles | Recover individual 2XKO source records, additional harassment evidence and source metadata |
 | Website engineering | Static routes, shared layouts, build-time generation, social previews and navigation | Search, shareable finding anchors, regression testing |
 | Technical SEO | Canonicals, sitemap integration, robots.txt, structured data and Search Console verification | Monitor sitemap processing and indexing; review search queries and distinct search intent |
 | League Wiki historical correction | 30 November 2026: corrections reported applied to *The Starry-Eyed Songstress* changelog, including removal of unsupported complicity framing and addition of contemporary primary sources | Record permanent revision link, verify rendering and capture evidence |

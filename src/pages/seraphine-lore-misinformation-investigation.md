@@ -921,6 +921,26 @@ The Brackern's warning predates the public acknowledgements below.
 
 The preceding cross-examinations establish what the influencers presented, what they omitted and how their conclusions compare with Riot's original narrative. Their subsequent public statements establish something further: the hostility was no longer an abstract argument about a fictional character. Influencers themselves reported its consequences, acknowledged the audience incentives surrounding the controversy and, in NickyBoi's case, explicitly acknowledged his contribution to the cycle of hatred.
 
+#### 2020–2026 — first-hand player harassment reports
+
+On 30 November 2026, the investigator supplied screenshot `1000294381.png` of a comment under [Craisze's October 2026 video](https://www.youtube.com/watch?v=mFYmIWNxx6w). The comment displayed six likes and a relative age of one month:
+
+> I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)
+
+The investigator’s replies express sympathy and report a similar experience in his household. The comment appears under the same retrospective that condemns fandom hatred at 20:17–20:26.
+
+| Date | Public player account |
+| --- | --- |
+| 30 October 2020 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/jl4et7/) — Reports champion-select bans, verbal harassment and criticism for buying her skin. |
+| 6 May 2022 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/) — Reports repeated champion-specific toxicity; replies describe teammates banning her when hovered. |
+| 19 March 2023 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/11vff99/) — Reports bans and trolling in normal games; replies describe sexist, homophobic and transphobic comments. |
+| 8 March 2024 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/) — Surviving replies describe sexist insults; original post deleted. |
+| 21 July 2025 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/) — Poster reports sexist abuse and heightened scrutiny when playing Seraphine. |
+| 26 December 2025 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) — Poster reports sexist remarks, sexuality-based insults and gameplay disruption when choosing mid/APC. |
+| 30 March 2026 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/) — Poster reports being singled out as a scapegoat for playing Seraphine. |
+
+[Full player harassment evidence register](/seraphine-player-harassment/). Screenshot destination: `public/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png`.
+
 #### Acknowledging the hatred: TBSkyen and NickyBoi
 
 **TBSkyen — 18 June 2021.** In *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts* (YouTube ID: `htpGH8LQ6tg`), he states at 00:00–00:07:
@@ -1001,7 +1021,7 @@ The expanded seventeen-video evidence sample accumulated approximately 8,211,050
 
 #### Real players, real consequences
 
-[Dedicated Seraphine harassment evidence article](/seraphine-harassment/).
+[Dedicated Seraphine harassment evidence article](/seraphine-player-harassment/).
 
 NickyBoi's 6 January 2022 thread explicitly distinguishes his hatred of a fictional champion from hostility towards her players:
 
@@ -1061,7 +1081,7 @@ The Skooch–NickyBoi relationship provides a concrete example: reciprocal recom
 
 ### Downstream misinformation propagation — Craisze, 11 October 2026
 
-**Video:** *Seraphine Six Years Later: An academic retrospective on how everything went wrong*, Craisze, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes at the 29 November 2026 evidence capture. The description states that the essay was originally written for an aesthetics and storytelling class as part of the creator's master's degree in global cross-media cultures.
+**Video:** [*Seraphine Six Years Later: An academic retrospective on how everything went wrong*](https://www.youtube.com/watch?v=mFYmIWNxx6w), Craisze, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes at the 29 November 2026 evidence capture. The description states that the essay was originally written for an aesthetics and storytelling class as part of the creator's master's degree in global cross-media cultures.
 
 **Hatred left unchecked — six years later.** The original biography of 13 October 2020 states: “The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.” The revised biography of 29 October 2020 states: “Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”
 
