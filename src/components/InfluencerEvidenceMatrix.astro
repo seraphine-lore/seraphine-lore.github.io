@@ -7,7 +7,7 @@ type Status = keyof typeof labels;
 type Cell = [Status, string];
 const cell = (status: Status, detail: string): Cell => [status, detail];
 const unknown = cell('unknown', 'The existing individual audit does not establish the treatment of this source.');
-const uncited = cell('uncited', 'No explicit citation of this particular source is documented in the existing audit.');
+const uncited = cell('uncited', 'No explicit citation of this particular source is documented in the existing audit. For Dreamsong, compare the expanded historical analysis of healing, reciprocity and the human intermediary.');
 const scope = cell('scope', 'This video is principally commercial or marketing context, not a dedicated Runeterra lore audit.');
 const late = cell('unavailable', 'Published after this video; not an omission.');
 const developer = cell('omitted', 'The investigation identifies the relevant late-October developer clarification as absent from the coverage.');
@@ -61,7 +61,7 @@ const creators = [...new Set(videos.map((video) => video.creator))];
       </tbody>
     </table>
   </div>
-  <p><a href="/seraphine-lore-misinformation-investigation/">Full timestamped investigation</a> · <a href="#dreamsong-primary-source-evidence">Seven historical evidence pillars</a></p>
+  <p><a href="/skarner-dreamsong/">Expanded Dreamsong analysis</a> · <a href="/seraphine-standing-room-only/">Standing Room Only</a> · <a href="/seraphine-lore-misinformation-investigation/">Full timestamped investigation</a> · <a href="#dreamsong-primary-source-evidence">Seven historical evidence pillars</a></p>
 </section>
 <script>
   const matrix = document.getElementById('influencer-evidence-matrix');
