@@ -25,7 +25,7 @@ An independent, source-led investigation by a cross-functional product team span
 | Finding | Evidence and significance |
 | --- | --- |
 | Original intent preceded the backlash | Riot's official Champion Insights (12 October 2020) describes empathy, Brackern song and the distinction between inability to rescue and indifference. The original biography followed on 13 October. |
-| OG Skarner and Seraphine share a narrative foundation | Dreamsong (2016), Rayla Heide's May 2016 narrative Q&A and the 2020 developer article establish Skarner's communication difficulty and Seraphine's ability to hear Brackern souls. Heide wrote Dreamsong and contributed to Seraphine's characterisation. The original elegy voice-over gives expression to their suffering; it does not depict physical liberation. |
+| OG Skarner and Seraphine share a narrative foundation | Dreamsong (2016), Rayla Heide's May 2016 narrative Q&A and the 2020 developer article establish Skarner's communication difficulty and Seraphine's ability to hear Brackern souls. Heide wrote Dreamsong and contributed to Seraphine's characterisation. The original elegy voice-over gives expression to their suffering; it does not depict physical liberation. Dreamsong further establishes emotional interconnectedness, reciprocal song, healing, the consequences of rage and an unnamed human intermediary. Standing Room Only depicts reciprocal contact with the crystal and Seraphine’s determination to continue listening. |
 | Riot acknowledged an execution defect | Co-founder Marc Merrill's 28 October statement says disputed material was supposed to have been removed. Jeevun Sidhu's 29 October clarification distinguishes player knowledge from Seraphine's understanding and states she would try to give the Brackern a voice if she knew their situation. He also shared that clarification on Reddit. |
 | Partial revision comparisons obscured material context | Necrit compared two of six changes on 4 November 2020; TBSkyen compared three of six on 27 January 2021. Both comparisons omit #3, #5 and #6: the elegy, hope of hearing the crystal and the inclusive objective of being heard. |
 | Source selection differs from total absence | Skooch's lore comparison omits Champion Insights; NickyBoi (10:07 screenshot; characterisation at 10:47–11:32) and TBSkyen's Part 3 display artwork originating in it without the relevant narrative context. ProGuides explicitly uses its design information but omits the Brackern-rescue explanation, providing a comparatively balanced counterexample. |
@@ -38,7 +38,7 @@ An independent, source-led investigation by a cross-functional product team span
 
 ### Seven historical evidence pillars
 
-1. Skarner's [Dreamsong (2016)](https://leagueoflegends.fandom.com/wiki/Dreamsong): SING, HEAR, SONG, ELEGY.
+1. Skarner's [Dreamsong (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/): SING, HEAR, SONG, ELEGY.
 2. Original Skarner biography and [Rayla Heide's May 2016 narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html).
 3. Riot's [Champion Insights: Seraphine (12 October 2020)](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).
 4. Original Seraphine biography (13 October 2020) and [historical voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History).
@@ -62,7 +62,7 @@ Her original voice-over likewise states:
 
 > The brackern fuel our city, our future. All I can do is **sing** their **elegy**.
 
-Compare Skarner's 2016 [Dreamsong](https://leagueoflegends.fandom.com/wiki/Dreamsong):
+Compare Skarner's 2016 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/):
 
 > I **sing** for my dead kin, so they know what they stole.
 
@@ -148,6 +148,8 @@ The investigation is not a defence of every Riot design decision or an attempt t
 | Community consequences | [Seraphine harassment](https://seraphine-lore.github.io/seraphine-harassment/) |
 | Comparative audience analysis | [Seraphine versus 2XKO](https://seraphine-lore.github.io/seraphine-vs-2xko/) |
 | Commercial context | [Business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Marketing](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) |
+| OG Skarner story and human intermediary | [Dreamsong — nine further narrative parallels](https://seraphine-lore.github.io/skarner-dreamsong/) |
+| Original colour story | [Standing Room Only](https://seraphine-lore.github.io/seraphine-standing-room-only/) |
 | Documentary record | [Source register](https://seraphine-lore.github.io/sources/) |
 
 Consolidated creator examinations and the Craisze retrospective: [Skooch](https://seraphine-lore.github.io/seraphine-skooch/), [Necrit](https://seraphine-lore.github.io/seraphine-necrit/), [TBSkyen](https://seraphine-lore.github.io/seraphine-tbskyen/), [NickyBoi](https://seraphine-lore.github.io/seraphine-nickyboi/), [ProGuides](https://seraphine-lore.github.io/seraphine-proguides/) and [Craisze](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
