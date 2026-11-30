@@ -38,7 +38,7 @@ An independent, source-led investigation by a cross-functional product team span
 | Acknowledged evidence can be discounted | Necrit's colour-story examination narrates personal struggle and altruistic motivation but discounts them in his conclusion. Standing Room Only also establishes the limited scope of Seraphine's intervention and her continuing concern for the crystal. |
 | Attention incentives and player hostility are documented | Skooch acknowledges exploiting the topic for views; TBSkyen describes parasocial monetisation and later reports deleting comments containing slurs or violent insults. NickyBoi's January 2022 thread acknowledges his perceived contribution to the hate cycle and asks people to leave players alone. |
 | Downstream propagation remains observable | Craisze's October 2026 retrospective uses historical influencer clips and Reddit commentary, narrates revised wording as original lore and repeats the personal-fame interpretation. November Google AI captures, the Wikipedia citation audit and Claude's 29 November self-correction document further source-provenance problems. |
-| Dissemination of corrections has its own evidence trail | The November 2026 Reddit visibility incident and the 30 November YouTube correction-list visibility incident are recorded with dated screenshots and original discussion/video links. |
+| Dissemination of corrections has its own evidence trail | The November Reddit restriction recurred after reported restoration. Ten further captures on 30 November preserve removed-post indicators, the Seraphine QA request, historical engagement and contributor achievements. The YouTube correction-list visibility incident is also documented. [Evidence and exhibits](https://seraphine-lore.github.io/seraphine-misinformation/). |
 | Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation in an established market where Mobile Legends already commanded a substantial audience. |
 | Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The selected samples have different accumulation periods. |
 
@@ -136,6 +136,14 @@ Six new screenshots record the investigator’s attempts to post the primary-sou
 The captures also record a separate audience criticism displayed under @typicalphathom, whom the investigator identifies as Golden Doggy. See the [Craisze examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) for the evidence register and six exhibit placements.
 
 Evidence directory: `public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/`. Six image uploads remain pending.
+
+### Reddit visibility recurrence — 30 November 2026
+
+Ten new captures extend the earlier Reddit incident. The account displays 1.5k karma, 440 contributions, 36 achievements and a Top 1% Commenter achievement dated 2 November. The Seraphine investigation QA request and several unrelated posts display removal indicators. The investigator reports a continuing restriction following the earlier reported restoration.
+
+**[Misinformation article and exhibit sequence](https://seraphine-lore.github.io/seraphine-misinformation/)** · [Screenshot manifest and SHA-256 checksums](https://seraphine-lore.github.io/OSINT/reddit-shadowban/manifest.json).
+
+The ten screenshots are registered under `public/OSINT/reddit-shadowban/`; image uploads remain pending.
 
 ## Reference remediation — delivery milestone, 30 November 2026
 

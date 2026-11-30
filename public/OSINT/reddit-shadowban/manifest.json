@@ -1,0 +1,85 @@
+{
+  "captureDate": "2026-11-30",
+  "captures": [
+    {
+      "original": "1000294389.png",
+      "filename": "happened-again-within-a-few-days.png",
+      "deviceTime": "16:06",
+      "title": "Happened again within a few days",
+      "description": "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. A four-day-old r/ShadowBan post carries the Shadowbanned flair, with two displayed votes and two comments.",
+      "sha256": "0b6e0a2bc35cdd309e40d07c15c166cd65cd0c87dfa60b7a508047a474af367c"
+    },
+    {
+      "original": "1000294390.png",
+      "filename": "anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
+      "deviceTime": "16:06",
+      "title": "Seraphine investigation QA and proofreading request",
+      "description": "The five-day-old r/SeraphineMains proofreading request displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon.",
+      "sha256": "1736852c590a506b8f0ca3c19edf8c4212132d80641d8a8f658e9627453493a2"
+    },
+    {
+      "original": "1000294391.png",
+      "filename": "account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
+      "deviceTime": "16:06",
+      "title": "Original shadowban discussion and unrelated gaming post",
+      "description": "The eight-day-old r/ShadowBan discussion displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments.",
+      "sha256": "61497e38282115336ce202b5b5f0a54861dc064098de51945f0347a2084409dd"
+    },
+    {
+      "original": "1000294392.png",
+      "filename": "you-dont-even-know-him-lux.png",
+      "deviceTime": "16:07",
+      "title": "You don't (even) know him — r/lux",
+      "description": "The fourteen-day-old comic post displays a removal icon, 69 votes and 42 comments.",
+      "sha256": "ccda9d90a21d6c0b1074492bb3b4699d539995fd9a31d3709573554c1e3fc996"
+    },
+    {
+      "original": "1000294393.png",
+      "filename": "you-dont-even-know-him-leagueofmemes.png",
+      "deviceTime": "16:07",
+      "title": "You don't (even) know him — r/LeagueOfMemes",
+      "description": "The sixteen-day-old comic post displays a removal icon, 367 votes and 29 comments.",
+      "sha256": "f6e062f94e8789bb47d979464a7edd487d7df5ec2e1e3a7bf693294b057a0636"
+    },
+    {
+      "original": "1000294394.png",
+      "filename": "happy-birthday-seraphine-interesting-implication-people-missed.png",
+      "deviceTime": "16:07",
+      "title": "Happy Birthday Seraphine — original Riot lore",
+      "description": "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured.",
+      "sha256": "eeff3319d55e017d96b1300fb1a3d9ff34b7fb15000c9e7c02aaa6d86c87ea57"
+    },
+    {
+      "original": "1000294395.png",
+      "filename": "sg-sera-has-a-skarner-plushie.png",
+      "deviceTime": "16:07",
+      "title": "SG Sera has a Skarner plushie",
+      "description": "The one-month-old r/SeraphineMains post displays a removal icon, 214 votes and nine comments.",
+      "sha256": "a737026ed79b85cb7794ca4ea0700432ae2889d20cc9f7f919b6a2d8fd6ee197"
+    },
+    {
+      "original": "1000294396.png",
+      "filename": "just-unsubbed-from-leagueofmemes.png",
+      "deviceTime": "16:11",
+      "title": "Just unsubbed from LeagueOfMemes",
+      "description": "The ten-day-old r/JustUnsubbed post is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
+      "sha256": "33cc25348b6ea6daa695177276ff6d6b412b3afef1456ae0cb849e6950f1d721"
+    },
+    {
+      "original": "1000294397.png",
+      "filename": "hopefully-her-goofiness-is-preserved.png",
+      "deviceTime": "16:11",
+      "title": "Hopefully her goofiness is preserved",
+      "description": "A fourteen-day-old r/SeraphineMains comment displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible.",
+      "sha256": "a2d4a233c8d4b9757aad62920154f51ca8a9130dccdaa9ab5aae09b209111c42"
+    },
+    {
+      "original": "1000294399.png",
+      "filename": "building-community-top-commenter-achievements.png",
+      "deviceTime": "16:12",
+      "title": "Building Community — contributor achievements",
+      "description": "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice.",
+      "sha256": "c7a79f1eb733333d2c2697892ffe8e0aebd11404de1c1d9851f8af0254621324"
+    }
+  ]
+}

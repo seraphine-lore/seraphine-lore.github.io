@@ -1232,6 +1232,29 @@ The investigator's X posts document the reported ban, High CQS, 36 achievements,
 
 Original source: [r/ShadowBan discussion](https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg). All five screenshots are retained by the investigator for later visual evidence publication.
 
+##### 30 November 2026 — recurring account restriction and historical engagement
+
+Ten further captures supplied on 30 November 2026, at device times 16:06–16:12, extend the earlier five-screenshot incident record. Following the previously reported restoration, the investigator reports a renewed account restriction and states that the account remains blocked on 30 November.
+
+The profile captures show removal markers on research-related and unrelated posts across several communities. The Seraphine investigation QA and proofreading request is among the affected posts. The captures also preserve historical engagement figures and contributor achievements, including Top 1% Commenter on 2 November.
+
+The recurrence extends the documented difficulty of distributing evidence-based corrections. The earlier community review reported no apparent spam in the investigator’s profile; the current account restriction and the separate reported subreddit modmail mute are recorded as distinct events. The cause of the account restriction remains unidentified.
+
+| Original attachment | Capture | Evidence |
+| --- | --- | --- |
+| `1000294389.png` | 16:06 | [Happened again within a few days](/OSINT/reddit-shadowban/happened-again-within-a-few-days.png) — Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. A four-day-old r/ShadowBan post carries the Shadowbanned flair, with two displayed votes and two comments. |
+| `1000294390.png` | 16:06 | [Seraphine investigation QA and proofreading request](/OSINT/reddit-shadowban/anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png) — The five-day-old r/SeraphineMains proofreading request displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon. |
+| `1000294391.png` | 16:06 | [Original shadowban discussion and unrelated gaming post](/OSINT/reddit-shadowban/account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png) — The eight-day-old r/ShadowBan discussion displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments. |
+| `1000294392.png` | 16:07 | [You don't (even) know him — r/lux](/OSINT/reddit-shadowban/you-dont-even-know-him-lux.png) — The fourteen-day-old comic post displays a removal icon, 69 votes and 42 comments. |
+| `1000294393.png` | 16:07 | [You don't (even) know him — r/LeagueOfMemes](/OSINT/reddit-shadowban/you-dont-even-know-him-leagueofmemes.png) — The sixteen-day-old comic post displays a removal icon, 367 votes and 29 comments. |
+| `1000294394.png` | 16:07 | [Happy Birthday Seraphine — original Riot lore](/OSINT/reddit-shadowban/happy-birthday-seraphine-interesting-implication-people-missed.png) — Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured. |
+| `1000294395.png` | 16:07 | [SG Sera has a Skarner plushie](/OSINT/reddit-shadowban/sg-sera-has-a-skarner-plushie.png) — The one-month-old r/SeraphineMains post displays a removal icon, 214 votes and nine comments. |
+| `1000294396.png` | 16:11 | [Just unsubbed from LeagueOfMemes](/OSINT/reddit-shadowban/just-unsubbed-from-leagueofmemes.png) — The ten-day-old r/JustUnsubbed post is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments. |
+| `1000294397.png` | 16:11 | [Hopefully her goofiness is preserved](/OSINT/reddit-shadowban/hopefully-her-goofiness-is-preserved.png) — A fourteen-day-old r/SeraphineMains comment displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible. |
+| `1000294399.png` | 16:12 | [Building Community — contributor achievements](/OSINT/reddit-shadowban/building-community-top-commenter-achievements.png) — Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice. |
+
+[Full exhibit sequence in the misinformation article](/seraphine-misinformation/) · [Screenshot manifest and checksums](/OSINT/reddit-shadowban/manifest.json). Ten image binaries await upload to `public/OSINT/reddit-shadowban/`.
+
 ### 8. Six years later, the original evidence still exists
 
 The source trail includes Riot's dated original intent article, biography publication, public developer clarifications, historical videos and potentially recoverable wiki revisions. 
