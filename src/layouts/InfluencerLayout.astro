@@ -1,6 +1,7 @@
 ---
 import SiteLayout from './SiteLayout.astro';
 import FeaturedImage from '../components/FeaturedImage.astro';
+import DreamsongEvidence from '../components/DreamsongEvidence.astro';
 import '../styles/report.css';
 const { frontmatter, headings = [] } = Astro.props;
 const isVideo = frontmatter.evidenceKind === 'video';
@@ -10,8 +11,8 @@ const isIndex = frontmatter.evidenceKind === 'video-index';
   <header class="simple-hero report-hero"><div class="container narrow"><p class="eyebrow">{isIndex ? 'YOUTUBE EVIDENCE REGISTER' : isVideo ? `VIDEO EVIDENCE · ${frontmatter.name}` : `INFLUENCER CROSS-EXAMINATION · ${frontmatter.name}`}</p><h1>{frontmatter.h1}</h1><p>{frontmatter.description}</p><FeaturedImage image={frontmatter.featuredImage} /></div></header>
   <div class="container report-shell">
     <nav class="report-related" aria-label="Research navigation"><a href="/">Home</a><a href="/seraphine-lore-misinformation-investigation/">Full investigation</a><a href="/seraphine-original-lore/">Original lore</a><a href="/sources/">Sources</a>{!isIndex && <a href="/seraphine-youtube/">YouTube evidence</a>}</nav>
-    <nav class="report-toc" id="contents" aria-label="On this page"><h2>Evidence contents</h2><ul>{headings.filter((heading: {depth:number})=>heading.depth===2).map((heading: {slug:string;text:string})=><li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul></nav>
-    <article class="report-body"><slot /></article>
+    <nav class="report-toc" id="contents" aria-label="On this page"><h2>Evidence contents</h2><ul><li><a href="#dreamsong-primary-source-evidence">OG Skarner’s Dreamsong and Seraphine — primary-source evidence</a></li>{headings.filter((heading: {depth:number})=>heading.depth===2).map((heading: {slug:string;text:string})=><li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul></nav>
+    <article class="report-body"><DreamsongEvidence /><slot /></article>
     <div class="report-end-link"><a href="#contents">↑ Back to contents</a></div>
   </div>
 </SiteLayout>
