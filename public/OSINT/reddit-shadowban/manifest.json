@@ -81,5 +81,33 @@
       "description": "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice.",
       "sha256": "c7a79f1eb733333d2c2697892ffe8e0aebd11404de1c1d9851f8af0254621324"
     }
-  ]
+  ],
+  "initialIncident": [
+    {
+      "path": "public/OSINT/reddit-shadowban/initial-shadowban-discussion-high-cqs.png",
+      "originalFilename": "1000293696.png",
+      "recordedDate": "2026-11-29"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/community-profile-inspection.png",
+      "originalFilename": "1000293697.png",
+      "recordedDate": "2026-11-29"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/incident-resolved-root-cause-undetermined.png",
+      "originalFilename": "1000293698.png",
+      "recordedDate": "2026-11-29"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/account-ban-notice-22-november.png",
+      "originalFilename": "1000293699.png",
+      "recordedDate": "2026-11-29"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/contributor-history-and-support-tickets.png",
+      "originalFilename": "1000293700.png",
+      "recordedDate": "2026-11-29"
+    }
+  ],
+  "deviceTimeNote": "Device-displayed capture times; post dates marked approximate are derived from relative age labels."
 }

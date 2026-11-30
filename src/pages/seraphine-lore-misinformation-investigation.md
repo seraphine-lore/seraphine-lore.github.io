@@ -331,7 +331,7 @@ Riot also documented why she belonged in Piltover and Zaun, how the region's tec
 
 Yet NickyBoi's 24 October video portrayed her as a narcissistic, selfish sociopath.
 
-**Visual evidence — 10:07 / 18:15:** An investigator-supplied screenshot (30 November 2026; original attachment `1000293780.png`) shows three Seraphine concept designs and their accompanying platform explorations displayed in NickyBoi’s video, during the chapter labelled “LiterallyNoOne - Boondogglery”. The artwork corresponds to the design material identified in Riot’s [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020). [Watch the source frame at 10:07](https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s). Approximately 40 seconds later, the audited 10:47–11:32 segment characterises Seraphine as a narcissistic, selfish sociopath. The screenshot fixes the artwork use to a reproducible timestamp; the sequence strengthens the documented contrast between selected visual material and omitted narrative context. Screenshot destination: `public/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png` (binary pending upload). [Visual exhibit](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Individual video examination](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/).
+**Visual evidence — 10:07 / 18:15:** A screenshot (30 November 2026; original file `1000293780.png`) shows three Seraphine concept designs and their accompanying platform explorations displayed in NickyBoi’s video, during the chapter labelled “LiterallyNoOne - Boondogglery”. The artwork corresponds to the design material identified in Riot’s [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020). [Watch the source frame at 10:07](https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s). Approximately 40 seconds later, the audited 10:47–11:32 segment characterises Seraphine as a narcissistic, selfish sociopath. The screenshot fixes the artwork use to a reproducible timestamp; the sequence strengthens the documented contrast between selected visual material and omitted narrative context. [Visual exhibit](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Individual video examination](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/).
 
 **Plausible deniability — likely intentional selective presentation, based on the documented source overlap:** NickyBoi's video displays concept artwork from Riot's *Champion Insights: Seraphine* (visual capture at **10:07**, followed by the 10:47–11:32 characterisation) while presenting Seraphine as a “narcissistic, selfish sociopath”. The same official article, published twelve days earlier, directly describes her deep empathy, the Brackern souls and their song, her connection to the crystal, and Riot's explicit distinction between being unable to save trapped souls and not caring about them. This is a materially stronger omission than merely failing to discover a separate webpage. On the evidence that he used artwork originating in that article while excluding its directly relevant narrative explanations, intentional selection of favourable material is **likely**. The documented finding is the use of the article’s artwork alongside omission of its narrative explanations. His standing as a League commentator, the article's publication on Riot's official site and the twelve-day interval further weaken an innocent-oversight explanation.
 
@@ -718,7 +718,7 @@ The extended research window, repeated examinations, demonstrated familiarity wi
 
 #### TBSkyen — 18 June 2021: The Seraphine hate is wildly disproportionate
 
-**Video:** TBSkyen Shorts — *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*. Published 18 June 2021. YouTube ID: `htpGH8LQ6tg`. Approximately 936,000 views and 70,000 likes, recorded 29 November 2026 from the investigator's metadata screenshot and supplied timestamped transcript.
+**Video:** TBSkyen Shorts — *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*. Published 18 June 2021. YouTube ID: `htpGH8LQ6tg`. Approximately 936,000 views and 70,000 likes, recorded 29 November 2026 from the video metadata capture and supplied timestamped transcript.
 
 **00:00–00:07 — explicit acknowledgement of toxicity:** “the discourse around her is frankly toxic”.
 
@@ -746,7 +746,7 @@ The June Short therefore documents continued repetition of the career-exploitati
 
 #### TBSkyen — 18 June 2021: Seraphine's lore makes her toothless (Part 2)
 
-**Video:** TBSkyen Shorts — *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*. Published 18 June 2021. Approximately 331,000 views and 24,000 likes, recorded 29 November 2026 from the investigator's metadata screenshot and supplied timestamped transcript.
+**Video:** TBSkyen Shorts — *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*. Published 18 June 2021. Approximately 331,000 views and 24,000 likes, recorded 29 November 2026 from the video metadata capture and supplied timestamped transcript.
 
 **Hatred left unchecked — the satire writes itself.** The original biography of 13 October 2020 states: “The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.” The revised biography of 29 October 2020 states: “Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”
 
@@ -762,13 +762,13 @@ The June Short therefore documents continued repetition of the career-exploitati
 
 **The protest-singer foundations:** On 27 January 2021, he compared only three of six biography revisions. The omitted changes of 29 October 2020 establish the crystal's elegy (#3), “Seraphine hoped the crystal’s voice would be among them.” (#5), and “because to her, everyone deserves to be heard—especially those who are struggling.” (#6). His proposed protest-singer direction builds upon the narrative foundations he omitted. Further political development is a creative preference.
 
-The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined as of the 29 November 2026 capture. Quotations use the supplied transcript, with obvious character and place-name recognition errors normalised.
+The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combined as of the 29 November 2026 capture. Quotations use the timestamped transcript, with obvious character and place-name recognition errors normalised.
 
 [Dedicated Part 2 cross-examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/) · [Part 1 cross-examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/).
 
 #### TBSkyen — 18 June 2021: Seraphine looks out of place in Piltover and Zaun (Part 3)
 
-**Video:** TBSkyen Shorts — *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*. Published 18 June 2021. Approximately 825,000 views and 41,000 likes, recorded 29 November 2026 from the investigator's metadata screenshot. The supplied screenshot at 00:27 captures both the official concept artwork and the acknowledgement of Seraphine's driving motivation.
+**Video:** TBSkyen Shorts — *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*. Published 18 June 2021. Approximately 825,000 views and 41,000 likes, recorded 29 November 2026 from the video metadata capture. The screenshot at 00:27 captures both the official concept artwork and the acknowledgement of Seraphine's driving motivation.
 
 **Hatred left unchecked — the satire writes itself.** The original biography of 13 October 2020 states: “The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.” The revised biography of 29 October 2020 states: “Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”
 
@@ -791,7 +791,7 @@ The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combin
 
 All three Shorts were published on 18 June 2021. TBSkyen identifies Seraphine's altruistic motivation twice on the very day he repeats the career-exploitation interpretation. His criticism conflicts with the altruistic motivation established in the original biography. The original biography of 13 October 2020 states: “because to her, everyone matters—especially those who are struggling.” Her original [voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) states: “The brackern fuel our city, our future. All I can do is sing their elegy.”
 
-**Visual evidence — 00:27 / 00:59:** The 30 November 2026 supplied capture (original attachment 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context. Screenshot destination: `public/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png` (binary pending upload). [Visual exhibit](/seraphine-lore-misinformation-investigation/#tbskyen-part-3-visual-evidence) · [Individual video examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/).
+**Visual evidence — 00:27 / 00:59:** The 30 November 2026 capture (original file 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context. [Visual exhibit](/seraphine-lore-misinformation-investigation/#tbskyen-part-3-visual-evidence) · [Individual video examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/).
 
 **Plausible deniability — the same source-selection pattern as NickyBoi.** At 00:27, the screenshot shows artwork labelled “Official Seraphine concept art”, identified by the investigator as originating from Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020). At 00:29–00:33, TBSkyen remarks: “especially when her concept art shows versions that clearly understand the importance of connecting her to her home culture”. The article containing that artwork also explains Seraphine's empathy, her connection to the Brackern, the importance of their song and the distinction between inability to rescue the trapped souls and indifference towards them. Compare the [NickyBoi cross-examination](/seraphine-nickyboi/). The artwork overlap establishes a shared source for the visual material alongside the omitted narrative context.
 
@@ -923,7 +923,7 @@ The preceding cross-examinations establish what the influencers presented, what 
 
 #### 2020–2026 — first-hand player harassment reports
 
-On 30 November 2026, the investigator supplied screenshot `1000294381.png` of a comment under [Craisze's October 2026 video](https://www.youtube.com/watch?v=mFYmIWNxx6w). The comment displayed six likes and dates approximately to October 2026:
+A 30 November 2026 screenshot (`1000294381.png`) records a comment under [Craisze's October 2026 video](https://www.youtube.com/watch?v=mFYmIWNxx6w). The comment displayed six likes and dates approximately to October 2026:
 
 > I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)
 
@@ -939,9 +939,7 @@ The investigator’s replies express sympathy and report a similar experience in
 | 26 December 2025 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) — Poster reports sexist remarks, sexuality-based insults and gameplay disruption when choosing mid/APC. |
 | 30 March 2026 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/) — Poster reports being singled out as a scapegoat for playing Seraphine. |
 
-[Full player harassment evidence register](/seraphine-player-harassment/). Screenshot destination: `public/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png`.
-
-#### Acknowledging the hatred: TBSkyen and NickyBoi
+[Full player harassment evidence register](/seraphine-player-harassment/). #### Acknowledging the hatred: TBSkyen and NickyBoi
 
 **TBSkyen — 18 June 2021.** In *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts* (YouTube ID: `htpGH8LQ6tg`), he states at 00:00–00:07:
 
@@ -1107,7 +1105,7 @@ The same retrospective thus acknowledges the Brackern's warning, repeats the per
 | 16:38–16:47 | Presents her in-universe lore as fundamentally misaligned with the marketed personality. |
 | 20:17–20:26 | Explicit condemnation of fandom hatred and toxicity. |
 
-**Original versus revised biography.** At 15:03–15:21 the essay describes the account as her original lore whilst narrating the revised elegy wording. The other interconnected revisions — “Seraphine hoped the crystal’s voice would be among them.” (#5) and “because to her, everyone deserves to be heard—especially those who are struggling.” (#6) — do not appear in the supplied transcript.
+**Original versus revised biography.** At 15:03–15:21 the essay describes the account as her original lore whilst narrating the revised elegy wording. The other interconnected revisions — “Seraphine hoped the crystal’s voice would be among them.” (#5) and “because to her, everyone deserves to be heard—especially those who are struggling.” (#6) — do not appear in the timestamped transcript.
 
 **Cross-examination of the personal-gain claim.** Seraphine's original biography explicitly states: “because to her, everyone matters—especially those who are struggling.” Her original voice-over states: “The brackern fuel our city, our future. All I can do is sing their elegy.” Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) was published on 12 October 2020, before the original biography and subsequent backlash. It establishes her empathy, the connection to the Brackern, the distinction between being unable to rescue them and indifference, and explicitly states: “Song is important to the brackern, and that song continues from their crystals.”
 
@@ -1182,7 +1180,7 @@ These results inform the planned independent publication of the investigation an
 
 #### 7.5. Claude — 29 November 2026: secondary framing reproduced as fact
 
-**Evidence record:** Investigator-supplied screenshot of a Claude conversation, received 29 November 2026 (23:15 displayed on device). Original attachment: `1000293688.png`. The visible conversation title is truncated to “Seraphine YouTube vide…”. The specific Claude model and preceding conversation are not established by this capture.
+**Evidence record:** Screenshot of a Claude conversation, recorded 29 November 2026 (23:15 displayed on device). Original file: `1000293688.png`. The visible conversation title is truncated to “Seraphine YouTube vide…”. The specific Claude model and preceding conversation are not established by this capture.
 
 Claude explicitly acknowledges two instances in which it presented secondary framing with unwarranted factual authority:
 
@@ -1196,7 +1194,7 @@ The first acknowledgement is a concrete, contemporary example of an AI response 
 
 This case complements the Google AI Overview captures of 26 November 2026 and the October 2026 Craisze retrospective: secondary interpretations remain present in contemporary explanations of the controversy six years after release. The screenshot documents the AI's acknowledgement; the preceding answers are not visible in this capture.
 
-**Evidence classification:** AI output and self-correction. Screenshot destination: `public/OSINT/LLm/claude-seraphine-youtube-video-contamination.png`. The screenshot is configured for inline display in the [misinformation article](/seraphine-misinformation/) once the binary is uploaded.
+**Evidence classification:** AI output and self-correction. See the [misinformation article](/seraphine-misinformation/).
 
 #### 7.6. Reddit — November 2026: visibility of evidence-based corrections
 

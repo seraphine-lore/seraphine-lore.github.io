@@ -1,0 +1,99 @@
+{
+  "description": "Image file mappings preserved from the research evidence register. Original filenames are included where recorded. This manifest registers paths, not binary availability.",
+  "files": [
+    {
+      "path": "public/OSINT/reddit-shadowban/initial-shadowban-discussion-high-cqs.png",
+      "originalFilename": "1000293696.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/community-profile-inspection.png",
+      "originalFilename": "1000293697.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/incident-resolved-root-cause-undetermined.png",
+      "originalFilename": "1000293698.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/account-ban-notice-22-november.png",
+      "originalFilename": "1000293699.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/contributor-history-and-support-tickets.png",
+      "originalFilename": "1000293700.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/happened-again-within-a-few-days.png",
+      "originalFilename": "1000294389.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
+      "originalFilename": "1000294390.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
+      "originalFilename": "1000294391.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/you-dont-even-know-him-lux.png",
+      "originalFilename": "1000294392.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/you-dont-even-know-him-leagueofmemes.png",
+      "originalFilename": "1000294393.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/happy-birthday-seraphine-interesting-implication-people-missed.png",
+      "originalFilename": "1000294394.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/sg-sera-has-a-skarner-plushie.png",
+      "originalFilename": "1000294395.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/just-unsubbed-from-leagueofmemes.png",
+      "originalFilename": "1000294396.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/hopefully-her-goofiness-is-preserved.png",
+      "originalFilename": "1000294397.png"
+    },
+    {
+      "path": "public/OSINT/reddit-shadowban/building-community-top-commenter-achievements.png",
+      "originalFilename": "1000294399.png"
+    },
+    {
+      "path": "public/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png",
+      "originalFilename": "1000294381.png"
+    },
+    {
+      "path": "public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/01-correction-list-introduction.png"
+    },
+    {
+      "path": "public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/02-correction-list-canonical-history.png"
+    },
+    {
+      "path": "public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/03-correction-list-likeness-chronology.png"
+    },
+    {
+      "path": "public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/04-correction-list-ending.png"
+    },
+    {
+      "path": "public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/05-correction-list-ending-newest.png"
+    },
+    {
+      "path": "public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/06-comment-visibility-incident.png"
+    },
+    {
+      "path": "public/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png",
+      "originalFilename": "1000293780.png"
+    },
+    {
+      "path": "public/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png",
+      "originalFilename": "1000294167.png"
+    },
+    {
+      "path": "public/OSINT/LLm/claude-seraphine-youtube-video-contamination.png",
+      "originalFilename": "1000293688.png"
+    }
+  ]
+}

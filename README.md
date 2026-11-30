@@ -108,7 +108,7 @@ Craisze's [*Seraphine Six Years Later: An academic retrospective on how everythi
 - **15:52–16:02:** Uses a Reddit interpretation to explain the revisions.
 - **20:17–20:26:** Condemns fandom hatred.
 
-The supplied transcript does not explicitly discuss Riot's contrary developer explanations. It also omits two interconnected revisions concerning Seraphine's hope of hearing the crystal and her belief that everyone deserves to be heard. The historical lore claims inherited from YouTube and Reddit must be compared with the original Riot sources.
+The timestamped transcript does not explicitly discuss Riot's contrary developer explanations. It also omits two interconnected revisions concerning Seraphine's hope of hearing the crystal and her belief that everyone deserves to be heard. The historical lore claims inherited from YouTube and Reddit must be compared with the original Riot sources.
 
 This is the mechanism the project examines: circular reporting, source dependency and the risk of treating perceived consensus as proof (argumentum ad populum). The retrospective and October Twitter trend are separate, dated examples of the continuing propagation of the same interpretation.
 
@@ -143,7 +143,7 @@ Ten new captures extend the earlier Reddit incident. The account displays 1.5k k
 
 **[Dedicated Reddit shadowban case study and exhibit sequence](https://seraphine-lore.github.io/seraphine-reddit-shadowban/)** · [Screenshot manifest and SHA-256 checksums](https://seraphine-lore.github.io/OSINT/reddit-shadowban/manifest.json).
 
-The ten screenshots are registered under `public/OSINT/reddit-shadowban/`; image uploads remain pending.
+The evidence manifest is in `public/OSINT/reddit-shadowban/manifest.json`. Image uploads are tracked separately.
 
 ## Reference remediation — delivery milestone, 30 November 2026
 
