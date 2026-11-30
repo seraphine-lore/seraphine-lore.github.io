@@ -231,7 +231,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Workstream | Delivered | Remaining work |
 | --- | --- | --- |
 | Historical evidence | Seven shared pillars, six-revision viewer, ten provenance cards and versioned source archive | — |
-| Influencer audit | 17 video routes, five consolidated creator routes, evidence index and filterable matrix | Further shareable finding anchors |
+| Influencer audit | 17 video routes, five consolidated creator routes, evidence index, filterable matrix and shareable findings | — |
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; dedicated Google AI and Claude evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
 | Website engineering | Static routes, shared layouts, social previews, website-wide search and browser acceptance | Final regression, mobile and accessibility checks |
@@ -248,7 +248,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 ### Remaining delivery sequence
 
-1. Shareable finding anchors and agreed additional research routes.
+1. Agreed additional research routes.
 2. Technical SEO housekeeping.
 3. Final publication housekeeping: image uploads, wiki revision links, link and redirect audit, regression, accessibility and mobile checks, and changelog reconciliation.
 
@@ -258,6 +258,10 @@ This analogy explains the distinction between intent, execution, feedback and re
 - [Primary-source provenance library](https://seraphine-lore.github.io/sources/#primary-source-provenance) — ten source cards, publishers, quotations, historical links and stable source anchors. Selected cards are shared across the influencer evidence pages.
 
 - [Historical primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) — versioned source extracts and all six biography changes, with [archive v1 JSON](https://seraphine-lore.github.io/primary-source-archive/v1.json).
+
+### Shareable evidence findings
+
+Structured research articles use descriptive finding anchors, with the existing numbered section links retained. Markdown reports use Astro’s own heading IDs. Search links directly to indexed findings. The anchor registry preserves assigned IDs and legacy numbers across section reordering.
 
 ### Website-wide evidence search
 

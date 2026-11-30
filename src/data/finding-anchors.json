@@ -1,0 +1,1262 @@
+{
+  "seraphine-ai-misinformation": [
+    {
+      "heading": "AI evidence index",
+      "occurrence": 1,
+      "id": "finding-ai-evidence-index",
+      "legacy": 1
+    },
+    {
+      "heading": "Google Search and AI Overviews — four query records",
+      "occurrence": 1,
+      "id": "finding-google-search-and-ai-overviews-four-query-records",
+      "legacy": 2
+    },
+    {
+      "heading": "Source attribution — influencer commentary versus Riot",
+      "occurrence": 1,
+      "id": "finding-source-attribution-influencer-commentary-versus-riot",
+      "legacy": 3
+    },
+    {
+      "heading": "Claude — recorded acknowledgement, 29 November 2026",
+      "occurrence": 1,
+      "id": "finding-claude-recorded-acknowledgement-29-november-2026",
+      "legacy": 4
+    },
+    {
+      "heading": "Primary-source comparison — two acknowledged errors",
+      "occurrence": 1,
+      "id": "finding-primary-source-comparison-two-acknowledged-errors",
+      "legacy": 5
+    },
+    {
+      "heading": "Six years of source dependency",
+      "occurrence": 1,
+      "id": "finding-six-years-of-source-dependency",
+      "legacy": 6
+    }
+  ],
+  "seraphine-reddit-shadowban": [
+    {
+      "heading": "The irony — evidence-based corrections lose visibility",
+      "occurrence": 1,
+      "id": "finding-the-irony-evidence-based-corrections-lose-visibility",
+      "legacy": 1
+    },
+    {
+      "heading": "November 2026 — initial account restriction and restoration",
+      "occurrence": 1,
+      "id": "finding-november-2026-initial-account-restriction-and-restoration",
+      "legacy": 2
+    },
+    {
+      "heading": "Initial account restriction — High Contributor Quality Score",
+      "occurrence": 1,
+      "id": "finding-initial-account-restriction-high-contributor-quality-score",
+      "legacy": 3
+    },
+    {
+      "heading": "Independent community profile inspection — no apparent spam",
+      "occurrence": 1,
+      "id": "finding-independent-community-profile-inspection-no-apparent-spam",
+      "legacy": 4
+    },
+    {
+      "heading": "Reported restoration — root cause undetermined",
+      "occurrence": 1,
+      "id": "finding-reported-restoration-root-cause-undetermined",
+      "legacy": 5
+    },
+    {
+      "heading": "Account-ban notice — 22 November 2026",
+      "occurrence": 1,
+      "id": "finding-account-ban-notice-22-november-2026",
+      "legacy": 6
+    },
+    {
+      "heading": "Contributor history and support tickets",
+      "occurrence": 1,
+      "id": "finding-contributor-history-and-support-tickets",
+      "legacy": 7
+    },
+    {
+      "heading": "30 November 2026 — recurring Reddit visibility incident",
+      "occurrence": 1,
+      "id": "finding-30-november-2026-recurring-reddit-visibility-incident",
+      "legacy": 8
+    },
+    {
+      "heading": "Happened again within a few days",
+      "occurrence": 1,
+      "id": "finding-happened-again-within-a-few-days",
+      "legacy": 9
+    },
+    {
+      "heading": "Seraphine investigation QA and proofreading request",
+      "occurrence": 1,
+      "id": "finding-seraphine-investigation-qa-and-proofreading-request",
+      "legacy": 10
+    },
+    {
+      "heading": "Original shadowban discussion and unrelated gaming post",
+      "occurrence": 1,
+      "id": "finding-original-shadowban-discussion-and-unrelated-gaming-post",
+      "legacy": 11
+    },
+    {
+      "heading": "You don't (even) know him — r/lux",
+      "occurrence": 1,
+      "id": "finding-you-dont-even-know-him-r-lux",
+      "legacy": 12
+    },
+    {
+      "heading": "You don't (even) know him — r/LeagueOfMemes",
+      "occurrence": 1,
+      "id": "finding-you-dont-even-know-him-r-leagueofmemes",
+      "legacy": 13
+    },
+    {
+      "heading": "Happy Birthday Seraphine — original Riot lore",
+      "occurrence": 1,
+      "id": "finding-happy-birthday-seraphine-original-riot-lore",
+      "legacy": 14
+    },
+    {
+      "heading": "SG Sera has a Skarner plushie",
+      "occurrence": 1,
+      "id": "finding-sg-sera-has-a-skarner-plushie",
+      "legacy": 15
+    },
+    {
+      "heading": "Just unsubbed from LeagueOfMemes",
+      "occurrence": 1,
+      "id": "finding-just-unsubbed-from-leagueofmemes",
+      "legacy": 16
+    },
+    {
+      "heading": "Hopefully her goofiness is preserved",
+      "occurrence": 1,
+      "id": "finding-hopefully-her-goofiness-is-preserved",
+      "legacy": 17
+    },
+    {
+      "heading": "Building Community — contributor achievements",
+      "occurrence": 1,
+      "id": "finding-building-community-contributor-achievements",
+      "legacy": 18
+    }
+  ],
+  "skarner-dreamsong": [
+    {
+      "heading": "Nine further narrative parallels — Dreamsong and Standing Room Only",
+      "occurrence": 1,
+      "id": "finding-nine-further-narrative-parallels-dreamsong-and-standing-room-only",
+      "legacy": 1
+    },
+    {
+      "heading": "Who is the woman in Dreamsong? Rayla Heide’s answer",
+      "occurrence": 1,
+      "id": "finding-who-is-the-woman-in-dreamsong-rayla-heides-answer",
+      "legacy": 2
+    },
+    {
+      "heading": "Dreamsong versus Standing Room Only — reciprocal listening",
+      "occurrence": 1,
+      "id": "finding-dreamsong-versus-standing-room-only-reciprocal-listening",
+      "legacy": 3
+    },
+    {
+      "heading": "Contemporaneous community recognition — October 2020",
+      "occurrence": 1,
+      "id": "finding-contemporaneous-community-recognition-october-2020",
+      "legacy": 4
+    },
+    {
+      "heading": "What #JusticeForSkarner overlooked",
+      "occurrence": 1,
+      "id": "finding-what-justiceforskarner-overlooked",
+      "legacy": 5
+    }
+  ],
+  "seraphine-standing-room-only": [
+    {
+      "heading": "Dreamsong versus Standing Room Only — reciprocal listening",
+      "occurrence": 1,
+      "id": "finding-dreamsong-versus-standing-room-only-reciprocal-listening",
+      "legacy": 1
+    },
+    {
+      "heading": "Individual suffering, determination and limits",
+      "occurrence": 1,
+      "id": "finding-individual-suffering-determination-and-limits",
+      "legacy": 2
+    },
+    {
+      "heading": "Nine further narrative parallels — Dreamsong and Standing Room Only",
+      "occurrence": 1,
+      "id": "finding-nine-further-narrative-parallels-dreamsong-and-standing-room-only",
+      "legacy": 3
+    },
+    {
+      "heading": "Who is the woman in Dreamsong? Rayla Heide’s answer",
+      "occurrence": 1,
+      "id": "finding-who-is-the-woman-in-dreamsong-rayla-heides-answer",
+      "legacy": 4
+    }
+  ],
+  "seraphine-wild-rift": [
+    {
+      "heading": "When did Seraphine arrive in Wild Rift?",
+      "occurrence": 1,
+      "id": "finding-when-did-seraphine-arrive-in-wild-rift",
+      "legacy": 1
+    },
+    {
+      "heading": "Wild Rift entered an established Asian mobile MOBA market",
+      "occurrence": 1,
+      "id": "finding-wild-rift-entered-an-established-asian-mobile-moba-market",
+      "legacy": 2
+    },
+    {
+      "heading": "One character, multiple products and a music campaign",
+      "occurrence": 1,
+      "id": "finding-one-character-multiple-products-and-a-music-campaign",
+      "legacy": 3
+    },
+    {
+      "heading": "Why the Wild Rift context matters to the Seraphine controversy",
+      "occurrence": 1,
+      "id": "finding-why-the-wild-rift-context-matters-to-the-seraphine-controversy",
+      "legacy": 4
+    },
+    {
+      "heading": "Further product comparisons",
+      "occurrence": 1,
+      "id": "finding-further-product-comparisons",
+      "legacy": 5
+    }
+  ],
+  "seraphine-player-harassment": [
+    {
+      "heading": "18 June 2021 — TBSkyen acknowledges toxic discourse",
+      "occurrence": 1,
+      "id": "finding-18-june-2021-tbskyen-acknowledges-toxic-discourse",
+      "legacy": 1
+    },
+    {
+      "heading": "6 January 2022 — NickyBoi’s public acknowledgement",
+      "occurrence": 1,
+      "id": "finding-6-january-2022-nickybois-public-acknowledgement",
+      "legacy": 2
+    },
+    {
+      "heading": "October 2026 — the controversy continues",
+      "occurrence": 1,
+      "id": "finding-october-2026-the-controversy-continues",
+      "legacy": 3
+    },
+    {
+      "heading": "2020–2026 — first-hand Reddit player accounts",
+      "occurrence": 1,
+      "id": "finding-2020-2026-first-hand-reddit-player-accounts",
+      "legacy": 4
+    },
+    {
+      "heading": "November 2026 — a player reports bullying for liking Seraphine",
+      "occurrence": 1,
+      "id": "finding-november-2026-a-player-reports-bullying-for-liking-seraphine",
+      "legacy": 5
+    },
+    {
+      "heading": "Hatred left unchecked — the original Brackern message",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-the-original-brackern-message",
+      "legacy": 6
+    },
+    {
+      "heading": "Evidence, reach and remaining research",
+      "occurrence": 1,
+      "id": "finding-evidence-reach-and-remaining-research",
+      "legacy": 7
+    }
+  ],
+  "seraphine-vs-2xko": [
+    {
+      "heading": "One optional feature versus an entire standalone product",
+      "occurrence": 1,
+      "id": "finding-one-optional-feature-versus-an-entire-standalone-product",
+      "legacy": 1
+    },
+    {
+      "heading": "What Riot officially announced about 2XKO",
+      "occurrence": 1,
+      "id": "finding-what-riot-officially-announced-about-2xko",
+      "legacy": 2
+    },
+    {
+      "heading": "Recorded audience comparison — 12 Seraphine videos versus 14 2XKO videos",
+      "occurrence": 1,
+      "id": "finding-recorded-audience-comparison-12-seraphine-videos-versus-14-2xko-videos",
+      "legacy": 3
+    },
+    {
+      "heading": "The attention economy — whose career benefited?",
+      "occurrence": 1,
+      "id": "finding-the-attention-economy-whose-career-benefited",
+      "legacy": 4
+    },
+    {
+      "heading": "Product feedback, scope and information quality",
+      "occurrence": 1,
+      "id": "finding-product-feedback-scope-and-information-quality",
+      "legacy": 5
+    },
+    {
+      "heading": "Evidence basis and comparison boundaries",
+      "occurrence": 1,
+      "id": "finding-evidence-basis-and-comparison-boundaries",
+      "legacy": 6
+    }
+  ],
+  "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong": [
+    {
+      "heading": "Hatred left unchecked — six years later",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-six-years-later",
+      "legacy": 1
+    },
+    {
+      "heading": "Video evidence — 11 October 2026",
+      "occurrence": 1,
+      "id": "finding-video-evidence-11-october-2026",
+      "legacy": 2
+    },
+    {
+      "heading": "How historical influencer accusations enter the retrospective",
+      "occurrence": 1,
+      "id": "finding-how-historical-influencer-accusations-enter-the-retrospective",
+      "legacy": 3
+    },
+    {
+      "heading": "Original lore versus revised lore — a concrete version error",
+      "occurrence": 1,
+      "id": "finding-original-lore-versus-revised-lore-a-concrete-version-error",
+      "legacy": 4
+    },
+    {
+      "heading": "To build her own fame and success? Compare the primary evidence",
+      "occurrence": 1,
+      "id": "finding-to-build-her-own-fame-and-success-compare-the-primary-evidence",
+      "legacy": 5
+    },
+    {
+      "heading": "Academic marketing criticism versus historical lore evidence",
+      "occurrence": 1,
+      "id": "finding-academic-marketing-criticism-versus-historical-lore-evidence",
+      "legacy": 6
+    },
+    {
+      "heading": "The same irony as TBSkyen — six years later",
+      "occurrence": 1,
+      "id": "finding-the-same-irony-as-tbskyen-six-years-later",
+      "legacy": 7
+    },
+    {
+      "heading": "November 2026 — a player reports bullying for liking Seraphine",
+      "occurrence": 1,
+      "id": "finding-november-2026-a-player-reports-bullying-for-liking-seraphine",
+      "legacy": 8
+    },
+    {
+      "heading": "30 November 2026 — correction-list comment visibility incident",
+      "occurrence": 1,
+      "id": "finding-30-november-2026-correction-list-comment-visibility-incident",
+      "legacy": 9
+    },
+    {
+      "heading": "Correction dissemination exhibit 1 — 15:37",
+      "occurrence": 1,
+      "id": "finding-correction-dissemination-exhibit-1-15-37",
+      "legacy": 10
+    },
+    {
+      "heading": "Correction dissemination exhibit 2 — 15:37",
+      "occurrence": 1,
+      "id": "finding-correction-dissemination-exhibit-2-15-37",
+      "legacy": 11
+    },
+    {
+      "heading": "Correction dissemination exhibit 3 — 15:37",
+      "occurrence": 1,
+      "id": "finding-correction-dissemination-exhibit-3-15-37",
+      "legacy": 12
+    },
+    {
+      "heading": "Correction dissemination exhibit 4 — 15:37",
+      "occurrence": 1,
+      "id": "finding-correction-dissemination-exhibit-4-15-37",
+      "legacy": 13
+    },
+    {
+      "heading": "Correction dissemination exhibit 5 — 15:37",
+      "occurrence": 1,
+      "id": "finding-correction-dissemination-exhibit-5-15-37",
+      "legacy": 14
+    },
+    {
+      "heading": "Correction dissemination exhibit 6 — 15:38",
+      "occurrence": 1,
+      "id": "finding-correction-dissemination-exhibit-6-15-38",
+      "legacy": 15
+    },
+    {
+      "heading": "Six-year propagation — a dated downstream example",
+      "occurrence": 1,
+      "id": "finding-six-year-propagation-a-dated-downstream-example",
+      "legacy": 16
+    },
+    {
+      "heading": "Audience evidence — expanded 17-video sample",
+      "occurrence": 1,
+      "id": "finding-audience-evidence-expanded-17-video-sample",
+      "legacy": 17
+    }
+  ],
+  "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3": [
+    {
+      "heading": "Hatred left unchecked — the satire writes itself",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-the-satire-writes-itself",
+      "legacy": 1
+    },
+    {
+      "heading": "Video evidence — 18 June 2021",
+      "occurrence": 1,
+      "id": "finding-video-evidence-18-june-2021",
+      "legacy": 2
+    },
+    {
+      "heading": "Three Shorts — the same-day contradiction",
+      "occurrence": 1,
+      "id": "finding-three-shorts-the-same-day-contradiction",
+      "legacy": 3
+    },
+    {
+      "heading": "The concept artwork and the original developer article",
+      "occurrence": 1,
+      "id": "finding-the-concept-artwork-and-the-original-developer-article",
+      "legacy": 4
+    },
+    {
+      "heading": "K/DA, regional design and Sona — what Riot actually documented",
+      "occurrence": 1,
+      "id": "finding-k-da-regional-design-and-sona-what-riot-actually-documented",
+      "legacy": 5
+    },
+    {
+      "heading": "The champion designed to address hostility",
+      "occurrence": 1,
+      "id": "finding-the-champion-designed-to-address-hostility",
+      "legacy": 6
+    },
+    {
+      "heading": "The reach of the trilogy",
+      "occurrence": 1,
+      "id": "finding-the-reach-of-the-trilogy",
+      "legacy": 7
+    },
+    {
+      "heading": "Six years later — the same personal-gain interpretation",
+      "occurrence": 1,
+      "id": "finding-six-years-later-the-same-personal-gain-interpretation",
+      "legacy": 8
+    }
+  ],
+  "tbskyen-seraphines-lore-makes-her-toothless-part-2": [
+    {
+      "heading": "Hatred left unchecked — the satire writes itself",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-the-satire-writes-itself",
+      "legacy": 1
+    },
+    {
+      "heading": "Video evidence — 18 June 2021",
+      "occurrence": 1,
+      "id": "finding-video-evidence-18-june-2021",
+      "legacy": 2
+    },
+    {
+      "heading": "Three Shorts — to power whose career?",
+      "occurrence": 1,
+      "id": "finding-three-shorts-to-power-whose-career",
+      "legacy": 3
+    },
+    {
+      "heading": "What TBSkyen himself establishes in Part 2",
+      "occurrence": 1,
+      "id": "finding-what-tbskyen-himself-establishes-in-part-2",
+      "legacy": 4
+    },
+    {
+      "heading": "The protest-singer foundations he omitted",
+      "occurrence": 1,
+      "id": "finding-the-protest-singer-foundations-he-omitted",
+      "legacy": 5
+    },
+    {
+      "heading": "The contradiction — whose career benefited?",
+      "occurrence": 1,
+      "id": "finding-the-contradiction-whose-career-benefited",
+      "legacy": 6
+    },
+    {
+      "heading": "Further reading",
+      "occurrence": 1,
+      "id": "finding-further-reading",
+      "legacy": 7
+    }
+  ],
+  "tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1": [
+    {
+      "heading": "Hatred left unchecked — the satire writes itself",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-the-satire-writes-itself",
+      "legacy": 1
+    },
+    {
+      "heading": "TBSkyen acknowledges the hate train — 18 June 2021",
+      "occurrence": 1,
+      "id": "finding-tbskyen-acknowledges-the-hate-train-18-june-2021",
+      "legacy": 2
+    },
+    {
+      "heading": "Repeating the unsupported personal-gain narrative",
+      "occurrence": 1,
+      "id": "finding-repeating-the-unsupported-personal-gain-narrative",
+      "legacy": 3
+    },
+    {
+      "heading": "Three Shorts — to power whose career?",
+      "occurrence": 1,
+      "id": "finding-three-shorts-to-power-whose-career",
+      "legacy": 4
+    },
+    {
+      "heading": "The three revisions he omitted",
+      "occurrence": 1,
+      "id": "finding-the-three-revisions-he-omitted",
+      "legacy": 5
+    },
+    {
+      "heading": "The satire writes itself: whose career benefited?",
+      "occurrence": 1,
+      "id": "finding-the-satire-writes-itself-whose-career-benefited",
+      "legacy": 6
+    },
+    {
+      "heading": "Hatred left unchecked",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked",
+      "legacy": 7
+    },
+    {
+      "heading": "Further reading",
+      "occurrence": 1,
+      "id": "finding-further-reading",
+      "legacy": 8
+    }
+  ],
+  "league-of-legends-business-model": [
+    {
+      "heading": "What is League of Legends?",
+      "occurrence": 1,
+      "id": "finding-what-is-league-of-legends",
+      "legacy": 1
+    },
+    {
+      "heading": "How does Riot Games make money from League of Legends?",
+      "occurrence": 1,
+      "id": "finding-how-does-riot-games-make-money-from-league-of-legends",
+      "legacy": 2
+    },
+    {
+      "heading": "Champions as fictional characters and commercial products",
+      "occurrence": 1,
+      "id": "finding-champions-as-fictional-characters-and-commercial-products",
+      "legacy": 3
+    },
+    {
+      "heading": "Why this matters to Seraphine’s release",
+      "occurrence": 1,
+      "id": "finding-why-this-matters-to-seraphines-release",
+      "legacy": 4
+    },
+    {
+      "heading": "One optional champion versus a standalone Riot game",
+      "occurrence": 1,
+      "id": "finding-one-optional-champion-versus-a-standalone-riot-game",
+      "legacy": 5
+    }
+  ],
+  "seraphine-marketing-controversy": [
+    {
+      "heading": "Seraphine’s Twitter campaign and parasocial marketing",
+      "occurrence": 1,
+      "id": "finding-seraphines-twitter-campaign-and-parasocial-marketing",
+      "legacy": 1
+    },
+    {
+      "heading": "K/DA ALL OUT Seraphine and the Ultimate skin",
+      "occurrence": 1,
+      "id": "finding-k-da-all-out-seraphine-and-the-ultimate-skin",
+      "legacy": 2
+    },
+    {
+      "heading": "Why was Seraphine compared to Sona?",
+      "occurrence": 1,
+      "id": "finding-why-was-seraphine-compared-to-sona",
+      "legacy": 3
+    },
+    {
+      "heading": "Hatred left unchecked — from the original lore to later commentary",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-from-the-original-lore-to-later-commentary",
+      "legacy": 4
+    },
+    {
+      "heading": "Commercial criticism versus lore misinformation",
+      "occurrence": 1,
+      "id": "finding-commercial-criticism-versus-lore-misinformation",
+      "legacy": 5
+    }
+  ],
+  "seraphine-release-controversy": [
+    {
+      "heading": "Negative perceptions before the champion’s release",
+      "occurrence": 1,
+      "id": "finding-negative-perceptions-before-the-champions-release",
+      "legacy": 1
+    },
+    {
+      "heading": "October 2020 release timeline",
+      "occurrence": 1,
+      "id": "finding-october-2020-release-timeline",
+      "legacy": 2
+    },
+    {
+      "heading": "Riot’s narrative execution and QA failure",
+      "occurrence": 1,
+      "id": "finding-riots-narrative-execution-and-qa-failure",
+      "legacy": 3
+    },
+    {
+      "heading": "Hatred left unchecked — from the original lore to later commentary",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-from-the-original-lore-to-later-commentary",
+      "legacy": 4
+    },
+    {
+      "heading": "From legitimate criticism to misinformation",
+      "occurrence": 1,
+      "id": "finding-from-legitimate-criticism-to-misinformation",
+      "legacy": 5
+    }
+  ],
+  "skarnerphine": [
+    {
+      "heading": "Skarnerphine and the Seraphine–Skarner memes",
+      "occurrence": 1,
+      "id": "finding-skarnerphine-and-the-seraphine-skarner-memes",
+      "legacy": 1
+    },
+    {
+      "heading": "What Riot actually established",
+      "occurrence": 1,
+      "id": "finding-what-riot-actually-established",
+      "legacy": 2
+    },
+    {
+      "heading": "The message against unchecked hatred",
+      "occurrence": 1,
+      "id": "finding-the-message-against-unchecked-hatred",
+      "legacy": 3
+    },
+    {
+      "heading": "Hatred left unchecked — from the original lore to later commentary",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-from-the-original-lore-to-later-commentary",
+      "legacy": 4
+    },
+    {
+      "heading": "How misinformation reinforced the controversy",
+      "occurrence": 1,
+      "id": "finding-how-misinformation-reinforced-the-controversy",
+      "legacy": 5
+    }
+  ],
+  "seraphine-helped-brackern-skarner": [
+    {
+      "heading": "SING, HEAR, SONG, ELEGY — the connection between Dreamsong and Seraphine",
+      "occurrence": 1,
+      "id": "finding-sing-hear-song-elegy-the-connection-between-dreamsong-and-seraphine",
+      "legacy": 1
+    },
+    {
+      "heading": "Nine further narrative parallels — Dreamsong and Standing Room Only",
+      "occurrence": 1,
+      "id": "finding-nine-further-narrative-parallels-dreamsong-and-standing-room-only",
+      "legacy": 2
+    },
+    {
+      "heading": "Who is the woman in Dreamsong? Rayla Heide’s answer",
+      "occurrence": 1,
+      "id": "finding-who-is-the-woman-in-dreamsong-rayla-heides-answer",
+      "legacy": 3
+    },
+    {
+      "heading": "Dreamsong versus Standing Room Only — reciprocal listening",
+      "occurrence": 1,
+      "id": "finding-dreamsong-versus-standing-room-only-reciprocal-listening",
+      "legacy": 4
+    },
+    {
+      "heading": "The original connection to Skarner and his people",
+      "occurrence": 1,
+      "id": "finding-the-original-connection-to-skarner-and-his-people",
+      "legacy": 5
+    },
+    {
+      "heading": "Why song matters to the Brackern",
+      "occurrence": 1,
+      "id": "finding-why-song-matters-to-the-brackern",
+      "legacy": 6
+    },
+    {
+      "heading": "Skarner’s struggle to communicate with humanity — established in 2016",
+      "occurrence": 1,
+      "id": "finding-skarners-struggle-to-communicate-with-humanity-established-in-2016",
+      "legacy": 7
+    },
+    {
+      "heading": "Seraphine’s abilities address Skarner’s fundamental struggle",
+      "occurrence": 1,
+      "id": "finding-seraphines-abilities-address-skarners-fundamental-struggle",
+      "legacy": 8
+    },
+    {
+      "heading": "Could Skarner communicate with Seraphine through her crystal?",
+      "occurrence": 1,
+      "id": "finding-could-skarner-communicate-with-seraphine-through-her-crystal",
+      "legacy": 9
+    },
+    {
+      "heading": "Seraphine carries forward the Brackern’s message against hatred",
+      "occurrence": 1,
+      "id": "finding-seraphine-carries-forward-the-brackerns-message-against-hatred",
+      "legacy": 10
+    },
+    {
+      "heading": "All I can do is sing their elegy",
+      "occurrence": 1,
+      "id": "finding-all-i-can-do-is-sing-their-elegy",
+      "legacy": 11
+    },
+    {
+      "heading": "Three interconnected biography revisions reinforce her purpose",
+      "occurrence": 1,
+      "id": "finding-three-interconnected-biography-revisions-reinforce-her-purpose",
+      "legacy": 12
+    },
+    {
+      "heading": "Was Seraphine motivated by fame or personal gain?",
+      "occurrence": 1,
+      "id": "finding-was-seraphine-motivated-by-fame-or-personal-gain",
+      "legacy": 13
+    },
+    {
+      "heading": "Does using a Brackern crystal necessarily cause suffering?",
+      "occurrence": 1,
+      "id": "finding-does-using-a-brackern-crystal-necessarily-cause-suffering",
+      "legacy": 14
+    },
+    {
+      "heading": "The narrative foundation for a Brackern protest singer",
+      "occurrence": 1,
+      "id": "finding-the-narrative-foundation-for-a-brackern-protest-singer",
+      "legacy": 15
+    },
+    {
+      "heading": "How influencers cherry-picked evidence concerning Seraphine and the Brackern",
+      "occurrence": 1,
+      "id": "finding-how-influencers-cherry-picked-evidence-concerning-seraphine-and-the-brackern",
+      "legacy": 16
+    },
+    {
+      "heading": "Continued cherry-picking following Riot's biography revisions",
+      "occurrence": 1,
+      "id": "finding-continued-cherry-picking-following-riots-biography-revisions",
+      "legacy": 17
+    },
+    {
+      "heading": "Three Shorts — to power whose career?",
+      "occurrence": 1,
+      "id": "finding-three-shorts-to-power-whose-career",
+      "legacy": 18
+    },
+    {
+      "heading": "October 2026 — the same claim six years later",
+      "occurrence": 1,
+      "id": "finding-october-2026-the-same-claim-six-years-later",
+      "legacy": 19
+    },
+    {
+      "heading": "The fundamental contradiction",
+      "occurrence": 1,
+      "id": "finding-the-fundamental-contradiction",
+      "legacy": 20
+    },
+    {
+      "heading": "The irony of #JusticeForSkarner",
+      "occurrence": 1,
+      "id": "finding-the-irony-of-justiceforskarner",
+      "legacy": 21
+    },
+    {
+      "heading": "Further reading",
+      "occurrence": 1,
+      "id": "finding-further-reading",
+      "legacy": 22
+    }
+  ],
+  "seraphine-original-lore": [
+    {
+      "heading": "The official League article omitted from influencer lore criticism",
+      "occurrence": 1,
+      "id": "finding-the-official-league-article-omitted-from-influencer-lore-criticism",
+      "legacy": 1
+    },
+    {
+      "heading": "The biography and the launch",
+      "occurrence": 1,
+      "id": "finding-the-biography-and-the-launch",
+      "legacy": 2
+    },
+    {
+      "heading": "The chronological source record",
+      "occurrence": 1,
+      "id": "finding-the-chronological-source-record",
+      "legacy": 3
+    },
+    {
+      "heading": "Marc Merrill’s original statement",
+      "occurrence": 1,
+      "id": "finding-marc-merrills-original-statement",
+      "legacy": 4
+    },
+    {
+      "heading": "Later retellings and the original source chronology",
+      "occurrence": 1,
+      "id": "finding-later-retellings-and-the-original-source-chronology",
+      "legacy": 5
+    },
+    {
+      "heading": "Why these dates matter",
+      "occurrence": 1,
+      "id": "finding-why-these-dates-matter",
+      "legacy": 6
+    }
+  ],
+  "seraphine-skarner": [
+    {
+      "heading": "What the original material established",
+      "occurrence": 1,
+      "id": "finding-what-the-original-material-established",
+      "legacy": 1
+    },
+    {
+      "heading": "Brackern communication and Seraphine’s knowledge",
+      "occurrence": 1,
+      "id": "finding-brackern-communication-and-seraphines-knowledge",
+      "legacy": 2
+    },
+    {
+      "heading": "Why the voice-over matters",
+      "occurrence": 1,
+      "id": "finding-why-the-voice-over-matters",
+      "legacy": 3
+    },
+    {
+      "heading": "The original Brackern evidence and later interpretations",
+      "occurrence": 1,
+      "id": "finding-the-original-brackern-evidence-and-later-interpretations",
+      "legacy": 4
+    },
+    {
+      "heading": "After the original lore",
+      "occurrence": 1,
+      "id": "finding-after-the-original-lore",
+      "legacy": 5
+    }
+  ],
+  "seraphine-skarner-brackern-retcon": [
+    {
+      "heading": "2016: Skarner needed a human who could hear his people's dreamsong",
+      "occurrence": 1,
+      "id": "finding-2016-skarner-needed-a-human-who-could-hear-his-peoples-dreamsong",
+      "legacy": 1
+    },
+    {
+      "heading": "Dreamsong: healing, hatred and the human intermediary",
+      "occurrence": 1,
+      "id": "finding-dreamsong-healing-hatred-and-the-human-intermediary",
+      "legacy": 2
+    },
+    {
+      "heading": "2020: Seraphine was written to hear the people Skarner was trying to save",
+      "occurrence": 1,
+      "id": "finding-2020-seraphine-was-written-to-hear-the-people-skarner-was-trying-to-save",
+      "legacy": 3
+    },
+    {
+      "heading": "29 October 2020: Jeevun Sidhu confirmed Seraphine’s intended Brackern role",
+      "occurrence": 1,
+      "id": "finding-29-october-2020-jeevun-sidhu-confirmed-seraphines-intended-brackern-role",
+      "legacy": 4
+    },
+    {
+      "heading": "October 2020: #JusticeForSkarner and Riot’s immediate lore revisions",
+      "occurrence": 1,
+      "id": "finding-october-2020-justiceforskarner-and-riots-immediate-lore-revisions",
+      "legacy": 5
+    },
+    {
+      "heading": "2022: Riot still explored continuing the original Skarner storyline",
+      "occurrence": 1,
+      "id": "finding-2022-riot-still-explored-continuing-the-original-skarner-storyline",
+      "legacy": 6
+    },
+    {
+      "heading": "Documented product feedback: the 2022 vote and 2023 Skarner redesign",
+      "occurrence": 1,
+      "id": "finding-documented-product-feedback-the-2022-vote-and-2023-skarner-redesign",
+      "legacy": 7
+    },
+    {
+      "heading": "2023–2024: Riot removed the story's foundation",
+      "occurrence": 1,
+      "id": "finding-2023-2024-riot-removed-the-storys-foundation",
+      "legacy": 8
+    },
+    {
+      "heading": "Hatred left unchecked — from the original lore to later commentary",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-from-the-original-lore-to-later-commentary",
+      "legacy": 9
+    },
+    {
+      "heading": "#JusticeForSkarner: the original Brackern storyline was removed, not resolved",
+      "occurrence": 1,
+      "id": "finding-justiceforskarner-the-original-brackern-storyline-was-removed-not-resolved",
+      "legacy": 10
+    },
+    {
+      "heading": "Chronology: the story before and after",
+      "occurrence": 1,
+      "id": "finding-chronology-the-story-before-and-after",
+      "legacy": 11
+    }
+  ],
+  "seraphine-brackern": [
+    {
+      "heading": "The Brackern connection documented on Riot’s official League website",
+      "occurrence": 1,
+      "id": "finding-the-brackern-connection-documented-on-riots-official-league-website",
+      "legacy": 1
+    },
+    {
+      "heading": "What the original crystal’s song did — and did not — establish",
+      "occurrence": 1,
+      "id": "finding-what-the-original-crystals-song-did-and-did-not-establish",
+      "legacy": 2
+    },
+    {
+      "heading": "The crystal's song versus the personal-gain interpretation",
+      "occurrence": 1,
+      "id": "finding-the-crystals-song-versus-the-personal-gain-interpretation",
+      "legacy": 3
+    },
+    {
+      "heading": "What changed",
+      "occurrence": 1,
+      "id": "finding-what-changed",
+      "legacy": 4
+    }
+  ],
+  "seraphine-lore-changes": [
+    {
+      "heading": "Related influencer cross-examinations",
+      "occurrence": 1,
+      "id": "finding-related-influencer-cross-examinations",
+      "legacy": 1
+    },
+    {
+      "heading": "Six identified changes",
+      "occurrence": 1,
+      "id": "finding-six-identified-changes",
+      "legacy": 2
+    },
+    {
+      "heading": "Hatred left unchecked — the revisions TBSkyen omitted",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-the-revisions-tbskyen-omitted",
+      "legacy": 3
+    },
+    {
+      "heading": "The omitted revisions recur in six-year retrospectives",
+      "occurrence": 1,
+      "id": "finding-the-omitted-revisions-recur-in-six-year-retrospectives",
+      "legacy": 4
+    },
+    {
+      "heading": "What partial retcon comparisons leave out",
+      "occurrence": 1,
+      "id": "finding-what-partial-retcon-comparisons-leave-out",
+      "legacy": 5
+    },
+    {
+      "heading": "The separate voice-line correction",
+      "occurrence": 1,
+      "id": "finding-the-separate-voice-line-correction",
+      "legacy": 6
+    }
+  ],
+  "seraphine-controversy": [
+    {
+      "heading": "Related influencer cross-examinations",
+      "occurrence": 1,
+      "id": "finding-related-influencer-cross-examinations",
+      "legacy": 1
+    },
+    {
+      "heading": "Five threads of criticism",
+      "occurrence": 1,
+      "id": "finding-five-threads-of-criticism",
+      "legacy": 2
+    },
+    {
+      "heading": "The lore criticism is not a single question",
+      "occurrence": 1,
+      "id": "finding-the-lore-criticism-is-not-a-single-question",
+      "legacy": 3
+    },
+    {
+      "heading": "Did Seraphine knowingly exploit Skarner and the Brackern?",
+      "occurrence": 1,
+      "id": "finding-did-seraphine-knowingly-exploit-skarner-and-the-brackern",
+      "legacy": 4
+    },
+    {
+      "heading": "How influencers fuelled Seraphine lore misinformation",
+      "occurrence": 1,
+      "id": "finding-how-influencers-fuelled-seraphine-lore-misinformation",
+      "legacy": 5
+    },
+    {
+      "heading": "Why is Seraphine still controversial years later?",
+      "occurrence": 1,
+      "id": "finding-why-is-seraphine-still-controversial-years-later",
+      "legacy": 6
+    },
+    {
+      "heading": "Hatred left unchecked — the same-day contradiction",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-the-same-day-contradiction",
+      "legacy": 7
+    },
+    {
+      "heading": "From the 2021 trilogy to the 2026 retrospective",
+      "occurrence": 1,
+      "id": "finding-from-the-2021-trilogy-to-the-2026-retrospective",
+      "legacy": 8
+    },
+    {
+      "heading": "When several criticisms become one bandwagon narrative",
+      "occurrence": 1,
+      "id": "finding-when-several-criticisms-become-one-bandwagon-narrative",
+      "legacy": 9
+    }
+  ],
+  "seraphine-misinformation": [
+    {
+      "heading": "Related influencer cross-examinations",
+      "occurrence": 1,
+      "id": "finding-related-influencer-cross-examinations",
+      "legacy": 1
+    },
+    {
+      "heading": "The Riot article published on League’s official website — and omitted from the lore claims",
+      "occurrence": 1,
+      "id": "finding-the-riot-article-published-on-leagues-official-website-and-omitted-from-the-lore-claims",
+      "legacy": 2
+    },
+    {
+      "heading": "Hatred left unchecked — the influencers' own words",
+      "occurrence": 1,
+      "id": "finding-hatred-left-unchecked-the-influencers-own-words",
+      "legacy": 3
+    },
+    {
+      "heading": "TBSkyen and NickyBoi — the same artwork-source pattern",
+      "occurrence": 1,
+      "id": "finding-tbskyen-and-nickyboi-the-same-artwork-source-pattern",
+      "legacy": 4
+    },
+    {
+      "heading": "NickyBoi: concept art used, narrative context excluded",
+      "occurrence": 1,
+      "id": "finding-nickyboi-concept-art-used-narrative-context-excluded",
+      "legacy": 5
+    },
+    {
+      "heading": "Necrit: narrating motivations, then denying them",
+      "occurrence": 1,
+      "id": "finding-necrit-narrating-motivations-then-denying-them",
+      "legacy": 6
+    },
+    {
+      "heading": "T B Skyen: acknowledged intent versus repeated moral accusation",
+      "occurrence": 1,
+      "id": "finding-t-b-skyen-acknowledged-intent-versus-repeated-moral-accusation",
+      "legacy": 7
+    },
+    {
+      "heading": "Skooch: short biography versus K/DA promotion",
+      "occurrence": 1,
+      "id": "finding-skooch-short-biography-versus-k-da-promotion",
+      "legacy": 8
+    },
+    {
+      "heading": "ProGuides: an important counterexample",
+      "occurrence": 1,
+      "id": "finding-proguides-an-important-counterexample",
+      "legacy": 9
+    },
+    {
+      "heading": "Influencer reinforcement, cherry-picking and bandwagon effects",
+      "occurrence": 1,
+      "id": "finding-influencer-reinforcement-cherry-picking-and-bandwagon-effects",
+      "legacy": 10
+    },
+    {
+      "heading": "Six years later — Craisze's academic retrospective",
+      "occurrence": 1,
+      "id": "finding-six-years-later-craiszes-academic-retrospective",
+      "legacy": 11
+    },
+    {
+      "heading": "Further reading — AI misinformation and source provenance",
+      "occurrence": 1,
+      "id": "finding-further-reading-ai-misinformation-and-source-provenance",
+      "legacy": 12
+    },
+    {
+      "heading": "Further reading — Reddit shadowban and correction visibility",
+      "occurrence": 1,
+      "id": "finding-further-reading-reddit-shadowban-and-correction-visibility",
+      "legacy": 13
+    },
+    {
+      "heading": "Read the complete cross-examination",
+      "occurrence": 1,
+      "id": "finding-read-the-complete-cross-examination",
+      "legacy": 14
+    }
+  ],
+  "sources": [
+    {
+      "heading": "Related influencer cross-examinations",
+      "occurrence": 1,
+      "id": "finding-related-influencer-cross-examinations",
+      "legacy": 1
+    },
+    {
+      "heading": "Official League of Legends developer sources omitted from influencer narratives",
+      "occurrence": 1,
+      "id": "finding-official-league-of-legends-developer-sources-omitted-from-influencer-narratives",
+      "legacy": 2
+    },
+    {
+      "heading": "Complete YouTube video evidence register",
+      "occurrence": 1,
+      "id": "finding-complete-youtube-video-evidence-register",
+      "legacy": 3
+    },
+    {
+      "heading": "Historical comparison rules",
+      "occurrence": 1,
+      "id": "finding-historical-comparison-rules",
+      "legacy": 4
+    },
+    {
+      "heading": "Supplementary video evidence — 18 June 2021 trilogy",
+      "occurrence": 1,
+      "id": "finding-supplementary-video-evidence-18-june-2021-trilogy",
+      "legacy": 5
+    },
+    {
+      "heading": "Downstream evidence — October 2026 retrospective",
+      "occurrence": 1,
+      "id": "finding-downstream-evidence-october-2026-retrospective",
+      "legacy": 6
+    },
+    {
+      "heading": "Visual source evidence — NickyBoi, 24 October 2020",
+      "occurrence": 1,
+      "id": "finding-visual-source-evidence-nickyboi-24-october-2020",
+      "legacy": 7
+    },
+    {
+      "heading": "Visual source evidence — TBSkyen Part 3, 18 June 2021",
+      "occurrence": 1,
+      "id": "finding-visual-source-evidence-tbskyen-part-3-18-june-2021",
+      "legacy": 8
+    },
+    {
+      "heading": "Dreamsong — official archive and 2016 developer clarification",
+      "occurrence": 1,
+      "id": "finding-dreamsong-official-archive-and-2016-developer-clarification",
+      "legacy": 9
+    },
+    {
+      "heading": "AI output evidence — Claude, 29 November 2026",
+      "occurrence": 1,
+      "id": "finding-ai-output-evidence-claude-29-november-2026",
+      "legacy": 10
+    },
+    {
+      "heading": "Player harassment — public testimony and Reddit chronology",
+      "occurrence": 1,
+      "id": "finding-player-harassment-public-testimony-and-reddit-chronology",
+      "legacy": 11
+    },
+    {
+      "heading": "YouTube correction dissemination — 30 November 2026",
+      "occurrence": 1,
+      "id": "finding-youtube-correction-dissemination-30-november-2026",
+      "legacy": 12
+    },
+    {
+      "heading": "Reddit shadowban — dedicated incident register",
+      "occurrence": 1,
+      "id": "finding-reddit-shadowban-dedicated-incident-register",
+      "legacy": 13
+    },
+    {
+      "heading": "Video claims, primary-source gaps and Wikipedia revisions",
+      "occurrence": 1,
+      "id": "finding-video-claims-primary-source-gaps-and-wikipedia-revisions",
+      "legacy": 14
+    }
+  ]
+}

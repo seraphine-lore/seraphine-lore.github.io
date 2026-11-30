@@ -1,5 +1,6 @@
 ---
 import SiteLayout from './SiteLayout.astro';
+import MarkdownFindingLinks from '../components/MarkdownFindingLinks.astro';
 import FeaturedImage from '../components/FeaturedImage.astro';
 import DreamsongEvidence from '../components/DreamsongEvidence.astro';
 import InfluencerEvidenceMatrix from '../components/InfluencerEvidenceMatrix.astro';
@@ -16,4 +17,5 @@ const isIndex = frontmatter.evidenceKind === 'video-index';
     <article class="report-body">{isIndex && <InfluencerEvidenceMatrix />}<DreamsongEvidence /><slot /></article>
     <div class="report-end-link"><a href="#contents">↑ Back to contents</a></div>
   </div>
+  <MarkdownFindingLinks />
 </SiteLayout>

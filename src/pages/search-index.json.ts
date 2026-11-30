@@ -2,11 +2,16 @@ import { pages } from '../data/research';
 import { provenance } from '../data/provenance';
 import archive from '../data/archives/primary-sources-v1.json';
 import videos from '../data/videos.json';
+import type { MarkdownInstance } from 'astro';
+import registeredAnchors from '../data/finding-anchors.json';
+import { resolveFindingAnchors } from '../lib/finding-anchors.mjs';
 
 export const prerender = true;
 
 type Entry = { title: string; section: string; kind: string; url: string; body: string };
 const markdown = import.meta.glob<string>('./*.md', { query: '?raw', import: 'default', eager: true });
+const markdownModules = import.meta.glob<MarkdownInstance<Record<string, unknown>>>('./*.md', { eager: true });
+const registry = registeredAnchors as Record<string, { heading: string; occurrence: number; id: string; legacy: number }[]>;
 const videoSlugs = new Set(videos.map(v => v.slug));
 
 function plain(value: string) {
@@ -22,7 +27,7 @@ function field(frontmatter: string, key: string) {
   catch { return value.replace(/^['"]|['"]$/g, ''); }
 }
 
-export function GET() {
+export async function GET() {
   const entries: Entry[] = [];
   const add = (title: string, section: string, kind: string, url: string, body: string) =>
     entries.push({ title: plain(title), section: plain(section), kind, url, body: plain(body) });
@@ -31,9 +36,10 @@ export function GET() {
     const kind = videoSlugs.has(page.slug) ? 'Video audit' : 'Research article';
     const url = '/' + page.slug + '/';
     add(page.title, '', kind, url, page.description + ' ' + page.lead);
+    const anchors = resolveFindingAnchors(page.sections, registry[page.slug] ?? []);
     page.sections.forEach((section, i) => {
       const table = section.table ? [...section.table.headers, ...section.table.rows.flat()].join(' ') : '';
-      add(page.title, section.heading, kind, url + '#section-' + (i + 1),
+      add(page.title, section.heading, kind, url + '#' + anchors[i].id,
         [...(section.paragraphs ?? []), ...(section.points ?? []), table, section.image?.caption ?? ''].join(' '));
     });
   }
@@ -46,6 +52,12 @@ export function GET() {
     const kind = videoSlugs.has(slug) ? 'Video audit' : slug === 'seraphine-youtube' ? 'Video index' : 'Research article';
     const body = match ? raw.slice(match[0].length) : raw;
     add(title, '', kind, '/' + slug + '/', field(frontmatter, 'description') + ' ' + body);
+    const module = markdownModules[path];
+    if (!module) continue;
+    for (const heading of await module.getHeadings()) {
+      if (heading.depth < 2 || heading.depth > 6 || !heading.slug) continue;
+      add(title, heading.text, kind, '/' + slug + '/#' + heading.slug, heading.text);
+    }
   }
 
   for (const source of provenance) {

@@ -7,11 +7,15 @@ import DreamsongEvidence from '../components/DreamsongEvidence.astro';
 import DreamsongNarrativeContext from '../components/DreamsongNarrativeContext.astro';
 import { pages, type ResearchPage } from '../data/research';
 import videos from '../data/videos.json';
+import registeredAnchors from '../data/finding-anchors.json';
+import { resolveFindingAnchors } from '../lib/finding-anchors.mjs';
 export function getStaticPaths() {
   return pages.map((page) => ({ params: { slug: page.slug }, props: { page } }));
 }
 interface Props { page: ResearchPage }
 const { page } = Astro.props;
+const registry = registeredAnchors as Record<string, { heading: string; occurrence: number; id: string; legacy: number }[]>;
+const anchors = resolveFindingAnchors(page.sections, registry[page.slug] ?? []);
 const isRevision = page.slug === 'seraphine-lore-changes';
 const isSources = page.slug === 'sources';
 const isPlatformIncident = ['seraphine-reddit-shadowban', 'seraphine-ai-misinformation'].includes(page.slug);
@@ -36,7 +40,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
       {video ? <a href="#dreamsong-primary-source-evidence">Seven primary-source evidence pillars — OG Skarner and Seraphine</a> : !isPlatformIncident && <a href="#dreamsong-narrative-context">Dreamsong, Seraphine and the human intermediary</a>}
       {isRevision && <a href="#biography-revision-viewer">Interactive biography comparison</a>}
       {isSources && <a href="#primary-source-provenance">Primary-source provenance</a>}
-      {page.sections.map((section, index) => <a href={`#section-${index+1}`}>{section.heading}</a>)}
+      {page.sections.map((section, index) => <a href={`#${anchors[index].id}`}>{section.heading}</a>)}
       <a href="#references">Sources</a>
       <a href="#related">Continue reading</a>
     </aside>
@@ -45,9 +49,9 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
       {isRevision && <BiographyRevisionViewer />}
       {isSources && <SourceProvenance />}
       {page.sections.map((section, index) => (
-        <section class="research-section" id={`section-${index+1}`}>
+        <section class="research-section finding-section" id={`section-${anchors[index].legacy}`}>
           <p class="eyebrow">{String(index+1).padStart(2, '0')}</p>
-          <h2>{section.heading}</h2>
+          <h2 id={anchors[index].id}>{section.heading} <a class="finding-permalink" href={`#${anchors[index].id}`} aria-label={`Link to ${section.heading}`}>#</a></h2>
           {section.paragraphs?.map((paragraph) => <p set:html={paragraph} />)}
           <FeaturedImage image={section.image} />
           {section.points && <ul class="research-points">{section.points.map((point) => <li set:html={point} />)}</ul>}
@@ -79,3 +83,9 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
     </article>
   </div>
 </SiteLayout>
+
+<style>
+  .finding-section h2 { scroll-margin-top: 24px; }
+  .finding-permalink { font-size: .7em; text-decoration: none; margin-inline-start: .3em; }
+  .finding-permalink:hover, .finding-permalink:focus-visible { text-decoration: underline; }
+</style>

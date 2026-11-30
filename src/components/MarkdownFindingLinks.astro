@@ -1,0 +1,13 @@
+---
+---
+<script>
+  for (const heading of document.querySelectorAll<HTMLHeadingElement>('.report-body h2[id], .report-body h3[id], .report-body h4[id], .report-body h5[id], .report-body h6[id]')) {
+    if (heading.querySelector('.finding-permalink')) continue;
+    const link = document.createElement('a');
+    link.className = 'finding-permalink';
+    link.href = '#' + heading.id;
+    link.textContent = '#';
+    link.setAttribute('aria-label', 'Link to ' + heading.textContent?.trim());
+    heading.append(' ', link);
+  }
+</script>

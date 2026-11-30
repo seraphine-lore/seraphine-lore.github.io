@@ -23,3 +23,5 @@
 .report-end-link{display:flex;justify-content:flex-end;border-top:1px solid var(--line);padding-top:26px;margin-top:55px}
 .report-body h2,.report-body h3,.report-body h4,.report-body h5{scroll-margin-top:28px}
 @media(max-width:720px){.report-toc-header{padding:22px 18px}.report-toc-row{grid-template-columns:1fr;gap:16px;padding:20px 18px}.report-toc-title h3{font-size:1.2rem}.report-toc-links{gap:8px}.report-toc-links a{padding:8px 10px}.report-related{gap:9px 17px}}
+
+.report-body .finding-permalink{font-size:.7em;margin-inline-start:.3em;text-decoration:none}.report-body .finding-permalink:hover,.report-body .finding-permalink:focus-visible{text-decoration:underline}
