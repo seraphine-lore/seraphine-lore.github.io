@@ -1,0 +1,78 @@
+{
+  "caseId": "community-culture-it-that-sings",
+  "retrievalDate": "2026-11-30",
+  "classification": "Cultural propagation and controversy-associated punitive imagery; distinct from direct player harassment.",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/",
+      "date": "2021-06",
+      "status": "archived thread retrieved",
+      "findings": [
+        "Artist links MrTalkingTree account",
+        "Skarner community context",
+        "Punitive interpretations in comments"
+      ]
+    },
+    {
+      "url": "https://lolninja.net/2021/06/14/28257/",
+      "date": "2021-06-14",
+      "status": "indexed article retrieved"
+    },
+    {
+      "url": "https://br.millenium.gg/noticias/6672.html",
+      "date": "2021-06-17",
+      "status": "article text retrieved"
+    },
+    {
+      "url": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/",
+      "date": "2026-11-12",
+      "status": "indexed Reddit thread retrieved; direct open cache miss",
+      "observedNetScore": 512,
+      "creatorReplyDate": "2026-11-16",
+      "creatorReply": "That art was one of the main references for making this.",
+      "selectedCommentScores": [
+        38,
+        21,
+        12,
+        2,
+        1
+      ]
+    },
+    {
+      "url": "https://divineskins.gg/Sauronkaiser/it-that-sings",
+      "status": "named in Reddit thread; listing inaccessible; download figures unverified"
+    },
+    {
+      "url": "https://www.sotwe.com/hashtag/ascentgg?lang=id",
+      "status": "third-party X index; primary post not independently retrieved"
+    }
+  ],
+  "captures": [
+    {
+      "filename": "2021-seraphine-skarner-artwork-context.png",
+      "status": "pending capture",
+      "source": "https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/"
+    },
+    {
+      "filename": "2021-seraphine-skarner-punitive-comments.png",
+      "status": "pending capture",
+      "source": "https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/"
+    },
+    {
+      "filename": "2026-it-that-sings-reddit-post-engagement.png",
+      "status": "pending capture",
+      "source": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
+    },
+    {
+      "filename": "2026-it-that-sings-creator-reference-confirmation.png",
+      "status": "pending capture",
+      "source": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
+    },
+    {
+      "filename": "2026-it-that-sings-comment-reception.png",
+      "status": "pending capture",
+      "source": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
+    }
+  ],
+  "notes": "No image bytes or hashes obtained; scores are mutable net scores, not unique user counts. No skin package or artwork redistributed."
+}
