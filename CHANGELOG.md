@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-11-30
 
+- Refine responsive header and homepage hero: prevent navigation overflow, centre the search field and results while retaining the accessible search label, allow hero actions to wrap, and replace the absolutely positioned scroll cue with an in-flow link to the investigation overview — [f719194](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/f71919482557bbc3fb890def043a26e31b54c56b), [ea692ba](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/ea692ba27c223d1a40a41d3dd806c48ac993c435), [cd6f5e4](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/cd6f5e4100ff5c830dc2811a7cf2fb83420bc19e).
+
 - Fix P1 homepage research card layout: render escaped plain-text article descriptions rather than HTML leads containing nested anchors. Preserve complete article links, existing responsive grid and optional featured evidence — [598e812](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/598e812955125dadacac3c89646c3786964078b8).
 
 - Remove the five optional custom-skin screenshots from publication requirements; retain original source URLs, recorded engagement and archival preservation metadata — [de91e0e](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/de91e0ed479c7ac02f487d47fccfbacf93fedc16), [dd98b46](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/dd98b46d6817a19ae061966e8053f2787283c724).
