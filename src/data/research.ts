@@ -825,8 +825,7 @@ export const pages: ResearchPage[] = [
       "seraphine-vs-2xko",
       "seraphine-controversy",
       "seraphine-player-harassment",
-      "seraphine-original-lore"
-    ]
+      "seraphine-original-lore", "seraphine-kda"]
   },
   {
     "slug": "seraphine-player-harassment",
@@ -2257,8 +2256,7 @@ export const pages: ResearchPage[] = [
       "league-of-legends-business-model",
       "seraphine-release-controversy",
       "seraphine-controversy",
-      "seraphine-original-lore"
-    ]
+      "seraphine-original-lore", "seraphine-kda"]
   },
   {
     "slug": "seraphine-release-controversy",
@@ -2864,7 +2862,7 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [ { label: 'Riot — Champion Insights: Seraphine (12 October 2020)', url: insights }, { label: 'Riot — Seraphine publication archive (dated entries)', url: riotArchive }, { label: 'Riot — current Seraphine biography (not a preserved 2020 snapshot)', url: biography }, { label: 'Jeevun Sidhu — original October 2020 statement', url: sidhu } ],
-    related: ["league-of-legends-business-model", "seraphine-marketing-controversy", "seraphine-release-controversy", "seraphine-helped-brackern-skarner", 'seraphine-skarner', 'seraphine-lore-changes', 'sources']
+    related: ["league-of-legends-business-model", "seraphine-marketing-controversy", "seraphine-release-controversy", "seraphine-helped-brackern-skarner", 'seraphine-skarner', 'seraphine-lore-changes', 'sources', "seraphine-champion-insights", "seraphine-personality", "seraphine-voice-lines"]
   },
   {
     slug: 'seraphine-skarner',
@@ -3148,7 +3146,7 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [ {label:'Riot — 12 October developer explanation',url:insights},{label:'Riot — October 2020 Seraphine posts',url:riotArchive},{label:'League Wiki — Seraphine history',url:voiceHistory},{label:'Jeevun Sidhu — developer clarification',url:sidhu},{label:'Surrender at 20 — October 2020 developer posts',url:riotRedPosts} ],
-    related: ["seraphine-helped-brackern-skarner", 'seraphine-original-lore', 'seraphine-skarner', 'sources']
+    related: ["seraphine-helped-brackern-skarner", 'seraphine-original-lore', 'seraphine-skarner', 'sources', "seraphine-voice-lines", "seraphine-personality"]
   },
   {
     slug: 'seraphine-controversy',
@@ -3244,7 +3242,7 @@ export const pages: ResearchPage[] = [
       { label: 'Jeevun Sidhu — 29 October 2020 clarification', url: sidhu },
       { label: 'Wikipedia — Seraphine article and revisions', url: wikipedia }
     ],
-    related: ["league-of-legends-business-model", "seraphine-marketing-controversy", "seraphine-release-controversy", "skarnerphine", "seraphine-helped-brackern-skarner", 'seraphine-original-lore', 'seraphine-lore-changes', 'sources']
+    related: ["league-of-legends-business-model", "seraphine-marketing-controversy", "seraphine-release-controversy", "skarnerphine", "seraphine-helped-brackern-skarner", 'seraphine-original-lore', 'seraphine-lore-changes', 'sources', "seraphine-champion-insights"]
   },
   {
     slug: 'sources',
@@ -3318,6 +3316,438 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [{label:'6 January 2022 — NickyBoi on hostility following his Seraphine video',url:'https://x.com/NickyBoiYT/status/1478992366577012736'},{label:'12 October 2020 — Champion Insights: Seraphine',url:insights},{label:'13 October 2020 — official publication archive',url:riotArchive},{label:'Seraphine biography — official Riot URL',url:biography},{label:'29 October 2020 — Standing Room Only',url:standing},{label:'29 October 2020 — Jeevun Sidhu statement',url:sidhu},{label:'October 2020 — Riot statement collection',url:riotRedPosts},{label:'Historical Seraphine voice lines',url:voiceHistory},{label:'Wikipedia — Seraphine article and edit history',url:wikipedia}],
-    related: ['seraphine-original-lore', 'seraphine-lore-changes', 'seraphine-misinformation']
+    related: ['seraphine-original-lore', 'seraphine-lore-changes', 'seraphine-misinformation', "seraphine-champion-insights", "seraphine-voice-lines"]
+  },
+  {
+    "slug": "seraphine-champion-insights",
+    "title": "Champion Insights: Seraphine — Riot’s Original Developer Explanation (2020)",
+    "description": "Riot’s 12 October 2020 Champion Insights: Seraphine establishes her empathy, Brackern song, regional design and cooperative gameplay before the release controversy.",
+    "eyebrow": "PRIMARY SOURCE · 12 OCTOBER 2020",
+    "lead": "Riot published <em>Champion Insights: Seraphine</em> on its official League of Legends website on 12 October 2020, before the original biography and playable release. The article establishes her empathy, relationship with Brackern song and cooperative gameplay design, contradicting the accusation of knowing exploitation for personal fame.",
+    "sections": [
+      {
+        "heading": "Publication date and development team",
+        "paragraphs": [
+          "Riot Cashmiir published the article on 12 October 2020 at 20:00 UTC. It records contributions from narrative writers Rayla Heide and Daniel Couts, concept artist Anna Nikonova, gameplay designer Jeevun Sidhu and sound designer Jayvon Rymer.",
+          "Read the <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">original Riot publication</a> and the <a href=\"/primary-source-archive/#archive-champion-insights\">historical source archive</a>."
+        ]
+      },
+      {
+        "heading": "A Piltovan Pop Star — Runeterra and K/DA",
+        "paragraphs": [
+          "The article opens by distinguishing the K/DA promotional persona from the Runeterra character. Heide describes her initial pitch as a singer from Piltover and Zaun. Nikonova explains the region’s technology and the platform’s role in making Seraphine’s silhouette distinct and enabling expressive animations.",
+          "<a href=\"/seraphine-kda/\">K/DA and Runeterra — the two settings</a>."
+        ]
+      },
+      {
+        "heading": "Sing Your Soul’s Song — empathy and the Brackern",
+        "paragraphs": [
+          "Heide establishes empathy as the design premise. Couts explains that Seraphine hears Brackern souls through their crystals, connects with one crystal’s song and learns to manage her abilities. Riot explicitly distinguishes her inability to rescue trapped souls from indifference to their suffering.",
+          "The article describes her use of music to connect with others and uplift them. The accusation of knowingly exploiting Brackern suffering for personal fame has no supporting canonical evidence and contradicts the documented characterisation.",
+          "<a href=\"/skarner-dreamsong/\">Dreamsong (2016)</a> · <a href=\"/seraphine-helped-brackern-skarner/\">Brackern advocacy</a>."
+        ]
+      },
+      {
+        "heading": "Music in Action — gameplay cooperation",
+        "paragraphs": [
+          "Sidhu describes designing abilities to encourage teammates to cooperate. Surround Sound benefits nearby allies, while Encore extends when it hits champions, including allies. Riot subsequently confirmed in its 13.21 patch notes that Seraphine was designed for mid lane.",
+          "<a href=\"/seraphine-personality/\">Canonical personality and motivations</a>."
+        ]
+      },
+      {
+        "heading": "Influencer coverage of Champion Insights",
+        "table": {
+          "headers": [
+            "Creator",
+            "Documented source treatment"
+          ],
+          "rows": [
+            [
+              "Skooch — 16 October 2020",
+              "Omitted the article from the K/DA versus Runeterra comparison."
+            ],
+            [
+              "NickyBoi — 24 October 2020",
+              "Displayed concept artwork at 10:07; the characterisation at 10:47–11:32 omitted the article’s empathy and Brackern explanations."
+            ],
+            [
+              "Necrit — October–November 2020",
+              "The lore examinations omit the developer explanation."
+            ],
+            [
+              "TBSkyen — October 2020 and June 2021",
+              "The lore accusation omits the developer explanation; Part 3 displays artwork originating in the article at 00:27."
+            ],
+            [
+              "ProGuides — 24 October 2020",
+              "Used design material but omitted the explanation concerning the trapped souls."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "<a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Compare all 17 videos in the seven-pillar evidence matrix</a>."
+        ]
+      },
+      {
+        "heading": "Wikipedia, search and AI source provenance",
+        "paragraphs": [
+          "The investigation documents the historical six-year omission of Champion Insights from Wikipedia’s article on Seraphine. November 2026 search and AI captures record the visibility of secondary interpretations.",
+          "<a href=\"/seraphine-misinformation/\">Six-year misinformation chronology</a> · <a href=\"/seraphine-ai-misinformation/\">AI evidence index</a>."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Original and revised biography — historical League Wiki record",
+        "url": "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log"
+      },
+      {
+        "label": "Original voice-over — historical League Wiki record",
+        "url": "https://wiki.leagueoflegends.com/en-us/Seraphine/History"
+      },
+      {
+        "label": "Riot — Standing Room Only (29 October 2020)",
+        "url": "https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/"
+      },
+      {
+        "label": "Jeevun Sidhu — 29 October 2020 clarification",
+        "url": "https://twitter.com/JeevunSidhu/status/1321936795597066241"
+      },
+      {
+        "label": "Jeevun Sidhu — Reddit dissemination",
+        "url": "https://www.reddit.com/r/SeraphineMains/comments/jkk42b"
+      },
+      {
+        "label": "Riot — Patch 13.21 (24 October 2023)",
+        "url": "https://www.leagueoflegends.com/en-gb/news/game-updates/patch-13-21-notes/"
+      },
+      {
+        "label": "Riot — Dreamsong (2016)",
+        "url": "https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/"
+      },
+      {
+        "label": "Rayla Heide — May 2016 narrative Q&A",
+        "url": "https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html"
+      }
+    ],
+    "related": [
+      "seraphine-original-lore",
+      "seraphine-personality",
+      "seraphine-voice-lines",
+      "seraphine-kda",
+      "seraphine-misinformation",
+      "sources"
+    ]
+  },
+  {
+    "slug": "seraphine-voice-lines",
+    "title": "Seraphine’s Original Voice Lines — Skarner, Brackern Elegy and the 2020 QA Failure",
+    "description": "Historical Seraphine voice-over, original Brackern elegy, Skarner encounter dialogue and Riot’s October 2020 developer clarifications.",
+    "eyebrow": "HISTORICAL VOICE-OVER · OCTOBER 2020",
+    "lead": "Seraphine’s original dialogue included an elegy for the Brackern and an encounter line offering Skarner their song. Riot acknowledged a QA failure in the released material and clarified the distinction between player knowledge and Seraphine’s understanding.",
+    "sections": [
+      {
+        "heading": "Original Brackern voice lines",
+        "paragraphs": [
+          "The historical <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">League Wiki voice-over record</a> preserves the original dialogue: <q>The brackern fuel our city, our future. All I can do is sing their elegy.</q>",
+          "The original Skarner encounter line reads: <q>I miss your kind too, Skarner. Would you like to hear their song?</q>"
+        ]
+      },
+      {
+        "heading": "Dreamsong — the meaning of song and elegy",
+        "paragraphs": [
+          "Skarner’s 2016 story records his singing for his dead kin and his attempts to communicate their suffering to humans. Rayla Heide’s contemporary Q&A explains the role of the surviving human listener. Champion Insights subsequently establishes Seraphine’s ability to hear Brackern souls and their song.",
+          "<a href=\"/skarner-dreamsong/\">Read the nine-theme Dreamsong comparison</a>."
+        ]
+      },
+      {
+        "heading": "28–29 October 2020 — Riot’s documented QA failure",
+        "paragraphs": [
+          "On 28 October, Marc Merrill acknowledged that disputed material should have been removed from the IP. On 29 October, Jeevun Sidhu explained the difference between the player’s knowledge and the character’s understanding, and stated that Seraphine would try to give the Brackern a voice if she knew what she was dealing with.",
+          "Sidhu also shared the clarification on <a href=\"https://www.reddit.com/r/SeraphineMains/comments/jkk42b\">Reddit</a>. The historical voice-over record documents removal of both lines in patch 10.24. The biography changes on 29 October are a separate record.",
+          "<a href=\"/seraphine-lore-changes/\">Compare all six biography revisions</a>."
+        ]
+      },
+      {
+        "heading": "Voice delivery and original narrative intent",
+        "paragraphs": [
+          "The investigation’s <a href=\"/seraphine-lore-misinformation-investigation/\">original voice-over analysis</a> examines the delivery of the Skarner encounter line against Riot’s documented characterisation. The original developer explanation establishes empathy and Brackern song before the disputed dialogue was addressed.",
+          "The accusation of knowingly exploiting the Brackern for personal fame has no supporting canonical evidence and contradicts the documented motivation."
+        ]
+      },
+      {
+        "heading": "Influencer cross-examination",
+        "paragraphs": [
+          "The original TBSkyen video reframes the Skarner encounter dialogue at 18:08–18:29. Compare the <a href=\"/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/\">13 October 2020 video examination</a>, the <a href=\"/seraphine-tbskyen/\">consolidated TBSkyen audit</a> and the <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">evidence matrix</a>."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Original and revised biography — historical League Wiki record",
+        "url": "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log"
+      },
+      {
+        "label": "Original voice-over — historical League Wiki record",
+        "url": "https://wiki.leagueoflegends.com/en-us/Seraphine/History"
+      },
+      {
+        "label": "Riot — Standing Room Only (29 October 2020)",
+        "url": "https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/"
+      },
+      {
+        "label": "Jeevun Sidhu — 29 October 2020 clarification",
+        "url": "https://twitter.com/JeevunSidhu/status/1321936795597066241"
+      },
+      {
+        "label": "Jeevun Sidhu — Reddit dissemination",
+        "url": "https://www.reddit.com/r/SeraphineMains/comments/jkk42b"
+      },
+      {
+        "label": "Marc Merrill — 28 October 2020 statement",
+        "url": "https://x.com/MarcMerrill/status/1321595282878996482"
+      },
+      {
+        "label": "Riot — Dreamsong (2016)",
+        "url": "https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/"
+      },
+      {
+        "label": "Rayla Heide — May 2016 narrative Q&A",
+        "url": "https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html"
+      },
+      {
+        "label": "October 2020 archived developer statements",
+        "url": "https://www.surrenderat20.net/2020/10/red-post-collection-client-cleanup.html"
+      }
+    ],
+    "related": [
+      "seraphine-champion-insights",
+      "seraphine-lore-changes",
+      "seraphine-helped-brackern-skarner",
+      "seraphine-skarner",
+      "seraphine-personality",
+      "skarner-dreamsong"
+    ]
+  },
+  {
+    "slug": "seraphine-personality",
+    "title": "Seraphine’s Personality and Motivations — Original League of Legends Characterisation",
+    "description": "Seraphine’s canonical empathy, emotional hearing, personal struggles and motivations from Riot’s developer article, original biography and Standing Room Only.",
+    "eyebrow": "CHARACTERISATION · PRIMARY SOURCES",
+    "lead": "Deep empathy is the original design premise of Seraphine’s Runeterra characterisation. Riot’s developer article, biography, dialogue and colour story document her emotional hearing, personal struggles and desire to help others. Accusations of selfishness and knowing Brackern exploitation for personal fame contradict these sources.",
+    "sections": [
+      {
+        "heading": "Empathy — the original design premise",
+        "paragraphs": [
+          "Rayla Heide’s 12 October 2020 <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a> explains that the team designed Seraphine to experience other people’s emotions as music. The article describes her desire to connect with and uplift others.",
+          "<a href=\"/seraphine-champion-insights/\">Read the developer article examination</a>."
+        ]
+      },
+      {
+        "heading": "Original motivation — 13 October 2020",
+        "paragraphs": [
+          "The original biography closes with <q>because to her, everyone matters—especially those who are struggling.</q> The 29 October revision concludes <q>because to her, everyone deserves to be heard—especially those who are struggling.</q>",
+          "<a href=\"/seraphine-lore-changes/\">Read the original and revised biography comparison</a>."
+        ]
+      },
+      {
+        "heading": "Personal struggle and emotional hearing",
+        "paragraphs": [
+          "The original biography establishes childhood distress resulting from overwhelming emotional hearing. Standing Room Only depicts her distress at the divided audience, stage fright and the renewed determination she gains from listening to others.",
+          "<a href=\"/seraphine-standing-room-only/\">Read the colour story examination</a>."
+        ]
+      },
+      {
+        "heading": "Her relationship with the Brackern",
+        "paragraphs": [
+          "Champion Insights describes her connection with a crystal’s song and distinguishes inability to rescue the trapped souls from indifference. Her original dialogue gives expression to their suffering through an elegy. Standing Room Only records reciprocal contact with the crystal and her determination to continue listening.",
+          "Sidhu’s 29 October clarification states that she would try to give the Brackern a voice if she knew their situation.",
+          "<a href=\"/seraphine-helped-brackern-skarner/\">Read the Brackern advocacy evidence</a>."
+        ]
+      },
+      {
+        "heading": "Canonical evidence versus influencer accusations",
+        "table": {
+          "headers": [
+            "Accusation",
+            "Documented source evidence"
+          ],
+          "rows": [
+            [
+              "Selfish sociopath — NickyBoi, 24 October 2020",
+              "Riot’s 12 October developer explanation establishes deep empathy."
+            ],
+            [
+              "No motivation or personal struggle — Necrit, 14 and 18 October 2020",
+              "The original biography establishes emotional distress and an altruistic purpose."
+            ],
+            [
+              "Exploits a Brackern soul to advance her career — TBSkyen and later Craisze",
+              "Original developer explanation, biography, elegy and colour story establish her concern for others and the Brackern."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "<a href=\"/seraphine-nickyboi/\">NickyBoi cross-examination</a> · <a href=\"/seraphine-necrit/\">Necrit cross-examination</a> · <a href=\"/seraphine-tbskyen/\">TBSkyen cross-examination</a>."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Original and revised biography — historical League Wiki record",
+        "url": "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log"
+      },
+      {
+        "label": "Original voice-over — historical League Wiki record",
+        "url": "https://wiki.leagueoflegends.com/en-us/Seraphine/History"
+      },
+      {
+        "label": "Riot — Standing Room Only (29 October 2020)",
+        "url": "https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/"
+      },
+      {
+        "label": "Jeevun Sidhu — 29 October 2020 clarification",
+        "url": "https://twitter.com/JeevunSidhu/status/1321936795597066241"
+      },
+      {
+        "label": "Jeevun Sidhu — Reddit dissemination",
+        "url": "https://www.reddit.com/r/SeraphineMains/comments/jkk42b"
+      }
+    ],
+    "related": [
+      "seraphine-champion-insights",
+      "seraphine-original-lore",
+      "seraphine-voice-lines",
+      "seraphine-standing-room-only",
+      "seraphine-helped-brackern-skarner",
+      "seraphine-misinformation"
+    ]
+  },
+  {
+    "slug": "seraphine-kda",
+    "title": "K/DA Seraphine — Original Runeterra Lore, ALL OUT Skin and Wild Rift Launch",
+    "description": "The distinction between K/DA Seraphine and Runeterra Seraphine, the 2020 ALL OUT Ultimate skin, music campaign and Wild Rift release chronology.",
+    "eyebrow": "PRODUCT AND MARKETING · OCTOBER 2020",
+    "lead": "K/DA Seraphine is Riot’s alternative fictional music persona. Champion Insights, published on 12 October 2020, explicitly distinguishes that persona from the original Runeterra character. The K/DA campaign coincided with Riot’s PC champion release and Wild Rift regional launch.",
+    "sections": [
+      {
+        "heading": "K/DA Seraphine versus Runeterra Seraphine",
+        "paragraphs": [
+          "Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a> distinguishes the musician seen in the social media campaign from the Piltovan singer. The Runeterra narrative establishes emotional hearing, empathy and connection with Brackern song; the K/DA campaign follows a musician’s career from bedroom producer to collaborator with the virtual pop group."
+        ]
+      },
+      {
+        "heading": "K/DA ALL OUT — Ultimate skin and mission progression",
+        "paragraphs": [
+          "Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/game-updates/k-da-all-out-seraphine-ultimate-skin-explainer/\">12 October 2020 skin explainer</a> announced the 3,250 RP Ultimate skin. The purchase starts with the Indie form; completing three missions unlocks Rising Star, followed by two further missions to unlock Superstar. Once unlocked, the forms can be selected at champion selection. The purchase also includes earnable profile cosmetics."
+        ]
+      },
+      {
+        "heading": "October 2020 — PC, music and mobile chronology",
+        "table": {
+          "headers": [
+            "Date",
+            "Event"
+          ],
+          "rows": [
+            [
+              "12 October",
+              "Champion Insights and Ultimate skin explainer published."
+            ],
+            [
+              "13 October",
+              "Original Runeterra biography published."
+            ],
+            [
+              "22–27 October (PT)",
+              "Wild Rift temporary champion test includes Seraphine."
+            ],
+            [
+              "27–28 October",
+              "Wild Rift regional open beta in seven Asian markets."
+            ],
+            [
+              "28 October",
+              "K/DA MORE music video."
+            ],
+            [
+              "29 October",
+              "PC champion release and Wild Rift champion overview."
+            ],
+            [
+              "30 October (UTC)",
+              "Wild Rift K/DA ALL OUT event begins."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "<a href=\"/seraphine-wild-rift/\">Wild Rift and Mobile Legends market context</a>."
+        ]
+      },
+      {
+        "heading": "Mobile Legends and the Asian mobile MOBA market",
+        "paragraphs": [
+          "Wild Rift entered a market in which Mobile Legends: Bang Bang already had an established audience. Moonton’s company history records one billion cumulative downloads and peak monthly active users exceeding 100 million in October 2020.",
+          "<a href=\"/seraphine-wild-rift/\">Read the regional launch and competition evidence</a> · <a href=\"/league-of-legends-business-model/\">League’s free-to-play business model</a>."
+        ]
+      },
+      {
+        "heading": "The marketing controversy and historical lore",
+        "paragraphs": [
+          "The investigation documents criticism of the social media campaign and launch skin separately from the canonically unsupported accusation of knowing Brackern exploitation. Skooch’s 16 October comparison omits Riot’s original developer article, which was published four days earlier.",
+          "<a href=\"/skooch-how-seraphine-got-worse/\">Read Skooch’s 16 October cross-examination</a> · <a href=\"/seraphine-marketing-controversy/\">Marketing controversy evidence</a>."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Champion Insights (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Riot — K/DA ALL OUT Ultimate skin explainer (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/game-updates/k-da-all-out-seraphine-ultimate-skin-explainer/"
+      },
+      {
+        "label": "Riot — Wild Rift regional open beta",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/welcome-to-regional-open-beta/"
+      },
+      {
+        "label": "Riot — Wild Rift patch 1.0",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-1-0/"
+      },
+      {
+        "label": "Riot — Wild Rift K/DA ALL OUT event trailer",
+        "url": "https://www.youtube.com/watch?v=7ou1SsXl2D4"
+      },
+      {
+        "label": "Moonton — company history",
+        "url": "https://en.moonton.com/about/index.html"
+      },
+      {
+        "label": "Riot — Seraphine publication chronology",
+        "url": "https://www.leagueoflegends.com/en-us/news/tags/seraphine/"
+      }
+    ],
+    "related": [
+      "seraphine-champion-insights",
+      "seraphine-personality",
+      "seraphine-wild-rift",
+      "seraphine-marketing-controversy",
+      "league-of-legends-business-model",
+      "seraphine-release-controversy"
+    ]
   }
 ];

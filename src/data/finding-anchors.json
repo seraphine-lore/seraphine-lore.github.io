@@ -1258,5 +1258,139 @@
       "id": "finding-video-claims-primary-source-gaps-and-wikipedia-revisions",
       "legacy": 14
     }
+  ],
+  "seraphine-champion-insights": [
+    {
+      "heading": "Publication date and development team",
+      "occurrence": 1,
+      "id": "finding-publication-date-and-development-team",
+      "legacy": 1
+    },
+    {
+      "heading": "A Piltovan Pop Star — Runeterra and K/DA",
+      "occurrence": 1,
+      "id": "finding-a-piltovan-pop-star-runeterra-and-k-da",
+      "legacy": 2
+    },
+    {
+      "heading": "Sing Your Soul’s Song — empathy and the Brackern",
+      "occurrence": 1,
+      "id": "finding-sing-your-souls-song-empathy-and-the-brackern",
+      "legacy": 3
+    },
+    {
+      "heading": "Music in Action — gameplay cooperation",
+      "occurrence": 1,
+      "id": "finding-music-in-action-gameplay-cooperation",
+      "legacy": 4
+    },
+    {
+      "heading": "Influencer coverage of Champion Insights",
+      "occurrence": 1,
+      "id": "finding-influencer-coverage-of-champion-insights",
+      "legacy": 5
+    },
+    {
+      "heading": "Wikipedia, search and AI source provenance",
+      "occurrence": 1,
+      "id": "finding-wikipedia-search-and-ai-source-provenance",
+      "legacy": 6
+    }
+  ],
+  "seraphine-voice-lines": [
+    {
+      "heading": "Original Brackern voice lines",
+      "occurrence": 1,
+      "id": "finding-original-brackern-voice-lines",
+      "legacy": 1
+    },
+    {
+      "heading": "Dreamsong — the meaning of song and elegy",
+      "occurrence": 1,
+      "id": "finding-dreamsong-the-meaning-of-song-and-elegy",
+      "legacy": 2
+    },
+    {
+      "heading": "28–29 October 2020 — Riot’s documented QA failure",
+      "occurrence": 1,
+      "id": "finding-28-29-october-2020-riots-documented-qa-failure",
+      "legacy": 3
+    },
+    {
+      "heading": "Voice delivery and original narrative intent",
+      "occurrence": 1,
+      "id": "finding-voice-delivery-and-original-narrative-intent",
+      "legacy": 4
+    },
+    {
+      "heading": "Influencer cross-examination",
+      "occurrence": 1,
+      "id": "finding-influencer-cross-examination",
+      "legacy": 5
+    }
+  ],
+  "seraphine-personality": [
+    {
+      "heading": "Empathy — the original design premise",
+      "occurrence": 1,
+      "id": "finding-empathy-the-original-design-premise",
+      "legacy": 1
+    },
+    {
+      "heading": "Original motivation — 13 October 2020",
+      "occurrence": 1,
+      "id": "finding-original-motivation-13-october-2020",
+      "legacy": 2
+    },
+    {
+      "heading": "Personal struggle and emotional hearing",
+      "occurrence": 1,
+      "id": "finding-personal-struggle-and-emotional-hearing",
+      "legacy": 3
+    },
+    {
+      "heading": "Her relationship with the Brackern",
+      "occurrence": 1,
+      "id": "finding-her-relationship-with-the-brackern",
+      "legacy": 4
+    },
+    {
+      "heading": "Canonical evidence versus influencer accusations",
+      "occurrence": 1,
+      "id": "finding-canonical-evidence-versus-influencer-accusations",
+      "legacy": 5
+    }
+  ],
+  "seraphine-kda": [
+    {
+      "heading": "K/DA Seraphine versus Runeterra Seraphine",
+      "occurrence": 1,
+      "id": "finding-k-da-seraphine-versus-runeterra-seraphine",
+      "legacy": 1
+    },
+    {
+      "heading": "K/DA ALL OUT — Ultimate skin and mission progression",
+      "occurrence": 1,
+      "id": "finding-k-da-all-out-ultimate-skin-and-mission-progression",
+      "legacy": 2
+    },
+    {
+      "heading": "October 2020 — PC, music and mobile chronology",
+      "occurrence": 1,
+      "id": "finding-october-2020-pc-music-and-mobile-chronology",
+      "legacy": 3
+    },
+    {
+      "heading": "Mobile Legends and the Asian mobile MOBA market",
+      "occurrence": 1,
+      "id": "finding-mobile-legends-and-the-asian-mobile-moba-market",
+      "legacy": 4
+    },
+    {
+      "heading": "The marketing controversy and historical lore",
+      "occurrence": 1,
+      "id": "finding-the-marketing-controversy-and-historical-lore",
+      "legacy": 5
+    }
   ]
 }

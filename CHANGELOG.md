@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-11-30
 
+- Add dedicated Champion Insights, original voice-over, canonical personality and K/DA research routes; register stable finding anchors and connect related evidence, navigation and provenance.
+
 - Document established findings, Jira-style delivery framework and current technical backlog in README — [fb5e745](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/fb5e7457a9be0f36b1cc16232bbb5b9c7f4a435a).
 - Make Sidhu’s Reddit dissemination and relevance explicit across YouTube evidence pages — [c129465](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/c12946510049cc5e4009ec52406af038df981bb3).
 - Cross-reference mobile launch and harassment in the main investigation — [86a5e85](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/86a5e853709c6d9a470decc0f40600168fe14251).

@@ -235,6 +235,10 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | Complete investigation | [Six years of influencer narratives](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) |
 | All individual video examinations | [YouTube evidence index](https://seraphine-lore.github.io/seraphine-youtube/) |
 | Original 2020 sources | [Seraphine's original lore](https://seraphine-lore.github.io/seraphine-original-lore/) |
+| Original developer explanation | [Champion Insights: Seraphine — Riot’s Original Developer Explanation (2020)](https://seraphine-lore.github.io/seraphine-champion-insights/) |
+| Historical voice-over | [Seraphine’s Original Voice Lines — Skarner, Brackern Elegy and the 2020 QA Failure](https://seraphine-lore.github.io/seraphine-voice-lines/) |
+| Canonical personality | [Seraphine’s Personality and Motivations — Original League of Legends Characterisation](https://seraphine-lore.github.io/seraphine-personality/) |
+| K/DA and Runeterra | [K/DA Seraphine — Original Runeterra Lore, ALL OUT Skin and Wild Rift Launch](https://seraphine-lore.github.io/seraphine-kda/) |
 | Historical version comparison | [Six biography revisions](https://seraphine-lore.github.io/seraphine-lore-changes/) |
 | Brackern and Skarner | [Seraphine's Brackern advocacy](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/) |
 | Product and narrative consequences | [The Skarner and Brackern retcon](https://seraphine-lore.github.io/seraphine-skarner-brackern-retcon/) |
@@ -295,7 +299,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; dedicated Google AI and Claude evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
 | Website engineering | Static routes, shared layouts, social previews, website-wide search and browser acceptance | Final regression, mobile and accessibility checks |
-| Technical SEO | Canonicals, sitemap, robots.txt and structured data | Favicon, search indexing and agreed dedicated research routes |
+| Technical SEO | Canonicals, sitemap, robots.txt, structured data and four dedicated research routes | Favicon and search indexing |
 | Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted | Verify permanent revisions |
 | Evidence publication | Evidence registers, image placements and manifests | Upload original images, check links and redirects, reconcile changelog |
 
@@ -308,9 +312,8 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 ### Remaining delivery sequence
 
-1. Agreed additional research routes.
-2. Technical SEO housekeeping.
-3. Final publication housekeeping: image uploads, wiki revision links, link and redirect audit, regression, accessibility and mobile checks, and changelog reconciliation.
+1. Technical SEO housekeeping.
+2. Final publication housekeeping: image uploads, wiki revision links, link and redirect audit, regression, accessibility and mobile checks, and changelog reconciliation.
 
 ### Historical lore comparison and primary-source provenance
 
