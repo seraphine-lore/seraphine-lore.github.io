@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-11-30
 
+- Document the 2021–2026 It That Sings custom-skin cultural-propagation case: original artwork, punitive community reactions, international media coverage, explicit creator source acknowledgement, Reddit engagement snapshot and deferred OSINT exhibits. Integrate a dedicated research route, harassment and misinformation cross-references, source register, main report, README and permanent finding anchors — [f640e93](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/f640e93b9fa7a5fe9df073e603c39ab714cc86c9), [091bd73](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/091bd733183f29ed86dec6fe8096e2f87f4ed1ff), [91e8e50](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/91e8e5009134503d3e035f4e62de9bafb5399f39), [8ce3b3c](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/8ce3b3c0b03ce42ddb6aadb3732d04c8a773e255), [4328d1d](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/4328d1d8a7487dcbc465cc5271428191cc359327).
+
 - Fix the shared desktop footer with a full-width introduction and responsive grouped research navigation; retain all 34 internal links and the existing mobile layout — [9280c71](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/9280c71a4304cd15091c5caf7c06aa12d9ffcc87).
 
 - Highlight the harassment of real, sentient players and the wider propagation of misinformation in the README opening paragraph — [5c9694d](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/5c9694d7ac324f8adabd224194343d65dfc2a0a1).
