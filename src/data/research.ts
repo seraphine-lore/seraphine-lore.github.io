@@ -4230,7 +4230,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "The 2021 comments that portray Seraphine as individually responsible for Brackern deaths conflict with the historical evidence: Camille’s biography places the harvesting of crystals generations earlier; Riot’s 12 October 2020 Champion Insights establishes empathy and distinguishes inability to rescue the souls from indifference; Seraphine’s original elegy and revised biography connect her song with remembrance of suffering.",
           "The revised biography describes the crystal’s elegy as a warning about what hatred left unchecked could accomplish. This is the thematic contrast with the punitive interpretations recorded here. Read the <a href=\"/seraphine-helped-brackern-skarner/\">Brackern advocacy evidence</a>, <a href=\"/seraphine-lore-changes/\">six biography revisions</a> and <a href=\"/seraphine-misinformation/\">six-year misinformation propagation analysis</a>.",
-          "Evidence register: <a href=\"/OSINT/community-culture/manifest.json\">source and deferred screenshot manifest</a>. Original images are not embedded; documentary screenshots remain pending capture."
+          "Evidence register: <a href=\"/OSINT/community-culture/manifest.json\">source provenance manifest</a>. Original images are not reproduced; the linked source records provide the publication evidence. Screenshots are optional archival preservation only."
         ]
       }
     ],
