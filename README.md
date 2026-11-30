@@ -1,4 +1,6 @@
-# HUNTtheTRUTH — Seraphine Lore Misinformation Investigation
+# Seraphine Lore – HUNTtheTRUTH
+
+Seraphine lore misinformation investigation.
 
 **The Truth Is Never What It Seems.**
 
