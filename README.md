@@ -188,6 +188,7 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | Commercial context | [Business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Marketing](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) |
 | OG Skarner story and human intermediary | [Dreamsong — nine further narrative parallels](https://seraphine-lore.github.io/skarner-dreamsong/) |
 | Original colour story | [Standing Room Only](https://seraphine-lore.github.io/seraphine-standing-room-only/) |
+| Historical source archive | [Versioned primary-source records and JSON download](https://seraphine-lore.github.io/primary-source-archive/) |
 | Documentary record | [Source register](https://seraphine-lore.github.io/sources/) |
 
 Consolidated creator examinations and the Craisze retrospective: [Skooch](https://seraphine-lore.github.io/seraphine-skooch/), [Necrit](https://seraphine-lore.github.io/seraphine-necrit/), [TBSkyen](https://seraphine-lore.github.io/seraphine-tbskyen/), [NickyBoi](https://seraphine-lore.github.io/seraphine-nickyboi/), [ProGuides](https://seraphine-lore.github.io/seraphine-proguides/) and [Craisze](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
@@ -228,7 +229,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 | Workstream | Delivered | Remaining work |
 | --- | --- | --- |
-| Historical evidence | Seven shared pillars, six-revision viewer and ten provenance cards | Historical primary-source archive |
+| Historical evidence | Seven shared pillars, six-revision viewer, ten provenance cards and versioned source archive | — |
 | Influencer audit | 17 video routes, five consolidated creator routes, evidence index and filterable matrix | Further shareable finding anchors |
 | Information integrity | Craisze, Google AI, Wikipedia, Claude, Reddit and YouTube visibility evidence | Dedicated AI evidence index |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
@@ -246,15 +247,16 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 ### Remaining delivery sequence
 
-1. Historical primary-source archive.
-2. Dedicated AI evidence index, shareable finding anchors and agreed additional research routes.
-3. Technical SEO housekeeping.
-4. Final publication housekeeping: image uploads, wiki revision links, link and redirect audit, regression, accessibility and mobile checks, and changelog reconciliation.
+1. Dedicated AI evidence index, shareable finding anchors and agreed additional research routes.
+2. Technical SEO housekeeping.
+3. Final publication housekeeping: image uploads, wiki revision links, link and redirect audit, regression, accessibility and mobile checks, and changelog reconciliation.
 
 ### Historical lore comparison and primary-source provenance
 
 - [Interactive six-revision biography viewer](https://seraphine-lore.github.io/seraphine-lore-changes/#biography-revision-viewer) — original versus revised wording, word-level highlighting, individual revision anchors and Necrit/TBSkyen coverage.
 - [Primary-source provenance library](https://seraphine-lore.github.io/sources/#primary-source-provenance) — ten source cards, publishers, quotations, historical links and stable source anchors. Selected cards are shared across the influencer evidence pages.
+
+- [Historical primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) — versioned source extracts and all six biography changes, with [archive v1 JSON](https://seraphine-lore.github.io/primary-source-archive/v1.json).
 
 ### Website-wide evidence search
 

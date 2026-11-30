@@ -1,5 +1,6 @@
 import { pages } from '../data/research';
 import { provenance } from '../data/provenance';
+import archive from '../data/archives/primary-sources-v1.json';
 import videos from '../data/videos.json';
 
 export const prerender = true;
@@ -50,6 +51,15 @@ export function GET() {
   for (const source of provenance) {
     add(source.title, source.date, 'Primary source', '/sources/#source-' + source.id,
       [source.author, source.publisher, source.kind, source.quote ?? '', source.significance].join(' '));
+  }
+  add(archive.title, '', 'Historical archive', '/primary-source-archive/', archive.scope);
+  for (const source of archive.sources) {
+    add(source.title, source.date, 'Archived source', '/primary-source-archive/#archive-' + source.id,
+      [source.author, source.publisher, source.kind, ...source.excerpts, source.significance].join(' '));
+  }
+  for (const change of archive.biographyComparison.changes) {
+    add('Archived biography revision ' + change.id, change.label, 'Historical archive',
+      '/primary-source-archive/#archive-revision-' + change.id, [change.before ?? '', change.after].join(' '));
   }
   const revisions = pages.find(p => p.slug === 'seraphine-lore-changes')?.sections.find(s => s.heading === 'Six identified changes')?.table?.rows;
   if (!revisions || revisions.length !== 6) throw new Error('Search index requires six biography revisions');

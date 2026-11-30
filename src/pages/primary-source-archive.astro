@@ -1,0 +1,63 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import archive from '../data/archives/primary-sources-v1.json';
+const title = 'Historical Primary-Source Archive: Seraphine and Skarner Lore';
+const description = 'Versioned extracts of Riot Games lore, developer statements and all six October 2020 Seraphine biography changes, with original source links.';
+const recordLink = (id: string) => '#archive-' + id;
+---
+<SiteLayout title={title} description={description} pageType="collection">
+  <header class="simple-hero">
+    <div class="container narrow">
+      <p class="eyebrow">HISTORICAL EVIDENCE · ARCHIVE V1</p>
+      <h1>{title}</h1>
+      <p>Selected original-source extracts, developer statements and historical biography wording preserved in a versioned evidence record.</p>
+      <p><a href="/primary-source-archive/v1.json" download>Download archive v1 (JSON)</a> · <a href="/sources/#primary-source-provenance">Source provenance library</a></p>
+    </div>
+  </header>
+  <div class="container article-grid research-grid">
+    <aside class="toc" aria-label="Archive contents">
+      <p class="eyebrow">SOURCE RECORDS</p>
+      {archive.sources.map(source => <a href={recordLink(source.id)}>{source.title}</a>)}
+      <a href="#archive-revisions">Six biography changes</a>
+      <a href="#archive-provenance">Archive provenance</a>
+    </aside>
+    <article class="article-body research-article">
+      {archive.sources.map(source => (
+        <section class="research-section archive-record" id={'archive-' + source.id}>
+          <p class="eyebrow">{source.date} · {source.kind}</p>
+          <h2>{source.title}</h2>
+          <p><strong>{source.author}</strong> · {source.publisher}</p>
+          {source.excerpts.map(excerpt => <blockquote><p>{excerpt}</p></blockquote>)}
+          <p>{source.significance}</p>
+          <p><a href={source.url}>Original source / historical record</a>{'historyUrl' in source && source.historyUrl && <> · <a href={source.historyUrl}>Revision history</a></>}{'additionalSourceUrls' in source && source.additionalSourceUrls?.map(url => <> · <a href={url}>Contemporary Reddit dissemination</a></>)}{'analysisUrl' in source && source.analysisUrl && <> · <a href={source.analysisUrl}>Research analysis</a></>} · <a href={recordLink(source.id)}>Permalink</a></p>
+        </section>
+      ))}
+      <section class="research-section" id="archive-revisions">
+        <h2>Historical biography comparison — all six changes</h2>
+        <p>{archive.biographyComparison.originalDate} → {archive.biographyComparison.revisedDate}. Ellipses indicate surrounding text.</p>
+        {archive.biographyComparison.changes.map(change => (
+          <div class="archive-record" id={'archive-revision-' + change.id}>
+            <h3>{change.id}. {change.label}</h3>
+            <dl class="archive-comparison">
+              <dt>Original</dt><dd>{change.before ?? 'No corresponding sentence.'}</dd>
+              <dt>Revised</dt><dd>{change.after}</dd>
+            </dl>
+            <p><a href={'/seraphine-lore-changes/#revision-' + change.id}>Interactive comparison</a> · <a href={'#archive-revision-' + change.id}>Permalink</a></p>
+          </div>
+        ))}
+      </section>
+      <section class="research-section" id="archive-provenance">
+        <h2>Archive provenance</h2>
+        <p>Version {archive.version} preserves the selected extracts and comparison from the <a href={'https://github.com/seraphine-lore/seraphine-lore.github.io/tree/' + archive.sourceRepositoryRevision}>repository evidence revision</a>. Complete publications and audio are linked to their source records. The JSON contains the archived text, not full copies of the external publications.</p>
+        <p><a href="/primary-source-archive/v1.json" download>Download archive v1 (JSON)</a></p>
+      </section>
+    </article>
+  </div>
+</SiteLayout>
+<style>
+.archive-record { scroll-margin-top: 1.5rem; }
+.archive-record blockquote { overflow-wrap: anywhere; }
+.archive-comparison { display:grid;grid-template-columns:minmax(5rem,auto) 1fr;gap:.5rem 1rem; }
+.archive-comparison dd { margin:0;overflow-wrap:anywhere; }
+@media (max-width:480px) { .archive-comparison { grid-template-columns:1fr;gap:.25rem; } .archive-comparison dd { margin-bottom:.5rem; } }
+</style>

@@ -5,6 +5,7 @@ import { pages } from '../../data/research';
 const reports = import.meta.glob('../*.md', { eager: true }) as Record<string, { frontmatter: { title: string; h1?: string; name?: string; evidenceKind?: string } }>;
 const entries = [
   { slug: 'home', title: 'Seraphine Lore Explained: Skarner, Controversy and Misinformation', category: 'INDEPENDENT INVESTIGATION' },
+  { slug: 'primary-source-archive', title: 'Historical Primary-Source Archive: Seraphine and Skarner Lore', category: 'HISTORICAL EVIDENCE' },
   ...pages.map(page => ({ slug: page.slug, title: page.title, category: page.eyebrow })),
   ...Object.entries(reports).map(([path, { frontmatter }]) => ({
     slug: path.split('/').pop()!.replace(/\.md$/, ''),

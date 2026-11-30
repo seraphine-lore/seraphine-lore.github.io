@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "version": "v1",
+  "title": "Historical primary-source archive",
+  "sourceRepositoryRevision": "6861644196b48d42466c587e473db5e60656193d",
+  "scope": "Selected source excerpts and historical biography comparison preserved from the repository evidence register.",
+  "sources": [
+    {
+      "id": "dreamsong",
+      "title": "Dreamsong",
+      "author": "Rayla Heide",
+      "publisher": "Riot Games",
+      "date": "May 2016",
+      "kind": "Official archived short story",
+      "significance": "Establishes Skarner’s attempts to communicate his people’s suffering through song.",
+      "url": "https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/",
+      "analysisUrl": "/skarner-dreamsong/",
+      "excerpts": [
+        "I sing for my dead kin, so they know what they stole.",
+        "I sing to heal this tearing wound.",
+        "The softskins do not sing back. They do not seem to hear me"
+      ],
+      "recordType": "source-excerpts"
+    },
+    {
+      "id": "brackern-qa",
+      "title": "Taliyah and Shurima narrative Q&A",
+      "author": "Rayla Heide (developer responses)",
+      "publisher": "Surrender at 20 (archive)",
+      "date": "May 2016",
+      "kind": "Archived developer statement",
+      "significance": "Documents emotional communication and the unnamed human intermediary in the original Skarner story.",
+      "url": "https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html",
+      "analysisUrl": "/skarner-dreamsong/",
+      "excerpts": [
+        "She's the only one who can pass on Skarner's dreamsong to the other humans.",
+        "Skarner certainly had trouble communicating with humans.",
+        "Their minds reach out to each other and sing over great distances"
+      ],
+      "recordType": "source-excerpts"
+    },
+    {
+      "id": "champion-insights",
+      "title": "Champion Insights: Seraphine",
+      "author": "Riot development team, including Rayla Heide and Daniel Couts",
+      "publisher": "Riot Games",
+      "date": "12 October 2020",
+      "kind": "Official developer article",
+      "significance": "Establishes empathy, Brackern song and Seraphine’s connection to the crystal before the launch controversy.",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/",
+      "analysisUrl": "/seraphine-original-lore/",
+      "excerpts": [
+        "Song is important to the brackern, and that song continues from their crystals.",
+        "Seraphine's the first person who can hear the brackern in these crystals."
+      ],
+      "recordType": "source-excerpts"
+    },
+    {
+      "id": "original-biography",
+      "title": "The Starry-Eyed Songstress — original biography",
+      "author": "Riot Games narrative team",
+      "publisher": "Riot Games; historical text preserved by League Wiki",
+      "date": "13 October 2020",
+      "kind": "Historical official biography",
+      "significance": "Establishes the original motivation. Historical wording is preserved in the wiki biography change log.",
+      "url": "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log",
+      "historyUrl": "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history",
+      "analysisUrl": "/seraphine-lore-changes/",
+      "excerpts": [
+        "because to her, everyone matters—especially those who are struggling."
+      ],
+      "recordType": "historical-version-excerpts"
+    },
+    {
+      "id": "original-voice",
+      "title": "Original Brackern elegy dialogue",
+      "author": "Riot Games",
+      "publisher": "Riot Games; historical record on League Wiki",
+      "date": "October 2020",
+      "kind": "Historical in-game dialogue",
+      "significance": "Expresses remembrance of the Brackern and the limits of Seraphine’s intervention.",
+      "url": "https://wiki.leagueoflegends.com/en-us/Seraphine/History",
+      "analysisUrl": "/seraphine-helped-brackern-skarner/",
+      "excerpts": [
+        "The brackern fuel our city, our future. All I can do is sing their elegy."
+      ],
+      "recordType": "source-excerpts"
+    },
+    {
+      "id": "merrill",
+      "title": "Statement concerning disputed material",
+      "author": "Marc Merrill",
+      "publisher": "Twitter / X",
+      "date": "28 October 2020",
+      "kind": "Original developer statement",
+      "significance": "Documents the co-founder’s acknowledgement of material intended for removal.",
+      "url": "https://x.com/MarcMerrill/status/1321595282878996482",
+      "analysisUrl": "/seraphine-original-lore/",
+      "excerpts": [
+        "ah, that wasn't cool and was supposed to have been removed from the IP =p it will be fixed"
+      ],
+      "recordType": "source-excerpts"
+    },
+    {
+      "id": "sidhu",
+      "title": "Clarification concerning the Brackern",
+      "author": "Jeevun Sidhu",
+      "publisher": "Twitter / X",
+      "date": "29 October 2020",
+      "kind": "Original developer statement",
+      "significance": "Distinguishes player knowledge from Seraphine’s understanding and establishes her intended advocacy.",
+      "url": "https://twitter.com/JeevunSidhu/status/1321936795597066241",
+      "analysisUrl": "/seraphine-helped-brackern-skarner/",
+      "excerpts": [
+        "She absolutely would do her best to give the Brackern a voice if she knew what she was dealing with."
+      ],
+      "recordType": "source-excerpts",
+      "additionalSourceUrls": [
+        "https://www.reddit.com/r/SeraphineMains/comments/jkk42b"
+      ]
+    },
+    {
+      "id": "revised-biography",
+      "title": "The Starry-Eyed Songstress — revised biography",
+      "author": "Riot Games narrative team",
+      "publisher": "Riot Games; historical text preserved by League Wiki",
+      "date": "29 October 2020",
+      "kind": "Historical official biography",
+      "significance": "Documents the six textual revisions, including the elegy, continued listening and inclusive motivation.",
+      "url": "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log",
+      "historyUrl": "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history",
+      "analysisUrl": "/seraphine-lore-changes/",
+      "excerpts": [
+        "Seraphine hoped the crystal’s voice would be among them."
+      ],
+      "recordType": "historical-version-excerpts"
+    },
+    {
+      "id": "standing-room-only",
+      "title": "Standing Room Only",
+      "author": "Daniel Couts",
+      "publisher": "Riot Games",
+      "date": "29 October 2020",
+      "kind": "Official short story",
+      "significance": "Establishes reciprocal listening, personal struggle and the bounded purpose of her performance.",
+      "url": "https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/",
+      "analysisUrl": "/seraphine-standing-room-only/",
+      "excerpts": [
+        "I don’t need to solve everything. I’m not here for that. Neither are they, and that’s okay.",
+        "The voice could hear me—and I wanted so badly to keep listening",
+        "But I won't ever stop trying to listen."
+      ],
+      "recordType": "source-excerpts"
+    },
+    {
+      "id": "camille-biography",
+      "title": "Camille — original biography",
+      "author": "Riot Games narrative team",
+      "publisher": "Riot Games",
+      "date": "Original Runeterra continuity",
+      "kind": "Official champion biography",
+      "significance": "Documents Clan Ferros’s historical harvesting of Brackern crystals.",
+      "url": "https://universe.leagueoflegends.com/en_US/story/champion/camille/",
+      "analysisUrl": "/seraphine-original-lore/",
+      "excerpts": [],
+      "recordType": "source-reference"
+    }
+  ],
+  "biographyComparison": {
+    "originalDate": "13 October 2020",
+    "revisedDate": "29 October 2020",
+    "sourceIds": [
+      "original-biography",
+      "revised-biography"
+    ],
+    "changes": [
+      {
+        "id": 1,
+        "label": "Crystal voice",
+        "before": "The voice was kind.",
+        "after": "Though hard to hear, and harder to comprehend, the voice was kind."
+      },
+      {
+        "id": 2,
+        "label": "Clarity of speech",
+        "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+        "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…"
+      },
+      {
+        "id": 3,
+        "label": "Warning about hatred",
+        "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+        "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish."
+      },
+      {
+        "id": 4,
+        "label": "Stage transformation",
+        "before": "they repurposed the crystal to power its opposite",
+        "after": "they gave the crystal a new home in its opposite"
+      },
+      {
+        "id": 5,
+        "label": "Her hope for the crystal",
+        "before": null,
+        "after": "Seraphine hoped the crystal’s voice would be among them."
+      },
+      {
+        "id": 6,
+        "label": "Final statement",
+        "before": "because to her, everyone matters—especially those who are struggling.",
+        "after": "because to her, everyone deserves to be heard—especially those who are struggling."
+      }
+    ]
+  }
+}
