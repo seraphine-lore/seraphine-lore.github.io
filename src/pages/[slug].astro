@@ -1,6 +1,7 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import FeaturedImage from '../components/FeaturedImage.astro';
+import DreamsongEvidence from '../components/DreamsongEvidence.astro';
 import { pages, type ResearchPage } from '../data/research';
 import videos from '../data/videos.json';
 export function getStaticPaths() {
@@ -26,11 +27,13 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
   <div class="container article-grid research-grid">
     <aside class="toc" aria-label="On this page">
       <p class="eyebrow">ON THIS PAGE</p>
+      {video && <a href="#dreamsong-primary-source-evidence">OG Skarner’s Dreamsong and Seraphine — primary-source evidence</a>}
       {page.sections.map((section, index) => <a href={`#section-${index+1}`}>{section.heading}</a>)}
       <a href="#references">Sources</a>
       <a href="#related">Continue reading</a>
     </aside>
     <article class="article-body research-article">
+      {video && <DreamsongEvidence />}
       {page.sections.map((section, index) => (
         <section class="research-section" id={`section-${index+1}`}>
           <p class="eyebrow">{String(index+1).padStart(2, '0')}</p>
