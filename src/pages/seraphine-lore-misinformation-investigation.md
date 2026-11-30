@@ -1117,6 +1117,12 @@ The retrospective's historical lore claims derive from earlier YouTube and Reddi
 
 This is downstream evidence, analytically separate from the original release-period influencer sample. The creator's explicit condemnation of hostility is preserved. Attribution of each historical clip, the video's identifier and the full bibliography remain outstanding; the analysis is grounded in the supplied screenshot and transcript through 22:37.
 
+#### 30 November 2026 — correction dissemination in the video comments
+
+Six screenshots capture the investigator’s efforts to post the Wikipedia and League Wiki correction list under the retrospective. At 15:37 the list is visible, including the Riot primary sources, biography revisions, historical Clan Ferros context and factual likeness corrections. At 15:38 a newly posted reply reads “My comments keep getting deleted. Log.” with the app’s Reply added confirmation. The investigator reports repeated disappearance of the longer correction list; the moderation mechanism remains unidentified.
+
+A separate commenter, displayed as @typicalphathom, criticises the academic framing. The investigator identifies this commenter as Golden Doggy. The six exhibits are registered under `public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/`. [Full correction dissemination incident and exhibits](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
+
 [Read the dedicated Craisze examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
 ### 7. SEO, search retrieval and AI

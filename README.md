@@ -32,7 +32,7 @@ An independent, source-led investigation by a cross-functional product team span
 | Acknowledged evidence can be discounted | Necrit's colour-story examination narrates personal struggle and altruistic motivation but discounts them in his conclusion. Standing Room Only also establishes the limited scope of Seraphine's intervention and her continuing concern for the crystal. |
 | Attention incentives and player hostility are documented | Skooch acknowledges exploiting the topic for views; TBSkyen describes parasocial monetisation and later reports deleting comments containing slurs or violent insults. NickyBoi's January 2022 thread acknowledges his perceived contribution to the hate cycle and asks people to leave players alone. |
 | Downstream propagation remains observable | Craisze's October 2026 retrospective uses historical influencer clips and Reddit commentary, narrates revised wording as original lore and repeats the personal-fame interpretation. November Google AI captures, the Wikipedia citation audit and Claude's 29 November self-correction document further source-provenance problems. |
-| Dissemination of corrections has its own evidence trail | The November 2026 Reddit visibility incident is recorded with the original discussion and reported resolution. Its root cause remains undetermined. |
+| Dissemination of corrections has its own evidence trail | The November 2026 Reddit visibility incident and the 30 November YouTube correction-list visibility incident are recorded with dated screenshots and original discussion/video links. |
 | Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation in an established market where Mobile Legends already commanded a substantial audience. |
 | Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The selected samples have different accumulation periods. |
 
@@ -107,6 +107,29 @@ The supplied transcript does not explicitly discuss Riot's contrary developer ex
 This is the mechanism the project examines: circular reporting, source dependency and the risk of treating perceived consensus as proof (argumentum ad populum). The retrospective and October Twitter trend are separate, dated examples of the continuing propagation of the same interpretation.
 
 **[Read the full Craisze cross-examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).**
+
+## Real players, real consequences — the irony of the controversy
+
+The controversy targets a fictional character, but its consequences affect real, sentient players. The [player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/) documents reports from 2020 to 2026: champion-select bans, verbal abuse, deliberate gameplay disruption, sexist insults and bullying for liking or playing Seraphine.
+
+A player commenting under Craisze’s October 2026 retrospective described enjoying the champion and being bullied for liking her. The investigator reported a similar experience in his household. This is the human consequence of the controversy six years after release.
+
+| Criticism / claim | Documented irony |
+| --- | --- |
+| Riot profits from attention and parasocial relationships | TBSkyen describes leveraging his own parasocial relationship to attract Patreon subscribers (12 October 2020, 07:38–10:18). |
+| Seraphine allegedly exploits suffering for her career | Skooch acknowledges that he has “milked her for every single view I can” (14 November 2020, 09:58–10:13). Riot’s original biography explicitly establishes her motivation as helping others. |
+| Seraphine is characterised as a selfish sociopath | NickyBoi displays concept artwork from Riot’s original developer article, then presents that characterisation; the article establishes deep empathy. On 6 January 2022 he publicly expresses concern that he contributed to the hate cycle and asks people to leave her players alone. |
+| The controversy is disproportionate and toxic | TBSkyen reports deleting comments containing slurs or violent insults (18 June 2021, 00:35–00:39), while the same Short repeats the career-exploitation framing. The other two Shorts acknowledge her altruistic motivation. |
+| The six-year retrospective condemns fandom hatred | Craisze condemns hostility at 20:17–20:26, after repeating the fame-and-success interpretation at 15:29–15:35. A player reports bullying in the comments of that very video. |
+| The original narrative warns about unchecked hatred | Skarner’s Dreamsong and the revised Seraphine biography establish song as a response to suffering. The latter’s crystal sings an elegy about what unchecked hatred can accomplish — a striking parallel with the documented treatment of real players. |
+
+### Correction dissemination — YouTube, 30 November 2026
+
+Six new screenshots record the investigator’s attempts to post the primary-source-based Wikipedia and League Wiki correction list under [Craisze’s retrospective](https://www.youtube.com/watch?v=mFYmIWNxx6w). At 15:37 the long reply is visible; at 15:38 the visible replacement reply reports repeated deletion. The investigator reports that the correction list repeatedly disappears. The moderation mechanism remains unidentified.
+
+The captures also record a separate audience criticism displayed under @typicalphathom, whom the investigator identifies as Golden Doggy. See the [Craisze examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) for the evidence register and six exhibit placements.
+
+Evidence directory: `public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/`. Six image uploads remain pending.
 
 ## Reference remediation — delivery milestone, 30 November 2026
 
@@ -232,7 +255,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 | --- | --- | --- |
 | Historical evidence | Seven shared pillars, six-revision register and Brackern advocacy comparison | Interactive revision viewer; source archive and provenance components |
 | Influencer audit | 17 individual video routes, five consolidated creator routes, evidence index and filterable matrix | Review unresolved matrix cells; browser interaction and accessibility checks |
-| Information integrity | Craisze, Google AI, Wikipedia, Claude and Reddit visibility evidence documented | Dedicated AI evidence index, original-source archive and remaining evidence recovery |
+| Information integrity | Craisze, Google AI, Wikipedia, Claude, Reddit visibility and YouTube correction-list visibility evidence documented | Dedicated AI evidence index, original-source archive and remaining evidence recovery |
 | Community and commercial context | Player harassment chronology (seven dated Reddit threads, YouTube player account and creator acknowledgements), Wild Rift, marketing, release and 2XKO comparative articles | Recover individual 2XKO source records, additional harassment evidence and source metadata |
 | Website engineering | Static routes, shared layouts, build-time generation, social previews and navigation | Search, shareable finding anchors, regression testing |
 | Technical SEO | Canonicals, sitemap integration, robots.txt, structured data and Search Console verification | Monitor sitemap processing and indexing; review search queries and distinct search intent |

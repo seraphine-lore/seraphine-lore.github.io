@@ -859,6 +859,127 @@ export const pages: ResearchPage[] = [
         }
       },
       {
+        "heading": "30 November 2026 — correction-list comment visibility incident",
+        "paragraphs": [
+          "Six investigator-supplied screenshots captured on 30 November 2026 document efforts to post the Wikipedia and League of Legends Wiki correction register in the comments of <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s retrospective</a>. The video is paused at 04:45 / 22:38 throughout the captures.",
+          "At 15:37, the investigator’s account @RundasRework displays a newly posted reply beginning <q>Yes my comments keep getting deleted.</q> The reply contains corrections derived from Riot’s original publications and contemporary reporting, including Champion Insights, Dreamsong, the six biography revisions, unsupported complicity framing, the original elegy, Standing Room Only, Clan Ferros and the likeness-allegation chronology.",
+          "At 15:38, the capture instead shows the newly posted reply <q>My comments keep getting deleted. Log.</q> and the application’s Reply added confirmation. The investigator reports repeated disappearance of the longer correction list. The removal mechanism remains unidentified.",
+          "Another commenter, displayed as @typicalphathom, writes <q>There's absolutely nothing academic about this misinformation hitpiece</q>. This is a public audience criticism captured alongside the correction attempts. The investigator identifies the commenter as Golden Doggy; the capture itself displays @typicalphathom.",
+          "The earlier edited comment challenging the retrospective’s historical analysis remains visible in the final captures. This incident adds a dated record of correction dissemination to the existing Reddit visibility incident and the <a href=\"/seraphine-player-harassment/\">player harassment evidence</a>."
+        ],
+        "table": {
+          "headers": [
+            "Capture",
+            "Device time",
+            "Visible evidence"
+          ],
+          "rows": [
+            [
+              "01-correction-list-introduction.png",
+              "15:37",
+              "Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list."
+            ],
+            [
+              "02-correction-list-canonical-history.png",
+              "15:37",
+              "Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction."
+            ],
+            [
+              "03-correction-list-likeness-chronology.png",
+              "15:37",
+              "Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception."
+            ],
+            [
+              "04-correction-list-ending.png",
+              "15:37",
+              "End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis."
+            ],
+            [
+              "05-correction-list-ending-newest.png",
+              "15:37",
+              "Newest comments view showing the final two corrections and the earlier edited comment."
+            ],
+            [
+              "06-comment-visibility-incident.png",
+              "15:38",
+              "Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Correction dissemination exhibit 1 — 15:37",
+        "paragraphs": [
+          "Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list.",
+          "Upload destination: public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/01-correction-list-introduction.png."
+        ],
+        "image": {
+          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/01-correction-list-introduction.png",
+          "alt": "Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list.",
+          "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 1 of 6."
+        }
+      },
+      {
+        "heading": "Correction dissemination exhibit 2 — 15:37",
+        "paragraphs": [
+          "Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction.",
+          "Upload destination: public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/02-correction-list-canonical-history.png."
+        ],
+        "image": {
+          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/02-correction-list-canonical-history.png",
+          "alt": "Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction.",
+          "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 2 of 6."
+        }
+      },
+      {
+        "heading": "Correction dissemination exhibit 3 — 15:37",
+        "paragraphs": [
+          "Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception.",
+          "Upload destination: public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/03-correction-list-likeness-chronology.png."
+        ],
+        "image": {
+          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/03-correction-list-likeness-chronology.png",
+          "alt": "Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception.",
+          "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 3 of 6."
+        }
+      },
+      {
+        "heading": "Correction dissemination exhibit 4 — 15:37",
+        "paragraphs": [
+          "End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis.",
+          "Upload destination: public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/04-correction-list-ending.png."
+        ],
+        "image": {
+          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/04-correction-list-ending.png",
+          "alt": "End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis.",
+          "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 4 of 6."
+        }
+      },
+      {
+        "heading": "Correction dissemination exhibit 5 — 15:37",
+        "paragraphs": [
+          "Newest comments view showing the final two corrections and the earlier edited comment.",
+          "Upload destination: public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/05-correction-list-ending-newest.png."
+        ],
+        "image": {
+          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/05-correction-list-ending-newest.png",
+          "alt": "Newest comments view showing the final two corrections and the earlier edited comment.",
+          "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 5 of 6."
+        }
+      },
+      {
+        "heading": "Correction dissemination exhibit 6 — 15:38",
+        "paragraphs": [
+          "Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view.",
+          "Upload destination: public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/06-comment-visibility-incident.png."
+        ],
+        "image": {
+          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/06-comment-visibility-incident.png",
+          "alt": "Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view.",
+          "caption": "Craisze retrospective comments — 30 November 2026, 15:38, exhibit 6 of 6."
+        }
+      },
+      {
         "heading": "Six-year propagation — a dated downstream example",
         "table": {
           "headers": [
@@ -2767,6 +2888,21 @@ export const pages: ResearchPage[] = [
           "alt": "YouTube comment describing bullying for liking Seraphine.",
           "caption": "Player account under Craisze’s October 2026 retrospective. Screenshot supplied 30 November 2026 (1000294381.png)."
         }
+      },
+      {
+        "heading": "YouTube correction dissemination — 30 November 2026",
+        "paragraphs": [
+          "Six captures document the investigator’s reported repeated disappearance of the wiki correction list under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s retrospective</a>. See the <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">complete incident chronology and exhibits</a>.",
+          "Screenshot destination directory: public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/."
+        ],
+        "points": [
+          "01-correction-list-introduction.png — 15:37: Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list.",
+          "02-correction-list-canonical-history.png — 15:37: Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction.",
+          "03-correction-list-likeness-chronology.png — 15:37: Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception.",
+          "04-correction-list-ending.png — 15:37: End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis.",
+          "05-correction-list-ending-newest.png — 15:37: Newest comments view showing the final two corrections and the earlier edited comment.",
+          "06-comment-visibility-incident.png — 15:38: Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view."
+        ]
       },
       { heading: 'Video claims, primary-source gaps and Wikipedia revisions', paragraphs: [
         'The wider audit analyses influencer videos with dated transcripts and timecodes, alongside the League Wiki and Wikipedia revision histories. For a given claim, the important question is which original source supports it and whether intervening summaries accurately preserve its meaning.',
