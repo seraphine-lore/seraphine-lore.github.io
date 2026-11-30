@@ -132,7 +132,19 @@
     "summary": "Official concept artwork, omitted narrative context and the selfish-sociopath characterisation.",
     "category": "Selective source use",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "featuredImage": {
+      "src": "/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png",
+      "alt": "NickyBoi’s 24 October 2020 video paused at 10:07 of 18:15, displaying three Seraphine concept designs with platform explorations.",
+      "caption": "NickyBoi — Why Seraphine is Everything Wrong with Modern League of Legends (24 October 2020), 10:07 / 18:15. Investigator-supplied capture dated 30 November 2026. The audited characterisation follows at 10:47–11:32."
+    },
+    "visualEvidence": {
+      "timestamp": "10:07",
+      "duration": "18:15",
+      "captured": "2026-11-30",
+      "originalAttachment": "1000293780.png",
+      "sourceUrl": "https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s"
+    }
   },
   {
     "slug": "necrit-they-changed-seraphines-lore-is-it-better",
