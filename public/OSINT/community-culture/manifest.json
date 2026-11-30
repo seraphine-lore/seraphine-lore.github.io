@@ -47,32 +47,32 @@
       "status": "third-party X index; primary post not independently retrieved"
     }
   ],
-  "captures": [
+  "notes": "Source URLs, dated findings and recorded engagement are the publication evidence. Screenshots are optional archival preservation only and are not outstanding delivery work. No image bytes or hashes obtained; scores are mutable net scores, not unique user counts. No skin package or artwork redistributed.",
+  "optionalArchivalCaptures": [
     {
       "filename": "2021-seraphine-skarner-artwork-context.png",
-      "status": "pending capture",
+      "status": "optional archival preservation — not required for publication",
       "source": "https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/"
     },
     {
       "filename": "2021-seraphine-skarner-punitive-comments.png",
-      "status": "pending capture",
+      "status": "optional archival preservation — not required for publication",
       "source": "https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/"
     },
     {
       "filename": "2026-it-that-sings-reddit-post-engagement.png",
-      "status": "pending capture",
+      "status": "optional archival preservation — not required for publication",
       "source": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
     },
     {
       "filename": "2026-it-that-sings-creator-reference-confirmation.png",
-      "status": "pending capture",
+      "status": "optional archival preservation — not required for publication",
       "source": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
     },
     {
       "filename": "2026-it-that-sings-comment-reception.png",
-      "status": "pending capture",
+      "status": "optional archival preservation — not required for publication",
       "source": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
     }
-  ],
-  "notes": "No image bytes or hashes obtained; scores are mutable net scores, not unique user counts. No skin package or artwork redistributed."
+  ]
 }
