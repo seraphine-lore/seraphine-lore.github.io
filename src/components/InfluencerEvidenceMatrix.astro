@@ -1,0 +1,106 @@
+---
+import videos from '../data/videos.json';
+
+const pillars = ['Dreamsong (2016)', 'Skarner biography / Q&A (2016)', 'Champion Insights (12 Oct)', 'Original biography / VO', 'Merrill / Sidhu (28–29 Oct)', 'Six revisions (29 Oct)', 'Standing Room Only (29 Oct)'];
+const labels = { omitted: 'Omitted', selective: 'Selective coverage', discounted: 'Acknowledged / discounted', acknowledged: 'Acknowledged', version: 'Version error', unavailable: 'Not yet published', scope: 'Outside scope', unknown: 'Not established', uncited: 'No citation documented' } as const;
+type Status = keyof typeof labels;
+type Cell = [Status, string];
+const cell = (status: Status, detail: string): Cell => [status, detail];
+const unknown = cell('unknown', 'The existing individual audit does not establish the treatment of this source.');
+const uncited = cell('uncited', 'No explicit citation of this particular source is documented in the existing audit.');
+const scope = cell('scope', 'This video is principally commercial or marketing context, not a dedicated Runeterra lore audit.');
+const late = cell('unavailable', 'Published after this video; not an omission.');
+const developer = cell('omitted', 'The investigation identifies the relevant late-October developer clarification as absent from the coverage.');
+const records: Record<string, Cell[]> = {
+  'skooch-the-most-cringe-thing-riot-has-done': [scope, scope, scope, scope, late, late, late],
+  'tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes': [scope, scope, scope, scope, late, late, late],
+  'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent': [uncited, uncited, cell('omitted', '11:45–12:55: the distinction between inability to rescue and indifference is not incorporated.'), cell('discounted', 'Acknowledges intended empathy and altruism while presenting the exploitation interpretation.'), late, late, late],
+  'tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine': [uncited, cell('selective', '01:05–03:16: discusses Skarner’s traumatic history; specific 2016 Q&A coverage is not established.'), cell('omitted', '00:42–01:05: repeats career-exploitation framing without the developer explanation.'), cell('discounted', '03:54–04:54 and 07:28–08:13: recognises intended positive characterisation and empathy.'), late, late, late],
+  'necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins': [uncited, uncited, cell('omitted', '14:36–15:19: official developer context missing from the K/DA versus Runeterra comparison.'), cell('discounted', 'Acknowledges desire to help suffering people but concludes that motivation is absent.'), late, late, late],
+  'skooch-how-seraphine-got-worse': [uncited, uncited, cell('omitted', '06:41–06:58: compares promotional material and biography without Champion Insights.'), cell('selective', '02:00–05:00: reads parts of the biography and criticises the stage.'), late, late, late],
+  'necrit-was-seraphine-forced-into-runeterra': [uncited, uncited, cell('omitted', 'The separate 12 October developer explanation is not incorporated.'), cell('discounted', 'Narrates emotional distress, Brackern guidance and altruistic motivation before disputing struggle and motivation.'), late, late, late],
+  'proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends': [uncited, uncited, cell('selective', '08:01–08:17 and 10:24–10:36: uses official design context, but omits the rescue explanation at 12:41–13:14.'), cell('acknowledged', 'Recognises positive personality and discusses a potential rescue storyline; balanced counterexample.'), late, late, late],
+  'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends': [uncited, uncited, cell('selective', 'Displays official concept artwork without the relevant empathy and Brackern explanation.'), cell('discounted', '03:50–03:56: presents the elegy line but dismisses singing as an adequate response.'), late, late, late],
+  'necrit-they-changed-seraphines-lore-is-it-better': [uncited, uncited, cell('omitted', 'The original developer explanation remains absent from the revision comparison.'), cell('discounted', 'Acknowledges altruistic motivation and prior struggle but discounts their significance.'), developer, cell('selective', '2/6 changes compared: #1 and #2; #3–#6 not directly compared.'), cell('discounted', 'Narrates major events but omits explicit limits at 10:19–10:32; discounts motivation at 13:17–14:25.')],
+  'skooch-my-final-thoughts-on-seraphine': [uncited, uncited, cell('omitted', 'Recommends earlier framing without supplying the original developer context.'), unknown, developer, cell('omitted', 'Does not supply interconnected revisions #3, #5 and #6.'), unknown],
+  'skooch-can-we-talk-about-this-seraphine': [uncited, uncited, cell('omitted', '08:28–08:48: exploitation framing omits the connection and inability-to-rescue context.'), cell('discounted', '03:34–04:02: elegy dismissed as insufficient.'), developer, cell('selective', '03:34–03:49: reduced clarity acknowledged, but #3, #5 and #6 undermine the claim that the Brackern aspect was removed.'), unknown],
+  'tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends': [uncited, uncited, cell('omitted', 'The full original Brackern-song and inability-to-rescue context is not incorporated.'), cell('acknowledged', '01:59–04:31: intended empathy and desire to unite the cities recognised.'), developer, cell('selective', '3/6 changes compared; #3, #5 and #6 omitted at approximately 17:20–18:57.'), cell('selective', 'The audit identifies missing or underweighted context on emotional stakes and limits of intervention.')],
+  'tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1': [uncited, uncited, cell('omitted', '00:28–00:34: repeats career-exploitation framing without the original developer explanation.'), cell('selective', 'Characterisation of career exploitation does not account for original motivation and elegy.'), developer, unknown, unknown],
+  'tbskyen-seraphines-lore-makes-her-toothless-part-2': [uncited, uncited, cell('omitted', 'The original developer context for the proposed protest-singer direction is not presented.'), cell('acknowledged', '00:26–00:31: identifies healing the city she loves as motivation.'), developer, unknown, unknown],
+  'tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3': [uncited, uncited, cell('selective', '00:27–00:33: uses concept artwork while leaving its relevant narrative explanation unaddressed.'), cell('acknowledged', '00:27: identifies love of her home cities as driving motivation.'), developer, unknown, unknown],
+  'craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong': [uncited, uncited, cell('omitted', 'The supplied transcript does not explicitly discuss Riot’s contrary developer explanation.'), cell('selective', '15:29–15:35: personal fame and success claim conflicts with the original motivation.'), developer, cell('version', '15:03–15:21: revised elegy is narrated as original lore; #5 and #6 are absent from the supplied transcript.'), unknown],
+};
+if (videos.some((video) => records[video.slug]?.length !== pillars.length) || Object.keys(records).length !== videos.length) {
+  throw new Error('Evidence matrix must cover every registered video and all seven pillars');
+}
+const creators = [...new Set(videos.map((video) => video.creator))];
+---
+<section id="influencer-evidence-matrix" class="research-section">
+  <h2>Interactive influencer evidence matrix — seven primary-source pillars</h2>
+  <p>Compare all 17 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. A source not cited in the existing audit is not automatically classified as a verified omission; unknown cells remain open for review. Later sources cannot be expected in earlier coverage.</p>
+  <div class="matrix-controls">
+    <label>Creator
+      <select data-matrix-creator><option value="">All creators</option>{creators.map((creator) => <option value={creator}>{creator}</option>)}</select>
+    </label>
+    <label>Finding
+      <select data-matrix-finding><option value="">All findings</option>{Object.entries(labels).map(([key, label]) => <option value={key}>{label}</option>)}</select>
+    </label>
+    <button type="button" data-matrix-reset>Reset filters</button>
+    <p data-matrix-count aria-live="polite">Showing {videos.length} of {videos.length} videos</p>
+  </div>
+  <div class="table-scroll" role="region" tabindex="0" aria-label="Influencer evidence matrix">
+    <table class="evidence-table matrix-table">
+      <thead><tr><th scope="col">Video / date</th>{pillars.map((pillar) => <th scope="col">{pillar}</th>)}</tr></thead>
+      <tbody>
+        {videos.map((video) => (
+          <tr data-matrix-row data-creator={video.creator} data-findings={records[video.slug].map(([status]) => status).join(' ')}>
+            <th scope="row"><a href={'/' + video.slug + '/'}>{video.creator} — {video.title}</a><br /><time datetime={video.published}>{video.published}</time></th>
+            {records[video.slug].map(([status, detail]) => <td><strong class={'matrix-status ' + status}>{labels[status]}</strong><p>{detail}</p></td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p><a href="/seraphine-lore-misinformation-investigation/">Full timestamped investigation</a> · <a href="#dreamsong-primary-source-evidence">Seven historical evidence pillars</a></p>
+</section>
+<script>
+  const matrix = document.getElementById('influencer-evidence-matrix');
+  if (matrix) {
+    const creator = matrix.querySelector<HTMLSelectElement>('[data-matrix-creator]');
+    const finding = matrix.querySelector<HTMLSelectElement>('[data-matrix-finding]');
+    const count = matrix.querySelector<HTMLElement>('[data-matrix-count]');
+    const rows = [...matrix.querySelectorAll<HTMLTableRowElement>('[data-matrix-row]')];
+    if (creator && finding && count) {
+      const applyFilters = () => {
+        let visible = 0;
+        for (const row of rows) {
+          const matchesCreator = !creator.value || row.dataset.creator === creator.value;
+          const matchesFinding = !finding.value || (row.dataset.findings ?? '').split(' ').includes(finding.value);
+          row.hidden = !(matchesCreator && matchesFinding);
+          if (!row.hidden) visible++;
+        }
+        count.textContent = 'Showing ' + visible + ' of ' + rows.length + ' videos';
+      };
+      creator.addEventListener('change', applyFilters);
+      finding.addEventListener('change', applyFilters);
+      matrix.querySelector('[data-matrix-reset]')?.addEventListener('click', () => {
+        creator.value = '';
+        finding.value = '';
+        applyFilters();
+      });
+    }
+  }
+</script>
+<style>
+  .matrix-controls { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin: 1rem 0; }
+  .matrix-controls label { display: grid; gap: .25rem; }
+  .matrix-controls select, .matrix-controls button { font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .3rem; padding: .4rem; }
+  .matrix-controls select option { color: #222; background: #fff; }
+  .matrix-controls p { margin: 0; }
+  .matrix-table { min-width: 1250px; }
+  .matrix-table th, .matrix-table td { vertical-align: top; min-width: 140px; }
+  .matrix-table th:first-child { min-width: 220px; }
+  .matrix-table td p { margin: .35rem 0 0; font-size: .85em; }
+  .matrix-status { display: inline-block; font-size: .88em; }
+  .matrix-table tr[hidden] { display: none; }
+</style>
