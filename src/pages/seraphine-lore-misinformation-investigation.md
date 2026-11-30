@@ -1124,6 +1124,12 @@ The Brackern's warning concerned the consequences of hatred. The community's tre
 
 **The fictional girl sang their elegy. The real commentators generated millions of views from the controversy, and one of them publicly acknowledged feeling responsible for encouraging the cycle of hate.**
 
+#### Persistent community hostility — the cultural legacy of the 2020 controversy
+
+The [June 2021 Seraphine–Skarner artwork](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) explicitly invoked the Skarner community and attracted comments framing the imagery as justice or retribution. Japanese and Brazilian gaming outlets covered the same artwork. On 12 November 2026, a custom Skarner skin called *It That Sings* was presented in [r/SkarnerMains](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/); its retrieved Reddit score was +512. On 16 November, in response to a link to the original artwork, the creator expressly identified it as a principal reference. The relationship documents cultural reuse over more than five years, from fan illustration to playable modification. This is distinct from direct harassment of real, sentient players; the punitive reception of the earlier artwork and the later design provenance are the relevant findings.
+
+[Read the full cultural-propagation case study](/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT evidence manifest](/OSINT/community-culture/manifest.json).
+
 ### 4. Controversy in the pandemic-era attention economy
 
 The controversy emerged during the COVID-19 period, when online entertainment and influencer visibility were important features of gaming culture. The [attention economy](https://en.wikipedia.org/wiki/Attention_economy) describes competition for audience attention. Controversy can generate strong engagement. Skooch explicitly acknowledges in his 14 November 2020 video (09:58–10:13) that he had “milked her for every single view I can”, describing the subject as “the freest content”. This directly documents the audience incentive behind repeated coverage, alongside his criticism of Riot's commercialisation.
