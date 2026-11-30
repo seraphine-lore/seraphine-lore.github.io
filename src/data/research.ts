@@ -29,6 +29,210 @@ const wikipedia = 'https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)';
 
 export const pages: ResearchPage[] = [
   {
+    "slug": "seraphine-wild-rift",
+    "title": "Seraphine in Wild Rift: 2020 Release, K/DA and Mobile Legends Competition",
+    "description": "Seraphine’s October 2020 Wild Rift debut coincided with Riot’s Asian mobile MOBA launch and K/DA campaign. Examine the release timeline and Mobile Legends market context.",
+    "eyebrow": "PRODUCT STRATEGY · MOBILE MOBA · OCTOBER 2020",
+    "lead": "Seraphine was not simply a new League of Legends PC champion. Riot previewed her in Wild Rift before her PC launch, then featured her in a coordinated K/DA campaign during the mobile game’s regional open beta. The timing is important commercial context for the original controversy.",
+    "sections": [
+      {
+        "heading": "When did Seraphine arrive in Wild Rift?",
+        "paragraphs": [
+          "Riot’s Wild Rift patch 1.0 notes, published 23 October 2020, describe a temporary free-to-play test of six champions including Seraphine, from 22 to 27 October Pacific Time. Riot explicitly distinguished that preview from their subsequent full release. Its official K/DA event trailer dates the mobile event to 30 October–19 November UTC."
+        ],
+        "table": {
+          "headers": [
+            "Date (2020)",
+            "Documented release milestone"
+          ],
+          "rows": [
+            [
+              "12 October",
+              "PC Champion Insights, abilities and Ultimate skin explainer"
+            ],
+            [
+              "22–27 October (PT)",
+              "Wild Rift champion test includes Seraphine"
+            ],
+            [
+              "27 October (PT) / 28 October in Asian markets",
+              "Regional open beta"
+            ],
+            [
+              "28 October",
+              "K/DA MORE music video"
+            ],
+            [
+              "29 October",
+              "PC Seraphine release and Wild Rift champion overview"
+            ],
+            [
+              "30 October (UTC)",
+              "Wild Rift K/DA ALL OUT event begins; contemporary coverage reports the debut"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Wild Rift entered an established Asian mobile MOBA market",
+        "paragraphs": [
+          "Riot launched the regional open beta in Indonesia, Japan, Malaysia, the Philippines, Singapore, South Korea and Thailand. This was not a market without existing competition. Mobile Legends: Bang Bang (MLBB) had already established a substantial mobile audience, especially in Southeast Asia.",
+          "Moonton’s own company history records one billion cumulative MLBB downloads and peak monthly active users above 100 million in October 2020. These are publisher-reported figures, not unique lifetime players or an independently audited estimate of market share. Contemporary January 2020 reporting also identified Indonesia as MLBB’s largest source of installations in its dataset."
+        ]
+      },
+      {
+        "heading": "One character, multiple products and a music campaign",
+        "paragraphs": [
+          "K/DA connected PC League, Wild Rift and Riot’s wider entertainment ecosystem. The Wild Rift event used playable champions, cosmetics and missions, giving new mobile players an introduction to the performers. Riot also published a dedicated mobile Seraphine gameplay overview on 29 October.",
+          "From a product-engineering perspective, the coordinated releases are consistent with a cross-product audience acquisition strategy: shared intellectual property, recognisable music branding and content available in both PC and mobile products. Mobile Legends was an established competitor in the same market. This is a commercial interpretation of the public launch chronology, not a claim to possess Riot’s internal acquisition targets or proof that Seraphine was created specifically to counter MLBB."
+        ]
+      },
+      {
+        "heading": "Why the Wild Rift context matters to the Seraphine controversy",
+        "paragraphs": [
+          "Criticism of Riot’s launch strategy, cosmetics, K/DA social campaign or product priorities is a separate question from whether the fictional Runeterra character knowingly exploited the Brackern. A commercial rationale for a product does not establish a fictional character’s motive.",
+          "Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">12 October Champion Insights</a> established empathy and Brackern song before both releases. Read the <a href=\"/seraphine-original-lore/\">original lore</a> and <a href=\"/seraphine-lore-misinformation-investigation/\">full investigation</a> for the separate historical evidence audit."
+        ]
+      },
+      {
+        "heading": "Further product comparisons",
+        "paragraphs": [
+          "The <a href=\"/seraphine-vs-2xko/\">Seraphine versus 2XKO audience comparison</a> examines the recorded attention surrounding one optional champion relative to a standalone game’s end of active development. The <a href=\"/league-of-legends-business-model/\">business model</a> and <a href=\"/seraphine-marketing-controversy/\">marketing controversy</a> articles explain the broader commercial context."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Welcome to Regional Open Beta (16 October 2020)",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/welcome-to-regional-open-beta/"
+      },
+      {
+        "label": "Riot — Wild Rift Patch Notes 1.0 (23 October 2020)",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-1-0/"
+      },
+      {
+        "label": "Riot — Regional Open Beta Now Live (28 October, Asian regional publication)",
+        "url": "https://wildrift.leagueoflegends.com/en-sg/news/announcements/regional-open-beta-now-live/"
+      },
+      {
+        "label": "Riot — Seraphine publication chronology",
+        "url": "https://www.leagueoflegends.com/en-us/news/tags/seraphine/"
+      },
+      {
+        "label": "Riot — PC patch 10.22",
+        "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-22-notes/"
+      },
+      {
+        "label": "Riot — Wild Rift Seraphine Champion Overview (29 October 2020)",
+        "url": "https://www.youtube.com/watch?v=Dztyq2ZRAmQ"
+      },
+      {
+        "label": "Riot — Wild Rift K/DA ALL OUT official event trailer",
+        "url": "https://www.youtube.com/watch?v=7ou1SsXl2D4"
+      },
+      {
+        "label": "ONE Esports — K/DA arrives in Wild Rift (30 October 2020)",
+        "url": "https://www.oneesports.gg/wild-rift/k-da-arrives-in-wild-rift/"
+      },
+      {
+        "label": "Moonton — company history and October 2020 MLBB milestone",
+        "url": "https://en.moonton.com/about/index.html"
+      },
+      {
+        "label": "PocketGamer.biz — Mobile Legends market figures (16 January 2020)",
+        "url": "https://www.pocketgamer.biz/mobile-legends-500-million-usd-revenue/"
+      }
+    ],
+    "related": [
+      "league-of-legends-business-model",
+      "seraphine-marketing-controversy",
+      "seraphine-release-controversy",
+      "seraphine-vs-2xko",
+      "seraphine-controversy",
+      "seraphine-harassment",
+      "seraphine-original-lore"
+    ]
+  },
+  {
+    "slug": "seraphine-harassment",
+    "title": "Seraphine Harassment: The Hate Train, Player Abuse and Influencer Acknowledgements",
+    "description": "Documented Seraphine player harassment and toxic discourse, including NickyBoi’s January 2022 acknowledgement, TBSkyen’s June 2021 comments and the original Brackern warning about unchecked hatred.",
+    "eyebrow": "COMMUNITY CONSEQUENCES · 2020–2026",
+    "lead": "Disliking a fictional champion is not the same as targeting real players. The Seraphine controversy provides documented examples of prominent commentators acknowledging hostility in their own communities and, in one case, their perceived contribution to it.",
+    "sections": [
+      {
+        "heading": "18 June 2021 — TBSkyen acknowledges toxic discourse",
+        "paragraphs": [
+          "In <a href=\"https://www.youtube.com/watch?v=htpGH8LQ6tg\">The Seraphine hate is wildly disproportionate (Part 1)</a>, at 00:00–00:07 TBSkyen describes the discourse as frankly toxic. At 00:35–00:39 he estimates that approximately 80% of the Seraphine comments he receives require deletion because of slurs or violent insults. This is his own account, not a measured community-wide harassment rate.",
+          "At 00:28–00:34 the same Short repeats the disputed career-exploitation framing. The investigation separates that narrative claim from his explicit condemnation of harassment. Read the <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">timestamped examination</a>."
+        ]
+      },
+      {
+        "heading": "6 January 2022 — NickyBoi’s public acknowledgement",
+        "paragraphs": [
+          "In his <a href=\"https://x.com/NickyBoiYT/status/1478992366577012736\">January 2022 public thread</a>, NickyBoi describes a prolonged cycle of hatred and expresses concern that he contributed to it. He says he had considered deleting his Seraphine video and explicitly asks people to leave her players alone.",
+          "The statement is direct evidence of his own retrospective assessment and opposition to player harassment. It is not an admission that he directed individual threats or a quantified measure of how much abuse his video caused. Compare his original <a href=\"/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/\">24 October 2020 video examination</a> and the <a href=\"/seraphine-nickyboi/\">consolidated cross-examination</a>."
+        ]
+      },
+      {
+        "heading": "October 2026 — the controversy continues",
+        "paragraphs": [
+          "Craisze’s 11 October 2026 retrospective condemns fandom hatred at 20:17–20:26, while repeating a disputed historical personal-fame interpretation at 15:29–15:35. The <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">full cross-examination</a> distinguishes its contemporary condemnation of hostility from its historical source dependencies."
+        ]
+      },
+      {
+        "heading": "Hatred left unchecked — the original Brackern message",
+        "paragraphs": [
+          "Seraphine’s revised biography of 29 October 2020 records: <q>Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.</q> Her original voice-over and Skarner’s Dreamsong establish the narrative significance of singing in remembrance of the Brackern. See the <a href=\"/seraphine-helped-brackern-skarner/\">SING, HEAR, SONG, ELEGY comparison</a>.",
+          "Riot’s original Champion Insights also describes gameplay designed to encourage cooperation between teammates. The contrast between that characterisation and the documented hostility is part of the investigation’s analysis."
+        ]
+      },
+      {
+        "heading": "Evidence, reach and remaining research",
+        "paragraphs": [
+          "The 17 examined videos account for approximately 8.21 million recorded cumulative views. Views are not unique viewers, endorsement of the commentary, or incidents of harassment. No prevalence estimate is inferred from them.",
+          "Specific player accounts and allegations of threats require original public records, dates and context before inclusion in the evidence register. This article documents the currently established public acknowledgements rather than presenting unverified individual incidents as fact.",
+          "Criticism of Riot’s design and commercial decisions remains legitimate. The investigation asks readers to assess the original evidence and avoid targeting players, developers or commentators."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "TBSkyen — The Seraphine hate is wildly disproportionate (18 June 2021)",
+        "url": "https://www.youtube.com/watch?v=htpGH8LQ6tg"
+      },
+      {
+        "label": "NickyBoi — original public thread (6 January 2022)",
+        "url": "https://x.com/NickyBoiYT/status/1478992366577012736"
+      },
+      {
+        "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Full investigation — public acknowledgements and player consequences",
+        "url": "/seraphine-lore-misinformation-investigation/"
+      },
+      {
+        "label": "Original and revised biography evidence",
+        "url": "/seraphine-lore-changes/"
+      },
+      {
+        "label": "YouTube evidence register",
+        "url": "/seraphine-youtube/"
+      }
+    ],
+    "related": [
+      "seraphine-controversy",
+      "seraphine-misinformation",
+      "seraphine-helped-brackern-skarner",
+      "seraphine-skarner-brackern-retcon",
+      "seraphine-vs-2xko",
+      "seraphine-wild-rift",
+      "sources"
+    ]
+  },
+  {
     "slug": "seraphine-vs-2xko",
     "title": "Seraphine vs 2XKO: How One League of Legends Champion Attracted More YouTube Views Than an Entire Riot Game",
     "description": "Compare 5.7 million sampled YouTube views surrounding Seraphine's 2020 controversy with approximately one million covering 2XKO's end of active development — one optional champion versus an entire Riot game.",
