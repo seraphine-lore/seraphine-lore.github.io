@@ -279,6 +279,12 @@
       "occurrence": 1,
       "id": "finding-evidence-reach-and-remaining-research",
       "legacy": 7
+    },
+    {
+      "heading": "Persistent community hostility — the 2021–2026 custom skin case",
+      "occurrence": 1,
+      "id": "finding-persistent-community-hostility-the-2021-2026-custom-skin-case",
+      "legacy": 8
     }
   ],
   "seraphine-vs-2xko": [
@@ -1177,6 +1183,12 @@
       "occurrence": 1,
       "id": "finding-read-the-complete-cross-examination",
       "legacy": 14
+    },
+    {
+      "heading": "Persistent community hostility — the 2021–2026 custom skin case",
+      "occurrence": 1,
+      "id": "finding-persistent-community-hostility-the-2021-2026-custom-skin-case",
+      "legacy": 15
     }
   ],
   "sources": [
@@ -1269,6 +1281,12 @@
       "occurrence": 1,
       "id": "finding-seraphines-official-champion-theme-29-october-2020",
       "legacy": 15
+    },
+    {
+      "heading": "Persistent community hostility — the 2021–2026 custom skin case",
+      "occurrence": 1,
+      "id": "finding-persistent-community-hostility-the-2021-2026-custom-skin-case",
+      "legacy": 16
     }
   ],
   "seraphine-champion-insights": [
@@ -1523,6 +1541,38 @@
       "occurrence": 1,
       "id": "finding-historical-continuity-and-the-2024-rework",
       "legacy": 6
+    }
+  ],
+  "seraphine-it-that-sings-skarner-custom-skin": [
+    {
+      "heading": "June 2021 — original artwork and its reception",
+      "occurrence": 1,
+      "id": "finding-june-2021-original-artwork-and-its-reception",
+      "legacy": 1
+    },
+    {
+      "heading": "12–16 November 2026 — acknowledged artistic source dependency",
+      "occurrence": 1,
+      "id": "finding-12-16-november-2026-acknowledged-artistic-source-dependency",
+      "legacy": 2
+    },
+    {
+      "heading": "November 2026 — community engagement and mixed reception",
+      "occurrence": 1,
+      "id": "finding-november-2026-community-engagement-and-mixed-reception",
+      "legacy": 3
+    },
+    {
+      "heading": "Cross-platform dissemination and evidence limits",
+      "occurrence": 1,
+      "id": "finding-cross-platform-dissemination-and-evidence-limits",
+      "legacy": 4
+    },
+    {
+      "heading": "Original lore contrast — hatred left unchecked",
+      "occurrence": 1,
+      "id": "finding-original-lore-contrast-hatred-left-unchecked",
+      "legacy": 5
     }
   ]
 }
