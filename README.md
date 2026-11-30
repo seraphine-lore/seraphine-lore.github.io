@@ -6,6 +6,12 @@ An independent, source-led investigation by a cross-functional product team span
 
 **[Read the investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Explore the website](https://seraphine-lore.github.io/) · [YouTube evidence index](https://seraphine-lore.github.io/seraphine-youtube/) · [Original sources](https://seraphine-lore.github.io/sources/)**
 
+## Player harassment — the human consequences
+
+**The treatment of real players is a central issue in this investigation.** Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 acknowledgement of his perceived contribution to the hate cycle reinforce the importance of investigating the source material behind the controversy.
+
+**[Read the Seraphine player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)**
+
 ## Investigation at a glance — 30 November 2026
 
 | Measure | Recorded evidence |
