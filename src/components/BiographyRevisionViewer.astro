@@ -1,0 +1,101 @@
+---
+import { pages } from '../data/research';
+const rows = pages.find(p => p.slug === 'seraphine-lore-changes')?.sections.find(s => s.heading === 'Six identified changes')?.table?.rows;
+if (!rows || rows.length !== 6) throw new Error('Expected six historical biography revisions');
+const significance = [
+  'Explicitly narrows the clarity of the crystal’s voice.',
+  'Distinguishes clear speech from the influence of the crystal’s song.',
+  'Recasts the warning about unchecked hatred as an elegy, consistent with Brackern song and Seraphine’s original dialogue.',
+  'Changes the description of the crystal’s incorporation into the platform from repurposing to a new home.',
+  'Expressly records her hope of hearing the crystal’s voice among the audience.',
+  'Changes the closing statement from everyone mattering to everyone deserving to be heard.',
+];
+const necrit = ['Covered · 02:14–02:26','Covered · 02:26–02:42','Omitted','Omitted','Omitted in comparison; related colour-story evidence narrated later','Omitted'];
+const skyen = ['Covered · 17:31–17:39','Covered · 17:39–17:57','Omitted','Covered · 17:57–18:57','Omitted','Omitted'];
+const related = [['sidhu'],['sidhu'],['dreamsong','original-voice','champion-insights'],['sidhu'],['standing-room-only'],['champion-insights','standing-room-only']];
+const labels: Record<string,string> = {'sidhu':'Sidhu’s clarification','dreamsong':'Dreamsong','original-voice':'Original elegy dialogue','champion-insights':'Champion Insights','standing-room-only':'Standing Room Only'};
+function diff(before:string, after:string) {
+  const a = before.match(/\S+\s*/g) ?? [];
+  const b = after.match(/\S+\s*/g) ?? [];
+  const dp = Array.from({length:a.length+1},()=>Array<number>(b.length+1).fill(0));
+  for(let i=a.length-1;i>=0;i--) for(let j=b.length-1;j>=0;j--) {
+    dp[i][j] = a[i].trim()===b[j].trim() ? 1+dp[i+1][j+1] : Math.max(dp[i+1][j],dp[i][j+1]);
+  }
+  const left:{text:string;changed:boolean}[]=[]; const right:{text:string;changed:boolean}[]=[];
+  let i=0,j=0;
+  while(i<a.length || j<b.length){
+    if(i<a.length && j<b.length && a[i].trim()===b[j].trim()){left.push({text:a[i++],changed:false});right.push({text:b[j++],changed:false});}
+    else if(i<a.length && (j===b.length || dp[i+1][j]>=dp[i][j+1])) left.push({text:a[i++],changed:true});
+    else right.push({text:b[j++],changed:true});
+  }
+  return {left,right};
+}
+---
+<section class="research-section revision-viewer" id="biography-revision-viewer">
+  <h2>Interactive biography comparison — all six October 2020 changes</h2>
+  <p>Original biography: 13 October 2020. Revised biography: 29 October 2020. Compare the wording, narrative significance and coverage of each change.</p>
+  <p><del>Removed wording</del> · <ins>Added wording</ins></p>
+  <div class="revision-controls" data-revision-controls hidden>
+    <label for="revision-selector">Revision</label>
+    <select id="revision-selector"><option value="all">All six changes</option>{rows.map((row,i)=><option value={String(i+1)}>{row[0]}</option>)}</select>
+    <button type="button" data-revision-reset>Show all</button>
+    <span aria-live="polite" data-revision-count>Showing 6 of 6 changes</span>
+  </div>
+  <nav aria-label="Individual biography changes" class="revision-nav">{rows.map((row,i)=><a href={'#revision-'+(i+1)}>{row[0]}</a>)}</nav>
+  {rows.map((row,i)=>{
+    const tokens=diff(i===4?'':row[1],row[2]);
+    return <article class="revision-card" data-revision={String(i+1)} id={'revision-'+(i+1)}>
+      <h3>{row[0]}</h3>
+      <div class="revision-panes">
+        <div><h4>13 October — original</h4><p>{i===4 ? <em>No corresponding sentence.</em> : tokens.left.map(t=>t.changed?<del>{t.text}</del>:<span>{t.text}</span>)}</p></div>
+        <div><h4>29 October — revised</h4><p>{tokens.right.map(t=>t.changed?<ins>{t.text}</ins>:<span>{t.text}</span>)}</p></div>
+      </div>
+      <p><strong>Narrative significance:</strong> {significance[i]}</p>
+      <dl class="revision-coverage"><dt>Necrit · 4 November 2020</dt><dd>{necrit[i]}</dd><dt>TBSkyen · 27 January 2021</dt><dd>{skyen[i]}</dd></dl>
+      <div class="revision-links"><a href="/sources/#source-original-biography">Original biography</a> · <a href="/sources/#source-revised-biography">Revised biography</a>{related[i].map(id=><span> · <a href={'/sources/#source-'+id}>{labels[id]}</a></span>)} · <a href={'#revision-'+(i+1)}>Permalink</a></div>
+    </article>;
+  })}
+  <p><a href="/seraphine-necrit/">Necrit examination — 2/6</a> · <a href="/seraphine-tbskyen/">TBSkyen examination — 3/6</a> · <a href="/seraphine-youtube/#influencer-evidence-matrix">Complete influencer evidence matrix</a></p>
+</section>
+<script>
+  const viewer = document.getElementById('biography-revision-viewer');
+  if(viewer){
+    const selector=viewer.querySelector<HTMLSelectElement>('#revision-selector');
+    const controls=viewer.querySelector<HTMLElement>('[data-revision-controls]');
+    const count=viewer.querySelector<HTMLElement>('[data-revision-count]');
+    const cards=[...viewer.querySelectorAll<HTMLElement>('[data-revision]')];
+    if(selector && controls && count){
+      controls.hidden=false;
+      const apply=()=>{
+        let visible=0;
+        for(const card of cards){card.hidden=selector.value!=='all' && card.dataset.revision!==selector.value;if(!card.hidden)visible++;}
+        count.textContent='Showing '+visible+' of '+cards.length+' changes';
+      };
+      const syncHash=()=>{
+        const match=location.hash.match(/^#revision-([1-6])$/);
+        if(match){selector.value=match[1];apply();document.getElementById('revision-'+match[1])?.scrollIntoView();}
+      };
+      selector.addEventListener('change',apply);
+      viewer.querySelector('[data-revision-reset]')?.addEventListener('click',()=>{selector.value='all';apply();history.replaceState(null,'',location.pathname+location.search+'#biography-revision-viewer');});
+      window.addEventListener('hashchange',syncHash);
+      viewer.querySelectorAll<HTMLAnchorElement>('.revision-nav a').forEach(link=>link.addEventListener('click',()=>{selector.value=link.hash.replace('#revision-','');apply();}));
+      syncHash();
+    }
+  }
+</script>
+<style>
+.revision-controls { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; margin:1rem 0; }
+.revision-controls[hidden], .revision-card[hidden] { display:none; }
+.revision-controls select,.revision-controls button { font:inherit; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-radius:.3rem; padding:.45rem; max-width:100%; }
+.revision-nav { display:flex; flex-wrap:wrap; gap:.5rem 1rem; margin:1rem 0; }
+.revision-card { padding:1rem; margin:1.25rem 0; border:1px solid var(--line); background:var(--panel); border-radius:.4rem; scroll-margin-top:1rem; }
+.revision-card:target { outline:2px solid var(--gold); }
+.revision-panes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+.revision-panes>div { background:var(--bg); padding:.75rem; border-radius:.3rem; }
+.revision-panes h4 { margin:0 0 .5rem; font-size:.9rem; color:var(--muted); }
+del { background:#50252e; color:#ffc6ce; text-decoration:line-through; } ins { background:#164334; color:#b3f3d6; text-decoration:none; border-bottom:1px solid #78d2b3; }
+.revision-coverage { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:.4rem; font-size:.9rem; }
+.revision-coverage dt { font-weight:600; } .revision-coverage dd { margin:0; }
+.revision-links { font-size:.88rem; }
+@media(max-width:600px){.revision-panes,.revision-coverage{grid-template-columns:1fr;}}
+</style>
