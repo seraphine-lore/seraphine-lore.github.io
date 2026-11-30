@@ -93,6 +93,7 @@ Further background:
 - [League of Legends’ business model: how Riot Games makes money](/league-of-legends-business-model/)
 - [Seraphine’s marketing controversy: K/DA and Ultimate skins](/seraphine-marketing-controversy/)
 - [Seraphine’s 2020 release: marketing, backlash and lore misinformation](/seraphine-release-controversy/)
+- [Seraphine in Wild Rift: Riot’s mobile MOBA launch strategy and Mobile Legends competition](/seraphine-wild-rift/)
 
 ## Primary sources: what Riot actually published
 
@@ -981,6 +982,8 @@ The expanded seventeen-video evidence sample accumulated approximately 8,211,050
 [How Seraphine helped the Brackern and Skarner](/seraphine-helped-brackern-skarner/) · [Skooch cross-examination](/seraphine-skooch/).
 
 #### Real players, real consequences
+
+[Dedicated Seraphine harassment evidence article](/seraphine-harassment/).
 
 NickyBoi's 6 January 2022 thread explicitly distinguishes his hatred of a fictional champion from hostility towards her players:
 
