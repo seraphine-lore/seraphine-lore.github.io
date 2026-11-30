@@ -198,7 +198,8 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Community and commercial context | Harassment, Wild Rift, marketing, release and 2XKO comparative articles | Recover individual 2XKO source records, additional harassment evidence and source metadata |
 | Website engineering | Static routes, shared layouts, build-time generation, social previews and navigation | Search, shareable finding anchors, regression testing |
 | Technical SEO | Canonicals, sitemap integration, robots.txt, structured data and Search Console verification | Monitor sitemap processing and indexing; review search queries and distinct search intent |
-| Publication housekeeping | Textual evidence and screenshot placement prepared where documented | Upload original images, wiki updates, source-link checks and final QA |
+| League Wiki historical correction (priority) | 30 November 2026: copy-ready MediaWiki changelog revision prepared for *The Starry-Eyed Songstress*, with Dreamsong, 2016 narrative Q&A, Champion Insights, developer clarifications, six biography changes, original voice-over and Standing Room Only | Confirm publication and reference rendering; record permanent revision link and capture evidence |
+| Publication housekeeping | Textual evidence and screenshot placement prepared where documented | Upload original images, remaining wiki updates, source-link checks and final QA |
 
 ### Definition of Done
 
