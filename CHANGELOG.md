@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-11-30
 
+- Add original champion biography and champion theme song research routes, Riot Music documentation, source chronology, permanent finding anchors and cross-links.
+
 - Add dedicated Champion Insights, original voice-over, canonical personality and K/DA research routes; register stable finding anchors and connect related evidence, navigation and provenance.
 
 - Document established findings, Jira-style delivery framework and current technical backlog in README — [fb5e745](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/fb5e7457a9be0f36b1cc16232bbb5b9c7f4a435a).

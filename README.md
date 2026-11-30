@@ -98,6 +98,12 @@ For scale, the original 12-video Seraphine sample accumulated approximately 5.74
 | Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation in an established market where Mobile Legends already commanded a substantial audience. |
 | Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The selected samples have different accumulation periods. |
 
+### Additional original characterisation evidence — Riot Music
+
+Riot’s [official Seraphine publication record](https://www.leagueoflegends.com/en-us/news/tags/seraphine/) dates [Seraphine, The Starry-Eyed Songstress — Champion Theme](https://www.youtube.com/watch?v=O11UcwRctAE) to 29 October 2020, 20:00 UTC, alongside Standing Room Only. Jasmine Clarke performs the song, with music and lyrics by Riot Music Team. The lyrics address isolation, emotional vulnerability, perseverance and acceptance of imperfection. Riot’s [2021 Caitlyn composition article](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/) explicitly references Seraphine’s theme as part of Piltover’s musical identity, and its [2023 champion-theme development article](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music) documents the narrative, lore, gameplay and art inputs to champion themes.
+
+[Champion theme source examination](https://seraphine-lore.github.io/seraphine-champion-theme-song/) · [Original champion biography](https://seraphine-lore.github.io/seraphine-champion-biography/)
+
 ### Seven historical evidence pillars
 
 1. Skarner's [Dreamsong (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/): SING, HEAR, SONG, ELEGY.
@@ -238,6 +244,8 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | Original developer explanation | [Champion Insights: Seraphine — Riot’s Original Developer Explanation (2020)](https://seraphine-lore.github.io/seraphine-champion-insights/) |
 | Historical voice-over | [Seraphine’s Original Voice Lines — Skarner, Brackern Elegy and the 2020 QA Failure](https://seraphine-lore.github.io/seraphine-voice-lines/) |
 | Canonical personality | [Seraphine’s Personality and Motivations — Original League of Legends Characterisation](https://seraphine-lore.github.io/seraphine-personality/) |
+| Original champion biography | [The Starry-Eyed Songstress](https://seraphine-lore.github.io/seraphine-champion-biography/) |
+| Official champion theme | [Riot Music, lyrics and original characterisation](https://seraphine-lore.github.io/seraphine-champion-theme-song/) |
 | K/DA and Runeterra | [K/DA Seraphine — Original Runeterra Lore, ALL OUT Skin and Wild Rift Launch](https://seraphine-lore.github.io/seraphine-kda/) |
 | Historical version comparison | [Six biography revisions](https://seraphine-lore.github.io/seraphine-lore-changes/) |
 | Brackern and Skarner | [Seraphine's Brackern advocacy](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/) |
@@ -299,7 +307,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; dedicated Google AI and Claude evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
 | Website engineering | Static routes, shared layouts, social previews, website-wide search and browser acceptance | Final regression, mobile and accessibility checks |
-| Technical SEO | Canonicals, sitemap, robots.txt, structured data and four dedicated research routes | Favicon and search indexing |
+| Technical SEO | Canonicals, sitemap, robots.txt, structured data and six dedicated research routes | Favicon and search indexing |
 | Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted | Verify permanent revisions |
 | Evidence publication | Evidence registers, image placements and manifests | Upload original images, check links and redirects, reconcile changelog |
 

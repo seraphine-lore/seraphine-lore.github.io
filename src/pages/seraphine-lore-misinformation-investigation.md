@@ -115,6 +115,14 @@ Any interpretation of her character* needs to account for this foundational aspe
 
 (Appreciate I am being as concise as I can  but the irony of the last one really shows how big of a QA failure Riot made with this IP’s release)
 
+### Seraphine’s official champion theme — Riot Music
+
+Riot’s [official publication record](https://www.leagueoflegends.com/en-us/news/tags/seraphine/) dates [Seraphine, The Starry-Eyed Songstress — Champion Theme](https://www.youtube.com/watch?v=O11UcwRctAE) and Standing Room Only to **29 October 2020, 20:00 UTC**. The theme features Jasmine Clarke, with music and lyrics credited to Riot Music Team. The song addresses isolation, emotional vulnerability, perseverance and acceptance of imperfection, consistent with the original biography and colour story.
+
+Riot’s [Composing Caitlyn’s Theme](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/) (30 October 2021) explicitly identifies Seraphine’s theme within Piltover’s musical language. Its [The Making of a League of Legends Champion Theme](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music) (13 June 2023) documents the music team’s collaboration with narrative, design, art and gameplay teams to represent champions through music. Champion themes are part of Riot’s official characterisation material.
+
+[Full champion theme and Riot Music evidence](/seraphine-champion-theme-song/) · [Original champion biography](/seraphine-champion-biography/).
+
 ### OG Skarner's Dreamsong: healing, reciprocal song and the human intermediary
 
 Rayla Heide's [official archived Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) (2016) establishes that Skarner shares emotions with other living beings, experiences profound isolation away from his kin, hears their distant suffering and answers their songs. A distant cry receives his response, and hope returns. His initial appeal to humans is an attempt at healing: **“I sing to heal this tearing wound.”**

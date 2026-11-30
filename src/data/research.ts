@@ -700,8 +700,7 @@ export const pages: ResearchPage[] = [
       "seraphine-original-lore",
       "seraphine-lore-changes",
       "seraphine-misinformation",
-      "sources"
-    ]
+      "sources", "seraphine-champion-theme-song"]
   },
   {
     "slug": "seraphine-wild-rift",
@@ -2835,6 +2834,7 @@ export const pages: ResearchPage[] = [
     eyebrow: 'THE ORIGINAL RECORD · OCTOBER 2020',
     lead: 'Riot’s <em>official League of Legends website</em> published <em>Champion Insights: Seraphine</em> on 12 October 2020, before the influencer lore videos. Skooch omitted that source from his comparison; NickyBoi displayed artwork originating in it at 10:07 without its narrative context; and T B Skyen’s and Necrit’s accusations did not address its explicit explanations of empathy and Brackern suffering.',
     sections: [
+      {"heading":"Seraphine’s official champion theme — 29 October 2020","paragraphs":["Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication chronology</a> records the champion theme and Standing Room Only at the same time: 29 October 2020, 20:00 UTC. <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">The Starry-Eyed Songstress</a>, performed by Jasmine Clarke, has music and lyrics credited to Riot Music Team. Its lyrics address isolation, vulnerability, perseverance and acceptance of imperfection.","Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">2021 Caitlyn composition article</a> specifically identifies Seraphine’s theme as an example of Piltover’s musical identity. Its <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">2023 champion-theme development article</a> documents collaboration between music, narrative, design and art teams. Champion themes are official characterisation evidence. <a href=\"/seraphine-champion-theme-song/\">Read the theme and Riot Music source examination</a>."]},
       { heading: 'The official League article omitted from influencer lore criticism', paragraphs: [
         'On <strong>12 October 2020</strong>, Riot published <em>Champion Insights: Seraphine</em>. Narrative writer Rayla “Jellbug” Heide described a character intended to be <em>deeply empathetic</em>. Riot explained that Seraphine experiences other people’s emotions as music, rather than merely hearing conventional sounds.',
         'Daniel “Istogaiden” Couts described the Brackern souls inside Hextech crystals, including members of Skarner’s family. Seraphine can hear their song and connects particularly with one crystal, whose presence helps her learn to manage the overwhelming songs around her.',
@@ -2862,7 +2862,7 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [ { label: 'Riot — Champion Insights: Seraphine (12 October 2020)', url: insights }, { label: 'Riot — Seraphine publication archive (dated entries)', url: riotArchive }, { label: 'Riot — current Seraphine biography (not a preserved 2020 snapshot)', url: biography }, { label: 'Jeevun Sidhu — original October 2020 statement', url: sidhu } ],
-    related: ["league-of-legends-business-model", "seraphine-marketing-controversy", "seraphine-release-controversy", "seraphine-helped-brackern-skarner", 'seraphine-skarner', 'seraphine-lore-changes', 'sources', "seraphine-champion-insights", "seraphine-personality", "seraphine-voice-lines"]
+    related: ["league-of-legends-business-model", "seraphine-marketing-controversy", "seraphine-release-controversy", "seraphine-helped-brackern-skarner", 'seraphine-skarner', 'seraphine-lore-changes', 'sources', "seraphine-champion-insights", "seraphine-personality", "seraphine-voice-lines", "seraphine-champion-biography", "seraphine-champion-theme-song"]
   },
   {
     slug: 'seraphine-skarner',
@@ -3146,7 +3146,7 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [ {label:'Riot — 12 October developer explanation',url:insights},{label:'Riot — October 2020 Seraphine posts',url:riotArchive},{label:'League Wiki — Seraphine history',url:voiceHistory},{label:'Jeevun Sidhu — developer clarification',url:sidhu},{label:'Surrender at 20 — October 2020 developer posts',url:riotRedPosts} ],
-    related: ["seraphine-helped-brackern-skarner", 'seraphine-original-lore', 'seraphine-skarner', 'sources', "seraphine-voice-lines", "seraphine-personality"]
+    related: ["seraphine-helped-brackern-skarner", 'seraphine-original-lore', 'seraphine-skarner', 'sources', "seraphine-voice-lines", "seraphine-personality", "seraphine-champion-biography"]
   },
   {
     slug: 'seraphine-controversy',
@@ -3251,6 +3251,7 @@ export const pages: ResearchPage[] = [
     eyebrow: 'DOCUMENTS · ORIGINAL PUBLISHERS',
     lead: 'On <strong>12 October 2020</strong>, the <strong>official League of Legends website</strong> published <em>Champion Insights: Seraphine</em>, establishing empathy and her connection to the Brackern. Influential videos failed to present its crucial explanations; <strong>Wikipedia.org did not cite the article for six years</strong>. This source register provides the contemporaneous Riot documents and revision history used to check those claims.',
     sections: [
+      {"heading":"Seraphine’s official champion theme — 29 October 2020","paragraphs":["Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication chronology</a> records the champion theme and Standing Room Only at the same time: 29 October 2020, 20:00 UTC. <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">The Starry-Eyed Songstress</a>, performed by Jasmine Clarke, has music and lyrics credited to Riot Music Team. Its lyrics address isolation, vulnerability, perseverance and acceptance of imperfection.","Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">2021 Caitlyn composition article</a> specifically identifies Seraphine’s theme as an example of Piltover’s musical identity. Its <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">2023 champion-theme development article</a> documents collaboration between music, narrative, design and art teams. Champion themes are official characterisation evidence. <a href=\"/seraphine-champion-theme-song/\">Read the theme and Riot Music source examination</a>."]},
       {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 thanked the investigator for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>, <a href=\"/seraphine-skooch/\">Skooch</a>, <a href=\"/seraphine-proguides/\">ProGuides</a>."]},
       { heading: 'Official League of Legends developer sources omitted from influencer narratives', table: { headers: ['Published', 'Source', 'What it establishes'], rows: [
@@ -3316,7 +3317,7 @@ export const pages: ResearchPage[] = [
       ] }
     ],
     references: [{label:'6 January 2022 — NickyBoi on hostility following his Seraphine video',url:'https://x.com/NickyBoiYT/status/1478992366577012736'},{label:'12 October 2020 — Champion Insights: Seraphine',url:insights},{label:'13 October 2020 — official publication archive',url:riotArchive},{label:'Seraphine biography — official Riot URL',url:biography},{label:'29 October 2020 — Standing Room Only',url:standing},{label:'29 October 2020 — Jeevun Sidhu statement',url:sidhu},{label:'October 2020 — Riot statement collection',url:riotRedPosts},{label:'Historical Seraphine voice lines',url:voiceHistory},{label:'Wikipedia — Seraphine article and edit history',url:wikipedia}],
-    related: ['seraphine-original-lore', 'seraphine-lore-changes', 'seraphine-misinformation', "seraphine-champion-insights", "seraphine-voice-lines"]
+    related: ['seraphine-original-lore', 'seraphine-lore-changes', 'seraphine-misinformation', "seraphine-champion-insights", "seraphine-voice-lines", "seraphine-champion-biography", "seraphine-champion-theme-song"]
   },
   {
     "slug": "seraphine-champion-insights",
@@ -3440,8 +3441,7 @@ export const pages: ResearchPage[] = [
       "seraphine-voice-lines",
       "seraphine-kda",
       "seraphine-misinformation",
-      "sources"
-    ]
+      "sources", "seraphine-champion-biography", "seraphine-champion-theme-song"]
   },
   {
     "slug": "seraphine-voice-lines",
@@ -3544,6 +3544,7 @@ export const pages: ResearchPage[] = [
     "eyebrow": "CHARACTERISATION · PRIMARY SOURCES",
     "lead": "Deep empathy is the original design premise of Seraphine’s Runeterra characterisation. Riot’s developer article, biography, dialogue and colour story document her emotional hearing, personal struggles and desire to help others. Accusations of selfishness and knowing Brackern exploitation for personal fame contradict these sources.",
     "sections": [
+      {"heading":"Seraphine’s official champion theme — 29 October 2020","paragraphs":["Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication chronology</a> records the champion theme and Standing Room Only at the same time: 29 October 2020, 20:00 UTC. <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">The Starry-Eyed Songstress</a>, performed by Jasmine Clarke, has music and lyrics credited to Riot Music Team. Its lyrics address isolation, vulnerability, perseverance and acceptance of imperfection.","Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">2021 Caitlyn composition article</a> specifically identifies Seraphine’s theme as an example of Piltover’s musical identity. Its <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">2023 champion-theme development article</a> documents collaboration between music, narrative, design and art teams. Champion themes are official characterisation evidence. <a href=\"/seraphine-champion-theme-song/\">Read the theme and Riot Music source examination</a>."]},
       {
         "heading": "Empathy — the original design premise",
         "paragraphs": [
@@ -3632,8 +3633,7 @@ export const pages: ResearchPage[] = [
       "seraphine-voice-lines",
       "seraphine-standing-room-only",
       "seraphine-helped-brackern-skarner",
-      "seraphine-misinformation"
-    ]
+      "seraphine-misinformation", "seraphine-champion-biography", "seraphine-champion-theme-song"]
   },
   {
     "slug": "seraphine-kda",
@@ -3747,7 +3747,279 @@ export const pages: ResearchPage[] = [
       "seraphine-wild-rift",
       "seraphine-marketing-controversy",
       "league-of-legends-business-model",
-      "seraphine-release-controversy"
+      "seraphine-release-controversy", "seraphine-champion-theme-song"]
+  },
+  {
+    "slug": "seraphine-champion-biography",
+    "title": "Seraphine Champion Biography — The Starry-Eyed Songstress (Original 2020 Lore)",
+    "description": "Seraphine’s original champion biography, childhood, emotional hearing, Brackern connection, motivations and six October 2020 revisions, with Riot’s historical source chronology.",
+    "eyebrow": "ORIGINAL BIOGRAPHY · 13 OCTOBER 2020",
+    "lead": "Riot published Seraphine’s original Runeterra biography, The Starry-Eyed Songstress, on 13 October 2020. Her childhood struggle, emotional hearing and desire to help others are established in the original text and the developer explanation published the preceding day.",
+    "sections": [
+      {
+        "heading": "Original publication and historical versions",
+        "paragraphs": [
+          "Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication record</a> dates the biography to 13 October 2020, 15:00 UTC. The <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log\">historical biography changelog</a> preserves the original and revised wording. The <a href=\"https://universe.leagueoflegends.com/en_US/story/champion/seraphine/\">official Universe biography URL</a> and the historical changelog form the publication and version record.",
+          "<a href=\"/seraphine-lore-changes/\">Interactive original-versus-revised comparison</a>."
+        ]
+      },
+      {
+        "heading": "Childhood, Piltover and Zaun",
+        "paragraphs": [
+          "Seraphine was born in Piltover to parents from Zaun. Her magical hearing exposed her to the emotions of those around her, overwhelming her during childhood. Her parents provided a device containing a Hextech crystal to help manage the experience.",
+          "The preceding day’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a> explains that empathy is the design premise and describes her connection with the crystal’s song."
+        ]
+      },
+      {
+        "heading": "Brackern song and her purpose",
+        "paragraphs": [
+          "The original narrative establishes a kind crystal voice and its role in helping Seraphine understand how to resonate with a crowd. The crystal’s warning concerns the consequences of unchecked hatred. Her performances seek to bridge the divisions between Piltover and Zaun.",
+          "The original biography explicitly states her motivation: <q>because to her, everyone matters—especially those who are struggling.</q> The accusation of knowing Brackern exploitation for personal fame lacks canonical evidence and contradicts this motivation.",
+          "<a href=\"/seraphine-helped-brackern-skarner/\">Brackern advocacy and the 2016 Dreamsong narrative</a>."
+        ]
+      },
+      {
+        "heading": "All six biography changes — 29 October 2020",
+        "table": {
+          "headers": [
+            "Change",
+            "Historical comparison"
+          ],
+          "rows": [
+            [
+              "1. Crystal voice",
+              "The kind voice is described as difficult to hear and comprehend."
+            ],
+            [
+              "2. Clarity of speech",
+              "The voice rarely speaks clearly; Seraphine feels its influence."
+            ],
+            [
+              "3. Warning against hatred",
+              "The spoken warning becomes a sung elegy."
+            ],
+            [
+              "4. Stage transformation",
+              "Repurposing the crystal becomes giving it a new home."
+            ],
+            [
+              "5. Hope for the crystal",
+              "Her hope of hearing its voice is explicitly added."
+            ],
+            [
+              "6. Inclusive motivation",
+              "Everyone mattering becomes everyone deserving to be heard."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "<a href=\"/seraphine-lore-changes/\">Full original and revised wording, with influencer coverage</a>."
+        ]
+      },
+      {
+        "heading": "Standing Room Only and the original voice-over",
+        "paragraphs": [
+          "<a href=\"https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/\">Standing Room Only</a> was published on 29 October 2020 and depicts emotional struggle, reciprocal listening and Seraphine’s resolve to continue listening to the crystal. Her <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">original elegy voice-over</a> gives expression to Brackern suffering. <a href=\"https://twitter.com/JeevunSidhu/status/1321936795597066241\">Jeevun Sidhu’s clarification</a> establishes her intended advocacy.",
+          "<a href=\"/seraphine-personality/\">Canonical characterisation</a> · <a href=\"/seraphine-voice-lines/\">Original voice-over</a>."
+        ]
+      },
+      {
+        "heading": "Seraphine’s official champion theme — 29 October 2020",
+        "paragraphs": [
+          "Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication chronology</a> records the champion theme and Standing Room Only at the same time: 29 October 2020, 20:00 UTC. <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">The Starry-Eyed Songstress</a>, performed by Jasmine Clarke, has music and lyrics credited to Riot Music Team. Its lyrics address isolation, vulnerability, perseverance and acceptance of imperfection.",
+          "Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">2021 Caitlyn composition article</a> specifically identifies Seraphine’s theme as an example of Piltover’s musical identity. Its <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">2023 champion-theme development article</a> documents collaboration between music, narrative, design and art teams. Champion themes are official characterisation evidence. <a href=\"/seraphine-champion-theme-song/\">Read the theme and Riot Music source examination</a>."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — official Seraphine publication record",
+        "url": "https://www.leagueoflegends.com/en-us/news/tags/seraphine/"
+      },
+      {
+        "label": "Riot — Seraphine biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/seraphine/"
+      },
+      {
+        "label": "Historical original and revised biography",
+        "url": "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log"
+      },
+      {
+        "label": "Riot — Champion Insights (12 October 2020)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Riot — Standing Room Only",
+        "url": "https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/"
+      },
+      {
+        "label": "Historical voice-over",
+        "url": "https://wiki.leagueoflegends.com/en-us/Seraphine/History"
+      },
+      {
+        "label": "Jeevun Sidhu — 29 October clarification",
+        "url": "https://twitter.com/JeevunSidhu/status/1321936795597066241"
+      },
+      {
+        "label": "Riot — Seraphine Champion Theme (29 October 2020)",
+        "url": "https://www.youtube.com/watch?v=O11UcwRctAE"
+      },
+      {
+        "label": "Riot — Composing Caitlyn’s Theme (30 October 2021)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/"
+      },
+      {
+        "label": "Riot Games Music — The Making of a League of Legends Champion Theme (13 June 2023)",
+        "url": "https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music"
+      }
+    ],
+    "related": [
+      "seraphine-original-lore",
+      "seraphine-lore-changes",
+      "seraphine-champion-insights",
+      "seraphine-personality",
+      "seraphine-voice-lines",
+      "seraphine-champion-theme-song",
+      "seraphine-standing-room-only"
+    ]
+  },
+  {
+    "slug": "seraphine-champion-theme-song",
+    "title": "Seraphine Champion Theme Song — Riot Music, Lyrics and Original Characterisation",
+    "description": "Seraphine’s official 29 October 2020 champion theme, Riot Music’s narrative-led composition process, lyrics, Piltover’s musical identity and connections to her original biography.",
+    "eyebrow": "RIOT MUSIC · ORIGINAL CHARACTERISATION · 29 OCTOBER 2020",
+    "lead": "Seraphine, The Starry-Eyed Songstress is Riot’s official champion theme, featuring Jasmine Clarke and music and lyrics by Riot Music Team. Riot’s own documentation establishes that champion themes are developed from character narrative, lore, design and regional identity.",
+    "sections": [
+      {
+        "heading": "Official champion theme — publication and credits",
+        "paragraphs": [
+          "<a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">Listen to Seraphine, The Starry-Eyed Songstress — official champion theme</a>. Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">publication record</a> dates the theme to 29 October 2020, 20:00 UTC, the same time as Standing Room Only. The video credits Jasmine Clarke as featured singer, Cameron Stone on cello, Paul Cartwright on violin and Riot Music Team for music and lyrics."
+        ]
+      },
+      {
+        "heading": "Riot Music — how champion themes encode characterisation",
+        "paragraphs": [
+          "Riot’s <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">The Making of a League of Legends Champion Theme</a> (13 June 2023) documents how composers work with the League teams to incorporate narrative, gameplay, visual design, lore and relationships into each champion’s music. Senior composer Brendon Williams describes music as adding emotional depth to characters and their world. The process draws on a champion’s Runeterra origins and intended identity.",
+          "The official theme is part of Riot’s published characterisation material, alongside the biography, short story, developer article and voice-over."
+        ]
+      },
+      {
+        "heading": "Riot explicitly identifies Seraphine’s theme with Piltover",
+        "paragraphs": [
+          "In <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">Composing Caitlyn’s Theme</a> (30 October 2021), senior composer Alexander Temple discusses Piltover’s established orchestral musical language, citing Camille and Seraphine’s themes. He explains how a champion’s regional identity and individual personality shape the composition. The reference directly places Seraphine’s theme within Riot’s Runeterra musical worldbuilding."
+        ]
+      },
+      {
+        "heading": "Lyrics and the original narrative",
+        "table": {
+          "headers": [
+            "Theme in Riot’s lyrics",
+            "Corresponding original narrative evidence"
+          ],
+          "rows": [
+            [
+              "Isolation and missed opportunities",
+              "Original biography — childhood isolation and overwhelming emotional hearing."
+            ],
+            [
+              "Vulnerability and accepting imperfection",
+              "Standing Room Only — self-doubt and the limits of what Seraphine can solve."
+            ],
+            [
+              "Letting go of what holds people back",
+              "The colour story’s divided audience and the biography’s warning about unchecked hatred."
+            ],
+            [
+              "Perseverance",
+              "Standing Room Only — renewed determination and continuing to listen to the crystal."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "The official song’s message is one of reassurance and acceptance, consistent with Riot’s documented empathetic characterisation.",
+          "<a href=\"/seraphine-champion-biography/\">Original biography</a> · <a href=\"/seraphine-personality/\">Personality and motivations</a> · <a href=\"/seraphine-standing-room-only/\">Standing Room Only</a>."
+        ]
+      },
+      {
+        "heading": "Original release chronology",
+        "table": {
+          "headers": [
+            "Date and time (UTC)",
+            "Official material"
+          ],
+          "rows": [
+            [
+              "12 October 2020, 20:00",
+              "Champion Insights: Seraphine."
+            ],
+            [
+              "13 October 2020, 15:00",
+              "Seraphine Champion Bio."
+            ],
+            [
+              "28 October 2020, 14:00",
+              "K/DA MORE music video."
+            ],
+            [
+              "29 October 2020, 20:00",
+              "Seraphine Champion Theme, Standing Room Only and Champion Spotlight."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "<a href=\"/seraphine-kda/\">K/DA and Runeterra — separate settings</a>. The champion theme is original Runeterra characterisation material, distinct from the K/DA campaign."
+        ]
+      },
+      {
+        "heading": "Primary-source relevance to the misinformation investigation",
+        "paragraphs": [
+          "The theme belongs to the official release-period source record from 29 October 2020 onwards. Its publication date is preserved separately from the earlier developer article and biography. Riot’s 2021 and 2023 composer articles document the relationship between music and characterisation.",
+          "<a href=\"/seraphine-champion-insights/\">Champion Insights evidence</a> · <a href=\"/seraphine-misinformation/\">Six-year misinformation investigation</a> · <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Existing seven-pillar influencer evidence matrix</a>."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Seraphine Champion Theme (29 October 2020)",
+        "url": "https://www.youtube.com/watch?v=O11UcwRctAE"
+      },
+      {
+        "label": "Riot — dated Seraphine publication record",
+        "url": "https://www.leagueoflegends.com/en-us/news/tags/seraphine/"
+      },
+      {
+        "label": "Riot — Composing Caitlyn’s Theme (30 October 2021)",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/"
+      },
+      {
+        "label": "Riot Games Music — The Making of a League of Legends Champion Theme (13 June 2023)",
+        "url": "https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music"
+      },
+      {
+        "label": "Riot — Champion Insights: Seraphine",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Riot — Seraphine biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/seraphine/"
+      },
+      {
+        "label": "Historical biography versions",
+        "url": "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log"
+      },
+      {
+        "label": "Riot — Standing Room Only",
+        "url": "https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/"
+      }
+    ],
+    "related": [
+      "seraphine-champion-biography",
+      "seraphine-champion-insights",
+      "seraphine-personality",
+      "seraphine-standing-room-only",
+      "seraphine-kda",
+      "seraphine-original-lore",
+      "sources"
     ]
   }
 ];

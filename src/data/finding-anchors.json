@@ -865,6 +865,12 @@
       "occurrence": 1,
       "id": "finding-why-these-dates-matter",
       "legacy": 6
+    },
+    {
+      "heading": "Seraphine’s official champion theme — 29 October 2020",
+      "occurrence": 1,
+      "id": "finding-seraphines-official-champion-theme-29-october-2020",
+      "legacy": 7
     }
   ],
   "seraphine-skarner": [
@@ -1257,6 +1263,12 @@
       "occurrence": 1,
       "id": "finding-video-claims-primary-source-gaps-and-wikipedia-revisions",
       "legacy": 14
+    },
+    {
+      "heading": "Seraphine’s official champion theme — 29 October 2020",
+      "occurrence": 1,
+      "id": "finding-seraphines-official-champion-theme-29-october-2020",
+      "legacy": 15
     }
   ],
   "seraphine-champion-insights": [
@@ -1359,6 +1371,12 @@
       "occurrence": 1,
       "id": "finding-canonical-evidence-versus-influencer-accusations",
       "legacy": 5
+    },
+    {
+      "heading": "Seraphine’s official champion theme — 29 October 2020",
+      "occurrence": 1,
+      "id": "finding-seraphines-official-champion-theme-29-october-2020",
+      "legacy": 6
     }
   ],
   "seraphine-kda": [
@@ -1391,6 +1409,82 @@
       "occurrence": 1,
       "id": "finding-the-marketing-controversy-and-historical-lore",
       "legacy": 5
+    }
+  ],
+  "seraphine-champion-biography": [
+    {
+      "heading": "Original publication and historical versions",
+      "occurrence": 1,
+      "id": "finding-original-publication-and-historical-versions",
+      "legacy": 1
+    },
+    {
+      "heading": "Childhood, Piltover and Zaun",
+      "occurrence": 1,
+      "id": "finding-childhood-piltover-and-zaun",
+      "legacy": 2
+    },
+    {
+      "heading": "Brackern song and her purpose",
+      "occurrence": 1,
+      "id": "finding-brackern-song-and-her-purpose",
+      "legacy": 3
+    },
+    {
+      "heading": "All six biography changes — 29 October 2020",
+      "occurrence": 1,
+      "id": "finding-all-six-biography-changes-29-october-2020",
+      "legacy": 4
+    },
+    {
+      "heading": "Standing Room Only and the original voice-over",
+      "occurrence": 1,
+      "id": "finding-standing-room-only-and-the-original-voice-over",
+      "legacy": 5
+    },
+    {
+      "heading": "Seraphine’s official champion theme — 29 October 2020",
+      "occurrence": 1,
+      "id": "finding-seraphines-official-champion-theme-29-october-2020",
+      "legacy": 6
+    }
+  ],
+  "seraphine-champion-theme-song": [
+    {
+      "heading": "Official champion theme — publication and credits",
+      "occurrence": 1,
+      "id": "finding-official-champion-theme-publication-and-credits",
+      "legacy": 1
+    },
+    {
+      "heading": "Riot Music — how champion themes encode characterisation",
+      "occurrence": 1,
+      "id": "finding-riot-music-how-champion-themes-encode-characterisation",
+      "legacy": 2
+    },
+    {
+      "heading": "Riot explicitly identifies Seraphine’s theme with Piltover",
+      "occurrence": 1,
+      "id": "finding-riot-explicitly-identifies-seraphines-theme-with-piltover",
+      "legacy": 3
+    },
+    {
+      "heading": "Lyrics and the original narrative",
+      "occurrence": 1,
+      "id": "finding-lyrics-and-the-original-narrative",
+      "legacy": 4
+    },
+    {
+      "heading": "Original release chronology",
+      "occurrence": 1,
+      "id": "finding-original-release-chronology",
+      "legacy": 5
+    },
+    {
+      "heading": "Primary-source relevance to the misinformation investigation",
+      "occurrence": 1,
+      "id": "finding-primary-source-relevance-to-the-misinformation-investigation",
+      "legacy": 6
     }
   ]
 }
