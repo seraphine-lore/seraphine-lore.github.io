@@ -32,7 +32,13 @@ Wild Rift represented Riot's expansion into an established mobile gaming market.
 
 ### Why Seraphine's October 2020 release matters
 
-Seraphine is a music-themed champion designed around empathy, emotional perception and cooperation. Riot introduced her alongside **K/DA**, its virtual pop group, through a fictional musician's social media campaign, music releases and a premium cosmetic priced at 3,250 Riot Points (RP), the game's paid virtual currency. K/DA represents an alternative fictional setting distinct from her original Runeterra characterisation.
+**K-pop (Korean popular music)** had already developed a substantial international audience by 2020. It forms part of the Korean Wave (*Hallyu*), the international spread of South Korean popular culture. The [IFPI's 2020 global recording artist award](https://www.ifpi.org/bts-announced-as-the-winners-of-2020s-ifpi-global-recording-artist-of-the-year-award/) records BTS as the world's second-ranked recording artist in 2018, seventh in 2019 and first in 2020, based on worldwide music consumption.
+
+**K/DA** is Riot's virtual K-pop-inspired group, originally comprising the champions Ahri, Akali, Evelynn and Kai'Sa. It debuted on 3 November 2018 at the League of Legends World Championship finals in Incheon, South Korea. Its [debut single POP/STARS](https://www.youtube.com/watch?v=UOxkGD8qRB4) featured Western singers Madison Beer and Jaira Burns alongside members of the South Korean group (G)I-DLE, combining music, animation, augmented reality and purchasable in-game cosmetics. Riot's [2019 esports engineering retrospective](https://www.riotgames.com/en/news/engineering-esports-tech-powers-worlds) documents the live augmented-reality performance.
+
+Riot's own [K/DA campaign submission to the Shorty Awards](https://shortyawards.com/11th/kda-popstars) explains that K-pop was incorporated partly to celebrate the Korean host region, and that the campaign aimed to engage players globally while generating commercial results. Riot reported more than **104 million music-video views within 30 days**, first place on Billboard's World Digital Song Sales chart, first place on China's QQ Music and second place on South Korea's Naver. The campaign also reached pop and K-pop listeners outside the game's existing audience. These results were established before Seraphine's release.
+
+Seraphine is a music-themed champion designed around empathy, emotional perception and cooperation. In 2020 Riot introduced her as K/DA's new collaborator through a fictional musician's social media campaign, music releases and a premium cosmetic priced at 3,250 Riot Points (RP), the game's paid virtual currency. The [MORE music video](https://www.youtube.com/watch?v=3VTkBuxU4yk) brought together (G)I-DLE's Soyeon and Miyeon, Madison Beer, Jaira Burns and Chinese artist Lexie Liu, featuring Seraphine's Mandarin-language contribution. This combined an established virtual K-pop IP with South Korean, Chinese and Western musical talent during Wild Rift's entry into Asian mobile markets. K/DA represents an alternative fictional setting distinct from her original Runeterra characterisation, as Riot explicitly establishes in [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).
 
 | Date (2020) | Release milestone |
 | --- | --- |
@@ -40,9 +46,10 @@ Seraphine is a music-themed champion designed around empathy, emotional percepti
 | 13 October | Original Runeterra biography published. |
 | 22–27 October (PT) | Seraphine included in Wild Rift's temporary champion test. |
 | 27–28 October | Wild Rift regional open beta launches in seven Asian markets. |
-| 28 October | K/DA releases its MORE music video. |
+| 28 October | K/DA releases its [MORE music video](https://www.youtube.com/watch?v=3VTkBuxU4yk), featuring Seraphine. |
 | 29 October | Seraphine launches on PC; Riot publishes her Wild Rift gameplay overview. |
 | 30 October (UTC) | Wild Rift's K/DA ALL OUT event begins. |
+| 6 November | K/DA releases its ALL OUT EP. |
 
 The coordinated music campaign, PC champion release and mobile launch are consistent with a cross-product audience acquisition strategy. Riot was introducing shared intellectual property into a mobile market where Mobile Legends already had a substantial audience.
 
