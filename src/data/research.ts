@@ -33,7 +33,8 @@ export const pages: ResearchPage[] = [
     title: 'Reddit Shadowban Case Study: Seraphine Lore Corrections and Removed Posts (2026)',
     description: 'A dated OSINT case study of recurring Reddit account restrictions, removed posts, contributor history and evidence-based Seraphine lore corrections in November 2026.',
     eyebrow: 'PLATFORM VISIBILITY · NOVEMBER 2026',
-    lead: "The investigator reports two Reddit account restrictions in November 2026, separated by a reported restoration. The evidence includes a High Contributor Quality Score, prior community engagement and removal indicators on research-related and unrelated posts, including the request for independent proofreading. The restriction interrupted dissemination of the source-based corrections.",
+    lead: "A community contributor, Wombat_7379, inspected the investigator’s Reddit profile using a third-party service and reported finding no apparent spam: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q> <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Read the original r/ShadowBan discussion</a>. The investigator reports two account restrictions in November 2026, despite a High Contributor Quality Score and prior community engagement. The restrictions interrupted dissemination of source-based corrections.",
+    featuredImage: {"src":"/OSINT/reddit-shadowban/community-profile-inspection.png","alt":"Wombat_7379’s third-party profile inspection reporting no apparent spam.","caption":"Featured evidence — Wombat_7379’s profile inspection in the original r/ShadowBan discussion. Original attachment 1000293697.png."},
     sections: [
       {
         "heading": "The irony — evidence-based corrections lose visibility",
@@ -56,9 +57,9 @@ export const pages: ResearchPage[] = [
         }
       },
       {
-        "heading": "Initial incident — community profile inspection",
+        "heading": "Independent community profile inspection — no apparent spam",
         "paragraphs": [
-          "Community contributor reports finding no apparent spam in the profile.",
+          "After inspecting the investigator’s profile through a third-party site, Wombat_7379 reported: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q> <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Original discussion</a>.",
           "Original attachment: 1000293697.png. Supplied 29 November 2026. Upload destination: public/OSINT/reddit-shadowban/community-profile-inspection.png."
         ],
         "image": {
