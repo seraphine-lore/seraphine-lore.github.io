@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-11-30
 
+- Fix the shared desktop footer with a full-width introduction and responsive grouped research navigation; retain all 34 internal links and the existing mobile layout — [9280c71](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/9280c71a4304cd15091c5caf7c06aa12d9ffcc87).
+
 - Highlight the harassment of real, sentient players and the wider propagation of misinformation in the README opening paragraph — [5c9694d](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/5c9694d7ac324f8adabd224194343d65dfc2a0a1).
 - Synchronise the investigation with historical evidence and the wiki correction register — [987c4d6](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/987c4d6909b0026f715a3503e1cd643036222466).
 - Add a branded SVG favicon and deployment-integrated IndexNow notifications based on canonical content fingerprints — [c002825](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/c0028258784b34680449b32314beba25181d34b4).
