@@ -2,6 +2,7 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 import FeaturedImage from '../components/FeaturedImage.astro';
 import DreamsongEvidence from '../components/DreamsongEvidence.astro';
+import DreamsongNarrativeContext from '../components/DreamsongNarrativeContext.astro';
 import { pages, type ResearchPage } from '../data/research';
 import videos from '../data/videos.json';
 export function getStaticPaths() {
@@ -27,7 +28,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
   <div class="container article-grid research-grid">
     <aside class="toc" aria-label="On this page">
       <p class="eyebrow">ON THIS PAGE</p>
-      {video && <a href="#dreamsong-primary-source-evidence">Seven primary-source evidence pillars — OG Skarner and Seraphine</a>}
+      {video ? <a href="#dreamsong-primary-source-evidence">Seven primary-source evidence pillars — OG Skarner and Seraphine</a> : <a href="#dreamsong-narrative-context">Dreamsong, Seraphine and the human intermediary</a>}
       {page.sections.map((section, index) => <a href={`#section-${index+1}`}>{section.heading}</a>)}
       <a href="#references">Sources</a>
       <a href="#related">Continue reading</a>
@@ -51,6 +52,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
           )}
         </section>
       ))}
+      {!video && <DreamsongNarrativeContext slug={page.slug} />}
       <section class="research-section" id="references">
         <p class="eyebrow">REFERENCE MATERIAL</p>
         <h2>Read the sources</h2>
