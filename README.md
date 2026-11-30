@@ -322,7 +322,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; dedicated Google AI and Claude evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
 | Website engineering | Static routes, shared layouts, social previews, website-wide search, browser acceptance and mobile checks | Final regression and accessibility checks |
-| Technical SEO | Canonicals, sitemap, robots.txt, structured data and seven dedicated research routes | Favicon and search indexing |
+| Technical SEO | Canonicals, sitemap, robots.txt, structured data, dedicated research routes, branded SVG favicon and deployment-integrated IndexNow | Search Console indexing requests and monitoring |
 | Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted and visible in search index; historical Wikipedia baseline recorded | Individual correction revision IDs (history endpoints inaccessible) |
 | Evidence publication | Evidence registers, image placements and manifests | Upload original images, check links and redirects, reconcile changelog |
 
@@ -335,7 +335,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 ### Remaining delivery sequence
 
-1. Technical SEO housekeeping.
+1. Search Console indexing requests and monitoring. The [canonical sitemap](https://seraphine-lore.github.io/sitemap-index.xml) supports URL discovery. IndexNow compares published canonical content fingerprints and notifies participating search engines of changed, added or removed pages after publication. See [IndexNow documentation](https://www.indexnow.org/documentation) and [Google's recrawl guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
 2. Final publication housekeeping: image uploads, link and redirect audit, regression, accessibility checks, and changelog reconciliation. Wiki correction revision IDs remain optional evidence housekeeping pending accessible history records.
 
 ### Historical lore comparison and primary-source provenance

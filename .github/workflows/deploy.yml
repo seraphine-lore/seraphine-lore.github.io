@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      indexnow_urls:
+        description: Optional space-separated site URLs to retry after publication
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -26,6 +31,7 @@ jobs:
         uses: withastro/action@v6
         with:
           package-manager: npm
+          build-cmd: npm run build && python3 scripts/indexnow.py manifest dist
 
   deploy:
     needs: build
@@ -34,6 +40,18 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Checkout IndexNow script
+        uses: actions/checkout@v7
+      - name: Capture previous canonical page fingerprints
+        id: indexnow_before
+        continue-on-error: true
+        run: python3 scripts/indexnow.py snapshot "$RUNNER_TEMP/indexnow-before.json"
       - name: Publish GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+      - name: Notify IndexNow of changed pages
+        if: steps.indexnow_before.outcome == 'success'
+        continue-on-error: true
+        env:
+          INDEXNOW_EXTRA: ${{ inputs.indexnow_urls }}
+        run: python3 scripts/indexnow.py submit "$RUNNER_TEMP/indexnow-before.json" --extra "$INDEXNOW_EXTRA"
