@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import SiteSearch from '../components/SiteSearch.astro';
 
 interface Props {
   title: string;
@@ -81,6 +82,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
           <a href={href('sources/')}>Sources</a>
         </nav>
       </div>
+      <SiteSearch />
     </header>
     <main id="main">
       {pageType !== 'home' && (

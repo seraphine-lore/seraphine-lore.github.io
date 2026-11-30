@@ -1,0 +1,138 @@
+---
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+---
+<div class="site-search" data-site-search data-index={root + 'search-index.json'}>
+  <form role="search" class="search-form">
+    <label for="research-search" class="search-label">Search research</label>
+    <div class="search-input-row">
+      <input id="research-search" type="search" name="q" placeholder="Search articles, videos, sources…" autocomplete="off" maxlength="150" aria-controls="research-search-results" />
+      <button type="submit">Search</button>
+    </div>
+  </form>
+  <div class="search-panel" id="research-search-results" hidden>
+    <div class="search-panel-header">
+      <p data-search-status role="status" aria-live="polite"></p>
+      <button type="button" data-search-close aria-label="Close search results">Close</button>
+    </div>
+    <ul data-search-list aria-label="Search results"></ul>
+    <button type="button" data-search-more hidden>Show more results</button>
+  </div>
+  <noscript><p><a href="/sources/">Browse the source register</a> · <a href="/seraphine-youtube/">Browse video evidence</a></p></noscript>
+</div>
+<script>
+  import { rankEntries, snippet } from '../lib/research-search.mjs';
+  type Entry = { title: string; section: string; kind: string; url: string; body: string };
+
+  const root = document.querySelector<HTMLElement>('[data-site-search]');
+  if (root) {
+    const form = root.querySelector<HTMLFormElement>('form')!;
+    const input = root.querySelector<HTMLInputElement>('input')!;
+    const panel = root.querySelector<HTMLElement>('.search-panel')!;
+    const status = root.querySelector<HTMLElement>('[data-search-status]')!;
+    const list = root.querySelector<HTMLUListElement>('[data-search-list]')!;
+    const more = root.querySelector<HTMLButtonElement>('[data-search-more]')!;
+    const close = root.querySelector<HTMLButtonElement>('[data-search-close]')!;
+    let index: Promise<Entry[]> | undefined;
+    let current: Entry[] = [];
+    let limit = 8;
+    let request = 0;
+    let debounce: ReturnType<typeof setTimeout>;
+    const load = () => index ??= fetch(root.dataset.index!).then(response => {
+      if (!response.ok) throw new Error('Search index unavailable');
+      return response.json() as Promise<Entry[]>;
+    }).catch(error => { index = undefined; throw error; });
+
+    const hide = () => { ++request; clearTimeout(debounce); panel.hidden = true; };
+    const render = () => {
+      list.replaceChildren();
+      for (const entry of current.slice(0, limit)) {
+        const li = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = entry.url;
+        const label = document.createElement('span');
+        label.className = 'search-result-kind';
+        label.textContent = entry.kind;
+        const title = document.createElement('strong');
+        title.textContent = entry.title;
+        link.append(label, title);
+        if (entry.section) {
+          const section = document.createElement('span');
+          section.textContent = entry.section;
+          link.append(section);
+        }
+        const excerpt = document.createElement('small');
+        excerpt.textContent = snippet(entry.body, input.value);
+        link.append(excerpt);
+        li.append(link);
+        list.append(li);
+      }
+      status.textContent = current.length
+        ? 'Showing ' + Math.min(limit, current.length) + ' of ' + current.length + ' results'
+        : 'No matching evidence. Try another search.';
+      more.hidden = current.length <= limit;
+    };
+    const search = async () => {
+      const id = ++request;
+      const query = input.value.trim();
+      if (query.length < 2) { panel.hidden = true; return; }
+      panel.hidden = false;
+      list.replaceChildren();
+      more.hidden = true;
+      status.textContent = 'Searching research…';
+      try {
+        const entries = await load();
+        if (id !== request) return;
+        current = rankEntries(entries, query);
+        limit = 8;
+        render();
+      } catch {
+        if (id !== request) return;
+        status.textContent = 'Search could not load. Submit again to retry.';
+      }
+    };
+    input.addEventListener('input', () => {
+      ++request;
+      clearTimeout(debounce);
+      if (input.value.trim().length < 2) { hide(); return; }
+      debounce = setTimeout(search, 160);
+    });
+    input.addEventListener('focus', () => {
+      if (input.value.trim().length >= 2 && panel.hidden) void search();
+    });
+    form.addEventListener('submit', event => { event.preventDefault(); clearTimeout(debounce); void search(); });
+    close.addEventListener('click', () => { input.focus(); hide(); });
+    more.addEventListener('click', () => { const previous = limit; limit += 8; render(); list.querySelectorAll('a')[previous]?.focus(); });
+    root.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !panel.hidden) { event.preventDefault(); input.focus(); hide(); }
+      if (event.key === 'ArrowDown' && event.target === input && !panel.hidden) {
+        const first = list.querySelector('a');
+        if (first) { event.preventDefault(); first.focus(); }
+      }
+    });
+    document.addEventListener('pointerdown', event => { if (!root.contains(event.target as Node)) hide(); });
+    root.addEventListener('focusout', event => {
+      if (event.relatedTarget && !root.contains(event.relatedTarget as Node)) hide();
+    });
+  }
+</script>
+<style is:global>
+.site-search { position:relative; width:min(1170px,calc(100% - 48px)); margin:0 auto; padding:.2rem 0 .85rem; }
+.search-form { max-width:680px; margin-left:auto; }
+.search-label { display:block; font-size:.75rem; color:var(--muted); font-weight:600; margin-bottom:.25rem; }
+.search-input-row { display:flex; gap:.5rem; }
+.search-input-row input { flex:1; min-width:0; width:100%; padding:.6rem .8rem; background:var(--panel); border:1px solid var(--line); border-radius:.35rem; font:inherit; color:var(--ink); }
+.site-search button { padding:.5rem .8rem; border:1px solid var(--line); border-radius:.35rem; font:inherit; color:var(--ink); background:var(--panel-2); cursor:pointer; }
+.site-search :is(button,input):focus-visible { outline:2px solid var(--gold-pale); outline-offset:2px; }
+.search-panel { position:absolute; right:0; top:100%; width:min(680px,100%); max-height:min(65vh,560px); overflow:auto; overscroll-behavior:contain; background:var(--panel); border:1px solid var(--line); border-radius:.4rem; box-shadow:0 12px 28px rgba(0,0,0,.45); padding:.7rem; z-index:20; }
+.search-panel[hidden], .site-search button[hidden] { display:none; }
+.search-panel-header { display:flex; align-items:center; justify-content:space-between; gap:.5rem; }
+.search-panel-header p { margin:0; font-size:.85rem; color:var(--muted); }
+.search-panel ul { list-style:none; padding:0; margin:.5rem 0; }
+.search-panel li + li { border-top:1px solid var(--line); }
+.search-panel li a { display:grid; gap:.2rem; padding:.7rem .45rem; text-decoration:none; overflow-wrap:anywhere; }
+.search-panel li a:hover,.search-panel li a:focus-visible { background:var(--panel-2); }
+.search-panel li strong { color:var(--gold-pale); }
+.search-result-kind { color:var(--muted); font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; }
+.search-panel li small { color:var(--muted); font-size:.82rem; }
+@media(max-width:600px){.site-search { width:calc(100% - 32px); }.search-form { max-width:none; }}
+</style>

@@ -263,7 +263,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Influencer audit | 17 individual video routes, five consolidated creator routes, evidence index and filterable matrix | Review unresolved matrix cells; browser interaction and accessibility checks |
 | Information integrity | Craisze, Google AI, Wikipedia, Claude, Reddit visibility and YouTube correction-list visibility evidence documented | Dedicated AI evidence index, original-source archive and remaining evidence recovery |
 | Community and commercial context | Player harassment chronology (seven dated Reddit threads, YouTube player account and creator acknowledgements), Wild Rift, marketing, release and 2XKO comparative articles | Recover individual 2XKO source records, additional harassment evidence and source metadata |
-| Website engineering | Static routes, shared layouts, build-time generation, social previews and navigation | Search, shareable finding anchors, regression testing |
+| Website engineering | Static routes, shared layouts, build-time generation, social previews, navigation and site-wide evidence search | Further shareable finding anchors; browser and regression testing |
 | Technical SEO | Canonicals, sitemap integration, robots.txt, structured data and Search Console verification | Monitor sitemap processing and indexing; review search queries and distinct search intent |
 | League Wiki historical correction | 30 November 2026: corrections reported applied to *The Starry-Eyed Songstress* changelog, including removal of unsupported complicity framing and addition of contemporary primary sources | Record permanent revision link, verify rendering and capture evidence |
 | Wikipedia reference remediation | 30 November 2026: lead, Appearances, Reception and Controversies corrections submitted; attributed 2026 retrospective submitted with public evidence links | Verify permanent revisions, persistence, reference rendering and independent editorial review |
@@ -278,7 +278,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 ### Remaining delivery sequence
 
-1. Complete remaining interactive research capabilities: search, evidence archive, further granular shareable anchors and AI evidence index.
+1. Complete remaining interactive research capabilities: evidence archive, further granular shareable anchors and AI evidence index.
 2. Resolve outstanding substantive evidence: individual 2XKO video records, Craisze clip attributions and bibliography (original video URL now recorded), exact publication timestamps and additional documented community incidents.
 3. Extend distinct SEO research routes as justified by source material and actual search intent; monitor Search Console.
 4. Final housekeeping: upload original evidence screenshots, verify submitted Wikipedia and League Wiki revisions, complete cross-link and redirect audit, accessibility/mobile checks and final regression checks.
@@ -287,6 +287,10 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 - [Interactive six-revision biography viewer](https://seraphine-lore.github.io/seraphine-lore-changes/#biography-revision-viewer) — original versus revised wording, word-level highlighting, individual revision anchors and Necrit/TBSkyen coverage.
 - [Primary-source provenance library](https://seraphine-lore.github.io/sources/#primary-source-provenance) — ten source cards, publishers, quotations, historical links and stable source anchors. Selected cards are shared across the influencer evidence pages.
+
+### Website-wide evidence search
+
+The shared navigation includes a local search bar covering structured research sections, generated video audits, the full Markdown report, biography revisions and primary-source cards. A static JSON index is generated with the Astro build and loaded on demand. Search ranks titles, section headings and body text, provides excerpts and links directly to indexed evidence. No external search service or additional runtime dependency is required. Run the search unit tests with `node --test tests/research-search.test.mjs`.
 
 ## Website architecture
 
