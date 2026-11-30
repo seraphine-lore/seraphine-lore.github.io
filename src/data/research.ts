@@ -1318,7 +1318,7 @@ export const pages: ResearchPage[] = [
           "Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list."
         ],
         "image": {
-          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/01-correction-list-introduction.png",
+          "src": "/OSINT/YouTube/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/01-correction-list-introduction.png",
           "alt": "Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 1 of 6."
         }
@@ -1329,7 +1329,7 @@ export const pages: ResearchPage[] = [
           "Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction."
         ],
         "image": {
-          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/02-correction-list-canonical-history.png",
+          "src": "/OSINT/YouTube/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/02-correction-list-canonical-history.png",
           "alt": "Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 2 of 6."
         }
@@ -1340,7 +1340,7 @@ export const pages: ResearchPage[] = [
           "Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception."
         ],
         "image": {
-          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/03-correction-list-likeness-chronology.png",
+          "src": "/OSINT/YouTube/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/03-correction-list-likeness-chronology.png",
           "alt": "Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 3 of 6."
         }
@@ -1351,7 +1351,7 @@ export const pages: ResearchPage[] = [
           "End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis."
         ],
         "image": {
-          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/04-correction-list-ending.png",
+          "src": "/OSINT/YouTube/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/04-correction-list-ending.png",
           "alt": "End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 4 of 6."
         }
@@ -1362,7 +1362,7 @@ export const pages: ResearchPage[] = [
           "Newest comments view showing the final two corrections and the earlier edited comment."
         ],
         "image": {
-          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/05-correction-list-ending-newest.png",
+          "src": "/OSINT/YouTube/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/05-correction-list-ending-newest.png",
           "alt": "Newest comments view showing the final two corrections and the earlier edited comment.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 5 of 6."
         }
@@ -1373,7 +1373,7 @@ export const pages: ResearchPage[] = [
           "Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view."
         ],
         "image": {
-          "src": "/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/06-comment-visibility-incident.png",
+          "src": "/OSINT/YouTube/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/06-comment-visibility-incident.png",
           "alt": "Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:38, exhibit 6 of 6."
         }
