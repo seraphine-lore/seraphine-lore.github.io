@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-11-30
 
+- Add historical Skarner biography and eighth evidence pillar: official champion theme. Extend the matrix to 136 cells, register publication-aware coverage for all 17 videos and add four source provenance records and cross-links.
+
 - Add original champion biography and champion theme song research routes, Riot Music documentation, source chronology, permanent finding anchors and cross-links.
 
 - Add dedicated Champion Insights, original voice-over, canonical personality and K/DA research routes; register stable finding anchors and connect related evidence, navigation and provenance.
@@ -13,9 +15,9 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 - Cross-reference mobile launch and harassment in the main investigation — [86a5e85](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/86a5e853709c6d9a470decc0f40600168fe14251).
 - Link Wild Rift and harassment research in shared footer — [a1a3664](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/a1a36648bae87c610be7fac004a1181693a162ca).
 - Add Wild Rift launch strategy and Seraphine harassment evidence articles — [3d28b22](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/3d28b227f0945baafaf1d6a5dd701d8ffe7cee61).
-- Update existing video page navigation for seven evidence pillars — [54cec6a](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/54cec6a23dc7b4e512a7a448475008f92cf7b56c).
+- Update existing video page navigation for eight evidence pillars — [54cec6a](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/54cec6a23dc7b4e512a7a448475008f92cf7b56c).
 - Publish interactive evidence matrix on YouTube index and update pillar navigation — [a24d2b9](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/a24d2b9fdccb0d6ffc54b201a876bbc43c13e671).
-- Add interactive 17-video seven-pillar influencer evidence matrix — [bb2dc63](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/bb2dc63c8759bf7517e9d7c970364460809b512f).
+- Add interactive 17-video eight-pillar influencer evidence matrix — [bb2dc63](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/bb2dc63c8759bf7517e9d7c970364460809b512f).
 - Extend shared YouTube evidence baseline to all seven historical primary-source pillars — [6d255f0](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/6d255f06a485d94a7f59194a91d830c04169205d).
 - Include canonical Dreamsong evidence in existing Shorts and Craisze video pages — [189769a](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/189769a0310918129f12eb498464ae630eef9003).
 - Include canonical Dreamsong evidence across generated YouTube examinations and index — [20bd4fb](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/20bd4fb169a94fd11efb3c6019f0881fdc58e929).

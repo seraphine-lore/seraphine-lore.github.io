@@ -144,7 +144,7 @@ for(const [slug,name,title,h1,description,lead,sections] of config){
  const featuredImage=videos.find(v=>v.creatorSlugs.includes(slug)&&v.featuredImage)?.featuredImage;
  const frontmatter = {layout:'../layouts/InfluencerLayout.astro',title, h1,description,name,...(featuredImage?{featuredImage}:{})};
  const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n');
- const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n':'')+extract(prefix); }).join('\n\n');
+ const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+extract(prefix); }).join('\n\n');
  const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/). The following cross-examinations are drawn from the [full investigation](/seraphine-lore-misinformation-investigation/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
  writeFileSync(new URL('seraphine-'+slug+'.md',root),content);
 }
@@ -223,7 +223,7 @@ const indexBody=[
   '## Consolidated creator examinations',
   config.map(([slug,name])=>'- ['+name+'](/seraphine-'+slug+'/)').join('\n')+'\n- [Craisze — downstream retrospective](/'+videos.find(v=>v.creator==='Craisze').slug+'/)',
   '## Original sources and historical context',
-  '[Champion Insights: Seraphine — Riot, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Original lore](/seraphine-original-lore/) · [All six biography revisions](/seraphine-lore-changes/) · [Brackern evidence](/seraphine-helped-brackern-skarner/) · [Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)',
+  '[Champion Insights: Seraphine — Riot, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Original lore](/seraphine-original-lore/) · [All six biography revisions](/seraphine-lore-changes/) · [Brackern evidence](/seraphine-helped-brackern-skarner/) · [Champion theme](/seraphine-champion-theme-song/) · [Original Skarner biography](/skarner-biography/) · [Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)',
 ].join('\n\n');
 writeMarkdown(indexSlug,{
   layout:'../layouts/InfluencerLayout.astro',

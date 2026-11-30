@@ -74,8 +74,8 @@ For scale, the original 12-video Seraphine sample accumulated approximately 5.74
 | --- | --- |
 | Original release-period sample | 12 videos; approximately 5,739,260 cumulative views |
 | Expanded investigation | 17 videos across six creators; approximately 8,211,050 cumulative views |
-| Historical evidence framework | Seven primary-source pillars, including all six October 2020 biography changes |
-| Interactive coverage matrix | 17 videos × seven pillars = 119 classified cells, including unknown and not-yet-published classifications |
+| Historical evidence framework | Eight primary-source pillars, including all six October 2020 biography changes |
+| Interactive coverage matrix | 17 videos × eight pillars = 136 classified cells, including unknown and not-yet-published classifications |
 | Comparative 2XKO sample | 14 videos; approximately 912,333 cumulative views |
 | Audience comparison | Original Seraphine sample: approximately 6.29× the expanded 2XKO sample |
 | Technical delivery | Astro static research website, generated evidence pages, shared evidence components, GitHub Actions and GitHub Pages |
@@ -98,13 +98,13 @@ For scale, the original 12-video Seraphine sample accumulated approximately 5.74
 | Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation in an established market where Mobile Legends already commanded a substantial audience. |
 | Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The selected samples have different accumulation periods. |
 
-### Additional original characterisation evidence — Riot Music
+### Original characterisation evidence — Riot Music
 
 Riot’s [official Seraphine publication record](https://www.leagueoflegends.com/en-us/news/tags/seraphine/) dates [Seraphine, The Starry-Eyed Songstress — Champion Theme](https://www.youtube.com/watch?v=O11UcwRctAE) to 29 October 2020, 20:00 UTC, alongside Standing Room Only. Jasmine Clarke performs the song, with music and lyrics by Riot Music Team. The lyrics address isolation, emotional vulnerability, perseverance and acceptance of imperfection. Riot’s [2021 Caitlyn composition article](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/) explicitly references Seraphine’s theme as part of Piltover’s musical identity, and its [2023 champion-theme development article](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music) documents the narrative, lore, gameplay and art inputs to champion themes.
 
 [Champion theme source examination](https://seraphine-lore.github.io/seraphine-champion-theme-song/) · [Original champion biography](https://seraphine-lore.github.io/seraphine-champion-biography/)
 
-### Seven historical evidence pillars
+### Eight historical evidence pillars
 
 1. Skarner's [Dreamsong (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/): SING, HEAR, SONG, ELEGY.
 2. Original Skarner biography and [Rayla Heide's May 2016 narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html).
@@ -113,6 +113,7 @@ Riot’s [official Seraphine publication record](https://www.leagueoflegends.com
 5. [Marc Merrill's statement (28 October)](https://x.com/MarcMerrill/status/1321595282878996482) and [Jeevun Sidhu's clarification (29 October)](https://twitter.com/JeevunSidhu/status/1321936795597066241), also [shared on Reddit](https://www.reddit.com/r/SeraphineMains/comments/jkk42b).
 6. [All six biography revisions (29 October 2020)](https://seraphine-lore.github.io/seraphine-lore-changes/), especially #3, #5 and #6 considered together.
 7. [Standing Room Only (29 October 2020)](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/).
+8. [Seraphine’s official champion theme (29 October 2020)](https://seraphine-lore.github.io/seraphine-champion-theme-song/) — original music and lyrics; Riot’s composition documentation. Nine earlier videos predate the theme; eight later audits contain no documented citation.
 
 The shared evidence component exposes these pillars across five consolidated creator pages, 17 individual video pages and the YouTube index. Sources are evaluated against the date of each video; subsequent material is not counted as an earlier omission.
 
@@ -254,12 +255,13 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | Reddit shadowban and correction visibility | [Dedicated incident case study](https://seraphine-lore.github.io/seraphine-reddit-shadowban/) |
 | AI misinformation | [Google AI and Claude evidence index](https://seraphine-lore.github.io/seraphine-ai-misinformation/) |
 | Six-year propagation | [How Seraphine lore misinformation spread](https://seraphine-lore.github.io/seraphine-misinformation/) |
-| Interactive evidence comparison | [Seven-pillar influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix) |
+| Interactive evidence comparison | [Eight-pillar influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix) |
 | Mobile launch and competition | [Seraphine in Wild Rift](https://seraphine-lore.github.io/seraphine-wild-rift/) |
 | Community consequences | [Seraphine player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) |
 | Comparative audience analysis | [Seraphine versus 2XKO](https://seraphine-lore.github.io/seraphine-vs-2xko/) |
 | Commercial context | [Business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Marketing](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) |
 | OG Skarner story and human intermediary | [Dreamsong — nine further narrative parallels](https://seraphine-lore.github.io/skarner-dreamsong/) |
+| OG Skarner biography | [The Crystal Vanguard — historical biography](https://seraphine-lore.github.io/skarner-biography/) |
 | Original colour story | [Standing Room Only](https://seraphine-lore.github.io/seraphine-standing-room-only/) |
 | Historical source archive | [Versioned primary-source records and JSON download](https://seraphine-lore.github.io/primary-source-archive/) |
 | Documentary record | [Source register](https://seraphine-lore.github.io/sources/) |
@@ -279,7 +281,7 @@ The investigation is managed as a research and software delivery initiative. The
 | Task | A defined unit of research, documentation or engineering work | Add a primary-source pillar, register a video, or implement a research route |
 | Subtask | A smaller implementation step belonging to a parent work item | Add the page data, internal links, and corresponding navigation |
 | Bug / defect | A reproducible deviation from intended behaviour or accepted requirements | Broken evidence anchor, incorrect canonical URL, misleading version attribution |
-| Acceptance criteria | Observable conditions that determine whether a specific item satisfies its requirements | Each of the 17 video routes has seven classifications and a direct evidence link |
+| Acceptance criteria | Observable conditions that determine whether a specific item satisfies its requirements | Each of the 17 video routes has eight classifications and a direct evidence link |
 | Definition of Done (DoD) | Shared completion criteria applying to all delivered work | Evidence reviewed, implementation checked, navigation consistent, documentation updated |
 | Technical debt | Deferred engineering work that increases future maintenance cost or risk | Repeated evidence markup or manual metadata duplication |
 | Regression | A previously working capability or established behaviour that breaks following a change | Existing video routes or report navigation failing after a shared layout update |
@@ -302,12 +304,12 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 | Workstream | Delivered | Remaining work |
 | --- | --- | --- |
-| Historical evidence | Seven shared pillars, six-revision viewer, ten provenance cards and versioned source archive | — |
+| Historical evidence | Eight shared pillars, six-revision viewer, 14 provenance cards and versioned source archive | — |
 | Influencer audit | 17 video routes, five consolidated creator routes, evidence index, filterable matrix and shareable findings | — |
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; dedicated Google AI and Claude evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
 | Website engineering | Static routes, shared layouts, social previews, website-wide search and browser acceptance | Final regression, mobile and accessibility checks |
-| Technical SEO | Canonicals, sitemap, robots.txt, structured data and six dedicated research routes | Favicon and search indexing |
+| Technical SEO | Canonicals, sitemap, robots.txt, structured data and seven dedicated research routes | Favicon and search indexing |
 | Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted | Verify permanent revisions |
 | Evidence publication | Evidence registers, image placements and manifests | Upload original images, check links and redirects, reconcile changelog |
 
@@ -326,7 +328,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 ### Historical lore comparison and primary-source provenance
 
 - [Interactive six-revision biography viewer](https://seraphine-lore.github.io/seraphine-lore-changes/#biography-revision-viewer) — original versus revised wording, word-level highlighting, individual revision anchors and Necrit/TBSkyen coverage.
-- [Primary-source provenance library](https://seraphine-lore.github.io/sources/#primary-source-provenance) — ten source cards, publishers, quotations, historical links and stable source anchors. Selected cards are shared across the influencer evidence pages.
+- [Primary-source provenance library](https://seraphine-lore.github.io/sources/#primary-source-provenance) — 14 source cards, publishers, quotations, historical links and stable source anchors. Selected cards are shared across the influencer evidence pages.
 
 - [Historical primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) — versioned source extracts and all six biography changes, with [archive v1 JSON](https://seraphine-lore.github.io/primary-source-archive/v1.json).
 
@@ -348,7 +350,7 @@ The website uses Astro, TypeScript and Markdown, with GitHub Actions publishing 
 | `src/data/research.ts` | Dedicated research articles and structured source comparisons |
 | `src/data/videos.json` | Centralised video titles, dates, routes, engagement figures and source-section references |
 | `scripts/generate-influencer-pages.mjs` | Generates individual video articles, the YouTube evidence index and consolidated creator articles |
-| `src/components/DreamsongEvidence.astro` | Shared seven-pillar historical evidence, using the existing research data |
+| `src/components/DreamsongEvidence.astro` | Shared eight-pillar historical evidence, using the existing research data |
 | `src/components/BiographyRevisionViewer.astro` | Interactive six-change word-level comparison and creator coverage |
 | `src/components/SourceProvenance.astro` | Reusable primary-source cards and stable source anchors |
 | `src/data/provenance.ts` | Central source provenance registry |

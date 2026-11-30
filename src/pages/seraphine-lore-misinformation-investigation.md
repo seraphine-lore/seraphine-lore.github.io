@@ -123,6 +123,8 @@ Riot’s [Composing Caitlyn’s Theme](https://www.leagueoflegends.com/en-us/new
 
 [Full champion theme and Riot Music evidence](/seraphine-champion-theme-song/) · [Original champion biography](/seraphine-champion-biography/).
 
+**Influencer source coverage:** Nine of the 17 examined videos predate the official theme. The existing audits of the eight later videos contain no documented citation of the champion theme. Compare the eighth column in the [interactive influencer evidence matrix](/seraphine-youtube/#influencer-evidence-matrix).
+
 ### OG Skarner's Dreamsong: healing, reciprocal song and the human intermediary
 
 Rayla Heide's [official archived Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) (2016) establishes that Skarner shares emotions with other living beings, experiences profound isolation away from his kin, hears their distant suffering and answers their songs. A distant cry receives his response, and hope returns. His initial appeal to humans is an attempt at healing: **“I sing to heal this tearing wound.”**
@@ -135,7 +137,7 @@ Daniel Couts's [Standing Room Only](https://universe.leagueoflegends.com/en_US/s
 
 The complete comparison covers emotional resonance, interconnectedness, isolation, suffering, reciprocity, communication, healing, hatred and the human intermediary. A [14 October 2020 community discussion](https://www.reddit.com/r/loreofleague/comments/jb3jfb) already referenced Dreamsong in discussion of Seraphine; this is contemporary reception evidence, not independent lore authority.
 
-[Full Dreamsong evidence and nine-theme comparison](/skarner-dreamsong/) · [Standing Room Only analysis](/seraphine-standing-room-only/) · [Brackern advocacy](/seraphine-helped-brackern-skarner/).
+[Original Skarner biography](/skarner-biography/) · [Full Dreamsong evidence and nine-theme comparison](/skarner-dreamsong/) · [Standing Room Only analysis](/seraphine-standing-room-only/) · [Brackern advocacy](/seraphine-helped-brackern-skarner/).
 
 ### Where Riot's execution failed: the original voice-over
 
