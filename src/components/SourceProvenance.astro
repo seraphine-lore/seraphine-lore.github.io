@@ -1,0 +1,39 @@
+---
+import { provenance } from '../data/provenance';
+interface Props { ids?: string[]; compact?: boolean }
+const { ids, compact = false } = Astro.props;
+const sources = ids ? provenance.filter(source => ids.includes(source.id)) : provenance;
+---
+<section class="research-section provenance" id="primary-source-provenance">
+  <h2>Primary-source provenance</h2>
+  <p>Original publishers, authors, historical versions and the evidence each source establishes.</p>
+  <div class="source-grid">
+    {sources.map(source => (
+      <article class="source-card" id={'source-' + source.id}>
+        <p class="eyebrow">{source.kind}</p>
+        <h3>{source.title}</h3>
+        <dl><dt>Author</dt><dd>{source.author}</dd><dt>Publisher / archive</dt><dd>{source.publisher}</dd><dt>Date / period</dt><dd>{source.date}</dd></dl>
+        {source.quote && <blockquote><p>{source.quote}</p></blockquote>}
+        <p>{source.significance}</p>
+        <div class="source-links">
+          <a href={source.url} target="_blank" rel="noopener noreferrer">Read source ↗</a>
+          {source.historyUrl && <a href={source.historyUrl} target="_blank" rel="noopener noreferrer">Historical record ↗</a>}
+          {source.analysisUrl && <a href={source.analysisUrl}>Evidence analysis</a>}
+          <a href={'/sources/#source-' + source.id}>Source permalink</a>
+        </div>
+      </article>
+    ))}
+  </div>
+  {compact && <p><a href="/sources/#primary-source-provenance">Explore all source records</a></p>}
+</section>
+<style>
+.source-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 260px),1fr)); gap:1rem; }
+.source-card { min-width:0; padding:1rem; border:1px solid var(--line); border-radius:.4rem; background:var(--panel); scroll-margin-top:1rem; }
+.source-card h3 { margin:.4rem 0 .7rem; }
+.source-card dl { display:grid; grid-template-columns: minmax(75px,auto) 1fr; gap:.25rem .6rem; font-size:.88rem; }
+.source-card dt { color:var(--muted); } .source-card dd { margin:0; overflow-wrap:anywhere; }
+.source-card blockquote { margin:1rem 0; padding:.5rem .75rem; border-left:2px solid var(--gold); }
+.source-card blockquote p { margin:0; }
+.source-links { display:flex; flex-wrap:wrap; gap:.5rem 1rem; font-size:.88rem; }
+.source-card:target { outline:2px solid var(--gold); }
+</style>
