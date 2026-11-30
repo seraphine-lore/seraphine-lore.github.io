@@ -1,7 +1,7 @@
 ---
 import videos from '../data/videos.json';
 
-const pillars = ['Dreamsong (2016)', 'Skarner biography / Q&A (2016)', 'Champion Insights (12 Oct)', 'Original biography / VO', 'Merrill / Sidhu (28–29 Oct)', 'Six revisions (29 Oct)', 'Standing Room Only (29 Oct)'];
+const pillars = ['Dreamsong (2016)', 'Skarner biography / Q&A (2016)', 'Champion Insights (12 Oct)', 'Original biography / VO', 'Merrill / Sidhu (28–29 Oct)', 'Six revisions (29 Oct)', 'Standing Room Only (29 Oct)', 'Champion theme (29 Oct)'];
 const labels = { omitted: 'Omitted', selective: 'Selective coverage', discounted: 'Acknowledged / discounted', acknowledged: 'Acknowledged', version: 'Version error', unavailable: 'Not yet published', scope: 'Outside scope', unknown: 'Not established', uncited: 'No citation documented' } as const;
 type Status = keyof typeof labels;
 type Cell = [Status, string];
@@ -19,7 +19,7 @@ const records: Record<string, Cell[]> = {
   'necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins': [uncited, uncited, cell('omitted', '14:36–15:19: official developer context missing from the K/DA versus Runeterra comparison.'), cell('discounted', 'Acknowledges desire to help suffering people but concludes that motivation is absent.'), late, late, late],
   'skooch-how-seraphine-got-worse': [uncited, uncited, cell('omitted', '06:41–06:58: compares promotional material and biography without Champion Insights.'), cell('selective', '02:00–05:00: reads parts of the biography and criticises the stage.'), late, late, late],
   'necrit-was-seraphine-forced-into-runeterra': [uncited, uncited, cell('omitted', 'The separate 12 October developer explanation is not incorporated.'), cell('discounted', 'Narrates emotional distress, Brackern guidance and altruistic motivation before disputing struggle and motivation.'), late, late, late],
-  'proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends': [uncited, uncited, cell('selective', '08:01–08:17 and 10:24–10:36: uses official design context, but omits the rescue explanation at 12:41–13:14.'), cell('acknowledged', 'Recognises positive personality and discusses a potential rescue storyline; balanced counterexample.'), late, late, late],
+  'proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends': [uncited, uncited, cell('selective', '08:01–08:17 and 10:24–10:36: uses official design context, but omits the rescue explanation at 12:41–13:14.'), cell('acknowledged', 'Recognises positive personality and discusses a potential rescue storyline.'), late, late, late],
   'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends': [uncited, uncited, cell('selective', '10:07: screenshot documents official concept artwork; 10:47–11:32: characterisation omits the relevant empathy and Brackern explanation.'), cell('discounted', '03:50–03:56: presents the elegy line but dismisses singing as an adequate response.'), late, late, late],
   'necrit-they-changed-seraphines-lore-is-it-better': [uncited, uncited, cell('omitted', 'The original developer explanation remains absent from the revision comparison.'), cell('discounted', 'Acknowledges altruistic motivation and prior struggle but discounts their significance.'), developer, cell('selective', '2/6 changes compared: #1 and #2; #3–#6 not directly compared.'), cell('discounted', 'Narrates major events but omits explicit limits at 10:19–10:32; discounts motivation at 13:17–14:25.')],
   'skooch-my-final-thoughts-on-seraphine': [uncited, uncited, cell('omitted', 'Recommends earlier framing without supplying the original developer context.'), unknown, developer, cell('omitted', 'Does not supply interconnected revisions #3, #5 and #6.'), unknown],
@@ -30,14 +30,19 @@ const records: Record<string, Cell[]> = {
   'tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3': [uncited, uncited, cell('selective', '00:27 / 00:59: supplied visual exhibit shows official concept artwork matching NickyBoi’s 10:07 capture; relevant narrative explanation unaddressed.'), cell('acknowledged', '00:27: the same visual exhibit preserves the subtitle acknowledging love of her home cities as driving motivation.'), developer, unknown, unknown],
   'craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong': [uncited, uncited, cell('omitted', 'The supplied transcript does not explicitly discuss Riot’s contrary developer explanation.'), cell('selective', '15:29–15:35: personal fame and success claim conflicts with the original motivation.'), developer, cell('version', '15:03–15:21: revised elegy is narrated as original lore; #5 and #6 are absent from the supplied transcript.'), unknown],
 };
+for (const video of videos) {
+  const coverage = video.championThemeCoverage;
+  if (!records[video.slug] || !coverage || (coverage.status !== 'unavailable' && coverage.status !== 'uncited')) throw new Error('Missing champion theme coverage: ' + video.slug);
+  records[video.slug].push(cell(coverage.status, coverage.detail));
+}
 if (videos.some((video) => records[video.slug]?.length !== pillars.length) || Object.keys(records).length !== videos.length) {
-  throw new Error('Evidence matrix must cover every registered video and all seven pillars');
+  throw new Error('Evidence matrix must cover every registered video and all eight pillars');
 }
 const creators = [...new Set(videos.map((video) => video.creator))];
 ---
 <section id="influencer-evidence-matrix" class="research-section">
-  <h2>Interactive influencer evidence matrix — seven primary-source pillars</h2>
-  <p>Compare all 17 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. Uncited sources and verified omissions have separate classifications. Unknown cells remain open for review; source availability is assessed by publication date.</p>
+  <h2>Interactive influencer evidence matrix — eight primary-source pillars</h2>
+  <p>Compare all 17 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. Uncited sources and verified omissions have separate classifications. Unknown cells remain open for review; source availability is assessed by publication date. Nine videos predate the champion theme; the existing audits of the eight later videos record no citation of it.</p>
   <div class="matrix-controls">
     <label>Creator
       <select data-matrix-creator><option value="">All creators</option>{creators.map((creator) => <option value={creator}>{creator}</option>)}</select>
@@ -61,7 +66,7 @@ const creators = [...new Set(videos.map((video) => video.creator))];
       </tbody>
     </table>
   </div>
-  <p><a href="/seraphine-lore-changes/#biography-revision-viewer">Interactive six-revision comparison</a> · <a href="/sources/#primary-source-provenance">Primary-source provenance cards</a> · <a href="/skarner-dreamsong/">Expanded Dreamsong analysis</a> · <a href="/seraphine-standing-room-only/">Standing Room Only</a> · <a href="/seraphine-lore-misinformation-investigation/">Full timestamped investigation</a> · <a href="#dreamsong-primary-source-evidence">Seven historical evidence pillars</a></p>
+  <p><a href="/seraphine-lore-changes/#biography-revision-viewer">Interactive six-revision comparison</a> · <a href="/sources/#primary-source-provenance">Primary-source provenance cards</a> · <a href="/skarner-dreamsong/">Expanded Dreamsong analysis</a> · <a href="/seraphine-standing-room-only/">Standing Room Only</a> · <a href="/seraphine-lore-misinformation-investigation/">Full timestamped investigation</a> · <a href="/seraphine-champion-theme-song/">Champion theme evidence</a> · <a href="#dreamsong-primary-source-evidence">Eight historical evidence pillars</a></p>
 </section>
 <script>
   const matrix = document.getElementById('influencer-evidence-matrix');
@@ -97,7 +102,7 @@ const creators = [...new Set(videos.map((video) => video.creator))];
   .matrix-controls select, .matrix-controls button { font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .3rem; padding: .4rem; }
   .matrix-controls select option { color: #222; background: #fff; }
   .matrix-controls p { margin: 0; }
-  .matrix-table { min-width: 1250px; }
+  .matrix-table { min-width: 1390px; }
   .matrix-table th, .matrix-table td { vertical-align: top; min-width: 140px; }
   .matrix-table th:first-child { min-width: 220px; }
   .matrix-table td p { margin: .35rem 0 0; font-size: .85em; }

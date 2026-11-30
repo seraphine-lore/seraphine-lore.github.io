@@ -37,7 +37,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
   <div class="container article-grid research-grid">
     <aside class="toc" aria-label="On this page">
       <p class="eyebrow">ON THIS PAGE</p>
-      {video ? <a href="#dreamsong-primary-source-evidence">Seven primary-source evidence pillars — OG Skarner and Seraphine</a> : !isPlatformIncident && <a href="#dreamsong-narrative-context">Dreamsong, Seraphine and the human intermediary</a>}
+      {video ? <a href="#dreamsong-primary-source-evidence">Eight primary-source evidence pillars — OG Skarner and Seraphine</a> : !isPlatformIncident && <a href="#dreamsong-narrative-context">Dreamsong, Seraphine and the human intermediary</a>}
       {isRevision && <a href="#biography-revision-viewer">Interactive biography comparison</a>}
       {isSources && <a href="#primary-source-provenance">Primary-source provenance</a>}
       {page.sections.map((section, index) => <a href={`#${anchors[index].id}`}>{section.heading}</a>)}
@@ -46,6 +46,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
     </aside>
     <article class="article-body research-article">
       {video && <DreamsongEvidence />}
+      {video && <section class="research-section" id="champion-theme-coverage"><h2>Champion theme coverage</h2><p>{video.championThemeCoverage.detail}</p><p><a href="/seraphine-champion-theme-song/">Official champion theme evidence</a></p></section>}
       {isRevision && <BiographyRevisionViewer />}
       {isSources && <SourceProvenance />}
       {page.sections.map((section, index) => (

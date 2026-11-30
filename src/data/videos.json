@@ -12,7 +12,11 @@
     "summary": "Marketing, parasocial relationships and commercial criticism preceding the Seraphine lore backlash.",
     "category": "Contextual marketing criticism",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "unavailable",
+      "detail": "Published before the official champion theme on 29 October 2020."
+    }
   },
   {
     "slug": "tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes",
@@ -27,7 +31,11 @@
     "summary": "Commercialisation, parasocial incentives and acknowledged Patreon practices.",
     "category": "Commercial and audience-incentive analysis",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "unavailable",
+      "detail": "Published before the official champion theme on 29 October 2020."
+    }
   },
   {
     "slug": "tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent",
@@ -42,7 +50,11 @@
     "summary": "Original biography, acknowledged empathy and the Brackern indifference claim.",
     "category": "Original lore comparison",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "unavailable",
+      "detail": "Published before the official champion theme on 29 October 2020."
+    }
   },
   {
     "slug": "tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine",
@@ -57,7 +69,11 @@
     "summary": "The repeated career-exploitation claim, recognised authorial intent and proposed protest-singer direction.",
     "category": "Follow-up lore analysis",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "unavailable",
+      "detail": "Published before the official champion theme on 29 October 2020."
+    }
   },
   {
     "slug": "necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins",
@@ -72,7 +88,11 @@
     "summary": "Early Seraphine lore criticism before the dedicated biography analysis.",
     "category": "Early characterisation",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "unavailable",
+      "detail": "Published before the official champion theme on 29 October 2020."
+    }
   },
   {
     "slug": "skooch-how-seraphine-got-worse",
@@ -87,7 +107,11 @@
     "summary": "Comparison of K/DA marketing and Runeterra lore which omits the original Champion Insights article.",
     "category": "Primary-source omission",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "unavailable",
+      "detail": "Published before the official champion theme on 29 October 2020."
+    }
   },
   {
     "slug": "necrit-was-seraphine-forced-into-runeterra",
@@ -102,7 +126,11 @@
     "summary": "Narrated struggle and motivation compared with subsequent conclusions and influencer cross-references.",
     "category": "Source-to-conclusion comparison",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "unavailable",
+      "detail": "Published before the official champion theme on 29 October 2020."
+    }
   },
   {
     "slug": "proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends",
@@ -117,7 +145,11 @@
     "summary": "Challenges the Sona-copy allegation but omits the Brackern rescue explanation.",
     "category": "Sona-copy allegation and source omission",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "unavailable",
+      "detail": "Published before the official champion theme on 29 October 2020."
+    }
   },
   {
     "slug": "nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends",
@@ -144,6 +176,10 @@
       "captured": "2026-11-30",
       "originalAttachment": "1000293780.png",
       "sourceUrl": "https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s"
+    },
+    "championThemeCoverage": {
+      "status": "unavailable",
+      "detail": "Published before the official champion theme on 29 October 2020."
     }
   },
   {
@@ -159,7 +195,11 @@
     "summary": "Two of six biography revisions compared, and the implications of the omitted changes.",
     "category": "Revision comparison",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "uncited",
+      "detail": "The documented biography and colour-story comparison does not cite the champion theme."
+    }
   },
   {
     "slug": "skooch-my-final-thoughts-on-seraphine",
@@ -174,7 +214,11 @@
     "summary": "NickyBoi recommendation and acknowledgement of the creative team's intentions.",
     "category": "Influencer amplification",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "uncited",
+      "detail": "The documented follow-up and recommendation do not cite the champion theme."
+    }
   },
   {
     "slug": "skooch-can-we-talk-about-this-seraphine",
@@ -190,7 +234,11 @@
     "summary": "Direct collaboration, post-revision Brackern claims and acknowledgement of the incentive to generate views.",
     "category": "Collaboration and amplification",
     "existing": false,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "uncited",
+      "detail": "The documented joint examination of Brackern lore and the elegy does not cite the champion theme."
+    }
   },
   {
     "slug": "tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends",
@@ -206,7 +254,11 @@
     "category": "Revision comparison",
     "existing": false,
     "sample": true,
-    "viewsRecorded": "2026-11-21"
+    "viewsRecorded": "2026-11-21",
+    "championThemeCoverage": {
+      "status": "uncited",
+      "detail": "The documented character review and revision comparison do not cite the champion theme."
+    }
   },
   {
     "slug": "tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1",
@@ -222,7 +274,11 @@
     "summary": "Acknowledged toxicity alongside the repeated career-exploitation interpretation.",
     "category": "Same-day trilogy",
     "existing": true,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "uncited",
+      "detail": "The documented career-exploitation accusation does not cite the champion theme."
+    }
   },
   {
     "slug": "tbskyen-seraphines-lore-makes-her-toothless-part-2",
@@ -238,7 +294,11 @@
     "summary": "Acknowledged altruistic motivation and the protest-singer foundations.",
     "category": "Same-day trilogy",
     "existing": true,
-    "sample": true
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "uncited",
+      "detail": "The documented motivation and protest-singer discussion does not cite the champion theme."
+    }
   },
   {
     "slug": "tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3",
@@ -266,6 +326,10 @@
       "received": "2026-11-30",
       "originalAttachment": "1000294167.png",
       "primarySourceUrl": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+    },
+    "championThemeCoverage": {
+      "status": "uncited",
+      "detail": "The documented regional design and motivation discussion does not cite the champion theme."
     }
   },
   {
@@ -319,6 +383,10 @@
           "description": "Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view."
         }
       ]
+    },
+    "championThemeCoverage": {
+      "status": "uncited",
+      "detail": "The documented six-year retrospective does not cite the champion theme in its historical lore discussion."
     }
   }
 ]

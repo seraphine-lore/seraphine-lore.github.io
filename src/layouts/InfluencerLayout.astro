@@ -1,5 +1,6 @@
 ---
 import SiteLayout from './SiteLayout.astro';
+import videos from '../data/videos.json';
 import MarkdownFindingLinks from '../components/MarkdownFindingLinks.astro';
 import FeaturedImage from '../components/FeaturedImage.astro';
 import DreamsongEvidence from '../components/DreamsongEvidence.astro';
@@ -8,13 +9,14 @@ import '../styles/report.css';
 const { frontmatter, headings = [] } = Astro.props;
 const isVideo = frontmatter.evidenceKind === 'video';
 const isIndex = frontmatter.evidenceKind === 'video-index';
+const video = videos.find(v => v.slug === Astro.url.pathname.split('/').filter(Boolean).pop());
 ---
 <SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1} breadcrumbLabel={frontmatter.breadcrumbLabel ?? frontmatter.name} pageType={isIndex ? 'collection' : 'article'} investigationChild={!isVideo && !isIndex} youtubeChild={isVideo}>
   <header class="simple-hero report-hero"><div class="container narrow"><p class="eyebrow">{isIndex ? 'YOUTUBE EVIDENCE REGISTER' : isVideo ? `VIDEO EVIDENCE · ${frontmatter.name}` : `INFLUENCER CROSS-EXAMINATION · ${frontmatter.name}`}</p><h1>{frontmatter.h1}</h1><p>{frontmatter.description}</p><FeaturedImage image={frontmatter.featuredImage} /></div></header>
   <div class="container report-shell">
     <nav class="report-related" aria-label="Research navigation"><a href="/">Home</a><a href="/seraphine-lore-misinformation-investigation/">Full investigation</a><a href="/seraphine-original-lore/">Original lore</a><a href="/sources/">Sources</a>{!isIndex && <a href="/seraphine-youtube/">YouTube evidence</a>}</nav>
-    <nav class="report-toc" id="contents" aria-label="On this page"><h2>Evidence contents</h2><ul>{isIndex && <li><a href="#influencer-evidence-matrix">Interactive influencer evidence matrix</a></li>}<li><a href="#dreamsong-primary-source-evidence">Seven primary-source evidence pillars — OG Skarner and Seraphine</a></li>{headings.filter((heading: {depth:number})=>heading.depth===2).map((heading: {slug:string;text:string})=><li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul></nav>
-    <article class="report-body">{isIndex && <InfluencerEvidenceMatrix />}<DreamsongEvidence /><slot /></article>
+    <nav class="report-toc" id="contents" aria-label="On this page"><h2>Evidence contents</h2><ul>{isIndex && <li><a href="#influencer-evidence-matrix">Interactive influencer evidence matrix</a></li>}<li><a href="#dreamsong-primary-source-evidence">Eight primary-source evidence pillars — OG Skarner and Seraphine</a></li>{headings.filter((heading: {depth:number})=>heading.depth===2).map((heading: {slug:string;text:string})=><li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul></nav>
+    <article class="report-body">{isIndex && <InfluencerEvidenceMatrix />}<DreamsongEvidence />{video && <section class="research-section" id="champion-theme-coverage"><h2>Champion theme coverage</h2><p>{video.championThemeCoverage.detail}</p><p><a href="/seraphine-champion-theme-song/">Official champion theme evidence</a></p></section>}<slot /></article>
     <div class="report-end-link"><a href="#contents">↑ Back to contents</a></div>
   </div>
   <MarkdownFindingLinks />
