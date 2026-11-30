@@ -14,7 +14,7 @@ interface Props { page: ResearchPage }
 const { page } = Astro.props;
 const isRevision = page.slug === 'seraphine-lore-changes';
 const isSources = page.slug === 'sources';
-const isPlatformIncident = page.slug === 'seraphine-reddit-shadowban';
+const isPlatformIncident = ['seraphine-reddit-shadowban', 'seraphine-ai-misinformation'].includes(page.slug);
 const video = videos.find((entry) => entry.slug === page.slug);
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;

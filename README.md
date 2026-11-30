@@ -180,6 +180,7 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | Product and narrative consequences | [The Skarner and Brackern retcon](https://seraphine-lore.github.io/seraphine-skarner-brackern-retcon/) |
 | Original release | [Seraphine controversy](https://seraphine-lore.github.io/seraphine-controversy/) |
 | Reddit shadowban and correction visibility | [Dedicated incident case study](https://seraphine-lore.github.io/seraphine-reddit-shadowban/) |
+| AI misinformation | [Google AI and Claude evidence index](https://seraphine-lore.github.io/seraphine-ai-misinformation/) |
 | Six-year propagation | [How Seraphine lore misinformation spread](https://seraphine-lore.github.io/seraphine-misinformation/) |
 | Interactive evidence comparison | [Seven-pillar influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix) |
 | Mobile launch and competition | [Seraphine in Wild Rift](https://seraphine-lore.github.io/seraphine-wild-rift/) |
@@ -231,9 +232,9 @@ This analogy explains the distinction between intent, execution, feedback and re
 | --- | --- | --- |
 | Historical evidence | Seven shared pillars, six-revision viewer, ten provenance cards and versioned source archive | — |
 | Influencer audit | 17 video routes, five consolidated creator routes, evidence index and filterable matrix | Further shareable finding anchors |
-| Information integrity | Craisze, Google AI, Wikipedia, Claude, Reddit and YouTube visibility evidence | Dedicated AI evidence index |
+| Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; dedicated Google AI and Claude evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
-| Website engineering | Static routes, shared layouts, social previews and website-wide search | Final regression, mobile and accessibility checks |
+| Website engineering | Static routes, shared layouts, social previews, website-wide search and browser acceptance | Final regression, mobile and accessibility checks |
 | Technical SEO | Canonicals, sitemap, robots.txt and structured data | Favicon, search indexing and agreed dedicated research routes |
 | Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted | Verify permanent revisions |
 | Evidence publication | Evidence registers, image placements and manifests | Upload original images, check links and redirects, reconcile changelog |
@@ -247,7 +248,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 
 ### Remaining delivery sequence
 
-1. Dedicated AI evidence index, shareable finding anchors and agreed additional research routes.
+1. Shareable finding anchors and agreed additional research routes.
 2. Technical SEO housekeeping.
 3. Final publication housekeeping: image uploads, wiki revision links, link and redirect audit, regression, accessibility and mobile checks, and changelog reconciliation.
 

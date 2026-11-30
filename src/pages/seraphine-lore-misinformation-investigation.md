@@ -1194,7 +1194,7 @@ The first acknowledgement is a concrete, contemporary example of an AI response 
 
 This case complements the Google AI Overview captures of 26 November 2026 and the October 2026 Craisze retrospective: secondary interpretations remain present in contemporary explanations of the controversy six years after release. The screenshot documents the AI's acknowledgement; the preceding answers are not visible in this capture.
 
-**Evidence classification:** AI output and self-correction. See the [misinformation article](/seraphine-misinformation/).
+**Further reading:** [Dedicated AI misinformation evidence index](/seraphine-ai-misinformation/) — the four Google queries, Claude’s acknowledgement and original-source comparisons.
 
 #### 7.6. Reddit — November 2026: visibility of evidence-based corrections
 

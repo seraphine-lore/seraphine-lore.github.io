@@ -29,6 +29,144 @@ const wikipedia = 'https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)';
 
 export const pages: ResearchPage[] = [
   {
+    "slug": "seraphine-ai-misinformation",
+    "title": "Seraphine AI Misinformation: Google AI Overviews and Claude Evidence",
+    "description": "Dated evidence of Google AI Overview source attribution and Claude’s acknowledgement of inaccurate Seraphine lore claims, compared with Riot’s original sources.",
+    "eyebrow": "AI AND SEARCH PROVENANCE · NOVEMBER 2026",
+    "lead": "Six years after Riot published Seraphine’s original developer explanation, Google AI Overview source displays prominently surfaced historical influencer interpretations, and Claude acknowledged presenting secondary framing as factual authority. This index connects the captured outputs to the contemporary primary-source record.",
+    "featuredImage": {
+      "src": "/OSINT/LLm/claude-seraphine-youtube-video-contamination.png",
+      "alt": "Claude acknowledges repeating secondary framing as fact in a Seraphine lore conversation.",
+      "caption": "Claude, 29 November 2026 — acknowledgement of inaccurate source framing."
+    },
+    "sections": [
+      {
+        "heading": "AI evidence index",
+        "table": {
+          "headers": [
+            "Record",
+            "Date",
+            "Evidence"
+          ],
+          "rows": [
+            [
+              "Google Search and AI Overviews",
+              "26 November 2026",
+              "Four search queries; source attribution and search visibility"
+            ],
+            [
+              "Claude",
+              "29 November 2026",
+              "Acknowledgement of two inaccurate factual representations"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "<a href=\"#section-2\">Google — four query captures</a> · <a href=\"#section-4\">Claude — recorded self-correction</a> · <a href=\"#section-5\">Primary-source comparison</a>"
+        ]
+      },
+      {
+        "heading": "Google Search and AI Overviews — four query records",
+        "paragraphs": [
+          "The 26 November 2026 search captures in Singapore document the sources presented to users investigating Seraphine's historical lore."
+        ],
+        "table": {
+          "headers": [
+            "Query",
+            "Observed findings"
+          ],
+          "rows": [
+            [
+              "seraphine lore",
+              "Riot's official biography ranked prominently, alongside community wikis and Reddit. The AI Overview incorporated both primary and secondary material."
+            ],
+            [
+              "seraphine skarner",
+              "A Reddit discussion dating approximately to 2023 appeared as the first organic result in the 26 November 2026 capture. Google's AI Overview displayed T B Skyen among its source attributions, while his October 2020 video appeared prominently."
+            ],
+            [
+              "seraphine original lore",
+              "Despite explicitly requesting historical lore, the AI Overview presented T B Skyen and Necrit as cited sources when explaining the original Brackern controversy."
+            ],
+            [
+              "why is seraphine controversial",
+              "The AI Overview combined several distinct controversies and drew prominently on Reddit. Its additional supporting-source cards included T B Skyen's 13 October 2020 commentary."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Source attribution — influencer commentary versus Riot",
+        "paragraphs": [
+          "Riot’s <a href=\"/primary-source-archive/#archive-champion-insights\">Champion Insights (12 October 2020)</a> establishes empathy, Brackern song and the distinction between inability to rescue and indifference. The article was not visibly identified in the four captured search results.",
+          "TBSkyen and Necrit appeared in relevant AI Overview source displays. <a href=\"/seraphine-tbskyen/\">TBSkyen’s October 2020 commentary</a> followed Riot’s developer article by one day. <a href=\"/seraphine-necrit/\">Necrit’s video examinations</a> document the partial revision comparison and its omissions.",
+          "The records identify search visibility and displayed source attribution."
+        ]
+      },
+      {
+        "heading": "Claude — recorded acknowledgement, 29 November 2026",
+        "paragraphs": [
+          "Device-displayed time: 23:15. Original file: 1000293688.png.",
+          "<q>I called \"her stage is powered by Brackern souls\" a checkable fact when it wasn't Riot's wording. I relayed a wiki editor's unsourced \"ignorant rather than complicit\" line as if it settled something. Both times you caught it with primary sources. That's the contamination problem your investigation documents, and I'm an example of it.</q>",
+          "Claude also stated: <q>My training data is full of the 2020 framing, and it showed in this conversation.</q> The training-data statement is the model’s own explanation; the screenshot records the acknowledgement."
+        ]
+      },
+      {
+        "heading": "Primary-source comparison — two acknowledged errors",
+        "table": {
+          "headers": [
+            "Secondary framing",
+            "Contemporary evidence"
+          ],
+          "rows": [
+            [
+              "Stage powered by Brackern souls",
+              "Champion Insights establishes the Brackern connection and Seraphine’s ability to hear them; the original dialogue expresses remembrance through an elegy."
+            ],
+            [
+              "Ignorant rather than complicit",
+              "Sidhu’s 29 October clarification establishes the distinction between player knowledge and her understanding, alongside her intended advocacy."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "<a href=\"/primary-source-archive/#archive-original-voice\">Original elegy dialogue</a> · <a href=\"/primary-source-archive/#archive-sidhu\">Sidhu’s clarification</a> · <a href=\"/seraphine-lore-changes/#biography-revision-viewer\">All six biography revisions</a>"
+        ]
+      },
+      {
+        "heading": "Six years of source dependency",
+        "paragraphs": [
+          "Historical influencer commentary and wiki interpretations recur in later search and AI presentations. The October 2026 Craisze retrospective provides a separate example of reuse of historical influencer clips and Reddit commentary.",
+          "<a href=\"/seraphine-misinformation/\">Six-year misinformation propagation</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze retrospective examination</a> · <a href=\"/seraphine-lore-misinformation-investigation/\">Full investigation</a>"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot — Champion Insights: Seraphine",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Jeevun Sidhu — 29 October 2020 clarification",
+        "url": "https://twitter.com/JeevunSidhu/status/1321936795597066241"
+      },
+      {
+        "label": "Historical primary-source archive",
+        "url": "/primary-source-archive/"
+      },
+      {
+        "label": "Original Google and Claude evidence in the investigation",
+        "url": "/seraphine-lore-misinformation-investigation/"
+      }
+    ],
+    "related": [
+      "seraphine-misinformation",
+      "seraphine-lore-changes",
+      "seraphine-original-lore",
+      "sources"
+    ]
+  },
+  {
     slug: 'seraphine-reddit-shadowban',
     title: 'Reddit Shadowban Case Study: Seraphine Lore Corrections and Removed Posts (2026)',
     description: 'A dated OSINT case study of recurring Reddit account restrictions, removed posts, contributor history and evidence-based Seraphine lore corrections in November 2026.',
@@ -3085,12 +3223,7 @@ export const pages: ResearchPage[] = [
         'The dated cross-references document how emotionally charged claims propagate through selective framing, argument from popularity and information cascades.'
       ] },
       {"heading":"Six years later — Craisze's academic retrospective","paragraphs":["On 11 October 2026, Craisze published <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, described as originating in a master's degree class. The video had approximately 61,000 views and 1,300 likes at the 29 November capture.","At 12:32–13:25 it uses historical influencer clips; at 14:58–15:02 it explicitly refers back to the creators before narrating the lore; at 15:52–16:02 it quotes a Redditor. At 15:29–15:35 the creator claims Seraphine uses the Brackern <q>to build her own fame and success</q>. Compare the original biography: <q>because to her, everyone matters—especially those who are struggling.</q>","The essay narrates the crystal's elegy about hatred left unchecked at 15:14–15:21 whilst describing the revised text as original lore. At 20:17–20:26, Craisze states: <q>I despise the hatred that this fandom has ingrained in them.</q> This is a documented downstream example of recurring lore claims and acknowledged toxicity, separate from the original 2020 release controversy.","<a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Read the complete Craisze retrospective cross-examination</a>."]},
-      { heading: 'From YouTube commentary to Google AI citations — and Wikipedia’s missing source', paragraphs: [
-        'The concern is source dependency. Several accounts repeating one original interpretation do not become several independent pieces of evidence. The investigation tracks recurring claims through community references, Wikipedia and later retrieval and citation by search and AI systems.',
-        'In Google Search captures dated 26 November 2026, results for <em>seraphine lore</em>, <em>seraphine skarner</em>, <em>seraphine original lore</em> and <em>why is seraphine controversial</em> prominently surfaced secondary commentary and Reddit discussion. Source displays attributed material to T B Skyen and Necrit, while Riot’s particular 12 October developer article was not visibly identified in those captured results.',
-        'This documents which sources appeared in the captured search and AI results.'
-      ] },
-      {"heading":"29 November 2026 — Claude acknowledges repeating secondary framing","image":{"src":"/OSINT/LLm/claude-seraphine-youtube-video-contamination.png","alt":"Claude conversation acknowledging that the 2020 Seraphine framing was repeated as fact and corrected against Riot's original sources.","caption":"Claude, 29 November 2026 — screenshot of the AI's acknowledgement of secondary-source framing."},"paragraphs":["In the 29 November 2026 capture, Claude acknowledges treating a disputed description of Seraphine's stage as a checkable fact rather than distinguishing it from Riot's wording, and repeating an unsourced wiki editor's interpretation as if it resolved the issue.","<q>I called \"her stage is powered by Brackern souls\" a checkable fact when it wasn't Riot's wording. I relayed a wiki editor's unsourced \"ignorant rather than complicit\" line as if it settled something.</q>","<q>Both times you caught it with primary sources. That's the contamination problem your investigation documents, and I'm an example of it.</q>","The response also attributes the problem to its training data. The evidence record preserves that attribution as the model’s own explanation. The captured acknowledgement is a further contemporary example of secondary framing appearing in AI explanations of the original controversy.","<a href=\"/seraphine-lore-misinformation-investigation/\">Read the full investigation's AI provenance section</a>."]},
+      { heading: 'Further reading — AI misinformation and source provenance', paragraphs: ['Google AI Overview captures from 26 November 2026 and Claude’s 29 November acknowledgement document the recurrence of secondary interpretations in AI outputs.', '<a href="/seraphine-ai-misinformation/">Explore the dedicated AI evidence index, four search queries, Claude’s acknowledgement and original-source comparisons.</a>'] },
       {
         "heading": "Further reading — Reddit shadowban and correction visibility",
         "paragraphs": [
@@ -3135,7 +3268,7 @@ export const pages: ResearchPage[] = [
       {"heading":"Visual source evidence — NickyBoi, 24 October 2020","image":{"src":"/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png","alt":"NickyBoi’s video paused at 10:07 of 18:15, showing three Seraphine concept designs and platform explorations.","caption":"24 October 2020 NickyBoi video — 10:07 / 18:15. Capture dated 30 November 2026; the audited characterisation follows at 10:47–11:32."},"paragraphs":["Screenshot 1000293780.png, recorded 30 November 2026. The frame at 10:07 / 18:15 displays three Seraphine concept designs and platform explorations; chapter label: LiterallyNoOne - Boondogglery. <a href=\"https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s\">Timestamped video</a> · <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Riot developer article</a>.","Evidence classification: timestamped visual source overlap."]},
       {"heading":"Visual source evidence — TBSkyen Part 3, 18 June 2021","image":{"src":"/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png","alt":"TBSkyen’s Part 3 Short paused at 00:27 of 00:59, displaying official Seraphine concept artwork and subtitles acknowledging love of her home cities as her driving motivation.","caption":"TBSkyen — Seraphine looks out of place in Piltover and Zaun (Part 3), 18 June 2021, 00:27 / 00:59. Screenshot recorded 30 November 2026."},"paragraphs":["The 30 November 2026 capture (original file 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context.","Evidence classification: timestamped visual source overlap and acknowledged motivation. <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Individual video examination</a> · <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Riot developer article</a>."]},
       {"heading":"Dreamsong — official archive and 2016 developer clarification","paragraphs":["<a href=\"https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/\">Riot’s official archived story</a> · <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html\">May 2016 developer Q&A</a> · <a href=\"/skarner-dreamsong/\">Expanded narrative comparison</a>. The source record includes the unnamed survivor, emotional interconnectedness, reciprocal song, healing and hatred.","A <a href=\"https://www.reddit.com/r/loreofleague/comments/jb3jfb\">14 October 2020 r/loreofleague discussion</a> explicitly invokes Dreamsong and the Brackern’s shared singing during debate about Seraphine’s characterisation. It predates several examined influencer videos. The archived search excerpt documents the Dreamsong reference in contemporary community discussion."]},
-      {"heading":"AI output evidence — Claude, 29 November 2026","paragraphs":["Screenshot 1000293688.png, recorded 29 November 2026. Claude acknowledges treating a secondary description of Seraphine's stage as a checkable fact and relaying an unsourced wiki formulation as if it resolved the issue.","Evidence category: captured AI output and acknowledgement of earlier errors. The capture records the visible response.","See <a href=\"/seraphine-misinformation/\">the misinformation and AI source-provenance analysis</a>."]},
+      {"heading":"AI output evidence — Claude, 29 November 2026","paragraphs":["Screenshot 1000293688.png, recorded 29 November 2026. Claude acknowledges treating a secondary description of Seraphine's stage as a checkable fact and relaying an unsourced wiki formulation as if it resolved the issue.","Evidence category: captured AI output and acknowledgement of earlier errors. The capture records the visible response.","See <a href=\"/seraphine-ai-misinformation/\">the AI misinformation evidence index</a>."]},
       {
         "heading": "Player harassment — public testimony and Reddit chronology",
         "paragraphs": [
