@@ -93,7 +93,7 @@ That disparity illustrates why popularity is not a measure of evidential accurac
 
 ### The 2026 academic retrospective: historical misinformation reused
 
-Craisze's *Seraphine Six Years Later: An academic retrospective on how everything went wrong*, published 11 October 2026, is a particularly direct example of downstream source dependency. The creator describes the essay as originating in master's-level coursework; the investigation examines its historical claims against the original source record.
+Craisze's [*Seraphine Six Years Later: An academic retrospective on how everything went wrong*](https://www.youtube.com/watch?v=mFYmIWNxx6w), published 11 October 2026, is a particularly direct example of downstream source dependency. The creator describes the essay as originating in master's-level coursework; the investigation examines its historical claims against the original source record.
 
 - **12:32–13:25:** Presents historical influencer accusations.
 - **14:58–15:02:** Refers back to those creators before explaining the lore.
@@ -107,6 +107,44 @@ The supplied transcript does not explicitly discuss Riot's contrary developer ex
 This is the mechanism the project examines: circular reporting, source dependency and the risk of treating perceived consensus as proof (argumentum ad populum). The retrospective and October Twitter trend are separate, dated examples of the continuing propagation of the same interpretation.
 
 **[Read the full Craisze cross-examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).**
+
+## Reference remediation — delivery milestone, 30 November 2026
+
+**Delivery status:** the investigator reports submitting the Wikipedia corrections and applying the League of Legends Wiki historical biography corrections. The Wikipedia retrospective submission was made after acknowledging an automated self-published-source warning. Submission is complete; permanent revision IDs, persistence of the edits and independent editorial acceptance remain to be verified.
+
+- [Wikipedia — Seraphine, Controversies](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies) · [Wikipedia revision history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history)
+- [League of Legends Wiki — The Starry-Eyed Songstress, change log](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log) · [League Wiki revision history](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history)
+- [Complete investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Timestamped video evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix)
+
+### Wikipedia — submitted correction register
+
+| Area | Defect / omission addressed | Evidence-led correction submitted |
+| --- | --- | --- |
+| Lead and character credits | Original Runeterra characterisation and alternate-universe marketing insufficiently distinguished | Restore the two settings and developer roles; correct Bethany Higa's name; establish empathy and emotional hearing using [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/). |
+| Appearances | Original developer explanation absent from earlier coverage six years after release | Restore the 12 October 2020 article, including the distinction between inability to rescue the Brackern and indifference to their suffering. |
+| Appearances / Brackern | Earlier Skarner narrative context omitted | Restore [Dreamsong (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) and [Rayla Heide's narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html), including the human intermediary and shared emotional-song motif. Distinguish narrative continuity from an unconfirmed literal character connection. |
+| Appearances / original dialogue | Original elegy and developer correction chronology incomplete | Restore the original elegy dialogue, [Merrill's 28 October statement](https://x.com/MarcMerrill/status/1321595282878996482), [Sidhu's 29 October clarification](https://twitter.com/JeevunSidhu/status/1321936795597066241) and its [Reddit dissemination](https://www.reddit.com/r/SeraphineMains/comments/jkk42b). |
+| Historical biography | Incomplete account of the 29 October 2020 changes | Document [all six revisions](https://seraphine-lore.github.io/seraphine-lore-changes/), including the elegy, hope of hearing the crystal and final statement of inclusive motivation. |
+| Short story | First-person narrative and reciprocal listening omitted | Restore [Standing Room Only](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/), the protagonist's recognised limits, and continuing efforts to listen to the crystal. |
+| Subsequent lore | Original Brackern conflict and later rework insufficiently distinguished | Document the exploratory [April 2022 roadmap](https://www.leagueoflegends.com/en-us/news/dev/champion-roadmap-april-2022/), [March 2023 redesign](https://www.leagueoflegends.com/en-gb/news/dev/dev-searching-for-skarner-s-sting/) and [April 2024 release](https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-7-notes/). |
+| Reception | Generalised negative reception; individual editorial views presented without their full context | Preserve negative criticism while adding contemporary regional Spotlight engagement differences, positive statements by Lauren Bergin and the gameplay-balance context of her 2024 assessment. |
+| Controversies / marketing | K/DA persona and original Runeterra lore conflated in commentary | Preserve attributed marketing criticism and restore the original developer explanation published before the criticism. |
+| Controversies / likeness allegation | Accuser erroneously identified as a former Riot employee; 2020 illustration incorrectly dated to 2019 | Distinguish the accuser from the employee she dated in 2019; restore the 2020 illustration chronology, [PC Gamer's contemporary reporting](https://www.pcgamer.com/woman-says-league-of-legends-character-seraphine-is-based-on-her-riot-denies-it/) and Riot's response. |
+| Controversies / likeness chronology | Earlier developer acknowledgement and qualifications insufficiently represented | Restore [Sidhu's 29 October 2020 acknowledgement of his partner's inspiration](https://twitter.com/JeevunSidhu/status/1321917128107155457), 14 days before the public allegation; retain competing attributed interpretations and the distinction between resemblance and established appropriation. |
+| Controversies / Brackern exploitation | Historical exploitation conflated with an individual character's alleged complicity | Restore [Camille's biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) documenting Clan Ferros's crystal harvesting generations earlier; distinguish that history from Seraphine's published actions and developer-stated intentions. |
+| Renewed 2026 controversy | Continued reuse of the historical interpretation | Submit an attributed retrospective covering the 21–22 October X discussion, [Craisze's original 11 October video](https://www.youtube.com/watch?v=mFYmIWNxx6w), the [timestamped audit](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the investigation, public repository and evidence matrix. Independent editorial acceptance of the self-published investigation remains outstanding. |
+
+### League of Legends Wiki — historical biography remediation
+
+| Previous issue | Correction reported applied |
+| --- | --- |
+| Earlier changelog explanation lacked supporting contemporary developer citations | Add Riot's Champion Insights and original developer clarifications with dates and source links. |
+| The unsourced framing of the revision as making Seraphine “ignorant rather than complicit” treated an editorial interpretation as an established explanation | Replace the unsupported framing with the documented historical record: character intent, player versus character knowledge, and Sidhu's explicit conditional advocacy statement. |
+| Historical context and revision comparison incomplete | Add Dreamsong, the 2016 narrative Q&A, original elegy dialogue, all six biography changes and Standing Room Only, while preserving the historical biography versions. |
+
+The distinction is material: **a cited opinion is evidence that the opinion was expressed, not proof that its underlying factual assertion is correct.** Reporting a controversy, or repeating a claim across dependent sources, is not independent corroboration. The remediation preserves documented criticism while restoring the contemporary primary evidence needed to assess claims about canon, chronology and character motivation. For the likeness allegations and regional reception, contemporary reporting and original public statements supplement the Riot narrative sources.
+
+The reference edits are a research delivery milestone, not independent validation of the investigation. The public wiki histories allow review of the actual changes; the project repository records the engineering and evidence infrastructure supporting them.
 
 ## Research scope and objectives
 
@@ -198,7 +236,8 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Community and commercial context | Harassment, Wild Rift, marketing, release and 2XKO comparative articles | Recover individual 2XKO source records, additional harassment evidence and source metadata |
 | Website engineering | Static routes, shared layouts, build-time generation, social previews and navigation | Search, shareable finding anchors, regression testing |
 | Technical SEO | Canonicals, sitemap integration, robots.txt, structured data and Search Console verification | Monitor sitemap processing and indexing; review search queries and distinct search intent |
-| League Wiki historical correction (priority) | 30 November 2026: copy-ready MediaWiki changelog revision prepared for *The Starry-Eyed Songstress*, with Dreamsong, 2016 narrative Q&A, Champion Insights, developer clarifications, six biography changes, original voice-over and Standing Room Only | Confirm publication and reference rendering; record permanent revision link and capture evidence |
+| League Wiki historical correction | 30 November 2026: corrections reported applied to *The Starry-Eyed Songstress* changelog, including removal of unsupported complicity framing and addition of contemporary primary sources | Record permanent revision link, verify rendering and capture evidence |
+| Wikipedia reference remediation | 30 November 2026: lead, Appearances, Reception and Controversies corrections submitted; attributed 2026 retrospective submitted with public evidence links | Verify permanent revisions, persistence, reference rendering and independent editorial review |
 | Publication housekeeping | Textual evidence and screenshot placement prepared where documented | Upload original images, remaining wiki updates, source-link checks and final QA |
 
 ### Definition of Done
@@ -211,9 +250,9 @@ This analogy explains the distinction between intent, execution, feedback and re
 ### Remaining delivery sequence
 
 1. Complete interactive research capabilities: six-revision comparison, provenance cards, search, evidence archive, granular shareable anchors and AI evidence index.
-2. Resolve outstanding substantive evidence: individual 2XKO video records, Craisze clip attributions and bibliography, exact publication timestamps and additional documented community incidents.
+2. Resolve outstanding substantive evidence: individual 2XKO video records, Craisze clip attributions and bibliography (original video URL now recorded), exact publication timestamps and additional documented community incidents.
 3. Extend distinct SEO research routes as justified by source material and actual search intent; monitor Search Console.
-4. Final housekeeping: upload original evidence screenshots, update Wikipedia and League Wiki, complete cross-link and redirect audit, accessibility/mobile checks and final regression checks.
+4. Final housekeeping: upload original evidence screenshots, verify submitted Wikipedia and League Wiki revisions, complete cross-link and redirect audit, accessibility/mobile checks and final regression checks.
 
 ## Website architecture
 
