@@ -14,6 +14,7 @@ interface Props { page: ResearchPage }
 const { page } = Astro.props;
 const isRevision = page.slug === 'seraphine-lore-changes';
 const isSources = page.slug === 'sources';
+const isPlatformIncident = page.slug === 'seraphine-reddit-shadowban';
 const video = videos.find((entry) => entry.slug === page.slug);
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
@@ -32,7 +33,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
   <div class="container article-grid research-grid">
     <aside class="toc" aria-label="On this page">
       <p class="eyebrow">ON THIS PAGE</p>
-      {video ? <a href="#dreamsong-primary-source-evidence">Seven primary-source evidence pillars — OG Skarner and Seraphine</a> : <a href="#dreamsong-narrative-context">Dreamsong, Seraphine and the human intermediary</a>}
+      {video ? <a href="#dreamsong-primary-source-evidence">Seven primary-source evidence pillars — OG Skarner and Seraphine</a> : !isPlatformIncident && <a href="#dreamsong-narrative-context">Dreamsong, Seraphine and the human intermediary</a>}
       {isRevision && <a href="#biography-revision-viewer">Interactive biography comparison</a>}
       {isSources && <a href="#primary-source-provenance">Primary-source provenance</a>}
       {page.sections.map((section, index) => <a href={`#section-${index+1}`}>{section.heading}</a>)}
@@ -60,7 +61,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
           )}
         </section>
       ))}
-      {!video && <DreamsongNarrativeContext slug={page.slug} />}
+      {!video && !isPlatformIncident && <DreamsongNarrativeContext slug={page.slug} />}
       <section class="research-section" id="references">
         <p class="eyebrow">REFERENCE MATERIAL</p>
         <h2>Read the sources</h2>

@@ -29,6 +29,273 @@ const wikipedia = 'https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)';
 
 export const pages: ResearchPage[] = [
   {
+    slug: 'seraphine-reddit-shadowban',
+    title: 'Reddit Shadowban Case Study: Seraphine Lore Corrections and Removed Posts (2026)',
+    description: 'A dated OSINT case study of recurring Reddit account restrictions, removed posts, contributor history and evidence-based Seraphine lore corrections in November 2026.',
+    eyebrow: 'PLATFORM VISIBILITY · NOVEMBER 2026',
+    lead: "The investigator reports two Reddit account restrictions in November 2026, separated by a reported restoration. The evidence includes a High Contributor Quality Score, prior community engagement and removal indicators on research-related and unrelated posts, including the request for independent proofreading. The restriction interrupted dissemination of the source-based corrections.",
+    sections: [
+      {
+        "heading": "The irony — evidence-based corrections lose visibility",
+        "paragraphs": [
+          "While the historical influencer interpretations accumulated millions of views, the investigator’s request for independent QA and proofreading of the primary-source corrections displays a removal indicator. The same account previously received a High Contributor Quality Score and Top 1% Commenter achievement, and posts with substantial engagement also display removal markers.",
+          "The irony is the contrast between the visibility of repeated misinformation and the practical difficulty of disseminating source-based corrections. The removal indicators extend across unrelated communities as well as Seraphine discussions. Publication dates estimated from relative labels in the 30 November captures are marked approximate."
+        ]
+      },
+      {"heading":"November 2026 — the irony of evidence-based corrections losing visibility","paragraphs":["The investigator reported a Reddit account restriction while sharing links to official lore sources. The <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">r/ShadowBan discussion</a> displays a High Contributor Quality Score badge and a community contributor's examination of possible moderation triggers. The investigator's 22 November X post shows the account-ban notice.","The responding contributor, Wombat_7379 (flair: Not an Admin), proposed possible external-link filtering or user reports, but did not establish the trigger. After inspecting the profile through a third-party site, they stated: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q>","The investigator subsequently reported <q>INCIDENT RESOLVED.</q> and <q>Root cause: Undetermined.</q> The X commentary additionally reports 36 achievements, contributor activity and unanswered support tickets. The evidence illustrates the difficulty of distributing corrections on a platform where engagement can reward repeated secondary interpretations, with the moderation trigger unresolved.","Five original screenshots (1000293696.png–1000293700.png) were supplied on 29 November 2026. The initial five screenshots are registered below."]},
+      {
+        "heading": "Initial incident — initial shadowban discussion high cqs",
+        "paragraphs": [
+          "Initial discussion of official-source linking, High CQS and possible moderation triggers.",
+          "Original attachment: 1000293696.png. Supplied 29 November 2026. Upload destination: public/OSINT/reddit-shadowban/initial-shadowban-discussion-high-cqs.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/initial-shadowban-discussion-high-cqs.png",
+          "alt": "Initial discussion of official-source linking, High CQS and possible moderation triggers.",
+          "caption": "Initial Reddit incident — original attachment 1000293696.png."
+        }
+      },
+      {
+        "heading": "Initial incident — community profile inspection",
+        "paragraphs": [
+          "Community contributor reports finding no apparent spam in the profile.",
+          "Original attachment: 1000293697.png. Supplied 29 November 2026. Upload destination: public/OSINT/reddit-shadowban/community-profile-inspection.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/community-profile-inspection.png",
+          "alt": "Community contributor reports finding no apparent spam in the profile.",
+          "caption": "Initial Reddit incident — original attachment 1000293697.png."
+        }
+      },
+      {
+        "heading": "Initial incident — incident resolved root cause undetermined",
+        "paragraphs": [
+          "Investigator reports restoration; root cause undetermined.",
+          "Original attachment: 1000293698.png. Supplied 29 November 2026. Upload destination: public/OSINT/reddit-shadowban/incident-resolved-root-cause-undetermined.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/incident-resolved-root-cause-undetermined.png",
+          "alt": "Investigator reports restoration; root cause undetermined.",
+          "caption": "Initial Reddit incident — original attachment 1000293698.png."
+        }
+      },
+      {
+        "heading": "Initial incident — account ban notice 22 november",
+        "paragraphs": [
+          "X post dated 22 November showing the Reddit account-ban notice.",
+          "Original attachment: 1000293699.png. Supplied 29 November 2026. Upload destination: public/OSINT/reddit-shadowban/account-ban-notice-22-november.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/account-ban-notice-22-november.png",
+          "alt": "X post dated 22 November showing the Reddit account-ban notice.",
+          "caption": "Initial Reddit incident — original attachment 1000293699.png."
+        }
+      },
+      {
+        "heading": "Initial incident — contributor history and support tickets",
+        "paragraphs": [
+          "X commentary concerning CQS, contribution history, support tickets and possible travel-related filtering.",
+          "Original attachment: 1000293700.png. Supplied 29 November 2026. Upload destination: public/OSINT/reddit-shadowban/contributor-history-and-support-tickets.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/contributor-history-and-support-tickets.png",
+          "alt": "X commentary concerning CQS, contribution history, support tickets and possible travel-related filtering.",
+          "caption": "Initial Reddit incident — original attachment 1000293700.png."
+        }
+      },
+      {
+        "heading": "30 November 2026 — recurring Reddit visibility incident",
+        "paragraphs": [
+          "Ten further captures supplied on 30 November 2026, at device times 16:06–16:12, extend the earlier five-screenshot incident record. Following the previously reported restoration, the investigator reports a renewed account restriction and states that the account remains blocked on 30 November.",
+          "The profile captures show removal markers on research-related and unrelated posts across several communities. The Seraphine investigation QA and proofreading request is among the affected posts. The captures also preserve historical engagement figures and contributor achievements, including Top 1% Commenter on 2 November.",
+          "The recurrence extends the documented difficulty of distributing evidence-based corrections. The earlier community review reported no apparent spam in the investigator’s profile; the current account restriction and the separate reported subreddit modmail mute are recorded as distinct events. The cause of the account restriction remains unidentified.",
+          "The displayed scores and comment counts are snapshots from different posts and capture times. See the ten exhibits below and the earlier <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">r/ShadowBan discussion</a>."
+        ],
+        "table": {
+          "headers": [
+            "Capture",
+            "Device time",
+            "Visible evidence"
+          ],
+          "rows": [
+            [
+              "1000294389.png",
+              "16:06",
+              "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. An r/ShadowBan post from approximately 26 November 2026 carries the Shadowbanned flair, with two displayed votes and two comments."
+            ],
+            [
+              "1000294390.png",
+              "16:06",
+              "The r/SeraphineMains proofreading request from approximately 25 November 2026 displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon."
+            ],
+            [
+              "1000294391.png",
+              "16:06",
+              "The r/ShadowBan discussion from approximately 22 November 2026 displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments."
+            ],
+            [
+              "1000294392.png",
+              "16:07",
+              "The comic post from approximately 16 November 2026 displays a removal icon, 69 votes and 42 comments."
+            ],
+            [
+              "1000294393.png",
+              "16:07",
+              "The comic post from approximately 14 November 2026 displays a removal icon, 367 votes and 29 comments."
+            ],
+            [
+              "1000294394.png",
+              "16:07",
+              "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured."
+            ],
+            [
+              "1000294395.png",
+              "16:07",
+              "The r/SeraphineMains post from approximately October 2026 displays a removal icon, 214 votes and nine comments."
+            ],
+            [
+              "1000294396.png",
+              "16:11",
+              "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments."
+            ],
+            [
+              "1000294397.png",
+              "16:11",
+              "An r/SeraphineMains comment from approximately 16 November 2026 displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible."
+            ],
+            [
+              "1000294399.png",
+              "16:12",
+              "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Happened again within a few days",
+        "paragraphs": [
+          "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. An r/ShadowBan post from approximately 26 November 2026 carries the Shadowbanned flair, with two displayed votes and two comments.",
+          "Original attachment: 1000294389.png. Capture: 30 November 2026, 16:06. Repository destination: public/OSINT/reddit-shadowban/happened-again-within-a-few-days.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/happened-again-within-a-few-days.png",
+          "alt": "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. An r/ShadowBan post from approximately 26 November 2026 carries the Shadowbanned flair, with two displayed votes and two comments.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:06. Original 1000294389.png."
+        }
+      },
+      {
+        "heading": "Seraphine investigation QA and proofreading request",
+        "paragraphs": [
+          "The r/SeraphineMains proofreading request from approximately 25 November 2026 displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon.",
+          "Original attachment: 1000294390.png. Capture: 30 November 2026, 16:06. Repository destination: public/OSINT/reddit-shadowban/anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
+          "alt": "The r/SeraphineMains proofreading request from approximately 25 November 2026 displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:06. Original 1000294390.png."
+        }
+      },
+      {
+        "heading": "Original shadowban discussion and unrelated gaming post",
+        "paragraphs": [
+          "The r/ShadowBan discussion from approximately 22 November 2026 displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments.",
+          "Original attachment: 1000294391.png. Capture: 30 November 2026, 16:06. Repository destination: public/OSINT/reddit-shadowban/account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
+          "alt": "The r/ShadowBan discussion from approximately 22 November 2026 displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:06. Original 1000294391.png."
+        }
+      },
+      {
+        "heading": "You don't (even) know him — r/lux",
+        "paragraphs": [
+          "The comic post from approximately 16 November 2026 displays a removal icon, 69 votes and 42 comments.",
+          "Original attachment: 1000294392.png. Capture: 30 November 2026, 16:07. Repository destination: public/OSINT/reddit-shadowban/you-dont-even-know-him-lux.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/you-dont-even-know-him-lux.png",
+          "alt": "The comic post from approximately 16 November 2026 displays a removal icon, 69 votes and 42 comments.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294392.png."
+        }
+      },
+      {
+        "heading": "You don't (even) know him — r/LeagueOfMemes",
+        "paragraphs": [
+          "The comic post from approximately 14 November 2026 displays a removal icon, 367 votes and 29 comments.",
+          "Original attachment: 1000294393.png. Capture: 30 November 2026, 16:07. Repository destination: public/OSINT/reddit-shadowban/you-dont-even-know-him-leagueofmemes.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/you-dont-even-know-him-leagueofmemes.png",
+          "alt": "The comic post from approximately 14 November 2026 displays a removal icon, 367 votes and 29 comments.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294393.png."
+        }
+      },
+      {
+        "heading": "Happy Birthday Seraphine — original Riot lore",
+        "paragraphs": [
+          "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured.",
+          "Original attachment: 1000294394.png. Capture: 30 November 2026, 16:07. Repository destination: public/OSINT/reddit-shadowban/happy-birthday-seraphine-interesting-implication-people-missed.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/happy-birthday-seraphine-interesting-implication-people-missed.png",
+          "alt": "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294394.png."
+        }
+      },
+      {
+        "heading": "SG Sera has a Skarner plushie",
+        "paragraphs": [
+          "The r/SeraphineMains post from approximately October 2026 displays a removal icon, 214 votes and nine comments.",
+          "Original attachment: 1000294395.png. Capture: 30 November 2026, 16:07. Repository destination: public/OSINT/reddit-shadowban/sg-sera-has-a-skarner-plushie.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/sg-sera-has-a-skarner-plushie.png",
+          "alt": "The r/SeraphineMains post from approximately October 2026 displays a removal icon, 214 votes and nine comments.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294395.png."
+        }
+      },
+      {
+        "heading": "Just unsubbed from LeagueOfMemes",
+        "paragraphs": [
+          "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
+          "Original attachment: 1000294396.png. Capture: 30 November 2026, 16:11. Repository destination: public/OSINT/reddit-shadowban/just-unsubbed-from-leagueofmemes.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/just-unsubbed-from-leagueofmemes.png",
+          "alt": "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:11. Original 1000294396.png."
+        }
+      },
+      {
+        "heading": "Hopefully her goofiness is preserved",
+        "paragraphs": [
+          "An r/SeraphineMains comment from approximately 16 November 2026 displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible.",
+          "Original attachment: 1000294397.png. Capture: 30 November 2026, 16:11. Repository destination: public/OSINT/reddit-shadowban/hopefully-her-goofiness-is-preserved.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/hopefully-her-goofiness-is-preserved.png",
+          "alt": "An r/SeraphineMains comment from approximately 16 November 2026 displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:11. Original 1000294397.png."
+        }
+      },
+      {
+        "heading": "Building Community — contributor achievements",
+        "paragraphs": [
+          "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice.",
+          "Original attachment: 1000294399.png. Capture: 30 November 2026, 16:12. Repository destination: public/OSINT/reddit-shadowban/building-community-top-commenter-achievements.png."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-shadowban/building-community-top-commenter-achievements.png",
+          "alt": "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice.",
+          "caption": "Reddit visibility evidence — 30 November 2026, 16:12. Original 1000294399.png."
+        }
+      },
+    ],
+    references: [{label:'Original r/ShadowBan discussion',url:'https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg'},{label:'Screenshot manifest and SHA-256 checksums (ten later captures)',url:'/OSINT/reddit-shadowban/manifest.json'},{label:'Misinformation analysis',url:'/seraphine-misinformation/'},{label:'Main investigation',url:'/seraphine-lore-misinformation-investigation/'}],
+    related: ['seraphine-misinformation','seraphine-player-harassment','sources']
+  },
+  {
     "slug": "skarner-dreamsong",
     "title": "Skarner Dreamsong: Original Brackern Lore, the Human Survivor and Seraphine",
     "description": "Read the historical meaning of Rayla Heide’s 2016 Dreamsong, the unnamed surviving woman, Brackern emotional communication, healing through song and nine parallels with Seraphine’s 2020 lore.",
@@ -2829,194 +3096,12 @@ export const pages: ResearchPage[] = [
         'This documents which sources appeared in the captured search and AI results.'
       ] },
       {"heading":"29 November 2026 — Claude acknowledges repeating secondary framing","image":{"src":"/OSINT/LLm/claude-seraphine-youtube-video-contamination.png","alt":"Claude conversation acknowledging that the 2020 Seraphine framing was repeated as fact and corrected against Riot's original sources.","caption":"Claude, 29 November 2026 — screenshot of the AI's acknowledgement of secondary-source framing."},"paragraphs":["In an investigator-supplied screenshot, Claude acknowledges treating a disputed description of Seraphine's stage as a checkable fact rather than distinguishing it from Riot's wording, and repeating an unsourced wiki editor's interpretation as if it resolved the issue.","<q>I called \"her stage is powered by Brackern souls\" a checkable fact when it wasn't Riot's wording. I relayed a wiki editor's unsourced \"ignorant rather than complicit\" line as if it settled something.</q>","<q>Both times you caught it with primary sources. That's the contamination problem your investigation documents, and I'm an example of it.</q>","The response also attributes the problem to its training data. The evidence record preserves that attribution as the model’s own explanation. The captured acknowledgement is a further contemporary example of secondary framing appearing in AI explanations of the original controversy.","<a href=\"/seraphine-lore-misinformation-investigation/\">Read the full investigation's AI provenance section</a>."]},
-      {"heading":"November 2026 — the irony of evidence-based corrections losing visibility","paragraphs":["The investigator reported a Reddit account restriction while sharing links to official lore sources. The <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">r/ShadowBan discussion</a> displays a High Contributor Quality Score badge and a community contributor's examination of possible moderation triggers. The investigator's 22 November X post shows the account-ban notice.","The responding contributor, Wombat_7379 (flair: Not an Admin), proposed possible external-link filtering or user reports, but did not establish the trigger. After inspecting the profile through a third-party site, they stated: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q>","The investigator subsequently reported <q>INCIDENT RESOLVED.</q> and <q>Root cause: Undetermined.</q> The X commentary additionally reports 36 achievements, contributor activity and unanswered support tickets. The evidence illustrates the difficulty of distributing corrections on a platform where engagement can reward repeated secondary interpretations, with the moderation trigger unresolved.","Five original screenshots (1000293696.png–1000293700.png) were supplied on 29 November 2026. The full incident record is preserved in the <a href=\"/seraphine-lore-misinformation-investigation/\">main investigation</a>."]},
       {
-        "heading": "30 November 2026 — recurring Reddit visibility incident",
+        "heading": "Further reading — Reddit shadowban and correction visibility",
         "paragraphs": [
-          "Ten further captures supplied on 30 November 2026, at device times 16:06–16:12, extend the earlier five-screenshot incident record. Following the previously reported restoration, the investigator reports a renewed account restriction and states that the account remains blocked on 30 November.",
-          "The profile captures show removal markers on research-related and unrelated posts across several communities. The Seraphine investigation QA and proofreading request is among the affected posts. The captures also preserve historical engagement figures and contributor achievements, including Top 1% Commenter on 2 November.",
-          "The recurrence extends the documented difficulty of distributing evidence-based corrections. The earlier community review reported no apparent spam in the investigator’s profile; the current account restriction and the separate reported subreddit modmail mute are recorded as distinct events. The cause of the account restriction remains unidentified.",
-          "The displayed scores and comment counts are snapshots from different posts and capture times. See the ten exhibits below and the earlier <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">r/ShadowBan discussion</a>."
-        ],
-        "table": {
-          "headers": [
-            "Capture",
-            "Device time",
-            "Visible evidence"
-          ],
-          "rows": [
-            [
-              "1000294389.png",
-              "16:06",
-              "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. A four-day-old r/ShadowBan post carries the Shadowbanned flair, with two displayed votes and two comments."
-            ],
-            [
-              "1000294390.png",
-              "16:06",
-              "The five-day-old r/SeraphineMains proofreading request displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon."
-            ],
-            [
-              "1000294391.png",
-              "16:06",
-              "The eight-day-old r/ShadowBan discussion displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments."
-            ],
-            [
-              "1000294392.png",
-              "16:07",
-              "The fourteen-day-old comic post displays a removal icon, 69 votes and 42 comments."
-            ],
-            [
-              "1000294393.png",
-              "16:07",
-              "The sixteen-day-old comic post displays a removal icon, 367 votes and 29 comments."
-            ],
-            [
-              "1000294394.png",
-              "16:07",
-              "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured."
-            ],
-            [
-              "1000294395.png",
-              "16:07",
-              "The one-month-old r/SeraphineMains post displays a removal icon, 214 votes and nine comments."
-            ],
-            [
-              "1000294396.png",
-              "16:11",
-              "The ten-day-old r/JustUnsubbed post is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments."
-            ],
-            [
-              "1000294397.png",
-              "16:11",
-              "A fourteen-day-old r/SeraphineMains comment displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible."
-            ],
-            [
-              "1000294399.png",
-              "16:12",
-              "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice."
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Happened again within a few days",
-        "paragraphs": [
-          "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. A four-day-old r/ShadowBan post carries the Shadowbanned flair, with two displayed votes and two comments.",
-          "Original attachment: 1000294389.png. Capture: 30 November 2026, 16:06. Repository destination: public/OSINT/reddit-shadowban/happened-again-within-a-few-days.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/happened-again-within-a-few-days.png",
-          "alt": "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. A four-day-old r/ShadowBan post carries the Shadowbanned flair, with two displayed votes and two comments.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:06. Original 1000294389.png."
-        }
-      },
-      {
-        "heading": "Seraphine investigation QA and proofreading request",
-        "paragraphs": [
-          "The five-day-old r/SeraphineMains proofreading request displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon.",
-          "Original attachment: 1000294390.png. Capture: 30 November 2026, 16:06. Repository destination: public/OSINT/reddit-shadowban/anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
-          "alt": "The five-day-old r/SeraphineMains proofreading request displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:06. Original 1000294390.png."
-        }
-      },
-      {
-        "heading": "Original shadowban discussion and unrelated gaming post",
-        "paragraphs": [
-          "The eight-day-old r/ShadowBan discussion displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments.",
-          "Original attachment: 1000294391.png. Capture: 30 November 2026, 16:06. Repository destination: public/OSINT/reddit-shadowban/account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
-          "alt": "The eight-day-old r/ShadowBan discussion displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:06. Original 1000294391.png."
-        }
-      },
-      {
-        "heading": "You don't (even) know him — r/lux",
-        "paragraphs": [
-          "The fourteen-day-old comic post displays a removal icon, 69 votes and 42 comments.",
-          "Original attachment: 1000294392.png. Capture: 30 November 2026, 16:07. Repository destination: public/OSINT/reddit-shadowban/you-dont-even-know-him-lux.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/you-dont-even-know-him-lux.png",
-          "alt": "The fourteen-day-old comic post displays a removal icon, 69 votes and 42 comments.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294392.png."
-        }
-      },
-      {
-        "heading": "You don't (even) know him — r/LeagueOfMemes",
-        "paragraphs": [
-          "The sixteen-day-old comic post displays a removal icon, 367 votes and 29 comments.",
-          "Original attachment: 1000294393.png. Capture: 30 November 2026, 16:07. Repository destination: public/OSINT/reddit-shadowban/you-dont-even-know-him-leagueofmemes.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/you-dont-even-know-him-leagueofmemes.png",
-          "alt": "The sixteen-day-old comic post displays a removal icon, 367 votes and 29 comments.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294393.png."
-        }
-      },
-      {
-        "heading": "Happy Birthday Seraphine — original Riot lore",
-        "paragraphs": [
-          "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured.",
-          "Original attachment: 1000294394.png. Capture: 30 November 2026, 16:07. Repository destination: public/OSINT/reddit-shadowban/happy-birthday-seraphine-interesting-implication-people-missed.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/happy-birthday-seraphine-interesting-implication-people-missed.png",
-          "alt": "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294394.png."
-        }
-      },
-      {
-        "heading": "SG Sera has a Skarner plushie",
-        "paragraphs": [
-          "The one-month-old r/SeraphineMains post displays a removal icon, 214 votes and nine comments.",
-          "Original attachment: 1000294395.png. Capture: 30 November 2026, 16:07. Repository destination: public/OSINT/reddit-shadowban/sg-sera-has-a-skarner-plushie.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/sg-sera-has-a-skarner-plushie.png",
-          "alt": "The one-month-old r/SeraphineMains post displays a removal icon, 214 votes and nine comments.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294395.png."
-        }
-      },
-      {
-        "heading": "Just unsubbed from LeagueOfMemes",
-        "paragraphs": [
-          "The ten-day-old r/JustUnsubbed post is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
-          "Original attachment: 1000294396.png. Capture: 30 November 2026, 16:11. Repository destination: public/OSINT/reddit-shadowban/just-unsubbed-from-leagueofmemes.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/just-unsubbed-from-leagueofmemes.png",
-          "alt": "The ten-day-old r/JustUnsubbed post is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:11. Original 1000294396.png."
-        }
-      },
-      {
-        "heading": "Hopefully her goofiness is preserved",
-        "paragraphs": [
-          "A fourteen-day-old r/SeraphineMains comment displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible.",
-          "Original attachment: 1000294397.png. Capture: 30 November 2026, 16:11. Repository destination: public/OSINT/reddit-shadowban/hopefully-her-goofiness-is-preserved.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/hopefully-her-goofiness-is-preserved.png",
-          "alt": "A fourteen-day-old r/SeraphineMains comment displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:11. Original 1000294397.png."
-        }
-      },
-      {
-        "heading": "Building Community — contributor achievements",
-        "paragraphs": [
-          "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice.",
-          "Original attachment: 1000294399.png. Capture: 30 November 2026, 16:12. Repository destination: public/OSINT/reddit-shadowban/building-community-top-commenter-achievements.png."
-        ],
-        "image": {
-          "src": "/OSINT/reddit-shadowban/building-community-top-commenter-achievements.png",
-          "alt": "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice.",
-          "caption": "Reddit visibility evidence — 30 November 2026, 16:12. Original 1000294399.png."
-        }
+          "The investigator reports two Reddit account restrictions in November 2026, separated by a reported restoration. The evidence includes a High Contributor Quality Score, prior community engagement and removal indicators on research-related and unrelated posts, including the request for independent proofreading. The restriction interrupted dissemination of the source-based corrections.",
+          "<a href=\"/seraphine-reddit-shadowban/\">Read the dedicated Reddit shadowban case study and all 15 screenshot records.</a>"
+        ]
       },
       { heading: 'Read the complete cross-examination', paragraphs: [
         'The <a href="/seraphine-lore-misinformation-investigation/">full Seraphine lore misinformation investigation</a> contains the individual influencer audit sections, date-by-date evidence comparisons, video timecodes, revisions, source-dependency analysis, Wikipedia findings and original conclusion.',
@@ -3056,7 +3141,6 @@ export const pages: ResearchPage[] = [
       {"heading":"Visual source evidence — TBSkyen Part 3, 18 June 2021","image":{"src":"/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png","alt":"TBSkyen’s Part 3 Short paused at 00:27 of 00:59, displaying official Seraphine concept artwork and subtitles acknowledging love of her home cities as her driving motivation.","caption":"TBSkyen — Seraphine looks out of place in Piltover and Zaun (Part 3), 18 June 2021, 00:27 / 00:59. Investigator-supplied screenshot received 30 November 2026."},"paragraphs":["The 30 November 2026 supplied capture (original attachment 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context.","Evidence classification: timestamped visual source overlap and acknowledged motivation; destination public/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png. Binary pending upload. <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Individual video examination</a> · <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Riot developer article</a>."]},
       {"heading":"Dreamsong — official archive and 2016 developer clarification","paragraphs":["<a href=\"https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/\">Riot’s official archived story</a> · <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html\">May 2016 developer Q&A</a> · <a href=\"/skarner-dreamsong/\">Expanded narrative comparison</a>. The source record includes the unnamed survivor, emotional interconnectedness, reciprocal song, healing and hatred.","A <a href=\"https://www.reddit.com/r/loreofleague/comments/jb3jfb\">14 October 2020 r/loreofleague discussion</a> explicitly invokes Dreamsong and the Brackern’s shared singing during debate about Seraphine’s characterisation. It predates several examined influencer videos. The thread is a dated example of community interpretation, not a primary lore source. The currently retrievable search excerpt establishes the Dreamsong reference; the complete thread requires archival recovery."]},
       {"heading":"AI output evidence — Claude, 29 November 2026","paragraphs":["Investigator-supplied screenshot, original attachment 1000293688.png, received 29 November 2026. Claude acknowledges treating a secondary description of Seraphine's stage as a checkable fact and relaying an unsourced wiki formulation as if it resolved the issue.","Evidence category: captured AI output and acknowledgement of earlier errors; screenshot filename: public/OSINT/LLm/claude-seraphine-youtube-video-contamination.png. Binary upload pending. The capture records the visible response.","See <a href=\"/seraphine-misinformation/\">the misinformation and AI source-provenance analysis</a>."]},
-      {"heading":"Platform visibility evidence — Reddit, November 2026","paragraphs":["<a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Original r/ShadowBan discussion</a>. Five investigator-supplied screenshots, 1000293696.png–1000293700.png, received 29 November 2026, document the reported restriction, High CQS badge, community profile inspection, reported restoration and related X commentary. Root cause undetermined. Visual evidence upload deferred. X post permalinks are not visible in the screenshots."]},
       {
         "heading": "Player harassment — public testimony and Reddit chronology",
         "paragraphs": [
@@ -3093,69 +3177,10 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
-        "heading": "Reddit visibility recurrence — ten further exhibits, 30 November 2026",
+        "heading": "Reddit shadowban — dedicated incident register",
         "paragraphs": [
-          "See the <a href=\"/seraphine-misinformation/\">misinformation article</a> for the complete exhibit sequence and inline images. Evidence directory: public/OSINT/reddit-shadowban/. <a href=\"/OSINT/reddit-shadowban/manifest.json\">Screenshot manifest and SHA-256 checksums</a>."
-        ],
-        "table": {
-          "headers": [
-            "Capture",
-            "Device time",
-            "Visible evidence"
-          ],
-          "rows": [
-            [
-              "1000294389.png",
-              "16:06",
-              "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. A four-day-old r/ShadowBan post carries the Shadowbanned flair, with two displayed votes and two comments."
-            ],
-            [
-              "1000294390.png",
-              "16:06",
-              "The five-day-old r/SeraphineMains proofreading request displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon."
-            ],
-            [
-              "1000294391.png",
-              "16:06",
-              "The eight-day-old r/ShadowBan discussion displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments."
-            ],
-            [
-              "1000294392.png",
-              "16:07",
-              "The fourteen-day-old comic post displays a removal icon, 69 votes and 42 comments."
-            ],
-            [
-              "1000294393.png",
-              "16:07",
-              "The sixteen-day-old comic post displays a removal icon, 367 votes and 29 comments."
-            ],
-            [
-              "1000294394.png",
-              "16:07",
-              "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured."
-            ],
-            [
-              "1000294395.png",
-              "16:07",
-              "The one-month-old r/SeraphineMains post displays a removal icon, 214 votes and nine comments."
-            ],
-            [
-              "1000294396.png",
-              "16:11",
-              "The ten-day-old r/JustUnsubbed post is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments."
-            ],
-            [
-              "1000294397.png",
-              "16:11",
-              "A fourteen-day-old r/SeraphineMains comment displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible."
-            ],
-            [
-              "1000294399.png",
-              "16:12",
-              "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice."
-            ]
-          ]
-        }
+          "<a href=\"/seraphine-reddit-shadowban/\">Full case study and 15 screenshot records</a> · <a href=\"/OSINT/reddit-shadowban/manifest.json\">Manifest and checksums for the ten later captures</a>."
+        ]
       },
       { heading: 'Video claims, primary-source gaps and Wikipedia revisions', paragraphs: [
         'The wider audit analyses influencer videos with dated transcripts and timecodes, alongside the League Wiki and Wikipedia revision histories. For a given claim, the important question is which original source supports it and whether intervening summaries accurately preserve its meaning.',
