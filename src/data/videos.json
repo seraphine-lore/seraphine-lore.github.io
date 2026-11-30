@@ -197,8 +197,15 @@
     "existing": false,
     "sample": true,
     "championThemeCoverage": {
-      "status": "uncited",
-      "detail": "The documented biography and colour-story comparison does not cite the champion theme."
+      "status": "omitted",
+      "detail": "The saved transcript (249 lines, 00:00–14:44) contains no reference to the official champion theme. At 05:01–13:16 Necrit narrates Standing Room Only, published at the same time as the theme; at 13:17–14:44 he questions the additional characterisation and motivation.",
+      "transcript": {
+        "file": "Pasted text(20261121-131657).txt",
+        "lines": 249,
+        "start": "00:00",
+        "end": "14:44",
+        "scope": "Saved spoken transcript"
+      }
     }
   },
   {
@@ -216,8 +223,15 @@
     "existing": false,
     "sample": true,
     "championThemeCoverage": {
-      "status": "uncited",
-      "detail": "The documented follow-up and recommendation do not cite the champion theme."
+      "status": "omitted",
+      "detail": "The saved transcript (323 lines, 00:00–24:15) contains no reference to the official Runeterra champion theme. It discusses K/DA and Runeterra characterisation at approximately 04:31–04:49, recommends NickyBoi at 13:38–14:00 and discusses covers and MORE at 17:54–20:13.",
+      "transcript": {
+        "file": "Pasted text(1).txt",
+        "lines": 323,
+        "start": "00:00",
+        "end": "24:15",
+        "scope": "Saved spoken transcript"
+      }
     }
   },
   {
@@ -256,8 +270,15 @@
     "sample": true,
     "viewsRecorded": "2026-11-21",
     "championThemeCoverage": {
-      "status": "uncited",
-      "detail": "The documented character review and revision comparison do not cite the champion theme."
+      "status": "omitted",
+      "detail": "The saved transcript (1,009 lines, 00:00–1:15:52) contains no explicit discussion of the official champion theme, its lyrics or Jasmine Clarke's performance. The review examines Brackern song and personality at 03:44–05:07, the proposed protest-singer direction at 25:32–29:10 and K/DA's MORE, including lyrics and vocal performance, at 40:23–44:00.",
+      "transcript": {
+        "file": "Pasted text(20261121-133623).txt",
+        "lines": 1009,
+        "start": "00:00",
+        "end": "1:15:52",
+        "scope": "Saved spoken transcript"
+      }
     }
   },
   {

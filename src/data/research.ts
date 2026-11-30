@@ -3889,7 +3889,8 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Official champion theme — publication and credits",
         "paragraphs": [
-          "<a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">Listen to Seraphine, The Starry-Eyed Songstress — official champion theme</a>. Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">publication record</a> dates the theme to 29 October 2020, 20:00 UTC, the same time as Standing Room Only. The video credits Jasmine Clarke as featured singer, Cameron Stone on cello, Paul Cartwright on violin and Riot Music Team for music and lyrics."
+          "<a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">Listen to Seraphine, The Starry-Eyed Songstress — official champion theme</a>. Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">publication record</a> dates the theme to 29 October 2020, 20:00 UTC, the same time as Standing Room Only. The video credits Jasmine Clarke as featured singer, Cameron Stone on cello, Paul Cartwright on violin and Riot Music Team for music and lyrics.",
+          "Riot’s official <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">publication index</a> lists the champion theme, Champion Spotlight and Standing Room Only at 29 October 2020, 20:00 UTC. The <a href=\"https://www.youtube.com/watch?v=hiNN2WKkR3Q\">Champion Spotlight</a> description also lists the official champion theme."
         ]
       },
       {
@@ -3970,7 +3971,11 @@ export const pages: ResearchPage[] = [
         "heading": "Primary-source relevance to the misinformation investigation",
         "paragraphs": [
           "The theme belongs to the official release-period source record from 29 October 2020 onwards. Its publication date is preserved separately from the earlier developer article and biography. Riot’s 2021 and 2023 composer articles document the relationship between music and characterisation.",
-          "<a href=\"/seraphine-champion-insights/\">Champion Insights evidence</a> · <a href=\"/seraphine-misinformation/\">Six-year misinformation investigation</a> · <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Existing eight-pillar influencer evidence matrix</a>."
+          "<a href=\"/seraphine-champion-insights/\">Champion Insights evidence</a> · <a href=\"/seraphine-misinformation/\">Six-year misinformation investigation</a> · <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Existing eight-pillar influencer evidence matrix</a>.",
+          "Nine of the 17 examined videos were published before the theme. The saved spoken transcripts of Necrit (4 November 2020), Skooch (6 November 2020) and TBSkyen (27 January 2021) omit the theme; their combined recorded views are 894,886. The remaining five later examinations contain no documented citation. The eight post-publication videos have 3,967,886 combined recorded views. <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Compare the eighth evidence pillar</a>.",
+          "<a href=\"/necrit-they-changed-seraphines-lore-is-it-better/\">Necrit — They Changed Seraphine's Lore - Is it Better?</a>: The saved transcript (249 lines, 00:00–14:44) contains no reference to the official champion theme. At 05:01–13:16 Necrit narrates Standing Room Only, published at the same time as the theme; at 13:17–14:44 he questions the additional characterisation and motivation.",
+          "<a href=\"/skooch-my-final-thoughts-on-seraphine/\">Skooch — My Final Thoughts On Seraphine</a>: The saved transcript (323 lines, 00:00–24:15) contains no reference to the official Runeterra champion theme. It discusses K/DA and Runeterra characterisation at approximately 04:31–04:49, recommends NickyBoi at 13:38–14:00 and discusses covers and MORE at 17:54–20:13.",
+          "<a href=\"/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/\">TBSkyen — What's the deal with Seraphine? || character review (League of Legends)</a>: The saved transcript (1,009 lines, 00:00–1:15:52) contains no explicit discussion of the official champion theme, its lyrics or Jasmine Clarke's performance. The review examines Brackern song and personality at 03:44–05:07, the proposed protest-singer direction at 25:32–29:10 and K/DA's MORE, including lyrics and vocal performance, at 40:23–44:00."
         ]
       }
     ],
@@ -4006,6 +4011,10 @@ export const pages: ResearchPage[] = [
       {
         "label": "Riot — Standing Room Only",
         "url": "https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/"
+      },
+      {
+        "label": "Riot — Seraphine Champion Spotlight (29 October 2020)",
+        "url": "https://www.youtube.com/watch?v=hiNN2WKkR3Q"
       }
     ],
     "related": [
@@ -4015,7 +4024,9 @@ export const pages: ResearchPage[] = [
       "seraphine-standing-room-only",
       "seraphine-kda",
       "seraphine-original-lore",
-      "sources", "skarner-biography"]
+      "sources",
+      "skarner-biography"
+    ]
   },
   {
     "slug": "skarner-biography",

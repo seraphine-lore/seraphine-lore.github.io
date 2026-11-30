@@ -32,7 +32,7 @@ const records: Record<string, Cell[]> = {
 };
 for (const video of videos) {
   const coverage = video.championThemeCoverage;
-  if (!records[video.slug] || !coverage || (coverage.status !== 'unavailable' && coverage.status !== 'uncited')) throw new Error('Missing champion theme coverage: ' + video.slug);
+  if (!records[video.slug] || !coverage || (coverage.status !== 'unavailable' && coverage.status !== 'uncited' && coverage.status !== 'omitted')) throw new Error('Missing champion theme coverage: ' + video.slug);
   records[video.slug].push(cell(coverage.status, coverage.detail));
 }
 if (videos.some((video) => records[video.slug]?.length !== pillars.length) || Object.keys(records).length !== videos.length) {
@@ -42,7 +42,7 @@ const creators = [...new Set(videos.map((video) => video.creator))];
 ---
 <section id="influencer-evidence-matrix" class="research-section">
   <h2>Interactive influencer evidence matrix — eight primary-source pillars</h2>
-  <p>Compare all 17 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. Uncited sources and verified omissions have separate classifications. Unknown cells remain open for review; source availability is assessed by publication date. Nine videos predate the champion theme; the existing audits of the eight later videos record no citation of it.</p>
+  <p>Compare all 17 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. Uncited sources and verified omissions have separate classifications. Unknown cells remain open for review; source availability is assessed by publication date. Nine videos predate the champion theme. Three later videos omit it from their saved spoken transcripts; five later examinations contain no documented citation.</p>
   <div class="matrix-controls">
     <label>Creator
       <select data-matrix-creator><option value="">All creators</option>{creators.map((creator) => <option value={creator}>{creator}</option>)}</select>

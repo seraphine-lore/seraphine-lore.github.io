@@ -102,6 +102,8 @@ For scale, the original 12-video Seraphine sample accumulated approximately 5.74
 
 Riot’s [official Seraphine publication record](https://www.leagueoflegends.com/en-us/news/tags/seraphine/) dates [Seraphine, The Starry-Eyed Songstress — Champion Theme](https://www.youtube.com/watch?v=O11UcwRctAE) to 29 October 2020, 20:00 UTC, alongside Standing Room Only. Jasmine Clarke performs the song, with music and lyrics by Riot Music Team. The lyrics address isolation, emotional vulnerability, perseverance and acceptance of imperfection. Riot’s [2021 Caitlyn composition article](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/) explicitly references Seraphine’s theme as part of Piltover’s musical identity, and its [2023 champion-theme development article](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music) documents the narrative, lore, gameplay and art inputs to champion themes.
 
+The [official Champion Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) was published simultaneously and its description lists the theme. The three transcript-confirmed omissions are Necrit (4 November 2020), Skooch (6 November 2020) and TBSkyen (27 January 2021). The eight post-publication videos account for 3,967,886 recorded cumulative views.
+
 [Champion theme source examination](https://seraphine-lore.github.io/seraphine-champion-theme-song/) · [Original champion biography](https://seraphine-lore.github.io/seraphine-champion-biography/)
 
 ### Eight historical evidence pillars
@@ -113,7 +115,7 @@ Riot’s [official Seraphine publication record](https://www.leagueoflegends.com
 5. [Marc Merrill's statement (28 October)](https://x.com/MarcMerrill/status/1321595282878996482) and [Jeevun Sidhu's clarification (29 October)](https://twitter.com/JeevunSidhu/status/1321936795597066241), also [shared on Reddit](https://www.reddit.com/r/SeraphineMains/comments/jkk42b).
 6. [All six biography revisions (29 October 2020)](https://seraphine-lore.github.io/seraphine-lore-changes/), especially #3, #5 and #6 considered together.
 7. [Standing Room Only (29 October 2020)](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/).
-8. [Seraphine’s official champion theme (29 October 2020)](https://seraphine-lore.github.io/seraphine-champion-theme-song/) — original music and lyrics; Riot’s composition documentation. Nine earlier videos predate the theme; eight later audits contain no documented citation.
+8. [Seraphine’s official champion theme (29 October 2020)](https://seraphine-lore.github.io/seraphine-champion-theme-song/) — original music and lyrics; Riot’s composition documentation. Nine earlier videos predate the theme; three saved spoken transcripts omit it (894,886 recorded views), and five later examinations contain no documented citation.
 
 The shared evidence component exposes these pillars across five consolidated creator pages, 17 individual video pages and the YouTube index. Sources are evaluated against the date of each video; subsequent material is not counted as an earlier omission.
 

@@ -123,7 +123,17 @@ Riot’s [Composing Caitlyn’s Theme](https://www.leagueoflegends.com/en-us/new
 
 [Full champion theme and Riot Music evidence](/seraphine-champion-theme-song/) · [Original champion biography](/seraphine-champion-biography/).
 
-**Influencer source coverage:** Nine of the 17 examined videos predate the official theme. The existing audits of the eight later videos contain no documented citation of the champion theme. Compare the eighth column in the [interactive influencer evidence matrix](/seraphine-youtube/#influencer-evidence-matrix).
+Riot’s [official Champion Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) was published at the same time as the theme and colour story; its description also lists the official champion theme.
+
+**Influencer source coverage:** Nine of the 17 examined videos predate the theme. Three later saved spoken transcripts omit it, accounting for 894,886 recorded cumulative views. Five other later examinations contain no documented citation. The eight post-publication videos account for 3,967,886 recorded cumulative views.
+
+| Video | Saved transcript examined | Finding |
+| --- | --- | --- |
+| [Necrit — 4 November 2020](/necrit-they-changed-seraphines-lore-is-it-better/) | 249 lines, 00:00–14:44 | Theme omitted; narrates Standing Room Only at 05:01–13:16 and questions characterisation at 13:17–14:44. |
+| [Skooch — 6 November 2020](/skooch-my-final-thoughts-on-seraphine/) | 323 lines, 00:00–24:15 | Theme omitted; discusses covers and MORE at 17:54–20:13. |
+| [TBSkyen — 27 January 2021](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) | 1,009 lines, 00:00–1:15:52 | Theme omitted; discusses the protest-singer direction at 25:32–29:10 and K/DA music, lyrics and vocal performance at 40:23–44:00. |
+
+Compare the eighth column in the [interactive influencer evidence matrix](/seraphine-youtube/#influencer-evidence-matrix). The three omission findings concern the saved spoken transcripts.
 
 ### OG Skarner's Dreamsong: healing, reciprocal song and the human intermediary
 
@@ -395,6 +405,8 @@ At \~15:09–15:16, **NickyBoi also recommends Skooch's video** and states that 
 
 #### 6 November follow-up — Skooch: My Final Thoughts On Seraphine
 
+**Champion theme — transcript-confirmed omission:** The saved transcript (323 lines, 00:00–24:15) contains no reference to the official Runeterra champion theme. It discusses K/DA and Runeterra characterisation at approximately 04:31–04:49, recommends NickyBoi at 13:38–14:00 and discusses covers and MORE at 17:54–20:13. [Official champion theme evidence](/seraphine-champion-theme-song/).
+
 In a subsequent Seraphine discussion on 6 November 2020, Skooch explicitly recommends NickyBoi's video to viewers (\~13:38–14:00), says he will link it, and goes on to discuss NickyBoi's China-related argument. 
 
 This establishes a concrete influencer-to-influencer amplification link, rather than an assumed shared narrative. In the same discussion (\~05:04–05:30), Skooch explicitly says he does not believe the people who worked on Seraphine had bad intentions: his primary criticism is Riot's commercialisation, not an allegation that the writers deliberately created a cruel character. 
@@ -491,6 +503,8 @@ He also described his unexpected audience growth from a 5,000-subscriber channel
 **Additional cross-examination — 18 October primary-source omission:** Riot's *Champion Insights* had been on its main League website for six days. Its developers explicitly describe Seraphine's profound empathy, the emotional barrage she experiences, her relationship with a Brackern crystal through song, and her desire to elevate suffering people. It also explicitly distinguishes her inability to rescue trapped Brackern souls from not caring about them. Necrit narrates the original biography's distress, crystal guidance and reconciliation aims, but then declares that she has no struggle or motivation. His own source narration and the omitted developer explanation independently contradict those absolute claims. **Plausible deniability:** Compared with 14 October, the longer interval, dedicated lore research, his deliberate use of biography wording and his endorsement of Skooch and T B Skyen substantially weaken an innocent lack-of-opportunity explanation. Repeated selective presentation is strongly supported; deliberate omission of *Champion Insights* is a credible inference but cannot be proved from the transcript without evidence of direct access to the article.
 
 #### Necrit — 4 November 2020: They Changed Seraphine's Lore — Is It Better?
+
+**Champion theme — transcript-confirmed omission:** The saved transcript (249 lines, 00:00–14:44) contains no reference to the official champion theme. At 05:01–13:16 Necrit narrates Standing Room Only, published at the same time as the theme; at 13:17–14:44 he questions the additional characterisation and motivation. [Official champion theme evidence](/seraphine-champion-theme-song/).
 
 ##### 1. Which biography changes did Necrit cover?
 
@@ -630,6 +644,8 @@ Despite explicitly examining the revised biography, Necrit compares only two of 
 **Finding:** Repeated selective characterisation; demonstrated awareness of Riot's intended empathy; likely intentional continuation of the canonically unsupported selfish-exploitation accusation; substantive but separate criticism of Riot's narrative execution.
 
 #### TBSkyen — 27 January 2021: What’s the Deal with Seraphine?
+
+**Champion theme — transcript-confirmed omission:** The saved transcript (1,009 lines, 00:00–1:15:52) contains no explicit discussion of the official champion theme, its lyrics or Jasmine Clarke's performance. The review examines Brackern song and personality at 03:44–05:07, the proposed protest-singer direction at 25:32–29:10 and K/DA's MORE, including lyrics and vocal performance, at 40:23–44:00. [Official champion theme evidence](/seraphine-champion-theme-song/).
 
 **Video:** TBSkyen, 27 January 2021 — *What's the deal with Seraphine? || character review (League of Legends)*. YouTube ID: `47FBBuJ7GO0`.
 

@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-11-30
 
+- Confirm three champion-theme omissions from saved spoken transcripts (Necrit, Skooch and TBSkyen), retain five uncited and nine pre-publication classifications, document the concurrent Champion Spotlight and update the shared evidence and investigation.
+
 - Add historical Skarner biography and eighth evidence pillar: official champion theme. Extend the matrix to 136 cells, register publication-aware coverage for all 17 videos and add four source provenance records and cross-links.
 
 - Add original champion biography and champion theme song research routes, Riot Music documentation, source chronology, permanent finding anchors and cross-links.
