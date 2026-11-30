@@ -833,6 +833,7 @@ export const pages: ResearchPage[] = [
     "eyebrow": "COMMUNITY CONSEQUENCES · 2020–2026",
     "lead": "Disliking a fictional champion is not the same as targeting real, sentient players. The Seraphine controversy provides documented examples of prominent commentators acknowledging hostility in their own communities and, in one case, their perceived contribution to it.",
     "sections": [
+      {"heading":"Persistent community hostility — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 Seraphine–Skarner horror illustration. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +512. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, distinct from evidence of direct player harassment."]},
       {
         "heading": "18 June 2021 — TBSkyen acknowledges toxic discourse",
         "paragraphs": [
@@ -3186,6 +3187,7 @@ export const pages: ResearchPage[] = [
     eyebrow: 'HUNTTHETRUTH · CLAIM-BY-CLAIM AUDIT',
     lead: 'Riot’s <em>Champion Insights: Seraphine</em> appeared on the <strong>official League of Legends website on 12 October 2020</strong>. Skooch omitted it from his promotional comparison; NickyBoi used artwork originating in it but not its narrative explanation; T B Skyen and Necrit did not account for its contrary lore; and ProGuides cited the article for design but omitted its Brackern rescue explanation. The audit tracks influencer cross-references and later source attribution in Google and AI, while documenting <strong>Wikipedia.org’s six-year failure to cite the Riot article</strong>.',
     sections: [
+      {"heading":"Persistent community hostility — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 Seraphine–Skarner horror illustration. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +512. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, distinct from evidence of direct player harassment."]},
       {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 thanked the investigator for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>, <a href=\"/seraphine-skooch/\">Skooch</a>, <a href=\"/seraphine-proguides/\">ProGuides</a>."]},
       { heading: 'The Riot article published on League’s official website — and omitted from the lore claims', paragraphs: [
@@ -3249,6 +3251,7 @@ export const pages: ResearchPage[] = [
     eyebrow: 'DOCUMENTS · ORIGINAL PUBLISHERS',
     lead: 'On <strong>12 October 2020</strong>, the <strong>official League of Legends website</strong> published <em>Champion Insights: Seraphine</em>, establishing empathy and her connection to the Brackern. Influential videos failed to present its crucial explanations; <strong>Wikipedia.org did not cite the article for six years</strong>. This source register provides the contemporaneous Riot documents and revision history used to check those claims.',
     sections: [
+      {"heading":"Persistent community hostility — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 Seraphine–Skarner horror illustration. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +512. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, distinct from evidence of direct player harassment."]},
       {"heading":"Seraphine’s official champion theme — 29 October 2020","paragraphs":["Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication chronology</a> records the champion theme and Standing Room Only at the same time: 29 October 2020, 20:00 UTC. <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">The Starry-Eyed Songstress</a>, performed by Jasmine Clarke, has music and lyrics credited to Riot Music Team. Its lyrics address isolation, vulnerability, perseverance and acceptance of imperfection.","Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">2021 Caitlyn composition article</a> specifically identifies Seraphine’s theme as an example of Piltover’s musical identity. Its <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">2023 champion-theme development article</a> documents collaboration between music, narrative, design and art teams. Champion themes are official characterisation evidence. <a href=\"/seraphine-champion-theme-song/\">Read the theme and Riot Music source examination</a>."]},
       {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 thanked the investigator for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>, <a href=\"/seraphine-skooch/\">Skooch</a>, <a href=\"/seraphine-proguides/\">ProGuides</a>."]},
@@ -4125,6 +4128,145 @@ export const pages: ResearchPage[] = [
       "seraphine-skarner-brackern-retcon",
       "seraphine-champion-biography",
       "seraphine-champion-theme-song"
+    ]
+  },
+  {
+    "slug": "seraphine-it-that-sings-skarner-custom-skin",
+    "title": "It That Sings — Seraphine and Skarner: Persistent Community Hostility and the Cultural Legacy of the 2020 Controversy",
+    "description": "Document the June 2021 Seraphine–Skarner horror artwork, punitive community responses, its acknowledged influence on a November 2026 custom skin and the recorded reception.",
+    "eyebrow": "COMMUNITY CULTURE · JUNE 2021–NOVEMBER 2026",
+    "lead": "More than five years after a Seraphine–Skarner horror illustration circulated in 2021, a November 2026 custom Skarner skin incorporated Seraphine’s head into a monstrous model. The developer identified the earlier artwork as a principal reference. The documented relationship between these two publications provides a cultural-propagation case study alongside the investigation’s distinct evidence of harassment of real, sentient players.",
+    "sections": [
+      {
+        "heading": "June 2021 — original artwork and its reception",
+        "paragraphs": [
+          "The archived r/leagueoflegends post titled <em>Seraphine is so pretty, which inspired me to design a new skin</em> links to the artist’s MrTalkingTree account and explicitly frames the work as giving the Skarner community attention it was not receiving from Riot. The Reddit account displayed on the archived post is JoJoOfTheStorm. Japanese outlet LoL Ninja covered the artwork on 14 June 2021; Brazilian outlet Millenium covered it on 17 June and credited MrTalkingTree. Both are coverage of the same underlying work, not independent incidents.",
+          "The original discussion contains punitive reactions, including <q>Justice</q> and <q>Retribution</q>, alongside jokes invoking Seraphine’s hearing and imagined culpability for killing Brackern. Other responses express disgust or amusement. This provides direct evidence that some participants understood the image through the original Seraphine–Skarner dispute."
+        ],
+        "table": {
+          "headers": [
+            "Evidence",
+            "Classification"
+          ],
+          "rows": [
+            [
+              "Artist’s accompanying statement about the Skarner community",
+              "Explicit community context"
+            ],
+            [
+              "Justice; Retribution",
+              "Punitive interpretation by individual commenters"
+            ],
+            [
+              "References to hearing the song and killing Brackern",
+              "Narrative-specific framing"
+            ],
+            [
+              "Japanese and Brazilian coverage",
+              "Cross-language dissemination of the same artwork"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "12–16 November 2026 — acknowledged artistic source dependency",
+        "paragraphs": [
+          "On 12 November 2026, a post in r/SkarnerMains presented a Halloween custom skin. The retrieved Reddit record displays a net score of +512. The thread describes the modification as free and identifies its distribution listing as Divine Skins, Sauronkaiser, It That Sings.",
+          "On 16 November, a commenter linked the exact 2021 Reddit artwork and requested a design closer to it. The creator responded: <q>That art was one of the main references for making this.</q> The reply explains that the project had been shelved for a year, that its earlier version resembled the reference more closely, and that the resumed design added spider elements.",
+          "This is explicit provenance rather than a resemblance inferred by the investigation. The earlier visual concept became a reference for an unofficial playable modification more than five years later."
+        ]
+      },
+      {
+        "heading": "November 2026 — community engagement and mixed reception",
+        "paragraphs": [
+          "The retrieved thread shows favourable reactions to the modification’s workmanship and horror aesthetic, alongside negative and ambivalent reactions. Selected scores below are a retrieval snapshot, not counts of unique users or proof that every voter endorses hostility toward players."
+        ],
+        "table": {
+          "headers": [
+            "Observed response (paraphrased except where marked)",
+            "Net score"
+          ],
+          "rows": [
+            [
+              "Original skin post",
+              "+512"
+            ],
+            [
+              "Praise for the skin and question about a spider variant",
+              "+38"
+            ],
+            [
+              "Praise for the frightening design",
+              "+21"
+            ],
+            [
+              "Described as the best custom skin the commenter had seen",
+              "+12"
+            ],
+            [
+              "Approval of its disturbing aesthetic",
+              "+2"
+            ],
+            [
+              "Request to make the design closer to the 2021 artwork",
+              "+1"
+            ],
+            [
+              "Creator’s confirmation of the artwork as a main reference",
+              "+1"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Cross-platform dissemination and evidence limits",
+        "paragraphs": [
+          "The original post names the free modification’s distribution page. A third-party index of X posts also records LegacyForgeSkins promoting the model as a Seraphine-head/scorpion combination. The primary X post and the Divine Skins listing could not be independently retrieved; no download count, total reach or precise X publication time is asserted.",
+          "This case documents the persistence and reuse of controversy-associated imagery, including explicit punitive interpretations in the 2021 discussion. It does not establish that the 2026 creator intended to harass anyone, that all approving commenters endorse the 2020 lore accusation, or that a particular player was targeted through the modification. First-hand reports of abuse of real, sentient players are maintained in the separate <a href=\"/seraphine-player-harassment/\">player harassment register</a>."
+        ]
+      },
+      {
+        "heading": "Original lore contrast — hatred left unchecked",
+        "paragraphs": [
+          "The 2021 comments that portray Seraphine as individually responsible for Brackern deaths conflict with the historical evidence: Camille’s biography places the harvesting of crystals generations earlier; Riot’s 12 October 2020 Champion Insights establishes empathy and distinguishes inability to rescue the souls from indifference; Seraphine’s original elegy and revised biography connect her song with remembrance of suffering.",
+          "The revised biography describes the crystal’s elegy as a warning about what hatred left unchecked could accomplish. This is the thematic contrast with the punitive interpretations recorded here. Read the <a href=\"/seraphine-helped-brackern-skarner/\">Brackern advocacy evidence</a>, <a href=\"/seraphine-lore-changes/\">six biography revisions</a> and <a href=\"/seraphine-misinformation/\">six-year misinformation propagation analysis</a>.",
+          "Evidence register: <a href=\"/OSINT/community-culture/manifest.json\">source and deferred screenshot manifest</a>. Original images are not embedded; documentary screenshots remain pending capture."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Reddit — original 2021 artwork and discussion",
+        "url": "https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/"
+      },
+      {
+        "label": "LoL Ninja — Japanese coverage, 14 June 2021",
+        "url": "https://lolninja.net/2021/06/14/28257/"
+      },
+      {
+        "label": "Millenium Brasil — coverage, 17 June 2021",
+        "url": "https://br.millenium.gg/noticias/6672.html"
+      },
+      {
+        "label": "Reddit — 12 November 2026 custom skin and 16 November acknowledgement",
+        "url": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
+      },
+      {
+        "label": "Riot — Champion Insights, 12 October 2020",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Riot — Camille biography",
+        "url": "https://universe.leagueoflegends.com/en_US/story/champion/camille/"
+      }
+    ],
+    "related": [
+      "seraphine-player-harassment",
+      "seraphine-misinformation",
+      "seraphine-skarner",
+      "seraphine-helped-brackern-skarner",
+      "seraphine-lore-changes",
+      "sources"
     ]
   }
 ];
