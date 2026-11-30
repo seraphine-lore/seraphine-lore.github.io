@@ -1,0 +1,36 @@
+---
+interface Props {
+  slug: string;
+}
+const { slug } = Astro.props;
+const contexts: Record<string, string> = {
+  'seraphine-wild-rift': 'The cross-platform launch explains the commercial setting, while the 2016 and 2020 narrative sources establish the separate fictional purpose of her music.',
+  'seraphine-harassment': 'The warning about unchecked hatred is especially significant here: Dreamsong depicts Skarner’s own descent into rage after his attempts at communication fail. The parallel is thematic, not an attribution of fictional behaviour to individual players.',
+  'seraphine-vs-2xko': 'The audience comparison measures attention, not accuracy. The historical evidence supplies a concrete example of narrative context that the recorded view totals cannot establish or refute.',
+  'league-of-legends-business-model': 'Commercial incentives explain why a champion is marketed; they do not establish her fictional motives. Dreamsong supplies a pre-existing narrative purpose for healing and communication through music.',
+  'seraphine-marketing-controversy': 'The criticism of K/DA and promotional strategy must be separated from the historical Runeterra narrative. Song as a means of healing and communicating Brackern suffering was established four years before the campaign.',
+  'seraphine-release-controversy': 'The 2016 story and the 12 October 2020 developer explanation were already available during release-period lore criticism. Standing Room Only and the 29 October clarifications are subsequent evidence for later examinations.',
+  'skarnerphine': 'The nickname and crystal-exploitation memes leave out Skarner’s established desire to be heard and the later narrative possibility of a human who could hear his people.',
+  'seraphine-original-lore': 'Read the 12 October developer explanation in the context of the earlier Dreamsong and the later colour story: the original creative foundation is not limited to the crystal powering a stage.',
+  'seraphine-skarner': 'Skarner’s original problem is both the theft of his people’s crystals and humanity’s failure to hear his plea. Seraphine’s ability addresses the communication problem; physical recovery remains a separate objective.',
+  'seraphine-skarner-brackern-retcon': 'The original storyline already offered a possible human communication bridge. Its later removal left this narrative opportunity unrealised; the sources do not establish that the backlash alone caused the retcon.',
+  'seraphine-brackern': 'Dreamsong shows reciprocal communication between Brackern across distance, as well as energy extraction by a particular weapon. That particular use does not prove identical effects for every crystal or Hextech application.',
+  'seraphine-lore-changes': 'The revised elegy (#3), hope of hearing the crystal (#5) and inclusive objective (#6) should be read alongside the 2016 song-based communication framework and the reciprocal listening depicted in Standing Room Only.',
+  'seraphine-controversy': 'The accusation of indifference should be tested against the original Skarner narrative, Seraphine’s elegy and Riot’s explicit distinction between inability to rescue and unwillingness to help.',
+  'seraphine-misinformation': 'The Dreamsong comparison supplies additional dated primary-source context against which dependent influencer, wiki, search and AI accounts can be examined.',
+  'sources': 'These dated sources form a connected primary-source trail. The contemporary developer Q&A explains the survivor’s role; the two fictional stories establish the narrative mechanics.',
+};
+const complete = ['skarner-dreamsong', 'seraphine-standing-room-only', 'seraphine-helped-brackern-skarner'].includes(slug);
+---
+<section class="research-section" id="dreamsong-narrative-context">
+  <p class="eyebrow">HISTORICAL PRIMARY-SOURCE CONNECTION · 2016–2020</p>
+  <h2>Dreamsong, Seraphine and the human intermediary</h2>
+  {contexts[slug] && <p>{contexts[slug]}</p>}
+  {!complete && <>
+    <p>Rayla Heide’s <a href="https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/">Dreamsong</a> depicts Skarner experiencing shared emotions, isolation, reciprocal song and the consequences of rage. He initially appeals to humanity through song: <q>I sing to heal this tearing wound.</q> He leaves an unnamed woman alive because she has heard his dreamsong and can carry his message.</p>
+    <p>In the <a href="https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html">May 2016 developer Q&amp;A</a>, Heide confirms: <q>She's the only one who can pass on Skarner's dreamsong to the other humans.</q> She explicitly identifies the survivor as not a champion and discusses the possibility of human listeners. Four years later, Heide contributed to Seraphine’s characterisation; Riot’s <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">Champion Insights (12 October 2020)</a> establishes Seraphine’s ability to hear Brackern souls in Hextech crystals.</p>
+    <p>Daniel Couts’s <a href="https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/">Standing Room Only (29 October 2020)</a> depicts reciprocal contact with her crystal and a resolve to keep listening. Jeevun Sidhu’s <a href="https://twitter.com/JeevunSidhu/status/1321936795597066241">29 October clarification</a> describes her potential to give the Brackern a voice. Together these sources establish a narrative role compatible with the human-intermediary motif, not that Seraphine is literally the unnamed survivor or that a meeting with Skarner was published.</p>
+  </>}
+  {complete && <p>The detailed comparisons on this page belong to the same historical evidence framework: Skarner’s song, humanity’s failure to hear it, the surviving human messenger, Seraphine’s ability to hear the Brackern and the reciprocal contact shown in her colour story.</p>}
+  <p>{slug !== 'skarner-dreamsong' && <><a href="/skarner-dreamsong/">Dreamsong — nine narrative parallels and the survivor’s identity</a> · </>}{slug !== 'seraphine-standing-room-only' && <><a href="/seraphine-standing-room-only/">Standing Room Only — reciprocal listening</a> · </>}{slug !== 'seraphine-helped-brackern-skarner' && <><a href="/seraphine-helped-brackern-skarner/">Brackern advocacy</a> · </>}<a href="/seraphine-youtube/#influencer-evidence-matrix">Compare the influencer evidence</a></p>
+</section>
