@@ -84,7 +84,7 @@ League of Legends is a free-to-play multiplayer online battle arena (MOBA) relea
 
 Riot monetises optional digital content, including skins and event passes. Champions are therefore both gameplay products and fictional IP. Riot’s [2023 business model explanation](https://www.leagueoflegends.com/en-gb/news/dev/dev-league-s-business-model-in-2023/) provides additional context for this commercial structure.
 
-Seraphine’s 2020 release combined a fictional social media campaign, collaboration with K/DA and a 3,250 RP Ultimate skin. The release also prompted commercialisation criticism and the Sona-copy allegation. Riot's [2020 development retrospective](https://www.leagueoflegends.com/en-gb/news/dev/dev-a-look-back-at-league-in-2020/) identifies Seraphine as a mid-lane release; [patch 13.21](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-13-21-notes/) confirms her original mid-lane design and the later player preference for support. [Patch 10.2](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-10-2-notes/) identifies Sona as an enchanter. The allegation of knowing Brackern exploitation for personal fame lacks canonical evidence and contradicts her documented motivations.
+Seraphine’s 2020 release combined a fictional social media campaign, collaboration with K/DA and a 3,250 RP Ultimate skin. The release also prompted commercialisation criticism and the Sona-copy allegation. Riot's [2020 development retrospective](https://www.leagueoflegends.com/en-gb/news/dev/dev-a-look-back-at-league-in-2020/) identifies Seraphine as a mid-lane release; [patch 13.21](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-13-21-notes/) confirms her original mid-lane design and the later player preference for support. [Patch 10.2](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-10-2-notes/) identifies Sona as an enchanter. The allegation of knowing Brackern exploitation for personal fame lacks support in Riot Games’ primary-source evidence and contradicts her documented motivations.
 
 The investigation examines how those separate criticisms became associated with accusations of knowingly exploiting the Brackern, and how influencer coverage compared with the primary evidence available at the time.
 
@@ -645,7 +645,7 @@ Despite explicitly examining the revised biography, Necrit compares only two of 
 
 **Plausible deniability — cumulative assessment across 12, 13 and 14 October:** By the third video, T B Skyen had examined Skarner's lore and Seraphine's original biography, explicitly recognised her intended empathy and altruism, and referred to Riot's published media and developer commentary. The official *Champion Insights* article had been publicly available for two days on the same League website. His own statements defeat an explanation that he was unaware Riot intended a wholesome, empathetic character. The continued presentation of Seraphine as exploiting a Brackern soul for personal ambition while omitting Riot's express distinction between inability to rescue souls and indifference is **likely intentional selective framing**, based on his repeated recognition of the contrary characterisation and continued use of the accusation. The assessment concerns his repeated recognition of the intended characterisation and subsequent framing. He also expressly opposed harassment of Riot creatives.
 
-**Finding:** Repeated selective characterisation; demonstrated awareness of Riot's intended empathy; likely intentional continuation of the canonically unsupported selfish-exploitation accusation; substantive but separate criticism of Riot's narrative execution.
+**Finding:** Repeated selective characterisation; demonstrated awareness of Riot's intended empathy; likely intentional continuation of the selfish-exploitation accusation contradicted by Riot’s primary-source evidence; substantive but separate criticism of Riot's narrative execution.
 
 #### TBSkyen — 27 January 2021: What’s the Deal with Seraphine?
 
@@ -734,7 +734,7 @@ Despite explicitly examining the revised biography, Necrit compares only two of 
 
 **Developer-intent cross-check.** *Champion Insights: Seraphine* (12 October 2020) predates both the revised biography and this review. Its empathy-centred design account, Brackern song and inability-to-save framing are directly relevant to the accusation of conscious indifference. Skyen explicitly says her writers intended her to be good (\~15:15–15:20); the evidential gap concerns whether the review gives that documented intention and her stated limitations adequate weight when alleging what she knew and failed to do.
 
-**Framework determination.** **Provenance:** all three Riot primary texts predate this review. **Completeness:** three of six biography changes directly discussed; the remaining three omitted from the revision comparison. **Satirical framing:** extended “new home” analogy emphasises perceived absurdity of the revision. **Consistency:** influencer acknowledges sincere empathy and accepts that she need not solve everything, but characterises her as knowingly doing nothing and her intervention as toothless. **Canonical finding:** the accusation of knowing exploitation for personal gain is unsupported by canonical evidence and contradicts her documented motivations. **Propagation:** the review is a potential secondary-source amplifier, but specific downstream adoption must be separately evidenced.
+**Framework determination.** **Provenance:** all three Riot primary texts predate this review. **Completeness:** three of six biography changes directly discussed; the remaining three omitted from the revision comparison. **Satirical framing:** extended “new home” analogy emphasises perceived absurdity of the revision. **Consistency:** influencer acknowledges sincere empathy and accepts that she need not solve everything, but characterises her as knowingly doing nothing and her intervention as toothless. **Canonical finding:** the accusation of knowing exploitation for personal gain is unsupported by Riot Games’ primary-source evidence and contradicts her documented motivations. **Propagation:** the review is a potential secondary-source amplifier, but specific downstream adoption must be separately evidenced.
 
 **Plausible deniability — cumulative assessment across 107 days:** By 27 January 2021, 107 days had elapsed since *Champion Insights*, 106 days since the original biography and 90 days since the six biography revisions and developer clarification. TBSkyen had already published three videos examining commercialisation and characterisation in October. His January retrospective represents a fourth opportunity to examine the available primary-source record.
 
@@ -752,7 +752,7 @@ The extended research window, repeated examinations, demonstrated familiarity wi
 
 **00:00–00:07 — explicit acknowledgement of toxicity:** “the discourse around her is frankly toxic”.
 
-**00:28–00:34 — repeated canonically unsupported career-exploitation accusation:** “her lore is also a bit of a mess accidentally implying that she's abusing the soul of one of skarner's people to power her career which had to be fixed with a hasty retcon”.
+**00:28–00:34 — repeated career-exploitation accusation contradicting Riot’s primary-source evidence:** “her lore is also a bit of a mess accidentally implying that she's abusing the soul of one of skarner's people to power her career which had to be fixed with a hasty retcon”.
 
 **00:35–00:39 — acknowledgement of slurs and violent insults:** “when i get comments about seraphine there's like an 80 percent chance that i have to delete them because they contain some kind of slur or violent insult”. The estimate refers to comments TBSkyen personally receives.
 
@@ -766,11 +766,11 @@ Five months earlier, TBSkyen's 27 January 2021 review compared only three of six
 - **#5:** “Seraphine hoped the crystal’s voice would be among them.”
 - **#6:** “because to her, everyone deserves to be heard—especially those who are struggling.”
 
-The June Short therefore documents continued repetition of the canonically unsupported career-exploitation accusation after his incomplete comparison, despite his explicit recognition of the disproportionate hostility surrounding the character.
+The June Short therefore documents continued repetition of the career-exploitation accusation contradicted by Riot’s primary-source evidence after his incomplete comparison, despite his explicit recognition of the disproportionate hostility surrounding the character.
 
-**The satire writes itself:** TBSkyen acknowledged on 12 October 2020 (07:38–10:18), “I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.” Skooch acknowledged on 14 November 2020 (09:58–10:13), “I know that I have milked her for every single view I can”, describing the subject as “the freest content”. The fictional character's alleged career-driven motivation lacks supporting narrative evidence; the real influencers' audience and monetisation incentives are documented in their own statements. The Short's engagement figures establish its reach, not its revenue or private motivation.
+**The satire writes itself:** TBSkyen acknowledged on 12 October 2020 (07:38–10:18), “I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.” Skooch acknowledged on 14 November 2020 (09:58–10:13), “I know that I have milked her for every single view I can”, describing the subject as “the freest content”. The fictional character's alleged career-driven motivation lacks support in Riot’s primary sources and contradicts her documented motivations; the real influencers' audience and monetisation incentives are documented in their own statements. The Short's engagement figures establish its reach, not its revenue or private motivation.
 
-**Hatred left unchecked:** Compare TBSkyen's acknowledgement of slurs and violent insults with the crystal's elegy and NickyBoi's 6 January 2022 public statement: “The sheer amount of hatred festered from that video keeps me up at night sometimes”. TBSkyen condemns such hostility while the documented primary-source omissions and repeated canonically unsupported career-exploitation accusation remain.
+**Hatred left unchecked:** Compare TBSkyen's acknowledgement of slurs and violent insults with the crystal's elegy and NickyBoi's 6 January 2022 public statement: “The sheer amount of hatred festered from that video keeps me up at night sometimes”. TBSkyen condemns such hostility while the documented primary-source omissions and repeated career-exploitation accusation contradicted by Riot’s primary-source evidence remain.
 
 [Read the dedicated cross-examination: TBSkyen’s “The Seraphine Hate Is Wildly Disproportionate”](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/).
 
@@ -788,7 +788,7 @@ The June Short therefore documents continued repetition of the canonically unsup
 | 00:32–00:42 | “a singer with the ability to make people feel solidarity with one another is the world's most natural fit for a protest singer” | Recognises the potential of her established abilities. |
 | 00:50–00:52 | “seraphine should be important but Riot made her toothless” | Criticises the extent of her political influence rather than establishing a selfish motivation. |
 
-**Part 1 versus Part 2 — published the same day:** In Part 1 (00:28–00:34), he describes the lore as “accidentally implying that she's abusing the soul of one of skarner's people to power her career”. In Part 2 (00:26–00:31), he states that “she starts performing hoping to heal the city she loves”. His own narration undermines the canonically unsupported career-exploitation accusation. The original biography of 13 October 2020 expressly establishes her motivation: “because to her, everyone matters—especially those who are struggling.” Her original voice-over: “The brackern fuel our city, our future. All I can do is sing their elegy.”
+**Part 1 versus Part 2 — published the same day:** In Part 1 (00:28–00:34), he describes the lore as “accidentally implying that she's abusing the soul of one of skarner's people to power her career”. In Part 2 (00:26–00:31), he states that “she starts performing hoping to heal the city she loves”. His own narration contradicts the career-exploitation accusation and corroborates Riot’s documented motivation. The original biography of 13 October 2020 expressly establishes her motivation: “because to her, everyone matters—especially those who are struggling.” Her original voice-over: “The brackern fuel our city, our future. All I can do is sing their elegy.”
 
 **The protest-singer foundations:** On 27 January 2021, he compared only three of six biography revisions. The omitted changes of 29 October 2020 establish the crystal's elegy (#3), “Seraphine hoped the crystal’s voice would be among them.” (#5), and “because to her, everyone deserves to be heard—especially those who are struggling.” (#6). His proposed protest-singer direction builds upon the narrative foundations he omitted. Further political development is a creative preference.
 
@@ -819,7 +819,7 @@ The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combin
 | Part 2 — 00:26–00:31 | “she starts performing hoping to heal the city she loves” |
 | Part 3 — subtitle visible at 00:27 | “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” |
 
-All three Shorts were published on 18 June 2021. TBSkyen identifies Seraphine's altruistic motivation twice on the very day he repeats the canonically unsupported career-exploitation accusation. His criticism conflicts with the altruistic motivation established in the original biography. The original biography of 13 October 2020 states: “because to her, everyone matters—especially those who are struggling.” Her original [voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) states: “The brackern fuel our city, our future. All I can do is sing their elegy.”
+All three Shorts were published on 18 June 2021. TBSkyen identifies Seraphine's altruistic motivation twice on the very day he repeats the career-exploitation accusation contradicted by Riot’s primary-source evidence. His criticism conflicts with the altruistic motivation established in the original biography. The original biography of 13 October 2020 states: “because to her, everyone matters—especially those who are struggling.” Her original [voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) states: “The brackern fuel our city, our future. All I can do is sing their elegy.”
 
 **Visual evidence — 00:27 / 00:59:** The 30 November 2026 capture (original file 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context. [Visual exhibit](/seraphine-lore-misinformation-investigation/#tbskyen-part-3-visual-evidence) · [Individual video examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/).
 
@@ -987,7 +987,7 @@ Yet immediately before that acknowledgement, at 00:28–00:34:
 
 > her lore is also a bit of a mess accidentally implying that she's abusing the soul of one of skarner's people to power her career which had to be fixed with a hasty retcon
 
-The same video condemns gendered hostility while repeating the canonically unsupported career-exploitation accusation. Five months earlier, on 27 January 2021, TBSkyen had compared only three of six substantive biography revisions, excluding the three directly relevant to Seraphine's response to suffering, continuing concern and motivation. By the 29 November 2026 evidence capture, the Short had approximately 936,000 views and 70,000 likes. The 80 percent estimate refers to comments he personally receives.
+The same video condemns gendered hostility while repeating the career-exploitation accusation contradicted by Riot’s primary-source evidence. Five months earlier, on 27 January 2021, TBSkyen had compared only three of six substantive biography revisions, excluding the three directly relevant to Seraphine's response to suffering, continuing concern and motivation. By the 29 November 2026 evidence capture, the Short had approximately 936,000 views and 70,000 likes. The 80 percent estimate refers to comments he personally receives.
 
 In Part 2, published on the same day, TBSkyen describes her purpose at 00:26–00:31: “she starts performing hoping to heal the city she loves”. His own narration supplies the altruistic motive missing from his Part 1 career framing. In Part 3, also published on 18 June 2021, he identifies love for her home cities as her driving motivation whilst displaying official concept artwork originating from the developer article containing the omitted narrative context. [Part 3 — Seraphine looks out of place in Piltover and Zaun](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/).
 
@@ -1047,7 +1047,7 @@ He describes the subject as “the freest content”.
 
 The expanded seventeen-video evidence sample accumulated approximately 8,211,050 cumulative views, including the January 2021 review (318,790 views recorded on 21 November 2026), all three June 2021 Shorts and the October 2026 downstream retrospective. The retrospective is examined as subsequent source propagation rather than original release-period coverage. The original twelve-video 2020 publication sample remains separately identifiable.
 
-**The satire writes itself: the fictional character's supposed career-driven motivation is unsupported by the cited narrative, while the real influencers' audience and monetisation incentives are documented in their own statements.**
+**The satire writes itself: the fictional character's supposed career-driven motivation is unsupported by Riot’s primary sources and contradicts her documented motivations, while the real influencers' audience and monetisation incentives are documented in their own statements.**
 
 [How Seraphine helped the Brackern and Skarner](/seraphine-helped-brackern-skarner/) · [Skooch cross-examination](/seraphine-skooch/).
 
@@ -1125,7 +1125,7 @@ At 20:17–20:26, Craisze states:
 
 > I despise the hatred that this fandom has ingrained in them.
 
-The same retrospective thus acknowledges the Brackern's warning, repeats the canonically unsupported personal-gain accusation and condemns fandom hatred.
+The same retrospective thus acknowledges the Brackern's warning, repeats the personal-gain accusation contradicted by Riot’s primary-source evidence and condemns fandom hatred.
 
 | Timestamp | Source-dependency finding |
 | --- | --- |
@@ -1133,7 +1133,7 @@ The same retrospective thus acknowledges the Brackern's warning, repeats the can
 | 12:42–12:50 | Historical clip questions the source of her money. |
 | 12:52–13:13 | Historical clip presents “well, but how can this benefit me?” as her first reaction. |
 | 14:58–15:02 | Craisze explicitly refers to the earlier creators before presenting the lore explanation. |
-| 15:29–15:35 | The essay itself adopts the canonically unsupported fame-and-success accusation. |
+| 15:29–15:35 | The essay itself adopts the fame-and-success accusation contradicted by Riot’s primary-source evidence. |
 | 15:52–16:02 | A Reddit comment is quoted to explain the lore revisions. |
 | 16:08–16:12 | Attributes the rewriting entirely to audience reception. |
 | 16:38–16:47 | Presents her in-universe lore as fundamentally misaligned with the marketed personality. |
