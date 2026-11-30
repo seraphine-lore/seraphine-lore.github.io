@@ -6,6 +6,62 @@ An independent, source-led investigation by a cross-functional product team span
 
 **[Read the investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Explore the website](https://seraphine-lore.github.io/) · [YouTube evidence index](https://seraphine-lore.github.io/seraphine-youtube/) · [Original sources](https://seraphine-lore.github.io/sources/)**
 
+## Background context — League of Legends, Wild Rift and the mobile gaming market
+
+### What is League of Legends?
+
+*League of Legends* (LoL) is a free-to-play competitive multiplayer game developed by Riot Games and released in 2009. It belongs to the multiplayer online battle arena (MOBA) genre. In its standard game mode, two teams of five players compete to destroy the opposing team's base. Each player controls a **champion**: a playable character with distinct abilities, appearance and personality.
+
+Champions also have fictional histories within **Runeterra**, Riot's fantasy universe. This narrative material, commonly called *lore*, encompasses biographies, short stories, comics, cinematics and other media. Riot's animated series *Arcane* explores characters and locations from this universe.
+
+### Riot Games' business model
+
+The game is free to play. Champions can be unlocked through gameplay, while Riot generates revenue through optional purchases such as **skins** (alternative appearances and audiovisual effects for champions), event passes and other digital content. Riot's [business model explanation](https://www.leagueoflegends.com/en-gb/news/dev/dev-league-s-business-model-in-2023/) describes its policy of not selling competitive power through cosmetics.
+
+A champion is therefore both a gameplay feature and a piece of intellectual property (IP), with potential commercial applications across games, music, storytelling and merchandise. Players are not required to play a particular champion or purchase its cosmetics.
+
+### Wild Rift and Mobile Legends: Bang Bang
+
+| Product | Developer | Platform and market context |
+| --- | --- | --- |
+| League of Legends | Riot Games | Established PC MOBA, released in 2009. |
+| League of Legends: Wild Rift | Riot Games | Adaptation of League for mobile devices, with controls and match design adapted for mobile play. Regional open beta began in October 2020. |
+| Mobile Legends: Bang Bang (MLBB) | Moonton | Competing mobile MOBA, released in 2016, with an established audience across Southeast Asia before Wild Rift entered the market. |
+
+Wild Rift represented Riot's expansion into an established mobile gaming market. Its initial regional open beta covered Indonesia, Japan, Malaysia, the Philippines, Singapore, South Korea and Thailand. Moonton's [company history](https://en.moonton.com/about/index.html) records one billion cumulative Mobile Legends downloads and peak monthly active users exceeding 100 million in October 2020. Contemporary [market reporting](https://www.pocketgamer.biz/mobile-legends-500-million-usd-revenue/) identified Indonesia as its largest source of installations in the reported dataset.
+
+### Why Seraphine's October 2020 release matters
+
+Seraphine is a music-themed champion designed around empathy, emotional perception and cooperation. Riot introduced her alongside **K/DA**, its virtual pop group, through a fictional musician's social media campaign, music releases and a premium cosmetic priced at 3,250 Riot Points (RP), the game's paid virtual currency. K/DA represents an alternative fictional setting distinct from her original Runeterra characterisation.
+
+| Date (2020) | Release milestone |
+| --- | --- |
+| 12 October | Riot publishes Champion Insights and the premium skin explanation. |
+| 13 October | Original Runeterra biography published. |
+| 22–27 October (PT) | Seraphine included in Wild Rift's temporary champion test. |
+| 27–28 October | Wild Rift regional open beta launches in seven Asian markets. |
+| 28 October | K/DA releases its MORE music video. |
+| 29 October | Seraphine launches on PC; Riot publishes her Wild Rift gameplay overview. |
+| 30 October (UTC) | Wild Rift's K/DA ALL OUT event begins. |
+
+The coordinated music campaign, PC champion release and mobile launch are consistent with a cross-product audience acquisition strategy. Riot was introducing shared intellectual property into a mobile market where Mobile Legends already had a substantial audience.
+
+### What caused the controversy?
+
+- **Gameplay and design:** Riot originally designed Seraphine as a mid-lane champion (typically a solo position), whereas Sona is an enchanter designed to support allies. Riot's [2020 development retrospective](https://www.leagueoflegends.com/en-gb/news/dev/dev-a-look-back-at-league-in-2020/) explicitly lists Seraphine as a mid-lane release, and [patch 13.21](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-13-21-notes/) confirms her original design role and the subsequent player preference for support. Riot's [January 2020 patch notes](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-10-2-notes/) identify Sona as an enchanter. The release-period comparisons with Sona occurred despite this distinction in their intended gameplay roles.
+- **Commercialisation:** The social media campaign, perceived parasocial marketing and premium launch skin attracted criticism.
+- **Narrative execution and misinformation:** The Brackern are an ancient fictional species whose souls were harvested to power Hextech technology, generations before Seraphine's story. Skarner is a member of that species. The accusation that Seraphine knowingly exploited their suffering for personal fame is unsupported by canonical evidence and contradicts her documented motivations. Riot's [original developer explanation](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) establishes her empathy and distinguishes her inability to rescue the trapped souls from indifference towards them. Her original biography explicitly establishes her concern for those who are struggling, and her original voice-over describes singing an elegy for the Brackern. Riot's documented QA failure does not establish the accusation as canon.
+- **Information integrity:** Influential commentary presented incomplete comparisons of the original lore and subsequent corrections, despite Riot having published its developer explanation on 12 October 2020, before the champion's playable release.
+- **Human consequences:** Hostility extended beyond criticism of Riot and its fictional character to real, sentient players who enjoyed playing her.
+
+The investigation distinguishes commercial strategy, gameplay criticism and Riot's documented narrative quality-assurance (QA) failure from factual claims about the character's intended motivations. It examines how those claims spread from influential YouTube videos into community discussions, reference websites, search engines and AI-generated answers over six years.
+
+For scale, the original 12-video Seraphine sample accumulated approximately 5.74 million views. The comparative 14-video sample examining the end of active development of 2XKO, Riot's standalone fighting game, accumulated approximately 912,333 views. The sampled controversy surrounding one optional playable character therefore attracted approximately 6.29 times the recorded views of coverage concerning an entire game's development, across different accumulation periods.
+
+**Further reading:** [League's business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Wild Rift and Mobile Legends competition](https://seraphine-lore.github.io/seraphine-wild-rift/) · [Marketing controversy](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) · [2XKO audience comparison](https://seraphine-lore.github.io/seraphine-vs-2xko/)
+
+**Primary sources:** [Riot — Wild Rift regional open beta](https://wildrift.leagueoflegends.com/en-us/news/game-updates/welcome-to-regional-open-beta/) · [Riot — Wild Rift patch 1.0](https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-1-0/) · [Riot — Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Riot — K/DA ALL OUT Seraphine Ultimate skin explainer](https://www.leagueoflegends.com/en-us/news/game-updates/k-da-all-out-seraphine-ultimate-skin-explainer/) · [Moonton — company history](https://en.moonton.com/about/index.html)
+
 ## Player harassment — the human consequences
 
 **The treatment of real, sentient players is a central issue in this investigation.** Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 acknowledgement of his perceived contribution to the hate cycle reinforce the importance of investigating the source material behind the controversy.
@@ -34,10 +90,10 @@ An independent, source-led investigation by a cross-functional product team span
 | OG Skarner and Seraphine share a narrative foundation | Dreamsong (2016), Rayla Heide's May 2016 narrative Q&A and the 2020 developer article establish Skarner's communication difficulty and Seraphine's ability to hear Brackern souls. Heide wrote Dreamsong and contributed to Seraphine's characterisation. The original elegy voice-over gives expression to their suffering. Dreamsong further establishes emotional interconnectedness, reciprocal song, healing, the consequences of rage and an unnamed human intermediary. Standing Room Only depicts reciprocal contact with the crystal and Seraphine’s determination to continue listening. |
 | Riot acknowledged an execution defect | Co-founder Marc Merrill's 28 October statement says disputed material was supposed to have been removed. Jeevun Sidhu's 29 October clarification distinguishes player knowledge from Seraphine's understanding and states she would try to give the Brackern a voice if she knew their situation. He also shared that clarification on Reddit. |
 | Partial revision comparisons obscured material context | Necrit compared two of six changes on 4 November 2020; TBSkyen compared three of six on 27 January 2021. Both comparisons omit #3, #5 and #6: the elegy, hope of hearing the crystal and the inclusive objective of being heard. |
-| Source selection differs from total absence | Skooch's lore comparison omits Champion Insights; NickyBoi (10:07 screenshot; characterisation at 10:47–11:32) and TBSkyen's Part 3 display artwork originating in it without the relevant narrative context. ProGuides explicitly uses its design information but omits the Brackern-rescue explanation, providing a comparatively balanced counterexample. |
+| Source selection differs from total absence | Skooch's lore comparison omits Champion Insights; NickyBoi (10:07 screenshot; characterisation at 10:47–11:32) and TBSkyen's Part 3 display artwork originating in it without the relevant narrative context. ProGuides explicitly uses its design information but omits the Brackern-rescue explanation, and challenges the Sona-copy allegation. |
 | Acknowledged evidence can be discounted | Necrit's colour-story examination narrates personal struggle and altruistic motivation but discounts them in his conclusion. Standing Room Only also establishes the limited scope of Seraphine's intervention and her continuing concern for the crystal. |
 | Attention incentives and player hostility are documented | Skooch acknowledges exploiting the topic for views; TBSkyen describes parasocial monetisation and later reports deleting comments containing slurs or violent insults. NickyBoi's January 2022 thread acknowledges his perceived contribution to the hate cycle and asks people to leave players alone. |
-| Downstream propagation remains observable | Craisze's October 2026 retrospective uses historical influencer clips and Reddit commentary, narrates revised wording as original lore and repeats the personal-fame interpretation. November Google AI captures, the Wikipedia citation audit and Claude's 29 November self-correction document further source-provenance problems. |
+| Downstream propagation remains observable | Craisze's October 2026 retrospective uses historical influencer clips and Reddit commentary, narrates revised wording as original lore and repeats the canonically unsupported personal-fame accusation. November Google AI captures, the Wikipedia citation audit and Claude's 29 November self-correction document further source-provenance problems. |
 | Dissemination of corrections has its own evidence trail | The November Reddit restriction recurred after reported restoration. Ten further captures preserve removed-post indicators, the Seraphine QA request, historical engagement and contributor achievements. The YouTube correction-list visibility incident is also documented. [Evidence and exhibits](https://seraphine-lore.github.io/seraphine-reddit-shadowban/). |
 | Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation in an established market where Mobile Legends already commanded a substantial audience. |
 | Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The selected samples have different accumulation periods. |
@@ -54,7 +110,7 @@ An independent, source-led investigation by a cross-functional product team span
 
 The shared evidence component exposes these pillars across five consolidated creator pages, 17 individual video pages and the YouTube index. Sources are evaluated against the date of each video; subsequent material is not counted as an earlier omission.
 
-## Background
+## Original lore and the 2020 controversy
 
 Riot introduced Seraphine in October 2020 following its K/DA marketing campaign. Criticism of marketing, skin pricing, gameplay and narrative execution accompanied an allegation that Seraphine knowingly exploited Brackern souls for her career.
 
@@ -79,9 +135,9 @@ The investigation distinguishes Riot's documented quality-assurance failure, inc
 | 12–29 October 2020 | Riot's original developer explanation, biography, disputed dialogue, six biography revisions and developer clarifications establish the historical source record. |
 | October–November 2020 | Influential YouTube coverage presents selective source comparisons and reinforces shared interpretations through recommendations and collaboration. |
 | 27 January 2021 | TBSkyen's character review compares three of six biography revisions, omitting the interconnected elegy, continuing concern for the crystal and closing motivation changes. |
-| 18 June 2021 | TBSkyen's three Shorts repeat the career-exploitation interpretation whilst acknowledging Seraphine's altruistic motivation and disproportionate hostility. |
+| 18 June 2021 | TBSkyen's three Shorts repeat the canonically unsupported career-exploitation accusation whilst acknowledging Seraphine's altruistic motivation and disproportionate hostility. |
 | 6 January 2022 | NickyBoi publicly acknowledges his perceived contribution to the cycle of hatred and calls for attacks on Seraphine players to stop. |
-| 11 October 2026 | Craisze's self-described academic retrospective reuses historical influencer clips and Reddit commentary, repeating the personal-fame interpretation six years later. |
+| 11 October 2026 | Craisze's self-described academic retrospective reuses historical influencer clips and Reddit commentary, repeating the canonically unsupported personal-fame accusation six years later. |
 | 21–22 October 2026 | A renewed Twitter discussion raises the role of influencer misinformation; a widely engaged response repeats the historical negative interpretation. |
 | November 2026 | The investigation documents Google Search and AI source attribution and Wikipedia's six-year omission of Riot's original developer article. |
 
@@ -109,8 +165,8 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 | Riot profits from attention and parasocial relationships | TBSkyen describes leveraging his own parasocial relationship to attract Patreon subscribers (12 October 2020, 07:38–10:18). |
 | Seraphine allegedly exploits suffering for her career | Skooch acknowledges that he has “milked her for every single view I can” (14 November 2020, 09:58–10:13). Riot's original biography establishes her motivation as helping others. |
 | Seraphine is characterised as a selfish sociopath | NickyBoi displays concept artwork from Riot's developer article establishing deep empathy, then presents that characterisation. On 6 January 2022 he acknowledges his perceived contribution to the hate cycle and asks people to leave her players alone. |
-| The controversy is disproportionate and toxic | TBSkyen reports deleting comments containing slurs or violent insults (18 June 2021, 00:35–00:39), while repeating the career-exploitation framing. His other two Shorts acknowledge her altruistic motivation. |
-| The six-year retrospective condemns fandom hatred | Craisze condemns hostility at 20:17–20:26, after repeating the fame-and-success interpretation at 15:29–15:35. A player reports bullying in the comments of that video; the investigator reports a similar experience in his household. |
+| The controversy is disproportionate and toxic | TBSkyen reports deleting comments containing slurs or violent insults (18 June 2021, 00:35–00:39), while repeating the canonically unsupported career-exploitation accusation. His other two Shorts acknowledge her altruistic motivation. |
+| The six-year retrospective condemns fandom hatred | Craisze condemns hostility at 20:17–20:26, after repeating the canonically unsupported fame-and-success accusation at 15:29–15:35. A player reports bullying in the comments of that video; the investigator reports a similar experience in his household. |
 | The original narrative warns about unchecked hatred | Dreamsong and Seraphine's revised biography establish song as a response to suffering. The crystal sings an elegy about what unchecked hatred can accomplish, paralleling the documented treatment of real, sentient players. |
 
 [Player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)
@@ -134,7 +190,7 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 | --- | --- | --- |
 | Lead and character credits | Original Runeterra characterisation and alternate-universe marketing insufficiently distinguished | Restore the two settings and developer roles; correct Bethany Higa's name; establish empathy and emotional hearing using [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/). |
 | Appearances | Original developer explanation absent from earlier coverage six years after release | Restore the 12 October 2020 article, including the distinction between inability to rescue the Brackern and indifference to their suffering. |
-| Appearances / Brackern | Earlier Skarner narrative context omitted | Restore [Dreamsong (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) and [Rayla Heide's narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html), including the human intermediary and shared emotional-song motif. Distinguish narrative continuity from an unconfirmed literal character connection. |
+| Appearances / Brackern | Earlier Skarner narrative context omitted | Restore [Dreamsong (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) and [Rayla Heide's narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html), including the human intermediary and shared emotional-song motif. Document the shared narrative foundations and the unnamed human intermediary. |
 | Appearances / original dialogue | Original elegy and developer correction chronology incomplete | Restore the original elegy dialogue, [Merrill's 28 October statement](https://x.com/MarcMerrill/status/1321595282878996482), [Sidhu's 29 October clarification](https://twitter.com/JeevunSidhu/status/1321936795597066241) and its [Reddit dissemination](https://www.reddit.com/r/SeraphineMains/comments/jkk42b). |
 | Historical biography | Incomplete account of the 29 October 2020 changes | Document [all six revisions](https://seraphine-lore.github.io/seraphine-lore-changes/), including the elegy, hope of hearing the crystal and final statement of inclusive motivation. |
 | Short story | First-person narrative and reciprocal listening omitted | Restore [Standing Room Only](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/), the protagonist's recognised limits, and continuing efforts to listen to the crystal. |

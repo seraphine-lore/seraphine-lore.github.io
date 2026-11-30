@@ -119,7 +119,7 @@ const config = [
     "proguides",
     "ProGuides",
     "ProGuides’ Seraphine Lore Claims Examined",
-    "ProGuides’ Seraphine Lore Analysis: Balanced Criticism and Omitted Evidence",
+    "ProGuides’ Seraphine Lore Analysis: Sona-copy Allegation and Omitted Evidence",
     "Examining ProGuides’ Seraphine controversy video, its challenges to the community bandwagon and its omission of Riot’s Brackern rescue explanation.",
     "ProGuides challenged the Sona-copy bandwagon and recognised Riot’s design rationale. Its omission of the Brackern rescue explanation is a documented source-completeness gap, not an equivalent finding of deliberate mischaracterisation.",
     [
