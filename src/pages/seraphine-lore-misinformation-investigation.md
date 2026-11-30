@@ -125,6 +125,10 @@ Riot’s [Composing Caitlyn’s Theme](https://www.leagueoflegends.com/en-us/new
 
 Riot’s [official Champion Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) was published at the same time as the theme and colour story; its description also lists the official champion theme.
 
+The [official champion theme video](https://www.youtube.com/watch?v=O11UcwRctAE) reciprocally links to Champion Spotlight, Champion Insights, the champion biography and the short story in its description, explicitly connecting the theme with Riot’s original characterisation publications.
+
+[League Wiki, references 5 and 6](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#References), attributes two further statements to narrative writer Daniel “Istogaiden” Couts: the performance in Standing Room Only is implied to be her champion theme, and nearby champions’ themes represent what she hears, with her own renditions differing from the official compositions. The underlying originals have not been independently retrieved.
+
 **Influencer source coverage:** Nine of the 17 examined videos predate the theme. Three later saved spoken transcripts omit it, accounting for 894,886 recorded cumulative views. Five other later examinations contain no documented citation. The eight post-publication videos account for 3,967,886 recorded cumulative views.
 
 | Video | Saved transcript examined | Finding |

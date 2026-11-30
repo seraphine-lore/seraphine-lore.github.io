@@ -583,6 +583,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Dreamsong versus Standing Room Only — reciprocal listening",
         "paragraphs": [
+          "The <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">official champion theme video</a> reciprocally links to Champion Spotlight, Champion Insights, the champion biography and the short story in its description. Riot therefore explicitly connects the theme with its original characterisation publications. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#References\">League Wiki, references 5 and 6</a>, attributes two further statements to narrative writer Daniel “Istogaiden” Couts: the performance in Standing Room Only is implied to be Seraphine’s champion theme, and the themes of nearby champions represent what she hears, with her own renditions differing from the official compositions. These are documented here as wiki-attributed developer statements; the underlying originals have not been independently retrieved. <a href=\"/seraphine-champion-theme-song/\">Full champion theme evidence</a>.", 
           "Dreamsong establishes a call-and-response mechanism: distant Brackern suffering reaches Skarner, he responds with sorrow, and hope returns. His attempt to communicate with humans initially fails. The ending leaves a human survivor who can convey his experience.",
           "Standing Room Only begins with Seraphine hearing the crystal during a moment of harmony between Piltover and Zaun. Couts writes: <q>The voice could hear me—and I wanted so badly to keep listening</q>. Communication fades when the cities’ songs separate. The performance brings people together temporarily, after which the crystal’s voice returns.",
           "The story closes: <q>But I won't ever stop trying to listen.</q> Her relationship with the crystal is not simply a source of stage power: the published story depicts reciprocal contact, uncertainty about comprehension and her determination to keep listening.",
@@ -3890,7 +3891,9 @@ export const pages: ResearchPage[] = [
         "heading": "Official champion theme — publication and credits",
         "paragraphs": [
           "<a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">Listen to Seraphine, The Starry-Eyed Songstress — official champion theme</a>. Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">publication record</a> dates the theme to 29 October 2020, 20:00 UTC, the same time as Standing Room Only. The video credits Jasmine Clarke as featured singer, Cameron Stone on cello, Paul Cartwright on violin and Riot Music Team for music and lyrics.",
-          "Riot’s official <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">publication index</a> lists the champion theme, Champion Spotlight and Standing Room Only at 29 October 2020, 20:00 UTC. The <a href=\"https://www.youtube.com/watch?v=hiNN2WKkR3Q\">Champion Spotlight</a> description also lists the official champion theme."
+          "Riot’s official <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">publication index</a> lists the champion theme, Champion Spotlight and Standing Room Only at 29 October 2020, 20:00 UTC. The <a href=\"https://www.youtube.com/watch?v=hiNN2WKkR3Q\">Champion Spotlight</a> description also lists the official champion theme.",
+          "The <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">official champion theme video</a> reciprocally links to Champion Spotlight, Champion Insights, the champion biography and the short story in its description. Riot therefore explicitly connects the theme with its original characterisation publications.",
+          "<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#References\">League Wiki, references 5 and 6</a>, attributes two further statements to narrative writer Daniel “Istogaiden” Couts: the performance in Standing Room Only is implied to be Seraphine’s champion theme, and the themes of nearby champions represent what she hears, with her own renditions differing from the official compositions. These are documented here as wiki-attributed developer statements; the underlying originals have not been independently retrieved."
         ]
       },
       {
@@ -4015,6 +4018,10 @@ export const pages: ResearchPage[] = [
       {
         "label": "Riot — Seraphine Champion Spotlight (29 October 2020)",
         "url": "https://www.youtube.com/watch?v=hiNN2WKkR3Q"
+      },
+      {
+        "label": "League Wiki — Seraphine, Couts references 5 and 6 (secondary attribution)",
+        "url": "https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#References"
       }
     ],
     "related": [

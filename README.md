@@ -104,6 +104,10 @@ Riot’s [official Seraphine publication record](https://www.leagueoflegends.com
 
 The [official Champion Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) was published simultaneously and its description lists the theme. The three transcript-confirmed omissions are Necrit (4 November 2020), Skooch (6 November 2020) and TBSkyen (27 January 2021). The eight post-publication videos account for 3,967,886 recorded cumulative views.
 
+The [official champion theme video](https://www.youtube.com/watch?v=O11UcwRctAE) reciprocally links to Champion Spotlight, Champion Insights, the champion biography and the short story in its description, explicitly connecting the theme with Riot’s original characterisation publications.
+
+[League Wiki, references 5 and 6](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#References), attributes two further statements to narrative writer Daniel “Istogaiden” Couts: the performance in Standing Room Only is implied to be her champion theme, and nearby champions’ themes represent what she hears, with her own renditions differing from the official compositions. The underlying originals have not been independently retrieved.
+
 [Champion theme source examination](https://seraphine-lore.github.io/seraphine-champion-theme-song/) · [Original champion biography](https://seraphine-lore.github.io/seraphine-champion-biography/)
 
 ### Eight historical evidence pillars
