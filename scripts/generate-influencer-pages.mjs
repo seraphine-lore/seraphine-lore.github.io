@@ -141,7 +141,8 @@ function extract(prefix) {
   return lines.slice(index+1,end).map(line=>line.replace(/^#{3,6}(?= )/, hashes=>'#'.repeat(Math.max(3,hashes.length-depth+2)))).join('\n').trim();
 }
 for(const [slug,name,title,h1,description,lead,sections] of config){
- const frontmatter = {layout:'../layouts/InfluencerLayout.astro',title, h1,description,name};
+ const featuredImage=videos.find(v=>v.creatorSlugs.includes(slug)&&v.featuredImage)?.featuredImage;
+ const frontmatter = {layout:'../layouts/InfluencerLayout.astro',title, h1,description,name,...(featuredImage?{featuredImage}:{})};
  const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n');
  const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n':'')+extract(prefix); }).join('\n\n');
  const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/). The following cross-examinations are drawn from the [full investigation](/seraphine-lore-misinformation-investigation/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
@@ -176,6 +177,7 @@ for(const video of videos) {
     name:video.creator,
     evidenceKind:'video',
     breadcrumbLabel:video.title,
+    ...(video.featuredImage?{featuredImage:video.featuredImage}:{}),
   };
   const metadata=[
     '| Evidence field | Recorded detail |',
