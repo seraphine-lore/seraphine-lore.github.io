@@ -2,7 +2,7 @@
 
 **The Truth Is Never What It Seems.**
 
-An independent, source-led investigation by a cross-functional product team spanning engineering, product and design into six years of misinformation surrounding Seraphine's original *League of Legends* characterisation (2020–2026).
+An independent, source-led investigation by a cross-functional product team spanning engineering, product and design into six years of misinformation surrounding Seraphine's original *League of Legends* characterisation (2020–2026), its propagation across influential content creators, community discussions, reference websites, search engines and AI-generated answers, and its real-world consequences, including the harassment of real, sentient players for simply liking or playing a fictional character.
 
 **[Full investigation report](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Investigation portal](https://seraphine-lore.github.io/) · [YouTube evidence register](https://seraphine-lore.github.io/seraphine-youtube/) · [Primary-source register](https://seraphine-lore.github.io/sources/)**
 
