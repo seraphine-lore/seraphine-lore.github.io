@@ -4,6 +4,9 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-11-30
 
+- Expand the homepage evidence trail from four generic summaries to eight linked investigation stages, including the original narrative, Riot QA, selective source use, amplification, downstream contamination, human and cultural consequences and reference remediation. Replace five duplicate creator summaries with six specific cross-examinations, including Craisze, and prevent creator excerpt truncation — [56611e7](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/56611e749fc7be6e6216129364b148dc588ff0f5).
+- Remove the unnecessary line above the hero evidence scroll cue — [564e35c](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/564e35c7e51cd55b9857cc4e0501a1be65d57687).
+
 - Refine responsive header and homepage hero: prevent navigation overflow, centre the search field and results while retaining the accessible search label, allow hero actions to wrap, and replace the absolutely positioned scroll cue with an in-flow link to the investigation overview — [f719194](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/f71919482557bbc3fb890def043a26e31b54c56b), [ea692ba](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/ea692ba27c223d1a40a41d3dd806c48ac993c435), [cd6f5e4](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/cd6f5e4100ff5c830dc2811a7cf2fb83420bc19e).
 
 - Fix P1 homepage research card layout: render escaped plain-text article descriptions rather than HTML leads containing nested anchors. Preserve complete article links, existing responsive grid and optional featured evidence — [598e812](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/598e812955125dadacac3c89646c3786964078b8).
