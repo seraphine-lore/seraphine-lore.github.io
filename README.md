@@ -1,12 +1,10 @@
 # Seraphine Lore – HUNTtheTRUTH
 
-Seraphine lore misinformation investigation.
-
 **The Truth Is Never What It Seems.**
 
 An independent, source-led investigation by a cross-functional product team spanning engineering, product and design into six years of misinformation surrounding Seraphine's original *League of Legends* characterisation (2020–2026).
 
-**[Read the investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Explore the website](https://seraphine-lore.github.io/) · [YouTube evidence index](https://seraphine-lore.github.io/seraphine-youtube/) · [Original sources](https://seraphine-lore.github.io/sources/)**
+**[Full investigation report](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Investigation portal](https://seraphine-lore.github.io/) · [YouTube evidence register](https://seraphine-lore.github.io/seraphine-youtube/) · [Primary-source register](https://seraphine-lore.github.io/sources/)**
 
 ## Background context — League of Legends, Wild Rift and the mobile gaming market
 
@@ -178,7 +176,7 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 | 15:52–16:02 | Reddit interpretation used to explain the revisions |
 | 20:17–20:26 | Condemnation of fandom hatred |
 
-**[Read the full Craisze cross-examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).**
+**[Craisze — detailed cross-examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).**
 
 ## Documented irony and community consequences
 
@@ -255,7 +253,7 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | Research area | Page |
 | --- | --- |
 | Complete investigation | [Six years of influencer narratives](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) |
-| All individual video examinations | [YouTube evidence index](https://seraphine-lore.github.io/seraphine-youtube/) |
+| All individual video examinations | [YouTube evidence register](https://seraphine-lore.github.io/seraphine-youtube/) |
 | Original 2020 sources | [Seraphine's original lore](https://seraphine-lore.github.io/seraphine-original-lore/) |
 | Original developer explanation | [Champion Insights: Seraphine — Riot’s Original Developer Explanation (2020)](https://seraphine-lore.github.io/seraphine-champion-insights/) |
 | Historical voice-over | [Seraphine’s Original Voice Lines — Skarner, Brackern Elegy and the 2020 QA Failure](https://seraphine-lore.github.io/seraphine-voice-lines/) |
