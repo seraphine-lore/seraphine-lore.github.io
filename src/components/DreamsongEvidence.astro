@@ -1,0 +1,27 @@
+---
+import { pages } from '../data/research';
+
+const advocacy = pages.find((page) => page.slug === 'seraphine-helped-brackern-skarner');
+const comparison = advocacy?.sections.find((section) => section.heading === 'SING, HEAR, SONG, ELEGY — the connection between Dreamsong and Seraphine');
+const writer = advocacy?.sections.find((section) => section.heading === 'Seraphine’s abilities address Skarner’s fundamental struggle');
+if (!comparison?.table || !writer?.paragraphs) {
+  throw new Error('Missing canonical Dreamsong evidence');
+}
+const { table, paragraphs } = comparison;
+---
+<section class="research-section" id="dreamsong-primary-source-evidence">
+  <h2>OG Skarner’s Dreamsong and Seraphine — SING, HEAR, SONG, ELEGY</h2>
+  {paragraphs?.map((paragraph) => <p set:html={paragraph} />)}
+  <div class="table-scroll" role="region" tabindex="0" aria-label="Skarner and Seraphine primary-source comparison">
+    <table class="evidence-table">
+      <thead><tr>{table.headers.map((header) => <th scope="col">{header}</th>)}</tr></thead>
+      <tbody>
+        {table.rows.map((row) => <tr>{row.map((value, index) => index === 0 ? <th scope="row">{value}</th> : <td>{value}</td>)}</tr>)}
+      </tbody>
+    </table>
+  </div>
+  {writer.paragraphs.map((paragraph) => <p set:html={paragraph} />)}
+  <p>This is the historical primary-source baseline for the YouTube evidence examined on this site. The 29 October 2020 biography revision is distinguished from the original release material.</p>
+  <p><a href="https://leagueoflegends.fandom.com/wiki/Dreamsong">Dreamsong (2016)</a> · <a href="https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html">2016 narrative Q&amp;A</a> · <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">Champion Insights (12 October 2020)</a> · <a href="https://wiki.leagueoflegends.com/en-us/Seraphine/History">Original voice-over history</a> · <a href="/seraphine-lore-changes/">Six biography revisions</a></p>
+  <p><a href="/seraphine-helped-brackern-skarner/">Read the full Brackern advocacy evidence</a> · <a href="/seraphine-skarner-brackern-retcon/">#JusticeForSkarner — the original narrative and subsequent retcon</a></p>
+</section>
