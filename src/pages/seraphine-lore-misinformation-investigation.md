@@ -115,6 +115,20 @@ Any interpretation of her character* needs to account for this foundational aspe
 
 (Appreciate I am being as concise as I can  but the irony of the last one really shows how big of a QA failure Riot made with this IP’s release)
 
+### OG Skarner's Dreamsong: healing, reciprocal song and the human intermediary
+
+Rayla Heide's [official archived Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) (2016) establishes that Skarner shares emotions with other living beings, experiences profound isolation away from his kin, hears their distant suffering and answers their songs. A distant cry receives his response, and hope returns. His initial appeal to humans is an attempt at healing: **“I sing to heal this tearing wound.”**
+
+When the humans do not hear him, he descends into rage and recognises what he has become: “I am crude like them. I am violence. I am death.” Compare the warning about unchecked hatred in Seraphine's October 2020 biography. The tragedy of Dreamsong illustrates the consequences of failed communication and escalating hatred, while Seraphine's story depicts an attempt to address division through song.
+
+**Who is the woman?** Rayla Heide's [May 2016 developer Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html) confirms that the unnamed survivor is not a champion, but can convey Skarner's dreamsong to other humans. Heide describes Brackern telepathic emotional communication and the possibility of human listeners; she also explains Skarner's sensitivity and dependence on interconnectedness. Seraphine's abilities and motivation are consistent with that pre-existing human-intermediary motif. This is not a claim that she is the unnamed survivor.
+
+Daniel Couts's [Standing Room Only](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/) (29 October 2020) goes further than one-way hearing: the crystal can hear Seraphine, and she resolves to continue listening even when mutual understanding remains uncertain. The story depicts temporary reconciliation, not a promise to solve every systemic injustice.
+
+The complete comparison covers emotional resonance, interconnectedness, isolation, suffering, reciprocity, communication, healing, hatred and the human intermediary. A [14 October 2020 community discussion](https://www.reddit.com/r/loreofleague/comments/jb3jfb) already referenced Dreamsong in discussion of Seraphine; this is contemporary reception evidence, not independent lore authority.
+
+[Full Dreamsong evidence and nine-theme comparison](/skarner-dreamsong/) · [Standing Room Only analysis](/seraphine-standing-room-only/) · [Brackern advocacy](/seraphine-helped-brackern-skarner/).
+
 ### Where Riot's execution failed: the original voice-over
 
 The intention documented above does not excuse what Riot allowed into Seraphine's original voice-over. Her first-encounter line to Skarner was:
@@ -953,7 +967,7 @@ These are not allegations attributed to an anonymous commenter. They are his own
 
 > The brackern fuel our city, our future. All I can do is sing their elegy.
 
-**Skarner's 2016 [Dreamsong](https://leagueoflegends.fandom.com/wiki/Dreamsong):**
+**Skarner's 2016 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/):**
 
 > I sing for my dead kin, so they know what they stole.
 
