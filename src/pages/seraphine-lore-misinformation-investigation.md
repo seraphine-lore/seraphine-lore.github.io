@@ -1237,6 +1237,14 @@ So I have now submitted corrections to Wikipedia, adding the missing Riot source
 
 The existing criticism was not removed simply because it was negative. **The purpose was to give readers the original evidence alongside that criticism, so they could evaluate it themselves.**
 
+**League Wiki — community acknowledgement of historical lore corrections.** On 30 November 2026 at 17:26 (UTC+7), the League of Legends Wiki sent an unsolicited notification that contributor `1Dawn2Dusk3` thanked the investigator for the edit to [Universe:The Starry-Eyed Songstress](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history). The edit summary identifies Dreamsong (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.
+
+This is positive independent community acknowledgement (social proof) of the historical source remediation.
+
+![League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png)
+
+*League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png).* [Evidence manifest](/OSINT/Wikipedia/manifest.json).
+
 And this brings us directly back to the SEO and AI problem.
 
 Wikipedia is a widely consulted reference source: readers may encounter it directly, through search results or through AI systems retrieving it. The citation audit documents the omission of contemporaneous primary evidence alongside secondary reporting. Here, Riot's original developer explanation was publicly available before Seraphine's release.
