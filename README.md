@@ -198,9 +198,9 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 
 ## Reference remediation
 
-**Status:** Wikipedia corrections submitted and League of Legends Wiki historical biography corrections reported applied. Permanent revision links and persistence remain to be checked.
+**Status:** Wikipedia corrections submitted; corrected content was visible in the search index on 30 November 2026. League of Legends Wiki historical biography corrections reported applied, with independent community acknowledgement. Individual correction revision IDs could not be retrieved from the public history endpoints. The pre-correction Wikipedia revision below preserves the comparison baseline.
 
-- [Wikipedia — Seraphine, Controversies](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies) · [Wikipedia revision history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history)
+- [Wikipedia — Seraphine, Controversies](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies) · [Wikipedia revision history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history) · [Pre-correction revision — 27 December 2025, 20:28 UTC (1329750868)](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&oldid=1329750868)
 - [League of Legends Wiki — The Starry-Eyed Songstress, change log](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log) · [League Wiki revision history](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history)
 - [Complete investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Timestamped video evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix)
 
@@ -321,9 +321,9 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Influencer audit | 17 video routes, five consolidated creator routes, evidence index, filterable matrix and shareable findings | — |
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; dedicated Google AI and Claude evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
-| Website engineering | Static routes, shared layouts, social previews, website-wide search and browser acceptance | Final regression, mobile and accessibility checks |
+| Website engineering | Static routes, shared layouts, social previews, website-wide search, browser acceptance and mobile checks | Final regression and accessibility checks |
 | Technical SEO | Canonicals, sitemap, robots.txt, structured data and seven dedicated research routes | Favicon and search indexing |
-| Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted | Verify permanent revisions |
+| Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted and visible in search index; historical Wikipedia baseline recorded | Individual correction revision IDs (history endpoints inaccessible) |
 | Evidence publication | Evidence registers, image placements and manifests | Upload original images, check links and redirects, reconcile changelog |
 
 ### Definition of Done
@@ -336,7 +336,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 ### Remaining delivery sequence
 
 1. Technical SEO housekeeping.
-2. Final publication housekeeping: image uploads, wiki revision links, link and redirect audit, regression, accessibility and mobile checks, and changelog reconciliation.
+2. Final publication housekeeping: image uploads, link and redirect audit, regression, accessibility checks, and changelog reconciliation. Wiki correction revision IDs remain optional evidence housekeeping pending accessible history records.
 
 ### Historical lore comparison and primary-source provenance
 
