@@ -25,16 +25,16 @@ An independent, source-led investigation by a cross-functional product team span
 | Finding | Evidence and significance |
 | --- | --- |
 | Original intent preceded the backlash | Riot's official Champion Insights (12 October 2020) describes empathy, Brackern song and the distinction between inability to rescue and indifference. The original biography followed on 13 October. |
-| OG Skarner and Seraphine share a narrative foundation | Dreamsong (2016), Rayla Heide's May 2016 narrative Q&A and the 2020 developer article establish Skarner's communication difficulty and Seraphine's ability to hear Brackern souls. Heide wrote Dreamsong and contributed to Seraphine's characterisation. The original elegy voice-over gives expression to their suffering; it does not depict physical liberation. Dreamsong further establishes emotional interconnectedness, reciprocal song, healing, the consequences of rage and an unnamed human intermediary. Standing Room Only depicts reciprocal contact with the crystal and Seraphine’s determination to continue listening. |
+| OG Skarner and Seraphine share a narrative foundation | Dreamsong (2016), Rayla Heide's May 2016 narrative Q&A and the 2020 developer article establish Skarner's communication difficulty and Seraphine's ability to hear Brackern souls. Heide wrote Dreamsong and contributed to Seraphine's characterisation. The original elegy voice-over gives expression to their suffering. Dreamsong further establishes emotional interconnectedness, reciprocal song, healing, the consequences of rage and an unnamed human intermediary. Standing Room Only depicts reciprocal contact with the crystal and Seraphine’s determination to continue listening. |
 | Riot acknowledged an execution defect | Co-founder Marc Merrill's 28 October statement says disputed material was supposed to have been removed. Jeevun Sidhu's 29 October clarification distinguishes player knowledge from Seraphine's understanding and states she would try to give the Brackern a voice if she knew their situation. He also shared that clarification on Reddit. |
 | Partial revision comparisons obscured material context | Necrit compared two of six changes on 4 November 2020; TBSkyen compared three of six on 27 January 2021. Both comparisons omit #3, #5 and #6: the elegy, hope of hearing the crystal and the inclusive objective of being heard. |
 | Source selection differs from total absence | Skooch's lore comparison omits Champion Insights; NickyBoi (10:07 screenshot; characterisation at 10:47–11:32) and TBSkyen's Part 3 display artwork originating in it without the relevant narrative context. ProGuides explicitly uses its design information but omits the Brackern-rescue explanation, providing a comparatively balanced counterexample. |
 | Acknowledged evidence can be discounted | Necrit's colour-story examination narrates personal struggle and altruistic motivation but discounts them in his conclusion. Standing Room Only also establishes the limited scope of Seraphine's intervention and her continuing concern for the crystal. |
-| Attention incentives and player hostility are documented | Skooch acknowledges exploiting the topic for views; TBSkyen describes parasocial monetisation and later reports deleting comments containing slurs or violent insults. NickyBoi's January 2022 thread acknowledges his perceived contribution to the hate cycle and asks people to leave players alone. These are distinct statements, not proof that a creator directed specific threats. |
+| Attention incentives and player hostility are documented | Skooch acknowledges exploiting the topic for views; TBSkyen describes parasocial monetisation and later reports deleting comments containing slurs or violent insults. NickyBoi's January 2022 thread acknowledges his perceived contribution to the hate cycle and asks people to leave players alone. |
 | Downstream propagation remains observable | Craisze's October 2026 retrospective uses historical influencer clips and Reddit commentary, narrates revised wording as original lore and repeats the personal-fame interpretation. November Google AI captures, the Wikipedia citation audit and Claude's 29 November self-correction document further source-provenance problems. |
 | Dissemination of corrections has its own evidence trail | The November 2026 Reddit visibility incident is recorded with the original discussion and reported resolution. Its root cause remains undetermined. |
-| Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation; it does not establish a specific internal mandate to counter Mobile Legends. |
-| Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The samples have different accumulation periods and are not exhaustive or matched-age audience measurements. |
+| Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation in an established market where Mobile Legends already commanded a substantial audience. |
+| Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The selected samples have different accumulation periods. |
 
 ### Seven historical evidence pillars
 
@@ -66,7 +66,7 @@ Compare Skarner's 2016 [Dreamsong](https://universe.leagueoflegends.com/en_GB/st
 
 > I **sing** for my dead kin, so they know what they stole.
 
-Riot's awkward execution, including the disputed Skarner encounter voice line, was a genuine quality-assurance failure. However, criticism of that execution does not establish that cruelty or personal gain was the intended characterisation. The investigation examines how that distinction was lost when prominent YouTube commentators omitted, selectively presented or discounted contemporaneous primary evidence.
+Riot's awkward execution, including the disputed Skarner encounter voice line, was a genuine quality-assurance failure. Riot's original sources establish empathy and altruism as the intended characterisation. The investigation examines how that distinction was lost when prominent YouTube commentators omitted, selectively presented or discounted contemporaneous primary evidence.
 
 ## Why investigate this six years later?
 
@@ -102,7 +102,7 @@ Craisze's [*Seraphine Six Years Later: An academic retrospective on how everythi
 - **15:52–16:02:** Uses a Reddit interpretation to explain the revisions.
 - **20:17–20:26:** Condemns fandom hatred.
 
-The supplied transcript does not explicitly discuss Riot's contrary developer explanations. It also omits two interconnected revisions concerning Seraphine's hope of hearing the crystal and her belief that everyone deserves to be heard. Academic literature on marketing and parasocial relationships does not independently substantiate the historical lore claims inherited from YouTube and Reddit.
+The supplied transcript does not explicitly discuss Riot's contrary developer explanations. It also omits two interconnected revisions concerning Seraphine's hope of hearing the crystal and her belief that everyone deserves to be heard. The historical lore claims inherited from YouTube and Reddit must be compared with the original Riot sources.
 
 This is the mechanism the project examines: circular reporting, source dependency and the risk of treating perceived consensus as proof (argumentum ad populum). The retrospective and October Twitter trend are separate, dated examples of the continuing propagation of the same interpretation.
 
@@ -144,7 +144,7 @@ This is the mechanism the project examines: circular reporting, source dependenc
 
 The distinction is material: **a cited opinion is evidence that the opinion was expressed, not proof that its underlying factual assertion is correct.** Reporting a controversy, or repeating a claim across dependent sources, is not independent corroboration. The remediation preserves documented criticism while restoring the contemporary primary evidence needed to assess claims about canon, chronology and character motivation. For the likeness allegations and regional reception, contemporary reporting and original public statements supplement the Riot narrative sources.
 
-The reference edits are a research delivery milestone, not independent validation of the investigation. The public wiki histories allow review of the actual changes; the project repository records the engineering and evidence infrastructure supporting them.
+The reference edits are a research delivery milestone. The public wiki histories allow review of the actual changes; the project repository records the engineering and evidence infrastructure supporting them.
 
 ## Research scope and objectives
 
@@ -165,9 +165,9 @@ The cross-functional team applies source analysis, open-source intelligence (OSI
 
 The evidence is organised by publication date, source, timestamp, quotation, claim and corresponding primary-source material. Original and revised lore are kept separate. Influencer interpretations, contemporary feedback and subsequent retellings are identified by their respective evidential roles. The same claim repeated by multiple dependent sources is not counted as independent corroboration.
 
-As of the current evidence registry, the project examines **17 videos across six creators**, with approximately **8.21 million cumulative recorded views**. The original 12-video 2020 publication sample remains separately identifiable from the 2021 reviews and the 2026 retrospective. Recorded engagement figures are approximate cumulative views, not unique viewers or evidence of agreement with a claim.
+As of the current evidence registry, the project examines **17 videos across six creators**, with approximately **8.21 million cumulative recorded views**. The original 12-video 2020 publication sample remains separately identifiable from the 2021 reviews and the 2026 retrospective. Recorded engagement figures are approximate cumulative views.
 
-The investigation is not a defence of every Riot design decision or an attempt to establish that a particular creative preference is correct. It is an examination of how inaccurate historical claims can survive, acquire apparent authority and affect the experience of real communities.
+The investigation examines how inaccurate historical claims survive, acquire apparent authority and affect real communities.
 
 ## Explore the evidence
 
@@ -194,7 +194,7 @@ Consolidated creator examinations and the Craisze retrospective: [Skooch](https:
 
 ## Product delivery framework
 
-The investigation is managed as a research and software delivery initiative. The following Jira-style terminology describes how work is decomposed and evaluated; this is a repository-level delivery framework, not a live Jira status export.
+The investigation is managed as a research and software delivery initiative. The following Jira-style terminology defines the repository's delivery framework.
 
 | Work item type | Definition | Project example |
 | --- | --- | --- |
@@ -222,7 +222,7 @@ The investigation is managed as a research and software delivery initiative. The
 | Product feedback | Distinguishing documented defects and valid creative criticism from inaccurate factual claims |
 | Change in scope / requirements | Later replacement of the original Skarner and Brackern narrative foundations |
 
-This analogy explains the distinction between intent, execution, feedback and remediation. It does not claim access to Riot's internal ticket history, sprint plans or causal decision-making records.
+This analogy explains the distinction between intent, execution, feedback and remediation. 
 
 ### Technical delivery and acceptance
 

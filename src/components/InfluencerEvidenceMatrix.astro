@@ -6,7 +6,7 @@ const labels = { omitted: 'Omitted', selective: 'Selective coverage', discounted
 type Status = keyof typeof labels;
 type Cell = [Status, string];
 const cell = (status: Status, detail: string): Cell => [status, detail];
-const unknown = cell('unknown', 'The existing individual audit does not establish the treatment of this source.');
+const unknown = cell('unknown', 'Source coverage awaits review.');
 const uncited = cell('uncited', 'No explicit citation of this particular source is documented in the existing audit. For Dreamsong, compare the expanded historical analysis of healing, reciprocity and the human intermediary.');
 const scope = cell('scope', 'This video is principally commercial or marketing context, not a dedicated Runeterra lore audit.');
 const late = cell('unavailable', 'Published after this video; not an omission.');
@@ -37,7 +37,7 @@ const creators = [...new Set(videos.map((video) => video.creator))];
 ---
 <section id="influencer-evidence-matrix" class="research-section">
   <h2>Interactive influencer evidence matrix — seven primary-source pillars</h2>
-  <p>Compare all 17 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. A source not cited in the existing audit is not automatically classified as a verified omission; unknown cells remain open for review. Later sources cannot be expected in earlier coverage.</p>
+  <p>Compare all 17 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. Uncited sources and verified omissions have separate classifications. Unknown cells remain open for review; source availability is assessed by publication date.</p>
   <div class="matrix-controls">
     <label>Creator
       <select data-matrix-creator><option value="">All creators</option>{creators.map((creator) => <option value={creator}>{creator}</option>)}</select>
