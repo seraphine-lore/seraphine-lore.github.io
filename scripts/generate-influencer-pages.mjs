@@ -193,7 +193,7 @@ for(const video of videos) {
   const body=[
     '## Video evidence',
     metadata.join('\n'),
-    'The engagement figures are those recorded in the investigation, not live counts or unique viewers.',
+    'Engagement figures are recorded cumulative views.',
     '## Primary-source cross-examination',
     evidence,
     '## Continue the evidence trail',

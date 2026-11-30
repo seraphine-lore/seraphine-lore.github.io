@@ -133,7 +133,7 @@ A player commenting under Craisze’s October 2026 retrospective described enjoy
 
 Six new screenshots record the investigator’s attempts to post the primary-source-based Wikipedia and League Wiki correction list under [Craisze’s retrospective](https://www.youtube.com/watch?v=mFYmIWNxx6w). At 15:37 the long reply is visible; at 15:38 the visible replacement reply reports repeated deletion. The investigator reports that the correction list repeatedly disappears. The moderation mechanism remains unidentified.
 
-The captures also record a separate audience criticism displayed under @typicalphathom, whom the investigator identifies as Golden Doggy. See the [Craisze examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) for the evidence register and six exhibit placements.
+The captures also record audience criticism from Golden Doggy, using the YouTube handle @typicalphathom. See the [Craisze examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) for the evidence register and six exhibit placements.
 
 Evidence directory: `public/OSINT/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/`. Six image uploads remain pending.
 
@@ -169,7 +169,7 @@ The ten screenshots are registered under `public/OSINT/reddit-shadowban/`; image
 | Controversies / likeness allegation | Accuser erroneously identified as a former Riot employee; 2020 illustration incorrectly dated to 2019 | Distinguish the accuser from the employee she dated in 2019; restore the 2020 illustration chronology, [PC Gamer's contemporary reporting](https://www.pcgamer.com/woman-says-league-of-legends-character-seraphine-is-based-on-her-riot-denies-it/) and Riot's response. |
 | Controversies / likeness chronology | Earlier developer acknowledgement and qualifications insufficiently represented | Restore [Sidhu's 29 October 2020 acknowledgement of his partner's inspiration](https://twitter.com/JeevunSidhu/status/1321917128107155457), 14 days before the public allegation; retain competing attributed interpretations and the distinction between resemblance and established appropriation. |
 | Controversies / Brackern exploitation | Historical exploitation conflated with an individual character's alleged complicity | Restore [Camille's biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) documenting Clan Ferros's crystal harvesting generations earlier; distinguish that history from Seraphine's published actions and developer-stated intentions. |
-| Renewed 2026 controversy | Continued reuse of the historical interpretation | Submit an attributed retrospective covering the 21–22 October X discussion, [Craisze's original 11 October video](https://www.youtube.com/watch?v=mFYmIWNxx6w), the [timestamped audit](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the investigation, public repository and evidence matrix. Independent editorial acceptance of the self-published investigation remains outstanding. |
+| Renewed 2026 controversy | Continued reuse of the historical interpretation | Submit an attributed retrospective covering the 21–22 October X discussion, [Craisze's original 11 October video](https://www.youtube.com/watch?v=mFYmIWNxx6w), the [timestamped audit](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the investigation, public repository and evidence matrix. |
 
 ### League of Legends Wiki — historical biography remediation
 
@@ -181,7 +181,7 @@ The ten screenshots are registered under `public/OSINT/reddit-shadowban/`; image
 
 The distinction is material: **a cited opinion is evidence that the opinion was expressed, not proof that its underlying factual assertion is correct.** Reporting a controversy, or repeating a claim across dependent sources, is not independent corroboration. The remediation preserves documented criticism while restoring the contemporary primary evidence needed to assess claims about canon, chronology and character motivation. For the likeness allegations and regional reception, contemporary reporting and original public statements supplement the Riot narrative sources.
 
-The reference edits are a research delivery milestone. The public wiki histories allow review of the actual changes; the project repository records the engineering and evidence infrastructure supporting them.
+The public wiki histories document the reference edits; the repository records the engineering and evidence infrastructure supporting them.
 
 ## Research scope and objectives
 

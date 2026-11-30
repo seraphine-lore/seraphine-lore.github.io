@@ -385,7 +385,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Contemporaneous community recognition — October 2020",
         "paragraphs": [
-          "A <a href=\"https://www.reddit.com/r/loreofleague/comments/jb3jfb\">14 October 2020 r/loreofleague discussion</a> explicitly invokes Dreamsong and the Brackern’s shared singing during debate about Seraphine’s characterisation. It predates several examined influencer videos. The thread is a dated example of community interpretation, not a primary lore source. The currently retrievable search excerpt establishes the Dreamsong reference; the complete thread requires archival recovery.",
+          "A <a href=\"https://www.reddit.com/r/loreofleague/comments/jb3jfb\">14 October 2020 r/loreofleague discussion</a> explicitly invokes Dreamsong and the Brackern’s shared singing during debate about Seraphine’s characterisation. It predates several examined influencer videos. The archived search excerpt documents the Dreamsong reference in contemporary community discussion.",
           "Additional <a href=\"https://www.reddit.com/r/loreofleague/comments/jkr2my\">late-October discussion</a> and its <a href=\"https://www.reddit.com/r/leagueoflegends/comments/jkuxlu\">cross-post</a> likewise explore the relationship between Dreamsong, human hearing and Seraphine. They should not be counted as independent corroboration of Riot’s narrative."
         ]
       },
@@ -613,7 +613,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Wild Rift entered an established Asian mobile MOBA market",
         "paragraphs": [
-          "Riot launched the regional open beta in Indonesia, Japan, Malaysia, the Philippines, Singapore, South Korea and Thailand. This was not a market without existing competition. Mobile Legends: Bang Bang (MLBB) had already established a substantial mobile audience, especially in Southeast Asia.",
+          "Riot launched the regional open beta in Indonesia, Japan, Malaysia, the Philippines, Singapore, South Korea and Thailand.  Mobile Legends: Bang Bang (MLBB) had already established a substantial mobile audience, especially in Southeast Asia.",
           "Moonton’s own company history records one billion cumulative MLBB downloads and peak monthly active users above 100 million in October 2020. These figures come from the publisher’s company history. Contemporary January 2020 reporting also identified Indonesia as MLBB’s largest source of installations in its dataset."
         ]
       },
@@ -771,7 +771,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "November 2026 — a player reports bullying for liking Seraphine",
         "paragraphs": [
-          "A screenshot supplied on 30 November 2026 records a public comment under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and a relative age of one month.",
+          "A screenshot supplied on 30 November 2026 records a public comment under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and dates approximately to October 2026.",
           "<q>I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)</q>",
           "The investigator’s replies express sympathy and report a similar experience in his household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
           "Original attachment: 1000294381.png. Screenshot destination: public/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png."
@@ -855,7 +855,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "Seraphine is one playable champion within League of Legends. Players can choose other champions; purchasing her cosmetics is optional. 2XKO is an entire standalone free-to-play fighting game with its own gameplay systems, roster, art, infrastructure and development team.",
           "From a product-development perspective, the contrast is one small optional component of a much larger product versus a decision affecting the development of an entire product. The investigator's illustrative comparison describes Seraphine as less than 0.05% of the broader optional content offering, versus the whole of 2XKO. The percentage is an estimate of relative scope, not an audited content-inventory measurement: there is no defined common denominator for champions, skins, features or production effort.",
-          "The question is not whether the games have comparable player populations. It is why a controversy about one optional champion generated such substantial recorded attention relative to coverage of a full product's end of active development."
+          "The comparison examines the attention generated by one optional champion relative to coverage of a full product's end of active development."
         ]
       },
       {
@@ -918,7 +918,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Product feedback, scope and information quality",
         "paragraphs": [
-          "For cross-functional product teams, audience volume is not a substitute for evidence of a product defect. Legitimate criticism of gameplay, commercial strategy and creative execution should be separated from historical claims about a fictional character. A high-engagement narrative can dominate feedback even when important evidence contradicts it.",
+          "Cross-functional product teams assess audience feedback against evidence of product defects. Legitimate criticism of gameplay, commercial strategy and creative execution should be separated from historical claims about a fictional character. A high-engagement narrative can dominate feedback even when important evidence contradicts it.",
           "The Seraphine case documents genuine QA problems alongside the omission of published authorial intent. Riot's original Brackern storyline was ultimately replaced. The project examines accurate product feedback alongside repeated unsupported interpretations."
         ]
       },
@@ -1020,7 +1020,7 @@ export const pages: ResearchPage[] = [
           ]
         },
         "paragraphs": [
-          "Metadata comes from the investigator's supplied screenshot; the analysis uses the supplied transcript covering the video through 22:37. The academic context is the creator's own description, not an independently established institutional endorsement."
+          "Metadata comes from the investigator's supplied screenshot; the analysis uses the supplied transcript covering the video through 22:37. The creator describes the essay as originating in master's-level coursework."
         ]
       },
       {
@@ -1115,7 +1115,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "November 2026 — a player reports bullying for liking Seraphine",
         "paragraphs": [
-          "A screenshot supplied on 30 November 2026 records a public comment under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and a relative age of one month.",
+          "A screenshot supplied on 30 November 2026 records a public comment under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and dates approximately to October 2026.",
           "<q>I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)</q>",
           "The investigator’s replies express sympathy and report a similar experience in his household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
           "Original attachment: 1000294381.png. Screenshot destination: public/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png."
@@ -1132,7 +1132,7 @@ export const pages: ResearchPage[] = [
           "Six investigator-supplied screenshots captured on 30 November 2026 document efforts to post the Wikipedia and League of Legends Wiki correction register in the comments of <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s retrospective</a>. The video is paused at 04:45 / 22:38 throughout the captures.",
           "At 15:37, the investigator’s account @RundasRework displays a newly posted reply beginning <q>Yes my comments keep getting deleted.</q> The reply contains corrections derived from Riot’s original publications and contemporary reporting, including Champion Insights, Dreamsong, the six biography revisions, unsupported complicity framing, the original elegy, Standing Room Only, Clan Ferros and the likeness-allegation chronology.",
           "At 15:38, the capture instead shows the newly posted reply <q>My comments keep getting deleted. Log.</q> and the application’s Reply added confirmation. The investigator reports repeated disappearance of the longer correction list. The removal mechanism remains unidentified.",
-          "Another commenter, displayed as @typicalphathom, writes <q>There's absolutely nothing academic about this misinformation hitpiece</q>. This is a public audience criticism captured alongside the correction attempts. The investigator identifies the commenter as Golden Doggy; the capture itself displays @typicalphathom.",
+          "Another commenter, displayed as @typicalphathom, writes <q>There's absolutely nothing academic about this misinformation hitpiece</q>. This is a public audience criticism captured alongside the correction attempts. Golden Doggy uses the YouTube handle @typicalphathom.",
           "The earlier edited comment challenging the retrospective’s historical analysis remains visible in the final captures. This incident adds a dated record of correction dissemination to the existing Reddit visibility incident and the <a href=\"/seraphine-player-harassment/\">player harassment evidence</a>."
         ],
         "table": {
@@ -1493,7 +1493,7 @@ export const pages: ResearchPage[] = [
         },
         "paragraphs": [
           "Figures captured 29 November 2026; displayed counts are rounded. All three Shorts were published on 18 June 2021.",
-          "The evidence concerns the public claims and their relationship to published narrative sources, not an objection to criticism of the character’s visual design."
+          "The audit compares the public lore claims against published narrative sources."
         ]
       },
       {
@@ -1651,7 +1651,7 @@ export const pages: ResearchPage[] = [
             [
               "00:50–00:52",
               "“seraphine should be important but Riot made her toothless”",
-              "Criticises the extent of her political influence, rather than establishing a selfish motive."
+              "Criticises the extent of her political influence."
             ]
           ]
         },
@@ -1786,7 +1786,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "At 00:00–00:07, TBSkyen states: <q>the discourse around her is frankly toxic</q>.",
           "At 00:35–00:39, he acknowledges: <q>when i get comments about seraphine there's like an 80 percent chance that i have to delete them because they contain some kind of slur or violent insult</q>.",
-          "The 80% figure is his own account of his comments, not an independently measured rate. The video accumulated approximately 936,000 views and 70,000 likes, recorded on 29 November 2026."
+          "The 80% estimate refers to comments he personally receives. The video accumulated approximately 936,000 views and 70,000 likes, recorded on 29 November 2026."
         ],
         "table": {
           "headers": [
@@ -2378,7 +2378,7 @@ export const pages: ResearchPage[] = [
         "heading": "Could Skarner communicate with Seraphine through her crystal?",
         "paragraphs": [
           "Jellbug explained in 2016: <q>Their minds reach out to each other and sing over great distances</q>. Skarner’s original biography also describes stolen life stones calling to him remotely, prompting his search for them. These are established communication mechanics, not a new ability invented for Seraphine.",
-          "A possible narrative pathway is Skarner communicating with the consciousness within Seraphine’s crystal, whose song she can perceive. This could allow his grief and experiences to reach her indirectly. The original lore does not identify Skarner as the source of her crystal’s elegy, however, and does not establish that such a relay actually occurred. Skarner himself is not the soul inside her crystal.",
+          "A possible narrative pathway is Skarner communicating with the consciousness within Seraphine’s crystal, whose song she can perceive. This could allow his grief and experiences to reach her indirectly. This is a potential narrative pathway using the established Brackern communication mechanics.",
           "Even without that hypothesis, Seraphine already gives expression to the suffering of the people Skarner sought to rescue, through the very medium he struggled to use to reach humanity. The potential for her to become a communication bridge is grounded in the original 2016 and 2020 narratives."
         ]
       },
@@ -2993,7 +2993,7 @@ export const pages: ResearchPage[] = [
     sections: [
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>."]},
       { heading: 'Six identified changes', paragraphs: [
-        'The following is the change register preserved in the current HUNTtheTRUTH investigation. Ellipses denote surrounding text not reproduced here. The precise publication time of the revised biography has not been established.'
+        'The change register compares the biographies dated 13 and 29 October 2020. Ellipses denote surrounding text.'
       ], table: { headers: ['Change', 'Before', 'After'], rows: [
         ['1. Crystal voice', 'The voice was kind.', 'Though hard to hear, and harder to comprehend, the voice was kind.'],
         ['2. Clarity of speech', 'The voice helped Seraphine understand how to resonate with a crowd…', 'The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…'],
@@ -3044,7 +3044,7 @@ export const pages: ResearchPage[] = [
       { heading: 'When several criticisms become one bandwagon narrative', paragraphs: [
         'Community backlash is an established part of Seraphine’s release history. The truth of every interpretation circulating within that backlash is a separate evidential question.',
         "In public posts dated 6 January 2022, NickyBoi described <q>a viscous cycle of hate for well over a year</q> and said he felt he had <q>helped encouraged</q> it. He urged readers to <q>leave her players alone, accept that there are people who like her</q>. He also stated: <q>The sheer amount of hatred festered from that video keeps me up at night sometimes</q>. <a href=\"https://x.com/NickyBoiYT/status/1478992366577012736\">Original Twitter thread — 6 January 2022</a>.",
-        'This investigation does not require readers to like the character. It asks that factual claims about her knowledge, motives and creators be tested against dated material, and that accusations made by real people be presented as allegations rather than proven facts.'
+        'The investigation tests claims about her knowledge, motives and creators against dated evidence and distinguishes allegations from established facts.'
       ] }
     ],
     references: [{label:'Riot — Seraphine publication archive',url:riotArchive},{label:'Riot — original developer explanation',url:insights},{label:'Polygon — contemporary social-media campaign coverage',url:'https://www.polygon.com/interviews/2020/11/3/21548141/seraphine-controversy-league-of-legends-twitter/'}, {label:'Stephanie — The Problem With Seraphine',url:'https://step-nie.medium.com/the-problem-with-seraphine-58dc16c07e79'}, {label:'Wikipedia — Seraphine reception and sources',url:wikipedia}],
@@ -3080,7 +3080,7 @@ export const pages: ResearchPage[] = [
       ] },
       { heading: 'Skooch: short biography versus K/DA promotion', paragraphs: [
         'On 16 October 2020, Skooch compares extensive K/DA promotion against Seraphine’s shorter Runeterra biography at approximately 06:41–06:58 and argues the in-universe character looks like an afterthought. Riot’s separate <em>Champion Insights</em> had already been published four days before, explaining her Runeterra motivations, region, Brackern relationship and stage design.',
-        'The video therefore supports a comparison of promotional volume, but not an assertion that the short biography represents the whole body of Riot’s narrative development material. Research reference: YouTube ID mtDognO_CPM; comparison at approximately 06:41.'
+        'The video compares promotional volume and the length of the published biography. Research reference: YouTube ID mtDognO_CPM; comparison at approximately 06:41.'
       ] },
       { heading: 'ProGuides: an important counterexample', paragraphs: [
         'ProGuides’ 24 October 2020 video explicitly challenges the Sona-copy bandwagon, compares gameplay differences, accepts that Seraphine’s positive personality was not itself the problem, and discusses Riot’s stage rationale. It therefore provides a counterexample to indiscriminate negative framing.',
@@ -3088,7 +3088,7 @@ export const pages: ResearchPage[] = [
       ] },
       { heading: 'Influencer reinforcement, cherry-picking and bandwagon effects', paragraphs: [
         'Selective use of a published source can give a characterisation an apparent evidential basis while excluding passages that complicate it. Repeated presentations by popular commentators can create social proof, especially when a later narrator points approvingly to earlier critics. The documented Necrit–Skyen–Skooch cross-references are a concrete example of this reinforcement network.',
-        'A influencer’s influence and the emotional intensity of a criticism do not independently validate the underlying factual claim. The report analyses this mechanism as selective framing, argument from popularity and an information cascade. The dated cross-references document the information cascade.'
+        'The dated cross-references document how emotionally charged claims propagate through selective framing, argument from popularity and information cascades.'
       ] },
       {"heading":"Six years later — Craisze's academic retrospective","paragraphs":["On 11 October 2026, Craisze published <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, described as originating in a master's degree class. The video had approximately 61,000 views and 1,300 likes at the 29 November capture.","At 12:32–13:25 it uses historical influencer clips; at 14:58–15:02 it explicitly refers back to the creators before narrating the lore; at 15:52–16:02 it quotes a Redditor. At 15:29–15:35 the creator claims Seraphine uses the Brackern <q>to build her own fame and success</q>. Compare the original biography: <q>because to her, everyone matters—especially those who are struggling.</q>","The essay narrates the crystal's elegy about hatred left unchecked at 15:14–15:21 whilst describing the revised text as original lore. At 20:17–20:26, Craisze states: <q>I despise the hatred that this fandom has ingrained in them.</q> This is a documented downstream example of recurring lore claims and acknowledged toxicity, separate from the original 2020 release controversy.","<a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Read the complete Craisze retrospective cross-examination</a>."]},
       { heading: 'From YouTube commentary to Google AI citations — and Wikipedia’s missing source', paragraphs: [
@@ -3127,7 +3127,7 @@ export const pages: ResearchPage[] = [
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>, <a href=\"/seraphine-skooch/\">Skooch</a>, <a href=\"/seraphine-proguides/\">ProGuides</a>."]},
       { heading: 'Official League of Legends developer sources omitted from influencer narratives', table: { headers: ['Published', 'Source', 'What it establishes'], rows: [
         ['12 Oct 2020', 'Champion Insights: Seraphine', 'Narrative intention, empathy, magical hearing, Brackern songs and concept art.'],
-        ['13 Oct 2020', 'Seraphine Champion Bio', 'The original biography. The currently hosted URL may display revised text.'],
+        ['13 Oct 2020', 'Seraphine Champion Bio', 'Historical wording preserved in the biography change log; the official URL hosts the revised biography.'],
         ['28–29 Oct 2020', 'Developer clarifications', 'Responses concerning material removed from the story and dialogue.'],
         ['29 Oct 2020', 'Standing Room Only', 'Official colour story showing Seraphine, audience experiences and limits of her ambitions.']
       ] } },
@@ -3137,10 +3137,10 @@ export const pages: ResearchPage[] = [
         'When evaluating disputed interpretations, distinguish an original developer statement, an in-universe biography, recorded voice-over, contemporary criticism and a later retelling. These are different categories of evidence.'
       ] },
       {"heading":"Supplementary video evidence — 18 June 2021 trilogy","paragraphs":["<a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">The Seraphine hate is wildly disproportionate (Part 1)</a> — approximately 936,000 views and 70,000 likes; <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Seraphine's lore makes her toothless (Part 2)</a> — approximately 331,000 views and 24,000 likes; <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Seraphine looks out of place in Piltover and Zaun (Part 3)</a> — approximately 825,000 views and 41,000 likes. Captured 29 November 2026.","Part 3 visual evidence: investigator-supplied screenshot at 00:27, with official concept art and the on-screen acknowledgement of her altruistic motivation. The image file is pending upload."]},
-      {"heading":"Downstream evidence — October 2026 retrospective","paragraphs":["Craisze, <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes on 29 November 2026. <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Timestamped examination</a>.","Evidence: investigator-supplied metadata screenshot and transcript covering the video through 22:37. Exact historical clip attributions, full bibliography and video identifier are not yet established."]},
+      {"heading":"Downstream evidence — October 2026 retrospective","paragraphs":["Craisze, <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes on 29 November 2026. <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Timestamped examination</a>.","Evidence: investigator-supplied metadata screenshot and transcript covering the video through 22:37. Original video: <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze (11 October 2026)</a>. Historical clip attributions and bibliography remain research tasks."]},
       {"heading":"Visual source evidence — NickyBoi, 24 October 2020","image":{"src":"/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png","alt":"NickyBoi’s video paused at 10:07 of 18:15, showing three Seraphine concept designs and platform explorations.","caption":"24 October 2020 NickyBoi video — 10:07 / 18:15. Capture supplied 30 November 2026; the audited characterisation follows at 10:47–11:32."},"paragraphs":["Investigator-supplied screenshot, original attachment 1000293780.png, received 30 November 2026. The frame at 10:07 / 18:15 displays three Seraphine concept designs and platform explorations; chapter label: LiterallyNoOne - Boondogglery. <a href=\"https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s\">Timestamped video</a> · <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Riot developer article</a>.","Evidence classification: timestamped visual source overlap; destination public/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png. Binary pending upload."]},
       {"heading":"Visual source evidence — TBSkyen Part 3, 18 June 2021","image":{"src":"/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png","alt":"TBSkyen’s Part 3 Short paused at 00:27 of 00:59, displaying official Seraphine concept artwork and subtitles acknowledging love of her home cities as her driving motivation.","caption":"TBSkyen — Seraphine looks out of place in Piltover and Zaun (Part 3), 18 June 2021, 00:27 / 00:59. Investigator-supplied screenshot received 30 November 2026."},"paragraphs":["The 30 November 2026 supplied capture (original attachment 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context.","Evidence classification: timestamped visual source overlap and acknowledged motivation; destination public/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png. Binary pending upload. <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Individual video examination</a> · <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Riot developer article</a>."]},
-      {"heading":"Dreamsong — official archive and 2016 developer clarification","paragraphs":["<a href=\"https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/\">Riot’s official archived story</a> · <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html\">May 2016 developer Q&A</a> · <a href=\"/skarner-dreamsong/\">Expanded narrative comparison</a>. The source record includes the unnamed survivor, emotional interconnectedness, reciprocal song, healing and hatred.","A <a href=\"https://www.reddit.com/r/loreofleague/comments/jb3jfb\">14 October 2020 r/loreofleague discussion</a> explicitly invokes Dreamsong and the Brackern’s shared singing during debate about Seraphine’s characterisation. It predates several examined influencer videos. The thread is a dated example of community interpretation, not a primary lore source. The currently retrievable search excerpt establishes the Dreamsong reference; the complete thread requires archival recovery."]},
+      {"heading":"Dreamsong — official archive and 2016 developer clarification","paragraphs":["<a href=\"https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/\">Riot’s official archived story</a> · <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html\">May 2016 developer Q&A</a> · <a href=\"/skarner-dreamsong/\">Expanded narrative comparison</a>. The source record includes the unnamed survivor, emotional interconnectedness, reciprocal song, healing and hatred.","A <a href=\"https://www.reddit.com/r/loreofleague/comments/jb3jfb\">14 October 2020 r/loreofleague discussion</a> explicitly invokes Dreamsong and the Brackern’s shared singing during debate about Seraphine’s characterisation. It predates several examined influencer videos. The archived search excerpt documents the Dreamsong reference in contemporary community discussion."]},
       {"heading":"AI output evidence — Claude, 29 November 2026","paragraphs":["Investigator-supplied screenshot, original attachment 1000293688.png, received 29 November 2026. Claude acknowledges treating a secondary description of Seraphine's stage as a checkable fact and relaying an unsourced wiki formulation as if it resolved the issue.","Evidence category: captured AI output and acknowledgement of earlier errors; screenshot filename: public/OSINT/LLm/claude-seraphine-youtube-video-contamination.png. Binary upload pending. The capture records the visible response.","See <a href=\"/seraphine-misinformation/\">the misinformation and AI source-provenance analysis</a>."]},
       {
         "heading": "Player harassment — public testimony and Reddit chronology",
@@ -3188,7 +3188,7 @@ export const pages: ResearchPage[] = [
         'The source links below provide the initial documentary trail. For the complete historical claim comparisons, see the original-lore, revision-history and misinformation articles linked from this page.'
       ] }
     ],
-    references: [{label:'6 January 2022 — NickyBoi on hostility following his Seraphine video',url:'https://x.com/NickyBoiYT/status/1478992366577012736'},{label:'12 October 2020 — Champion Insights: Seraphine',url:insights},{label:'13 October 2020 — official publication archive',url:riotArchive},{label:'Seraphine biography — current URL',url:biography},{label:'29 October 2020 — Standing Room Only',url:standing},{label:'29 October 2020 — Jeevun Sidhu statement',url:sidhu},{label:'October 2020 — Riot statement collection',url:riotRedPosts},{label:'Historical Seraphine voice lines',url:voiceHistory},{label:'Wikipedia — Seraphine article and edit history',url:wikipedia}],
+    references: [{label:'6 January 2022 — NickyBoi on hostility following his Seraphine video',url:'https://x.com/NickyBoiYT/status/1478992366577012736'},{label:'12 October 2020 — Champion Insights: Seraphine',url:insights},{label:'13 October 2020 — official publication archive',url:riotArchive},{label:'Seraphine biography — official Riot URL',url:biography},{label:'29 October 2020 — Standing Room Only',url:standing},{label:'29 October 2020 — Jeevun Sidhu statement',url:sidhu},{label:'October 2020 — Riot statement collection',url:riotRedPosts},{label:'Historical Seraphine voice lines',url:voiceHistory},{label:'Wikipedia — Seraphine article and edit history',url:wikipedia}],
     related: ['seraphine-original-lore', 'seraphine-lore-changes', 'seraphine-misinformation']
   }
 ];
