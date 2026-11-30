@@ -6,6 +6,48 @@ An independent, source-led investigation by a cross-functional product team span
 
 **[Read the investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Explore the website](https://seraphine-lore.github.io/) · [YouTube evidence index](https://seraphine-lore.github.io/seraphine-youtube/) · [Original sources](https://seraphine-lore.github.io/sources/)**
 
+## Investigation at a glance — 30 November 2026
+
+| Measure | Recorded evidence |
+| --- | --- |
+| Original release-period sample | 12 videos; approximately 5,739,260 cumulative views |
+| Expanded investigation | 17 videos across six creators; approximately 8,211,050 cumulative views |
+| Historical evidence framework | Seven primary-source pillars, including all six October 2020 biography changes |
+| Interactive coverage matrix | 17 videos × seven pillars = 119 classified cells, including unknown and not-yet-published classifications |
+| Comparative 2XKO sample | 14 videos; approximately 912,333 cumulative views |
+| Audience comparison | Original Seraphine sample: approximately 6.29× the expanded 2XKO sample |
+| Technical delivery | Astro static research website, generated evidence pages, shared evidence components, GitHub Actions and GitHub Pages |
+
+[Explore the interactive influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix).
+
+## Established findings
+
+| Finding | Evidence and significance |
+| --- | --- |
+| Original intent preceded the backlash | Riot's official Champion Insights (12 October 2020) describes empathy, Brackern song and the distinction between inability to rescue and indifference. The original biography followed on 13 October. |
+| OG Skarner and Seraphine share a narrative foundation | Dreamsong (2016), Rayla Heide's May 2016 narrative Q&A and the 2020 developer article establish Skarner's communication difficulty and Seraphine's ability to hear Brackern souls. Heide wrote Dreamsong and contributed to Seraphine's characterisation. The original elegy voice-over gives expression to their suffering; it does not depict physical liberation. |
+| Riot acknowledged an execution defect | Co-founder Marc Merrill's 28 October statement says disputed material was supposed to have been removed. Jeevun Sidhu's 29 October clarification distinguishes player knowledge from Seraphine's understanding and states she would try to give the Brackern a voice if she knew their situation. He also shared that clarification on Reddit. |
+| Partial revision comparisons obscured material context | Necrit compared two of six changes on 4 November 2020; TBSkyen compared three of six on 27 January 2021. Both comparisons omit #3, #5 and #6: the elegy, hope of hearing the crystal and the inclusive objective of being heard. |
+| Source selection differs from total absence | Skooch's lore comparison omits Champion Insights; NickyBoi and TBSkyen's Part 3 display artwork originating in it without the relevant narrative context. ProGuides explicitly uses its design information but omits the Brackern-rescue explanation, providing a comparatively balanced counterexample. |
+| Acknowledged evidence can be discounted | Necrit's colour-story examination narrates personal struggle and altruistic motivation but discounts them in his conclusion. Standing Room Only also establishes the limited scope of Seraphine's intervention and her continuing concern for the crystal. |
+| Attention incentives and player hostility are documented | Skooch acknowledges exploiting the topic for views; TBSkyen describes parasocial monetisation and later reports deleting comments containing slurs or violent insults. NickyBoi's January 2022 thread acknowledges his perceived contribution to the hate cycle and asks people to leave players alone. These are distinct statements, not proof that a creator directed specific threats. |
+| Downstream propagation remains observable | Craisze's October 2026 retrospective uses historical influencer clips and Reddit commentary, narrates revised wording as original lore and repeats the personal-fame interpretation. November Google AI captures, the Wikipedia citation audit and Claude's 29 November self-correction document further source-provenance problems. |
+| Dissemination of corrections has its own evidence trail | The November 2026 Reddit visibility incident is recorded with the original discussion and reported resolution. Its root cause remains undetermined. |
+| Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation; it does not establish a specific internal mandate to counter Mobile Legends. |
+| Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The samples have different accumulation periods and are not exhaustive or matched-age audience measurements. |
+
+### Seven historical evidence pillars
+
+1. Skarner's [Dreamsong (2016)](https://leagueoflegends.fandom.com/wiki/Dreamsong): SING, HEAR, SONG, ELEGY.
+2. Original Skarner biography and [Rayla Heide's May 2016 narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html).
+3. Riot's [Champion Insights: Seraphine (12 October 2020)](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).
+4. Original Seraphine biography (13 October 2020) and [historical voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History).
+5. [Marc Merrill's statement (28 October)](https://x.com/MarcMerrill/status/1321595282878996482) and [Jeevun Sidhu's clarification (29 October)](https://twitter.com/JeevunSidhu/status/1321936795597066241), also [shared on Reddit](https://www.reddit.com/r/SeraphineMains/comments/jkk42b).
+6. [All six biography revisions (29 October 2020)](https://seraphine-lore.github.io/seraphine-lore-changes/), especially #3, #5 and #6 considered together.
+7. [Standing Room Only (29 October 2020)](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/).
+
+The shared evidence component exposes these pillars across five consolidated creator pages, 17 individual video pages and the YouTube index. Sources are evaluated against the date of each video; subsequent material is not counted as an earlier omission.
+
 ## Background: how the controversy began
 
 Riot Games introduced Seraphine in October 2020 following an extensive K/DA marketing campaign. Criticism of her launch skin, marketing, gameplay similarities to Sona and place in Runeterra formed the backdrop to a separate and more consequential allegation: that Seraphine knowingly exploited the souls of Skarner's people, the Brackern, to advance her own career.
@@ -101,9 +143,74 @@ The investigation is not a defence of every Riot design decision or an attempt t
 | Product and narrative consequences | [The Skarner and Brackern retcon](https://seraphine-lore.github.io/seraphine-skarner-brackern-retcon/) |
 | Original release | [Seraphine controversy](https://seraphine-lore.github.io/seraphine-controversy/) |
 | Six-year propagation | [How Seraphine lore misinformation spread](https://seraphine-lore.github.io/seraphine-misinformation/) |
+| Interactive evidence comparison | [Seven-pillar influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix) |
+| Mobile launch and competition | [Seraphine in Wild Rift](https://seraphine-lore.github.io/seraphine-wild-rift/) |
+| Community consequences | [Seraphine harassment](https://seraphine-lore.github.io/seraphine-harassment/) |
+| Comparative audience analysis | [Seraphine versus 2XKO](https://seraphine-lore.github.io/seraphine-vs-2xko/) |
+| Commercial context | [Business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Marketing](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) |
 | Documentary record | [Source register](https://seraphine-lore.github.io/sources/) |
 
-Consolidated creator examinations: [Skooch](https://seraphine-lore.github.io/seraphine-skooch/), [Necrit](https://seraphine-lore.github.io/seraphine-necrit/), [TBSkyen](https://seraphine-lore.github.io/seraphine-tbskyen/), [NickyBoi](https://seraphine-lore.github.io/seraphine-nickyboi/), [ProGuides](https://seraphine-lore.github.io/seraphine-proguides/) and [Craisze](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
+Consolidated creator examinations and the Craisze retrospective: [Skooch](https://seraphine-lore.github.io/seraphine-skooch/), [Necrit](https://seraphine-lore.github.io/seraphine-necrit/), [TBSkyen](https://seraphine-lore.github.io/seraphine-tbskyen/), [NickyBoi](https://seraphine-lore.github.io/seraphine-nickyboi/), [ProGuides](https://seraphine-lore.github.io/seraphine-proguides/) and [Craisze](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
+
+## Product delivery framework
+
+The investigation is managed as a research and software delivery initiative. The following Jira-style terminology describes how work is decomposed and evaluated; this is a repository-level delivery framework, not a live Jira status export.
+
+| Work item type | Definition | Project example |
+| --- | --- | --- |
+| Initiative | An overarching outcome spanning several workstreams | HUNTtheTRUTH: investigate and publish the historical source record and its propagation |
+| Epic | A coherent, sizeable body of work delivering a capability or research outcome | Influencer cross-examination; technical SEO; information provenance |
+| Spike | A time-bounded research or technical investigation intended to reduce uncertainty and produce findings or a decision | Historical source chronology; search/AI retrieval behaviour; sitemap-processing diagnosis |
+| Story | A user-facing outcome with testable acceptance criteria | As a reader, I can filter the evidence matrix by creator and finding and reach the individual audit |
+| Task | A defined unit of research, documentation or engineering work | Add a primary-source pillar, register a video, or implement a research route |
+| Subtask | A smaller implementation step belonging to a parent work item | Add the page data, internal links, and corresponding navigation |
+| Bug / defect | A reproducible deviation from intended behaviour or accepted requirements | Broken evidence anchor, incorrect canonical URL, misleading version attribution |
+| Acceptance criteria | Observable conditions that determine whether a specific item satisfies its requirements | Each of the 17 video routes has seven classifications and a direct evidence link |
+| Definition of Done (DoD) | Shared completion criteria applying to all delivered work | Evidence reviewed, implementation checked, navigation consistent, documentation updated |
+| Technical debt | Deferred engineering work that increases future maintenance cost or risk | Repeated evidence markup or manual metadata duplication |
+| Regression | A previously working capability or established behaviour that breaks following a change | Existing video routes or report navigation failing after a shared layout update |
+
+### SDLC and the original IP
+
+| Product-engineering concept | Investigation application |
+| --- | --- |
+| Requirements / intended outcome | Empathy, cooperation and the narrative role documented by Riot's developers |
+| Design | Character concept, narrative direction, gameplay rationale and official developer explanations |
+| Implementation | Published biography, in-game dialogue, voice delivery, gameplay and short story |
+| Quality assurance | Comparing implementation against intended characterisation and identifying inconsistencies |
+| Defect remediation | October biography revisions and separate removal of disputed dialogue |
+| Product feedback | Distinguishing documented defects and valid creative criticism from inaccurate factual claims |
+| Change in scope / requirements | Later replacement of the original Skarner and Brackern narrative foundations |
+
+This analogy explains the distinction between intent, execution, feedback and remediation. It does not claim access to Riot's internal ticket history, sprint plans or causal decision-making records.
+
+### Technical delivery and acceptance
+
+**Technical delivery** means implementing a research capability in the repository, integrating it into the existing information architecture and making its evidence available through the static publishing pipeline. A commit is an implementation milestone; acceptance and release verification are separate stages.
+
+| Workstream (epic-style) | Current repository delivery | Outstanding acceptance / next increment |
+| --- | --- | --- |
+| Historical evidence | Seven shared pillars, six-revision register and Brackern advocacy comparison | Interactive revision viewer; source archive and provenance components |
+| Influencer audit | 17 individual video routes, five consolidated creator routes, evidence index and filterable matrix | Review unresolved matrix cells; browser interaction and accessibility checks |
+| Information integrity | Craisze, Google AI, Wikipedia, Claude and Reddit visibility evidence documented | Dedicated AI evidence index, original-source archive and remaining evidence recovery |
+| Community and commercial context | Harassment, Wild Rift, marketing, release and 2XKO comparative articles | Recover individual 2XKO source records, additional harassment evidence and source metadata |
+| Website engineering | Static routes, shared layouts, build-time generation, social previews and navigation | Search, shareable finding anchors, regression testing |
+| Technical SEO | Canonicals, sitemap integration, robots.txt, structured data and Search Console verification | Monitor sitemap processing and indexing; review search queries and distinct search intent |
+| Publication housekeeping | Textual evidence and screenshot placement prepared where documented | Upload original images, wiki updates, source-link checks and final QA |
+
+### Definition of Done
+
+- **Research:** exact quotation, source URL, publication date and timestamp where applicable; historical version distinguished; documented fact, inference and unresolved evidence classified correctly.
+- **Engineering:** canonical data reused; relevant page and navigation changes implemented; no duplicate routes; build and affected functionality checked.
+- **Quality:** acceptance criteria verified, with regression, mobile and accessibility checks proportionate to the change; outstanding verification explicitly recorded.
+- **Publication:** relevant internal links and metadata maintained; evidence images and external source references available where required; changelog records the delivered change.
+
+### Remaining delivery sequence
+
+1. Complete interactive research capabilities: six-revision comparison, provenance cards, search, evidence archive, granular shareable anchors and AI evidence index.
+2. Resolve outstanding substantive evidence: individual 2XKO video records, Craisze clip attributions and bibliography, exact publication timestamps and additional documented community incidents.
+3. Extend distinct SEO research routes as justified by source material and actual search intent; monitor Search Console.
+4. Final housekeeping: upload original evidence screenshots, update Wikipedia and League Wiki, complete cross-link and redirect audit, accessibility/mobile checks and final regression checks.
 
 ## Website architecture
 
@@ -115,6 +222,10 @@ The public research website is built with Astro, TypeScript and Markdown and hos
 | `src/data/research.ts` | Dedicated research articles and structured source comparisons |
 | `src/data/videos.json` | Centralised video titles, dates, routes, engagement figures and source-section references |
 | `scripts/generate-influencer-pages.mjs` | Generates individual video articles, the YouTube evidence index and consolidated creator articles |
+| `src/components/DreamsongEvidence.astro` | Shared seven-pillar historical evidence, using the existing research data |
+| `src/components/InfluencerEvidenceMatrix.astro` | Interactive video-by-evidence comparison with creator and finding filters |
+| `src/pages/[slug].astro` | Static generation of structured research articles, including existing video pages |
+| `public/robots.txt` | Crawler access and canonical sitemap discovery |
 | `src/layouts/` | Shared research layouts, navigation, breadcrumbs and structured data |
 | `src/pages/og/[slug].png.ts` | Individual social preview images |
 | `astro.config.mjs` | Site configuration, sitemap integration and legacy redirects |
