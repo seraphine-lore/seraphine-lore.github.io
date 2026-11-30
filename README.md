@@ -148,6 +148,10 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 
 ### League of Legends Wiki — historical biography remediation
 
+**Community acknowledgement:** On 30 November 2026 at 17:26 (UTC+7), contributor `1Dawn2Dusk3` thanked the investigator for the historical changelog edit via an unsolicited League of Legends Wiki notification. The edit summary identifies Dreamsong (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only. This is positive independent community acknowledgement (social proof) of the source remediation.
+
+[Screenshot evidence](https://seraphine-lore.github.io/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png) · [Evidence manifest](https://seraphine-lore.github.io/OSINT/Wikipedia/manifest.json)
+
 | Previous issue | Correction reported applied |
 | --- | --- |
 | Earlier changelog explanation lacked supporting contemporary developer citations | Add Riot's Champion Insights and original developer clarifications with dates and source links. |
