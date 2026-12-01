@@ -2,9 +2,19 @@
 
 **The Truth Is Never What It Seems.**
 
-An independent, source-led investigation by a cross-functional product team spanning engineering, product and design into six years of misinformation surrounding Seraphine's original *League of Legends* characterisation (2020–2026), its propagation across influential content creators, community discussions, reference websites, search engines and AI-generated answers, and its real-world consequences, including the harassment of real, sentient players for simply liking or playing a fictional character.
+An independent, source-led investigation by a cross-functional product team spanning engineering, product and design into six years of misinformation surrounding Seraphine's original *League of Legends* characterisation (2020–2026), its propagation across influential content creators, community discussions, reference websites, search engines and AI-generated answers, and its real-world consequences, including misogyny, sexist abuse and the harassment of real, sentient players for simply liking or playing a fictional character.
 
-**[Full investigation report](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Investigation portal](https://seraphine-lore.github.io/) · [YouTube evidence register](https://seraphine-lore.github.io/seraphine-youtube/) · [Primary-source register](https://seraphine-lore.github.io/sources/)**
+**[Full investigation report](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Investigation portal](https://seraphine-lore.github.io/) · [YouTube evidence register](https://seraphine-lore.github.io/seraphine-youtube/) · [Primary-source register](https://seraphine-lore.github.io/sources/) · [Player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/)**
+
+## Misogyny and player harassment — the human consequences
+
+**The treatment of real, sentient players is a central issue in this investigation.** Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 acknowledgement of his perceived contribution to the hate cycle reinforce the importance of investigating the source material behind the controversy.
+
+**[Read the Seraphine player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)**
+
+**Misogyny and gendered abuse:** October 2020 community objections, subsequent first-hand reports of sexist abuse and a late November 2026 SkarnerMains screenshot document recurring gendered hostility. [Dedicated misogyny evidence register](https://seraphine-lore.github.io/seraphine-misogyny/) · [Screenshot provenance](https://seraphine-lore.github.io/OSINT/misogyny/manifest.json).
+
+**Persistent community hostility and cultural legacy:** the June 2021 Seraphine–Skarner horror artwork received punitive community interpretations and international media coverage. In November 2026, the creator of the custom Skarner skin *It That Sings* expressly identified that artwork as a principal reference. The Reddit skin post displayed a net score of +512. [Full case study](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT manifest](https://seraphine-lore.github.io/OSINT/community-culture/manifest.json). This evidence of cultural propagation is distinct from direct player harassment.
 
 ## Background context — League of Legends, Wild Rift and the mobile gaming market
 
@@ -68,16 +78,6 @@ For scale, the original 12-video Seraphine sample accumulated approximately 5.74
 **Further reading:** [League's business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Wild Rift and Mobile Legends competition](https://seraphine-lore.github.io/seraphine-wild-rift/) · [Marketing controversy](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) · [2XKO audience comparison](https://seraphine-lore.github.io/seraphine-vs-2xko/)
 
 **Primary sources:** [Riot — Wild Rift regional open beta](https://wildrift.leagueoflegends.com/en-us/news/game-updates/welcome-to-regional-open-beta/) · [Riot — Wild Rift patch 1.0](https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-1-0/) · [Riot — Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Riot — K/DA ALL OUT Seraphine Ultimate skin explainer](https://www.leagueoflegends.com/en-us/news/game-updates/k-da-all-out-seraphine-ultimate-skin-explainer/) · [Moonton — company history](https://en.moonton.com/about/index.html)
-
-## Player harassment — the human consequences
-
-**The treatment of real, sentient players is a central issue in this investigation.** Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 acknowledgement of his perceived contribution to the hate cycle reinforce the importance of investigating the source material behind the controversy.
-
-**[Read the Seraphine player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)**
-
-**Misogyny and gendered abuse:** October 2020 community objections, subsequent first-hand reports of sexist abuse and a late November 2026 SkarnerMains screenshot document recurring gendered hostility. [Dedicated misogyny evidence register](https://seraphine-lore.github.io/seraphine-misogyny/) · [Screenshot provenance](https://seraphine-lore.github.io/OSINT/misogyny/manifest.json).
-
-**Persistent community hostility and cultural legacy:** the June 2021 Seraphine–Skarner horror artwork received punitive community interpretations and international media coverage. In November 2026, the creator of the custom Skarner skin *It That Sings* expressly identified that artwork as a principal reference. The Reddit skin post displayed a net score of +512. [Full case study](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT manifest](https://seraphine-lore.github.io/OSINT/community-culture/manifest.json). This evidence of cultural propagation is distinct from direct player harassment.
 
 ## Investigation at a glance
 
@@ -274,7 +274,7 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | Six-year propagation | [How Seraphine lore misinformation spread](https://seraphine-lore.github.io/seraphine-misinformation/) |
 | Interactive evidence comparison | [Eight-pillar influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix) |
 | Mobile launch and competition | [Seraphine in Wild Rift](https://seraphine-lore.github.io/seraphine-wild-rift/) |
-| Community consequences | [Seraphine player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) |
+| Community consequences | [Seraphine player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/) |
 | Comparative audience analysis | [Seraphine versus 2XKO](https://seraphine-lore.github.io/seraphine-vs-2xko/) |
 | Commercial context | [Business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Marketing](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) |
 | OG Skarner story and human intermediary | [Dreamsong — nine further narrative parallels](https://seraphine-lore.github.io/skarner-dreamsong/) |
