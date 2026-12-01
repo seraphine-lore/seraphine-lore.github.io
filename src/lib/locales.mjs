@@ -2,6 +2,7 @@ export const languages = [
   { code: 'en-GB', label: 'English (UK)', short: 'EN', home: '/' },
   { code: 'pt-BR', label: 'Português (Brasil)', short: 'PT', home: '/pt-br/' },
   { code: 'es', label: 'Español', short: 'ES', home: '/es/' },
+  { code: 'zh-CN', label: '简体中文', short: '中文', home: '/zh-cn/' },
 ];
 
 export function preferredLocale(locales = []) {
@@ -10,6 +11,7 @@ export function preferredLocale(locales = []) {
     if (language === 'en') return 'en-GB';
     if (language === 'pt') return 'pt-BR';
     if (language === 'es') return 'es';
+    if (language === 'zh') return 'zh-CN';
   }
   return 'en-GB';
 }
@@ -23,6 +25,7 @@ export function languageDestinations(originalPath = '/') {
     { ...languages[0], href: original },
     { ...languages[1], href: '/pt-br/' + suffix },
     { ...languages[2], href: '/es/' + suffix },
+    { ...languages[3], href: '/zh-cn/' + suffix },
   ];
 }
 

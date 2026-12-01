@@ -1,0 +1,81 @@
+---
+import ChineseLayout from '../../layouts/ChineseLayout.astro';
+const rows = [
+  {
+    "id": 1,
+    "title": "水晶的声音",
+    "before": "The voice was kind.",
+    "after": "Though hard to hear, and harder to comprehend, the voice was kind.",
+    "beforeZh": "那个声音很友善。",
+    "afterZh": "尽管难以听清，更难理解，但那个声音很友善。",
+    "coverage": "已展示 — 17:31–17:39.",
+    "significance": "明确萨勒芬妮理解能力的局限，同时保留声音的善意。"
+  },
+  {
+    "id": 2,
+    "title": "交流的清晰程度",
+    "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+    "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…",
+    "beforeZh": "那个声音帮助萨勒芬妮理解如何与人群产生共鸣……",
+    "afterZh": "那个声音很少清晰地说话，但萨勒芬妮感受到了它的影响；它帮助她理解如何与人群产生共鸣……",
+    "coverage": "已展示 — 17:39–17:57.",
+    "significance": "区分情感影响、明确交流与详细认知。"
+  },
+  {
+    "id": 3,
+    "title": "壳人族的苦难与不受遏制的仇恨",
+    "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+    "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.",
+    "beforeZh": "她的海克斯水晶中的声音曾讲述不受遏制的仇恨可能造成什么后果。",
+    "afterZh": "她的海克斯水晶曾唱出一首挽歌，诉说不受遏制的仇恨可能造成什么后果。",
+    "coverage": "已遗漏。",
+    "significance": "将讲述改为吟唱挽歌，与壳人族通过歌声交流的设定相联系。"
+  },
+  {
+    "id": 4,
+    "title": "舞台的改造",
+    "before": "they repurposed the crystal to power its opposite",
+    "after": "they gave the crystal a new home in its opposite",
+    "beforeZh": "他们重新利用水晶，为其相反的装置提供动力",
+    "afterZh": "他们在其相反的装置中给水晶安置了一个新家",
+    "coverage": "已展示 — 17:57–18:57.",
+    "significance": "改变水晶与舞台装置之间关系的描述。"
+  },
+  {
+    "id": 5,
+    "title": "希望听见水晶",
+    "before": null,
+    "after": "Seraphine hoped the crystal’s voice would be among them.",
+    "beforeZh": "无对应句子。",
+    "afterZh": "萨勒芬妮希望水晶的声音也在其中。",
+    "coverage": "已遗漏。",
+    "significance": "明确她希望继续听见水晶的声音。"
+  },
+  {
+    "id": 6,
+    "title": "根本动机",
+    "before": "because to her, everyone matters—especially those who are struggling.",
+    "after": "because to her, everyone deserves to be heard—especially those who are struggling.",
+    "beforeZh": "因为对她而言，每个人都很重要——尤其是那些正在经历困难的人。",
+    "afterZh": "因为对她而言，每个人的声音都值得被听见——尤其是那些正在经历困难的人。",
+    "coverage": "已遗漏。",
+    "significance": "强化聆听他人与让他人的声音被听见这一主题。"
+  }
+];
+---
+<ChineseLayout title="萨勒芬妮 — 2020 年传记的六处修订" description="2020 年 10 月 13 日与 29 日的中英双语对照，以及 TBSkyen 于 2021 年 1 月 27 日的审查覆盖情况。" original="/seraphine-lore-changes/">
+  <p>英文片段保留调查中的修订记录。中文仅为辅助阅读的译文，并非 Riot 官方中文本地化文本。省略号表示原文尚有后续内容。</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>第 {row.id} 处修订 — {row.title}</h2>
+    <h3>原版 — 2020 年 10 月 13 日</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforeZh}</p>
+    <h3>修订版 — 2020 年 10 月 29 日</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterZh}</p>
+    <p><strong>TBSkyen：{row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>对照结果</h2>
+  <p>展示了三处修订（1、2、4），遗漏了三处（3、5、6）。对照覆盖率为 50%。视频在传记修订 90 天后发布。</p>
+  <p>参阅<a href="/seraphine-lore-changes/">六处修订的英文原始记录</a>、<a href="/zh-cn/tbskyen/">中文调查任务</a>及<a href="/primary-source-archive/">历史一手资料档案</a>。</p>
+</ChineseLayout>

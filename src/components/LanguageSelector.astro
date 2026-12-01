@@ -6,6 +6,7 @@ const items = languageDestinations(original);
 const current = items.find(item => item.code === locale) ?? items[0];
 const labels = locale === 'pt-BR' ? { menu: 'Idioma', prompt: 'Ler em', guide: 'Guia de leitura' } :
   locale === 'es' ? { menu: 'Idioma', prompt: 'Leer en', guide: 'Guía de lectura' } :
+  locale === 'zh-CN' ? { menu: '语言', prompt: '阅读语言', guide: '阅读指南' } :
   { menu: 'Language', prompt: 'Read in', guide: 'Reading guide' };
 ---
 <div class="locale-control" data-locale-control data-locale={locale} data-original={original}>
@@ -40,8 +41,8 @@ const labels = locale === 'pt-BR' ? { menu: 'Idioma', prompt: 'Ler em', guide: '
     const target = choices.find(choice => choice.dataset.choice === preferred);
     if (suggestion && control.dataset.locale === 'en-GB' && target && preferred !== 'en-GB') {
       suggestion.href = target.href;
-      suggestion.lang = preferred === 'pt-BR' ? 'pt-BR' : 'es';
-      suggestion.textContent = preferred === 'pt-BR' ? 'Ler em português' : 'Leer en español';
+      suggestion.lang = target.lang;
+      suggestion.textContent = preferred === 'pt-BR' ? 'Ler em português' : preferred === 'zh-CN' ? '阅读中文版' : 'Leer en español';
       suggestion.hidden = false;
       suggestion.addEventListener('click', () => {
         try { localStorage.setItem(key, preferred!); } catch {}
