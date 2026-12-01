@@ -175,6 +175,18 @@
       "occurrence": 1,
       "id": "finding-r-skarnermains-modmail-censorship",
       "legacy": 23
+    },
+    {
+      "heading": "1 December 2026 — moderator denies removing the DreamSONG post",
+      "occurrence": 1,
+      "id": "finding-1-december-2026-moderator-denies-removing-the-dreamsong-post",
+      "legacy": 24
+    },
+    {
+      "heading": "The meta-irony — Skarner's DreamSONG could not be HEARD",
+      "occurrence": 1,
+      "id": "finding-the-meta-irony-skarners-dreamsong-could-not-be-heard",
+      "legacy": 25
     }
   ],
   "skarner-dreamsong": [

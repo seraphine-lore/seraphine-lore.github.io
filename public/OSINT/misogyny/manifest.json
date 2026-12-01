@@ -1,10 +1,10 @@
 {
-  "description": "Dated public community evidence of misogynistic language and player reports; original screenshot binary pending upload.",
+  "description": "Dated public community evidence of misogynistic language and player reports; PNG exhibit pending upload. Original WebP attachment and converted PNG hashes recorded.",
   "captures": [
     {
       "original": "1000294567.png",
-      "filename": "as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.webp",
-      "actualFormat": "WebP",
+      "filename": "as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png",
+      "actualFormat": "PNG",
       "captureDate": "2026-12-01",
       "deviceTime": "08:29",
       "timezone": "UTC+7 (conversation context)",
@@ -12,10 +12,12 @@
       "displayedNetScore": 3,
       "sourceUrl": "https://www.reddit.com/r/SkarnerMains/s/RMLnQtxAzL",
       "title": "As a Sona main i have to stand with the Skarners main community to silence the e-thot",
-      "sha256": "abe9deb18bebd85307e4af8a6f8847e74521cbc9d0ee2377e59391b5aef3e1b3",
+      "sha256": "85bbd054d6e8560df2ed1adac1490a6846c17a103014a62f90222e520981c71a",
       "classification": "Direct screenshot evidence of sexualised gendered insult toward a fictional champion; not a direct player harassment record.",
       "uploadStatus": "pending",
-      "liveRetrieval": "Share URL could not be retrieved; evidence based on supplied screenshot."
+      "liveRetrieval": "Share URL could not be retrieved; evidence based on supplied screenshot.",
+      "originalFormat": "WebP",
+      "originalSha256": "abe9deb18bebd85307e4af8a6f8847e74521cbc9d0ee2377e59391b5aef3e1b3"
     }
   ],
   "references": [

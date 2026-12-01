@@ -81,9 +81,9 @@ export const pages: ResearchPage[] = [
     {
       "heading": "Late November 2026 — sexualised insult in SkarnerMains",
       "image": {
-        "src": "/OSINT/misogyny/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.webp",
+        "src": "/OSINT/misogyny/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png",
         "alt": "Reddit screenshot of a SkarnerMains post calling Seraphine an e-thot, with a meme reading silence, capitalist, and a reply referring to Dreamsong.",
-        "caption": "Captured 1 December 2026 at 08:29 (device display; UTC+7 context). The post was marked 19 hours old and displayed a net score of 3. Original attachment: 1000294567.png (WebP bytes)."
+        "caption": "Captured 1 December 2026 at 08:29 (device display; UTC+7 context). The post was marked 19 hours old and displayed a net score of 3. Original attachment: 1000294567.png (WebP bytes); converted to PNG for the repository."
       },
       "paragraphs": [
         "The supplied screenshot records a public SkarnerMains post titled <q>As a Sona main i have to stand with the Skarners main community to silence the e-thot</q>. Its meme reads <q>silence, capitalist</q> and depicts an attack on Seraphine. The title combines commercial criticism with a sexualised, gendered insult.",
@@ -303,9 +303,9 @@ export const pages: ResearchPage[] = [
       {
   "heading": "1 December 2026 — further subreddit moderation and removal evidence",
   "paragraphs": [
-    "Four captures from 1 December 2026, following the earlier reported account restoration, document separate post-level removal indicators in r/SkarnerMains and r/loreofleague and subsequent requests for explanations. Both posts carry the title <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> and reproduce a screenshot of the gendered-insult post examined in the <a href=\"/seraphine-misogyny/\">misogyny evidence register</a>.",
+    "Five captures from 1 December 2026, following the earlier reported account restoration, document separate post-level removal indicators in r/SkarnerMains and r/loreofleague and subsequent requests for explanations. Both posts carry the title <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> and reproduce a screenshot of the gendered-insult post examined in the <a href=\"/seraphine-misogyny/\">misogyny evidence register</a>.",
     "At 11:15, the r/SkarnerMains post was displayed as five minutes old and the r/loreofleague post as 43 minutes old. Both displayed a red removal indicator. The latter displayed 258 views. The embedded 10:29 screenshot showed the earlier <a href=\"https://www.reddit.com/r/SkarnerMains/s/RMLnQtxAzL\">SkarnerMains meme</a> at a displayed score of five and two comments. This is a captured contrast in post visibility, not proof of the reason or mechanism of removal.",
-    "The investigator requested rule-based explanations in both communities and offered to tailor the posts. No moderator reply is visible in the 11:16 captures. The removal reasons and whether the removals were manual or automated are undetermined. These post-level events are logged separately from the prior account-level restrictions.",
+    "The investigator requested rule-based explanations in both communities and offered to tailor the posts. No moderator reply is visible in the initial 11:16 captures. A subsequent 11:20 capture records the r/loreofleague moderator’s denial of removing the post and apparent attribution to Reddit. The precise trigger remains undetermined. These post-level events are logged separately from the prior account-level restrictions.",
     "<a href=\"/OSINT/reddit-moderation/manifest.json\">Moderation screenshot provenance manifest</a>."
   ],
   "table": {
@@ -345,7 +345,7 @@ export const pages: ResearchPage[] = [
     "Original file: 1000294584.png. Capture: 1 December 2026, 11:15 (device time)."
   ],
   "image": {
-    "src": "/OSINT/reddit-moderation/skarnermains-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.webp",
+    "src": "/OSINT/reddit-moderation/skarnermains-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.png",
     "alt": "Profile shows greyed title and red removal indicator. The embedded screenshot displays the earlier gendered-insult post at 10:29 with score 5 and two comments.",
     "caption": "r/SkarnerMains · 1 December 2026, 11:15 · 1000294584.png"
   }
@@ -357,7 +357,7 @@ export const pages: ResearchPage[] = [
     "Original file: 1000294585.png. Capture: 1 December 2026, 11:15 (device time)."
   ],
   "image": {
-    "src": "/OSINT/reddit-moderation/loreofleague-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.webp",
+    "src": "/OSINT/reddit-moderation/loreofleague-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.png",
     "alt": "Profile shows greyed title and red removal indicator; 258 views visible. The same embedded screenshot is used.",
     "caption": "r/loreofleague · 1 December 2026, 11:15 · 1000294585.png"
   }
@@ -369,7 +369,7 @@ export const pages: ResearchPage[] = [
     "Original file: 1000294586.png. Capture: 1 December 2026, 11:16 (device time)."
   ],
   "image": {
-    "src": "/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore.webp",
+    "src": "/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore.png",
     "alt": "Investigator asks for the removal reason with reference to rules and offers to tailor the post, including removing the image. No moderator response visible.",
     "caption": "r/loreofleague · 1 December 2026, 11:16 · 1000294586.png"
   }
@@ -381,10 +381,31 @@ export const pages: ResearchPage[] = [
     "Original file: 1000294587.png. Capture: 1 December 2026, 11:16 (device time)."
   ],
   "image": {
-    "src": "/OSINT/reddit-moderation/skarnermains-modmail-censorship.webp",
+    "src": "/OSINT/reddit-moderation/skarnermains-modmail-censorship.png",
     "alt": "Investigator requests a rule-based explanation of the removal and offers to tailor the post. No moderator response visible.",
     "caption": "r/SkarnerMains · 1 December 2026, 11:16 · 1000294587.png"
   }
+},
+      {
+  "heading": "1 December 2026 — moderator denies removing the DreamSONG post",
+  "paragraphs": [
+    "At 11:17, responding to the investigator’s request for a rule-based explanation, the r/loreofleague moderation team stated: <q>I don’t know. We didn’t remove it. It seems to have been done by reddit, must be breaking site rules or something.</q>",
+    "This directly records the moderation team’s denial of responsibility and its assessment that the removal appeared to originate with Reddit. The statement does not identify a specific rule or technical trigger. At 11:19, the investigator thanked the moderator and referenced the earlier account visibility incidents and High Contributor Quality Score. No response from r/SkarnerMains is established by these captures."
+  ],
+  "image": {
+    "src": "/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore-moderator-response.png",
+    "alt": "r/loreofleague moderator says the team did not remove the post and suggests Reddit did; investigator thanks the moderator.",
+    "caption": "r/loreofleague modmail · moderator response 11:17, investigator response 11:19 · captured 1 December 2026, 11:20 · 1000294588.png."
+  }
+},
+      {
+  "heading": "The meta-irony — Skarner's DreamSONG could not be HEARD",
+  "paragraphs": [
+    "In Rayla Heide’s 2016 <a href=\"/skarner-dreamsong/\">Dreamsong</a>, Skarner attempts to communicate his people’s suffering through song. Humanity’s inability to hear him is central to the original narrative. He leaves a human survivor who has heard his message; Riot’s 2020 <a href=\"/seraphine-champion-insights/\">Champion Insights</a> later establishes Seraphine’s ability to hear the Brackern.",
+    "On 1 December 2026, the investigator wrote from Skarner’s perspective: <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> The post responded to a meme calling for Seraphine to be silenced using a sexualised insult. Both copies displayed removal indicators, while the embedded capture of the meme showed a net score of five and two comments.",
+    "The meta-irony is that a post discussing Skarner’s struggle to be heard was itself prevented from remaining visible. A fictional narrative about failed communication thus has a real-world parallel in the dissemination of its own primary-source evidence. The moderator’s subsequent denial of removing the post adds a documented platform-visibility dimension to that parallel. The comparison concerns the observed outcome, not a claim that the removal mechanism or motive has been established.",
+    "Related evidence: <a href=\"/seraphine-misogyny/\">misogyny and gendered abuse</a> · <a href=\"/seraphine-helped-brackern-skarner/\">SING, HEAR, SONG, ELEGY</a> · <a href=\"/seraphine-lore-changes/\">the six biography revisions</a>."
+  ]
 },
       {
         "heading": "The irony — evidence-based corrections lose visibility",
