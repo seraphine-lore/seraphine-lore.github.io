@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-01
 
+- Register eight overlapping r/SeraphineMains thread-preservation captures at 23:42, including displayed engagement, embedded correspondence, wiki edit acknowledgement, anti-harassment guidance and artwork misunderstanding/clarification. Preserve original filenames, hashes, sequence, stable finding anchor and pending image-upload status. The supplied captures are not a complete thread export.
+
 - Record the r/SeraphineMains DreamSONG removal indicator captured at 01:03 on 2 December (UTC+7), with source provenance, stable finding anchor and pending screenshot upload. Distinguish the investigator's account of moderator responsibility from the visible removal indicator.
 
 - Add Traditional Chinese (zh-TW) research guide, timestamped TBSkyen mission summary and bilingual six-revision comparison, using Taiwanese Riot terminology (瑟菈紛, 史加納, 巴爾克族). Distinguish Simplified and Traditional Chinese browser preferences: explicit script takes priority, with Taiwan/Hong Kong/Macao mapped to zh-TW. Preserve en-GB fallback and manual selection. Extend locale tests and preserve all timestamps, six English revision records and seven harassment URLs. Other articles remain English.

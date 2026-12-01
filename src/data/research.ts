@@ -315,6 +315,64 @@ export const pages: ResearchPage[] = [
         }
       },
       {
+        "heading": "1 December 2026 — r/SeraphineMains discussion preserved before removal",
+        "paragraphs": [
+          "Eight overlapping screenshots supplied by the investigator record the r/SeraphineMains discussion at 23:42 on 1 December 2026 (device time, UTC+7 context), before the removal indicator captured at 01:03 on 2 December. The first screenshot shows a displayed post score of 9, 12 comments and 2.2k views. The captures preserve the visible discussion, not a complete export of every comment or the entire original post body.",
+          "The discussion includes an embedded community anti-harassment message, evidence of a wiki edit acknowledgement, earlier moderation correspondence, and a misunderstanding of fictional fan artwork. A commenter initially interpreted the image as celebrating harm to Seraphine; after the investigator explained the intended protective interpretation, the commenter apologised and explained their prior expectation. This records the interpretation and its correction, rather than treating the initial response as hostility towards the investigator.",
+          "The captures retain the investigator's own commentary, including statements of opinion, satire and aggressive game-related metaphors, for contextual completeness. The archived discussion does not establish a reason for the later removal. The eight captures are registered in their supplied order; the subsequent removal capture has its own finding above.",
+          "<a href=\"/OSINT/reddit-moderation/manifest.json\">Screenshot provenance manifest</a> — original filenames, source and converted SHA-256 hashes, dimensions and upload status."
+        ],
+        "table": {
+          "headers": [
+            "Capture",
+            "Original filename",
+            "Visible content"
+          ],
+          "rows": [
+            [
+              "<a href=\"/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-01-engagement-and-modmail.png\">01 — Post engagement and evidence preservation</a>",
+              "1000295138.png",
+              "Displayed score 9, 12 comments and 2.2k views. The OP states an intention to preserve evidence and attaches a SkarnerMains modmail screenshot."
+            ],
+            [
+              "<a href=\"/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-02-previous-removal-and-modmail.png\">02 — Earlier post removal and modmail</a>",
+              "1000295139.png",
+              "Embedded capture of an earlier SkarnerMains post with a moderator-removal notice and 507 views, followed by an embedded modmail capture. The OP identifies the commentary as satire."
+            ],
+            [
+              "<a href=\"/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-03-wiki-edit-acknowledgement.png\">03 — Wiki edit acknowledgement and community response</a>",
+              "1000295140.png",
+              "OP attaches a League of Legends Wiki edit-thanks notification referencing Dreamsong, Rayla Heide, Champion Insights, six biography revisions, voice-over and Standing Room Only. A commenter questions the persistence of hostility after the retcons."
+            ],
+            [
+              "<a href=\"/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-04-discussion-on-lore-and-removals.png\">04 — Discussion of lore and removals</a>",
+              "1000295141.png",
+              "OP discusses earlier removals, the custom skin, wiki corrections and the investigator's interpretation of misogyny; includes aggressive fictional revenge language. These are the OP's statements, not independent findings."
+            ],
+            [
+              "<a href=\"/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-05-community-anti-harassment-message.png\">05 — Community anti-harassment message</a>",
+              "1000295142.png",
+              "Embedded graphic attributed to the Seraphine Mains mod team urges members not to threaten, harass or witch-hunt Riot employees, or send death threats. OP reports personal experience of sexist harassment in their household and discusses their prior interview request."
+            ],
+            [
+              "<a href=\"/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-06-artwork-and-initial-response.png\">06 — Artwork and initial response</a>",
+              "1000295143.png",
+              "Shows fictional revenge artwork featuring crimson Skarner and fallen Seraphine, followed by a commenter who interprets the image as celebrating harm to Seraphine."
+            ],
+            [
+              "<a href=\"/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-07-artwork-clarification-and-apology.png\">07 — Artwork clarification and apology</a>",
+              "1000295144.png",
+              "The OP explains that the artwork represents Skarner acting on Seraphine's behalf, promises to update the image and states support for her. The commenter apologises, explains their expectation based on other Skarner–Seraphine images and discusses perceived neglect of the character."
+            ],
+            [
+              "<a href=\"/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-08-satire-and-shadowban-discussion.png\">08 — Satire and account visibility discussion</a>",
+              "1000295145.png",
+              "Further OP commentary uses game references and aggressive metaphorical language, then discusses prior account restrictions and thanks Wombat_7379 and the loreofleague moderators. The screenshot preserves context rather than establishing why any removal occurred."
+            ]
+          ]
+        }
+      },
+      {
         "heading": "1 December 2026 — unrelated Indonesia holiday post removed",
         "paragraphs": [
           "At 17:15 on 1 December 2026 (device time, UTC+7 context), a direct-message capture with community contributor Wombat_7379 records a further removal incident outside the lore investigation. The embedded 17:14 screenshot shows the r/indonesia post <q>Terima Kasih Indonesia. 10 times + here, never boring.</q> with a red Removed indicator and a displayed age of one minute, alongside a notification that media processing had completed.",
