@@ -1,0 +1,81 @@
+---
+import VietnameseLayout from '../../layouts/VietnameseLayout.astro';
+const rows = [
+  {
+    "id": 1,
+    "title": "Giọng nói của viên tinh thể",
+    "before": "The voice was kind.",
+    "after": "Though hard to hear, and harder to comprehend, the voice was kind.",
+    "beforeVi": "Giọng nói ấy thật dịu dàng.",
+    "afterVi": "Dù khó nghe và còn khó hiểu hơn, giọng nói ấy vẫn thật dịu dàng.",
+    "coverage": "Đã trình bày — 17:31–17:39.",
+    "significance": "Làm rõ giới hạn khả năng thấu hiểu của Seraphine mà vẫn giữ nguyên sự thiện lành của giọng nói."
+  },
+  {
+    "id": 2,
+    "title": "Mức độ rõ ràng của giao tiếp",
+    "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+    "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…",
+    "beforeVi": "Giọng nói ấy giúp Seraphine hiểu cách tạo sự đồng điệu với đám đông…",
+    "afterVi": "Giọng nói ấy hiếm khi nói rõ ràng, nhưng Seraphine cảm nhận được ảnh hưởng của nó khi nó giúp cô hiểu cách tạo sự đồng điệu với đám đông…",
+    "coverage": "Đã trình bày — 17:39–17:57.",
+    "significance": "Phân biệt ảnh hưởng cảm xúc với giao tiếp rõ ràng và sự hiểu biết chi tiết."
+  },
+  {
+    "id": 3,
+    "title": "Nỗi đau của Brackern và lòng thù hận không được kiềm chế",
+    "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+    "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.",
+    "beforeVi": "Giọng nói trong tinh thể Hextech của cô từng kể về những hậu quả mà lòng thù hận không được kiềm chế có thể gây ra.",
+    "afterVi": "Tinh thể Hextech của cô từng hát một khúc bi ca về những hậu quả mà lòng thù hận không được kiềm chế có thể gây ra.",
+    "coverage": "Bị bỏ sót.",
+    "significance": "Chuyển từ lời kể sang khúc bi ca, liên hệ với cách Brackern giao tiếp bằng tiếng hát trong cốt truyện đã có."
+  },
+  {
+    "id": 4,
+    "title": "Thay đổi sân khấu",
+    "before": "they repurposed the crystal to power its opposite",
+    "after": "they gave the crystal a new home in its opposite",
+    "beforeVi": "họ tái sử dụng tinh thể để cung cấp năng lượng cho thứ đối lập với nó",
+    "afterVi": "họ cho tinh thể một mái nhà mới trong thứ đối lập với nó",
+    "coverage": "Đã trình bày — 17:57–18:57.",
+    "significance": "Thay đổi cách mô tả mối quan hệ giữa tinh thể và thiết bị sân khấu."
+  },
+  {
+    "id": 5,
+    "title": "Mong muốn nghe tiếng nói của tinh thể",
+    "before": null,
+    "after": "Seraphine hoped the crystal’s voice would be among them.",
+    "beforeVi": "Không có câu tương ứng.",
+    "afterVi": "Seraphine hy vọng tiếng nói của tinh thể cũng sẽ nằm trong số đó.",
+    "coverage": "Bị bỏ sót.",
+    "significance": "Nêu rõ mong muốn tiếp tục nghe tiếng nói của tinh thể."
+  },
+  {
+    "id": 6,
+    "title": "Động cơ cốt lõi",
+    "before": "because to her, everyone matters—especially those who are struggling.",
+    "after": "because to her, everyone deserves to be heard—especially those who are struggling.",
+    "beforeVi": "bởi vì đối với cô, mọi người đều quan trọng — đặc biệt là những người đang gặp khó khăn.",
+    "afterVi": "bởi vì đối với cô, mọi người đều xứng đáng được lắng nghe — đặc biệt là những người đang gặp khó khăn.",
+    "coverage": "Bị bỏ sót.",
+    "significance": "Củng cố chủ đề lắng nghe và giúp tiếng nói của người khác được nghe thấy."
+  }
+];
+---
+<VietnameseLayout title="Seraphine — Sáu thay đổi trong tiểu sử năm 2020" description="Đối chiếu Anh–Việt giữa ngày 13 và 29 tháng 10 năm 2020 và phạm vi xem xét của TBSkyen ngày 27 tháng 1 năm 2021." original="/seraphine-lore-changes/">
+  <p>Các đoạn tiếng Anh giữ nguyên nội dung trong hồ sơ thay đổi của cuộc điều tra. Tiếng Việt là bản dịch hỗ trợ đọc hiểu, không phải lời văn bản địa hóa chính thức của Riot. Dấu ba chấm cho biết nguyên văn còn tiếp tục.</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>Thay đổi {row.id} — {row.title}</h2>
+    <h3>Bản gốc — 13 tháng 10 năm 2020</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforeVi}</p>
+    <h3>Bản sửa đổi — 29 tháng 10 năm 2020</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterVi}</p>
+    <p><strong>TBSkyen: {row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>Kết quả đối chiếu</h2>
+  <p>Ba thay đổi được trình bày (1, 2, 4), ba thay đổi bị bỏ sót (3, 5, 6). Tỷ lệ đối chiếu là 50%. Video được công bố 90 ngày sau khi tiểu sử được sửa đổi.</p>
+  <p><a href="/seraphine-lore-changes/">Hồ sơ gốc tiếng Anh</a> · <a href="/vi-vn/tbskyen/">Nhiệm vụ điều tra tiếng Việt</a> · <a href="/primary-source-archive/">Kho lưu trữ nguồn sơ cấp</a></p>
+</VietnameseLayout>

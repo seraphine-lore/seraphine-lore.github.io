@@ -17,12 +17,15 @@ test('browser language priority and regional variants', () => {
   assert.equal(preferredLocale(['ko-KR','en-GB']), 'ko-KR');
   assert.equal(preferredLocale(['ko']), 'ko-KR');
   assert.equal(preferredLocale(['KO-kr']), 'ko-KR');
+  assert.equal(preferredLocale(['vi-VN','en-GB']), 'vi-VN');
+  assert.equal(preferredLocale(['vi']), 'vi-VN');
+  assert.equal(preferredLocale(['VI-vn']), 'vi-VN');
 });
 test('mapped articles and fallback guides retain English originals', () => {
-  assert.deepEqual(languageDestinations('/seraphine-tbskyen/').map(x=>x.href), ['/seraphine-tbskyen/','/pt-br/tbskyen/','/es/tbskyen/','/zh-cn/tbskyen/','/ko-kr/tbskyen/']);
-  assert.deepEqual(languageDestinations('/seraphine-lore-changes/').map(x=>x.href), ['/seraphine-lore-changes/','/pt-br/seraphine-lore-changes/','/es/seraphine-lore-changes/','/zh-cn/seraphine-lore-changes/','/ko-kr/seraphine-lore-changes/']);
-  assert.deepEqual(languageDestinations('/skarner-dreamsong/').map(x=>x.href), ['/skarner-dreamsong/','/pt-br/','/es/','/zh-cn/','/ko-kr/']);
+  assert.deepEqual(languageDestinations('/seraphine-tbskyen/').map(x=>x.href), ['/seraphine-tbskyen/','/pt-br/tbskyen/','/es/tbskyen/','/zh-cn/tbskyen/','/ko-kr/tbskyen/','/vi-vn/tbskyen/']);
+  assert.deepEqual(languageDestinations('/seraphine-lore-changes/').map(x=>x.href), ['/seraphine-lore-changes/','/pt-br/seraphine-lore-changes/','/es/seraphine-lore-changes/','/zh-cn/seraphine-lore-changes/','/ko-kr/seraphine-lore-changes/','/vi-vn/seraphine-lore-changes/']);
+  assert.deepEqual(languageDestinations('/skarner-dreamsong/').map(x=>x.href), ['/skarner-dreamsong/','/pt-br/','/es/','/zh-cn/','/ko-kr/','/vi-vn/']);
   assert.equal(translatedAlternates('/skarner-dreamsong/').length, 0);
-  assert.deepEqual(translatedAlternates('/seraphine-tbskyen/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR']);
-  assert.deepEqual(translatedAlternates('/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR']);
+  assert.deepEqual(translatedAlternates('/seraphine-tbskyen/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR','vi-VN']);
+  assert.deepEqual(translatedAlternates('/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR','vi-VN']);
 });

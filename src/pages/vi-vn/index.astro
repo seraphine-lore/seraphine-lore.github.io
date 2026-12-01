@@ -1,0 +1,186 @@
+---
+import VietnameseLayout from '../../layouts/VietnameseLayout.astro';
+const groups = [
+  {
+    "title": "Điều tra và thông tin sai lệch",
+    "links": [
+      [
+        "seraphine-lore-misinformation-investigation",
+        "Báo cáo điều tra đầy đủ"
+      ],
+      [
+        "seraphine-misinformation",
+        "Thông tin sai lệch về cốt truyện Seraphine đã lan truyền như thế nào"
+      ],
+      [
+        "seraphine-ai-misinformation",
+        "Thông tin sai lệch từ AI: Google và Claude"
+      ],
+      [
+        "seraphine-controversy",
+        "Vì sao Seraphine gây tranh cãi?"
+      ],
+      [
+        "seraphine-reddit-shadowban",
+        "Hạn chế hiển thị và bài đăng bị gỡ trên Reddit"
+      ],
+      [
+        "seraphine-player-harassment",
+        "Sáu năm người chơi bị quấy rối"
+      ],
+      [
+        "seraphine-misogyny",
+        "Kỳ thị phụ nữ và lăng mạ phân biệt giới tính"
+      ],
+      [
+        "seraphine-it-that-sings-skarner-custom-skin",
+        "It That Sings: hệ quả văn hóa của cuộc tranh cãi"
+      ]
+    ]
+  },
+  {
+    "title": "Cốt truyện gốc và nguồn sơ cấp",
+    "links": [
+      [
+        "seraphine-original-lore",
+        "Cốt truyện gốc của Seraphine (2020)"
+      ],
+      [
+        "seraphine-champion-insights",
+        "Champion Insights: lời giải thích ban đầu của nhà phát triển"
+      ],
+      [
+        "seraphine-voice-lines",
+        "Thoại gốc, khúc bi ca Brackern và lỗi đảm bảo chất lượng"
+      ],
+      [
+        "seraphine-champion-biography",
+        "Tiểu sử gốc của tướng"
+      ],
+      [
+        "seraphine-champion-theme-song",
+        "Nhạc chủ đề chính thức của tướng"
+      ],
+      [
+        "seraphine-personality",
+        "Tính cách và động cơ"
+      ],
+      [
+        "seraphine-standing-room-only",
+        "Standing Room Only: truyện ngắn gốc"
+      ],
+      [
+        "skarner-biography",
+        "Tiểu sử gốc của Skarner"
+      ],
+      [
+        "skarner-dreamsong",
+        "Dreamsong (2016): tiếng hát, chữa lành và người sống sót"
+      ],
+      [
+        "seraphine-brackern",
+        "Seraphine, Brackern và công nghệ Hextech"
+      ],
+      [
+        "seraphine-skarner",
+        "Seraphine và Skarner: tranh cãi ban đầu"
+      ],
+      [
+        "seraphine-helped-brackern-skarner",
+        "Seraphine đã giúp Brackern và Skarner như thế nào"
+      ],
+      [
+        "seraphine-skarner-brackern-retcon",
+        "#JusticeForSkarner và việc Riot thay đổi cốt truyện"
+      ],
+      [
+        "skarnerphine",
+        "Skarnerphine: mối liên hệ trong câu chuyện"
+      ],
+      [
+        "sources",
+        "Danh mục nguồn"
+      ],
+      [
+        "primary-source-archive",
+        "Kho lưu trữ nguồn sơ cấp lịch sử"
+      ]
+    ]
+  },
+  {
+    "title": "Kiểm tra bằng chứng video",
+    "links": [
+      [
+        "seraphine-youtube",
+        "Danh mục đầy đủ bằng chứng video YouTube"
+      ],
+      [
+        "seraphine-tbskyen",
+        "TBSkyen — báo cáo gốc"
+      ],
+      [
+        "seraphine-necrit",
+        "Necrit"
+      ],
+      [
+        "seraphine-nickyboi",
+        "NickyBoi"
+      ],
+      [
+        "seraphine-skooch",
+        "Skooch"
+      ],
+      [
+        "seraphine-proguides",
+        "ProGuides"
+      ],
+      [
+        "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
+        "Craisze — nhìn lại năm 2026"
+      ]
+    ]
+  },
+  {
+    "title": "Bối cảnh kinh doanh và ra mắt",
+    "links": [
+      [
+        "league-of-legends-business-model",
+        "Mô hình kinh doanh của Liên Minh Huyền Thoại"
+      ],
+      [
+        "seraphine-release-controversy",
+        "Seraphine ra mắt năm 2020"
+      ],
+      [
+        "seraphine-marketing-controversy",
+        "Tiếp thị, K/DA và trang phục"
+      ],
+      [
+        "seraphine-kda",
+        "K/DA Seraphine và Runeterra"
+      ],
+      [
+        "seraphine-wild-rift",
+        "Seraphine trong Tốc Chiến"
+      ],
+      [
+        "seraphine-vs-2xko",
+        "Seraphine và 2XKO: so sánh lượt xem"
+      ]
+    ]
+  }
+];
+---
+<VietnameseLayout title="Seraphine — Điều tra thông tin sai lệch" description="Hướng dẫn tiếng Việt về cuộc điều tra độc lập đối với cốt truyện gốc của Seraphine và Skarner, nguồn sơ cấp bị bỏ sót và tác động đối với người chơi." original="/">
+  <p>Ngày <strong>12 tháng 10 năm 2020</strong>, Riot công bố <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">Champion Insights: Seraphine</a> trên trang web chính thức của Liên Minh Huyền Thoại. Bài viết giải thích khả năng đồng cảm của Seraphine, mối liên hệ với tộc Brackern và sự khác biệt giữa không thể cứu họ và không quan tâm đến họ.</p>
+  <p>Cuộc điều tra đối chiếu tài liệu này với nội dung của các nhà sáng tạo, những thay đổi trong tiểu sử, sự lan truyền của các cách diễn giải qua công cụ tìm kiếm và AI, cũng như lời kể của người chơi từng bị quấy rối. Các tài liệu tiếng Anh gốc được bảo tồn để kiểm chứng độc lập.</p>
+  <h2>Nội dung tiếng Việt</h2>
+  <ul>
+    <li><a href="/vi-vn/tbskyen/">TBSkyen — tóm tắt nhiệm vụ điều tra, bảy video và phân tích bằng chứng</a></li>
+    <li><a href="/vi-vn/seraphine-lore-changes/">Sáu thay đổi trong tiểu sử — đối chiếu Anh–Việt</a></li>
+  </ul>
+  <h2>Toàn bộ kho nghiên cứu</h2>
+  <p>Các liên kết dưới đây dẫn đến bản gốc tiếng Anh. Bạn có thể dùng chức năng dịch trang của trình duyệt. Bản dịch tự động có thể làm thay đổi sắc thái của lời trích dẫn và thuật ngữ chuyên môn; hãy kiểm tra nguyên văn khi xem xét bằng chứng.</p>
+  {groups.map(group => <section><h3>{group.title}</h3><ul>{group.links.map(([slug,label]) => <li><a href={'/' + slug + '/'}>{label}</a> <span class="pt-original">(tiếng Anh)</span></li>)}</ul></section>)}
+</VietnameseLayout>
+<style>.pt-original { color:#b9c3cc; font-size:.75rem; }</style>

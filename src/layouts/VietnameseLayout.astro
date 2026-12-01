@@ -1,0 +1,77 @@
+---
+import '../styles/global.css';
+import LanguageSelector from '../components/LanguageSelector.astro';
+import { translatedAlternates } from '../lib/locales.mjs';
+interface Meta { title: string; description: string; original: string }
+interface Props extends Partial<Meta> { frontmatter?: Meta }
+const { frontmatter, ...props } = Astro.props;
+const { title = 'Điều tra cốt truyện Seraphine', description = '', original = '/' } = frontmatter ?? props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=vi';
+const sourceUrl = new URL(original, Astro.site).href;
+---
+<!doctype html>
+<html lang="vi-VN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#080e19" />
+    <title>{title} | HUNTtheTRUTH</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {translatedAlternates(original).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:image" content={new URL('/og/home.png', Astro.site).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="article">
+    <a class="skip-link" href="#main">Chuyển đến nội dung</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="wordmark" href="/vi-vn/">✧ HUNTtheTRUTH</a>
+        <nav class="topnav" aria-label="Điều hướng chính">
+          <a href="/vi-vn/">Trang chủ</a>
+          <a href="/vi-vn/tbskyen/">TBSkyen</a>
+          <a href="/vi-vn/seraphine-lore-changes/">Sáu thay đổi</a>
+          <a href="/sources/" lang="en-GB">Nguồn (tiếng Anh)</a>
+        </nav>
+        <LanguageSelector locale="vi-VN" original={original} />
+      </div>
+    </header>
+    <main id="main">
+      <header class="simple-hero">
+        <div class="container narrow">
+          <p class="eyebrow">ĐIỀU TRA ĐỘC LẬP · TIẾNG VIỆT</p>
+          <h1>{title}</h1>
+          <p>{description}</p>
+        </div>
+      </header>
+      <article class="container narrow article-body pt-content">
+        <slot />
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="container narrow">
+        <h2>Nguồn và bản dịch</h2>
+        <p>Bản dịch tiếng Việt nhằm hỗ trợ người đọc, không thay thế nguyên văn. Các tài liệu còn lại được cung cấp bằng tiếng Anh. Bạn có thể dùng chức năng dịch trang của trình duyệt hoặc nhập địa chỉ trang vào <a href={translateHelp} target="_blank" rel="noopener noreferrer">Google Dịch (trang web)</a>.</p>
+        <p>Nguyên văn tiếng Anh: <a href={original} lang="en-GB">{sourceUrl}</a></p>
+        <p><a href="/vi-vn/">Quay lại hướng dẫn tiếng Việt</a> · <a href="/">Trang chủ tiếng Anh</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
+<style>
+  .pt-content { padding-block: 36px 80px; overflow-wrap: anywhere; }
+  .pt-content :global(h2) { font-size: clamp(1.75rem, 4vw, 2.7rem); margin-top: 2rem; }
+  .pt-content :global(h3) { color: var(--gold-pale); margin-top: 1.8rem; font-size: 1.4rem; }
+  .pt-content :global(h4) { color: var(--gold-pale); font-size: 1.13rem; }
+  .pt-content :global(li) { margin-block: .45rem; }
+  .pt-content :global(a) { text-decoration: underline; text-underline-offset: .2em; }
+  .footer p { overflow-wrap: anywhere; }
+</style>
