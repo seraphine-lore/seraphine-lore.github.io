@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-01
 
+- Add Korean (ko-KR) research guide, timestamped TBSkyen mission summary and bilingual six-revision comparison; extend locale selector, browser suggestions and routing tests. Preserve original evidence routes, all timestamp references and seven player-harassment URLs. Remaining English reports retain their original content.
+
 - Add Simplified Chinese (zh-CN) reading hub, translated TBSkyen mission and bilingual six-revision comparison. Extend shared locale selector, browser suggestions and translated-guide alternate metadata; retain en-GB fallback and manual selection. Preserve all mission timestamps and harassment URLs. Extend locale tests. Untranslated articles remain linked to English originals.
 
 - Expand Spanish TBSkyen digest into a translation of the published Portuguese mission, retaining the seven video records, all timestamp ranges, six before-and-after revisions and seven player-harassment source URLs. Add reciprocal alternate links between the Spanish and Portuguese mission texts and run locale routing tests during the Pages build.

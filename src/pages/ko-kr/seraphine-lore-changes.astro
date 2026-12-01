@@ -1,0 +1,81 @@
+---
+import KoreanLayout from '../../layouts/KoreanLayout.astro';
+const rows = [
+  {
+    "id": 1,
+    "title": "수정의 목소리",
+    "before": "The voice was kind.",
+    "after": "Though hard to hear, and harder to comprehend, the voice was kind.",
+    "beforeKo": "그 목소리는 다정했다.",
+    "afterKo": "듣기도 어려웠고 이해하기는 더 어려웠지만, 그 목소리는 다정했다.",
+    "coverage": "제시함 — 17:31–17:39.",
+    "significance": "이해 능력의 한계를 명시하면서 목소리의 선의를 유지한다."
+  },
+  {
+    "id": 2,
+    "title": "의사소통의 명확성",
+    "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+    "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…",
+    "beforeKo": "그 목소리는 세라핀이 관중과 공명하는 방법을 이해하도록 도왔다…",
+    "afterKo": "그 목소리는 명확하게 말하는 일이 드물었지만, 세라핀은 관중과 공명하는 방법을 이해하도록 도와주는 그 영향력을 느꼈다…",
+    "coverage": "제시함 — 17:39–17:57.",
+    "significance": "정서적 영향과 명시적 의사소통 및 상세한 지식을 구분한다."
+  },
+  {
+    "id": 3,
+    "title": "브래컨의 고통과 방치된 증오",
+    "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+    "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.",
+    "beforeKo": "그녀의 마법공학 수정 속 목소리는 증오를 방치하면 어떤 결과가 생길 수 있는지 이야기했다.",
+    "afterKo": "그녀의 마법공학 수정은 증오를 방치하면 어떤 결과가 생길 수 있는지 애가를 불렀다.",
+    "coverage": "누락함.",
+    "significance": "말에서 애가로 변경하여 노래로 소통하는 브래컨의 기존 설정과 연결한다."
+  },
+  {
+    "id": 4,
+    "title": "무대 개조",
+    "before": "they repurposed the crystal to power its opposite",
+    "after": "they gave the crystal a new home in its opposite",
+    "beforeKo": "그들은 그 수정을 반대 성격의 장치에 동력을 공급하도록 재활용했다",
+    "afterKo": "그들은 그 수정에 반대 성격의 장치 안에 새 보금자리를 마련해 주었다",
+    "coverage": "제시함 — 17:57–18:57.",
+    "significance": "수정과 무대 장치의 관계에 대한 서술을 변경한다."
+  },
+  {
+    "id": 5,
+    "title": "수정의 목소리를 듣고자 하는 희망",
+    "before": null,
+    "after": "Seraphine hoped the crystal’s voice would be among them.",
+    "beforeKo": "해당 문장 없음.",
+    "afterKo": "세라핀은 그중에 수정의 목소리도 있기를 바랐다.",
+    "coverage": "누락함.",
+    "significance": "수정의 목소리를 계속 듣고자 하는 바람을 명시한다."
+  },
+  {
+    "id": 6,
+    "title": "근본적인 동기",
+    "before": "because to her, everyone matters—especially those who are struggling.",
+    "after": "because to her, everyone deserves to be heard—especially those who are struggling.",
+    "beforeKo": "그녀에게는 모든 사람이 소중하기 때문이다. 특히 어려움을 겪는 사람들은 더욱 그렇다.",
+    "afterKo": "그녀에게는 모든 사람의 목소리가 들릴 가치가 있기 때문이다. 특히 어려움을 겪는 사람들은 더욱 그렇다.",
+    "coverage": "누락함.",
+    "significance": "경청과 타인의 목소리가 들리게 하는 주제를 강화한다."
+  }
+];
+---
+<KoreanLayout title="세라핀 — 2020년 배경 이야기의 여섯 가지 수정 사항" description="2020년 10월 13일과 29일의 한영 대조 및 2021년 1월 27일 TBSkyen 영상의 검토 범위." original="/seraphine-lore-changes/">
+  <p>영어 발췌문은 조사에 기록된 수정 내용을 보존합니다. 한국어는 이해를 돕기 위한 번역이며 라이엇의 공식 한국어 현지화 문구가 아닙니다. 말줄임표는 원문이 이어진다는 뜻입니다.</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>수정 사항 {row.id} — {row.title}</h2>
+    <h3>원문 — 2020년 10월 13일</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforeKo}</p>
+    <h3>수정본 — 2020년 10월 29일</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterKo}</p>
+    <p><strong>TBSkyen: {row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>비교 결과</h2>
+  <p>세 가지 수정 사항(1, 2, 4)을 제시하고 세 가지(3, 5, 6)를 누락했습니다. 비교 검토율은 50%입니다. 영상은 배경 이야기 수정 90일 후 공개됐습니다.</p>
+  <p><a href="/seraphine-lore-changes/">영어 원문 기록</a> · <a href="/ko-kr/tbskyen/">한국어 조사 임무</a> · <a href="/primary-source-archive/">1차 자료 보관소</a></p>
+</KoreanLayout>

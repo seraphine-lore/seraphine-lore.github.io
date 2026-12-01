@@ -1,0 +1,77 @@
+---
+import '../styles/global.css';
+import LanguageSelector from '../components/LanguageSelector.astro';
+import { translatedAlternates } from '../lib/locales.mjs';
+interface Meta { title: string; description: string; original: string }
+interface Props extends Partial<Meta> { frontmatter?: Meta }
+const { frontmatter, ...props } = Astro.props;
+const { title = '세라핀 배경 이야기 조사', description = '', original = '/' } = frontmatter ?? props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=ko';
+const sourceUrl = new URL(original, Astro.site).href;
+---
+<!doctype html>
+<html lang="ko-KR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#080e19" />
+    <title>{title} | HUNTtheTRUTH</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {translatedAlternates(original).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:image" content={new URL('/og/home.png', Astro.site).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="article">
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="wordmark" href="/ko-kr/">✧ HUNTtheTRUTH</a>
+        <nav class="topnav" aria-label="주 메뉴">
+          <a href="/ko-kr/">홈</a>
+          <a href="/ko-kr/tbskyen/">TBSkyen</a>
+          <a href="/ko-kr/seraphine-lore-changes/">여섯 가지 수정 사항</a>
+          <a href="/sources/" lang="en-GB">출처 (영어)</a>
+        </nav>
+        <LanguageSelector locale="ko-KR" original={original} />
+      </div>
+    </header>
+    <main id="main">
+      <header class="simple-hero">
+        <div class="container narrow">
+          <p class="eyebrow">독립 조사 · 한국어</p>
+          <h1>{title}</h1>
+          <p>{description}</p>
+        </div>
+      </header>
+      <article class="container narrow article-body pt-content">
+        <slot />
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="container narrow">
+        <h2>출처 및 번역</h2>
+        <p>한국어 번역은 이해를 돕기 위한 것으로 원문을 대체하지 않습니다. 나머지 자료는 영어로 제공되며 브라우저의 페이지 번역 기능 또는 <a href={translateHelp} target="_blank" rel="noopener noreferrer">Google 번역(웹사이트)</a>에 페이지 주소를 입력해 읽을 수 있습니다.</p>
+        <p>영어 원문: <a href={original} lang="en-GB">{sourceUrl}</a></p>
+        <p><a href="/ko-kr/">한국어 안내로 돌아가기</a> · <a href="/">영어 홈페이지</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
+<style>
+  .pt-content { padding-block: 36px 80px; overflow-wrap: anywhere; }
+  .pt-content :global(h2) { font-size: clamp(1.75rem, 4vw, 2.7rem); margin-top: 2rem; }
+  .pt-content :global(h3) { color: var(--gold-pale); margin-top: 1.8rem; font-size: 1.4rem; }
+  .pt-content :global(h4) { color: var(--gold-pale); font-size: 1.13rem; }
+  .pt-content :global(li) { margin-block: .45rem; }
+  .pt-content :global(a) { text-decoration: underline; text-underline-offset: .2em; }
+  .footer p { overflow-wrap: anywhere; }
+</style>
