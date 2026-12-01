@@ -10,11 +10,9 @@ An independent, source-led investigation by a cross-functional product team span
 
 **The treatment of real, sentient players is a central issue in this investigation.** Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 acknowledgement of his perceived contribution to the hate cycle reinforce the importance of investigating the source material behind the controversy.
 
-**[Read the Seraphine player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)**
-
 **Misogyny and gendered abuse:** October 2020 community objections, subsequent first-hand reports of sexist abuse and a late November 2026 SkarnerMains screenshot document recurring gendered hostility. [Dedicated misogyny evidence register](https://seraphine-lore.github.io/seraphine-misogyny/) · [Screenshot provenance](https://seraphine-lore.github.io/OSINT/misogyny/manifest.json).
 
-**Persistent community hostility and cultural legacy:** the June 2021 Seraphine–Skarner horror artwork received punitive community interpretations and international media coverage. In November 2026, the creator of the custom Skarner skin *It That Sings* expressly identified that artwork as a principal reference. The Reddit skin post displayed a net score of +512. [Full case study](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT manifest](https://seraphine-lore.github.io/OSINT/community-culture/manifest.json). This evidence of cultural propagation is distinct from direct player harassment.
+**Persistent community hostility and cultural legacy:** the June 2021 Seraphine–Skarner horror artwork received punitive community interpretations and international media coverage. In November 2026, the creator of the custom Skarner skin *It That Sings* expressly identified that artwork as a principal reference. The Reddit skin post displayed a net score of +512. [It That Sings — cultural propagation case study](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT manifest](https://seraphine-lore.github.io/OSINT/community-culture/manifest.json). This evidence of cultural propagation is distinct from direct player harassment.
 
 ## Background context — League of Legends, Wild Rift and the mobile gaming market
 
@@ -75,7 +73,7 @@ The investigation distinguishes commercial strategy, gameplay criticism and Riot
 
 For scale, the original 12-video Seraphine sample accumulated approximately 5.74 million views. The comparative 14-video sample examining the end of active development of 2XKO, Riot's standalone fighting game, accumulated approximately 912,333 views. The sampled controversy surrounding one optional playable character therefore attracted approximately 6.29 times the recorded views of coverage concerning an entire game's development, across different accumulation periods.
 
-**Further reading:** [League's business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Wild Rift and Mobile Legends competition](https://seraphine-lore.github.io/seraphine-wild-rift/) · [Marketing controversy](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) · [2XKO audience comparison](https://seraphine-lore.github.io/seraphine-vs-2xko/)
+**Related research:** [League's business model](https://seraphine-lore.github.io/league-of-legends-business-model/) · [Wild Rift and Mobile Legends competition](https://seraphine-lore.github.io/seraphine-wild-rift/) · [Marketing controversy](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Release chronology](https://seraphine-lore.github.io/seraphine-release-controversy/) · [2XKO audience comparison](https://seraphine-lore.github.io/seraphine-vs-2xko/)
 
 **Primary sources:** [Riot — Wild Rift regional open beta](https://wildrift.leagueoflegends.com/en-us/news/game-updates/welcome-to-regional-open-beta/) · [Riot — Wild Rift patch 1.0](https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-1-0/) · [Riot — Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Riot — K/DA ALL OUT Seraphine Ultimate skin explainer](https://www.leagueoflegends.com/en-us/news/game-updates/k-da-all-out-seraphine-ultimate-skin-explainer/) · [Moonton — company history](https://en.moonton.com/about/index.html)
 
@@ -91,7 +89,7 @@ For scale, the original 12-video Seraphine sample accumulated approximately 5.74
 | Audience comparison | Original Seraphine sample: approximately 6.29× the expanded 2XKO sample |
 | Technical delivery | Astro static research website, generated evidence pages, shared evidence components, GitHub Actions and GitHub Pages |
 
-[Explore the interactive influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix).
+[Interactive influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix).
 
 ## Established findings
 
@@ -252,7 +250,7 @@ The investigation applies historical source comparison, OSINT, timestamped video
 
 Evidence is organised by source, publication date, relevant timestamp, quotation and historical version. Dependent sources are identified to avoid counting repeated interpretations as independent corroboration. Engagement figures are cumulative snapshots; the original 2020 sample is recorded separately from later videos.
 
-## Explore the evidence
+## Evidence directory
 
 | Research area | Page |
 | --- | --- |
