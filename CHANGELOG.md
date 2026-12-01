@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-01
 
+- Replace the pending Indonesia holiday-post exhibit with the supplied privacy-cropped version; update source filename, dimensions, SHA-256 hashes and article references while retaining the public PNG path and permanent anchor.
+
 - Register the unrelated r/indonesia holiday-post removal capture at 17:14, enclosed in the 17:15 follow-up conversation with Wombat_7379; add permanent finding anchor, screenshot provenance and verified original/converted hashes. Account-help filter removal remains a reported incident; no new account inspection result is shown. PNG pending upload.
 
 - Add Brazilian Portuguese reading hub, translated TBSkyen mission text and bilingual six-revision comparison; expose the Portuguese entry point in shared navigation. Original English routes and evidence remain unchanged. Untranslated articles are identified as English; external automatic translation is optional. The mission translation excludes personal-background documentation and does not represent a full translation of the English consolidated report.

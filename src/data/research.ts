@@ -306,12 +306,12 @@ export const pages: ResearchPage[] = [
           "At 17:15 on 1 December 2026 (device time, UTC+7 context), a direct-message capture with community contributor Wombat_7379 records a further removal incident outside the lore investigation. The embedded 17:14 screenshot shows the r/indonesia post <q>Terima Kasih Indonesia. 10 times + here, never boring.</q> with a red Removed indicator and a displayed age of one minute, alongside a notification that media processing had completed.",
           "The post expresses appreciation for Indonesia and describes the investigator's holiday experiences. Its subject differs materially from the DreamSONG correction posts removed earlier that day. The investigator also reports that a separate account-help post asking about Premium messaging and posting limits was removed by filters; the notification for that separate incident is not visible in this capture.",
           "The investigator requests another account inspection from Wombat_7379, who previously reported finding no apparent spam in the profile. No response to this new request is shown. The capture establishes another post-level removal across unrelated subject matter; it does not identify the technical trigger, confirm a new account-level shadowban, or establish deliberate targeting of the investigation.",
-          "Original file: 1000294708.png. <a href=\"/OSINT/reddit-moderation/manifest.json\">Screenshot provenance manifest</a>."
+          "Privacy-cropped source file: 1000294721.jpg. <a href=\"/OSINT/reddit-moderation/manifest.json\">Screenshot provenance manifest</a>."
         ],
         "image": {
           "src": "/OSINT/reddit-moderation/indonesia-holiday-post-removed-wombat-7379-chat.png",
           "alt": "Direct-message capture showing an Indonesia holiday appreciation post marked Removed at one minute old and a request for another account inspection.",
-          "caption": "r/indonesia · embedded screenshot 17:14 · enclosing conversation captured 1 December 2026, 17:15 (device time) · original 1000294708.png."
+          "caption": "r/indonesia · embedded screenshot 17:14 · enclosing conversation captured 1 December 2026, 17:15 (device time) · privacy-cropped source 1000294721.jpg."
         }
       },
       {
