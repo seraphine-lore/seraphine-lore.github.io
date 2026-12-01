@@ -145,6 +145,36 @@
       "occurrence": 1,
       "id": "finding-building-community-contributor-achievements",
       "legacy": 18
+    },
+    {
+      "heading": "1 December 2026 — further subreddit moderation and removal evidence",
+      "occurrence": 1,
+      "id": "finding-1-december-2026-further-subreddit-moderation-and-removal-evidence",
+      "legacy": 19
+    },
+    {
+      "heading": "r/SkarnerMains — DreamSONG post removal indicator",
+      "occurrence": 1,
+      "id": "finding-r-skarnermains-dreamsong-post-removal-indicator",
+      "legacy": 20
+    },
+    {
+      "heading": "r/loreofleague — DreamSONG post removal indicator",
+      "occurrence": 1,
+      "id": "finding-r-loreofleague-dreamsong-post-removal-indicator",
+      "legacy": 21
+    },
+    {
+      "heading": "r/loreofleague — modmail: removed post about lore",
+      "occurrence": 1,
+      "id": "finding-r-loreofleague-modmail-removed-post-about-lore",
+      "legacy": 22
+    },
+    {
+      "heading": "r/SkarnerMains — modmail: censorship",
+      "occurrence": 1,
+      "id": "finding-r-skarnermains-modmail-censorship",
+      "legacy": 23
     }
   ],
   "skarner-dreamsong": [

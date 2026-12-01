@@ -295,11 +295,97 @@ export const pages: ResearchPage[] = [
   {
     slug: 'seraphine-reddit-shadowban',
     title: 'Reddit Shadowban Case Study: Seraphine Lore Corrections and Removed Posts (2026)',
-    description: 'A dated OSINT case study of recurring Reddit account restrictions, removed posts, contributor history and evidence-based Seraphine lore corrections in November 2026.',
-    eyebrow: 'PLATFORM VISIBILITY · NOVEMBER 2026',
+    description: 'A dated OSINT case study of recurring Reddit account restrictions, removed posts, contributor history and evidence-based Seraphine lore corrections in November–December 2026.',
+    eyebrow: 'PLATFORM VISIBILITY · NOVEMBER–DECEMBER 2026',
     lead: "A community contributor, Wombat_7379, inspected the investigator’s Reddit profile using a third-party service and reported finding no apparent spam: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q> <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Read the original r/ShadowBan discussion</a>. The investigator reports two account restrictions in November 2026, despite a High Contributor Quality Score and prior community engagement. The restrictions interrupted dissemination of source-based corrections.",
     featuredImage: {"src":"/OSINT/reddit-shadowban/community-profile-inspection.png","alt":"Wombat_7379’s third-party profile inspection reporting no apparent spam.","caption":"Featured evidence — Wombat_7379’s profile inspection in the original r/ShadowBan discussion. Original attachment 1000293697.png."},
     sections: [
+      {
+  "heading": "1 December 2026 — further subreddit moderation and removal evidence",
+  "paragraphs": [
+    "Four captures from 1 December 2026, following the earlier reported account restoration, document separate post-level removal indicators in r/SkarnerMains and r/loreofleague and subsequent requests for explanations. Both posts carry the title <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> and reproduce a screenshot of the gendered-insult post examined in the <a href=\"/seraphine-misogyny/\">misogyny evidence register</a>.",
+    "At 11:15, the r/SkarnerMains post was displayed as five minutes old and the r/loreofleague post as 43 minutes old. Both displayed a red removal indicator. The latter displayed 258 views. The embedded 10:29 screenshot showed the earlier <a href=\"https://www.reddit.com/r/SkarnerMains/s/RMLnQtxAzL\">SkarnerMains meme</a> at a displayed score of five and two comments. This is a captured contrast in post visibility, not proof of the reason or mechanism of removal.",
+    "The investigator requested rule-based explanations in both communities and offered to tailor the posts. No moderator reply is visible in the 11:16 captures. The removal reasons and whether the removals were manual or automated are undetermined. These post-level events are logged separately from the prior account-level restrictions.",
+    "<a href=\"/OSINT/reddit-moderation/manifest.json\">Moderation screenshot provenance manifest</a>."
+  ],
+  "table": {
+    "headers": [
+      "Community",
+      "Capture",
+      "Evidence"
+    ],
+    "rows": [
+      [
+        "r/SkarnerMains",
+        "1000294584.png · 11:15",
+        "Profile shows greyed title and red removal indicator. The embedded screenshot displays the earlier gendered-insult post at 10:29 with score 5 and two comments."
+      ],
+      [
+        "r/loreofleague",
+        "1000294585.png · 11:15",
+        "Profile shows greyed title and red removal indicator; 258 views visible. The same embedded screenshot is used."
+      ],
+      [
+        "r/loreofleague",
+        "1000294586.png · 11:16",
+        "Investigator asks for the removal reason with reference to rules and offers to tailor the post, including removing the image. No moderator response visible."
+      ],
+      [
+        "r/SkarnerMains",
+        "1000294587.png · 11:16",
+        "Investigator requests a rule-based explanation of the removal and offers to tailor the post. No moderator response visible."
+      ]
+    ]
+  }
+},
+      {
+  "heading": "r/SkarnerMains — DreamSONG post removal indicator",
+  "paragraphs": [
+    "Profile shows greyed title and red removal indicator. The embedded screenshot displays the earlier gendered-insult post at 10:29 with score 5 and two comments.",
+    "Original file: 1000294584.png. Capture: 1 December 2026, 11:15 (device time)."
+  ],
+  "image": {
+    "src": "/OSINT/reddit-moderation/skarnermains-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.webp",
+    "alt": "Profile shows greyed title and red removal indicator. The embedded screenshot displays the earlier gendered-insult post at 10:29 with score 5 and two comments.",
+    "caption": "r/SkarnerMains · 1 December 2026, 11:15 · 1000294584.png"
+  }
+},
+      {
+  "heading": "r/loreofleague — DreamSONG post removal indicator",
+  "paragraphs": [
+    "Profile shows greyed title and red removal indicator; 258 views visible. The same embedded screenshot is used.",
+    "Original file: 1000294585.png. Capture: 1 December 2026, 11:15 (device time)."
+  ],
+  "image": {
+    "src": "/OSINT/reddit-moderation/loreofleague-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.webp",
+    "alt": "Profile shows greyed title and red removal indicator; 258 views visible. The same embedded screenshot is used.",
+    "caption": "r/loreofleague · 1 December 2026, 11:15 · 1000294585.png"
+  }
+},
+      {
+  "heading": "r/loreofleague — modmail: removed post about lore",
+  "paragraphs": [
+    "Investigator asks for the removal reason with reference to rules and offers to tailor the post, including removing the image. No moderator response visible.",
+    "Original file: 1000294586.png. Capture: 1 December 2026, 11:16 (device time)."
+  ],
+  "image": {
+    "src": "/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore.webp",
+    "alt": "Investigator asks for the removal reason with reference to rules and offers to tailor the post, including removing the image. No moderator response visible.",
+    "caption": "r/loreofleague · 1 December 2026, 11:16 · 1000294586.png"
+  }
+},
+      {
+  "heading": "r/SkarnerMains — modmail: censorship",
+  "paragraphs": [
+    "Investigator requests a rule-based explanation of the removal and offers to tailor the post. No moderator response visible.",
+    "Original file: 1000294587.png. Capture: 1 December 2026, 11:16 (device time)."
+  ],
+  "image": {
+    "src": "/OSINT/reddit-moderation/skarnermains-modmail-censorship.webp",
+    "alt": "Investigator requests a rule-based explanation of the removal and offers to tailor the post. No moderator response visible.",
+    "caption": "r/SkarnerMains · 1 December 2026, 11:16 · 1000294587.png"
+  }
+},
       {
         "heading": "The irony — evidence-based corrections lose visibility",
         "paragraphs": [

@@ -1,0 +1,71 @@
+{
+  "description": "1 December 2026 Reddit post-level moderation evidence; device times as displayed, UTC+7 context. Original WebP bytes retained; screenshot binaries pending upload. No original post permalinks supplied for the removed posts.",
+  "relatedSource": "https://www.reddit.com/r/SkarnerMains/s/RMLnQtxAzL",
+  "captures": [
+    {
+      "originalFilename": "1000294584.png",
+      "filename": "skarnermains-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.webp",
+      "subreddit": "r/SkarnerMains",
+      "title": "Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.",
+      "type": "post",
+      "captureDate": "2026-12-01",
+      "deviceTime": "11:15",
+      "displayedAge": "5m",
+      "displayedScore": 1,
+      "displayedCommentCount": 0,
+      "sha256": "e2460863502efdbdf7311c476bb3b6dc3ed83913f9aaa61698df010b5ca21fc8",
+      "observation": "Profile shows greyed title and red removal indicator. The embedded screenshot displays the earlier gendered-insult post at 10:29 with score 5 and two comments.",
+      "format": "WebP",
+      "path": "public/OSINT/reddit-moderation/skarnermains-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.webp",
+      "uploadStatus": "pending"
+    },
+    {
+      "originalFilename": "1000294585.png",
+      "filename": "loreofleague-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.webp",
+      "subreddit": "r/loreofleague",
+      "title": "Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.",
+      "type": "post",
+      "captureDate": "2026-12-01",
+      "deviceTime": "11:15",
+      "displayedAge": "43m",
+      "displayedScore": 1,
+      "displayedCommentCount": 1,
+      "displayedViews": 258,
+      "sha256": "af89624c6b849fa9dbd385ac072ea0baf56065e5f0b7261ca2354020b95abf87",
+      "observation": "Profile shows greyed title and red removal indicator; 258 views visible. The same embedded screenshot is used.",
+      "format": "WebP",
+      "path": "public/OSINT/reddit-moderation/loreofleague-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.webp",
+      "uploadStatus": "pending"
+    },
+    {
+      "originalFilename": "1000294586.png",
+      "filename": "loreofleague-modmail-removed-post-about-lore.webp",
+      "subreddit": "r/loreofleague",
+      "title": "removed post about lore",
+      "type": "modmail",
+      "captureDate": "2026-12-01",
+      "deviceTime": "11:16",
+      "messageTime": "11:10",
+      "sha256": "ad0c4946b015e1fd75154082790f2b96982f12509ad7aece952d33aeb958727a",
+      "observation": "Investigator asks for the removal reason with reference to rules and offers to tailor the post, including removing the image. No moderator response visible.",
+      "format": "WebP",
+      "path": "public/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore.webp",
+      "uploadStatus": "pending"
+    },
+    {
+      "originalFilename": "1000294587.png",
+      "filename": "skarnermains-modmail-censorship.webp",
+      "subreddit": "r/SkarnerMains",
+      "title": "censorship",
+      "type": "modmail",
+      "captureDate": "2026-12-01",
+      "deviceTime": "11:16",
+      "messageTime": "11:12",
+      "sha256": "0bdcba0a8d30ed2619d544f753f0fdf9b29fe7f14e4c653e8b9e285ef1fc3ad2",
+      "observation": "Investigator requests a rule-based explanation of the removal and offers to tailor the post. No moderator response visible.",
+      "format": "WebP",
+      "path": "public/OSINT/reddit-moderation/skarnermains-modmail-censorship.webp",
+      "uploadStatus": "pending"
+    }
+  ]
+}
