@@ -1,0 +1,81 @@
+---
+import TurkishLayout from '../../layouts/TurkishLayout.astro';
+const rows = [
+  {
+    "id": 1,
+    "title": "Kristalin sesi",
+    "before": "The voice was kind.",
+    "after": "Though hard to hear, and harder to comprehend, the voice was kind.",
+    "beforeTr": "Ses şefkatliydi.",
+    "afterTr": "Duyması zor, anlaması daha da zor olsa da ses şefkatliydi.",
+    "coverage": "Sunuldu — 17:31–17:39.",
+    "significance": "Sesin iyi niyetini korurken Seraphine'in anlama yeteneğinin sınırlarını açıklar."
+  },
+  {
+    "id": 2,
+    "title": "İletişimin açıklığı",
+    "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+    "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…",
+    "beforeTr": "Ses, Seraphine'in bir kalabalıkla nasıl uyum yakalayacağını anlamasına yardımcı oldu…",
+    "afterTr": "Ses nadiren açıkça konuşuyordu ama Seraphine, kalabalıkla nasıl uyum yakalayacağını anlamasına yardımcı olan etkisini hissediyordu…",
+    "coverage": "Sunuldu — 17:39–17:57.",
+    "significance": "Duygusal etkiyi açık iletişimden ve ayrıntılı bilgiden ayırır."
+  },
+  {
+    "id": 3,
+    "title": "Brackern'ın acısı ve dizginlenmeyen nefret",
+    "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+    "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.",
+    "beforeTr": "Hextech kristalindeki ses, dizginlenmeyen nefretin nelere yol açabileceğini anlatmıştı.",
+    "afterTr": "Hextech kristali, dizginlenmeyen nefretin nelere yol açabileceğine dair bir ağıt söylemişti.",
+    "coverage": "Atlandı.",
+    "significance": "Konuşmanın yerini ağıt alır; Brackern'ın şarkıyla iletişim kurduğu mevcut hikâyeyle bağlantı kurulur."
+  },
+  {
+    "id": 4,
+    "title": "Sahnenin dönüşümü",
+    "before": "they repurposed the crystal to power its opposite",
+    "after": "they gave the crystal a new home in its opposite",
+    "beforeTr": "kristali, zıttına güç sağlamak için yeniden kullandılar",
+    "afterTr": "kristale, zıttının içinde yeni bir yuva verdiler",
+    "coverage": "Sunuldu — 17:57–18:57.",
+    "significance": "Kristal ile sahne düzeneği arasındaki ilişkinin anlatımını değiştirir."
+  },
+  {
+    "id": 5,
+    "title": "Kristalin sesini duyma umudu",
+    "before": null,
+    "after": "Seraphine hoped the crystal’s voice would be among them.",
+    "beforeTr": "Karşılık gelen bir cümle yok.",
+    "afterTr": "Seraphine, kristalin sesinin de onların arasında olmasını umuyordu.",
+    "coverage": "Atlandı.",
+    "significance": "Kristalin sesini duymaya devam etme isteğini açıkça belirtir."
+  },
+  {
+    "id": 6,
+    "title": "Temel motivasyon",
+    "before": "because to her, everyone matters—especially those who are struggling.",
+    "after": "because to her, everyone deserves to be heard—especially those who are struggling.",
+    "beforeTr": "çünkü onun için herkes önemliydi — özellikle de zorluk yaşayanlar.",
+    "afterTr": "çünkü ona göre herkes duyulmayı hak ediyordu — özellikle de zorluk yaşayanlar.",
+    "coverage": "Atlandı.",
+    "significance": "Dinleme ve başkalarının sesini duyurma temasını güçlendirir."
+  }
+];
+---
+<TurkishLayout title="Seraphine — 2020 biyografisindeki altı değişiklik" description="13 ve 29 Ekim 2020 metinlerinin İngilizce-Türkçe karşılaştırması ve TBSkyen'in 27 Ocak 2021 tarihli incelemesinin kapsamı." original="/seraphine-lore-changes/">
+  <p>İngilizce alıntılar incelemenin değişiklik kaydındaki özgün ifadeleri korur. Türkçe metin okumayı kolaylaştıran bir çeviridir; Riot'un resmî Türkçe yerelleştirmesi değildir. Üç nokta özgün metnin devam ettiğini belirtir.</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>Değişiklik {row.id} — {row.title}</h2>
+    <h3>Özgün metin — 13 Ekim 2020</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforeTr}</p>
+    <h3>Güncellenmiş metin — 29 Ekim 2020</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterTr}</p>
+    <p><strong>TBSkyen: {row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>Karşılaştırma sonucu</h2>
+  <p>Üç değişiklik sunuldu (1, 2, 4), üç değişiklik atlandı (3, 5, 6). Karşılaştırma kapsamı %50'dir. Video biyografinin güncellenmesinden 90 gün sonra yayımlandı.</p>
+  <p><a href="/seraphine-lore-changes/">İngilizce özgün kayıt</a> · <a href="/tr-tr/tbskyen/">Türkçe inceleme özeti</a> · <a href="/primary-source-archive/">Birincil kaynak arşivi</a></p>
+</TurkishLayout>

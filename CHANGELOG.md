@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-01
 
+- Add Turkish (tr-TR) research guide, timestamped TBSkyen mission summary and bilingual six-revision comparison. Extend language selector, locale suggestions and routing tests; preserve all timestamp references and seven player-harassment URLs. Remaining articles continue to link to their English originals; full multilingual navigation and article translation are deferred.
+
 - Add Vietnamese (vi-VN) research guide, translated timestamped TBSkyen mission summary and bilingual six-revision comparison; extend shared language selector, browser suggestions and locale tests. Preserve all timestamp references and seven player-harassment URLs, with English originals unchanged.
 
 - Add Korean (ko-KR) research guide, timestamped TBSkyen mission summary and bilingual six-revision comparison; extend locale selector, browser suggestions and routing tests. Preserve original evidence routes, all timestamp references and seven player-harassment URLs. Remaining English reports retain their original content.
