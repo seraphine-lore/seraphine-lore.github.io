@@ -8,6 +8,7 @@ export const languages = [
   { code: 'tr-TR', label: 'Türkçe', short: 'TR', home: '/tr-tr/' },
   { code: 'fr-FR', label: 'Français', short: 'FR', home: '/fr-fr/' },
   { code: 'de-DE', label: 'Deutsch', short: 'DE', home: '/de-de/' },
+  { code: 'pl-PL', label: 'Polski', short: 'PL', home: '/pl-pl/' },
 ];
 
 export function preferredLocale(locales = []) {
@@ -22,6 +23,7 @@ export function preferredLocale(locales = []) {
     if (language === 'tr') return 'tr-TR';
     if (language === 'fr') return 'fr-FR';
     if (language === 'de') return 'de-DE';
+    if (language === 'pl') return 'pl-PL';
   }
   return 'en-GB';
 }
@@ -41,6 +43,7 @@ export function languageDestinations(originalPath = '/') {
     { ...languages[6], href: '/tr-tr/' + suffix },
     { ...languages[7], href: '/fr-fr/' + suffix },
     { ...languages[8], href: '/de-de/' + suffix },
+    { ...languages[9], href: '/pl-pl/' + suffix },
   ];
 }
 

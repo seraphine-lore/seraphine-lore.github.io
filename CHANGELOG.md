@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-01
 
+- Add Polish (pl-PL) research guide, timestamped TBSkyen mission summary and bilingual six-revision comparison. Extend language selector, locale suggestions and routing tests. Preserve all timestamps, original English revision excerpts and seven harassment evidence URLs. Full article translations remain deferred.
+
 - Add German (de-DE) research guide, timestamped TBSkyen mission summary and bilingual six-revision comparison. Extend language selector, locale suggestions and tests for German regional variants. Preserve all timestamps and seven harassment evidence URLs; full article translations remain deferred.
 
 - Add French (fr-FR) research guide, timestamped TBSkyen mission summary and bilingual six-revision comparison. Extend language selector, locale suggestions and tests, including French regional variants and updated unsupported-locale fallback assertions. Preserve all timestamps and seven harassment evidence URLs. English remains the complete research archive; full article translations are deferred.

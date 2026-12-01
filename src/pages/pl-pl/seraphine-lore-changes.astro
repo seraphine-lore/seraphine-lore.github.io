@@ -1,0 +1,81 @@
+---
+import PolishLayout from '../../layouts/PolishLayout.astro';
+const rows = [
+  {
+    "id": 1,
+    "title": "Głos kryształu",
+    "before": "The voice was kind.",
+    "after": "Though hard to hear, and harder to comprehend, the voice was kind.",
+    "beforePl": "Głos był życzliwy.",
+    "afterPl": "Choć trudno było go usłyszeć, a jeszcze trudniej zrozumieć, głos był życzliwy.",
+    "coverage": "Przedstawiono — 17:31–17:39.",
+    "significance": "Wyjaśnia ograniczenia rozumienia Seraphine, zachowując życzliwość głosu."
+  },
+  {
+    "id": 2,
+    "title": "Jasność komunikacji",
+    "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+    "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…",
+    "beforePl": "Głos pomógł Seraphine zrozumieć, jak nawiązać rezonans z tłumem…",
+    "afterPl": "Głos rzadko przemawiał wyraźnie, ale Seraphine czuła jego wpływ, gdy pomagał jej zrozumieć, jak nawiązać rezonans z tłumem…",
+    "coverage": "Przedstawiono — 17:39–17:57.",
+    "significance": "Odróżnia wpływ emocjonalny od jednoznacznej komunikacji i szczegółowej wiedzy."
+  },
+  {
+    "id": 3,
+    "title": "Cierpienie Brackernów i niepowstrzymana nienawiść",
+    "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+    "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.",
+    "beforePl": "Głos jej kryształu Hextech opowiadał o tym, do czego może doprowadzić niepowstrzymana nienawiść.",
+    "afterPl": "Jej kryształ Hextech wyśpiewał lament o tym, do czego może doprowadzić niepowstrzymana nienawiść.",
+    "coverage": "Pominięto.",
+    "significance": "Zastępuje mowę lamentem, łącząc opis z wcześniejszą historią komunikacji Brackernów poprzez śpiew."
+  },
+  {
+    "id": 4,
+    "title": "Przekształcenie sceny",
+    "before": "they repurposed the crystal to power its opposite",
+    "after": "they gave the crystal a new home in its opposite",
+    "beforePl": "wykorzystali kryształ ponownie, aby zasilał swoje przeciwieństwo",
+    "afterPl": "dali kryształowi nowy dom w jego przeciwieństwie",
+    "coverage": "Przedstawiono — 17:57–18:57.",
+    "significance": "Zmienia opis relacji między kryształem a urządzeniem scenicznym."
+  },
+  {
+    "id": 5,
+    "title": "Nadzieja na usłyszenie głosu kryształu",
+    "before": null,
+    "after": "Seraphine hoped the crystal’s voice would be among them.",
+    "beforePl": "Brak odpowiadającego zdania.",
+    "afterPl": "Seraphine miała nadzieję, że wśród nich znajdzie się także głos kryształu.",
+    "coverage": "Pominięto.",
+    "significance": "Wyraźnie wskazuje pragnienie dalszego słuchania głosu kryształu."
+  },
+  {
+    "id": 6,
+    "title": "Podstawowa motywacja",
+    "before": "because to her, everyone matters—especially those who are struggling.",
+    "after": "because to her, everyone deserves to be heard—especially those who are struggling.",
+    "beforePl": "ponieważ dla niej każdy jest ważny — zwłaszcza ci, którzy zmagają się z trudnościami.",
+    "afterPl": "ponieważ jej zdaniem każdy zasługuje na to, by zostać wysłuchanym — zwłaszcza ci, którzy zmagają się z trudnościami.",
+    "coverage": "Pominięto.",
+    "significance": "Wzmacnia motyw słuchania i uznania głosu innych."
+  }
+];
+---
+<PolishLayout title="Seraphine — Sześć zmian biografii z 2020 roku" description="Porównanie angielsko-polskie tekstów z 13 i 29 października 2020 roku oraz zakresu ich omówienia przez TBSkyen 27 stycznia 2021 roku." original="/seraphine-lore-changes/">
+  <p>Angielskie fragmenty zachowują oryginalne sformułowania z rejestru zmian. Polski tekst jest tłumaczeniem pomocniczym, a nie oficjalną polską lokalizacją Riot. Wielokropki oznaczają dalszy ciąg tekstu źródłowego.</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>Zmiana {row.id} — {row.title}</h2>
+    <h3>Tekst pierwotny — 13 października 2020</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforePl}</p>
+    <h3>Tekst po zmianie — 29 października 2020</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterPl}</p>
+    <p><strong>TBSkyen: {row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>Wynik porównania</h2>
+  <p>Przedstawiono trzy zmiany (1, 2, 4), pominięto trzy (3, 5, 6). Zakres porównania: 50%. Film opublikowano 90 dni po zmianie biografii.</p>
+  <p><a href="/seraphine-lore-changes/">Angielski rejestr źródłowy</a> · <a href="/pl-pl/tbskyen/">Polskie podsumowanie analizy</a> · <a href="/primary-source-archive/">Archiwum źródeł pierwotnych</a></p>
+</PolishLayout>
