@@ -1,0 +1,80 @@
+---
+import { languageDestinations } from '../lib/locales.mjs';
+interface Props { locale?: string; original?: string }
+const { locale = 'en-GB', original = Astro.url.pathname } = Astro.props;
+const items = languageDestinations(original);
+const current = items.find(item => item.code === locale) ?? items[0];
+const labels = locale === 'pt-BR' ? { menu: 'Idioma', prompt: 'Ler em', guide: 'Guia de leitura' } :
+  locale === 'es' ? { menu: 'Idioma', prompt: 'Leer en', guide: 'Guía de lectura' } :
+  { menu: 'Language', prompt: 'Read in', guide: 'Reading guide' };
+---
+<div class="locale-control" data-locale-control data-locale={locale} data-original={original}>
+  <details class="locale-menu">
+    <summary aria-label={labels.menu + ': ' + current.label}>
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+      <span>{current.short}</span>
+      <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </summary>
+    <div class="locale-options">
+      <span class="locale-label">{labels.menu}</span>
+      {items.map(item => <a href={item.href} lang={item.code} data-choice={item.code} aria-current={item.code === locale ? 'true' : undefined}>
+        <span>{item.label}{item.code !== 'en-GB' && item.href === item.home && original !== '/' && <small>{labels.guide}</small>}</span>
+        {item.code === locale && <span aria-hidden="true">✓</span>}
+      </a>)}
+    </div>
+  </details>
+  <a class="locale-suggestion" data-locale-suggestion hidden href="/"> </a>
+</div>
+<script>
+  import { preferredLocale } from '../lib/locales.mjs';
+  const key = 'huntthetruth.locale';
+  for (const control of document.querySelectorAll<HTMLElement>('[data-locale-control]')) {
+    const menu = control.querySelector('details');
+    const suggestion = control.querySelector<HTMLAnchorElement>('[data-locale-suggestion]');
+    const choices = Array.from(control.querySelectorAll<HTMLAnchorElement>('a[data-choice]'));
+    let saved: string | null = null;
+    try { saved = localStorage.getItem(key); } catch { /* storage may be disabled */ }
+    const preferred = choices.some(choice => choice.dataset.choice === saved)
+      ? saved : preferredLocale(navigator.languages?.length ? navigator.languages : [navigator.language]);
+    // Suggest rather than redirect: preserve the explicitly requested evidence URL.
+    const target = choices.find(choice => choice.dataset.choice === preferred);
+    if (suggestion && control.dataset.locale === 'en-GB' && target && preferred !== 'en-GB') {
+      suggestion.href = target.href;
+      suggestion.lang = preferred === 'pt-BR' ? 'pt-BR' : 'es';
+      suggestion.textContent = preferred === 'pt-BR' ? 'Ler em português' : 'Leer en español';
+      suggestion.hidden = false;
+      suggestion.addEventListener('click', () => {
+        try { localStorage.setItem(key, preferred!); } catch {}
+      });
+    }
+    for (const choice of choices) {
+      choice.addEventListener('click', () => {
+        try { localStorage.setItem(key, choice.dataset.choice!); } catch {}
+      });
+    }
+    document.addEventListener('click', event => {
+      if (event.target instanceof Node && !control.contains(event.target)) menu?.removeAttribute('open');
+    });
+    control.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu?.open) {
+        menu.open = false;
+        menu.querySelector('summary')?.focus();
+      }
+    });
+  }
+</script>
+<style>
+  .locale-control { position:relative; flex:0 0 auto; display:flex; align-items:center; gap:8px; }
+  .locale-menu { position:relative; }
+  .locale-menu summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid var(--line); border-radius:9px; color:var(--gold-pale); background:var(--panel-2,#111c2b); font-size:.78rem; font-weight:700; min-height:40px; }
+  .locale-menu summary::-webkit-details-marker { display:none; }
+  .locale-menu summary:hover,.locale-menu[open] summary { border-color:var(--gold); }
+  .locale-options { position:absolute; right:0; top:calc(100% + 7px); min-width:205px; background:#111c2b; border:1px solid var(--line); border-radius:10px; padding:6px; z-index:20; box-shadow:0 12px 30px #0008; }
+  .locale-label { display:block; color:#aeb9c5; padding:6px 9px; font-size:.72rem; }
+  .locale-options a { display:flex; align-items:center; justify-content:space-between; gap:10px; border-radius:6px; padding:9px; text-decoration:none; font-size:.86rem; color:#f2ece3; }
+  .locale-options a:hover,.locale-options a[aria-current] { background:#243246; color:var(--gold-pale); }
+  .locale-options small { display:block; color:#b9c3cc; font-size:.67rem; }
+  .locale-suggestion { font-size:.75rem; color:var(--gold-pale); text-decoration:underline; text-underline-offset:3px; }
+  .locale-suggestion[hidden] { display:none; }
+  @media(max-width:720px) { .locale-options { right:auto; left:50%; transform:translateX(-50%); } }
+</style>

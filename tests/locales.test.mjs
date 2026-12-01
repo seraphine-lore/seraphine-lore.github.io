@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { preferredLocale, languageDestinations, translatedAlternates } from '../src/lib/locales.mjs';
+test('British English is the fallback', () => {
+  assert.equal(preferredLocale([]), 'en-GB');
+  assert.equal(preferredLocale(['id-ID','fr-FR']), 'en-GB');
+  assert.equal(preferredLocale(['en-US','es-MX']), 'en-GB');
+});
+test('browser language priority and regional variants', () => {
+  assert.equal(preferredLocale(['es-MX','en-GB']), 'es');
+  assert.equal(preferredLocale(['pt-PT']), 'pt-BR');
+  assert.equal(preferredLocale(['fr-FR','es-AR']), 'es');
+  assert.equal(preferredLocale(['PT-br']), 'pt-BR');
+});
+test('mapped articles and fallback guides retain English originals', () => {
+  assert.deepEqual(languageDestinations('/seraphine-tbskyen/').map(x=>x.href), ['/seraphine-tbskyen/','/pt-br/tbskyen/','/es/tbskyen/']);
+  assert.deepEqual(languageDestinations('/seraphine-lore-changes/').map(x=>x.href), ['/seraphine-lore-changes/','/pt-br/seraphine-lore-changes/','/es/seraphine-lore-changes/']);
+  assert.deepEqual(languageDestinations('/skarner-dreamsong/').map(x=>x.href), ['/skarner-dreamsong/','/pt-br/','/es/']);
+  assert.equal(translatedAlternates('/skarner-dreamsong/').length, 0);
+  assert.deepEqual(translatedAlternates('/').map(x=>x.code), ['pt-BR','es']);
+});

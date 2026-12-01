@@ -1,0 +1,81 @@
+---
+import SpanishLayout from '../../layouts/SpanishLayout.astro';
+const rows = [
+  {
+    "id": 1,
+    "title": "La voz del cristal",
+    "before": "The voice was kind.",
+    "after": "Though hard to hear, and harder to comprehend, the voice was kind.",
+    "beforeEs": "La voz era amable.",
+    "afterEs": "Aunque era difícil de oír y aún más difícil de comprender, la voz era amable.",
+    "coverage": "Presentada — 17:31–17:39.",
+    "significance": "Aclara los límites de la comprensión de Seraphine y conserva el carácter benévolo de la voz."
+  },
+  {
+    "id": 2,
+    "title": "Claridad de la comunicación",
+    "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+    "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…",
+    "beforeEs": "La voz ayudó a Seraphine a entender cómo conectar con el público…",
+    "afterEs": "La voz rara vez hablaba con claridad, pero Seraphine sentía su influencia mientras la ayudaba a entender cómo conectar con el público…",
+    "coverage": "Presentada — 17:39–17:57.",
+    "significance": "Distingue la influencia emocional de la comunicación explícita y del conocimiento detallado."
+  },
+  {
+    "id": 3,
+    "title": "El sufrimiento de los Brackern y el odio sin control",
+    "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+    "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.",
+    "beforeEs": "La voz de su cristal hextech había hablado de lo que podía provocar el odio si no se le ponía freno.",
+    "afterEs": "Su cristal hextech había cantado una elegía sobre lo que podía provocar el odio si no se le ponía freno.",
+    "coverage": "Omitida.",
+    "significance": "Sustituye el habla por una elegía cantada y conecta el pasaje con la comunicación de los Brackern mediante el canto."
+  },
+  {
+    "id": 4,
+    "title": "Transformación del escenario",
+    "before": "they repurposed the crystal to power its opposite",
+    "after": "they gave the crystal a new home in its opposite",
+    "beforeEs": "reutilizaron el cristal para alimentar su opuesto",
+    "afterEs": "le dieron al cristal un nuevo hogar en su opuesto",
+    "coverage": "Presentada — 17:57–18:57.",
+    "significance": "Modifica la descripción de la relación entre el cristal y la plataforma."
+  },
+  {
+    "id": 5,
+    "title": "La esperanza de oír el cristal",
+    "before": null,
+    "after": "Seraphine hoped the crystal’s voice would be among them.",
+    "beforeEs": "Sin frase correspondiente.",
+    "afterEs": "Seraphine esperaba que la voz del cristal estuviera entre ellas.",
+    "coverage": "Omitida.",
+    "significance": "Expresa de forma explícita su deseo de seguir escuchando al cristal."
+  },
+  {
+    "id": 6,
+    "title": "Motivación fundamental",
+    "before": "because to her, everyone matters—especially those who are struggling.",
+    "after": "because to her, everyone deserves to be heard—especially those who are struggling.",
+    "beforeEs": "porque, para ella, todo el mundo importa, especialmente quienes atraviesan dificultades.",
+    "afterEs": "porque, para ella, todo el mundo merece ser escuchado, especialmente quienes atraviesan dificultades.",
+    "coverage": "Omitida.",
+    "significance": "Refuerza la importancia de escuchar y dar voz a los demás."
+  }
+];
+---
+<SpanishLayout title="Seraphine — Las seis revisiones de la biografía de 2020" description="Comparación bilingüe entre el 13 y el 29 de octubre de 2020, con la cobertura de TBSkyen del 27 de enero de 2021." original="/seraphine-lore-changes/">
+  <p>Los fragmentos en inglés reproducen el registro de cambios de la investigación. El español es una traducción para facilitar la lectura, no una transcripción de la localización oficial de Riot. Los puntos suspensivos indican que el texto original continúa.</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>Revisión n.º {row.id} — {row.title}</h2>
+    <h3>Original — 13 de octubre de 2020</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforeEs}</p>
+    <h3>Revisado — 29 de octubre de 2020</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterEs}</p>
+    <p><strong>TBSkyen: {row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>Resultado de la comparación</h2>
+  <p>Tres revisiones presentadas (1, 2 y 4), tres omitidas (3, 5 y 6). Cobertura de la comparación: 50 %. El vídeo se publicó 90 días después de la revisión de la biografía.</p>
+  <p>Consulta el <a href="/seraphine-lore-changes/">registro original de los seis cambios</a>, el <a href="/es/tbskyen/">análisis de la misión en español</a> y el <a href="/primary-source-archive/">archivo histórico de fuentes primarias</a>.</p>
+</SpanishLayout>

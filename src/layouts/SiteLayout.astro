@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import SiteSearch from '../components/SiteSearch.astro';
+import LanguageSelector from '../components/LanguageSelector.astro';
 
 interface Props {
   title: string;
@@ -83,8 +84,8 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
           <a href={href('seraphine-skarner/')}>Seraphine &amp; Skarner</a>
           <a href={href('seraphine-youtube/')}>YouTube evidence</a>
           <a href={href('sources/')}>Sources</a>
-          <a href={Astro.url.pathname === '/seraphine-lore-changes/' ? href('pt-br/seraphine-lore-changes/') : Astro.url.pathname === '/seraphine-tbskyen/' ? href('pt-br/tbskyen/') : href('pt-br/')} lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
         </nav>
+        <LanguageSelector locale="en-GB" />
       </div>
       <SiteSearch />
     </header>
