@@ -6,6 +6,7 @@ export const languages = [
   { code: 'ko-KR', label: '한국어', short: 'KO', home: '/ko-kr/' },
   { code: 'vi-VN', label: 'Tiếng Việt', short: 'VI', home: '/vi-vn/' },
   { code: 'tr-TR', label: 'Türkçe', short: 'TR', home: '/tr-tr/' },
+  { code: 'fr-FR', label: 'Français', short: 'FR', home: '/fr-fr/' },
 ];
 
 export function preferredLocale(locales = []) {
@@ -18,6 +19,7 @@ export function preferredLocale(locales = []) {
     if (language === 'ko') return 'ko-KR';
     if (language === 'vi') return 'vi-VN';
     if (language === 'tr') return 'tr-TR';
+    if (language === 'fr') return 'fr-FR';
   }
   return 'en-GB';
 }
@@ -35,6 +37,7 @@ export function languageDestinations(originalPath = '/') {
     { ...languages[4], href: '/ko-kr/' + suffix },
     { ...languages[5], href: '/vi-vn/' + suffix },
     { ...languages[6], href: '/tr-tr/' + suffix },
+    { ...languages[7], href: '/fr-fr/' + suffix },
   ];
 }
 

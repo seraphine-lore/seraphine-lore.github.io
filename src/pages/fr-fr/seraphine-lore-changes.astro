@@ -1,0 +1,81 @@
+---
+import FrenchLayout from '../../layouts/FrenchLayout.astro';
+const rows = [
+  {
+    "id": 1,
+    "title": "La voix du cristal",
+    "before": "The voice was kind.",
+    "after": "Though hard to hear, and harder to comprehend, the voice was kind.",
+    "beforeFr": "La voix était bienveillante.",
+    "afterFr": "Bien qu’elle soit difficile à entendre et plus difficile encore à comprendre, la voix était bienveillante.",
+    "coverage": "Présentée — 17:31–17:39.",
+    "significance": "Précise les limites de la compréhension de Seraphine tout en conservant la bienveillance de la voix."
+  },
+  {
+    "id": 2,
+    "title": "Clarté de la communication",
+    "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+    "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…",
+    "beforeFr": "La voix a aidé Seraphine à comprendre comment entrer en résonance avec une foule…",
+    "afterFr": "La voix s’exprimait rarement clairement, mais Seraphine ressentait son influence tandis qu’elle l’aidait à comprendre comment entrer en résonance avec une foule…",
+    "coverage": "Présentée — 17:39–17:57.",
+    "significance": "Distingue l’influence émotionnelle de la communication explicite et de la connaissance détaillée."
+  },
+  {
+    "id": 3,
+    "title": "Souffrance des Brackerns et haine incontrôlée",
+    "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+    "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.",
+    "beforeFr": "La voix de son cristal Hextech avait parlé des conséquences que pouvait avoir une haine laissée sans contrôle.",
+    "afterFr": "Son cristal Hextech avait chanté une élégie sur les conséquences que pouvait avoir une haine laissée sans contrôle.",
+    "coverage": "Omise.",
+    "significance": "Remplace la parole par une élégie et établit un lien avec la communication des Brackerns par le chant."
+  },
+  {
+    "id": 4,
+    "title": "Transformation de la scène",
+    "before": "they repurposed the crystal to power its opposite",
+    "after": "they gave the crystal a new home in its opposite",
+    "beforeFr": "ils ont réutilisé le cristal pour alimenter son opposé",
+    "afterFr": "ils ont offert au cristal un nouveau foyer dans son opposé",
+    "coverage": "Présentée — 17:57–18:57.",
+    "significance": "Modifie la description de la relation entre le cristal et le dispositif scénique."
+  },
+  {
+    "id": 5,
+    "title": "Espoir d’entendre la voix du cristal",
+    "before": null,
+    "after": "Seraphine hoped the crystal’s voice would be among them.",
+    "beforeFr": "Aucune phrase correspondante.",
+    "afterFr": "Seraphine espérait que la voix du cristal serait parmi elles.",
+    "coverage": "Omise.",
+    "significance": "Exprime explicitement son désir de continuer à entendre la voix du cristal."
+  },
+  {
+    "id": 6,
+    "title": "Motivation fondamentale",
+    "before": "because to her, everyone matters—especially those who are struggling.",
+    "after": "because to her, everyone deserves to be heard—especially those who are struggling.",
+    "beforeFr": "car pour elle, tout le monde compte — surtout ceux qui traversent des difficultés.",
+    "afterFr": "car pour elle, tout le monde mérite d’être entendu — surtout ceux qui traversent des difficultés.",
+    "coverage": "Omise.",
+    "significance": "Renforce le thème de l’écoute et de la reconnaissance de la voix d’autrui."
+  }
+];
+---
+<FrenchLayout title="Seraphine — Six modifications de sa biographie de 2020" description="Comparaison anglais-français des textes des 13 et 29 octobre 2020 et de leur traitement par TBSkyen le 27 janvier 2021." original="/seraphine-lore-changes/">
+  <p>Les extraits anglais conservent les formulations originales du relevé des modifications. Le français est une traduction destinée à faciliter la lecture, non la localisation française officielle de Riot. Les points de suspension indiquent que le texte original se poursuit.</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>Modification {row.id} — {row.title}</h2>
+    <h3>Texte original — 13 octobre 2020</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforeFr}</p>
+    <h3>Texte modifié — 29 octobre 2020</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterFr}</p>
+    <p><strong>TBSkyen : {row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>Résultat de la comparaison</h2>
+  <p>Trois modifications présentées (1, 2, 4), trois omises (3, 5, 6). Couverture de la comparaison : 50 %. La vidéo a été publiée 90 jours après la révision de la biographie.</p>
+  <p><a href="/seraphine-lore-changes/">Relevé original anglais</a> · <a href="/fr-fr/tbskyen/">Résumé français de l’enquête</a> · <a href="/primary-source-archive/">Archives des sources primaires</a></p>
+</FrenchLayout>
