@@ -1,0 +1,81 @@
+---
+import GermanLayout from '../../layouts/GermanLayout.astro';
+const rows = [
+  {
+    "id": 1,
+    "title": "Die Stimme des Kristalls",
+    "before": "The voice was kind.",
+    "after": "Though hard to hear, and harder to comprehend, the voice was kind.",
+    "beforeDe": "Die Stimme war freundlich.",
+    "afterDe": "Obwohl sie schwer zu hören und noch schwerer zu verstehen war, war die Stimme freundlich.",
+    "coverage": "Gezeigt — 17:31–17:39.",
+    "significance": "Verdeutlicht die Grenzen von Seraphines Verständnis und behält die Freundlichkeit der Stimme bei."
+  },
+  {
+    "id": 2,
+    "title": "Klarheit der Kommunikation",
+    "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+    "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…",
+    "beforeDe": "Die Stimme half Seraphine zu verstehen, wie sie bei einer Menschenmenge Resonanz erzeugen konnte…",
+    "afterDe": "Die Stimme sprach selten deutlich, doch Seraphine spürte ihren Einfluss, als sie ihr half zu verstehen, wie sie bei einer Menschenmenge Resonanz erzeugen konnte…",
+    "coverage": "Gezeigt — 17:39–17:57.",
+    "significance": "Unterscheidet emotionalen Einfluss von ausdrücklicher Kommunikation und detailliertem Wissen."
+  },
+  {
+    "id": 3,
+    "title": "Das Leid der Brackern und ungezügelter Hass",
+    "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+    "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.",
+    "beforeDe": "Die Stimme ihres Hextech-Kristalls hatte davon gesprochen, was ungezügelter Hass bewirken könnte.",
+    "afterDe": "Ihr Hextech-Kristall hatte ein Klagelied darüber gesungen, was ungezügelter Hass bewirken könnte.",
+    "coverage": "Ausgelassen.",
+    "significance": "Ersetzt das Sprechen durch ein Klagelied und stellt einen Bezug zur Kommunikation der Brackern durch Gesang her."
+  },
+  {
+    "id": 4,
+    "title": "Umgestaltung der Bühne",
+    "before": "they repurposed the crystal to power its opposite",
+    "after": "they gave the crystal a new home in its opposite",
+    "beforeDe": "sie verwendeten den Kristall erneut, um sein Gegenteil mit Energie zu versorgen",
+    "afterDe": "sie gaben dem Kristall in seinem Gegenteil ein neues Zuhause",
+    "coverage": "Gezeigt — 17:57–18:57.",
+    "significance": "Verändert die Beschreibung des Verhältnisses zwischen Kristall und Bühnenvorrichtung."
+  },
+  {
+    "id": 5,
+    "title": "Hoffnung, die Stimme des Kristalls zu hören",
+    "before": null,
+    "after": "Seraphine hoped the crystal’s voice would be among them.",
+    "beforeDe": "Kein entsprechender Satz.",
+    "afterDe": "Seraphine hoffte, dass die Stimme des Kristalls unter ihnen sein würde.",
+    "coverage": "Ausgelassen.",
+    "significance": "Bringt ausdrücklich ihren Wunsch zum Ausdruck, die Stimme des Kristalls weiterhin zu hören."
+  },
+  {
+    "id": 6,
+    "title": "Grundlegende Motivation",
+    "before": "because to her, everyone matters—especially those who are struggling.",
+    "after": "because to her, everyone deserves to be heard—especially those who are struggling.",
+    "beforeDe": "denn für sie zählt jeder – besonders diejenigen, die Schwierigkeiten haben.",
+    "afterDe": "denn für sie verdient jeder, gehört zu werden – besonders diejenigen, die Schwierigkeiten haben.",
+    "coverage": "Ausgelassen.",
+    "significance": "Stärkt das Thema des Zuhörens und der Anerkennung der Stimme anderer."
+  }
+];
+---
+<GermanLayout title="Seraphine — Sechs Änderungen ihrer Biografie von 2020" description="Englisch-deutscher Vergleich der Texte vom 13. und 29. Oktober 2020 sowie ihrer Behandlung durch TBSkyen am 27. Januar 2021." original="/seraphine-lore-changes/">
+  <p>Die englischen Auszüge bewahren die Originalformulierungen aus dem Änderungsprotokoll. Der deutsche Text ist eine Leseübersetzung und nicht Riots offizielle deutsche Lokalisierung. Auslassungspunkte zeigen an, dass der Originaltext weitergeht.</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>Änderung {row.id} — {row.title}</h2>
+    <h3>Originaltext — 13. Oktober 2020</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforeDe}</p>
+    <h3>Geänderter Text — 29. Oktober 2020</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterDe}</p>
+    <p><strong>TBSkyen: {row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>Ergebnis des Vergleichs</h2>
+  <p>Drei Änderungen wurden gezeigt (1, 2, 4), drei ausgelassen (3, 5, 6). Der Vergleich deckt 50 % ab. Das Video wurde 90 Tage nach der Überarbeitung der Biografie veröffentlicht.</p>
+  <p><a href="/seraphine-lore-changes/">Englisches Originalprotokoll</a> · <a href="/de-de/tbskyen/">Deutsche Zusammenfassung der Untersuchung</a> · <a href="/primary-source-archive/">Primärquellenarchiv</a></p>
+</GermanLayout>
