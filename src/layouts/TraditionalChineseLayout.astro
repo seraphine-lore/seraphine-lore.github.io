@@ -1,0 +1,77 @@
+---
+import '../styles/global.css';
+import LanguageSelector from '../components/LanguageSelector.astro';
+import { translatedAlternates } from '../lib/locales.mjs';
+interface Meta { title: string; description: string; original: string }
+interface Props extends Partial<Meta> { frontmatter?: Meta }
+const { frontmatter, ...props } = Astro.props;
+const { title = '瑟菈紛背景故事調查', description = '', original = '/' } = frontmatter ?? props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=zh-TW';
+const sourceUrl = new URL(original, Astro.site).href;
+---
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#080e19" />
+    <title>{title} | HUNTtheTRUTH</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {translatedAlternates(original).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:image" content={new URL('/og/home.png', Astro.site).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="article">
+    <a class="skip-link" href="#main">跳至正文</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="wordmark" href="/zh-tw/">✧ HUNTtheTRUTH</a>
+        <nav class="topnav" aria-label="主要導覽">
+          <a href="/zh-tw/">首頁</a>
+          <a href="/zh-tw/tbskyen/">TBSkyen</a>
+          <a href="/zh-tw/seraphine-lore-changes/">六處修訂</a>
+          <a href="/sources/" lang="en-GB">資料來源（英文）</a>
+        </nav>
+        <LanguageSelector locale="zh-TW" original={original} />
+      </div>
+    </header>
+    <main id="main">
+      <header class="simple-hero">
+        <div class="container narrow">
+          <p class="eyebrow">獨立調查 · 繁體中文</p>
+          <h1>{title}</h1>
+          <p>{description}</p>
+        </div>
+      </header>
+      <article class="container narrow article-body pt-content">
+        <slot />
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="container narrow">
+        <h2>資料來源與翻譯</h2>
+        <p>繁體中文譯文僅供閱讀參考，不能取代原始資料。檔案中的其他頁面仍為英文，可使用瀏覽器內建的網頁翻譯功能，或開啟<a href={translateHelp} target="_blank" rel="noopener noreferrer">Google 翻譯（網頁）</a>並輸入網頁網址。</p>
+        <p>英文原文: <a href={original} lang="en-GB">{sourceUrl}</a></p>
+        <p><a href="/zh-tw/">返回繁體中文閱讀指南</a> · <a href="/">英文首頁</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
+<style>
+  .pt-content { padding-block: 36px 80px; overflow-wrap: anywhere; }
+  .pt-content :global(h2) { font-size: clamp(1.75rem, 4vw, 2.7rem); margin-top: 2rem; }
+  .pt-content :global(h3) { color: var(--gold-pale); margin-top: 1.8rem; font-size: 1.4rem; }
+  .pt-content :global(h4) { color: var(--gold-pale); font-size: 1.13rem; }
+  .pt-content :global(li) { margin-block: .45rem; }
+  .pt-content :global(a) { text-decoration: underline; text-underline-offset: .2em; }
+  .footer p { overflow-wrap: anywhere; }
+</style>

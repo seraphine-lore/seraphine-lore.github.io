@@ -2,13 +2,14 @@ export const languages = [
   { code: 'en-GB', label: 'English (UK)', short: 'EN', home: '/' },
   { code: 'pt-BR', label: 'Português (Brasil)', short: 'PT', home: '/pt-br/' },
   { code: 'es', label: 'Español', short: 'ES', home: '/es/' },
-  { code: 'zh-CN', label: '简体中文', short: '中文', home: '/zh-cn/' },
+  { code: 'zh-CN', label: '简体中文', short: '简中', home: '/zh-cn/' },
   { code: 'ko-KR', label: '한국어', short: 'KO', home: '/ko-kr/' },
   { code: 'vi-VN', label: 'Tiếng Việt', short: 'VI', home: '/vi-vn/' },
   { code: 'tr-TR', label: 'Türkçe', short: 'TR', home: '/tr-tr/' },
   { code: 'fr-FR', label: 'Français', short: 'FR', home: '/fr-fr/' },
   { code: 'de-DE', label: 'Deutsch', short: 'DE', home: '/de-de/' },
   { code: 'pl-PL', label: 'Polski', short: 'PL', home: '/pl-pl/' },
+  { code: 'zh-TW', label: '繁體中文', short: '繁中', home: '/zh-tw/' },
 ];
 
 export function preferredLocale(locales = []) {
@@ -17,7 +18,12 @@ export function preferredLocale(locales = []) {
     if (language === 'en') return 'en-GB';
     if (language === 'pt') return 'pt-BR';
     if (language === 'es') return 'es';
-    if (language === 'zh') return 'zh-CN';
+    if (language === 'zh') {
+      const subtags = String(tag).toLowerCase().split('-');
+      if (subtags.includes('hant')) return 'zh-TW';
+      if (subtags.includes('hans')) return 'zh-CN';
+      return subtags.some(part => ['tw', 'hk', 'mo'].includes(part)) ? 'zh-TW' : 'zh-CN';
+    }
     if (language === 'ko') return 'ko-KR';
     if (language === 'vi') return 'vi-VN';
     if (language === 'tr') return 'tr-TR';
@@ -44,6 +50,7 @@ export function languageDestinations(originalPath = '/') {
     { ...languages[7], href: '/fr-fr/' + suffix },
     { ...languages[8], href: '/de-de/' + suffix },
     { ...languages[9], href: '/pl-pl/' + suffix },
+    { ...languages[10], href: '/zh-tw/' + suffix },
   ];
 }
 

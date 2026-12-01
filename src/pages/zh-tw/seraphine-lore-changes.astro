@@ -1,0 +1,81 @@
+---
+import TraditionalChineseLayout from '../../layouts/TraditionalChineseLayout.astro';
+const rows = [
+  {
+    "id": 1,
+    "title": "水晶的聲音",
+    "before": "The voice was kind.",
+    "after": "Though hard to hear, and harder to comprehend, the voice was kind.",
+    "beforeZh": "那個聲音很友善。",
+    "afterZh": "儘管難以聽清，更難理解，但那個聲音很友善。",
+    "coverage": "已展示 — 17:31–17:39.",
+    "significance": "明確瑟菈紛理解能力的限制，同時保留聲音的善意。"
+  },
+  {
+    "id": 2,
+    "title": "溝通的清晰程度",
+    "before": "The voice helped Seraphine understand how to resonate with a crowd…",
+    "after": "The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…",
+    "beforeZh": "那個聲音幫助瑟菈紛理解如何與人群產生共鳴……",
+    "afterZh": "那個聲音很少清楚地說話，但瑟菈紛感受到了它的影響；它幫助她理解如何與人群產生共鳴……",
+    "coverage": "已展示 — 17:39–17:57.",
+    "significance": "區分情感影響、明確溝通與詳細認知。"
+  },
+  {
+    "id": 3,
+    "title": "巴爾克族的苦難與不受遏止的仇恨",
+    "before": "The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.",
+    "after": "Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.",
+    "beforeZh": "她的海克斯水晶中的聲音曾訴說不受遏止的仇恨可能造成什麼後果。",
+    "afterZh": "她的海克斯水晶曾唱出一首輓歌，訴說不受遏止的仇恨可能造成什麼後果。",
+    "coverage": "已遺漏。",
+    "significance": "將訴說改為吟唱輓歌，與巴爾克族透過歌聲溝通的原有設定相連結。"
+  },
+  {
+    "id": 4,
+    "title": "舞台的改造",
+    "before": "they repurposed the crystal to power its opposite",
+    "after": "they gave the crystal a new home in its opposite",
+    "beforeZh": "他們重新利用水晶，為其相反的裝置提供動力",
+    "afterZh": "他們在其相反的裝置中給水晶安置了一個新家",
+    "coverage": "已展示 — 17:57–18:57.",
+    "significance": "改變水晶與舞台裝置之間關係的描述。"
+  },
+  {
+    "id": 5,
+    "title": "希望聽見水晶",
+    "before": null,
+    "after": "Seraphine hoped the crystal’s voice would be among them.",
+    "beforeZh": "無對應句子。",
+    "afterZh": "瑟菈紛希望水晶的聲音也在其中。",
+    "coverage": "已遺漏。",
+    "significance": "明確她希望繼續聽見水晶的聲音。"
+  },
+  {
+    "id": 6,
+    "title": "根本動機",
+    "before": "because to her, everyone matters—especially those who are struggling.",
+    "after": "because to her, everyone deserves to be heard—especially those who are struggling.",
+    "beforeZh": "因為對她而言，每個人都很重要——尤其是那些正在經歷困難的人。",
+    "afterZh": "因為對她而言，每個人的聲音都值得被聽見——尤其是那些正在經歷困難的人。",
+    "coverage": "已遺漏。",
+    "significance": "強化聆聽他人與讓他人的聲音被聽見的主題。"
+  }
+];
+---
+<TraditionalChineseLayout title="瑟菈紛 — 2020 年傳記的六處修訂" description="2020 年 10 月 13 日與 29 日的中英雙語對照，以及 TBSkyen 於 2021 年 1 月 27 日的審查範圍。" original="/seraphine-lore-changes/">
+  <p>英文片段保留調查中的修訂紀錄。中文僅為輔助閱讀的譯文，並非 Riot 官方繁體中文在地化文字。刪節號表示原文尚有後續內容。</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>第 {row.id} 處修訂 — {row.title}</h2>
+    <h3>原版 — 2020 年 10 月 13 日</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforeZh}</p>
+    <h3>修訂版 — 2020 年 10 月 29 日</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterZh}</p>
+    <p><strong>TBSkyen：{row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>對照結果</h2>
+  <p>展示了三處修訂（1、2、4），遺漏了三處（3、5、6）。對照涵蓋率為 50%。影片在傳記修訂 90 天後發表。</p>
+  <p>參閱<a href="/seraphine-lore-changes/">六處修訂的英文原始紀錄</a>、<a href="/zh-tw/tbskyen/">繁體中文調查摘要</a>及<a href="/primary-source-archive/">歷史第一手資料檔案</a>。</p>
+</TraditionalChineseLayout>

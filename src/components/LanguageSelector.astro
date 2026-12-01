@@ -13,6 +13,7 @@ const labels = locale === 'pt-BR' ? { menu: 'Idioma', prompt: 'Ler em', guide: '
   locale === 'fr-FR' ? { menu: 'Langue', prompt: 'Lire en', guide: 'Guide de lecture' } :
   locale === 'de-DE' ? { menu: 'Sprache', prompt: 'Lesen auf', guide: 'Leseübersicht' } :
   locale === 'pl-PL' ? { menu: 'Język', prompt: 'Czytaj po', guide: 'Przewodnik po materiałach' } :
+  locale === 'zh-TW' ? { menu: '語言', prompt: '閱讀語言', guide: '閱讀指南' } :
   { menu: 'Language', prompt: 'Read in', guide: 'Reading guide' };
 ---
 <div class="locale-control" data-locale-control data-locale={locale} data-original={original}>
@@ -48,7 +49,7 @@ const labels = locale === 'pt-BR' ? { menu: 'Idioma', prompt: 'Ler em', guide: '
     if (suggestion && control.dataset.locale === 'en-GB' && target && preferred !== 'en-GB') {
       suggestion.href = target.href;
       suggestion.lang = target.lang;
-      suggestion.textContent = preferred === 'pt-BR' ? 'Ler em português' : preferred === 'zh-CN' ? '阅读中文版' : preferred === 'ko-KR' ? '한국어로 읽기' : preferred === 'vi-VN' ? 'Đọc bằng tiếng Việt' : preferred === 'tr-TR' ? 'Türkçe oku' : preferred === 'fr-FR' ? 'Lire en français' : preferred === 'de-DE' ? 'Auf Deutsch lesen' : preferred === 'pl-PL' ? 'Czytaj po polsku' : 'Leer en español';
+      suggestion.textContent = preferred === 'pt-BR' ? 'Ler em português' : preferred === 'zh-TW' ? '閱讀繁體中文版' : preferred === 'zh-CN' ? '阅读简体中文版' : preferred === 'ko-KR' ? '한국어로 읽기' : preferred === 'vi-VN' ? 'Đọc bằng tiếng Việt' : preferred === 'tr-TR' ? 'Türkçe oku' : preferred === 'fr-FR' ? 'Lire en français' : preferred === 'de-DE' ? 'Auf Deutsch lesen' : preferred === 'pl-PL' ? 'Czytaj po polsku' : 'Leer en español';
       suggestion.hidden = false;
       suggestion.addEventListener('click', () => {
         try { localStorage.setItem(key, preferred!); } catch {}

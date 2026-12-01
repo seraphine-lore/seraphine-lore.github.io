@@ -13,7 +13,15 @@ test('browser language priority and regional variants', () => {
   assert.equal(preferredLocale(['PT-br']), 'pt-BR');
   assert.equal(preferredLocale(['zh-CN','en-GB']), 'zh-CN');
   assert.equal(preferredLocale(['zh-SG']), 'zh-CN');
-  assert.equal(preferredLocale(['zh-TW']), 'zh-CN');
+  assert.equal(preferredLocale(['zh-TW']), 'zh-TW');
+  assert.equal(preferredLocale(['zh-HK']), 'zh-TW');
+  assert.equal(preferredLocale(['zh-MO']), 'zh-TW');
+  assert.equal(preferredLocale(['zh-Hant']), 'zh-TW');
+  assert.equal(preferredLocale(['zh-Hant-HK']), 'zh-TW');
+  assert.equal(preferredLocale(['zh-Hant-CN']), 'zh-TW');
+  assert.equal(preferredLocale(['zh-Hans-TW']), 'zh-CN');
+  assert.equal(preferredLocale(['zh']), 'zh-CN');
+  assert.equal(preferredLocale(['ZH-hk','en-GB']), 'zh-TW');
   assert.equal(preferredLocale(['ko-KR','en-GB']), 'ko-KR');
   assert.equal(preferredLocale(['ko']), 'ko-KR');
   assert.equal(preferredLocale(['KO-kr']), 'ko-KR');
@@ -35,10 +43,10 @@ test('browser language priority and regional variants', () => {
   assert.equal(preferredLocale(['PL-pl']), 'pl-PL');
 });
 test('mapped articles and fallback guides retain English originals', () => {
-  assert.deepEqual(languageDestinations('/seraphine-tbskyen/').map(x=>x.href), ['/seraphine-tbskyen/','/pt-br/tbskyen/','/es/tbskyen/','/zh-cn/tbskyen/','/ko-kr/tbskyen/','/vi-vn/tbskyen/','/tr-tr/tbskyen/','/fr-fr/tbskyen/','/de-de/tbskyen/','/pl-pl/tbskyen/']);
-  assert.deepEqual(languageDestinations('/seraphine-lore-changes/').map(x=>x.href), ['/seraphine-lore-changes/','/pt-br/seraphine-lore-changes/','/es/seraphine-lore-changes/','/zh-cn/seraphine-lore-changes/','/ko-kr/seraphine-lore-changes/','/vi-vn/seraphine-lore-changes/','/tr-tr/seraphine-lore-changes/','/fr-fr/seraphine-lore-changes/','/de-de/seraphine-lore-changes/','/pl-pl/seraphine-lore-changes/']);
-  assert.deepEqual(languageDestinations('/skarner-dreamsong/').map(x=>x.href), ['/skarner-dreamsong/','/pt-br/','/es/','/zh-cn/','/ko-kr/','/vi-vn/','/tr-tr/','/fr-fr/','/de-de/','/pl-pl/']);
+  assert.deepEqual(languageDestinations('/seraphine-tbskyen/').map(x=>x.href), ['/seraphine-tbskyen/','/pt-br/tbskyen/','/es/tbskyen/','/zh-cn/tbskyen/','/ko-kr/tbskyen/','/vi-vn/tbskyen/','/tr-tr/tbskyen/','/fr-fr/tbskyen/','/de-de/tbskyen/','/pl-pl/tbskyen/','/zh-tw/tbskyen/']);
+  assert.deepEqual(languageDestinations('/seraphine-lore-changes/').map(x=>x.href), ['/seraphine-lore-changes/','/pt-br/seraphine-lore-changes/','/es/seraphine-lore-changes/','/zh-cn/seraphine-lore-changes/','/ko-kr/seraphine-lore-changes/','/vi-vn/seraphine-lore-changes/','/tr-tr/seraphine-lore-changes/','/fr-fr/seraphine-lore-changes/','/de-de/seraphine-lore-changes/','/pl-pl/seraphine-lore-changes/','/zh-tw/seraphine-lore-changes/']);
+  assert.deepEqual(languageDestinations('/skarner-dreamsong/').map(x=>x.href), ['/skarner-dreamsong/','/pt-br/','/es/','/zh-cn/','/ko-kr/','/vi-vn/','/tr-tr/','/fr-fr/','/de-de/','/pl-pl/','/zh-tw/']);
   assert.equal(translatedAlternates('/skarner-dreamsong/').length, 0);
-  assert.deepEqual(translatedAlternates('/seraphine-tbskyen/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR','vi-VN','tr-TR','fr-FR','de-DE','pl-PL']);
-  assert.deepEqual(translatedAlternates('/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR','vi-VN','tr-TR','fr-FR','de-DE','pl-PL']);
+  assert.deepEqual(translatedAlternates('/seraphine-tbskyen/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR','vi-VN','tr-TR','fr-FR','de-DE','pl-PL','zh-TW']);
+  assert.deepEqual(translatedAlternates('/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR','vi-VN','tr-TR','fr-FR','de-DE','pl-PL','zh-TW']);
 });
