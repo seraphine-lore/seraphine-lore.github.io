@@ -75,6 +75,8 @@ For scale, the original 12-video Seraphine sample accumulated approximately 5.74
 
 **[Read the Seraphine player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)**
 
+**Misogyny and gendered abuse:** October 2020 community objections, subsequent first-hand reports of sexist abuse and a late November 2026 SkarnerMains screenshot document recurring gendered hostility. [Dedicated misogyny evidence register](https://seraphine-lore.github.io/seraphine-misogyny/) · [Screenshot provenance](https://seraphine-lore.github.io/OSINT/misogyny/manifest.json).
+
 **Persistent community hostility and cultural legacy:** the June 2021 Seraphine–Skarner horror artwork received punitive community interpretations and international media coverage. In November 2026, the creator of the custom Skarner skin *It That Sings* expressly identified that artwork as a principal reference. The Reddit skin post displayed a net score of +512. [Full case study](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT manifest](https://seraphine-lore.github.io/OSINT/community-culture/manifest.json). This evidence of cultural propagation is distinct from direct player harassment.
 
 ## Investigation at a glance

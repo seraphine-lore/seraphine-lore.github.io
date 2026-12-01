@@ -285,6 +285,12 @@
       "occurrence": 1,
       "id": "finding-persistent-community-hostility-the-2021-2026-custom-skin-case",
       "legacy": 8
+    },
+    {
+      "heading": "Seraphine misogyny — six years of gendered abuse",
+      "occurrence": 1,
+      "id": "finding-seraphine-misogyny-six-years-of-gendered-abuse",
+      "legacy": 9
     }
   ],
   "seraphine-vs-2xko": [
@@ -1287,6 +1293,12 @@
       "occurrence": 1,
       "id": "finding-persistent-community-hostility-the-2021-2026-custom-skin-case",
       "legacy": 16
+    },
+    {
+      "heading": "Seraphine misogyny — six years of gendered abuse",
+      "occurrence": 1,
+      "id": "finding-seraphine-misogyny-six-years-of-gendered-abuse",
+      "legacy": 17
     }
   ],
   "seraphine-champion-insights": [
@@ -1572,6 +1584,38 @@
       "heading": "Original lore contrast — hatred left unchecked",
       "occurrence": 1,
       "id": "finding-original-lore-contrast-hatred-left-unchecked",
+      "legacy": 5
+    }
+  ],
+  "seraphine-misogyny": [
+    {
+      "heading": "October 2020 — misogynistic language before playable release",
+      "occurrence": 1,
+      "id": "finding-october-2020-misogynistic-language-before-playable-release",
+      "legacy": 1
+    },
+    {
+      "heading": "2022–2025 — gendered abuse directed at real players",
+      "occurrence": 1,
+      "id": "finding-2022-2025-gendered-abuse-directed-at-real-players",
+      "legacy": 2
+    },
+    {
+      "heading": "Late November 2026 — sexualised insult in SkarnerMains",
+      "occurrence": 1,
+      "id": "finding-late-november-2026-sexualised-insult-in-skarnermains",
+      "legacy": 3
+    },
+    {
+      "heading": "Six years of recurring gendered language",
+      "occurrence": 1,
+      "id": "finding-six-years-of-recurring-gendered-language",
+      "legacy": 4
+    },
+    {
+      "heading": "Product criticism versus misogyny",
+      "occurrence": 1,
+      "id": "finding-product-criticism-versus-misogyny",
       "legacy": 5
     }
   ]

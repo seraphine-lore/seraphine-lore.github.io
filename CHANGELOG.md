@@ -2,6 +2,10 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-01
+
+- Add dedicated Seraphine misogyny and sexist abuse research, dated 2020–2026 Reddit evidence, late-November screenshot registration, permanent finding anchors, and cross-links across the investigation, source register, player harassment article, README and shared footer.
+
 ## 2026-11-30
 
 - Expand the homepage evidence trail from four generic summaries to eight linked investigation stages, including the original narrative, Riot QA, selective source use, amplification, downstream contamination, human and cultural consequences and reference remediation. Replace five duplicate creator summaries with six specific cross-examinations, including Craisze, and prevent creator excerpt truncation — [56611e7](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/56611e749fc7be6e6216129364b148dc588ff0f5).

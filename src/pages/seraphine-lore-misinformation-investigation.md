@@ -1106,7 +1106,7 @@ The expanded seventeen-video evidence sample accumulated approximately 8,211,050
 
 #### Real, sentient players, real consequences
 
-[Dedicated Seraphine harassment evidence article](/seraphine-player-harassment/).
+[Dedicated Seraphine harassment evidence article](/seraphine-player-harassment/). A separate [misogyny and gendered abuse evidence register](/seraphine-misogyny/) documents release-period objections to sexist language, subsequent first-hand player accounts and the recurrence of a sexualised insult in late November 2026.
 
 NickyBoi's 6 January 2022 thread explicitly distinguishes his hatred of a fictional champion from hostility towards her players:
 

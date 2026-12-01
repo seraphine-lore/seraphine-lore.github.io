@@ -29,6 +29,132 @@ const wikipedia = 'https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)';
 
 export const pages: ResearchPage[] = [
   {
+  "slug": "seraphine-misogyny",
+  "title": "Seraphine Misogyny: Sexism, Gendered Abuse and Player Harassment (2020–2026)",
+  "description": "Dated Reddit and community evidence of misogynistic language surrounding Seraphine from October 2020 to November 2026, including sexist abuse of real players and a SkarnerMains screenshot.",
+  "eyebrow": "COMMUNITY CONSEQUENCES · MISOGYNY · 2020–2026",
+  "lead": "Six years of public community discussions document a gendered dimension to the Seraphine controversy. Sexualised insults directed at the fictional champion and sexist stereotypes directed at real, sentient players are distinct from criticism of Riot’s marketing, gameplay design or narrative execution. This evidence register examines both categories using dated public posts and first-hand player accounts.",
+  "sections": [
+    {
+      "heading": "October 2020 — misogynistic language before playable release",
+      "paragraphs": [
+        "On 13 October 2020, a <a href=\"https://www.reddit.com/r/SeraphineMains/comments/ja3el8/\">SeraphineMains discussion</a> objected to comments describing Seraphine as an <q>egirl champion</q> and a <q>braindead female champion</q>. These examples were reported before her 29 October playable release.",
+        "On 23 October 2020, a <a href=\"https://www.reddit.com/r/SkarnerMains/comments/jgw7q8/\">SkarnerMains discussion</a> explicitly objected to misogynistic language in posts supporting Skarner: <q>I’m really sick and tired of the misogynistic language in so many of the support posts.</q> The indexed discussion also contains an instance of the sexualised insult <q>e-thot</q>. The objection is important evidence of contemporary opposition within the Skarner community itself.",
+        "On 30 October 2020, a <a href=\"https://www.reddit.com/r/SeraphineMains/comments/jl4et7/\">SeraphineMains player account</a> reported champion-select bans and verbal harassment, with the discussion also identifying gendered language. Thus objections to sexism and reports of player harassment were present during the original release period, rather than arising only retrospectively."
+      ]
+    },
+    {
+      "heading": "2022–2025 — gendered abuse directed at real players",
+      "table": {
+        "headers": [
+          "Date",
+          "Public evidence",
+          "Classification"
+        ],
+        "rows": [
+          [
+            "28 November 2022",
+            "A SeraphineMains discussion explicitly identifies perceived misogynistic undertones in hostility towards the champion and her players.",
+            "Community interpretation"
+          ],
+          [
+            "21 July 2025",
+            "A player identifying himself as male reports sexist remarks invoking menstruation, women’s ability to play games and women’s supposed mental capacity.",
+            "First-hand reported in-game abuse"
+          ],
+          [
+            "26 December 2025",
+            "A player reports being told that women should not play video games or should be confined to support, alongside sexuality-related insults and gameplay disruption.",
+            "First-hand reported in-game abuse"
+          ]
+        ]
+      },
+      "points": [
+        "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/z6lvuy/\">28 November 2022 — SeraphineMains: Seraphine hate has misogynistic undertones</a>",
+        "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/\">21 July 2025 — SeraphineMains: The way you get treated playing Sera is crazy</a>",
+        "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/\">26 December 2025 — SeraphineMains: player harassment and sexism</a>"
+      ],
+      "paragraphs": [
+        "The July 2025 account demonstrates that sexist abuse based on a champion choice can also target players who are not women. The December 2025 account distinguishes gender-based exclusion from ordinary disagreement about role selection or performance. These are public first-hand reports, not independently retrieved game-chat logs."
+      ]
+    },
+    {
+      "heading": "Late November 2026 — sexualised insult in SkarnerMains",
+      "image": {
+        "src": "/OSINT/misogyny/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.webp",
+        "alt": "Reddit screenshot of a SkarnerMains post calling Seraphine an e-thot, with a meme reading silence, capitalist, and a reply referring to Dreamsong.",
+        "caption": "Captured 1 December 2026 at 08:29 (device display; UTC+7 context). The post was marked 19 hours old and displayed a net score of 3. Original attachment: 1000294567.png (WebP bytes)."
+      },
+      "paragraphs": [
+        "The supplied screenshot records a public SkarnerMains post titled <q>As a Sona main i have to stand with the Skarners main community to silence the e-thot</q>. Its meme reads <q>silence, capitalist</q> and depicts an attack on Seraphine. The title combines commercial criticism with a sexualised, gendered insult.",
+        "The visible reply invokes Skarner’s Dreamsong and Seraphine’s ability to listen. The screenshot is direct evidence of the displayed post and reply, not evidence of a specific incident of in-game player harassment. The relative age indicates approximately 30 November 2026; the exact original timestamp and live post were not independently retrieved.",
+        "<a href=\"https://www.reddit.com/r/SkarnerMains/s/RMLnQtxAzL\">Original Reddit share link</a> · <a href=\"/OSINT/misogyny/manifest.json\">Screenshot provenance manifest</a>."
+      ]
+    },
+    {
+      "heading": "Six years of recurring gendered language",
+      "paragraphs": [
+        "The October 2020 SkarnerMains discussion and the late November 2026 screenshot both document the use of the same sexualised insult in discussions surrounding Seraphine. Their separation by six years establishes recurrence across the investigation period; the intermediate player accounts show how gendered stereotypes can extend from discussion of a fictional character to treatment of real players.",
+        "These records establish specific examples of misogynistic language and reported abuse. They do not measure its prevalence throughout League of Legends, establish the motives of every critic, or imply that all members of any champion community endorse it."
+      ]
+    },
+    {
+      "heading": "Product criticism versus misogyny",
+      "paragraphs": [
+        "Criticism of the premium skin, K/DA campaign, gameplay similarities or Riot’s narrative QA is distinct from attacking femininity, using sexualised insults, or excluding women from particular gameplay roles. The former can be evaluated as product feedback; the latter concerns discriminatory community behaviour and player experience.",
+        "The original story’s warning about unchecked hatred supplies a thematic contrast to the real-world hostility. See <a href=\"/skarner-dreamsong/\">Dreamsong</a>, <a href=\"/seraphine-lore-changes/\">the six biography revisions</a> and <a href=\"/seraphine-player-harassment/\">the player harassment evidence register</a>. The investigation documents conduct, not a reason to target individuals or communities."
+      ]
+    }
+  ],
+  "references": [
+    {
+      "label": "13 October 2020 — SeraphineMains: Sexism?",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/ja3el8/"
+    },
+    {
+      "label": "23 October 2020 — SkarnerMains: objection to misogynistic language in support posts",
+      "url": "https://www.reddit.com/r/SkarnerMains/comments/jgw7q8/"
+    },
+    {
+      "label": "30 October 2020 — SeraphineMains: Harassment?",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jl4et7/"
+    },
+    {
+      "label": "28 November 2022 — SeraphineMains: Seraphine hate has misogynistic undertones",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/z6lvuy/"
+    },
+    {
+      "label": "21 July 2025 — SeraphineMains: The way you get treated playing Sera is crazy",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/"
+    },
+    {
+      "label": "26 December 2025 — SeraphineMains: player harassment and sexism",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/"
+    },
+    {
+      "label": "Late November 2026 — SkarnerMains post (captured 1 December)",
+      "url": "https://www.reddit.com/r/SkarnerMains/s/RMLnQtxAzL"
+    },
+    {
+      "label": "Screenshot provenance and upload register",
+      "url": "/OSINT/misogyny/manifest.json"
+    },
+    {
+      "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+    }
+  ],
+  "related": [
+    "seraphine-player-harassment",
+    "seraphine-controversy",
+    "seraphine-misinformation",
+    "seraphine-it-that-sings-skarner-custom-skin",
+    "skarner-dreamsong",
+    "seraphine-lore-changes",
+    "sources"
+  ]
+},
+  {
     "slug": "seraphine-ai-misinformation",
     "title": "Seraphine AI Misinformation: Google AI Overviews and Claude Evidence",
     "description": "Dated evidence of Google AI Overview source attribution and Claude’s acknowledgement of inaccurate Seraphine lore claims, compared with Riot’s original sources.",
@@ -833,6 +959,7 @@ export const pages: ResearchPage[] = [
     "eyebrow": "COMMUNITY CONSEQUENCES · 2020–2026",
     "lead": "Disliking a fictional champion is not the same as targeting real, sentient players. The Seraphine controversy provides documented examples of prominent commentators acknowledging hostility in their own communities and, in one case, their perceived contribution to it.",
     "sections": [
+      {"heading":"Seraphine misogyny — six years of gendered abuse","paragraphs":["Dated community discussions identify misogynistic language before Seraphine’s October 2020 release, including an objection from within SkarnerMains itself. Later player accounts describe sexist harassment; a late November 2026 screenshot records a recurring sexualised insult. <a href=\"/seraphine-misogyny/\">Read the dedicated evidence register</a>."]},
       {"heading":"Persistent community hostility — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 Seraphine–Skarner horror illustration. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +512. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, distinct from evidence of direct player harassment."]},
       {
         "heading": "18 June 2021 — TBSkyen acknowledges toxic discourse",
@@ -3251,6 +3378,7 @@ export const pages: ResearchPage[] = [
     eyebrow: 'DOCUMENTS · ORIGINAL PUBLISHERS',
     lead: 'On <strong>12 October 2020</strong>, the <strong>official League of Legends website</strong> published <em>Champion Insights: Seraphine</em>, establishing empathy and her connection to the Brackern. Influential videos failed to present its crucial explanations; <strong>Wikipedia.org did not cite the article for six years</strong>. This source register provides the contemporaneous Riot documents and revision history used to check those claims.',
     sections: [
+      {"heading":"Seraphine misogyny — six years of gendered abuse","paragraphs":["Dated community discussions identify misogynistic language before Seraphine’s October 2020 release, including an objection from within SkarnerMains itself. Later player accounts describe sexist harassment; a late November 2026 screenshot records a recurring sexualised insult. <a href=\"/seraphine-misogyny/\">Read the dedicated evidence register</a>."]},
       {"heading":"Persistent community hostility — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 Seraphine–Skarner horror illustration. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +512. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, distinct from evidence of direct player harassment."]},
       {"heading":"Seraphine’s official champion theme — 29 October 2020","paragraphs":["Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication chronology</a> records the champion theme and Standing Room Only at the same time: 29 October 2020, 20:00 UTC. <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">The Starry-Eyed Songstress</a>, performed by Jasmine Clarke, has music and lyrics credited to Riot Music Team. Its lyrics address isolation, vulnerability, perseverance and acceptance of imperfection.","Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">2021 Caitlyn composition article</a> specifically identifies Seraphine’s theme as an example of Piltover’s musical identity. Its <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">2023 champion-theme development article</a> documents collaboration between music, narrative, design and art teams. Champion themes are official characterisation evidence. <a href=\"/seraphine-champion-theme-song/\">Read the theme and Riot Music source examination</a>."]},
       {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 thanked the investigator for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
