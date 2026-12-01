@@ -93,6 +93,27 @@
       "uploadStatus": "pending",
       "originalFormat": "WebP",
       "originalSha256": "5d3dc418b76a1c78881e3dcd48404ae3b964d6fbed1c7625e6f0c8dbafb322b6"
+    },
+    {
+      "originalFilename": "1000294708.png",
+      "filename": "indonesia-holiday-post-removed-wombat-7379-chat.png",
+      "subreddit": "r/indonesia",
+      "title": "Terima Kasih Indonesia. 10 times + here, never boring.",
+      "type": "direct-message-with-embedded-post-removal-capture",
+      "captureDate": "2026-12-01",
+      "deviceTime": "17:15",
+      "embeddedCaptureTime": "17:14",
+      "messageTime": "17:14",
+      "displayedAge": "1m",
+      "observation": "The embedded capture shows an unrelated holiday appreciation post with a red Removed indicator at one minute old and a Media processing completed notification. The enclosing direct-message capture shows the investigator asking Wombat_7379 to inspect the account again and reporting a separate Reddit account-help post removed by filters. No reply from Wombat_7379 or specific reason for the Indonesia post removal is visible.",
+      "format": "PNG",
+      "width": 709,
+      "height": 1536,
+      "path": "public/OSINT/reddit-moderation/indonesia-holiday-post-removed-wombat-7379-chat.png",
+      "uploadStatus": "pending",
+      "originalFormat": "WebP",
+      "originalSha256": "a1b0f20f60d2df07f7ad054f6e8c7f7a66322aa5ca8072768d683d3dfbf5eaa3",
+      "sha256": "48915a58a5f984e3646def5fce304a1d60ee19e6b1a24b36cb336f5c348df39a"
     }
   ]
 }

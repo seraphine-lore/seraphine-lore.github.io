@@ -301,6 +301,20 @@ export const pages: ResearchPage[] = [
     featuredImage: {"src":"/OSINT/reddit-shadowban/community-profile-inspection.png","alt":"Wombat_7379’s third-party profile inspection reporting no apparent spam.","caption":"Featured evidence — Wombat_7379’s profile inspection in the original r/ShadowBan discussion. Original attachment 1000293697.png."},
     sections: [
       {
+        "heading": "1 December 2026 — unrelated Indonesia holiday post removed",
+        "paragraphs": [
+          "At 17:15 on 1 December 2026 (device time, UTC+7 context), a direct-message capture with community contributor Wombat_7379 records a further removal incident outside the lore investigation. The embedded 17:14 screenshot shows the r/indonesia post <q>Terima Kasih Indonesia. 10 times + here, never boring.</q> with a red Removed indicator and a displayed age of one minute, alongside a notification that media processing had completed.",
+          "The post expresses appreciation for Indonesia and describes the investigator's holiday experiences. Its subject differs materially from the DreamSONG correction posts removed earlier that day. The investigator also reports that a separate account-help post asking about Premium messaging and posting limits was removed by filters; the notification for that separate incident is not visible in this capture.",
+          "The investigator requests another account inspection from Wombat_7379, who previously reported finding no apparent spam in the profile. No response to this new request is shown. The capture establishes another post-level removal across unrelated subject matter; it does not identify the technical trigger, confirm a new account-level shadowban, or establish deliberate targeting of the investigation.",
+          "Original file: 1000294708.png. <a href=\"/OSINT/reddit-moderation/manifest.json\">Screenshot provenance manifest</a>."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-moderation/indonesia-holiday-post-removed-wombat-7379-chat.png",
+          "alt": "Direct-message capture showing an Indonesia holiday appreciation post marked Removed at one minute old and a request for another account inspection.",
+          "caption": "r/indonesia · embedded screenshot 17:14 · enclosing conversation captured 1 December 2026, 17:15 (device time) · original 1000294708.png."
+        }
+      },
+      {
   "heading": "1 December 2026 — further subreddit moderation and removal evidence",
   "paragraphs": [
     "Five captures from 1 December 2026, following the earlier reported account restoration, document separate post-level removal indicators in r/SkarnerMains and r/loreofleague and subsequent requests for explanations. Both posts carry the title <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> and reproduce a screenshot of the gendered-insult post examined in the <a href=\"/seraphine-misogyny/\">misogyny evidence register</a>.",
