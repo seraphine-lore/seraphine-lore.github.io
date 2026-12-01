@@ -115,6 +115,26 @@
       "originalSha256": "89a0c235ed51944697aebda3a4371e9b4f2d437f0cdb1e87eabea4b32bed0ae3",
       "sha256": "499eedf5a5ca203b069182df77189422b8a23143ee60ed1cff99064efd65d9b6",
       "sourceNote": "User-supplied privacy-cropped replacement; PNG conversion preserves decoded pixels."
+    },
+    {
+      "originalFilename": "1000295161.png",
+      "filename": "seraphinemains-dreamsong-2016-post-removed.png",
+      "subreddit": "r/SeraphineMains",
+      "title": "Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.",
+      "type": "post-removal-indicator",
+      "captureDate": "2026-12-02",
+      "deviceTime": "01:03",
+      "displayedAge": "13h",
+      "embeddedCaptureTime": "10:29",
+      "observation": "The r/SeraphineMains post displays a red Removed indicator, a displayed age of 13h and the Top Contributor flair. Its title matches the DreamSONG post previously recorded in r/SkarnerMains and r/loreofleague. The embedded 10:29 screenshot shows the earlier gendered-insult meme at a displayed score of five and two comments. The investigator reports that r/SeraphineMains moderators were not responsible; no direct moderator confirmation or removal reason appears in this capture.",
+      "format": "PNG",
+      "width": 709,
+      "height": 1536,
+      "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-2016-post-removed.png",
+      "uploadStatus": "pending",
+      "originalFormat": "WebP",
+      "originalSha256": "9e71730eae923c299072636cef4fe84a21d4cee01fe4c18980e7bea92bfa4cf0",
+      "sha256": "3d3eb610685b2b84516a54572222eb6b6dd69eb4b1e528541d12db2ed661a263"
     }
   ]
 }

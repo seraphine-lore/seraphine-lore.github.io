@@ -301,6 +301,20 @@ export const pages: ResearchPage[] = [
     featuredImage: {"src":"/OSINT/reddit-shadowban/community-profile-inspection.png","alt":"Wombat_7379’s third-party profile inspection reporting no apparent spam.","caption":"Featured evidence — Wombat_7379’s profile inspection in the original r/ShadowBan discussion. Original attachment 1000293697.png."},
     sections: [
       {
+        "heading": "2 December 2026 — r/SeraphineMains DreamSONG post removed",
+        "paragraphs": [
+          "At 01:03 on 2 December 2026 (device time, UTC+7 context), the r/SeraphineMains post <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> displayed a red Removed indicator, an age of 13 hours and the Top Contributor flair.",
+          "This records a third subreddit displaying a removal indicator for the same-titled DreamSONG post, following the r/SkarnerMains and r/loreofleague captures of 1 December 2026. The embedded 10:29 screenshot again shows the earlier gendered-insult meme at a displayed score of five and two comments.",
+          "The investigator reports that r/SeraphineMains moderators did not remove the post. This capture does not contain a moderator statement or identify the removal mechanism. The earlier r/loreofleague moderator denial is separately documented below.",
+          "Original file: 1000295161.png. <a href=\"/OSINT/reddit-moderation/manifest.json\">Screenshot provenance manifest</a>."
+        ],
+        "image": {
+          "src": "/OSINT/reddit-moderation/seraphinemains-dreamsong-2016-post-removed.png",
+          "alt": "r/SeraphineMains DreamSONG post with red Removed indicator, age 13h, and Top Contributor flair.",
+          "caption": "r/SeraphineMains · 2 December 2026, 01:03 (device time) · 13h displayed age · original 1000295161.png."
+        }
+      },
+      {
         "heading": "1 December 2026 — unrelated Indonesia holiday post removed",
         "paragraphs": [
           "At 17:15 on 1 December 2026 (device time, UTC+7 context), a direct-message capture with community contributor Wombat_7379 records a further removal incident outside the lore investigation. The embedded 17:14 screenshot shows the r/indonesia post <q>Terima Kasih Indonesia. 10 times + here, never boring.</q> with a red Removed indicator and a displayed age of one minute, alongside a notification that media processing had completed.",

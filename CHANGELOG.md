@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-01
 
+- Record the r/SeraphineMains DreamSONG removal indicator captured at 01:03 on 2 December (UTC+7), with source provenance, stable finding anchor and pending screenshot upload. Distinguish the investigator's account of moderator responsibility from the visible removal indicator.
+
 - Add Traditional Chinese (zh-TW) research guide, timestamped TBSkyen mission summary and bilingual six-revision comparison, using Taiwanese Riot terminology (瑟菈紛, 史加納, 巴爾克族). Distinguish Simplified and Traditional Chinese browser preferences: explicit script takes priority, with Taiwan/Hong Kong/Macao mapped to zh-TW. Preserve en-GB fallback and manual selection. Extend locale tests and preserve all timestamps, six English revision records and seven harassment URLs. Other articles remain English.
 
 - Add Polish (pl-PL) research guide, timestamped TBSkyen mission summary and bilingual six-revision comparison. Extend language selector, locale suggestions and routing tests. Preserve all timestamps, original English revision excerpts and seven harassment evidence URLs. Full article translations remain deferred.
