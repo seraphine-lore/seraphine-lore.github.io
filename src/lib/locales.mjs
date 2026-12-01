@@ -27,7 +27,7 @@ export function languageDestinations(originalPath = '/') {
 }
 
 export function translatedAlternates(originalPath) {
-  const supported = ['/', '/seraphine-lore-changes/'];
+  const supported = ['/', '/seraphine-tbskyen/', '/seraphine-lore-changes/'];
   return supported.includes(originalPath)
     ? languageDestinations(originalPath).filter(item => item.code !== 'en-GB')
     : [];

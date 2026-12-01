@@ -17,5 +17,6 @@ test('mapped articles and fallback guides retain English originals', () => {
   assert.deepEqual(languageDestinations('/seraphine-lore-changes/').map(x=>x.href), ['/seraphine-lore-changes/','/pt-br/seraphine-lore-changes/','/es/seraphine-lore-changes/']);
   assert.deepEqual(languageDestinations('/skarner-dreamsong/').map(x=>x.href), ['/skarner-dreamsong/','/pt-br/','/es/']);
   assert.equal(translatedAlternates('/skarner-dreamsong/').length, 0);
+  assert.deepEqual(translatedAlternates('/seraphine-tbskyen/').map(x=>x.code), ['pt-BR','es']);
   assert.deepEqual(translatedAlternates('/').map(x=>x.code), ['pt-BR','es']);
 });

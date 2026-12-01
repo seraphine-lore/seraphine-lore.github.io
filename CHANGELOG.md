@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-01
 
+- Expand Spanish TBSkyen digest into a translation of the published Portuguese mission, retaining the seven video records, all timestamp ranges, six before-and-after revisions and seven player-harassment source URLs. Add reciprocal alternate links between the Spanish and Portuguese mission texts and run locale routing tests during the Pages build.
+
 - Add Spanish reading hub and bilingual six-revision comparison, Spanish TBSkyen evidence digest, shared accessible language dropdown and browser-locale suggestion with UK English fallback. Store explicit language choices locally; never redirect evidence URLs. Add locale routing tests and reciprocal alternate links for equivalent translated guides. English originals remain canonical.
 
 - Replace the pending Indonesia holiday-post exhibit with the supplied privacy-cropped version; update source filename, dimensions, SHA-256 hashes and article references while retaining the public PNG path and permanent anchor.
