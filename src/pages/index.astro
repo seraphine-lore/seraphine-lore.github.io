@@ -23,7 +23,9 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
       <div class="hero-rule"><span>✧</span></div>
       {hasCover && (
         <figure class="hero-cover">
-          <img src={href(coverPath)} width="1254" height="1254" alt="Fictional Skarner and Seraphine fan artwork with crimson crystals and the words Slowly. Silently. Painfully. Revenge." decoding="async" />
+          <a class="hero-cover-link" href={href('seraphine-reddit-shadowban/#finding-the-meta-irony-skarners-dreamsong-could-not-be-heard')} aria-label="The meta-irony — Skarner’s DreamSONG could not be heard">
+            <img src={href(coverPath)} width="1254" height="1254" alt="Fictional Skarner and Seraphine fan artwork with crimson crystals and the words Slowly. Silently. Painfully. Revenge." decoding="async" />
+          </a>
           <figcaption>AI-generated fictional fan artwork · not an evidential exhibit</figcaption>
         </figure>
       )}
@@ -206,6 +208,8 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
 
 <style>
   .hero-cover { margin: 0 auto 28px; width: min(100%, 480px); }
+  .hero-cover-link { display: block; }
+  .hero-cover-link:hover img { border-color: var(--gold); }
   .hero-cover img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
   .hero-cover figcaption { margin-top: 8px; font-size: .72rem; color: #b9c3cc; }
   .evidence-trail { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
