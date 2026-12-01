@@ -1,0 +1,63 @@
+---
+import PortugueseLayout from '../../layouts/PortugueseLayout.astro';
+const groups = [
+  { title: 'Investigação e desinformação', links: [
+    ['seraphine-lore-misinformation-investigation', 'Relatório completo da investigação'],
+    ['seraphine-misinformation', 'Como a desinformação sobre a história de Seraphine se espalhou'],
+    ['seraphine-ai-misinformation', 'Desinformação em IA: Google e Claude'],
+    ['seraphine-controversy', 'Por que Seraphine é controversa?'],
+    ['seraphine-reddit-shadowban', 'Restrições no Reddit e remoção de publicações'],
+    ['seraphine-player-harassment', 'Seis anos de assédio a jogadores'],
+    ['seraphine-misogyny', 'Misoginia e abuso sexista'],
+    ['seraphine-it-that-sings-skarner-custom-skin', 'It That Sings: repercussões culturais da controvérsia'],
+  ] },
+  { title: 'História original e fontes primárias', links: [
+    ['seraphine-original-lore', 'História original de Seraphine (2020)'],
+    ['seraphine-champion-insights', 'Champion Insights: explicação original dos desenvolvedores'],
+    ['seraphine-voice-lines', 'Falas originais, elegia dos Brackern e falha de controle de qualidade'],
+    ['seraphine-champion-biography', 'Biografia original da campeã'],
+    ['seraphine-champion-theme-song', 'Tema musical oficial da campeã'],
+    ['seraphine-personality', 'Personalidade e motivações'],
+    ['seraphine-standing-room-only', 'Standing Room Only: conto original'],
+    ['skarner-biography', 'Biografia original de Skarner'],
+    ['skarner-dreamsong', 'Dreamsong (2016): a canção, a cura e a sobrevivente humana'],
+    ['seraphine-brackern', 'Seraphine, os Brackern e a tecnologia hextec'],
+    ['seraphine-skarner', 'Seraphine e Skarner: a controvérsia original'],
+    ['seraphine-helped-brackern-skarner', 'Como Seraphine ajudou os Brackern e Skarner'],
+    ['seraphine-skarner-brackern-retcon', '#JusticeForSkarner e a alteração da história pela Riot'],
+    ['skarnerphine', 'Skarnerphine: a relação narrativa'],
+    ['sources', 'Registro das fontes'],
+    ['primary-source-archive', 'Arquivo histórico de fontes primárias'],
+  ] },
+  { title: 'Exames de vídeos', links: [
+    ['seraphine-youtube', 'Registro completo de evidências do YouTube'],
+    ['seraphine-tbskyen', 'TBSkyen — relatório original'],
+    ['seraphine-necrit', 'Necrit'],
+    ['seraphine-nickyboi', 'NickyBoi'],
+    ['seraphine-skooch', 'Skooch'],
+    ['seraphine-proguides', 'ProGuides'],
+    ['craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong', 'Craisze — retrospectiva de 2026'],
+  ] },
+  { title: 'Contexto comercial e lançamento', links: [
+    ['league-of-legends-business-model', 'Modelo de negócios de League of Legends'],
+    ['seraphine-release-controversy', 'Lançamento de Seraphine em 2020'],
+    ['seraphine-marketing-controversy', 'Marketing, K/DA e skins'],
+    ['seraphine-kda', 'K/DA Seraphine e Runeterra'],
+    ['seraphine-wild-rift', 'Seraphine em Wild Rift'],
+    ['seraphine-vs-2xko', 'Seraphine e 2XKO: comparação de visualizações'],
+  ] },
+];
+---
+<PortugueseLayout title="Seraphine — Investigação sobre a desinformação" description="Guia em português brasileiro para a investigação independente sobre a história original de Seraphine e Skarner, as omissões de fontes e as consequências para jogadores." original="/">
+  <p>Em <strong>12 de outubro de 2020</strong>, a Riot publicou <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">Champion Insights: Seraphine</a> no site oficial de League of Legends. O artigo explicou sua empatia, sua relação com os Brackern e a distinção entre não conseguir salvá-los e não se importar com eles.</p>
+  <p>A investigação compara esse material com a cobertura de influenciadores, as revisões da biografia, a propagação posterior das interpretações em mecanismos de busca e IA, e os relatos de assédio a jogadores reais. Os documentos originais em inglês permanecem disponíveis para verificação.</p>
+  <h2>Disponível em português</h2>
+  <ul>
+    <li><a href="/pt-br/tbskyen/">TBSkyen — texto da missão, sete vídeos e análise das evidências</a></li>
+    <li><a href="/pt-br/seraphine-lore-changes/">As seis revisões da biografia — comparação bilíngue</a></li>
+  </ul>
+  <h2>Acervo completo</h2>
+  <p>Os links abaixo levam às páginas originais em inglês. Para consultar essas páginas em português, utilize a tradução de páginas do navegador ou o <a href="https://translate.google.com/?op=websites&amp;sl=en&amp;tl=pt" target="_blank" rel="noopener noreferrer">Google Tradutor — Sites</a>. As traduções automáticas podem alterar nuances de citações e termos técnicos; confira o texto original ao examinar as provas.</p>
+  {groups.map(group => <section><h3>{group.title}</h3><ul>{group.links.map(([slug, label]) => <li><a href={'/' + slug + '/'}>{label}</a> <span class="pt-original">(EN)</span></li>)}</ul></section>)}
+</PortugueseLayout>
+<style>.pt-original { color: #b9c3cc; font-size: .75rem; }</style>

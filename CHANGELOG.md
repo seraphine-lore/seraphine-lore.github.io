@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-01
 
+- Add Brazilian Portuguese reading hub, translated TBSkyen mission text and bilingual six-revision comparison; expose the Portuguese entry point in shared navigation. Original English routes and evidence remain unchanged. Untranslated articles are identified as English; external automatic translation is optional. The mission translation excludes personal-background documentation and does not represent a full translation of the English consolidated report.
+
 - Add optional homepage fictional cover artwork, clearly distinguished from evidential exhibits, preserving the existing hero content and social-preview metadata. Image binary supplied separately.
 
 - Add the r/loreofleague moderator’s 11:17 response and the DreamSONG meta-irony analysis; migrate six registered moderation and misogyny exhibits to PNG with original and converted SHA-256 hashes.

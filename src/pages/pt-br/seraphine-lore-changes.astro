@@ -1,0 +1,27 @@
+---
+import PortugueseLayout from '../../layouts/PortugueseLayout.astro';
+const rows = [
+  { id:1, title:'A voz do cristal', before:'The voice was kind.', after:'Though hard to hear, and harder to comprehend, the voice was kind.', beforePt:'A voz era gentil.', afterPt:'Embora fosse difícil de ouvir e ainda mais difícil de compreender, a voz era gentil.', coverage:'Apresentada — 17:31–17:39.', significance:'Esclarece os limites da compreensão de Seraphine, mantendo o caráter benevolente da voz.' },
+  { id:2, title:'Clareza da comunicação', before:'The voice helped Seraphine understand how to resonate with a crowd…', after:'The voice rarely spoke clearly, but Seraphine felt its influence as it helped her understand how to resonate with a crowd…', beforePt:'A voz ajudou Seraphine a entender como entrar em sintonia com uma multidão…', afterPt:'A voz raramente falava com clareza, mas Seraphine sentia sua influência enquanto ela a ajudava a entender como entrar em sintonia com uma multidão…', coverage:'Apresentada — 17:39–17:57.', significance:'Distingue influência emocional de comunicação explícita e conhecimento detalhado.' },
+  { id:3, title:'O sofrimento dos Brackern e o ódio desenfreado', before:'The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.', after:'Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.', beforePt:'A voz de seu cristal hextec havia falado sobre o que o ódio, quando não contido, poderia causar.', afterPt:'Seu cristal hextec havia cantado uma elegia sobre o que o ódio, quando não contido, poderia causar.', coverage:'Omitida.', significance:'Substitui a fala por uma elegia cantada, conectando a passagem à comunicação dos Brackern por meio da canção.' },
+  { id:4, title:'Transformação do palco', before:'they repurposed the crystal to power its opposite', after:'they gave the crystal a new home in its opposite', beforePt:'eles reaproveitaram o cristal para alimentar seu oposto', afterPt:'eles deram ao cristal um novo lar em seu oposto', coverage:'Apresentada — 17:57–18:57.', significance:'Altera a descrição da relação entre o cristal e a plataforma.' },
+  { id:5, title:'Esperança de ouvir o cristal', before:null, after:'Seraphine hoped the crystal’s voice would be among them.', beforePt:'Sem frase correspondente.', afterPt:'Seraphine esperava que a voz do cristal estivesse entre elas.', coverage:'Omitida.', significance:'Explicita o desejo de continuar ouvindo o cristal.' },
+  { id:6, title:'Motivação fundamental', before:'because to her, everyone matters—especially those who are struggling.', after:'because to her, everyone deserves to be heard—especially those who are struggling.', beforePt:'porque, para ela, todos importam — especialmente aqueles que estão passando por dificuldades.', afterPt:'porque, para ela, todos merecem ser ouvidos — especialmente aqueles que estão passando por dificuldades.', coverage:'Omitida.', significance:'Reforça a importância de ouvir e dar voz aos outros.' },
+];
+---
+<PortugueseLayout title="Seraphine — As seis revisões da biografia de 2020" description="Comparação bilíngue entre 13 e 29 de outubro de 2020, com a cobertura de TBSkyen em 27 de janeiro de 2021." original="/seraphine-lore-changes/">
+  <p>Os trechos em inglês reproduzem o registro de alterações da investigação. O português é uma tradução para facilitar a leitura, não uma transcrição da localização oficial da Riot. As reticências indicam a continuação do texto original.</p>
+  {rows.map(row => <section id={'revision-' + row.id}>
+    <h2>Revisão nº {row.id} — {row.title}</h2>
+    <h3>Original — 13 de outubro de 2020</h3>
+    {row.before && <blockquote lang="en-GB">{row.before}</blockquote>}
+    <p>{row.beforePt}</p>
+    <h3>Revisado — 29 de outubro de 2020</h3>
+    <blockquote lang="en-GB">{row.after}</blockquote>
+    <p>{row.afterPt}</p>
+    <p><strong>TBSkyen: {row.coverage}</strong> {row.significance}</p>
+  </section>)}
+  <h2>Resultado da comparação</h2>
+  <p>Três revisões apresentadas (1, 2 e 4), três omitidas (3, 5 e 6). Cobertura da comparação: 50%. O vídeo foi publicado 90 dias após a revisão da biografia.</p>
+  <p>Consulte o <a href="/seraphine-lore-changes/">registro original das seis mudanças</a>, a <a href="/pt-br/tbskyen/">análise da missão em português</a> e o <a href="/primary-source-archive/">arquivo histórico das fontes primárias</a>.</p>
+</PortugueseLayout>

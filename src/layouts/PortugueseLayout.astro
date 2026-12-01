@@ -1,0 +1,74 @@
+---
+import '../styles/global.css';
+interface Meta { title: string; description: string; original: string }
+interface Props extends Partial<Meta> { frontmatter?: Meta }
+const { frontmatter, ...props } = Astro.props;
+const { title = 'Investigação sobre Seraphine', description = '', original = '/' } = frontmatter ?? props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=pt';
+const sourceUrl = new URL(original, Astro.site).href;
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#080e19" />
+    <title>{title} | HUNTtheTRUTH</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content={new URL('/og/home.png', Astro.site).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="article">
+    <a class="skip-link" href="#main">Ir para o conteúdo</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="wordmark" href="/pt-br/">✧ HUNTtheTRUTH</a>
+        <nav class="topnav" aria-label="Navegação principal">
+          <a href="/pt-br/">Início</a>
+          <a href="/pt-br/tbskyen/">TBSkyen</a>
+          <a href="/pt-br/seraphine-lore-changes/">Seis revisões</a>
+          <a href="/sources/" lang="en-GB">Sources (EN)</a>
+          <a href={original} lang="en-GB">English ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <header class="simple-hero">
+        <div class="container narrow">
+          <p class="eyebrow">INVESTIGAÇÃO INDEPENDENTE · PORTUGUÊS DO BRASIL</p>
+          <h1>{title}</h1>
+          <p>{description}</p>
+        </div>
+      </header>
+      <article class="container narrow article-body pt-content">
+        <slot />
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="container narrow">
+        <h2>Fontes e traduções</h2>
+        <p>As traduções para facilitar a leitura não substituem as fontes originais. As demais páginas do acervo permanecem em inglês. Para traduzi-las, use a tradução de páginas do seu navegador ou abra o <a href={translateHelp} target="_blank" rel="noopener noreferrer">Google Tradutor — Sites</a> e insira o endereço da página.</p>
+        <p>Original em inglês: <a href={original} lang="en-GB">{sourceUrl}</a></p>
+        <p><a href="/pt-br/">Voltar ao guia em português</a> · <a href="/">Página inicial em inglês</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
+<style>
+  .pt-content { padding-block: 36px 80px; overflow-wrap: anywhere; }
+  .pt-content :global(h2) { font-size: clamp(1.75rem, 4vw, 2.7rem); margin-top: 2rem; }
+  .pt-content :global(h3) { color: var(--gold-pale); margin-top: 1.8rem; font-size: 1.4rem; }
+  .pt-content :global(h4) { color: var(--gold-pale); font-size: 1.13rem; }
+  .pt-content :global(li) { margin-block: .45rem; }
+  .pt-content :global(a) { text-decoration: underline; text-underline-offset: .2em; }
+  .footer p { overflow-wrap: anywhere; }
+</style>
