@@ -1,8 +1,12 @@
 ---
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { pages } from '../data/research';
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
+const coverPath = 'artwork/skarner-seraphine-revenge-cover.png';
+const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
 ---
 <SiteLayout
   pageType="home"
@@ -17,6 +21,12 @@ const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
       <p class="hero-overline">THE TRUTH IS NEVER WHAT IT SEEMS</p>
       <h1><em>Seraphine Lore</em><span>MISINFORMATION INVESTIGATION</span></h1>
       <div class="hero-rule"><span>✧</span></div>
+      {hasCover && (
+        <figure class="hero-cover">
+          <img src={href(coverPath)} width="1254" height="1254" alt="Fictional Skarner and Seraphine fan artwork with crimson crystals and the words Slowly. Silently. Painfully. Revenge." decoding="async" />
+          <figcaption>AI-generated fictional fan artwork · not an evidential exhibit</figcaption>
+        </figure>
+      )}
       <p class="hero-deck">Riot published Seraphine’s empathy and Brackern lore on the official League of Legends website before the backlash.<br /><strong>Influential YouTubers omitted its crucial explanations. Google Search and AI later surfaced secondary claims — while even Wikipedia.org went six years without citing Riot’s original article.</strong></p>
       <p class="hero-team">Independent research by a cross-functional product team spanning engineering, product and design. Contributors bring their professional perspectives to source analysis, product context and peer review.</p>
       <div class="hero-actions">
@@ -195,6 +205,9 @@ const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 </SiteLayout>
 
 <style>
+  .hero-cover { margin: 0 auto 28px; width: min(100%, 480px); }
+  .hero-cover img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+  .hero-cover figcaption { margin-top: 8px; font-size: .72rem; color: #b9c3cc; }
   .evidence-trail { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
   .evidence-stage { text-decoration: none; min-width: 0; min-height: 0; padding: 25px 20px 20px; transition: background .2s; }
   .evidence-stage:hover { background: var(--panel-2); }

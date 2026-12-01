@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-01
 
+- Add optional homepage fictional cover artwork, clearly distinguished from evidential exhibits, preserving the existing hero content and social-preview metadata. Image binary supplied separately.
+
 - Add the r/loreofleague moderator’s 11:17 response and the DreamSONG meta-irony analysis; migrate six registered moderation and misogyny exhibits to PNG with original and converted SHA-256 hashes.
 
 - Register four additional Reddit moderation exhibits from 1 December, with separate subreddit-prefixed filenames, original SHA-256 hashes, permanent finding anchors and README cross-reference. Record removal indicators and modmail requests separately from account restrictions; reasons undetermined at capture.
