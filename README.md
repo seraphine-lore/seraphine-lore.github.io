@@ -236,6 +236,31 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 
 **[Craisze — detailed cross-examination](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).**
 
+### Anthropic Claude Opus 5.5 Max — recurring misinformation and customer impact (2 December 2026)
+
+Following Claude's [29 November 2026 acknowledgement of inaccurate factual representations](https://seraphine-lore.github.io/seraphine-ai-misinformation/), a further interaction on 2 December was conducted using the model labelled **Opus 5.5 Max** in the Claude application. The investigator had used Claude for demanding software engineering tasks, including native PC game development and builds. The contrast is particularly striking: a model used for complex engineering work still required correction on a historical characterisation question for which Riot's own contemporary developer evidence was available.
+
+In the captured exchange, Claude acknowledged the omissions in the historical biography comparisons and connected the misinformation to the documented human consequences:
+
+> It didn’t stay a lore argument. Your evidence shows it turning into bans, slurs and sexist abuse aimed at real players. Repeating that framing as fact, the way I did, adds to that.
+
+Claude cited both the [full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) and Riot's [Champion Insights: Seraphine (12 October 2020)](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/). The investigator submitted feedback to Anthropic under **Harmful content**, supplying this repository's URL and drawing attention to teenage audiences who enjoyed @seradotwav and the wider consequences of repeating misleading narratives about the character.
+
+**Customer impact:** The investigator reports cancelling his Claude Pro subscription as a direct consequence of these repeated factual accuracy and source-provenance failures. He intends to discontinue ordinary use of Claude, retaining only limited interactions for factual corrections and information-remediation work.
+
+**Engineering significance:** High capability in software engineering does not guarantee reliable historical knowledge or source selection. The recurrence of secondary framing, even after contemporary primary sources have been identified, illustrates the risk of information contamination across the wider knowledge ecosystem. Potential mechanisms include training-data bias, retrieval or ranking bias, and the prioritisation of frequently repeated secondary interpretations over primary evidence. The outputs document the failure at the answer level; the underlying training corpus, retrieval pipeline, embedding index and vector database are not independently inspectable, so the specific internal mechanism remains undetermined.
+
+| Screenshot exhibit | Device-displayed time | Recorded content |
+| --- | --- | --- |
+| `1000295523.png` | 16:34 | Harmful-content feedback form containing the public repository URL and reference to teenage @seradotwav audiences. |
+| `1000295525.png` | 16:35 | Claude's acknowledgement of misinformation and player abuse; source links; user's report that feedback was submitted; Opus 5.5 Max model label. |
+| `1000295526.png` | 16:36 | Further capture of the same exchange, including the omitted inclusive-motivation wording and the Opus 5.5 Max model label. |
+| `1000295527.png` | 16:37 | Claude's subsequent response acknowledging that the feedback route should have been prioritised. |
+
+**Evidence status:** Four original screenshots supplied to the investigation on 2 December 2026; repository image upload pending. The feedback submission and subscription cancellation are investigator-reported. No provider acknowledgement or subscription cancellation receipt is included in these exhibits.
+
+[AI misinformation evidence index](https://seraphine-lore.github.io/seraphine-ai-misinformation/) · [Historical primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [Player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)
+
 ## Documented irony and community consequences
 
 | Criticism / claim | Documented contrast |
