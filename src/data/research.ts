@@ -1302,10 +1302,10 @@ export const pages: ResearchPage[] = [
   },
   {
     "slug": "seraphine-vs-2xko",
-    "title": "Seraphine vs 2XKO: How One League of Legends Champion Attracted More YouTube Views Than an Entire Riot Game",
-    "description": "Compare 5.7 million sampled YouTube views surrounding Seraphine's 2020 controversy with approximately one million covering 2XKO's end of active development — one optional champion versus an entire Riot game.",
+    "title": "Seraphine vs 2XKO: 5.74M vs 912K YouTube Views — 6.29× for One Optional Champion",
+    "description": "5,739,260 sampled YouTube views for Seraphine’s 2020 controversy versus 912,333 for 2XKO’s end of active development — 6.29× as many views for one optional champion.",
     "eyebrow": "COMPARATIVE AUDIENCE ANALYSIS · 29 NOVEMBER 2026",
-    "lead": "One optional champion within an existing free-to-play product versus an entire standalone Riot game reaching the end of active development. The original 12-video Seraphine sample accumulated approximately 5.7 million views, compared with fewer than one million across the expanded 14-video 2XKO sample.",
+    "lead": "<strong>5,739,260 views (12 videos) vs 912,333 views (14 videos) — 6.29× AS MANY VIEWS.</strong> One OPTIONAL champion within an existing free-to-play product versus an ENTIRE standalone Riot game reaching the end of active development. Recorded cumulative views as of 29 November 2026; the Seraphine sample has had longer to accumulate views.",
     "sections": [
       {
         "heading": "One optional feature versus an entire standalone product",
