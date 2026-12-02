@@ -1,0 +1,53 @@
+{
+  "captureDate": "2026-12-02",
+  "posts": [
+    {
+      "id": "i-miss-your-kind-too-skarner-wanna-hear-their-song",
+      "title": "\"I miss your kind too skarner, wanna hear their song?\" :p",
+      "subreddit": "r/LeagueOfMemes",
+      "sourceUrl": null,
+      "captureTime": "12:49",
+      "displayedAge": "4y",
+      "displayedScore": 265,
+      "displayedComments": 6,
+      "observation": "The meme alleges that Seraphine destroyed the souls of an entire race.",
+      "captures": [
+        {
+          "sequence": 1,
+          "filename": "i-miss-your-kind-too-skarner-wanna-hear-their-song-1.png",
+          "format": "PNG",
+          "width": 709,
+          "height": 544,
+          "originalSha256": "594547387af7e6b53d327498323c73be0cc2a9bdca99e6a3c6b7cb7576b0ce4d",
+          "sha256": "ee00ddc007b463a964fe934e77d743b78ddaa442306f83f902bcb8e63f2e9094",
+          "sourceNote": "Cropped to the public post and displayed engagement.",
+          "uploadStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "i-made-this-custom-skin-for-skarner-for-halloween-with-a-few-days-of-delay",
+      "title": "I made this custom skin for Skarner for Halloween (with a few days of delay)",
+      "subreddit": "r/SkarnerMains",
+      "relatedResearchUrl": "/seraphine-it-that-sings-skarner-custom-skin/",
+      "captureTime": "13:00",
+      "displayedAge": "19d",
+      "displayedScore": 517,
+      "displayedComments": 38,
+      "observation": "Public custom skin video post and engagement snapshot.",
+      "captures": [
+        {
+          "sequence": 1,
+          "filename": "i-made-this-custom-skin-for-skarner-for-halloween-with-a-few-days-of-delay-1.png",
+          "format": "PNG",
+          "width": 709,
+          "height": 531,
+          "originalSha256": "d9cd63cf9267995785a5cc4aa6d96f3172e6b6ccfc365f81f87a142fc8f3e7dc",
+          "sha256": "5116168d624b71e28700e05d72728ebd4d65992aa23336e68d757355e30d9798",
+          "sourceNote": "Cropped to the public post and displayed engagement.",
+          "uploadStatus": "pending"
+        }
+      ]
+    }
+  ]
+}

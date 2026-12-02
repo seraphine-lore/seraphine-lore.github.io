@@ -1,3 +1,15 @@
 {
-  "tapes": []
+  "tapes": [],
+  "outreachSummary": [
+    {
+      "date": "2026-12-02",
+      "captureCount": 3,
+      "observations": [
+        "12:50 inbox capture displays five outgoing chat previews.",
+        "12:52 and 13:00 captures show the same outgoing message sent at 12:51.",
+        "No recipient reply is shown in these captures."
+      ],
+      "completedInterviews": 0
+    }
+  ]
 }
