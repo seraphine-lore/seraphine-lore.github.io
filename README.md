@@ -358,6 +358,8 @@ The original 12-video sample recorded 5,739,260 cumulative views. This establish
 
 ### Wikipedia — submitted correction register
 
+**[Wikipedia talk page — Significant problems contaminating SEO over 6+ years](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>).**
+
 | Area | Defect / omission addressed | Evidence-led correction submitted |
 | --- | --- | --- |
 | Lead and character credits | Original Runeterra characterisation and alternate-universe marketing insufficiently distinguished | Restore the two settings and developer roles; correct Bethany Higa's name; establish empathy and emotional hearing using [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/). |

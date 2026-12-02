@@ -10,7 +10,7 @@ And what happens when search engines and (new) AI systems begin presenting that 
 
 Why did even the official League Wiki state a possible interpretation as fact… with no references in the same document for contextual reading for an entire 6 years? 
 
-And likewise - how did ***even Wikipedia***, one of the highest authority of SEO rankings…. not mention the primary source of lore despite it *literally* being on League of Legend’s official website?
+And likewise - how did ***[even Wikipedia](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>)***, one of the highest authority of SEO rankings…. not mention the primary source of lore despite it *literally* being on League of Legend’s official website?
 
 I've been investigating the controversy surrounding Seraphine's original lore since her October 2020 release. I’m a Product Engineer, and friends across engineering, product and design have contributed to the research and peer review, bringing a cross-functional product team perspective to this independent investigation. Our contributors include software engineering friends who do not play League. We use tools such as Jira to organise and review the evidence.
 
@@ -932,7 +932,7 @@ Skooch's 14 November video adds direct collaboration to the previously documente
 
 The recurring omission of revisions #3, #5 and #6 is significant because they collectively address the knowledge, action and motivation underlying the accusations. Elapsed time strengthens the assessment when combined with demonstrated source use, repeated contradictions and opportunities to reassess earlier claims.
 
-The subsequent source-integrity question is how such interpretations were represented in secondary reporting and reference material over the following years. Similar wording or framing recurs across influencer commentary and Wikipedia. Riot's original developer article remained absent from Wikipedia's references for six years.
+The subsequent source-integrity question is how such interpretations were represented in secondary reporting and reference material over the following years. Similar wording or framing recurs across influencer commentary and Wikipedia. Riot's original developer article remained absent from [Wikipedia's references for six years](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>).
 
 <span id="proguides--24-october-2020-a-balanced-counterexample"></span>
 
@@ -1236,13 +1236,13 @@ The same retrospective thus acknowledges the Brackern's warning, repeats the per
 
 The retrospective's historical lore claims derive from earlier YouTube and Reddit commentary, while its academic literature concerns marketing and parasocial relationships. The transcript does not explicitly discuss Riot's contrary narrative explanations. The original 2020 source was available before the influencer interpretations on which the 2026 retrospective draws.
 
-**Six-year propagation — direct evidence.** The historical clips and the explicit reference to their creators establish a concrete dependency on earlier commentary; the Reddit quotation further documents secondary-source reuse. Alongside the contemporary November 2026 social-media discourse, Google and AI source-attribution captures and Wikipedia source-omission analysis, this establishes the persistence of the framing over six years.
+**Six-year propagation — direct evidence.** The historical clips and the explicit reference to their creators establish a concrete dependency on earlier commentary; the Reddit quotation further documents secondary-source reuse. Alongside the contemporary November 2026 social-media discourse, Google and AI source-attribution captures and [Wikipedia source-omission analysis](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>), this establishes the persistence of the framing over six years.
 
 This is downstream evidence, analytically separate from the original release-period influencer sample. The creator's explicit condemnation of hostility is preserved. The [original video](https://www.youtube.com/watch?v=mFYmIWNxx6w) and transcript through 22:37 form the evidence record. Historical clip attribution and bibliography remain research tasks.
 
 #### 30 November 2026 — correction dissemination in the video comments
 
-Six screenshots capture the investigator’s efforts to post the Wikipedia and League Wiki correction list under the retrospective. At 15:37 the list is visible, including the Riot primary sources, biography revisions, historical Clan Ferros context and factual likeness corrections. At 15:38 a newly posted reply reads “My comments keep getting deleted. Log.” with the app’s Reply added confirmation. The investigator reports repeated disappearance of the longer correction list; the moderation mechanism remains unidentified.
+Six screenshots capture the investigator’s efforts to post the [Wikipedia and League Wiki correction list](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) under the retrospective. At 15:37 the list is visible, including the Riot primary sources, biography revisions, historical Clan Ferros context and factual likeness corrections. At 15:38 a newly posted reply reads “My comments keep getting deleted. Log.” with the app’s Reply added confirmation. The investigator reports repeated disappearance of the longer correction list; the moderation mechanism remains unidentified.
 
 Golden Doggy, using the YouTube handle @typicalphathom, criticises the academic framing. The six exhibits are registered under `public/OSINT/YouTube/images/`. [Full correction dissemination incident and exhibits](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
@@ -1340,9 +1340,11 @@ Seraphine’s release is the perfect case study of how bad misinformation in a g
 
 ### 9. November 2026 — even Wikipedia itself had no reference to the literal first official lore for 6+ years
 
-And here's where this investigation takes an unexpected turn. As I was drafting this post I didn’t even discover this until I queried Bing’s AI search (which is even worse) and it used Wikipedia as a source dogmatically. 
+And here's where this investigation takes an unexpected turn. As I was drafting this post I didn’t even discover this until I queried Bing’s AI search (which is even worse) and it used [Wikipedia as a source dogmatically](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>). 
 
 [Wikipedia's article on Seraphine](<https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)>).
+
+**[Wikipedia talk page — Significant problems contaminating SEO over 6+ years](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>).**
 
 **Six years after her release, the article still did *not* cite Riot's original *Champion Insights: Seraphine*, published on 12 October 2020.**
 
@@ -1358,7 +1360,7 @@ And the subsequent clarifications from Riot co-founder Marc Merrill on 28 Octobe
 
 These were not newly discovered explanations invented six years later. They were contemporaneous primary sources.
 
-So I have now submitted corrections to Wikipedia, adding the missing Riot sources, clarifying her original characterisation and distinguishing documented lore from the negative interpretations surrounding it.
+So I have now [submitted corrections to Wikipedia](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>), adding the missing Riot sources, clarifying her original characterisation and distinguishing documented lore from the negative interpretations surrounding it.
 
 The existing criticism was not removed simply because it was negative. **The purpose was to give readers the original evidence alongside that criticism, so they could evaluate it themselves.**
 
@@ -1410,7 +1412,7 @@ That distinction matters because the article's citations may appear to corrobora
 
 AI retrieval of Wikipedia and multiple dependent secondary sources can reproduce the same incomplete interpretation.
 
-**The documented finding is already significant: six years after the controversy began, the original developer explanation was still absent from Wikipedia's account of the character - despite that same source being from the exact same official League of Legends site as the Champion biography. **
+**The documented finding is already significant: six years after the controversy began, the original developer explanation was still absent from [Wikipedia's account of the character](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) - despite that same source being from the exact same official League of Legends site as the Champion biography. **
 
 The evidence was there all along.
 
