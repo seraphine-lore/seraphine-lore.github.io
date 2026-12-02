@@ -274,6 +274,46 @@ Claude cited both the [full investigation](https://seraphine-lore.github.io/sera
 
 [Player harassment evidence register](https://seraphine-lore.github.io/seraphine-player-harassment/)
 
+### The teenage audience — parasocial marketing, monetisation and the duty to apply the same standard
+
+The concern about vulnerable teenage audiences was explicitly raised by TBSkyen himself in his [12 October 2020 video, *Let's think out loud about Seraphine and what she's selling for 28 minutes*](https://seraphine-lore.github.io/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/) (approximately 147,639 recorded views). The original spoken transcript supplies a particularly revealing comparison between his predictions of corporate exploitation, his own commercial model and his later acknowledgement of actual abusive comments.
+
+**12 October 2020 — the stated commercial mechanism (07:53–07:58):**
+
+> I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.
+
+**08:23–08:33:** He explains the financial incentive to present an image of oneself that encourages an audience to give money. At **08:33–08:39**, he describes feeling “slimy and dirty” whilst explaining this business model. At **09:55–10:01**, he explains that he is intimately familiar with the model because it pays his rent. He also describes his effort to encourage support for creators generally rather than demanding money for himself.
+
+**18:41–18:45 — the prediction of corporate exploitation:**
+
+> And Riot are going to abuse that attachment,
+
+This was a prediction about the K/DA marketing campaign, not a documented instance of the predicted abuse. He had already acknowledged at 16:07–16:37 that followers understood Seraphine was fictional even when they formed an emotional attachment.
+
+**24:12–24:28 — explicitly invoking a vulnerable 13-year-old:**
+
+> I'm a 30-year-old man, right? I can navigate the delta between what's real and what's not. But there's gonna be some 13-year-old kid like who hasn't learned that lesson yet.
+
+At **24:31–24:55**, he compares the campaign to a hypothetical scenario in which Big Bird from *Sesame Street* tells children to secretly obtain their parents' wallets and provide payment-card details on the pretext of lifesaving surgery. This analogy frames his concern in terms of the possible exploitation of children's trust, emotional attachment and financial vulnerability.
+
+**25:55–26:03 — his own concession:**
+
+> They have been very careful with Seraphine.
+
+At **26:03–26:23**, he expressly acknowledges that Seraphine never directly asked fans to buy merchandise to support her personal journey and never made the equivalent of a Patreon subscription appeal. At **26:31–26:38**, he concludes that the campaign is probably fine, while continuing to express concern about the ease with which this kind of marketing could become exploitative. His own concessions distinguish the hypothetical abuse from the conduct he actually identified.
+
+**27 January 2021 — the influencer's own audience-engagement model:** At **1:13:46–1:14:10** of his [Seraphine character review](https://seraphine-lore.github.io/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/), TBSkyen jokingly describes requesting likes, comments and subscriptions as his “parasocial duty as a social media influencer”, then promotes his Patreon, merchandise store and tip jar. He expressly says that viewers who cannot or do not wish to contribute need not do so. Earlier in that same review, his comparison covered only three of the six October biography changes, omitting the crystal's warning about unchecked hatred, Seraphine's continuing hope of hearing it and the inclusive closing statement.
+
+**18 June 2021 — the documented abuse, not a hypothetical:** In [*The Seraphine hate is wildly disproportionate* (Part 1)](https://seraphine-lore.github.io/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/), at **00:28–00:34**, TBSkyen repeats the interpretation that Seraphine abuses a Brackern soul “to power her career”. At **00:35–00:39**, he estimates that there is an 80% chance that he has to delete Seraphine-related comments because they contain slurs or violent insults. He explicitly condemns the hostility. The 80% is his own estimate about comments he receives, not a measured prevalence across League's community. The Short has approximately 936,000 recorded views.
+
+**Other creators and the attention economy:** In his [12 October marketing criticism](https://seraphine-lore.github.io/skooch-the-most-cringe-thing-riot-has-done/), Skooch criticises the monetisation of parasocial attachment, while acknowledging that the creative team might genuinely care about the character and discouraging hostility between viewers. On [14 November 2020 (09:58–10:13)](https://seraphine-lore.github.io/skooch-can-we-talk-about-this-seraphine/), he acknowledges: “I know that I have milked her for every single view I can”, describing the topic as “the freest content”. On [6 January 2022](https://x.com/NickyBoiYT/status/1478992366577012736), NickyBoi acknowledges: “The sheer amount of hatred festered from that video keeps me up at night sometimes”, and calls for attacks on Seraphine players to stop.
+
+**The central irony:** If the vulnerability of a hypothetical 13-year-old was sufficient reason to scrutinise Riot's commercial storytelling, the same concern for young audiences should also apply to influential creators' own emotionally charged commentary. A teenager who enjoyed @seradotwav, K/DA's music or playing Seraphine was entitled to enjoy those things without facing bullying, sexist abuse or pressure to accept an inaccurate account of the character. The risk of parasocial influence applies to commentators as well as corporate campaigns. The creators' documented concerns about potential exploitation sit alongside their own acknowledged commercial incentives and subsequent accounts of actual community hostility.
+
+The original 12-video sample recorded 5,739,260 cumulative views. This establishes the scale of the selected commentary, not the number or ages of distinct viewers. The investigation documents player harassment and the creators' public acknowledgements; it does not establish the number of affected minors or attribute every individual incident to a particular video. Criticism of a marketing campaign does not justify harassment of its audience, and defending young audiences requires factual accuracy as well as scrutiny of commercial practices.
+
+[Full timestamped cross-examination](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Marketing controversy](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Player harassment evidence](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/).
+
 ### Visibility of evidence-based corrections
 
 - **YouTube:** Six screenshots document the correction-list reply under Craisze's retrospective, its subsequent absence from the visible comment view and the investigator's report of repeated deletion. The captures also record criticism from Golden Doggy (@typicalphathom). [Evidence and exhibits](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
