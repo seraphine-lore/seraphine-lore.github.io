@@ -12,8 +12,60 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     Your browser does not support the audio player.
   </audio>
 </section>
+<aside class="escape-prompt" aria-label="Fictional soundtrack prompt" lang="en-GB" data-escape-prompt hidden>
+  <p class="escape-prompt-question" role="status">ESCAPE?</p>
+  <div class="escape-prompt-answers">
+    <button type="button" data-escape-answer>YES</button>
+    <button type="button" data-escape-answer>NO</button>
+  </div>
+  <button class="escape-prompt-disable" type="button" data-escape-disable>Hide future prompts</button>
+</aside>
 <script>
   import { createSoundtrackController, SOUNDTRACK_STORAGE_KEY } from '../lib/soundtrack.mjs';
+
+  const prompt = document.querySelector<HTMLElement>('[data-escape-prompt]');
+  if (prompt && !prompt.dataset.initialised) {
+    prompt.dataset.initialised = 'true';
+    const intervalMs = 60_000;
+    const displayMs = 15_000;
+    let disabled = false;
+    let interval: number | undefined;
+    let dismissal: number | undefined;
+    const hide = () => {
+      window.clearTimeout(dismissal);
+      prompt.hidden = true;
+    };
+    const show = () => {
+      if (disabled || document.visibilityState !== 'visible') return;
+      prompt.hidden = false;
+      window.clearTimeout(dismissal);
+      dismissal = window.setTimeout(hide, displayMs);
+    };
+    const stop = () => {
+      window.clearInterval(interval);
+      interval = undefined;
+      hide();
+    };
+    const start = () => {
+      if (disabled || interval !== undefined) return;
+      interval = window.setInterval(show, intervalMs);
+    };
+    try { disabled = sessionStorage.getItem('huntthetruth.escape.prompt.hidden') === 'true'; }
+    catch { /* Still allow dismissal for the current page. */ }
+    prompt.querySelectorAll('[data-escape-answer]').forEach(button => button.addEventListener('click', hide));
+    prompt.querySelector('[data-escape-disable]')?.addEventListener('click', () => {
+      disabled = true;
+      stop();
+      try { sessionStorage.setItem('huntthetruth.escape.prompt.hidden', 'true'); }
+      catch { /* Current page remains opted out. */ }
+    });
+    window.addEventListener('pagehide', stop);
+    window.addEventListener('pageshow', start);
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState !== 'visible') hide();
+    });
+    start();
+  }
 
   const widget = document.querySelector<HTMLElement>('[data-home-soundtrack]');
   const audio = widget?.querySelector<HTMLAudioElement>('[data-soundtrack-audio]');
@@ -67,7 +119,7 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     });
     document.addEventListener('visibilitychange', () => controller.visibilityChanged());
     const retryAfterInteraction = (event: Event) => {
-      if (!event.isTrusted || event.composedPath().includes(widget)) return;
+      if (!event.isTrusted || event.composedPath().includes(widget) || (prompt && event.composedPath().includes(prompt))) return;
       if (event instanceof KeyboardEvent && !['Enter', ' '].includes(event.key)) return;
       controller.retryBlocked();
     };
@@ -122,5 +174,26 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
   .soundtrack-meta p:last-child { opacity: .75; }
   .site-soundtrack audio { display: none; }
   .soundtrack-title:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 3px; }
-  @media print { .site-soundtrack { display: none; } }
+  .escape-prompt[hidden] { display: none; }
+  .escape-prompt {
+    position: fixed;
+    z-index: 81;
+    inset-inline-end: max(.75rem, env(safe-area-inset-right));
+    top: max(.75rem, env(safe-area-inset-top));
+    width: min(13rem, calc(100% - 1.5rem));
+    box-sizing: border-box;
+    padding: .85rem;
+    border: 1px solid var(--gold, #c8aa6e);
+    border-radius: .5rem;
+    background: var(--panel, #111b2a);
+    color: var(--ink, #eef2f7);
+    box-shadow: 0 .5rem 1.75rem #0008;
+    text-align: center;
+  }
+  .escape-prompt-question { margin: 0 0 .65rem; font-weight: 700; letter-spacing: .08em; color: var(--gold-pale, #ecd7aa); }
+  .escape-prompt-answers { display: flex; gap: .5rem; }
+  .escape-prompt-answers button { flex: 1; border: 1px solid var(--gold, #c8aa6e); border-radius: .25rem; padding: .45rem; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+  .escape-prompt-disable { margin-top: .65rem; border: 0; padding: .2rem; background: transparent; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; font-size: .7rem; }
+  .escape-prompt button:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 2px; }
+  @media print { .site-soundtrack, .escape-prompt { display: none; } }
 </style>
