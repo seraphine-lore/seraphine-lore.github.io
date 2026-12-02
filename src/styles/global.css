@@ -35,3 +35,8 @@
 
 @media (min-width:721px) and (max-width:1250px){.topbar-inner{justify-content:center}.topnav{flex:1 0 100%;justify-content:center}}
 @media (max-width:720px){.hero-content{padding-bottom:95px}.wordmark{text-align:center}}
+
+/* Release accessibility: reflow long titles and retain a visible keyboard focus indicator. */
+.simple-hero h1,.article-hero h1,.hero h1 { overflow-wrap:anywhere; }
+:where(button,input,select,textarea,summary,[tabindex]):focus-visible { outline:2px solid var(--gold-pale); outline-offset:3px; }
+.topnav a { display:inline-flex; align-items:center; min-height:24px; }

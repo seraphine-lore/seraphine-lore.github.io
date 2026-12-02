@@ -31,7 +31,7 @@ const labels = locale === 'pt-BR' ? { menu: 'Idioma', prompt: 'Ler em', guide: '
       </a>)}
     </div>
   </details>
-  <a class="locale-suggestion" data-locale-suggestion hidden href="/"> </a>
+  <a class="locale-suggestion" data-locale-suggestion hidden></a>
 </div>
 <script>
   import { preferredLocale } from '../lib/locales.mjs';
@@ -77,7 +77,7 @@ const labels = locale === 'pt-BR' ? { menu: 'Idioma', prompt: 'Ler em', guide: '
   .locale-menu summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid var(--line); border-radius:9px; color:var(--gold-pale); background:var(--panel-2,#111c2b); font-size:.78rem; font-weight:700; min-height:40px; }
   .locale-menu summary::-webkit-details-marker { display:none; }
   .locale-menu summary:hover,.locale-menu[open] summary { border-color:var(--gold); }
-  .locale-options { position:absolute; right:0; top:calc(100% + 7px); min-width:205px; background:#111c2b; border:1px solid var(--line); border-radius:10px; padding:6px; z-index:20; box-shadow:0 12px 30px #0008; }
+  .locale-options { position:absolute; right:0; top:calc(100% + 7px); min-width:205px; max-width:calc(100vw - 32px); max-height:min(55vh,25rem); overflow-y:auto; overscroll-behavior:contain; background:#111c2b; border:1px solid var(--line); border-radius:10px; padding:6px; z-index:20; box-shadow:0 12px 30px #0008; }
   .locale-label { display:block; color:#aeb9c5; padding:6px 9px; font-size:.72rem; }
   .locale-options a { display:flex; align-items:center; justify-content:space-between; gap:10px; border-radius:6px; padding:9px; text-decoration:none; font-size:.86rem; color:#f2ece3; }
   .locale-options a:hover,.locale-options a[aria-current] { background:#243246; color:var(--gold-pale); }

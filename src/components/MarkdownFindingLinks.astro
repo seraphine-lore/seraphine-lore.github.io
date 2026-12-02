@@ -10,4 +10,19 @@
     link.setAttribute('aria-label', 'Link to ' + heading.textContent?.trim());
     heading.append(' ', link);
   }
+  // Keep native table semantics and give keyboard users access to horizontal scrolling.
+  let tableNumber = 0;
+  for (const table of document.querySelectorAll<HTMLTableElement>('.report-body table')) {
+    if (table.closest('.table-scroll')) continue;
+    const region = document.createElement('div');
+    region.className = 'table-scroll';
+    region.tabIndex = 0;
+    region.setAttribute('role', 'region');
+    region.setAttribute('aria-label', 'Evidence table ' + (++tableNumber));
+    table.before(region);
+    region.append(table);
+    for (const heading of table.querySelectorAll<HTMLTableCellElement>('thead th')) {
+      if (!heading.hasAttribute('scope')) heading.scope = 'col';
+    }
+  }
 </script>

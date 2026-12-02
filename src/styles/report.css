@@ -25,3 +25,8 @@
 @media(max-width:720px){.report-toc-header{padding:22px 18px}.report-toc-row{grid-template-columns:1fr;gap:16px;padding:20px 18px}.report-toc-title h3{font-size:1.2rem}.report-toc-links{gap:8px}.report-toc-links a{padding:8px 10px}.report-related{gap:9px 17px}}
 
 .report-body .finding-permalink{font-size:.7em;margin-inline-start:.3em;text-decoration:none}.report-body .finding-permalink:hover,.report-body .finding-permalink:focus-visible{text-decoration:underline}
+
+/* Raw Markdown evidence images and focusable native table containers. */
+.report-body img { max-width:100%; height:auto; }
+.report-body .table-scroll { max-width:100%; min-width:0; }
+.report-body .table-scroll > table { display:table; overflow:visible; margin:0; }
