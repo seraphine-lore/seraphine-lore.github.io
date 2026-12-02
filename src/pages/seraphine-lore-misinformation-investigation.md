@@ -1148,9 +1148,9 @@ The Brackern's warning concerned the consequences of hatred. The community's tre
 
 **The fictional girl sang their elegy. The real commentators generated millions of views from the controversy, and one of them publicly acknowledged feeling responsible for encouraging the cycle of hate.**
 
-#### Persistent community hostility — the cultural legacy of the 2020 controversy
+#### Persistent community hostility — horror imagery of a fictional feminine teenage girl
 
-The [June 2021 Seraphine–Skarner artwork](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) explicitly invoked the Skarner community and attracted comments framing the imagery as justice or retribution. Japanese and Brazilian gaming outlets covered the same artwork. A 2 December 2026 capture of the archived original post records **29.2k displayed Reddit score and 915 comments**, alongside 5 crossposts and 38 views in the preceding seven days, documenting its substantial engagement and continuing visibility more than five years later.
+The horror imagery depicts Seraphine, a fictional feminine late-teen girl (the [League Wiki lists her as 18](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine); Riot's [official profile](https://www.leagueoflegends.com/en-us/champions/seraphine/) does not state a numerical age). This is distinct from the real teenage girl fans who may identify with her character. The [June 2021 Seraphine–Skarner artwork](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) explicitly invoked the Skarner community and attracted comments framing the imagery as justice or retribution. Japanese and Brazilian gaming outlets covered the same artwork. A 2 December 2026 capture of the archived original post records **29.2k displayed Reddit score and 915 comments**, alongside 5 crossposts and 38 views in the preceding seven days, documenting its substantial engagement and continuing visibility more than five years later.
 
 On 12 November 2026, a custom Skarner skin called *It That Sings* was presented in [r/SkarnerMains](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/); the 2 December screenshot confirms u/Sauronkaiser as the submitting account and displays **+517 score and 38 comments**. On 16 November, in response to a link to the original artwork, the creator expressly identified it as a principal reference. The relationship documents cultural reuse over more than five years, from fan illustration to playable modification. This is distinct from direct harassment of real, sentient players; the punitive reception of the earlier artwork and the later design provenance are the relevant findings.
 
@@ -1158,7 +1158,7 @@ The 23 November 2026 <a href="https://x.com/legacyforgeskin/status/2124956148340
 
 <a href="https://divineskins.gg/Sauronkaiser/it-that-sings">Custom skin distribution listing</a> · <a href="https://www.instagram.com/legacyforgeskins/">Instagram profile</a>.
 
-[Read the full cultural-propagation case study](/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT evidence manifest](/OSINT/community-culture/manifest.json).
+[Read the full case study — horror imagery of a fictional feminine teenage girl](/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT evidence manifest](/OSINT/community-culture/manifest.json).
 
 ### 4. Controversy in the pandemic-era attention economy
 
