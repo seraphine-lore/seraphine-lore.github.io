@@ -3,8 +3,8 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
 ---
 <section class="site-soundtrack" lang="en-GB" aria-label="Site soundtrack" data-home-soundtrack>
-  <p class="soundtrack-title"><strong>ESCAPE</strong></p>
-  <audio controls loop preload="metadata" src={audioUrl} aria-label="ESCAPE" data-soundtrack-audio>
+  <button type="button" class="soundtrack-title" data-soundtrack-toggle aria-label="ESCAPE. Play soundtrack" aria-pressed="false"><strong>ESCAPE.</strong></button>
+  <audio loop preload="metadata" src={audioUrl} aria-label="ESCAPE." data-soundtrack-audio>
     Your browser does not support the audio player.
   </audio>
 </section>
@@ -13,7 +13,8 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
 
   const widget = document.querySelector<HTMLElement>('[data-home-soundtrack]');
   const audio = widget?.querySelector<HTMLAudioElement>('[data-soundtrack-audio]');
-  if (widget && audio && !widget.dataset.initialised) {
+  const toggle = widget?.querySelector<HTMLButtonElement>('[data-soundtrack-toggle]');
+  if (widget && audio && toggle && !widget.dataset.initialised) {
     widget.dataset.initialised = 'true';
     document.body.dataset.soundtrackPresent = 'true';
     let channel: BroadcastChannel | null = null;
@@ -33,7 +34,14 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
       visible: () => document.visibilityState === 'visible',
       render(mode) {
         widget.dataset.playbackState = mode;
+        const playing = mode === 'playing';
+        toggle.setAttribute('aria-pressed', String(playing));
+        toggle.setAttribute('aria-label', `ESCAPE. ${playing ? 'Pause' : 'Play'} soundtrack`);
       },
+    });
+    toggle.addEventListener('click', () => {
+      if (!audio.paused) audio.pause();
+      else void audio.play().catch(() => controller.retryBlocked());
     });
     const openChannel = () => {
       if (!('BroadcastChannel' in window)) return;
@@ -93,7 +101,7 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     inset-inline-end: max(.75rem, env(safe-area-inset-right));
     bottom: max(.75rem, env(safe-area-inset-bottom));
     box-sizing: border-box;
-    width: min(27rem, calc(100% - 1.5rem));
+    width: min(12rem, calc(100% - 1.5rem));
     max-height: calc(100dvh - 1.5rem);
     overflow: auto;
     padding: .65rem .85rem;
@@ -103,9 +111,9 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     box-shadow: 0 .5rem 1.75rem #0008;
     color: var(--ink, #eef2f7);
   }
-  .soundtrack-title { display: flex; flex-wrap: wrap; gap: .2rem .5rem; margin: 0 0 .35rem; font-size: .9rem; line-height: 1.4; }
+  .soundtrack-title { display: block; width: 100%; text-align: center; margin: 0; padding: .25rem; border: 0; background: transparent; cursor: pointer; font: inherit; font-size: .9rem; line-height: 1.4; }
   .soundtrack-title strong { color: var(--gold-pale, #ecd7aa); }
-  .site-soundtrack audio { display: block; width: 100%; max-width: 100%; min-width: 0; height: 44px; margin: .35rem 0; }
-  .site-soundtrack audio:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 3px; }
+  .site-soundtrack audio { display: none; }
+  .soundtrack-title:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 3px; }
   @media print { .site-soundtrack { display: none; } }
 </style>
