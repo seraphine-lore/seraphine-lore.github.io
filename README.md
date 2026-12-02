@@ -22,7 +22,7 @@ The <a href="https://www.instagram.com/legacyforgeskins/">Legacy Forge Skins Ins
 
 [Full cultural-propagation case study](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/) · [Screenshot and source provenance](https://seraphine-lore.github.io/OSINT/community-culture/manifest.json).
 
-### The tragic irony of #JusticeForSkarner
+### The tragic irony and meta-satire of #JusticeForSkarner
 
 In the original Runeterra canon, Skarner's people, the **Brackern**, were an ancient, sentient species whose life crystals preserved the consciousness and memories of successive generations. Riot's [original Skarner biography (May 2016, contemporaneous archive)](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) describes human crystal hunters attacking the sleeping Brackern in Shurima, tearing away their life stones and killing members of the species. The stolen crystals remained conscious, calling out to Skarner in terror and suffering. This was a story of mass killing and genocidal exploitation, threatening the survival of an entire civilisation.
 
