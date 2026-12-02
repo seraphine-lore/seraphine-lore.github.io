@@ -2,7 +2,7 @@
 
 **The Truth Is Never What It Seems.**
 
-*Optional gaming soundtrack — if you would like some background music whilst reading, right-click either link and select “Open link in new tab” (or press and hold on mobile). Listening is entirely optional.*
+*Optional gaming soundtrack — if you would like some background music whilst reading, right-click either link on desktop or press and hold it on mobile, then select “Open link in new tab” where available. Listening is entirely optional; you can ignore both links and continue reading.*
 
 * [*Corruption*](https://m.youtube.com/watch?v=UiDkCW9-exI&list=RDUiDkCW9-exI&start_radio=1&pp=oAcB)
 * [*Escape*](https://m.youtube.com/watch?v=MiK02HiLtpE&list=RDMiK02HiLtpE&start_radio=1)
