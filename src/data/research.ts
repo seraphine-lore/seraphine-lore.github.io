@@ -4462,6 +4462,7 @@ export const pages: ResearchPage[] = [
         "heading": "June 2021 — original artwork and its reception",
         "paragraphs": [
           "The archived r/leagueoflegends post titled <em>Seraphine is so pretty, which inspired me to design a new skin</em> links to the artist’s MrTalkingTree account and explicitly frames the work as giving the Skarner community attention it was not receiving from Riot. The Reddit account displayed on the archived post is JoJoOfTheStorm. Japanese outlet LoL Ninja covered the artwork on 14 June 2021; Brazilian outlet Millenium covered it on 17 June and credited MrTalkingTree. Both are coverage of the same underlying work, not independent incidents.",
+          "A 2 December 2026 capture at 09:20 records the archived original post at <strong>29.2k displayed Reddit score and 915 comments</strong>, alongside 5 displayed crossposts and 38 views in the preceding seven days. This documents substantial engagement and continuing visibility more than five years after publication, alongside international media coverage. Historical placement on Reddit’s site-wide front page is not established. Original screenshot: 1000295385.png; see the <a href=\"/OSINT/community-culture/manifest.json\">OSINT provenance manifest</a> (image upload pending).",
           "The original discussion contains punitive reactions, including <q>Justice</q> and <q>Retribution</q>, alongside jokes invoking Seraphine’s hearing and imagined culpability for killing Brackern. Other responses express disgust or amusement. This provides direct evidence that some participants understood the image through the original Seraphine–Skarner dispute."
         ],
         "table": {
@@ -4470,6 +4471,10 @@ export const pages: ResearchPage[] = [
             "Classification"
           ],
           "rows": [
+            [
+              "Original archived post: 29.2k score; 915 comments; 5 crossposts; 38 views in the past seven days (2 December 2026)",
+              "Recorded engagement and continuing visibility"
+            ],
             [
               "Artist’s accompanying statement about the Skarner community",
               "Explicit community context"
@@ -4551,7 +4556,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "The 2021 comments that portray Seraphine as individually responsible for Brackern deaths conflict with the historical evidence: Camille’s biography places the harvesting of crystals generations earlier; Riot’s 12 October 2020 Champion Insights establishes empathy and distinguishes inability to rescue the souls from indifference; Seraphine’s original elegy and revised biography connect her song with remembrance of suffering.",
           "The revised biography describes the crystal’s elegy as a warning about what hatred left unchecked could accomplish. This is the thematic contrast with the punitive interpretations recorded here. Read the <a href=\"/seraphine-helped-brackern-skarner/\">Brackern advocacy evidence</a>, <a href=\"/seraphine-lore-changes/\">six biography revisions</a> and <a href=\"/seraphine-misinformation/\">six-year misinformation propagation analysis</a>.",
-          "Evidence register: <a href=\"/OSINT/community-culture/manifest.json\">source provenance manifest</a>. Original images are not reproduced; the linked source records provide the publication evidence. Screenshots are optional archival preservation only."
+          "Evidence register: <a href=\"/OSINT/community-culture/manifest.json\">source provenance manifest</a>. The original-post screenshot is registered with its engagement figures and hashes; upload is pending. Earlier proposed screenshots remain optional archival preservation."
         ]
       }
     ],
