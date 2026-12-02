@@ -11,7 +11,16 @@
         "Artist links MrTalkingTree account",
         "Skarner community context",
         "Punitive interpretations in comments"
-      ]
+      ],
+      "observedEngagement": {
+        "captureDate": "2026-12-02",
+        "deviceTime": "09:20",
+        "displayedNetScore": "29.2k",
+        "comments": 915,
+        "displayedCrossposts": 5,
+        "viewsPast7Days": 38,
+        "archived": true
+      }
     },
     {
       "url": "https://lolninja.net/2021/06/14/28257/",
@@ -47,7 +56,7 @@
       "status": "third-party X index; primary post not independently retrieved"
     }
   ],
-  "notes": "Source URLs, dated findings and recorded engagement are the publication evidence. Screenshots are optional archival preservation only and are not outstanding delivery work. No image bytes or hashes obtained; scores are mutable net scores, not unique user counts. No skin package or artwork redistributed.",
+  "notes": "Source URLs, dated findings and recorded engagement are the publication evidence. The 2 December original-post capture is registered with source and converted hashes; image upload is pending. Earlier proposed screenshots remain optional archival preservation. Scores are mutable, rounded where displayed, and not unique user counts. No skin package or standalone artwork redistributed.",
   "optionalArchivalCaptures": [
     {
       "filename": "2021-seraphine-skarner-artwork-context.png",
@@ -73,6 +82,27 @@
       "filename": "2026-it-that-sings-comment-reception.png",
       "status": "optional archival preservation — not required for publication",
       "source": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
+    }
+  ],
+  "captures": [
+    {
+      "originalFilename": "1000295385.png",
+      "filename": "seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png",
+      "path": "public/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png",
+      "subreddit": "r/leagueoflegends",
+      "title": "Seraphine is so pretty, which inspired me to design a new skin.",
+      "type": "original-artwork-and-engagement",
+      "captureDate": "2026-12-02",
+      "deviceTime": "09:20",
+      "observation": "Archived original post displays a 29.2k score, 915 comments, 5 crossposts and 38 views in the past seven days. The post links the artist's MrTalkingTree Instagram account and explicitly addresses the Skarner community. Historical Reddit front-page placement is not established.",
+      "format": "PNG",
+      "width": 709,
+      "height": 1536,
+      "uploadStatus": "pending",
+      "originalFormat": "WebP",
+      "originalSha256": "a78835ac8829f36efb69e8933325c037920bc98040f9cd5e9df5234adcd873eb",
+      "sha256": "e18a2f5593bb2b7aadba1d2362c1b40eadeffc1fdd4bd2b88b3f9ae50342de3c",
+      "sourceNote": "Investigator-supplied screenshot; PNG conversion preserves decoded pixels."
     }
   ]
 }
