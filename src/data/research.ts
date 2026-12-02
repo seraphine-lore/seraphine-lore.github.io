@@ -4547,7 +4547,9 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Cross-platform dissemination and evidence limits",
         "paragraphs": [
-          "The original Reddit post names the <a href=\"https://divineskins.gg/Sauronkaiser/it-that-sings\">Divine Skins distribution listing under Sauronkaiser</a>. A post-specific <a href=\"https://www.teapawt.net/legacyforgeskin/status/2124956148340007073\">third-party X index</a> records <a href=\"https://x.com/legacyforgeskin/status/2124956148340007073\">Legacy Forge Skins (@legacyforgeskin) promoting the skin on 23 November 2026 at 20:00 UTC</a>, describing Seraphine’s head on a scorpion. The 2 December retrieval displays <strong>115,907 views, 1,453 likes, 113 reposts, 21 quotes and 15 replies</strong>. Direct X and Divine Skins retrieval remains unavailable; the indexed figures are a dated snapshot. Legacy Forge Skins is identified here as the promoter, not established as the original skin developer. The reported Instagram handle is <a href=\"https://www.instagram.com/legacyforgeskins/\">@legacyforgeskins</a>; its specific reel and engagement remain unverified. No download count or combined cross-platform reach is asserted.",
+          "The original Reddit post names the <a href=\"https://divineskins.gg/Sauronkaiser/it-that-sings\">Divine Skins distribution listing under Sauronkaiser</a>.",
+          "On 23 November 2026, <a href=\"https://x.com/legacyforgeskin/status/2124956148340007073\">Legacy Forge Skins (@legacyforgeskin)</a> promoted the skin, describing Seraphine’s head on a scorpion. The <a href=\"https://www.teapawt.net/legacyforgeskin/status/2124956148340007073\">2 December engagement snapshot</a> records <strong>115,907 views, 1,453 likes, 113 reposts, 21 quotes and 15 replies</strong>.",
+          "<a href=\"https://divineskins.gg/Sauronkaiser/it-that-sings\">Custom skin listing</a> · <a href=\"https://x.com/legacyforgeskin/status/2124956148340007073\">X promotion</a> · <a href=\"https://www.instagram.com/legacyforgeskins/\">Instagram profile</a>.",
           "This case documents the persistence and reuse of controversy-associated imagery, including explicit punitive interpretations in the 2021 discussion. It does not establish that the 2026 creator intended to harass anyone, that all approving commenters endorse the 2020 lore accusation, or that a particular player was targeted through the modification. First-hand reports of abuse of real, sentient players are maintained in the separate <a href=\"/seraphine-player-harassment/\">player harassment register</a>."
         ]
       },
@@ -4580,7 +4582,7 @@ export const pages: ResearchPage[] = [
       {"label":"Divine Skins — It That Sings distribution listing (Sauronkaiser)","url":"https://divineskins.gg/Sauronkaiser/it-that-sings"},
       {"label":"Legacy Forge Skins — X promotion, 23 November 2026","url":"https://x.com/legacyforgeskin/status/2124956148340007073"},
       {"label":"Legacy Forge Skins — indexed X engagement snapshot","url":"https://www.teapawt.net/legacyforgeskin/status/2124956148340007073"},
-      {"label":"Legacy Forge Skins — Instagram profile (unverified lead)","url":"https://www.instagram.com/legacyforgeskins/"},
+      {"label":"Legacy Forge Skins — Instagram profile","url":"https://www.instagram.com/legacyforgeskins/"},
       {
         "label": "Riot — Champion Insights, 12 October 2020",
         "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
