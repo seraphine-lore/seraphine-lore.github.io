@@ -527,6 +527,8 @@ The shared navigation includes a local search bar covering structured research s
 
 **Acceptance criteria:** Both soundtracks are clearly marked optional, independently accessible in a separate tab, and unnecessary for understanding any evidence. Cultural and psychological engagement is an intended UX benefit, not a measured outcome.
 
+**Homepage follow-up:** The English homepage additionally offers an embedded *Escape* soundtrack, requesting autoplay only when the player is sufficiently visible and the browser allows it. A keyboard-accessible off control removes the player and remembers the preference locally; visitors who prefer reduced motion receive a manual-start player. Other research pages do not restart the soundtrack. The trade-offs are potential audio distraction, extra viewport space, third-party requests and browser-dependent playback. The original README links remain optional and unchanged. See [YouTube player parameters](https://developers.google.com/youtube/player_parameters), [YouTube autoplay requirements](https://developers.google.com/youtube/terms/required-minimum-functionality#autoplay_and_scripted_playbacks) and [WCAG audio control](https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html).
+
 ## Website architecture
 
 The website uses Astro, TypeScript and Markdown, with GitHub Actions publishing to GitHub Pages.

@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import SiteLayout from '../layouts/SiteLayout.astro';
+import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import { pages } from '../data/research';
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
@@ -21,6 +22,7 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
       <p class="hero-overline">THE TRUTH IS NEVER WHAT IT SEEMS</p>
       <h1><em>Seraphine Lore</em><span>MISINFORMATION INVESTIGATION</span></h1>
       <div class="hero-rule"><span>✧</span></div>
+      <HomeSoundtrack />
       {hasCover && (
         <figure class="hero-cover">
           <a class="hero-cover-link" href={href('seraphine-reddit-shadowban/#finding-the-meta-irony-skarners-dreamsong-could-not-be-heard')} aria-label="The meta-irony — Skarner’s DreamSONG could not be heard">

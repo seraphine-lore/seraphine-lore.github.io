@@ -1,0 +1,92 @@
+---
+const watchUrl = 'https://www.youtube.com/watch?v=MiK02HiLtpE';
+const embedUrl = 'https://www.youtube.com/embed/MiK02HiLtpE';
+---
+<section class="home-soundtrack" aria-label="Optional gaming soundtrack" data-home-soundtrack data-embed-url={embedUrl}>
+  <p class="soundtrack-title"><strong>Optional soundtrack</strong> · <em>Metroid Prime 2 — Escape</em></p>
+  <div class="soundtrack-actions">
+    <button type="button" data-soundtrack-toggle hidden>Turn soundtrack off</button>
+    <a href={watchUrl} target="_blank" rel="noopener noreferrer">Listen on YouTube <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="soundtrack-status" data-soundtrack-status aria-live="polite">The music is optional; the investigation can be read without it.</p>
+  <div class="soundtrack-player" data-soundtrack-player hidden></div>
+</section>
+<script>
+  const preferenceKey = 'huntthetruth.soundtrack.disabled';
+  for (const soundtrack of document.querySelectorAll<HTMLElement>('[data-home-soundtrack]')) {
+    const button = soundtrack.querySelector<HTMLButtonElement>('[data-soundtrack-toggle]');
+    const status = soundtrack.querySelector<HTMLElement>('[data-soundtrack-status]');
+    const slot = soundtrack.querySelector<HTMLElement>('[data-soundtrack-player]');
+    const embedUrl = soundtrack.dataset.embedUrl;
+    if (!button || !status || !slot || !embedUrl) continue;
+    const playerSlot = slot;
+    const toggle = button;
+    const message = status;
+    const baseUrl = embedUrl;
+    let disabled = false;
+    try { disabled = localStorage.getItem(preferenceKey) === 'true'; } catch { /* Storage may be unavailable. */ }
+    let observer: IntersectionObserver | undefined;
+    const mount = (autoplay: boolean) => {
+      if (disabled || playerSlot.querySelector('iframe')) return;
+      observer?.disconnect();
+      const url = new URL(baseUrl);
+      url.searchParams.set('autoplay', autoplay ? '1' : '0');
+      url.searchParams.set('controls', '1');
+      url.searchParams.set('playsinline', '1');
+      const frame = document.createElement('iframe');
+      frame.title = 'Metroid Prime 2 — Escape (YouTube soundtrack player)';
+      frame.src = url.toString();
+      frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      playerSlot.append(frame);
+      message.textContent = autoplay
+        ? 'Autoplay requested. If your browser blocks sound, use Play in the player. Turn the soundtrack off at any time.'
+        : 'Use Play in the player to listen, or turn the soundtrack off.';
+    };
+    const enable = () => {
+      disabled = false;
+      toggle.textContent = 'Turn soundtrack off';
+      playerSlot.hidden = false;
+      message.textContent = 'The player loads when it becomes visible. YouTube may collect playback data.';
+      // YouTube requires an autoplaying player to be visible and more than half in view.
+      // Respect reduced-motion preferences by loading a manual-start player instead.
+      const auto = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if ('IntersectionObserver' in window) {
+        observer?.disconnect();
+        observer = new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= 0.6)) mount(auto);
+        }, { threshold: 0.6 });
+        observer.observe(playerSlot);
+      } else {
+        mount(false);
+      }
+    };
+    const disable = () => {
+      disabled = true;
+      observer?.disconnect();
+      playerSlot.replaceChildren();
+      playerSlot.hidden = true;
+      toggle.textContent = 'Enable soundtrack';
+      message.textContent = 'Soundtrack off. Your preference is remembered on this browser when storage is available.';
+    };
+    toggle.hidden = false;
+    if (disabled) disable(); else enable();
+    toggle.addEventListener('click', () => {
+      if (disabled) enable(); else disable();
+      try { localStorage.setItem(preferenceKey, String(disabled)); } catch { /* Storage may be unavailable. */ }
+    });
+  }
+</script>
+<style>
+  .home-soundtrack { max-width:520px; margin:1.25rem auto 2rem; padding:.8rem 1rem; border:1px solid var(--line); border-radius:.4rem; background:var(--panel); color:var(--ink); text-align:center; }
+  .soundtrack-title { margin:0 0 .6rem; font-size:.9rem; line-height:1.5; color:var(--gold-pale); }
+  .soundtrack-actions { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.5rem 1rem; }
+  .soundtrack-actions a { color:var(--gold-pale); text-underline-offset:.2em; font-size:.85rem; }
+  .soundtrack-actions button { font:inherit; font-size:.85rem; min-height:36px; cursor:pointer; padding:.4rem .7rem; color:var(--ink); background:var(--panel-2); border:1px solid var(--gold); border-radius:.3rem; }
+  .soundtrack-status { margin:.5rem 0; font-size:.78rem; color:var(--muted); line-height:1.5; }
+  .soundtrack-player { position:relative; width:100%; aspect-ratio:16/9; min-height:200px; margin:.75rem auto 0; background:#080e18; }
+  .soundtrack-player iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .soundtrack-player[hidden], button[hidden] { display:none; }
+  @media(max-width:430px) { .home-soundtrack { padding:.65rem; } }
+</style>
