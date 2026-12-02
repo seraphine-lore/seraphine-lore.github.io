@@ -18,6 +18,8 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     <button type="button" data-escape-answer>YES</button>
     <button type="button" data-escape-answer>NO</button>
   </div>
+  <p class="escape-prompt-hint">Either answer plays the soundtrack.</p>
+  <button class="escape-prompt-disable" type="button" data-escape-dismiss>Dismiss</button>
   <button class="escape-prompt-disable" type="button" data-escape-disable>Hide future prompts</button>
 </aside>
 <script>
@@ -53,6 +55,7 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     try { disabled = sessionStorage.getItem('huntthetruth.escape.prompt.hidden') === 'true'; }
     catch { /* Still allow dismissal for the current page. */ }
     prompt.querySelectorAll('[data-escape-answer]').forEach(button => button.addEventListener('click', hide));
+    prompt.querySelector('[data-escape-dismiss]')?.addEventListener('click', hide);
     prompt.querySelector('[data-escape-disable]')?.addEventListener('click', () => {
       disabled = true;
       stop();
@@ -95,9 +98,15 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
         toggle.setAttribute('aria-label', `ESCAPE. ${playing ? 'Pause' : 'Play'} soundtrack`);
       },
     });
+    const playSoundtrack = () => {
+      if (audio.paused) void audio.play().catch(() => controller.retryBlocked());
+    };
     toggle.addEventListener('click', () => {
       if (!audio.paused) audio.pause();
-      else void audio.play().catch(() => controller.retryBlocked());
+      else playSoundtrack();
+    });
+    prompt?.querySelectorAll('[data-escape-answer]').forEach(button => {
+      button.addEventListener('click', playSoundtrack);
     });
     const openChannel = () => {
       if (!('BroadcastChannel' in window)) return;
@@ -193,6 +202,7 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
   .escape-prompt-question { margin: 0 0 .65rem; font-weight: 700; letter-spacing: .08em; color: var(--gold-pale, #ecd7aa); }
   .escape-prompt-answers { display: flex; gap: .5rem; }
   .escape-prompt-answers button { flex: 1; border: 1px solid var(--gold, #c8aa6e); border-radius: .25rem; padding: .45rem; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+  .escape-prompt-hint { margin: .55rem 0 0; font-size: .7rem; line-height: 1.4; }
   .escape-prompt-disable { margin-top: .65rem; border: 0; padding: .2rem; background: transparent; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; font-size: .7rem; }
   .escape-prompt button:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 2px; }
   @media print { .site-soundtrack, .escape-prompt { display: none; } }
