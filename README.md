@@ -500,6 +500,17 @@ Structured research articles use descriptive finding anchors, with the existing 
 
 The shared navigation includes a local search bar covering structured research sections, generated video audits, the full Markdown report, biography revisions and primary-source cards. A static JSON index is generated with the Astro build and loaded on demand. Search ranks titles, section headings and body text, provides excerpts and links directly to indexed evidence. No external search service or additional runtime dependency is required. Run the search unit tests with `node --test tests/research-search.test.mjs`.
 
+### ODP — persistent header navigation versus a hamburger menu
+
+| Option | Benefits | Trade-offs |
+| --- | --- | --- |
+| Hamburger menu | More compact header and more initial viewport space for article content | Hides research destinations behind an additional interaction; readers must discover and open the menu before choosing a destination. |
+| Visible, responsive navigation (selected) | Key research destinations are immediately discoverable; no menu-opening interaction is required. Supports scanning, recognition rather than recall, and direct access to evidence. | Taller header on narrow screens, greater visual density and less initial viewport space for article content. |
+
+**Decision:** Prioritise discoverability and lower interaction cost over header compactness. Keep primary navigation and the GitHub repository, 2XKO audience comparison and horror artwork engagement links visible in the header, with equivalent links in the footer. Responsive wrapping accommodates narrower screens without hiding destinations. The shared `ResearchQuickLinks.astro` component maintains consistency across all eleven language layouts.
+
+**Acceptance criteria:** Links remain directly accessible without opening a menu, wrap without horizontal overflow, and support keyboard navigation. The expected usability benefits are design objectives rather than measured improvements.
+
 ## Website architecture
 
 The website uses Astro, TypeScript and Markdown, with GitHub Actions publishing to GitHub Pages.
