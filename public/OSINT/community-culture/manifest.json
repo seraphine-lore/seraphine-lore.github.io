@@ -36,7 +36,7 @@
       "url": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/",
       "date": "2026-11-12",
       "status": "indexed Reddit thread retrieved; direct open cache miss",
-      "observedNetScore": 512,
+      "observedNetScore": 517,
       "creatorReplyDate": "2026-11-16",
       "creatorReply": "That art was one of the main references for making this.",
       "selectedCommentScores": [
@@ -45,7 +45,21 @@
         12,
         2,
         1
-      ]
+      ],
+      "title": "I made this custom skin for Skarner for Halloween (with a few days of delay)",
+      "postedBy": "u/Sauronkaiser",
+      "engagementSnapshots": [
+        {
+          "retrievalDate": "2026-11-30",
+          "displayedNetScore": 512
+        },
+        {
+          "captureDate": "2026-12-02",
+          "displayedNetScore": 517,
+          "comments": 38
+        }
+      ],
+      "observedCommentCount": 38
     },
     {
       "url": "https://divineskins.gg/Sauronkaiser/it-that-sings",
@@ -80,7 +94,7 @@
       "indexedSource": "https://keepface.com/forgedmediacontact"
     }
   ],
-  "notes": "Source URLs, dated findings and recorded engagement are the publication evidence. The 2 December original-post capture is registered with source and converted hashes; image upload is pending. Earlier proposed screenshots remain optional archival preservation. Scores are mutable, rounded where displayed, and not unique user counts. No skin package or standalone artwork redistributed.",
+  "notes": "Source URLs, dated findings and recorded engagement are the publication evidence. The original-post screenshot is present in the repository; the new Reddit custom-skin screenshot is registered for upload. Earlier proposed screenshots remain optional archival preservation. Scores are mutable, rounded where displayed, and not unique user counts. No skin package or standalone artwork redistributed.",
   "optionalArchivalCaptures": [
     {
       "filename": "2021-seraphine-skarner-artwork-context.png",
@@ -91,11 +105,6 @@
       "filename": "2021-seraphine-skarner-punitive-comments.png",
       "status": "optional archival preservation — not required for publication",
       "source": "https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/"
-    },
-    {
-      "filename": "2026-it-that-sings-reddit-post-engagement.png",
-      "status": "optional archival preservation — not required for publication",
-      "source": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
     },
     {
       "filename": "2026-it-that-sings-creator-reference-confirmation.png",
@@ -122,11 +131,32 @@
       "format": "PNG",
       "width": 709,
       "height": 1536,
-      "uploadStatus": "pending",
+      "uploadStatus": "uploaded",
       "originalFormat": "WebP",
       "originalSha256": "a78835ac8829f36efb69e8933325c037920bc98040f9cd5e9df5234adcd873eb",
       "sha256": "e18a2f5593bb2b7aadba1d2362c1b40eadeffc1fdd4bd2b88b3f9ae50342de3c",
-      "sourceNote": "Investigator-supplied screenshot; PNG conversion preserves decoded pixels."
+      "sourceNote": "Investigator-supplied screenshot; PNG conversion preserves decoded pixels.",
+      "repositoryBlobSha": "1e96ae7eaa127a25e2aac14d104d09b23d60c4f2"
+    },
+    {
+      "originalFilename": "Screenshot 2026-12-02 at 11.21.17.webp",
+      "filename": "2026-it-that-sings-reddit-post-engagement.png",
+      "path": "public/OSINT/community-culture/2026-it-that-sings-reddit-post-engagement.png",
+      "subreddit": "r/SkarnerMains",
+      "title": "I made this custom skin for Skarner for Halloween (with a few days of delay)",
+      "author": "u/Sauronkaiser",
+      "captureDate": "2026-12-02",
+      "type": "custom-skin-post-engagement",
+      "displayedNetScore": 517,
+      "comments": 38,
+      "format": "PNG",
+      "width": 1674,
+      "height": 1246,
+      "originalFormat": "WebP",
+      "originalSha256": "3fbb13b157dfdd30f365c35ffed6ef02deb85242ac028ddce3350fc295603fcc",
+      "sha256": "25ead9292ef2e48e9211b399238d9a8a5ad5a45a4e9c45e059f5a6c95c0dc793",
+      "uploadStatus": "pending",
+      "sourceNote": "Investigator-supplied capture; converted to PNG."
     }
   ]
 }
