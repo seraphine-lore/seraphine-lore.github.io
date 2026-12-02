@@ -4577,6 +4577,10 @@ export const pages: ResearchPage[] = [
         "label": "Reddit — 12 November 2026 custom skin and 16 November acknowledgement",
         "url": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/"
       },
+      {"label":"Divine Skins — It That Sings distribution listing (Sauronkaiser)","url":"https://divineskins.gg/Sauronkaiser/it-that-sings"},
+      {"label":"Legacy Forge Skins — X promotion, 23 November 2026","url":"https://x.com/legacyforgeskin/status/2124956148340007073"},
+      {"label":"Legacy Forge Skins — indexed X engagement snapshot","url":"https://www.teapawt.net/legacyforgeskin/status/2124956148340007073"},
+      {"label":"Legacy Forge Skins — Instagram profile (unverified lead)","url":"https://www.instagram.com/legacyforgeskins/"},
       {
         "label": "Riot — Champion Insights, 12 October 2020",
         "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
