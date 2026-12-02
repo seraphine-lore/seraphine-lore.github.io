@@ -68,17 +68,28 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
 
   <section class="feature section-space">
     <div class="container feature-grid">
-      <div class="feature-panel">
+      <a class="feature-panel primary-source-card" href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer" aria-label="Read Riot Games' Champion Insights: Seraphine, 12 October 2020 (opens in a new tab)">
         <span class="feature-visual-kicker">PRIMARY SOURCE / 12 OCTOBER 2020</span>
-        <div class="feature-sigil" aria-hidden="true">✧<span>◈</span>✧</div>
-        <span class="feature-visual-footer">OFFICIAL LEAGUE OF LEGENDS WEBSITE · 12 OCTOBER 2020</span>
-      </div>
+        <img class="primary-source-art" src="https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f3898be0bd03707fdb6fa512e00539778468520b-1095x600.jpg" alt="Three early Seraphine concept designs with floating Hextech devices, published in Riot's Champion Insights article." width="1095" height="600" loading="lazy" decoding="async" />
+        <span class="primary-source-credit">Original concept artwork · Riot Games</span>
+        <span class="feature-visual-footer">READ THE OFFICIAL LEAGUE OF LEGENDS ARTICLE <span aria-hidden="true">↗</span></span>
+      </a>
       <div class="feature-content">
         <p class="eyebrow">CHAMPION INSIGHTS: SERAPHINE</p>
         <h2>Riot published it.<br /><em>The videos omitted its explanation.</em></h2>
         <p><em>Champion Insights: Seraphine</em> was <strong>published on Riot’s official League of Legends website on 12 October 2020</strong>, not hidden in an obscure archive. Yet Skooch’s 16 October comparison omitted the article; NickyBoi’s 24 October video displayed artwork originating in it at 10:07 while omitting its explanation of empathy and Brackern suffering; and T B Skyen’s and Necrit’s lore accusations failed to address that material. <strong>Even ProGuides, which cited the article for design details, omitted its explicit explanation that Seraphine’s inability to save trapped Brackern souls did not mean she did not care.</strong></p>
-        <a class="underlined-link" href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">READ THE OFFICIAL RIOT ARTICLE THE VIDEOS OMITTED <span aria-hidden="true">↗</span></a>
+        <a class="underlined-link" href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">READ THE OFFICIAL RIOT ARTICLE THE VIDEOS OMITTED <span aria-hidden="true">↗</span></a>
       </div>
+    </div>
+    <div class="container source-accountability">
+      <p class="eyebrow">SOURCE ACCOUNTABILITY · OCTOBER 2020–NOVEMBER 2026</p>
+      <h3>How did an official developer explanation go uncited for six years?</h3>
+      <p>This was not an obscure leak, an inaccessible internal document or a retrospective attempt to rewrite history. Riot published the explanation on its official website on 12 October 2020, listed it in its <a href="https://www.leagueoflegends.com/en-us/news/tags/seraphine/" target="_blank" rel="noopener noreferrer">Seraphine publication archive</a> and linked it from the <a href="https://www.leagueoflegends.com/en-gb/news/game-updates/patch-10-22-notes/" target="_blank" rel="noopener noreferrer">champion's launch patch notes</a>.</p>
+      <blockquote><p>She may not be able to save them, but that doesn’t mean she doesn’t care for them</p></blockquote>
+      <p><strong>How can creators presenting research and constructive criticism of a fictional character's motivations omit the developer explanation that directly addresses the accusation?</strong> The investigation identifies something more specific than a failure to find an obscure source: NickyBoi displayed artwork from this very article, while ProGuides expressly used its design explanations. The timestamped cross-examinations distinguish which creators omitted the article and which used parts of it without addressing its relevant narrative context. Criticism of Riot's narrative execution remains legitimate; an incomplete account of the available evidence is not a complete assessment of the character.</p>
+      <p><strong>And how did Wikipedia's historical Seraphine article leave this official developer source uncited for approximately six years?</strong> The investigation's preserved <a href="https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&amp;oldid=1329750868" target="_blank" rel="noopener noreferrer">27 December 2025 article revision</a> provides the pre-correction comparison. An editorial omission at the reference layer matters because later commentators, search results and AI-generated answers can repeat secondary interpretations without recovering the missing original context. Repetition is not independent corroboration. This is precisely why the investigation compares the historical source record rather than treating a popular narrative as proof.</p>
+      <p class="source-accountability-links"><a href="https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500" target="_blank" rel="noopener noreferrer">READ THE WIKIPEDIA TALK-PAGE DISCUSSION — SIGNIFICANT PROBLEMS CONTAMINATING SEO OVER 6+ YEARS <span aria-hidden="true">↗</span></a></p>
+      <p><a href={href('seraphine-lore-misinformation-investigation/')} target="_blank" rel="noopener noreferrer">Full timestamped cross-examinations <span aria-hidden="true">↗</span></a> · <a href={href('seraphine-ai-misinformation/')} target="_blank" rel="noopener noreferrer">Search and AI source-provenance evidence <span aria-hidden="true">↗</span></a></p>
     </div>
   </section>
 
@@ -207,6 +218,19 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
 </SiteLayout>
 
 <style>
+  .primary-source-card { flex-direction:column; justify-content:center; gap:.8rem; padding:2rem 1.25rem; min-width:0; min-height:0; text-decoration:none; transition:border-color .2s,background .2s; }
+  .primary-source-card .feature-visual-kicker,.primary-source-card .feature-visual-footer { position:static; max-width:100%; text-align:center; overflow-wrap:anywhere; }
+  .primary-source-card .feature-visual-footer { color:var(--gold-pale); text-decoration:underline; text-underline-offset:.2em; }
+  .primary-source-card:hover { border-color:var(--gold-pale); background-color:var(--panel-2); }
+  .primary-source-art { display:block; width:100%; max-width:100%; height:auto; aspect-ratio:1095 / 600; object-fit:contain; border:1px solid var(--line); }
+  .primary-source-credit { color:var(--muted); font-size:.8rem; text-align:center; }
+  .source-accountability { margin-top:3rem; padding:clamp(1rem,3vw,2rem); border:1px solid var(--line); background:var(--panel); overflow-wrap:anywhere; }
+  .source-accountability h3 { color:var(--ink); font:normal clamp(1.6rem,3vw,2.4rem)/1.25 var(--serif); margin:.5rem 0 1rem; }
+  .source-accountability p { color:var(--muted); line-height:1.8; }
+  .source-accountability strong { color:var(--ink); }
+  .source-accountability blockquote { margin:1.25rem 0; padding:.1rem 1rem; border-left:2px solid var(--gold); }
+  .source-accountability a { color:var(--gold-pale); text-underline-offset:.2em; }
+  .source-accountability-links a { display:inline-block; padding:.5rem 0; font-weight:700; font-size:.85rem; }
   .hero-cover { margin: 0 auto 28px; width: min(100%, 480px); }
   .hero-cover-link { display: block; }
   .hero-cover-link:hover img { border-color: var(--gold); }
