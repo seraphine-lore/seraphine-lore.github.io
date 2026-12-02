@@ -2,6 +2,11 @@
 
 **The Truth Is Never What It Seems.**
 
+*Optional gaming soundtrack — if you would like some background music whilst reading, right-click either link and select “Open link in new tab” (or press and hold on mobile). Listening is entirely optional.*
+
+* [*Corruption*](https://m.youtube.com/watch?v=UiDkCW9-exI&list=RDUiDkCW9-exI&start_radio=1&pp=oAcB)
+* [*Escape*](https://m.youtube.com/watch?v=MiK02HiLtpE&list=RDMiK02HiLtpE&start_radio=1)
+
 An independent, source-led investigation by a cross-functional product team spanning engineering, product and design into six years of misinformation surrounding Seraphine's original *League of Legends* characterisation (2020–2026), its propagation across influential content creators, community discussions, reference websites, search engines and AI-generated answers, and its real-world consequences, including misogyny, sexist abuse and the harassment of real, sentient players for simply liking or playing a fictional character. The investigator’s wife was herself subjected to such harassment following Seraphine’s release in October 2020. She was brand new to [*League of Legends*](https://www.leagueoflegends.com/), having previously played its major mobile competitor, [*Mobile Legends: Bang Bang* (MLBB)](https://play.mobilelegends.com/landingpage/). She had enjoyed Seraphine’s [@seradotwav](https://twitter.com/seradotwav) social media campaign and the involvement of K-pop artists in [K/DA](https://www.leagueoflegends.com/en-us/event/kda-official-fan-club/)’s [*MORE*](https://www.youtube.com/watch?v=3VTkBuxU4yk), featuring members of (G)I-DLE alongside Madison Beer, Lexie Liu and Jaira Burns, entering the game with no prior awareness of its [notoriously toxic community](https://www.leagueoflegends.com/en-us/news/game-updates/disabling-all-chat/).
 
 The persistence of hostile imagery towards Seraphine, a fictional teenage girl, is illustrated by a [June 2021 Reddit body-horror artwork](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/). Her apparently disembodied head hangs beneath a monstrous, mechanised Skarner-inspired scorpion body, retaining her pink hair and golden headpiece but with wide, staring eyes and a grotesquely stretched, red-rimmed mouth exposing rows of teeth. Human legs in purple stockings and platform shoes protrude from the armoured body; enormous flesh-coloured, pink-nailed fingers replace the scorpion's pincers, whilst its segmented tail terminates in an oversized human hand. The [preserved artwork and engagement screenshot](https://seraphine-lore.github.io/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png) records a displayed net score of **+29.2k and 915 comments**, including punitive reactions invoking justice, retribution and revenge for the Brackern. The artwork also received international media coverage in [Japan](https://lolninja.net/2021/06/14/28257/) and [Brazil](https://br.millenium.gg/noticias/6672.html).
@@ -510,6 +515,17 @@ The shared navigation includes a local search bar covering structured research s
 **Decision:** Prioritise discoverability and lower interaction cost over header compactness. Keep primary navigation and the GitHub repository, 2XKO audience comparison and horror artwork engagement links visible in the header, with equivalent links in the footer. Responsive wrapping accommodates narrower screens without hiding destinations. The shared `ResearchQuickLinks.astro` component maintains consistency across all eleven language layouts.
 
 **Acceptance criteria:** Links remain directly accessible without opening a menu, wrap without horizontal overflow, and support keyboard navigation. The expected usability benefits are design objectives rather than measured improvements.
+
+### ODP — optional gaming soundtrack
+
+| Option | Benefits | Trade-offs |
+| --- | --- | --- |
+| Reading without music | Uninterrupted, self-paced access to the investigation | No additional musical or gaming-cultural context. |
+| Optional soundtrack hyperlinks (selected) | Offers a potential cultural, psychological and thematic engagement benefit through familiar gaming music; readers retain control of their experience. | No additional interaction is required on the core reading journey. Links can be ignored entirely; external playback is a reader choice. |
+
+**Decision:** Offer optional soundtrack links at the beginning of the README, without embedded players, autoplay or mandatory interaction. This provides an additional route to engagement for readers who enjoy gaming soundtracks without imposing a listening experience on others. No negative trade-off is imposed on the core reading interaction beyond the small amount of space occupied by the links.
+
+**Acceptance criteria:** Both soundtracks are clearly marked optional, independently accessible in a separate tab, and unnecessary for understanding any evidence. Cultural and psychological engagement is an intended UX benefit, not a measured outcome.
 
 ## Website architecture
 
