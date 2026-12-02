@@ -4,6 +4,10 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-02
 
+- Integrate the teenage-audience and parasocial-influence analysis into the main investigation, with attributed discussion of teenage girls’ interests, dated sexist-abuse reports, original source links and explicit evidence limits. Add contents links and repair the malformed public-admissions heading.
+- Open all website links in new tabs, including internal navigation, source citations, search results, translations and fragment links. Preserve keyboard navigation through a same-page skip button and apply safe link relations to dynamically generated links.
+- Promote the supplied Escape MP3 to a persistent, unclosable floating widget on every language layout. Request automatic looping playback subject to browser policy, retain native listening controls, carry playback state between pages and coordinate audio ownership across tabs. Supersede the homepage-only off preference.
+
 - Correct the README comparison to use the uploaded Instagram showcase JPEG; record its engagement and creator credit. Add the DreamSONG/#JusticeForSkarner narrative irony and historical Clan Ferros context with primary-source links.
 
 - Record the exact Halloween custom-skin Reddit post title, submitting account and updated 2 December engagement (517 score, 38 comments). Preserve the earlier 512 score in provenance, register the new screenshot and confirm the original 2021 artwork screenshot is present in the repository.
@@ -231,3 +235,4 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 - Add source-led Seraphine Lore website and GitHub Pages workflow — [1d9e249](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1d9e249b5ff00165ae35d1fbe43dc4a1a508be75).
 - Initialise Seraphine Lore website repository — [14bdb41](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/14bdb4173b11dc8121241fea18733f8a6dd57fbe).
+

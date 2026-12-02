@@ -1,5 +1,7 @@
 ---
 import '../styles/global.css';
+import AllLinksNewTab from '../components/AllLinksNewTab.astro';
+import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
 import { translatedAlternates } from '../lib/locales.mjs';
@@ -15,6 +17,7 @@ const sourceUrl = new URL(original, Astro.site).href;
 <html lang="tr-TR">
   <head>
     <meta charset="utf-8" />
+    <AllLinksNewTab />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#080e19" />
@@ -31,8 +34,9 @@ const sourceUrl = new URL(original, Astro.site).href;
     <meta property="og:image" content={new URL('/og/home.png', Astro.site).href} />
     <meta name="twitter:card" content="summary_large_image" />
   </head>
-  <body class="article">
-    <a class="skip-link" href="#main">İçeriğe geç</a>
+  <body class="article" data-soundtrack-present>
+    <button type="button" class="skip-link" data-skip-to="main" hidden>İçeriğe geç</button>
+    <noscript><a class="skip-link" href="#main" target="_blank" rel="noopener noreferrer">İçeriğe geç</a></noscript>
     <header class="topbar">
       <div class="topbar-inner">
         <a class="wordmark" href="/tr-tr/">✧ HUNTtheTRUTH</a>
@@ -67,6 +71,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         <ResearchQuickLinks locale="tr-TR" placement="footer" />
       </div>
     </footer>
+    <HomeSoundtrack />
   </body>
 </html>
 <style>
@@ -78,3 +83,4 @@ const sourceUrl = new URL(original, Astro.site).href;
   .pt-content :global(a) { text-decoration: underline; text-underline-offset: .2em; }
   .footer p { overflow-wrap: anywhere; }
 </style>
+

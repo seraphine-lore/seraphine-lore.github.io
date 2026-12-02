@@ -1008,6 +1008,26 @@ The Brackern's warning predates the public acknowledgements below.
 
 The preceding cross-examinations establish what the influencers presented, what they omitted and how their conclusions compare with Riot's original narrative. Their subsequent public statements establish something further: the hostility was no longer an abstract argument about a fictional character. Influencers themselves reported its consequences, acknowledged the audience incentives surrounding the controversy and, in NickyBoi's case, explicitly acknowledged his contribution to the cycle of hatred.
 
+#### Teenage girls, parasocial influence and the same standard of care
+
+Concern for teenage audiences was explicitly raised during the original controversy. In his [12 October 2020 discussion of Seraphine’s marketing](https://www.youtube.com/watch?v=RTFrfPpw6mk&t=1452s), TBSkyen contrasts his ability as a 30-year-old to distinguish fiction from reality with a hypothetical **13-year-old** who has not yet learnt that lesson (24:12–24:28). At 24:31–24:55, he illustrates the possible exploitation of children’s trust through an analogy involving Big Bird asking children for their parents’ payment-card details.
+
+His argument concerns **potential commercial exploitation**. His own [concessions at 25:55–26:38](https://www.youtube.com/watch?v=RTFrfPpw6mk&t=1555s) matter: he acknowledges that Riot had been careful, that Seraphine had not directly asked followers to buy merchandise to support her personal journey, and that the campaign was probably fine. Earlier, at [07:53–07:58](https://www.youtube.com/watch?v=RTFrfPpw6mk&t=473s), he had described using a parasocial relationship with his own audience to attract Patreon subscribers. The emotional attachment and commercial incentives he examined therefore applied to commentators as well as corporate campaigns.
+
+In his [27 January 2021 character review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/), at 1:13:46–1:14:10, he again discusses audience engagement and promotes his Patreon, merchandise and tip jar, whilst expressly telling viewers they need not contribute. The same review compares three of the six October biography revisions, omitting the crystal’s warning about unchecked hatred, Seraphine’s continuing hope of hearing it and her inclusive closing motivation. The source comparison and the commercial context can both be examined without treating a voluntary appeal for support as evidence of exploitation.
+
+The concern about young audiences also intersects with the controversy’s gendered hostility. A [28 November 2022 SeraphineMains discussion](https://www.reddit.com/r/SeraphineMains/comments/z6lvuy/) explicitly connected the backlash to mockery of **what teenage girls like**, questioning hostility towards a highly feminine character and her female or queer fans. This is an attributed community interpretation of that hostility; it does not establish the age or gender of every Seraphine player.
+
+The accompanying player accounts describe concrete forms of sexist abuse. In the [21 July 2025 discussion](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/), a player identifying himself as male reports insults invoking menstruation and women’s supposed inability to play games. The [26 December 2025 account](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/the_harassment_you_get_playing_seraphine_is/) reports gender-based exclusion, sexuality-related insults and gameplay disruption. These accounts describe how choosing a feminine champion can become the basis for assumptions about a player’s identity and discriminatory treatment.
+
+By [18 June 2021](https://www.youtube.com/watch?v=htpGH8LQ6tg&t=35s), TBSkyen was already describing comments containing slurs or violent insults, which he said he deleted. His approximate 80% figure was his estimate about comments he personally received. In his [6 January 2022 public thread](https://x.com/NickyBoiYT/status/1478992366577012736), NickyBoi expressed concern about his contribution to the cycle of hatred and asked people to leave Seraphine’s players alone. The detailed acknowledgements and dated player reports follow below.
+
+**The same concern for young audiences should apply throughout.** A teenage girl who enjoyed @seradotwav, K/DA’s music or playing Seraphine was entitled to enjoy those things without bullying, sexist abuse or pressure to accept an inaccurate account of the character. Scrutiny of commercial influence and scrutiny of the commentary surrounding it require the same attention to evidence and to the people affected.
+
+The selected videos’ cumulative views establish reach, not the number or ages of distinct viewers. The investigation documents public harassment reports and creator acknowledgements; it does not establish the number of affected minors or attribute every individual incident to a particular video.
+
+[Full player harassment evidence register](/seraphine-player-harassment/) · [Misogyny and sexist abuse](/seraphine-misogyny/) · [Timestamped examination of TBSkyen’s 12 October video](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/).
+
 #### 2020–2026 — first-hand player harassment reports
 
 A 30 November 2026 screenshot (`1000294381.png`) records a comment under [Craisze's October 2026 video](https://www.youtube.com/watch?v=mFYmIWNxx6w). The comment displayed six likes and dates approximately to October 2026:
@@ -1026,7 +1046,9 @@ The investigator’s replies express sympathy and report a similar experience in
 | 26 December 2025 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) — Poster reports sexist remarks, sexuality-based insults and gameplay disruption when choosing mid/APC. |
 | 30 March 2026 | [Original Reddit discussion](https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/) — Poster reports being singled out as a scapegoat for playing Seraphine. |
 
-[Full player harassment evidence register](/seraphine-player-harassment/). #### Acknowledging the hatred: TBSkyen and NickyBoi
+[Full player harassment evidence register](/seraphine-player-harassment/).
+
+#### Acknowledging the hatred: TBSkyen and NickyBoi
 
 **TBSkyen — 18 June 2021.** In *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts* (YouTube ID: `htpGH8LQ6tg`), he states at 00:00–00:07:
 
@@ -1405,3 +1427,4 @@ After all… knowingly exploiting sentient beings for personal gain is precisely
 ‘See you next mission’ 
 
 \- Rundas 2.0
+

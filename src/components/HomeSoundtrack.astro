@@ -1,114 +1,115 @@
 ---
-import { existsSync } from 'node:fs';
-import { resolve } from 'node:path';
-
-const filename = 'metroid-prime-2-escape.mp3';
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
-const audioUrl = `${root}audio/${filename}`;
-// Do not publish a broken player before the supplied recording is uploaded.
-const available = existsSync(resolve(process.cwd(), 'public', 'audio', filename));
+const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
 ---
-{available && (
-  <section class="home-soundtrack" aria-label="Optional gaming soundtrack" data-home-soundtrack data-audio-url={audioUrl}>
-    <p class="soundtrack-title"><strong>Optional soundtrack</strong> · <em>Metroid Prime 2: Echoes — Escape</em></p>
-    <audio controls preload="none" src={audioUrl} aria-label="Metroid Prime 2: Echoes — Escape" data-soundtrack-audio>
-      Your browser does not support the audio player.
-    </audio>
-    <button type="button" data-soundtrack-toggle hidden>Turn soundtrack off</button>
-    <p class="soundtrack-status" data-soundtrack-status role="status">Listening is optional. Use the player to pause or adjust the volume.</p>
-  </section>
-)}
+<section class="site-soundtrack" lang="en-GB" aria-label="Site soundtrack" data-home-soundtrack>
+  <p class="soundtrack-title"><strong>Soundtrack</strong><span>Metroid Prime 2: Echoes — Escape</span></p>
+  <audio controls loop preload="metadata" src={audioUrl} aria-label="Metroid Prime 2: Echoes — Escape" data-soundtrack-audio>
+    Your browser does not support the audio player.
+  </audio>
+  <p class="soundtrack-status" data-soundtrack-status role="status">Press Play to listen. Pause and volume controls remain available.</p>
+</section>
 <script>
-  const preferenceKey = 'huntthetruth.soundtrack.disabled';
-  for (const soundtrack of document.querySelectorAll('[data-home-soundtrack]')) {
-    if (!(soundtrack instanceof HTMLElement)) continue;
-    const audio = soundtrack.querySelector('[data-soundtrack-audio]');
-    const button = soundtrack.querySelector('[data-soundtrack-toggle]');
-    const status = soundtrack.querySelector('[data-soundtrack-status]');
-    const audioUrl = soundtrack.dataset.audioUrl;
-    if (!(audio instanceof HTMLAudioElement) || !(button instanceof HTMLButtonElement) || !(status instanceof HTMLElement) || !audioUrl) continue;
+  import { createSoundtrackController, SOUNDTRACK_STORAGE_KEY } from '../lib/soundtrack.mjs';
 
-    let enabled = true;
-    let request = 0;
-    let savedOff = false;
-    try { savedOff = localStorage.getItem(preferenceKey) === 'true'; } catch { /* Storage can be disabled. */ }
-    const remember = (off) => {
-      try { localStorage.setItem(preferenceKey, String(off)); } catch { /* Playback still works without storage. */ }
+  const widget = document.querySelector<HTMLElement>('[data-home-soundtrack]');
+  const audio = widget?.querySelector<HTMLAudioElement>('[data-soundtrack-audio]');
+  const status = widget?.querySelector<HTMLElement>('[data-soundtrack-status]');
+  if (widget && audio && status && !widget.dataset.initialised) {
+    widget.dataset.initialised = 'true';
+    document.body.dataset.soundtrackPresent = 'true';
+    let channel: BroadcastChannel | null = null;
+    const id = crypto.randomUUID();
+    const readState = () => {
+      try { return JSON.parse(localStorage.getItem(SOUNDTRACK_STORAGE_KEY) || 'null'); }
+      catch { return null; }
     };
-    const stop = () => {
-      enabled = false;
-      ++request;
-      audio.pause();
-      audio.removeAttribute('src');
-      audio.load();
-      audio.hidden = true;
-      button.textContent = 'Enable soundtrack';
-      status.textContent = 'Soundtrack off. This preference is remembered when browser storage is available.';
-    };
-    const start = async () => {
-      enabled = true;
-      const current = ++request;
-      audio.hidden = false;
-      button.textContent = 'Turn soundtrack off';
-      if (!audio.hasAttribute('src')) audio.src = audioUrl;
-      status.textContent = 'Starting soundtrack…';
+    const controller = createSoundtrackController({
+      audio, id,
+      readState,
+      writeState(state) {
+        try { localStorage.setItem(SOUNDTRACK_STORAGE_KEY, JSON.stringify(state)); }
+        catch { /* Playback and BroadcastChannel still work when storage is unavailable. */ }
+      },
+      broadcast(state) { channel?.postMessage({ type: 'state', state }); },
+      visible: () => document.visibilityState === 'visible',
+      render(mode, message) {
+        widget.dataset.playbackState = mode;
+        status.textContent = message;
+      },
+    });
+    const openChannel = () => {
+      if (!('BroadcastChannel' in window)) return;
       try {
-        await audio.play();
-      } catch (error) {
-        if (!enabled || current !== request) return;
-        if (error instanceof DOMException && error.name === 'NotAllowedError') {
-          status.textContent = 'Press Play to listen. Your browser has blocked automatic sound.';
-        } else if (error instanceof DOMException && error.name === 'AbortError') {
-          status.textContent = 'Playback paused. Press Play to continue.';
-        } else {
-          status.textContent = 'The soundtrack could not load. You can continue reading without it.';
-        }
-      }
+        channel = new BroadcastChannel('huntthetruth.soundtrack.v2');
+        channel.addEventListener('message', ({ data }) => {
+          if (data?.type === 'state') controller.receive(data.state);
+          if (data?.type === 'request-state' && controller.ownsPlayback()) {
+            channel?.postMessage({ type: 'state', state: controller.getState() });
+          }
+        });
+        channel.postMessage({ type: 'request-state' });
+      } catch { channel = null; }
     };
-    audio.addEventListener('playing', () => {
-      if (enabled) status.textContent = 'Playing. Pause or adjust the volume using the audio controls.';
+    openChannel();
+    window.addEventListener('storage', (event) => {
+      if (event.key !== SOUNDTRACK_STORAGE_KEY || !event.newValue) return;
+      try { controller.receive(JSON.parse(event.newValue)); } catch { /* Ignore malformed storage. */ }
     });
-    audio.addEventListener('pause', () => {
-      if (enabled && !audio.ended) status.textContent = 'Paused. Press Play to continue.';
-    });
-    audio.addEventListener('ended', () => {
-      if (enabled) status.textContent = 'Soundtrack finished. Press Play to listen again.';
-    });
-    audio.addEventListener('error', () => {
-      if (enabled) status.textContent = 'The soundtrack could not load. You can continue reading without it.';
-    });
-    button.hidden = false;
-    button.addEventListener('click', () => {
-      if (enabled) {
-        stop();
-        remember(true);
-      } else {
-        remember(false);
-        void start();
-      }
-    });
-    // Honour the existing off setting before attempting any playback.
-    if (savedOff) {
-      stop();
-    } else if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      status.textContent = 'Press Play to listen. Automatic playback is off for your reduced-motion preference.';
-    } else {
-      audio.volume = 0.35;
-      void start();
-    }
+    document.addEventListener('visibilitychange', () => controller.visibilityChanged());
+    const retryAfterInteraction = (event: Event) => {
+      if (!event.isTrusted || event.composedPath().includes(widget)) return;
+      if (event instanceof KeyboardEvent && !['Enter', ' '].includes(event.key)) return;
+      controller.retryBlocked();
+    };
+    document.addEventListener('click', retryAfterInteraction);
+    document.addEventListener('keydown', retryAfterInteraction);
+
+    const measure = () => {
+      const bottom = Number.parseFloat(getComputedStyle(widget).bottom) || 12;
+      document.documentElement.style.setProperty('--soundtrack-clearance', `${Math.ceil(widget.getBoundingClientRect().height + bottom + 16)}px`);
+    };
+    const observer = 'ResizeObserver' in window ? new ResizeObserver(measure) : null;
+    observer?.observe(widget);
+    window.addEventListener('resize', measure);
+    measure();
     window.addEventListener('pagehide', () => {
-      ++request;
-      audio.pause();
+      controller.leave();
+      channel?.close();
+      channel = null;
+      observer?.disconnect();
     });
+    window.addEventListener('pageshow', (event) => {
+      if (!event.persisted) return;
+      openChannel();
+      observer?.observe(widget);
+      measure();
+      controller.resume();
+    });
+    void controller.start();
   }
 </script>
 <style>
-  .home-soundtrack { width:100%; max-width:520px; margin:1.25rem auto 2rem; padding:.8rem 1rem; border:1px solid var(--line); border-radius:.4rem; background:var(--panel); color:var(--ink); text-align:center; }
-  .soundtrack-title { margin:0 0 .6rem; font-size:.9rem; line-height:1.5; color:var(--gold-pale); }
-  .home-soundtrack audio { display:block; width:100%; max-width:100%; min-width:0; margin:.75rem auto; }
-  .home-soundtrack button { font:inherit; font-size:.85rem; min-height:44px; cursor:pointer; padding:.4rem .7rem; color:var(--ink); background:var(--panel-2); border:1px solid var(--gold); border-radius:.3rem; }
-  .home-soundtrack button:focus-visible { outline:2px solid var(--gold-pale); outline-offset:3px; }
-  .soundtrack-status { margin:.5rem 0; font-size:.78rem; color:var(--muted); line-height:1.5; }
-  .home-soundtrack [hidden] { display:none; }
-  @media(max-width:430px) { .home-soundtrack { padding:.65rem; } }
+  .site-soundtrack {
+    position: fixed;
+    z-index: 80;
+    inset-inline-end: max(.75rem, env(safe-area-inset-right));
+    bottom: max(.75rem, env(safe-area-inset-bottom));
+    box-sizing: border-box;
+    width: min(27rem, calc(100% - 1.5rem));
+    max-height: calc(100dvh - 1.5rem);
+    overflow: auto;
+    padding: .65rem .85rem;
+    border: 1px solid var(--gold, #c8aa6e);
+    border-radius: .5rem;
+    background: var(--panel, #111b2a);
+    box-shadow: 0 .5rem 1.75rem #0008;
+    color: var(--ink, #eef2f7);
+  }
+  .soundtrack-title { display: flex; flex-wrap: wrap; gap: .2rem .5rem; margin: 0 0 .35rem; font-size: .9rem; line-height: 1.4; }
+  .soundtrack-title strong { color: var(--gold-pale, #ecd7aa); }
+  .site-soundtrack audio { display: block; width: 100%; max-width: 100%; min-width: 0; height: 44px; margin: .35rem 0; }
+  .site-soundtrack audio:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 3px; }
+  .soundtrack-status { margin: .35rem 0 0; font-size: .875rem; color: var(--muted, #b8c4d2); line-height: 1.4; }
+  @media print { .site-soundtrack { display: none; } }
 </style>

@@ -31,7 +31,7 @@ jobs:
         uses: withastro/action@v6
         with:
           package-manager: npm
-          build-cmd: node --test tests/locales.test.mjs && npm run build && python3 scripts/indexnow.py manifest dist
+          build-cmd: node --test tests/*.test.mjs && npm run build && python3 scripts/indexnow.py manifest dist
 
   deploy:
     needs: build
@@ -55,3 +55,4 @@ jobs:
         env:
           INDEXNOW_EXTRA: ${{ inputs.indexnow_urls }}
         run: python3 scripts/indexnow.py submit "$RUNNER_TEMP/indexnow-before.json" --extra "$INDEXNOW_EXTRA"
+

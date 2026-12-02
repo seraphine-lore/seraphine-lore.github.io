@@ -1,0 +1,72 @@
+<!-- Apply the new-tab default before scripts run, including without JavaScript.
+     Omitting href preserves the current document URL for fragment links. -->
+<base target="_blank" />
+<script>
+  const linkSelector = 'a[href], area[href]';
+
+  const prepareLink = (link: Element) => {
+    if (!link.matches(linkSelector)) return;
+    if (link.getAttribute('target') !== '_blank') link.setAttribute('target', '_blank');
+    const rel = new Set((link.getAttribute('rel') ?? '').split(/\s+/).filter(Boolean));
+    if (!rel.has('noopener') || !rel.has('noreferrer')) {
+      rel.add('noopener');
+      rel.add('noreferrer');
+      link.setAttribute('rel', [...rel].join(' '));
+    }
+  };
+
+  const prepareSubtree = (root: ParentNode) => {
+    if (root instanceof Element) prepareLink(root);
+    root.querySelectorAll(linkSelector).forEach(prepareLink);
+  };
+
+  const initialise = () => {
+    if (document.documentElement.dataset.newTabLinks === 'ready') return;
+    document.documentElement.dataset.newTabLinks = 'ready';
+    prepareSubtree(document);
+    document.querySelectorAll('button[data-skip-to]').forEach(button => button.removeAttribute('hidden'));
+
+    // Search results, language suggestions and finding permalinks arrive later.
+    // Write attributes only when needed, so our observer cannot loop on itself.
+    const observer = new MutationObserver(records => {
+      for (const record of records) {
+        if (record.type === 'attributes' && record.target instanceof Element) {
+          prepareLink(record.target);
+        } else {
+          for (const node of record.addedNodes) {
+            if (node instanceof Element) prepareSubtree(node);
+          }
+        }
+      }
+    });
+    observer.observe(document.documentElement, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ['href', 'target', 'rel'],
+    });
+
+    // Also cover a link inserted and activated in the same JavaScript task.
+    const prepareActivatedLink = (event: Event) => {
+      const link = event.target instanceof Element ? event.target.closest(linkSelector) : null;
+      if (link) prepareLink(link);
+    };
+    document.addEventListener('click', prepareActivatedLink, true);
+    document.addEventListener('auxclick', prepareActivatedLink, true);
+
+    // Skipping navigation is an action within this document, not a new-page link.
+    document.addEventListener('click', event => {
+      const button = event.target instanceof Element ? event.target.closest<HTMLButtonElement>('button[data-skip-to]') : null;
+      const destination = button?.dataset.skipTo ? document.getElementById(button.dataset.skipTo) : null;
+      if (!destination) return;
+      destination.focus({ preventScroll: true });
+      destination.scrollIntoView({ block: 'start' });
+    });
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initialise, { once: true });
+  } else {
+    initialise();
+  }
+</script>

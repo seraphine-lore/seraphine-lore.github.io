@@ -1,0 +1,228 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createSoundtrackController, playbackPosition, validPlaybackState } from '../src/lib/soundtrack.mjs';
+
+class AudioDouble extends EventTarget {
+  paused = true;
+  ended = false;
+  currentTime = 0;
+  duration = 180;
+  readyState = 1;
+  volume = 1;
+  muted = false;
+  loop = false;
+  blocked = false;
+  playCalls = 0;
+  defer = false;
+  async play() {
+    ++this.playCalls;
+    if (this.blocked) throw new DOMException('Browser requires user activation', 'NotAllowedError');
+    this.paused = false;
+    this.dispatchEvent(new Event('play'));
+    if (this.defer) return new Promise((resolve) => { this.finishPlay = () => { this.dispatchEvent(new Event('playing')); resolve(); }; });
+    this.dispatchEvent(new Event('playing'));
+  }
+  pause() {
+    if (this.paused) return;
+    this.paused = true;
+    this.dispatchEvent(new Event('pause'));
+  }
+}
+
+function world({ storage = true } = {}) {
+  let state = null;
+  let time = 100_000;
+  const tabs = [];
+  return {
+    tick(milliseconds) { time += milliseconds; },
+    state: () => state,
+    tab(id, options = {}) {
+      const audio = new AudioDouble();
+      Object.assign(audio, options);
+      const tab = { id, audio, visible: true, mode: null };
+      tab.controller = createSoundtrackController({
+        audio, id, now: () => time,
+        readState: () => storage ? state : null,
+        writeState: (value) => { if (storage) state = structuredClone(value); },
+        broadcast: (value) => {
+          for (const other of tabs) if (other.id !== id) other.controller.receive(structuredClone(value));
+        },
+        visible: () => tab.visible,
+        render: (mode) => { tab.mode = mode; },
+      });
+      tabs.push(tab);
+      return tab;
+    },
+  };
+}
+
+test('autoplay loops at a moderate default volume and carries position and volume into a new tab', async () => {
+  const site = world();
+  const first = site.tab('first');
+  await first.controller.start();
+  assert.equal(first.mode, 'playing');
+  assert.equal(first.audio.loop, true);
+  assert.equal(first.audio.volume, .35);
+  first.audio.currentTime = 42;
+  first.audio.volume = .2;
+  first.audio.dispatchEvent(new Event('volumechange'));
+  site.tick(500);
+  const next = site.tab('next');
+  await next.controller.start();
+  assert.equal(next.audio.currentTime, 42.5);
+  assert.equal(next.audio.volume, .2);
+  assert.equal(next.audio.paused, false);
+  assert.equal(first.audio.paused, true);
+  assert.equal(first.mode, 'elsewhere');
+  assert.equal(site.state().owner, 'next');
+});
+
+test('blocked autoplay leaves the previous tab playing, including after later progress updates', async () => {
+  const site = world();
+  const first = site.tab('first');
+  await first.controller.start();
+  const next = site.tab('next', { blocked: true });
+  await next.controller.start();
+  assert.equal(next.mode, 'blocked');
+  assert.equal(first.audio.paused, false);
+  site.tick(1500);
+  first.audio.currentTime = 1.5;
+  first.audio.dispatchEvent(new Event('timeupdate'));
+  assert.equal(next.mode, 'blocked');
+  next.audio.blocked = false;
+  next.controller.retryBlocked();
+  await Promise.resolve();
+  assert.equal(next.mode, 'playing');
+  assert.equal(first.audio.paused, true);
+});
+
+test('old-tab progress cannot cancel a slow successful handoff', async () => {
+  const site = world();
+  const first = site.tab('first');
+  await first.controller.start();
+  const next = site.tab('next', { defer: true });
+  const starting = next.controller.start();
+  site.tick(1500);
+  first.audio.currentTime = 1.5;
+  first.audio.dispatchEvent(new Event('timeupdate'));
+  assert.equal(next.mode, 'starting');
+  assert.equal(next.audio.paused, false);
+  next.audio.finishPlay();
+  await starting;
+  assert.equal(next.mode, 'playing');
+  assert.equal(next.audio.currentTime, 1.5);
+  assert.equal(first.audio.paused, true);
+});
+
+test('native Play can finish buffering despite progress messages from the previous tab', async () => {
+  const site = world();
+  const first = site.tab('first');
+  await first.controller.start();
+  const next = site.tab('next', { defer: true });
+  const starting = next.audio.play();
+  site.tick(2000);
+  first.audio.currentTime = 25;
+  first.audio.dispatchEvent(new Event('timeupdate'));
+  assert.equal(next.mode, 'starting');
+  assert.equal(next.audio.paused, false);
+  next.audio.finishPlay();
+  await starting;
+  assert.equal(next.mode, 'playing');
+  assert.equal(next.audio.currentTime, 25);
+  assert.equal(first.audio.paused, true);
+});
+
+test('a no-storage state response during initial loading becomes the handoff baseline', async () => {
+  const site = world({ storage: false });
+  const first = site.tab('first');
+  await first.controller.start();
+  first.audio.currentTime = 30;
+  first.audio.dispatchEvent(new Event('seeked'));
+  const next = site.tab('next', { defer: true });
+  const starting = next.controller.start();
+  next.controller.receive(first.controller.getState());
+  assert.equal(next.audio.paused, false);
+  next.audio.finishPlay();
+  await starting;
+  assert.equal(next.audio.currentTime, 30);
+  assert.equal(first.audio.paused, true);
+});
+
+test('a native deliberate pause survives navigation and unrelated interactions; native Play resumes', async () => {
+  const site = world();
+  const first = site.tab('first');
+  await first.controller.start();
+  first.audio.pause();
+  assert.equal(site.state().kind, 'paused');
+  const next = site.tab('next');
+  await next.controller.start();
+  next.controller.retryBlocked();
+  next.controller.visibilityChanged();
+  assert.equal(next.audio.playCalls, 0);
+  await next.audio.play();
+  assert.equal(next.mode, 'playing');
+  assert.equal(site.state().kind, 'playing');
+});
+
+test('leaving a playing page releases its exact position for the next page', async () => {
+  const site = world();
+  const first = site.tab('first');
+  await first.controller.start();
+  first.audio.currentTime = 64;
+  first.controller.leave();
+  assert.equal(site.state().kind, 'released');
+  assert.equal(site.state().position, 64);
+  const next = site.tab('next');
+  await next.controller.start();
+  assert.equal(next.audio.currentTime, 64);
+  assert.equal(next.mode, 'playing');
+});
+
+test('stale cross-tab messages cannot stop the latest successful player', async () => {
+  const site = world();
+  const first = site.tab('first');
+  await first.controller.start();
+  const stale = structuredClone(site.state());
+  const next = site.tab('next');
+  await next.controller.start();
+  next.controller.receive(stale);
+  assert.equal(next.audio.paused, false);
+  assert.equal(next.mode, 'playing');
+});
+
+test('cross-tab ownership still works through messages when local storage is unavailable', async () => {
+  const site = world({ storage: false });
+  const first = site.tab('first');
+  const next = site.tab('next');
+  await first.controller.start();
+  first.audio.currentTime = 20;
+  first.audio.dispatchEvent(new Event('seeked'));
+  await next.controller.start();
+  assert.equal(next.audio.currentTime, 20);
+  assert.equal(first.audio.paused, true);
+  assert.equal(next.audio.paused, false);
+});
+
+test('background pages wait until visible instead of stealing playback', async () => {
+  const site = world();
+  const first = site.tab('first');
+  await first.controller.start();
+  const next = site.tab('next');
+  next.visible = false;
+  await next.controller.start();
+  assert.equal(next.audio.playCalls, 0);
+  assert.equal(first.audio.paused, false);
+  next.visible = true;
+  next.controller.visibilityChanged();
+  await Promise.resolve();
+  assert.equal(next.mode, 'playing');
+  assert.equal(first.audio.paused, true);
+});
+
+test('restored positions wrap at the loop boundary and old snapshots do not invent elapsed playback', () => {
+  const state = { position: 179, kind: 'playing', updatedAt: 1000 };
+  assert.equal(playbackPosition(state, 180, 3000), 1);
+  assert.equal(playbackPosition(state, 180, 3_000_000), 179);
+  assert.equal(validPlaybackState({ ...state, version: 1 }), null);
+  assert.equal(validPlaybackState(null), null);
+});

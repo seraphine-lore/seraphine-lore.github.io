@@ -1,5 +1,7 @@
 ---
 import '../styles/global.css';
+import AllLinksNewTab from '../components/AllLinksNewTab.astro';
+import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import SiteSearch from '../components/SiteSearch.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
@@ -47,6 +49,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
 <html lang="en-GB">
   <head>
     <meta charset="utf-8" />
+    <AllLinksNewTab />
     <meta name="google-site-verification" content="wWVCume-RNEhGinhEvXypxC6M4Kfn9ky4JR29AG4WqQ" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
@@ -73,8 +76,9 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
     <title>{siteTitle}</title>
     <script type="application/ld+json" set:html={structuredData} />
   </head>
-  <body class={pageType === 'collection' ? 'article' : pageType}>
-    <a class="skip-link" href="#main">Skip to main content</a>
+  <body class={pageType === 'collection' ? 'article' : pageType} data-soundtrack-present>
+    <button type="button" class="skip-link" data-skip-to="main" hidden>Skip to main content</button>
+    <noscript><a class="skip-link" href="#main" target="_blank" rel="noopener noreferrer">Skip to main content</a></noscript>
     <header class="topbar">
       <div class="topbar-inner">
         <a class="wordmark" href={href('')} aria-label={`${siteName} homepage`}>
@@ -171,15 +175,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
       <ResearchQuickLinks locale="en-GB" placement="footer" />
       <div class="container legal-footnote">Independent research by a cross-functional product team spanning engineering, product and design. Not affiliated with or endorsed by Riot Games.</div>
     </footer>
-    <script>
-      for (const anchor of document.querySelectorAll<HTMLAnchorElement>('a[href]')) {
-        const target = new URL(anchor.href, document.baseURI);
-        if ((target.protocol === 'https:' || target.protocol === 'http:') && target.origin !== window.location.origin) {
-          anchor.target = '_blank';
-          anchor.rel = 'noopener noreferrer';
-        }
-      }
-    </script>
+    <HomeSoundtrack />
   </body>
 </html>
 
@@ -235,3 +231,4 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
     .footer-links { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   }
 </style>
+
