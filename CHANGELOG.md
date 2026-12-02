@@ -2,6 +2,10 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-02
+
+- Record the original June 2021 Seraphine–Skarner artwork’s displayed 29.2k Reddit score, 915 comments, 5 crossposts and 38 views in the preceding seven days. Register the title-derived OSINT screenshot, original and PNG hashes and pending upload; highlight engagement in the cultural-propagation case study, main report and README. Retain Japanese and Brazilian media references; historical front-page placement remains unverified.
+
 ## 2026-12-01
 
 - Register eight overlapping r/SeraphineMains thread-preservation captures at 23:42, including displayed engagement, embedded correspondence, wiki edit acknowledgement, anti-harassment guidance and artwork misunderstanding/clarification. Preserve original filenames, hashes, sequence, stable finding anchor and pending image-upload status. The supplied captures are not a complete thread export.
