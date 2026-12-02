@@ -4,6 +4,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-02
 
+- Correct the README comparison to use the uploaded Instagram showcase JPEG; record its engagement and creator credit. Add the DreamSONG/#JusticeForSkarner narrative irony and historical Clan Ferros context with primary-source links.
+
 - Record the exact Halloween custom-skin Reddit post title, submitting account and updated 2 December engagement (517 score, 38 comments). Preserve the earlier 512 score in provenance, register the new screenshot and confirm the original 2021 artwork screenshot is present in the repository.
 
 - Add the original skin distribution link and the 23 November Legacy Forge Skins X promotion with post-specific indexed engagement (115,907 views, 1,453 likes, 113 reposts, 21 quotes, 15 replies). Add direct distribution, X and Instagram links; format the README introduction and case study into separate paragraphs and retain source provenance in the OSINT manifest.

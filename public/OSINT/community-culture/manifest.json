@@ -89,9 +89,18 @@
     },
     {
       "url": "https://www.instagram.com/legacyforgeskins/",
-      "role": "Reported Instagram account lead",
-      "status": "Handle reported by third-party account directory; direct profile and specific skin reel not verified; no post engagement figures recorded",
-      "indexedSource": "https://keepface.com/forgedmediacontact"
+      "role": "Instagram custom skin showcase",
+      "status": "Investigator-supplied screenshot; specific reel permalink not supplied",
+      "indexedSource": "https://keepface.com/forgedmediacontact",
+      "observedEngagement": {
+        "captureDate": "2026-12-02",
+        "likes": 3262,
+        "comments": 62,
+        "reposts": 95,
+        "shares": 4710,
+        "saves": 340
+      },
+      "skinCredit": "Sauronkaiser"
     }
   ],
   "notes": "Source URLs, dated findings and recorded engagement are the publication evidence. The original-post screenshot is present in the repository; the new Reddit custom-skin screenshot is registered for upload. Earlier proposed screenshots remain optional archival preservation. Scores are mutable, rounded where displayed, and not unique user counts. No skin package or standalone artwork redistributed.",
@@ -157,6 +166,27 @@
       "sha256": "25ead9292ef2e48e9211b399238d9a8a5ad5a45a4e9c45e059f5a6c95c0dc793",
       "uploadStatus": "pending",
       "sourceNote": "Investigator-supplied capture; converted to PNG."
+    },
+    {
+      "filename": "2026-it-that-sings-instagram-engagement.jpeg",
+      "path": "public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg",
+      "originalFilename": "2026-it-that-sings-instagram-engagement.png.jpeg",
+      "type": "instagram-showcase-engagement",
+      "captureDate": "2026-12-02",
+      "deviceTime": "12:40",
+      "format": "JPEG",
+      "publisher": "legacyforgeskins",
+      "skinCredit": "Sauronkaiser",
+      "observedEngagement": {
+        "captureDate": "2026-12-02",
+        "likes": 3262,
+        "comments": 62,
+        "reposts": 95,
+        "shares": 4710,
+        "saves": 340
+      },
+      "uploadStatus": "uploaded",
+      "repositoryBlobSha": "7cb2ab41f3ba32dee7a720018f5ba45b05653d79"
     }
   ]
 }
