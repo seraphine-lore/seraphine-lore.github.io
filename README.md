@@ -525,6 +525,12 @@ The development and build commands generate the video and creator pages from the
 - [Astro — sitemap integration](https://docs.astro.build/en/guides/integrations-guide/sitemap/)
 - [GitHub Pages — publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
+## Investigator's personal reflection — integrity and impartiality
+
+Around November 2026, before beginning this investigation, I first listened to [K/DA — MORE (official music video)](https://www.youtube.com/watch?v=3VTkBuxU4yk). Relatively new to K-pop, I was surprised by how its themes of ambition, determination and challenging established norms resonated with my ENTJ personality. My wife similarly identifies with Seraphine's verse, interpreting it as a personal expression of gratitude, humble success and our shared journey, directed towards me rather than an audience.
+
+Our faith in God and principles of integrity guide us both. For me, impartiality means applying the same ethical standards regardless of personal beliefs or peer pressure, including investigating hate crimes against LGBT people without prejudice, despite disparaging remarks from colleagues. Popular opinion must never take precedence over evidence, fairness or human dignity.
+
 ---
 
 Independent research by a cross-functional product team spanning engineering, product and design. Not affiliated with or endorsed by Riot Games.
