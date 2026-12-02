@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
 import { translatedAlternates } from '../lib/locales.mjs';
 interface Meta { title: string; description: string; original: string }
@@ -43,6 +44,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         </nav>
         <LanguageSelector locale="tr-TR" original={original} />
       </div>
+      <ResearchQuickLinks locale="tr-TR" placement="header" />
     </header>
     <main id="main">
       <header class="simple-hero">
@@ -62,6 +64,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         <p>Türkçe çeviri okumayı kolaylaştırmak içindir; özgün metnin yerini tutmaz. Diğer belgeler İngilizcedir. Tarayıcınızın sayfa çevirisi özelliğini kullanabilir veya sayfanın adresini <a href={translateHelp} target="_blank" rel="noopener noreferrer">Google Çeviri (web siteleri)</a> aracına girebilirsiniz.</p>
         <p>İngilizce özgün metin: <a href={original} lang="en-GB">{sourceUrl}</a></p>
         <p><a href="/tr-tr/">Türkçe rehbere dön</a> · <a href="/">İngilizce ana sayfa</a></p>
+        <ResearchQuickLinks locale="tr-TR" placement="footer" />
       </div>
     </footer>
   </body>

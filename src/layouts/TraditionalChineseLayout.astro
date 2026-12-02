@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
 import { translatedAlternates } from '../lib/locales.mjs';
 interface Meta { title: string; description: string; original: string }
@@ -43,6 +44,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         </nav>
         <LanguageSelector locale="zh-TW" original={original} />
       </div>
+      <ResearchQuickLinks locale="zh-TW" placement="header" />
     </header>
     <main id="main">
       <header class="simple-hero">
@@ -62,6 +64,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         <p>繁體中文譯文僅供閱讀參考，不能取代原始資料。檔案中的其他頁面仍為英文，可使用瀏覽器內建的網頁翻譯功能，或開啟<a href={translateHelp} target="_blank" rel="noopener noreferrer">Google 翻譯（網頁）</a>並輸入網頁網址。</p>
         <p>英文原文: <a href={original} lang="en-GB">{sourceUrl}</a></p>
         <p><a href="/zh-tw/">返回繁體中文閱讀指南</a> · <a href="/">英文首頁</a></p>
+        <ResearchQuickLinks locale="zh-TW" placement="footer" />
       </div>
     </footer>
   </body>

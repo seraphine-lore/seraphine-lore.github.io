@@ -1,0 +1,108 @@
+---
+interface Props {
+  locale?: string;
+  placement?: 'header' | 'footer';
+}
+const { locale = 'en-GB', placement = 'header' } = Astro.props;
+const labels: Record<string, string[]> = {
+  "en-GB": [
+    "Featured research",
+    "GitHub project",
+    "Seraphine vs 2XKO — audience comparison",
+    "Horror artwork & custom skin — engagement"
+  ],
+  "ko-KR": [
+    "주요 조사 자료",
+    "GitHub 프로젝트",
+    "세라핀 vs 2XKO — 조회수 비교 (영어)",
+    "공포 팬아트 및 커스텀 스킨 — 반응 지표 (영어)"
+  ],
+  "fr-FR": [
+    "Dossiers à découvrir",
+    "Projet GitHub",
+    "Seraphine vs 2XKO — comparaison des audiences (EN)",
+    "Illustrations horrifiques et skin personnalisé — audience (EN)"
+  ],
+  "pl-PL": [
+    "Wybrane materiały",
+    "Projekt GitHub",
+    "Seraphine vs 2XKO — porównanie oglądalności (EN)",
+    "Grafika grozy i skórka — zaangażowanie odbiorców (EN)"
+  ],
+  "de-DE": [
+    "Ausgewählte Untersuchungen",
+    "GitHub-Projekt",
+    "Seraphine vs. 2XKO — Reichweitenvergleich (EN)",
+    "Horror-Fanart und Custom-Skin — Resonanz (EN)"
+  ],
+  "zh-CN": [
+    "重点调查",
+    "GitHub 项目",
+    "萨勒芬妮与 2XKO — 观看量对比（英文）",
+    "恐怖同人图与自制皮肤 — 互动数据（英文）"
+  ],
+  "tr-TR": [
+    "Öne çıkan araştırmalar",
+    "GitHub projesi",
+    "Seraphine ve 2XKO — izlenme karşılaştırması (EN)",
+    "Korku temalı çizim ve özel kostüm — etkileşim (EN)"
+  ],
+  "es": [
+    "Investigaciones destacadas",
+    "Proyecto GitHub",
+    "Seraphine vs. 2XKO — comparación de audiencia (EN)",
+    "Ilustración de terror y skin personalizado — interacciones (EN)"
+  ],
+  "pt-BR": [
+    "Investigações em destaque",
+    "Projeto GitHub",
+    "Seraphine vs. 2XKO — comparação de audiência (EN)",
+    "Arte de terror e skin personalizada — engajamento (EN)"
+  ],
+  "vi-VN": [
+    "Nghiên cứu nổi bật",
+    "Dự án GitHub",
+    "Seraphine và 2XKO — so sánh lượt xem (EN)",
+    "Tranh kinh dị và trang phục tùy chỉnh — lượt tương tác (EN)"
+  ],
+  "zh-TW": [
+    "重點調查",
+    "GitHub 專案",
+    "瑟菈紛與 2XKO — 觀看次數比較（英文）",
+    "恐怖同人圖與自製造型 — 互動數據（英文）"
+  ]
+};
+const [heading, github, comparison, artwork] = labels[locale] ?? labels['en-GB'];
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+---
+<nav class:list={['research-quick-links', 'research-quick-links--' + placement]} aria-label={heading}>
+  <a href="https://github.com/seraphine-lore/seraphine-lore.github.io" target="_blank" rel="noopener noreferrer">{github} <span aria-hidden="true">↗</span></a>
+  <a href={root + 'seraphine-vs-2xko/'} hreflang="en-GB">{comparison}</a>
+  <a href={root + 'seraphine-it-that-sings-skarner-custom-skin/'} hreflang="en-GB">{artwork}</a>
+</nav>
+<style>
+  .research-quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: .45rem 1.3rem;
+    padding: .65rem 1rem;
+    border-top: 1px solid var(--line);
+    text-align: center;
+  }
+  .research-quick-links a {
+    color: var(--gold-pale);
+    font-size: .82rem;
+    line-height: 1.45;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+    overflow-wrap: anywhere;
+  }
+  .research-quick-links a:hover { color: var(--ink); }
+  .research-quick-links--footer { margin-top: 1rem; }
+  @media (max-width: 720px) {
+    .research-quick-links { gap: .45rem .85rem; padding: .55rem .75rem; }
+    .research-quick-links a { font-size: .76rem; }
+  }
+</style>

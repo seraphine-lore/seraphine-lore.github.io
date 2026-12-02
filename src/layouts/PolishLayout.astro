@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
 import { translatedAlternates } from '../lib/locales.mjs';
 interface Meta { title: string; description: string; original: string }
@@ -43,6 +44,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         </nav>
         <LanguageSelector locale="pl-PL" original={original} />
       </div>
+      <ResearchQuickLinks locale="pl-PL" placement="header" />
     </header>
     <main id="main">
       <header class="simple-hero">
@@ -62,6 +64,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         <p>Polskie tłumaczenie ułatwia lekturę, ale nie zastępuje oryginału. Pozostałe dokumenty są dostępne po angielsku. Można skorzystać z funkcji tłumaczenia w przeglądarce lub wpisać adres strony w narzędziu <a href={translateHelp} target="_blank" rel="noopener noreferrer">Tłumacz Google (strony internetowe)</a>.</p>
         <p>Angielski tekst źródłowy: <a href={original} lang="en-GB">{sourceUrl}</a></p>
         <p><a href="/pl-pl/">Wróć do polskiego przewodnika</a> · <a href="/">Strona główna po angielsku</a></p>
+        <ResearchQuickLinks locale="pl-PL" placement="footer" />
       </div>
     </footer>
   </body>

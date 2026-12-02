@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
 import { translatedAlternates } from '../lib/locales.mjs';
 interface Meta { title: string; description: string; original: string }
@@ -43,6 +44,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         </nav>
         <LanguageSelector locale="pt-BR" original={original} />
       </div>
+      <ResearchQuickLinks locale="pt-BR" placement="header" />
     </header>
     <main id="main">
       <header class="simple-hero">
@@ -62,6 +64,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         <p>As traduções para facilitar a leitura não substituem as fontes originais. As demais páginas do acervo permanecem em inglês. Para traduzi-las, use a tradução de páginas do seu navegador ou abra o <a href={translateHelp} target="_blank" rel="noopener noreferrer">Google Tradutor — Sites</a> e insira o endereço da página.</p>
         <p>Original em inglês: <a href={original} lang="en-GB">{sourceUrl}</a></p>
         <p><a href="/pt-br/">Voltar ao guia em português</a> · <a href="/">Página inicial em inglês</a></p>
+        <ResearchQuickLinks locale="pt-BR" placement="footer" />
       </div>
     </footer>
   </body>

@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
 import { translatedAlternates } from '../lib/locales.mjs';
 interface Meta { title: string; description: string; original: string }
@@ -43,6 +44,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         </nav>
         <LanguageSelector locale="vi-VN" original={original} />
       </div>
+      <ResearchQuickLinks locale="vi-VN" placement="header" />
     </header>
     <main id="main">
       <header class="simple-hero">
@@ -62,6 +64,7 @@ const sourceUrl = new URL(original, Astro.site).href;
         <p>Bản dịch tiếng Việt nhằm hỗ trợ người đọc, không thay thế nguyên văn. Các tài liệu còn lại được cung cấp bằng tiếng Anh. Bạn có thể dùng chức năng dịch trang của trình duyệt hoặc nhập địa chỉ trang vào <a href={translateHelp} target="_blank" rel="noopener noreferrer">Google Dịch (trang web)</a>.</p>
         <p>Nguyên văn tiếng Anh: <a href={original} lang="en-GB">{sourceUrl}</a></p>
         <p><a href="/vi-vn/">Quay lại hướng dẫn tiếng Việt</a> · <a href="/">Trang chủ tiếng Anh</a></p>
+        <ResearchQuickLinks locale="vi-VN" placement="footer" />
       </div>
     </footer>
   </body>
