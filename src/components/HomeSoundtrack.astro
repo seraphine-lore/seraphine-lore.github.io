@@ -4,6 +4,10 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
 ---
 <section class="site-soundtrack" lang="en-GB" aria-label="Site soundtrack" data-home-soundtrack>
   <button type="button" class="soundtrack-title" data-soundtrack-toggle aria-label="ESCAPE. Play soundtrack" aria-pressed="false"><strong>ESCAPE.</strong></button>
+  <div class="soundtrack-meta">
+    <p>UX: REDACTED.</p>
+    <p>Intended behaviour.</p>
+  </div>
   <audio loop preload="metadata" src={audioUrl} aria-label="ESCAPE." data-soundtrack-audio>
     Your browser does not support the audio player.
   </audio>
@@ -113,6 +117,9 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
   }
   .soundtrack-title { display: block; width: 100%; text-align: center; margin: 0; padding: .25rem; border: 0; background: transparent; cursor: pointer; font: inherit; font-size: .9rem; line-height: 1.4; }
   .soundtrack-title strong { color: var(--gold-pale, #ecd7aa); }
+  .soundtrack-meta { border-top: 1px solid #514936; margin-top: .35rem; padding-top: .4rem; text-align: center; }
+  .soundtrack-meta p { margin: .15rem 0; font-size: .7rem; line-height: 1.4; color: var(--ink, #eef2f7); }
+  .soundtrack-meta p:last-child { opacity: .75; }
   .site-soundtrack audio { display: none; }
   .soundtrack-title:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 3px; }
   @media print { .site-soundtrack { display: none; } }
