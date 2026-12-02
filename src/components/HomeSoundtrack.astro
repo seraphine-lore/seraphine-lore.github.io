@@ -3,19 +3,17 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
 ---
 <section class="site-soundtrack" lang="en-GB" aria-label="Site soundtrack" data-home-soundtrack>
-  <p class="soundtrack-title"><strong>Soundtrack</strong><span>Metroid Prime 2: Echoes — Escape</span></p>
-  <audio controls loop preload="metadata" src={audioUrl} aria-label="Metroid Prime 2: Echoes — Escape" data-soundtrack-audio>
+  <p class="soundtrack-title"><strong>ESCAPE</strong></p>
+  <audio controls loop preload="metadata" src={audioUrl} aria-label="ESCAPE" data-soundtrack-audio>
     Your browser does not support the audio player.
   </audio>
-  <p class="soundtrack-status" data-soundtrack-status role="status">Press Play to listen. Pause and volume controls remain available.</p>
 </section>
 <script>
   import { createSoundtrackController, SOUNDTRACK_STORAGE_KEY } from '../lib/soundtrack.mjs';
 
   const widget = document.querySelector<HTMLElement>('[data-home-soundtrack]');
   const audio = widget?.querySelector<HTMLAudioElement>('[data-soundtrack-audio]');
-  const status = widget?.querySelector<HTMLElement>('[data-soundtrack-status]');
-  if (widget && audio && status && !widget.dataset.initialised) {
+  if (widget && audio && !widget.dataset.initialised) {
     widget.dataset.initialised = 'true';
     document.body.dataset.soundtrackPresent = 'true';
     let channel: BroadcastChannel | null = null;
@@ -33,9 +31,8 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
       },
       broadcast(state) { channel?.postMessage({ type: 'state', state }); },
       visible: () => document.visibilityState === 'visible',
-      render(mode, message) {
+      render(mode) {
         widget.dataset.playbackState = mode;
-        status.textContent = message;
       },
     });
     const openChannel = () => {
@@ -110,6 +107,5 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
   .soundtrack-title strong { color: var(--gold-pale, #ecd7aa); }
   .site-soundtrack audio { display: block; width: 100%; max-width: 100%; min-width: 0; height: 44px; margin: .35rem 0; }
   .site-soundtrack audio:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 3px; }
-  .soundtrack-status { margin: .35rem 0 0; font-size: .875rem; color: var(--muted, #b8c4d2); line-height: 1.4; }
   @media print { .site-soundtrack { display: none; } }
 </style>
