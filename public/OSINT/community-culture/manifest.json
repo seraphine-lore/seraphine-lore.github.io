@@ -54,6 +54,30 @@
     {
       "url": "https://www.sotwe.com/hashtag/ascentgg?lang=id",
       "status": "third-party X index; primary post not independently retrieved"
+    },
+    {
+      "url": "https://x.com/legacyforgeskin/status/2124956148340007073",
+      "publisher": "Legacy Forge Skins (@legacyforgeskin)",
+      "role": "Custom skin showcase/promotion",
+      "date": "2026-11-23",
+      "publishedAt": "2026-11-23T20:00:00Z",
+      "retrievalDate": "2026-12-02",
+      "status": "Post-specific third-party index retrieved; direct X retrieval unavailable",
+      "indexedSource": "https://www.teapawt.net/legacyforgeskin/status/2124956148340007073",
+      "captionExcerpt": "Seraphine's head on a scorpion",
+      "observedEngagement": {
+        "views": 115907,
+        "likes": 1453,
+        "reposts": 113,
+        "quotes": 21,
+        "replies": 15
+      }
+    },
+    {
+      "url": "https://www.instagram.com/legacyforgeskins/",
+      "role": "Reported Instagram account lead",
+      "status": "Handle reported by third-party account directory; direct profile and specific skin reel not verified; no post engagement figures recorded",
+      "indexedSource": "https://keepface.com/forgedmediacontact"
     }
   ],
   "notes": "Source URLs, dated findings and recorded engagement are the publication evidence. The 2 December original-post capture is registered with source and converted hashes; image upload is pending. Earlier proposed screenshots remain optional archival preservation. Scores are mutable, rounded where displayed, and not unique user counts. No skin package or standalone artwork redistributed.",
