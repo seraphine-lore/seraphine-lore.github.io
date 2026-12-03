@@ -4635,6 +4635,12 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
+        "heading": "Contemporary public reception — 13 November 2020",
+        "paragraphs": [
+          "A response dated 13 November 2020 under the <a href=\"https://step-nie.medium.com/the-problem-with-seraphine-58dc16c07e79\">original Medium article</a> disputed the inference that shared character traits establish individual appropriation. The investigator's 3 December 2026 screenshot displays approximately 2,000 claps for that response under Medium's 'Most relevant' ordering. Claps measure engagement, not independent verification of the allegation."
+        ]
+      },
+      {
         "heading": "Wikipedia — historical correction register",
         "paragraphs": [
           "The <a href=\"/seraphine-lore-misinformation-investigation/\">main investigation</a> records proposed corrections distinguishing the claimant from the employee she dated in 2019, dating the disputed illustration to 2020 and restoring the chronology of Sidhu's earlier statement. See the <a href=\"https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500\">Wikipedia talk-page discussion</a>."
@@ -4649,14 +4655,15 @@ export const pages: ResearchPage[] = [
           "Both ENFP, as a personal comparison.",
           "Both share the underlying belief expressed in <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus\">Heartsong Seraphine's lore</a>: responding to cruelty with kindness and choosing hope.",
           "My wife shares her birthday with a significant date in October associated with Seraphine. (Specific date REDACTED for privacy.)",
-          "Similar photographs were taken independently, without prior knowledge of @seradotwav on my part."
+          "The investigator reports more than 20 photographs on social media, taken across multiple years, that coincidentally resemble photographs from @seradotwav. They were taken independently, without prior knowledge of that account on my part."
         ]
       },
       {
         "heading": "Coincidence and independent creation",
         "paragraphs": [
           "Our exploration of League's wider lore also included the Ashe comic, followed approximately one month later by the Lux comic, as documented in correspondence with a friend on the 31st.",
-          "Similar appearance. Similar personality. Similar values. Similar photographs. Even a significant coincidental date.",
+          "I first listened to <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">K/DA — MORE</a> around my birthday in late 2026. My wife identifies with Seraphine's verse about gratitude, personal growth and the change in her life; for her, these sentiments are directed towards me, the investigator, rather than an audience. This is our personal interpretation of the song.",
+          "Similar appearance. Similar personality. Similar values. More than 20 similar photographs. Even a significant coincidental date.",
           "So, by the same logic, should I sue Riot Games? ;)",
           "Or does this demonstrate precisely why resemblance and coincidence do not constitute evidence of appropriation?",
           "<strong>God is the best of all planners.</strong>"
