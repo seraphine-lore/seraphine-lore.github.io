@@ -1,3 +1,9 @@
+> **PUBLIC INTEREST INVESTIGATION — PERSONAL TESTIMONY**
+>
+> Following a bereavement, my wife turned to gaming for relaxation, only to encounter sexual harassment simply for being Seraphine.
+>
+> This investigation is deeply personal, but its findings remain open to independent scrutiny.
+
 > **INTELLIGENCE DISSEMINATION — FAO**
 >
 > **Marc “Tryndamere” Merrill — Co-founder, Riot Games**
