@@ -519,6 +519,12 @@ The investigation is managed as a research and software delivery initiative. The
 
 This analogy explains the distinction between intent, execution, feedback and remediation. 
 
+### Time estimate — Jira / GitHub project (integrity)
+
+**TE: 1 HR** — investigator-reported estimate for the Jira / GitHub project work, using hands-free communication with Bose NC 700 headphones.
+
+**Supporting reference:** MF ult / MINISO post in [r/MissFortuneMains](https://www.reddit.com/r/MissFortuneMains/). The original Reddit post permalink is currently outstanding; the subreddit link is not a substitute for the original evidence. The time estimate is self-reported, not an independently verified time log.
+
 ### Delivery status
 
 | Workstream | Delivered | Remaining work |
