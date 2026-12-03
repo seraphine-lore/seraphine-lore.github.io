@@ -1,4 +1,6 @@
-[![INVESTIGATION UPDATE — 29.2K Reddit score and 915 comments on horror artwork depicting fictional teenage character Seraphine; 517 score and 38 comments on the custom skin; 3.4K views and 16 comments on the investigation post removed by r/youtubedrama moderators. Evidence update: 3 December 2026, 07:40–07:41 WIB.](.github/assets/investigation-update.svg)](https://seraphine-lore.github.io/operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03)
+[![INVESTIGATION UPDATE — 29.2K Reddit score and 915 comments on horror artwork depicting fictional teenage character Seraphine; 517 score and 38 comments on the custom skin; 3.4K views and 16 comments on the investigation post removed by r/youtubedrama moderators. r/leagueoflegends imposed a 28-day modmail mute at 08:00 WIB, not a subreddit ban. Evidence update: 3 December 2026, 08:04 WIB.](.github/assets/investigation-update.svg)](https://seraphine-lore.github.io/operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03)
+
+**3 December 2026 · 08:04 WIB:** the latest modmail capture records a 28-day restriction on messaging the r/leagueoflegends moderators, imposed at 08:00. The moderators indicated at 07:55 that the account was not banned. [Dated evidence and scope of the restriction](https://seraphine-lore.github.io/operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03).
 
 # Seraphine Lore – HUNTtheTRUTH
 
