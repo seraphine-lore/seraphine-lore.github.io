@@ -18,4 +18,6 @@ The notification documents validation of the indexing fix. It does not independe
 - Actual format: WebP
 - SHA-256: `d69135923fda6a0e56234979b3da92a6630da42bc8dcd83b69e351781aedc50b`
 - Intended companion file: `2026-12-03-google-search-console-validation.webp`
-- Binary upload pending; this record does not assert that the image is already present in the repository.
+- Binary uploaded; Git blob SHA: `b6f882d4ea575e0ebce9c7ae39563c3b66d94b03`.
+
+![Google Search Console notification](2026-12-03-google-search-console-validation.webp)
