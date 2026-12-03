@@ -4607,5 +4607,85 @@ export const pages: ResearchPage[] = [
       "seraphine-lore-changes",
       "sources"
     ]
+  },
+  {
+    "slug": "seraphine-likeness-allegation",
+    "title": "Was Seraphine Based on a Real Person? The 2020 Likeness Allegation, Riot's Denial and Wikipedia Corrections",
+    "description": "Compare the November 2020 Seraphine likeness allegation with Jeevun Sidhu’s earlier statement, Riot’s response and the historical Wikipedia correction register.",
+    "eyebrow": "HISTORICAL SOURCE COMPARISON · OCTOBER–NOVEMBER 2020",
+    "lead": "The allegation that Riot appropriated a real person's likeness arose during Seraphine's 2020 release controversy. The dated sources distinguish the claimant's interpretation, the developer's documented inspiration and Riot's denial.",
+    "sections": [
+      {
+        "heading": "29 October 2020 — BEFORE the public allegation",
+        "paragraphs": [
+          "In his <a href=\"https://twitter.com/JeevunSidhu/status/1321917128107155457\">29 October 2020 statement</a>, Jeevun Sidhu credited his partner as inspiration for the champion's gameplay. His explanation concerns making others shine; it does not establish the origin of every visual design element. The statement predates the Medium article by 14 days and PC Gamer's report by 15 days."
+        ]
+      },
+      {
+        "heading": "12–13 November 2020 — the allegation and Riot's response",
+        "paragraphs": [
+          "The <a href=\"https://step-nie.medium.com/the-problem-with-seraphine-58dc16c07e79\">original Medium article, The Problem With Seraphine</a>, was published on 12 November. It alleges similarities in appearance, photographs, artistic interests and personal circumstances, and describes a brief relationship with a Riot employee in 2019.",
+          "<a href=\"https://www.pcgamer.com/woman-says-league-of-legends-character-seraphine-is-based-on-her-riot-denies-it/\">PC Gamer's 13 November report</a> records Riot's denial: <q>Seraphine was independently created by Riot Games and was not based on any individual.</q> The report also discusses Sidhu's earlier statement. The claimant acknowledged that alternative inspiration; it would be inaccurate to describe it as concealed."
+        ]
+      },
+      {
+        "heading": "Resemblance is not provenance",
+        "paragraphs": [
+          "The claim concerns whether details of a real person's life entered a fictional character's development. Similar photographs, names or features can motivate that question but cannot independently answer it. The published accounts do not establish a conclusive chain from the alleged source material to Riot's design process."
+        ]
+      },
+      {
+        "heading": "Wikipedia — historical correction register",
+        "paragraphs": [
+          "The <a href=\"/seraphine-lore-misinformation-investigation/\">main investigation</a> records proposed corrections distinguishing the claimant from the employee she dated in 2019, dating the disputed illustration to 2020 and restoring the chronology of Sidhu's earlier statement. See the <a href=\"https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500\">Wikipedia talk-page discussion</a>."
+        ]
+      },
+      {
+        "heading": "Meta-satire — NightmareSONG (2026)",
+        "paragraphs": [
+          "The investigator's own wife bears an almost eerily uncanny resemblance to Seraphine. Ironically, we had independently taken remarkably similar photographs to those published on <a href=\"https://twitter.com/seradotwav\">@seradotwav</a>, before I discovered the account in October 2026, around the resurgence of the controversy and subsequent discussions with an esports player via DM."
+        ],
+        "points": [
+          "Both ENFP, as a personal comparison.",
+          "Both share the underlying belief expressed in <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus\">Heartsong Seraphine's lore</a>: responding to cruelty with kindness and choosing hope.",
+          "My wife shares her birthday with a significant date in October associated with Seraphine. (Specific date REDACTED for privacy.)",
+          "Similar photographs were taken independently, without prior knowledge of @seradotwav on my part."
+        ]
+      },
+      {
+        "heading": "Coincidence and independent creation",
+        "paragraphs": [
+          "Our exploration of League's wider lore also included the Ashe comic, followed approximately one month later by the Lux comic, as documented in correspondence with a friend on the 31st.",
+          "Similar appearance. Similar personality. Similar values. Similar photographs. Even a significant coincidental date.",
+          "So, by the same logic, should I sue Riot Games? ;)",
+          "Or does this demonstrate precisely why resemblance and coincidence do not constitute evidence of appropriation?",
+          "<strong>God is the best of all planners.</strong>"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Original Medium account — 12 November 2020",
+        "url": "https://step-nie.medium.com/the-problem-with-seraphine-58dc16c07e79"
+      },
+      {
+        "label": "PC Gamer — 13 November 2020",
+        "url": "https://www.pcgamer.com/woman-says-league-of-legends-character-seraphine-is-based-on-her-riot-denies-it/"
+      },
+      {
+        "label": "Jeevun Sidhu — 29 October 2020",
+        "url": "https://twitter.com/JeevunSidhu/status/1321917128107155457"
+      },
+      {
+        "label": "Wikipedia correction discussion",
+        "url": "https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500"
+      }
+    ],
+    "related": [
+      "seraphine-controversy",
+      "seraphine-original-lore",
+      "seraphine-marketing-controversy",
+      "sources"
+    ]
   }
 ];
