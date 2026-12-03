@@ -1,6 +1,10 @@
 > **INTELLIGENCE DISSEMINATION — FAO**
 >
+> **Marc “Tryndamere” Merrill — Co-founder, Riot Games**
+>
 > SomeOrdinaryGamers · penguinz0 · Maximilian Dood
+>
+> Related commentary: penguinz0 — [*Gaming Leadership is Out of Touch*](https://www.youtube.com/watch?v=ipmHNNhEukQ) (3 October 2026).
 >
 > Unofficial email correspondence reportedly sent to SomeOrdinaryGamers.
 >
