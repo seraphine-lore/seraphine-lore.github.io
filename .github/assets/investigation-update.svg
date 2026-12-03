@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="900" height="284" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-labelledby="title description">
   <title id="title">Investigation update — Reddit moderation and engagement comparison</title>
   <desc id="description">June 2021: 29.2K Reddit score and 915 comments on fictional Seraphine horror artwork; 12 November 2026, approximately 5 years and 5 months later: 517 score and 38 comments on the related custom skin; 3.4K views and 16 comments on the removed investigation post. Different metrics and communities. On 3 December 2026 at 08:00 WIB, r/leagueoflegends imposed a 28-day modmail mute. Capture at 08:04 WIB.</desc>
-  <rect width="900" height="284" rx="8" fill="#8b202c"/>
+  <rect width="900" height="340" rx="8" fill="#8b202c"/>
   <g fill="#fff" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
     <text x="450" y="32" font-size="20" font-weight="700" letter-spacing="1.5">INVESTIGATION UPDATE</text>
     <text x="450" y="70" font-size="23" font-weight="700">June 2021: 29.2K Reddit score · 915 comments — horror artwork</text>
@@ -11,6 +11,8 @@
     <text x="450" y="182" font-size="23" font-weight="700">VS 3.4K views · 16 comments — investigation post REMOVED</text>
     <text x="450" y="207" font-size="18">(r/youtubedrama) · Read the dated evidence ↗</text>
     <text x="450" y="240" font-size="19" font-weight="700">08:00 WIB — r/leagueoflegends: 28-day modmail mute</text>
-    <text x="450" y="269" font-size="16">Updated 3 December 2026 · 08:04 WIB (UTC+7)</text>
+    <text x="450" y="269" font-size="16">Earlier capture: 3 December 2026 · 08:04 WIB (UTC+7)</text>
+    <text x="450" y="297" font-size="18" font-weight="700">13:41 WIB — Investigation correspondence addressed to Reddit, Riot Games,</text>
+    <text x="450" y="322" font-size="18" font-weight="700">WIRED UK, The Guardian and BBC · 3 December 2026</text>
   </g>
 </svg>
