@@ -8,6 +8,7 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     <p>UX: REDACTED.</p>
     <p>Intended behaviour.</p>
   </div>
+  <button class="escape-prompt-disable" type="button" data-escape-disable aria-pressed="false">Hide future prompts</button>
   <audio loop preload="metadata" src={audioUrl} aria-label="ESCAPE." data-soundtrack-audio>
     Your browser does not support the audio player.
   </audio>
@@ -18,8 +19,6 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     <button type="button" data-escape-answer>YES</button>
     <button type="button" data-escape-answer>NO</button>
   </div>
-  <button class="escape-prompt-disable" type="button" data-escape-dismiss>Dismiss</button>
-  <button class="escape-prompt-disable" type="button" data-escape-disable>Hide future prompts</button>
 </aside>
 <script>
   import { createSoundtrackController, SOUNDTRACK_STORAGE_KEY } from '../lib/soundtrack.mjs';
@@ -54,12 +53,22 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     try { disabled = sessionStorage.getItem('huntthetruth.escape.prompt.hidden') === 'true'; }
     catch { /* Still allow dismissal for the current page. */ }
     prompt.querySelectorAll('[data-escape-answer]').forEach(button => button.addEventListener('click', hide));
-    prompt.querySelector('[data-escape-dismiss]')?.addEventListener('click', hide);
-    prompt.querySelector('[data-escape-disable]')?.addEventListener('click', () => {
-      disabled = true;
-      stop();
-      try { sessionStorage.setItem('huntthetruth.escape.prompt.hidden', 'true'); }
-      catch { /* Current page remains opted out. */ }
+    const preference = document.querySelector<HTMLButtonElement>('[data-escape-disable]');
+    const renderPreference = () => {
+      preference?.setAttribute('aria-pressed', String(disabled));
+      if (preference) preference.textContent = disabled ? 'Show future prompts' : 'Hide future prompts';
+    };
+    renderPreference();
+    preference?.addEventListener('click', () => {
+      disabled = !disabled;
+      try { sessionStorage.setItem('huntthetruth.escape.prompt.hidden', String(disabled)); }
+      catch { /* The preference still applies on this page. */ }
+      if (disabled) stop();
+      else start();
+      renderPreference();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !prompt.hidden) hide();
     });
     window.addEventListener('pagehide', stop);
     window.addEventListener('pageshow', start);
@@ -201,7 +210,8 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
   .escape-prompt-question { margin: 0 0 .65rem; font-weight: 700; letter-spacing: .08em; color: var(--gold-pale, #ecd7aa); }
   .escape-prompt-answers { display: flex; gap: .5rem; }
   .escape-prompt-answers button { flex: 1; border: 1px solid var(--gold, #c8aa6e); border-radius: .25rem; padding: .45rem; background: transparent; color: inherit; cursor: pointer; font: inherit; }
-  .escape-prompt-disable { margin-top: .65rem; border: 0; padding: .2rem; background: transparent; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; font-size: .7rem; }
+  .escape-prompt-disable { display: block; margin: .5rem auto 0; border: 0; padding: .2rem; background: transparent; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; font-size: .7rem; }
+  .escape-prompt-disable:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 2px; }
   .escape-prompt button:focus-visible { outline: 2px solid var(--gold-pale, #ecd7aa); outline-offset: 2px; }
   @media print { .site-soundtrack, .escape-prompt { display: none; } }
 </style>
