@@ -2,7 +2,13 @@
 >
 > **Marc “Tryndamere” Merrill — Co-founder, Riot Games**
 >
-> SomeOrdinaryGamers · penguinz0 · Maximilian Dood
+> **CTO's personal assessment: genuine creators — 100% integrity.**
+>
+> **SomeOrdinaryGamers:** [YouTube](https://www.youtube.com/@SomeOrdinaryGamers) · [X @ordinarygamers](https://x.com/ordinarygamers) · [Twitch](https://www.twitch.tv/someordinarygamers) · [Facebook](https://www.facebook.com/SomeOrdinaryGamers)
+>
+> **penguinz0:** [YouTube](https://www.youtube.com/@penguinz0) · [X @MoistCr1TiKaL](https://x.com/MoistCr1TiKaL) · [Twitch](https://www.twitch.tv/moistcr1tikal) · [Instagram](https://www.instagram.com/bigmoistcr1tikal/) · [TikTok @hugecharles](https://www.tiktok.com/@hugecharles)
+>
+> **Maximilian Dood:** [YouTube](https://www.youtube.com/@Maximilian_Dood) · [X @maximilian_](https://x.com/maximilian_) · [Twitch](https://www.twitch.tv/maximilian_dood)
 >
 > Related commentary: penguinz0 — [*Gaming Leadership is Out of Touch*](https://www.youtube.com/watch?v=ipmHNNhEukQ) (3 October 2026).
 >
