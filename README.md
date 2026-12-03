@@ -610,7 +610,7 @@ The bare mirror retains Git objects, branches, tags and advertised refs. For rec
 
 ## Investigator's personal reflection — integrity and impartiality
 
-Around November 2026, before beginning this investigation, I first listened to [K/DA — MORE (official music video)](https://www.youtube.com/watch?v=3VTkBuxU4yk). Relatively new to K-pop, I was surprised by how its themes of ambition, determination and challenging established norms resonated with my ENTJ personality. My wife similarly identifies with Seraphine's verse, interpreting it as a personal expression of gratitude, humble success and our shared journey, directed towards me rather than an audience.
+Around November 2026, before beginning this investigation, I first listened to [K/DA — MORE (official music video)](https://www.youtube.com/watch?v=3VTkBuxU4yk). Relatively new to K-pop, I was surprised by how its themes of ambition, determination and challenging established norms resonated with my ENTJ personality. My wife shares the exact sentiments expressed in Seraphine's verse in MORE. Her own words of gratitude, humble success and personal growth describe our relationship and how her life changed; she expresses those sentiments towards me, rather than an audience.
 
 Our faith in God and principles of integrity guide us both. For me, impartiality means applying the same ethical standards regardless of personal beliefs or peer pressure, including investigating hate crimes against LGBT people without prejudice, despite disparaging remarks from colleagues. Popular opinion must never take precedence over evidence, fairness or human dignity.
 
