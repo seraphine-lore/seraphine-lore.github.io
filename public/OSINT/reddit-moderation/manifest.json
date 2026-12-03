@@ -295,6 +295,27 @@
       "originalSha256": "278720e79ba6df39c67cc4ecc1d3f4de594c541c724024a443bdb9d25f331ba8",
       "sha256": "813fc3973db6fc795630f1e7a3ca0ac97b828b1f6cf44f7e3b3d892b3637a9f8",
       "sourceNote": "User-supplied overlapping thread screenshot. PNG conversion preserves decoded pixels."
+    },
+    {
+      "originalFilename": "1000298512.png",
+      "filename": "2026-12-04-skarnermains-investigation-crosspost-removed.webp",
+      "subreddit": "r/SkarnerMains",
+      "title": "Worldwide League of Legends Influencers and Community Exposed | GitHub Project Seraphine Lore | Led by CTO/Product Engineer/Detective x Cross Functional Team | Misogyny Investigation",
+      "type": "crosspost-removal-indicator",
+      "submissionDate": "2026-12-04",
+      "deviceTime": "03:38",
+      "displayedAge": "1d",
+      "observation": "The r/SkarnerMains crosspost displays a red Removed indicator. The embedded r/SeraphineMains post does not display a removal indicator in this crop. No reason, responsible party or original post permalink is visible.",
+      "format": "WebP",
+      "width": 709,
+      "height": 592,
+      "path": "public/OSINT/reddit-moderation/2026-12-04-skarnermains-investigation-crosspost-removed.webp",
+      "uploadStatus": "uploaded",
+      "originalFormat": "WebP",
+      "originalSha256": "aef3d50fc8c0b64c56a4e95c7d6dd22d33b8615019907d1a3a533d6a150209c8",
+      "sha256": "dca975e68aa7fb46b08402de66c4ad123fa0733e627e4809b7afe000dfe64136",
+      "gitBlobSha": "76c86bc93f995ba0f925a4f475fd674697a92f91",
+      "sourceNote": "Public exhibit cropped to exclude unrelated reply composer; re-encoded WebP. Original retained separately by submitter. Date of capture not visible; submission date recorded."
     }
   ]
 }
