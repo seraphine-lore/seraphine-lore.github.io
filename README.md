@@ -1,3 +1,13 @@
+> **RED NOTICE — PROJECT EDITORIAL ALERT · FAO: ELON MUSK (X) AND ASHA SHARMA**
+>
+> **4 December 2026 · 06:45 (device display) — Distribution and information integrity.** The [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) attracted 10,000+ likes according to the existing investigation (the investigator now reports approximately 14,000; the updated count has not been independently verified). The investigation also records the subsequent acknowledgement of an incorrect reference. A newly supplied screenshot of the investigator's separate X post linking the research displays **133 views, two replies, one repost, one like and “Boost paused”**.
+>
+> **A question for platform leadership:** How effectively do recommendation and advertising systems surface primary-source corrections when popular narratives have already attracted substantial engagement? What transparency is available regarding paused promotion and distribution decisions, particularly where the wider controversy includes documented reports of harassment of real players?
+>
+> Attention is not evidence. Engagement is not accuracy. Platforms should explain how their systems handle corrections and harmful content. The figures above are different engagement measures on different posts; they do not by themselves establish censorship, deliberate suppression, or individual responsibility. The reason for the paused boost is unknown. This is a project editorial notice, not an official legal notice.
+>
+> [Full source-led investigation and chronology](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
+
 > **PUBLIC INTEREST INVESTIGATION — PERSONAL TESTIMONY**
 >
 > Following a bereavement, my wife turned to gaming for relaxation, only to encounter sexual harassment simply for being Seraphine.
