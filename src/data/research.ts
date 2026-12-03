@@ -4662,7 +4662,7 @@ export const pages: ResearchPage[] = [
         "heading": "Coincidence and independent creation",
         "paragraphs": [
           "Our exploration of League's wider lore also included the Ashe comic, followed approximately one month later by the Lux comic, as documented in correspondence with a friend on the 31st.",
-          "I first listened to <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">K/DA — MORE</a> around my birthday in late 2026. My wife identifies with Seraphine's verse about gratitude, personal growth and the change in her life; for her, these sentiments are directed towards me, the investigator, rather than an audience. This is our personal interpretation of the song.",
+          "I first listened to <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">K/DA — MORE</a> around my birthday in late 2026. My wife shares the exact sentiments expressed in Seraphine's verse in MORE. Her own words of gratitude, humble success and personal growth describe our relationship and how her life changed; she expresses those sentiments towards me, rather than an audience.",
           "Similar appearance. Similar personality. Similar values. More than 20 similar photographs. Even a significant coincidental date.",
           "So, by the same logic, should I sue Riot Games? ;)",
           "Or does this demonstrate precisely why resemblance and coincidence do not constitute evidence of appropriation?",
