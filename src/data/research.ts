@@ -30,6 +30,88 @@ const wikipediaTalk = 'https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_L
 
 export const pages: ResearchPage[] = [
   {
+    "slug": "seraphine-gore",
+    "title": "Seraphine Gore Edits and @seradotwav: Examining the Evidence",
+    "description": "Examining reports of graphic edits of Seraphine's social media artwork alongside documented hostile replies, the 2020 campaign and evidence of gendered player harassment.",
+    "eyebrow": "COMMUNITY CONSEQUENCES · EVIDENCE REVIEW · 2020–2026",
+    "lead": "Reports of graphic edits of Seraphine's @seradotwav artwork raise a separate question from criticism of Riot Games' marketing and lore. What can the surviving public record actually establish? This article distinguishes contemporary reporting of hostile replies, documented community behaviour and the specific allegation of gore edits.",
+    "sections": [
+      {
+        "heading": "June–October 2020 — the original social media campaign",
+        "paragraphs": [
+          "Riot introduced the fictional musician through @seradotwav on Twitter and Instagram in June 2020. In <a href=\"https://www.engadget.com/kda-all-out-ep-release-riot-games-seraphine-ar-social-media-interview-160055260.html\">Engadget's account of the K/DA campaign</a>, the creative team described using social media to establish the character's persona and involve the audience.",
+          "Riot's <a href=\"https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a>, published on 12 October 2020, explicitly distinguished the K/DA persona from the Runeterra champion and explained the latter's empathy and ability to hear the Brackern. Criticism of either fictional portrayal should not be conflated with hostility towards the people who enjoy it."
+        ]
+      },
+      {
+        "heading": "November 2020 — contemporary evidence of hostile meme replies",
+        "paragraphs": [
+          "On 10 November 2020, a contemporary commentary by Aerin Cho, <a href=\"https://aerinie.substack.com/p/how-riots-most-bizarre-marketing-campaign-was-almost-great-90fd0629a764\">How Riot’s most bizarre marketing campaign was almost great</a>, reported that Seraphine's posts had received repeated Amharic Curse memes. This is evidence that hostile meme responses were being discussed at the time, rather than only in retrospective accounts.",
+          "A <a href=\"https://www.reddit.com/r/leagueoflegends/comments/jpbxny/\">6 November 2020 Reddit thread</a> reproduces a statement attributed to the writer of the social media campaign asking readers not to harass its staff or fans. The reproduction is secondary evidence; it should not be treated as independently authenticated original correspondence.",
+          "Neither source establishes that particular @seradotwav photographs were altered into gore edits or how frequently such edits were circulated."
+        ]
+      },
+      {
+        "heading": "The specific allegation — graphic edits of @seradotwav",
+        "paragraphs": [
+          "The investigation has received a report that graphic edits of the account's artwork circulated. No authenticated original example, dated reply permalink or archived copy establishing this particular claim has yet been examined for this article.",
+          "A hostile meme, an original horror illustration, a graphic alteration of an official image and a direct abusive reply are different evidence categories. A finding about one does not establish the others. The prevalence, dates, authorship and distribution of the reported edits remain undetermined."
+        ]
+      },
+      {
+        "heading": "2026 — related evidence, not proof of the historical allegation",
+        "paragraphs": [
+          "The repository's <a href=\"/operation-dreamsong/\">Operation Dreamsong evidence register</a> records a later horror-themed Skarner custom-skin post and its reported engagement. This is a separate exhibit and must not be counted as an authenticated 2020 @seradotwav edit. Some underlying image files are still marked pending upload.",
+          "The <a href=\"/seraphine-misogyny/\">misogyny investigation</a> and its <a href=\"/OSINT/misogyny/manifest.json\">provenance manifest</a> catalogue reported gendered insults and accounts of player harassment. They provide context for the human consequences under investigation, not proof that a particular artwork caused a particular incident."
+        ]
+      },
+      {
+        "heading": "Evidence required to establish the claim",
+        "points": [
+          "A dated original post or archived reply showing that an edit was circulated in connection with @seradotwav.",
+          "Identification of the underlying official image, where available, to distinguish an edit from unrelated fan artwork.",
+          "A record of the posting context and any independently retrievable engagement figures, with the capture date.",
+          "Non-graphic descriptions and provenance records are sufficient for the public article; graphic material need not be republished."
+        ]
+      },
+      {
+        "heading": "Finding — criticism of fiction versus treatment of real players",
+        "paragraphs": [
+          "Contemporary reporting establishes that the marketing campaign attracted hostile responses. The project's separate records describe gendered language and reported harassment of players. The narrower claim concerning graphic @seradotwav edits remains unverified.",
+          "You do not have to like Seraphine, Riot's marketing or the original lore to recognise that real players deserve to enjoy a game without harassment. The purpose of this investigation is to examine evidence, not to direct abuse towards anyone."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Riot Games — Champion Insights: Seraphine, 12 October 2020",
+        "url": "https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "Engadget — How virtual band K/DA launched an EP in a pandemic",
+        "url": "https://www.engadget.com/kda-all-out-ep-release-riot-games-seraphine-ar-social-media-interview-160055260.html"
+      },
+      {
+        "label": "Aerin Cho — How Riot’s most bizarre marketing campaign was almost great, 10 November 2020",
+        "url": "https://aerinie.substack.com/p/how-riots-most-bizarre-marketing-campaign-was-almost-great-90fd0629a764"
+      },
+      {
+        "label": "6 November 2020 — Reddit reproduction of campaign writer statement",
+        "url": "https://www.reddit.com/r/leagueoflegends/comments/jpbxny/"
+      },
+      {
+        "label": "Project OSINT — misogyny evidence register",
+        "url": "https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/misogyny/manifest.json"
+      }
+    ],
+    "related": [
+      "seraphine-misogyny",
+      "seraphine-it-that-sings-skarner-custom-skin",
+      "seraphine-marketing-controversy",
+      "seraphine-original-lore"
+    ]
+  },
+  {
   "slug": "seraphine-misogyny",
   "title": "Seraphine Misogyny: Sexism, Gendered Abuse and Player Harassment (2020–2026)",
   "description": "Dated Reddit and community evidence of misogynistic language surrounding Seraphine from October 2020 to November 2026, including sexist abuse of real players and a SkarnerMains screenshot.",
