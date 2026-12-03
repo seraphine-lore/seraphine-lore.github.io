@@ -60,7 +60,9 @@ If the aim was justice for the original Brackern, the more coherent target of lo
 
 **Persistent community hostility and cultural legacy:** the June 2021 Seraphine–Skarner horror artwork received punitive community interpretations and international media coverage. A 2 December 2026 screenshot records **29.2k displayed Reddit score, 915 comments, 5 crossposts and 38 views in the preceding seven days**. In November 2026, the creator of the custom Skarner skin *It That Sings* expressly identified that artwork as a principal reference. The Reddit skin post displayed a net score of +517 and 38 comments on 2 December 2026. [It That Sings — cultural propagation case study](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT manifest](https://seraphine-lore.github.io/OSINT/community-culture/manifest.json). This evidence of cultural propagation is distinct from direct player harassment.
 
-## One optional champion (0.658% of the roster) versus an entire standalone game
+## One optional champion (0.658% of the launch-era roster) versus an entire standalone game — 5.74M vs 912K views
+
+**5,739,260 views (12 videos) vs 912,333 views (14 videos) — 6.29× AS MANY VIEWS.**
 
 Seraphine was the **152nd playable champion** introduced to *League of Legends*, as confirmed by [Riot Games' October 2020 Japanese launch announcement](https://prtimes.jp/main/html/rd/p/000000167.000024470.html) and [patch 10.22](https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-22-notes/). At release, she represented **1 ÷ 152 × 100 = 0.6578947368% of the champion roster** (approximately 0.658%), with 151 other champions available. Players were not required to purchase or play her, or purchase her optional cosmetics. This percentage measures the champion roster, not the proportion of the game's assets, development budget or revenue.
 
@@ -80,6 +82,8 @@ On [20 August 2026](https://www.riotgames.com/en/news/2xko-active-development-en
 | Mean views per sampled video | 478,272 | 65,167 |
 
 The original Seraphine sample accumulated **4,826,927 more recorded views — approximately 6.29×, or 529.08% more — than the 2XKO sample**. An optional champion representing less than 0.66% of League's launch-era roster generated substantially more recorded attention in these selected videos than coverage of the end of active development of a separate game with years of R&D, approximately 160 pre-reduction team members, approximately 80 affected jobs and a sustainability requirement approaching seven-figure active-user numbers. The comparison is between recorded samples with different accumulation periods, not an equal-window measure of all coverage or unique viewers.
+
+**0.658% of the launch-era champion roster vs an entire standalone game: 5,739,260 vs 912,333 sampled views (6.29×).**
 
 ## Background context — League of Legends, Wild Rift and the mobile gaming market
 
