@@ -1,12 +1,22 @@
-> **RED NOTICE — PROJECT EDITORIAL ALERT · FAO: ELON MUSK (X) AND ASHA SHARMA**
+> [!CAUTION]
+> **RED NOTICE — FAO: ELON MUSK (X) AND ASHA SHARMA**
 >
-> **4 December 2026 · 06:45 (device display) — Distribution and information integrity.** The [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) attracted 10,000+ likes according to the existing investigation (the investigator now reports approximately 14,000; the updated count has not been independently verified). The investigation also records the subsequent acknowledgement of an incorrect reference. A newly supplied screenshot of the investigator's separate X post linking the research displays **133 views, two replies, one repost, one like and “Boost paused”**.
+> **4 December 2026 · 06:45 — INFORMATION INTEGRITY**
 >
-> **A question for platform leadership:** How effectively do recommendation and advertising systems surface primary-source corrections when popular narratives have already attracted substantial engagement? What transparency is available regarding paused promotion and distribution decisions, particularly where the wider controversy includes documented reports of harassment of real players?
+> **1. The disputed lore claim:** [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) — approximately **14,000 likes**, as reported by the investigator.
 >
-> Attention is not evidence. Engagement is not accuracy. Platforms should explain how their systems handle corrections and harmful content. The figures above are different engagement measures on different posts; they do not by themselves establish censorship, deliberate suppression, or individual responsibility. The reason for the paused boost is unknown. This is a project editorial notice, not an official legal notice.
+> **2. The primary-source correction:** The assertion that Seraphine's ability to hear the Brackern clashes with Skarner's original lore is contradicted by the documented narrative parallels:
 >
-> [Full source-led investigation and chronology](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
+> - [DreamSONG — May 2016](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) — Skarner sings for his dead kin and wishes humans could hear him.
+> - [Champion Insights: Seraphine — 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) — Riot's developers explain that Seraphine can hear the Brackern's song.
+>
+> **3. The investigator's boosted X post linking the research:** **133 views. BOOST PAUSED.** Screenshot captured at 06:45.
+>
+> **The popular claim and the primary-source correction received markedly different recorded engagement.** The original post's updated like count is reported; the correction post's view count and paused-boost status are visible in the supplied screenshot.
+>
+> [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
+>
+> *RED NOTICE is a project editorial alert, not an official legal notice.*
 
 > **PUBLIC INTEREST INVESTIGATION — PERSONAL TESTIMONY**
 >
