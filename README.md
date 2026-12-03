@@ -1,3 +1,11 @@
+> **CPO REVIEW — READER ADVISORY**
+>
+> The investigation is demanding to comprehend without the requisite historical, narrative and technical context. A considered assessment requires reading the underlying sources alongside the investigation itself.
+>
+> **Estimated minimum reading and review time: 8+ hours.**
+>
+> *Editorial summary of feedback reported by the investigator; reading time is an estimate.*
+
 [![INVESTIGATION UPDATE — June 2021: 29.2K Reddit score and 915 comments on horror artwork depicting fictional teenage character Seraphine; 12 November 2026, 5 years and 5 months later: 517 score and 38 comments on the custom skin; 3.4K views and 16 comments on the investigation post removed by r/youtubedrama moderators. r/leagueoflegends imposed a 28-day modmail mute at 08:00 WIB. Evidence update: 3 December 2026, 08:04 WIB.](.github/assets/investigation-update.svg)](https://seraphine-lore.github.io/operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03)
 
 **3 December 2026 · 13:41 WIB — INTELLIGENCE DISCLOSURE:** Investigation correspondence has been addressed to Reddit Support, Reddit Press, Security and Data Protection, Riot Games, WIRED UK, The Guardian and the BBC. BCC recipients remain confidential. [Dated correspondence record](https://seraphine-lore.github.io/operation-dreamsong/#correspondence-2026-12-03).
