@@ -4461,9 +4461,10 @@ export const pages: ResearchPage[] = [
     "sections": [
       {
         "heading": "June 2021 — horror artwork depicting a fictional feminine teenage girl",
+        "image": {"src":"/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png","alt":"Archived June 2021 fictional horror artwork and Reddit engagement figures","caption":"Original Reddit artwork; capture dated 2 December 2026, 09:20. Displayed score: 29.2K; 915 comments."},
         "paragraphs": [
           "The archived r/leagueoflegends post titled <em>Seraphine is so pretty, which inspired me to design a new skin</em> links to the artist’s MrTalkingTree account and explicitly frames the work as giving the Skarner community attention it was not receiving from Riot. The Reddit account displayed on the archived post is JoJoOfTheStorm. Japanese outlet LoL Ninja covered the artwork on 14 June 2021; Brazilian outlet Millenium covered it on 17 June and credited MrTalkingTree. Both are coverage of the same underlying work, not independent incidents.",
-          "A 2 December 2026 capture at 09:20 records the archived original post at <strong>29.2k displayed Reddit score and 915 comments</strong>, alongside 5 displayed crossposts and 38 views in the preceding seven days. This documents substantial engagement and continuing visibility more than five years after publication, alongside international media coverage. Historical placement on Reddit’s site-wide front page is not established. Original screenshot: 1000295385.png; see the <a href=\"/OSINT/community-culture/manifest.json\">OSINT provenance manifest</a> (image upload pending).",
+          "A 2 December 2026 capture at 09:20 records the archived original post at <strong>29.2k displayed Reddit score and 915 comments</strong>, alongside 5 displayed crossposts and 38 views in the preceding seven days. This documents substantial engagement and continuing visibility more than five years after publication, alongside international media coverage. Historical placement on Reddit’s site-wide front page is not established. Original screenshot: 1000295385.png; see the <a href=\"/OSINT/community-culture/manifest.json\">OSINT provenance manifest</a>.",
           "The original discussion contains punitive reactions, including <q>Justice</q> and <q>Retribution</q>, alongside jokes invoking Seraphine’s hearing and imagined culpability for killing Brackern. Other responses express disgust or amusement. This provides direct evidence that some participants understood the image through the original Seraphine–Skarner dispute."
         ],
         "table": {
@@ -4547,6 +4548,7 @@ export const pages: ResearchPage[] = [
       },
       {
         "heading": "Cross-platform dissemination and evidence limits",
+        "image": {"src":"/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg","alt":"Instagram showcase of the fictional It That Sings custom skin and engagement figures","caption":"Legacy Forge Skins Instagram showcase, captured 2 December 2026; 3,262 likes, 62 comments, 95 reposts, 4,710 shares and 340 saves."},
         "paragraphs": [
           "The original Reddit post names the <a href=\"https://divineskins.gg/Sauronkaiser/it-that-sings\">Divine Skins distribution listing under Sauronkaiser</a>.",
           "On 23 November 2026, <a href=\"https://x.com/legacyforgeskin/status/2124956148340007073\">Legacy Forge Skins (@legacyforgeskin)</a> promoted the skin, describing Seraphine’s head on a scorpion. The <a href=\"https://www.teapawt.net/legacyforgeskin/status/2124956148340007073\">2 December engagement snapshot</a> records <strong>115,907 views, 1,453 likes, 113 reposts, 21 quotes and 15 replies</strong>.",
