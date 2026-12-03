@@ -1,3 +1,11 @@
+> **INTELLIGENCE DISSEMINATION — FAO**
+>
+> SomeOrdinaryGamers · penguinz0 · Maximilian Dood
+>
+> Unofficial email correspondence reportedly sent to SomeOrdinaryGamers.
+>
+> **CTO STATUS: 1 HP — RECOVERY MODE.**
+
 > **CPO REVIEW — READER ADVISORY**
 >
 > The investigation is demanding to comprehend without the requisite historical, narrative and technical context. A considered assessment requires reading the underlying sources alongside the investigation itself.
