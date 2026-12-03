@@ -8,6 +8,12 @@
 >
 > **Marc “Tryndamere” Merrill — Co-founder, Riot Games**
 >
+> **ENDGAME — X months**
+>
+> **CTO RECOMMENDATION: Leadership change at Riot Games.** In the investigator's opinion, gaming leadership has become out of touch with its player community.
+>
+> **Historical context:** [BBC News — Riot Games' discrimination settlement (2021)](https://www.bbc.com/news/technology-59809774), highlighted by a fellow software engineer on 2 December 2026. This is an editorial recommendation, not a finding of individual legal culpability.
+>
 > **CTO's personal assessment: genuine creators — 100% integrity.**
 >
 > **SomeOrdinaryGamers:** [YouTube](https://www.youtube.com/@SomeOrdinaryGamers) · [X @ordinarygamers](https://x.com/ordinarygamers) · [Twitch](https://www.twitch.tv/someordinarygamers) · [Facebook](https://www.facebook.com/SomeOrdinaryGamers)
