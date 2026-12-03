@@ -3,6 +3,7 @@ import '../styles/global.css';
 import AllLinksNewTab from '../components/AllLinksNewTab.astro';
 import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
+import InvestigationUpdate from '../components/InvestigationUpdate.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
 import { translatedAlternates } from '../lib/locales.mjs';
 interface Meta { title: string; description: string; original: string }
@@ -41,6 +42,7 @@ const sourceUrl = new URL(original, Astro.site).href;
     <button type="button" class="skip-link" data-skip-to="main" hidden>İçeriğe geç</button>
     <noscript><a class="skip-link" href="#main" target="_blank" rel="noopener noreferrer">İçeriğe geç</a></noscript>
     <header class="topbar">
+      <InvestigationUpdate />
       <div class="topbar-inner">
         <a class="wordmark" href="/tr-tr/">✧ HUNTtheTRUTH</a>
         <nav class="topnav" aria-label="Ana gezinme">
