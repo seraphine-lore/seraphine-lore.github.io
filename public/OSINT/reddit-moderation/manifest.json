@@ -316,6 +316,26 @@
       "sha256": "dca975e68aa7fb46b08402de66c4ad123fa0733e627e4809b7afe000dfe64136",
       "gitBlobSha": "76c86bc93f995ba0f925a4f475fd674697a92f91",
       "sourceNote": "Public exhibit cropped to exclude unrelated reply composer; re-encoded WebP. Original retained separately by submitter. Date of capture not visible; submission date recorded."
+    },
+    {
+      "originalFilename": "1000298514.png",
+      "filename": "2026-12-04-leagueoflegends-investigation-crosspost.webp",
+      "subreddit": "r/leagueoflegends",
+      "title": "Worldwide League of Legends Influencers and Community Exposed | GitHub Project Seraphine Lore | Led by CTO/Product Engineer/Detective x Cross Functional Team | Misogyny Investigation",
+      "type": "crosspost-capture",
+      "submissionDate": "2026-12-04",
+      "deviceTime": "03:43",
+      "observation": "The screenshot shows the project crosspost and Educational flair; full original displays 0 upvotes and 18 comments. No removal indicator is visible. Removal reported by investigator, not independently confirmed.",
+      "format": "WebP",
+      "width": 709,
+      "height": 530,
+      "path": "public/OSINT/reddit-moderation/2026-12-04-leagueoflegends-investigation-crosspost.webp",
+      "uploadStatus": "uploaded",
+      "originalFormat": "WebP",
+      "originalSha256": "a08616c7558137d0c2507fbc589c4736aafa74ad7c84b8204b15b5eeeb17d3e4",
+      "sha256": "70fd02949d73af4f5518d478b71d803d324904249cb7955e779aefa135b3d6b0",
+      "gitBlobSha": "b62e8d5443e4f4f13373276ca0c3f1727b339e96",
+      "sourceNote": "Cropped to title, community and flair; re-encoded WebP. Original fingerprint retained."
     }
   ]
 }
