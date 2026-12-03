@@ -1,3 +1,5 @@
+[![INVESTIGATION UPDATE — 29.2K Reddit score and 915 comments on horror artwork depicting fictional teenage character Seraphine; 517 score and 38 comments on the custom skin; 3.4K views and 16 comments on the investigation post removed by r/youtubedrama moderators. Evidence update: 3 December 2026, 07:40–07:41 WIB.](.github/assets/investigation-update.svg)](https://seraphine-lore.github.io/operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03)
+
 # Seraphine Lore – HUNTtheTRUTH
 
 **The Truth Is Never What It Seems.**
@@ -572,6 +574,27 @@ The development and build commands generate the video and creator pages from the
 - Repository: `seraphine-lore/seraphine-lore.github.io`
 - Website: https://seraphine-lore.github.io/
 - Change history: [CHANGELOG.md](CHANGELOG.md)
+
+## Backups and tagged releases
+
+- [Repository ZIP backup](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/workflows/backup.yml) runs every two hours at 17 minutes past the even UTC hours. It can also be run manually. Each successful run uploads a verified full Git mirror ZIP and its SHA-256 checksum as a workflow artifact, with a requested 90-day retention period (subject to repository and organisation policies).
+- [Tagged release workflow](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/workflows/release.yml) creates a release for the stable version in `package.json`, starting with `v0.1.0`. Increment that version on `main` for subsequent releases. The same tag is never overwritten. [Download released source ZIPs](https://github.com/seraphine-lore/seraphine-lore.github.io/releases).
+- The backup and release workflows are independent of the existing Pages deployment.
+
+### Restore a backup
+
+Download an artifact from the backup workflow run, extract the outer artifact archive, and check the inner ZIP before restoring:
+
+```bash
+sha256sum -c repository-*.zip.sha256
+unzip repository-*.zip -d restored
+git --git-dir=restored/repository.git fsck --full
+git clone restored/repository.git restored-worktree
+```
+
+The bare mirror retains Git objects, branches, tags and advertised refs. For recovery into a new, empty remote repository, push branches and tags from the restored bare mirror (do not mirror-push into a live repository). The ZIP does not back up GitHub issues, settings, release attachments, Actions artifacts, uncommitted local files or external LFS objects. A GitHub-hosted backup is not off-site disaster recovery; periodically keep an independent copy. Scheduled workflows may be delayed or disabled after prolonged inactivity in a public repository.
+
+[GitHub backup guidance](https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository) · [Release CLI documentation](https://cli.github.com/manual/gh_release_create).
 
 ## Technical references
 

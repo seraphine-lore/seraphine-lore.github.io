@@ -1,0 +1,66 @@
+name: Repository ZIP backup
+
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/backup.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repository-zip-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Mirror and verify the public Git repository
+        id: backup
+        shell: bash
+        env:
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d "$RUNNER_TEMP/repo-backup.XXXXXX")"
+          trap 'rm -rf "$work"' EXIT
+          output="$RUNNER_TEMP/repository-backup"
+          mkdir -p "$output"
+
+          # Do not embed credentials in the mirror or archive.
+          git clone --mirror "https://github.com/$GITHUB_REPOSITORY.git" "$work/repository.git"
+          git --git-dir="$work/repository.git" fsck --full
+
+          revision="$(git --git-dir="$work/repository.git" rev-parse refs/heads/main)"
+          stamp="$(date -u +'%Y%m%dT%H%M%SZ')"
+          name="repository-$stamp-$(git --git-dir="$work/repository.git" rev-parse --short=12 "$revision")-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+
+          (
+            cd "$work"
+            zip -q -r "$output/$name.zip" repository.git
+          )
+          (
+            cd "$output"
+            unzip -tq "$name.zip"
+            sha256sum "$name.zip" > "$name.zip.sha256"
+            sha256sum --check "$name.zip.sha256"
+          )
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          printf '### Verified Git mirror backup\n\n- Main commit: %s\n- UTC archive: %s.zip\n' "$revision" "$name" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload ZIP and SHA-256 checksum
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.backup.outputs.name }}
+          path: |
+            ${{ runner.temp }}/repository-backup/*.zip
+            ${{ runner.temp }}/repository-backup/*.sha256
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: error

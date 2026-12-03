@@ -2,6 +2,10 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-03
+
+- Add a two-hour full Git mirror backup with SHA-256 verification and 90-day requested artifact retention; add semantic-version tagged releases independent of Pages deployment; link the dated red investigation banner above the README title.
+
 ## 2026-12-02
 
 - Integrate the teenage-audience and parasocial-influence analysis into the main investigation, with attributed discussion of teenage girls’ interests, dated sexist-abuse reports, original source links and explicit evidence limits. Add contents links and repair the malformed public-admissions heading.
