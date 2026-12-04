@@ -3,20 +3,22 @@
 >
 > **4 December 2026 · 06:45 — INFORMATION INTEGRITY**
 >
-> **1. The disputed lore claim:** [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) — **10,000+ likes** ([existing investigation record](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/); latest estimate approximately 14,000).
+> **1. 21 October 2026 — renewed Twitter discussion:** [Original thread](https://x.com/goldendoggyxx/status/2112944215269265494) questioned the role of influential YouTubers in spreading misinformation about Seraphine's original characterisation, six years after her release.
 >
-> **2. The primary-source correction:** The assertion that Seraphine's ability to hear the Brackern clashes with Skarner's original lore is contradicted by the documented narrative parallels:
+> **2. 22 October — amplification of the disputed lore claim:** [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) — **10,000+ likes** ([existing investigation record](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/); latest estimate approximately 14,000).
+>
+> **3. The primary-source correction:** The assertion that Seraphine's ability to hear the Brackern clashes with Skarner's original lore is contradicted by the documented narrative parallels:
 >
 > - [DreamSONG — May 2016](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) — Skarner sings for his dead kin and wishes humans could hear him.
 > - [Champion Insights: Seraphine — 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) — Riot's developers explain that Seraphine can hear the Brackern's song.
 >
-> **3. The investigator's boosted X post linking the research:** **133 views. BOOST PAUSED.** Screenshot captured at 06:45.
+> **4. The investigator's boosted X post linking the research:** **133 views. BOOST PAUSED.** Screenshot captured at 06:45.
 >
 > **The popular claim and the primary-source correction received markedly different recorded engagement.** The earlier like count is recorded in the linked investigation; the correction post's view count and paused-boost status are visible in the supplied screenshot.
 >
 > [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
 >
-> **4. Reddit — investigation disclosure and moderation record.** The project post was titled “Worldwide League of Legends Influencers and Community Exposed | GitHub Project Seraphine Lore | Led by CTO/Product Engineer/Detective x Cross Functional Team | Misogyny Investigation”.
+> **5. Reddit — investigation disclosure and moderation record.** The project post was titled “Worldwide League of Legends Influencers and Community Exposed | GitHub Project Seraphine Lore | Led by CTO/Product Engineer/Detective x Cross Functional Team | Misogyny Investigation”.
 >
 > **Investigator's account:** The project disclosure was removed from r/SkarnerMains, r/SeraphineMains and r/leagueoflegends.
 >
