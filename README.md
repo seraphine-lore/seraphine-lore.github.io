@@ -7,6 +7,8 @@
 >
 > **1. 21 October 2026 — renewed Twitter discussion:** [Original thread](https://x.com/goldendoggyxx/status/2112944215269265494) questioned the role of influential YouTubers in spreading misinformation about Seraphine's original characterisation, six years after her release.
 >
+> **Additional evidence:** The 21 October post displayed **414K views, 1.2K likes, 239 reposts and 117 replies**, and endorsed an analysis examined in the existing source audit. [Polarised commentary — evidence comparison](https://seraphine-lore.github.io/seraphine-polarised-commentary/).
+>
 > **2. 22 October — amplification of the disputed lore claim:** [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) — **10,000+ likes** ([existing investigation record](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/); latest estimate approximately 14,000).
 >
 > **3. The primary-source correction:** The assertion that Seraphine's ability to hear the Brackern clashes with Skarner's original lore is contradicted by the documented narrative parallels:

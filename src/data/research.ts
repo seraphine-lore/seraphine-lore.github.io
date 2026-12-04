@@ -30,6 +30,77 @@ const wikipediaTalk = 'https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_L
 
 export const pages: ResearchPage[] = [
   {
+    "slug": "seraphine-polarised-commentary",
+    "title": "Seraphine: Polarised Commentary and Selective Source Use",
+    "description": "The October 2026 renewed debate, the endorsement of a particular influencer's analysis and the historical source record: a case study in evidence standards across opposing viewpoints.",
+    "eyebrow": "INFORMATION INTEGRITY · OCTOBER–DECEMBER 2026",
+    "lead": "The same evidence standard must apply to commentary defending Seraphine and commentary criticising her. The renewed October 2026 debate offers a concrete example: a post objecting to influencer misinformation also endorsed an analysis whose narrative claims are challenged in the project's timestamped source audit.",
+    "sections": [
+      {
+        "heading": "21 October 2026 — a defence of Seraphine and an endorsement of an influencer",
+        "image": {
+          "src": "/OSINT/seo/2026-12-04-october-discussion-engagement.webp",
+          "alt": "Screenshot of October 21 X discussion criticising influencer research and endorsing T B Skyen; 414K views, 1.2K likes, 239 reposts and 117 replies.",
+          "caption": "Supplied on 4 December 2026; device clock 08:27. Displayed engagement is a snapshot."
+        },
+        "paragraphs": [
+          "The <a href=\"https://x.com/goldendoggyxx/status/2112944215269265494\">original public post by @goldendoggyxx</a> criticises League YouTubers for enabling hostility and ignoring developer blogs. It also describes T B Skyen as the only League YouTuber to provide a fair and unbiased analysis.",
+          "The supplied screenshot records 414K views, 1.2K likes, 239 reposts and 117 replies. These are displayed engagement measures, not independent verification of the accuracy of the opinions expressed."
+        ]
+      },
+      {
+        "heading": "Cross-examination — the endorsement versus the timestamped audit",
+        "paragraphs": [
+          "The <a href=\"/seraphine-tbskyen/\">T B Skyen cross-examination</a> identifies specific claims in the 13 October 2020 video: at approximately 11:45–12:55, indifference is inferred from the original biography; at 18:08–18:29, the Skarner encounter line is reframed in terms of exploitation.",
+          "Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a> was published on 12 October 2020. It explains the importance of song to the Brackern, Seraphine's empathy and her inability to rescue trapped souls. <a href=\"/skarner-dreamsong/\">DreamSONG (2016)</a> supplies the earlier narrative context of song, grief and the desire to be heard.",
+          "The endorsement of the analysis does not resolve these source omissions. Supporting a character does not exempt a factual interpretation from the same scrutiny applied to critical commentary."
+        ]
+      },
+      {
+        "heading": "22 October — the opposing interpretation resurfaces",
+        "paragraphs": [
+          "The <a href=\"https://x.com/deicideares/status/2113284073640845328\">following day's esports commentary by @deicideares</a> repeated a negative interpretation, according to the main report. The <a href=\"/october-2026-source-provenance/\">October case study</a> records the subsequent discussion, source offer and reported acknowledgement of a reference error.",
+          "The main investigation records over 10,000 likes for the esports commentary; the later estimate is approximately 14,000. The investigator's separate December post linking the research displayed 133 views and paused promotion. These are different measures on different posts."
+        ]
+      },
+      {
+        "heading": "Finding — the same standard for both sides",
+        "paragraphs": [
+          "Criticising influencer misinformation while endorsing an analysis without accounting for its documented source omissions is an inconsistency in the commentary. Likewise, criticism of a fictional character does not establish the accuracy of the lore claims made about her.",
+          "The evidence supports examining selective source use across opposing viewpoints. It does not establish the speakers' private motives or that either deliberately sought to exploit a character for engagement. The supplied screenshot does not show the later agreement or account blocks reported by the investigator.",
+          "The relevant question is what the published claims establish when tested against the original sources. The wider <a href=\"/seraphine-misogyny/\">player harassment evidence</a> and <a href=\"/seraphine-ai-misinformation/\">AI misinformation investigation</a> address the consequences and propagation separately."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "21 October 2026 — renewed X discussion",
+        "url": "https://x.com/goldendoggyxx/status/2112944215269265494"
+      },
+      {
+        "label": "22 October 2026 — esports commentary",
+        "url": "https://x.com/deicideares/status/2113284073640845328"
+      },
+      {
+        "label": "T B Skyen — timestamped cross-examination",
+        "url": "https://seraphine-lore.github.io/seraphine-tbskyen/"
+      },
+      {
+        "label": "Riot — Champion Insights: Seraphine",
+        "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
+      },
+      {
+        "label": "October 2026 — source provenance and correction visibility",
+        "url": "https://seraphine-lore.github.io/october-2026-source-provenance/"
+      }
+    ],
+    "related": [
+      "seraphine-misogyny",
+      "seraphine-ai-misinformation",
+      "seraphine-original-lore"
+    ]
+  },
+  {
     "slug": "seraphine-gore",
     "title": "Seraphine Gore Edits and @seradotwav: Examining the Evidence",
     "description": "Examining reports of graphic edits of Seraphine's social media artwork alongside documented hostile replies, the 2020 campaign and evidence of gendered player harassment.",
