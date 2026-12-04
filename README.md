@@ -3,7 +3,7 @@
 >
 > **4 December 2026 · 06:45 — INFORMATION INTEGRITY**
 >
-> **1. The disputed lore claim:** [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) — approximately **14,000 likes**, as reported by the investigator.
+> **1. The disputed lore claim:** [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) — **10,000+ likes** ([existing investigation record](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/); latest estimate approximately 14,000).
 >
 > **2. The primary-source correction:** The assertion that Seraphine's ability to hear the Brackern clashes with Skarner's original lore is contradicted by the documented narrative parallels:
 >
@@ -12,7 +12,7 @@
 >
 > **3. The investigator's boosted X post linking the research:** **133 views. BOOST PAUSED.** Screenshot captured at 06:45.
 >
-> **The popular claim and the primary-source correction received markedly different recorded engagement.** The original post's updated like count is reported; the correction post's view count and paused-boost status are visible in the supplied screenshot.
+> **The popular claim and the primary-source correction received markedly different recorded engagement.** The earlier like count is recorded in the linked investigation; the correction post's view count and paused-boost status are visible in the supplied screenshot.
 >
 > [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
 >
