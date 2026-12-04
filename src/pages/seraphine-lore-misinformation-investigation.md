@@ -48,6 +48,8 @@ e.g. eSports player negative opinion tweet at 10k+ likes so high spread of that 
 
 We then had a productive chat via DM; he was open to help sharing that misinformation did occur but as an eSports player was understandably busy with Worlds and was not available to help retweet my observations at the time. He was happy for me to share the context of that Twitter trend and his subsequent agreement and wanting to talk to me. If he reads this then I credit him and also the first user who got the trend going which gave me the gut feeling that something wasn’t right. 
 
+[October 2026 esports commentary — source provenance, correction chronology and December promotion evidence](/october-2026-source-provenance/).
+
 This is aimed at misinformation and the consequences from a SDLC point of view. 
 
 Anyone who liked Skarner and wanted to see his OG lore develop also lost out. I won’t get into the evidence showing that the interest in Skarner was very low until Seraphine’s release. But for irony - Seraphine did actually end up giving him and the bracken a voice if you think about it. 
