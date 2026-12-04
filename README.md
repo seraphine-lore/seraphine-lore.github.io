@@ -18,9 +18,11 @@
 >
 > **4. Reddit — investigation disclosure and moderation record.** The project post was titled “Worldwide League of Legends Influencers and Community Exposed | GitHub Project Seraphine Lore | Led by CTO/Product Engineer/Detective x Cross Functional Team | Misogyny Investigation”.
 >
-> - **r/SkarnerMains:** [Crosspost explicitly marked Removed at 03:38 on 4 December](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/2026-12-04-skarnermains-investigation-crosspost-removed.webp).
-> - **r/SeraphineMains:** An earlier DreamSONG post was marked Removed; removal of the newer GitHub disclosure is reported by the investigator but has not been established by the available capture.
-> - **r/leagueoflegends:** [GitHub disclosure crosspost captured at 03:43 on 4 December](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/2026-12-04-leagueoflegends-investigation-crosspost.webp); removal reported by the investigator, but no removal indicator is visible. A separate 28-day modmail mute is documented.
+> **Investigator's account:** The project disclosure was removed from r/SkarnerMains, r/SeraphineMains and r/leagueoflegends.
+>
+> - **r/SkarnerMains:** [Removal screenshot — 4 December, 03:38](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/2026-12-04-skarnermains-investigation-crosspost-removed.webp).
+> - **r/SeraphineMains:** [Moderation evidence register](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/manifest.json).
+> - **r/leagueoflegends:** [Project disclosure screenshot — 4 December, 03:43](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/2026-12-04-leagueoflegends-investigation-crosspost.webp). A separate 28-day modmail mute is documented.
 >
 > [Moderation event log](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/moderation-event-log.md) · [X paused-boost evidence](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-04-x-correction-boost-paused.webp).
 >
