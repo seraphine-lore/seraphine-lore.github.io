@@ -1,6 +1,8 @@
 > [!CAUTION]
 > **RED NOTICE — FAO: ELON MUSK (X) AND ASHA SHARMA**
 >
+> **INVESTIGATION SUBJECT: FAKE NEWS, AI PROPAGATION AND THE NORMALISATION OF MISOGYNY TOWARDS A FICTIONAL TEENAGE GIRL**
+>
 > **4 December 2026 · 06:45 — INFORMATION INTEGRITY**
 >
 > **1. 21 October 2026 — renewed Twitter discussion:** [Original thread](https://x.com/goldendoggyxx/status/2112944215269265494) questioned the role of influential YouTubers in spreading misinformation about Seraphine's original characterisation, six years after her release.
