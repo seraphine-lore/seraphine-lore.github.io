@@ -336,6 +336,40 @@
       "sha256": "70fd02949d73af4f5518d478b71d803d324904249cb7955e779aefa135b3d6b0",
       "gitBlobSha": "b62e8d5443e4f4f13373276ca0c3f1727b339e96",
       "sourceNote": "Cropped to title, community and flair; re-encoded WebP. Original fingerprint retained."
+    },
+    {
+      "filename": "2026-12-04-leagueoflegends-post-moderator-removal-01.webp",
+      "originalFilename": "1000298834.png",
+      "sha256": "295160f950989bf59cd0140761f11a33a50556ad69aaab42239647cc835832d1",
+      "gitBlobSha": "948d154816bfc9204d0043eb0609ed4d49bda070",
+      "observation": "Reddit displays 'Removed by r/leagueoflegends mods'; displayed score 1, four comments and two shares.",
+      "subreddit": "r/leagueoflegends",
+      "type": "explicit-moderator-removal-notice",
+      "submissionDate": "2026-12-04",
+      "deviceTime": "09:45",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "path": "public/OSINT/reddit-moderation/2026-12-04-leagueoflegends-post-moderator-removal-01.webp",
+      "uploadStatus": "uploaded",
+      "sourceNote": "Original supplied WebP bytes. Overlapping views of a post; title and permalink are outside the visible area. The notice establishes post removal, not an account ban or motive."
+    },
+    {
+      "filename": "2026-12-04-leagueoflegends-post-moderator-removal-02.webp",
+      "originalFilename": "1000298833.png",
+      "sha256": "040eb9e0dcbe285df46a41d06e2b32c6a38671e8e9e897b081e396dc58908813",
+      "gitBlobSha": "d481a81596d8c8bac57fd24803b4c800942450b9",
+      "observation": "Reddit displays 'Removed by r/leagueoflegends mods'; displayed score 0, four comments, two shares and 2.0K views.",
+      "subreddit": "r/leagueoflegends",
+      "type": "explicit-moderator-removal-notice",
+      "submissionDate": "2026-12-04",
+      "deviceTime": "09:45",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "path": "public/OSINT/reddit-moderation/2026-12-04-leagueoflegends-post-moderator-removal-02.webp",
+      "uploadStatus": "uploaded",
+      "sourceNote": "Original supplied WebP bytes. Overlapping views of a post; title and permalink are outside the visible area. The notice establishes post removal, not an account ban or motive."
     }
   ]
 }

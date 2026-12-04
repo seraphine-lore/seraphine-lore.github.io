@@ -28,7 +28,7 @@
 >
 > - **r/SkarnerMains:** [Removal screenshot — 4 December, 03:38](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/2026-12-04-skarnermains-investigation-crosspost-removed.webp).
 > - **r/SeraphineMains:** [Moderation evidence register](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/manifest.json).
-> - **r/leagueoflegends:** [Project disclosure screenshot — 4 December, 03:43](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/2026-12-04-leagueoflegends-investigation-crosspost.webp). A separate 28-day modmail mute is documented.
+> - **r/leagueoflegends:** [Project disclosure screenshot — 4 December, 03:43](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/2026-12-04-leagueoflegends-investigation-crosspost.webp). [Further post explicitly marked “Removed by r/leagueoflegends mods” at 09:45](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/2026-12-04-leagueoflegends-post-moderator-removal-02.webp) — **2.0K views, four comments, two shares.** A separate 28-day modmail mute is documented.
 >
 > [Moderation event log](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/moderation-event-log.md) · [X paused-boost evidence](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-04-x-correction-boost-paused.webp).
 >
