@@ -370,6 +370,30 @@
       "path": "public/OSINT/reddit-moderation/2026-12-04-leagueoflegends-post-moderator-removal-02.webp",
       "uploadStatus": "uploaded",
       "sourceNote": "Original supplied WebP bytes. Overlapping views of a post; title and permalink are outside the visible area. The notice establishes post removal, not an account ban or motive."
+    },
+    {
+      "originalFilename": "1000299422.png",
+      "subreddit": "r/SkarnerMains",
+      "type": "moderator-roster-aggregate-snapshot",
+      "submissionDate": "2026-12-04",
+      "deviceTime": "17:49",
+      "sourceUrl": "https://www.reddit.com/r/SkarnerMains/about/moderators/",
+      "visibleAccounts": 6,
+      "displayedInactiveCount": 6,
+      "displayedTenureYears": [
+        10,
+        7,
+        7,
+        7,
+        6,
+        4
+      ],
+      "displayedPermissions": "Full permissions (Limited) for all six visible entries",
+      "originalFormat": "WebP",
+      "width": 709,
+      "height": 1536,
+      "originalSha256": "cc362820553634a957dd1594a8ce17f8bb2ac654fb2c679f186c053b67d277a2",
+      "sourceNote": "Subreddit attributed by submitter; the screenshot shows the Moderators screen but not the community name. Status and tenure are UI labels at capture; they do not establish individual participation in any removal. Aggregate record only; original screenshot retained in the conversation, not republished."
     }
   ]
 }
