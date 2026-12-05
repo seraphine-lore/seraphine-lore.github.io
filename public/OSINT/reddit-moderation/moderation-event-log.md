@@ -1,6 +1,6 @@
 # Reddit moderation event log
 
-This register tracks post-level moderation evidence by community, not individual moderator identities. See [manifest.json](manifest.json) for source observations and fingerprints. A removal indicator alone does not identify whether moderators, Reddit filters or another process removed a post.
+[Source observations and fingerprints](manifest.json). Attribution is recorded for each post below.
 
 | Community | Evidence date | Observed event | Attribution |
 | --- | --- | --- | --- |
@@ -13,5 +13,3 @@ This register tracks post-level moderation evidence by community, not individual
 | r/leagueoflegends | 4 December 2026 (device 09:45) | [Explicit moderator-removal notice](2026-12-04-leagueoflegends-post-moderator-removal-02.webp); 2.0K views, four comments, two shares | Reddit attributes this post removal to the subreddit moderators; a separate account ban is reported by the investigator but not shown here |
 
 The two 09:45 captures show overlapping post text and should not be counted as two independent removal incidents. The earlier crosspost screenshot remains a separate capture without a visible removal notice. The June 2021 artwork and November 2026 custom-skin engagement are documented in the [existing case study](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/). The contrast concerns different posts and recorded moderation outcomes, not proof of coordination or motive.
-
-Record future events with a post permalink, timestamp, displayed notice, applicable rule, and any official modmail response. Do not infer individual responsibility from membership in a moderation team.
