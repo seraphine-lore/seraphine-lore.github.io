@@ -1,6 +1,6 @@
 # Reddit supplementary source links — 6 December 2026
 
-Eight original Reddit share URLs supplied by the investigator on 6 December 2026, retained for future retrieval and comparison against existing exhibits. This is a source index, not eight newly verified moderation incidents. The destination posts and exact exhibit matches have not been independently verified; retain the original URLs even if redirects later fail.
+Eight original Reddit share URLs supplied on 6 December 2026. Preserved for retrieval alongside the existing OSINT exhibits. Destination and exhibit matching pending.
 
 ## Source index
 
@@ -17,11 +17,11 @@ Eight original Reddit share URLs supplied by the investigator on 6 December 2026
 
 ## Cross-references and provenance
 
-- The investigator reports a later figure of **369 votes** for the Lux meme. The 30 November screenshot metadata records **367 votes and 29 comments**. Retain both as separate observations; the later figure has not been independently verified.
-- The High CQS and community profile inspection were previously recorded. Neither determines the technical cause of subsequent restrictions.
+- Lux meme: **369 votes** reported on 6 December; **367 votes and 29 comments** in the 30 November capture.
+- The account displayed **High CQS**. In the [previously recorded community profile inspection](https://seraphine-lore.github.io/seraphine-reddit-shadowban/), u/Wombat_7379 stated: “Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.” The existing case study records the subsequent restrictions and unresolved cause.
 - The GitHub investigation crossposts in r/leagueoflegends and r/SkarnerMains are already covered by the [moderation event log](moderation-event-log.md). No new permalink for either crosspost was supplied with this batch. The recorded r/leagueoflegends moderator-removal capture is distinct from the earlier crosspost capture without a visible removal notice.
-- The investigator raises concern about unequal visibility of original lore and secondary commentary. The records document particular posts and moderation outcomes, not a causal finding of coordinated suppression, individual motive or identity.
-- R02 is retained as a separate technical reference, not evidence concerning Seraphine lore. The reported phone defects have not been independently examined.
+- The investigator's concern is the contrast between visibility of original lore and secondary commentary. See the moderation event log for the recorded post-level outcomes and attribution.
+- R02: separate technical complaint, retained for retrieval.
 
 ## Related records
 
@@ -29,5 +29,3 @@ Eight original Reddit share URLs supplied by the investigator on 6 December 2026
 - [Shadowban evidence manifest](../reddit-shadowban/manifest.json)
 - [Moderation evidence manifest](manifest.json)
 - [Moderation event log](moderation-event-log.md)
-
-No existing exhibit fingerprints or historical observations changed. Source links preserved for reference; no additional contact or reporting requested.
