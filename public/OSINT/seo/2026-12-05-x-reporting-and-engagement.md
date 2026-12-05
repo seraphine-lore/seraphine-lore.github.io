@@ -17,6 +17,18 @@ The investigator reports repeated complaints without a satisfactory resolution. 
 
 [Player harassment reports](https://seraphine-lore.github.io/seraphine-misogyny/) · [October chronology](https://seraphine-lore.github.io/october-2026-source-provenance/).
 
+## Additional case-email evidence — 08:21
+
+A further inbox screenshot supplied on 5 December displays three case-related email previews under “Yesterday”, including two beginning “Thanks for reporting” and a reply beginning “We're glad you wrote. Unfortunately, the e...”. The investigator reports that the complaints did not produce a satisfactory resolution. These inbox previews document correspondence; the complete message bodies were not available from the connected mailbox, and the screenshot does not establish a final disposition.
+
+![Redacted case-email inbox evidence](2026-12-05-x-case-email-evidence.webp)
+
+- Original filename: 1000299871.png
+- Original SHA-256: a39d851a54f745446fad2f184962f24ece39b377bdbdee6abe1f62eb31323941
+- Public exhibit SHA-256: 9d2ba89cf4172cbb629f24eda09099a93c4c08268e6407bde872bdd85c046a93
+- Public Git blob SHA: 151aa663c93bb3b97a03dcde203daaa975c2415a
+- Public exhibit contains selected inbox rows with unrelated correspondence, verification code, case identifiers and account references excluded.
+
 ## Public evidence crops
 
 ![Original post engagement figures](2026-12-05-x-commentary-engagement.webp)
