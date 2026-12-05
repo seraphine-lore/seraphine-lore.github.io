@@ -8,4 +8,6 @@ The CTO reports repeated gaslighting by Google AI / Gemini despite the system re
 - [Earlier share 01](https://share.google/aimode/0RAc1RAjwHD1Fs4s6)
 - [Earlier share 02](https://share.google/aimode/FJErmTcTq4QsQV38N)
 
-The CTO confirmed that repeated sharing of the same conversation produced these three URLs. This record therefore counts one underlying conversation, not three incidents. The latest URL is the primary reference; the others are retained for traceability. Independent comparison of the shared transcripts is pending. The precise model version, response timestamps, cited passages, location source and permission status have not been independently established. The complaint does not establish deliberate deception or an unauthorised access mechanism.
+**Three share URLs; one conversation**, as confirmed by the CTO. The latest URL is the primary reference.
+
+**Provenance:** Transcript comparison, model version, response timestamps, cited passages, location source and permission status pending verification.
