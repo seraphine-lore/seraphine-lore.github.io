@@ -11,7 +11,13 @@ A decentralised framework for voluntary research and constructive public discuss
 ---
 
 > [!CAUTION]
-> **RED NOTICE — FAO: ELON MUSK (X) AND ASHA SHARMA**
+> **RED NOTICE — FAO: ELON MUSK [(X)](https://x.com/elonmusk) AND ASHA SHARMA [(XBOX CEO)](https://x.com/asha_shar)**
+>
+> **P0 — PREREQUISITE: NON-NEGOTIABLE**
+>
+> [The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat](https://m.youtube.com/watch?v=jIYBod0ge3Y&pp=ygUGTWdzIDIg)
+>
+> Required viewing before commencing the investigation review.
 >
 > **INVESTIGATION SUBJECT: FAKE NEWS, AI PROPAGATION AND THE NORMALISATION OF MISOGYNY TOWARDS A FICTIONAL TEENAGE GIRL — AND THE HARASSMENT OF REAL PLAYERS.** [Dated player harassment and sexism reports](https://seraphine-lore.github.io/seraphine-misogyny/).
 >
