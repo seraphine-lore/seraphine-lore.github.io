@@ -15,6 +15,7 @@ test('update links to an existing evidence anchor and uses a timestamp', () => {
   const page = readFileSync(new URL('../src/pages/operation-dreamsong.astro', import.meta.url), 'utf8');
   assert.ok(banner.includes('operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03'));
   assert.ok(page.includes('id="reddit-moderation-and-engagement-2026-12-03"'));
-  assert.ok(banner.includes('target="_blank" rel="noopener noreferrer"'));
+  // Internal evidence navigation should remain in the current tab.
+  assert.match(banner, /<a href=\{url\}\s+target="_self"\s+rel="noopener noreferrer">/);
   assert.ok(banner.includes('2026-12-03T07:40:00+07:00'));
 });
