@@ -419,6 +419,13 @@ export const pages: ResearchPage[] = [
           "Historical influencer commentary and wiki interpretations recur in later search and AI presentations. The October 2026 Craisze retrospective provides a separate example of reuse of historical influencer clips and Reddit commentary.",
           "<a href=\"/seraphine-misinformation/\">Six-year misinformation propagation</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze retrospective examination</a> · <a href=\"/seraphine-lore-misinformation-investigation/\">Full investigation</a>"
         ]
+      },
+      {
+        "heading": "MAJOR FINDING — Google AI / Gemini: source retrieval and location privacy",
+        "paragraphs": [
+          "The CTO reports repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. The CTO also reports that Google AI displayed his location without his permission.",
+          "<a href=\"https://share.google/aimode/0BDNv2yzrcPUD2Ir3\">Public conversation evidence</a> · <a href=\"/OSINT/seo/2026-12-06-google-ai-shared-conversation.md\">OSINT provenance record</a>. Full transcript cross-examination and location-permission verification pending. Multiple share URLs refer to one underlying conversation, as confirmed by the CTO."
+        ]
       }
     ],
     "references": [
