@@ -424,7 +424,7 @@ export const pages: ResearchPage[] = [
         "heading": "MAJOR FINDING — Google AI / Gemini: source retrieval and location privacy",
         "paragraphs": [
           "The CTO reports repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. The CTO also reports that Google AI displayed his location without his permission.",
-          "<a href=\"https://share.google/aimode/0BDNv2yzrcPUD2Ir3\">Public conversation evidence</a> · <a href=\"/OSINT/seo/2026-12-06-google-ai-shared-conversation.md\">OSINT provenance record</a>. Full transcript cross-examination and location-permission verification pending. Multiple share URLs refer to one underlying conversation, as confirmed by the CTO."
+          "<a href=\"https://share.google/aimode/0BDNv2yzrcPUD2Ir3\">Public conversation evidence</a> · <a href=\"/OSINT/seo/2026-12-06-google-ai-shared-conversation.md\">OSINT provenance record</a>. Multiple share URLs refer to one underlying conversation, as confirmed by the CTO."
         ]
       }
     ],
