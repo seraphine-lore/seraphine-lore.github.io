@@ -4797,7 +4797,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Contemporary public reception — 13 November 2020",
         "paragraphs": [
-          "A response dated 13 November 2020 under the <a href=\"https://step-nie.medium.com/the-problem-with-seraphine-58dc16c07e79\">original Medium article</a> disputed the inference that shared character traits establish individual appropriation. The investigator's 3 December 2026 screenshot displays approximately 2,000 claps for that response under Medium's 'Most relevant' ordering. Claps measure engagement, not independent verification of the allegation."
+          "A response dated 13 November 2020 under the <a href=\"https://step-nie.medium.com/the-problem-with-seraphine-58dc16c07e79\">original Medium article</a> disputed the inference that shared character traits establish individual appropriation. The investigator's 3 December 2026 screenshot displays approximately 2,000 claps for that response under Medium's 'Most relevant' ordering. The 6 December 2026 captures show that the same edited response displayed 2K claps and 18 replies. A second response supporting the claimant displayed 716 claps and three replies; a third, citing the lead designer’s partner as inspiration, displayed 702 claps and six replies. All three responses are dated 13 November 2020. The disagreement was therefore contemporary with the original allegation, rather than a retrospective objection. Sidhu’s earlier statement specifically concerns gameplay inspiration. <a href=\"/OSINT/2026-12-06-medium-likeness-reception.md\">OSINT capture register — 6 December 2026</a>."
         ]
       },
       {
