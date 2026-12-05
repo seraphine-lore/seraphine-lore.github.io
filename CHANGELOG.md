@@ -2,6 +2,44 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v0.9.0 — Pro update (6 December 2026)
+
+### Research and OSINT
+
+- Add the October 2026 esports commentary source comparison, including the 21 October discussion, 22 October commentary, December correction visibility and dated engagement captures (414K views / 1.2K likes and 263.3K views / 14K likes respectively).
+- Archive six X report-receipt notifications, redacted case correspondence and paused correction promotion (133 views).
+- Expand the Craisze retrospective analysis to address academic framing, source dependency and downstream LLM retrieval risks; record the CTO's YouTube report and five reported prior corrective requests.
+- Add the Google AI / Gemini shared-conversation case to the evidence index, consolidated report and shared notice; preserve three share URLs for one reported conversation.
+- Preserve the 5 December outgoing correspondence to the IPI, seven-exhibit metadata and CTO sick-leave status; acknowledgement remains pending.
+- Archive explicit r/leagueoflegends moderator-removal notices and r/SkarnerMains crosspost removal; extend the moderation event log and record the moderator-roster snapshot.
+- Preserve eight supplementary Reddit source URLs, High CQS and the recorded community profile-inspection quotation, Lux meme engagement and original-lore discussion references.
+- Add historical likeness-allegation analysis, Riot's denial, Sidhu's earlier gameplay-inspiration statement, Wikipedia correction chronology and NightmareSONG personal reflection.
+- Expand the Medium reception comparison with three contemporary responses (2K, 716 and 702 displayed claps) and original screenshot metadata; image binaries not republished.
+- Register October 2020 wiki revision provenance, reported historical image-edit evidence and Google Search Console indexing-validation evidence; archive SEO screenshots and update the image register.
+- Extend the original DreamSONG narrative context and Seraphine's elegy references; highlight the 2XKO comparison (5.74M versus 912K sampled views, 6.29×; 0.658% of launch-era roster).
+- Preserve dated organisational correspondence, CPO reading estimate, CTO personal testimony and one-hour project estimate; original MINISO post permalink remains outstanding.
+
+### Website, navigation and presentation
+
+- Introduce the shared RED NOTICE and investigation-update evidence links; prioritise the P0 video briefing, the IPI handover and Google AI finding.
+- Add executive X profile links and the Metal Gear Solid 2 pre-review video with an immediately visible responsive YouTube player, native cover image and no autoplay.
+- Add the CTO disability-rights and freedom-of-expression statement, linked from OFF SICK in the header and the new shared About footer section.
+- Add the ESCAPE? Easter egg to the CTO statement: YES and NO reveal the same embedded video.
+- Restore same-tab internal navigation, including evidence anchors; retain new-tab external links and keyboard skip navigation.
+- Replace recurring ESCAPE prompt timing with a CSS-only delay and bypass repeated alerts on linked articles.
+- Display archived artwork and Instagram evidence on the cultural-propagation case study; refine shared research quick links and homepage evidence navigation.
+- Align the investigation-update regression assertion with same-tab navigation.
+
+### Project documentation and release engineering
+
+- Establish the voluntary decentralised research framework, federation principles, proposed COMPLICITY SAFETY ACT, prime case study and mission lifecycle.
+- Standardise #WeAreZer0 branding and the NPO Project Federation Mission Statement; update the TRUTH >>>>>> ENGAGEMENT motto.
+- Add the non-negotiable pre-review video to the README notice and CPO reading advisory.
+- Remove embedded assistant-processing commentary from selected OSINT records and research data while retaining source links and evidence fingerprints.
+- Retain the existing two-hour verified Git mirror backup and semantic-version release automation; advance the package version to 0.9.0.
+
+Release publication, final CI status and live playback are verified separately from source commits.
+
 ## 2026-12-03
 
 - Add a two-hour full Git mirror backup with SHA-256 verification and 90-day requested artifact retention; add semantic-version tagged releases independent of Pages deployment; link the dated red investigation banner above the README title.
