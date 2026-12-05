@@ -132,7 +132,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "2026 — related evidence, not proof of the historical allegation",
         "paragraphs": [
-          "The repository's <a href=\"/operation-dreamsong/\">Operation Dreamsong evidence register</a> records a later horror-themed Skarner custom-skin post and its reported engagement. This is a separate exhibit and must not be counted as an authenticated 2020 @seradotwav edit. Some underlying image files are still marked pending upload.",
+          "The repository's <a href=\"/operation-dreamsong/\">Operation Dreamsong evidence register</a> records a later horror-themed Skarner custom-skin post and its reported engagement. This is a separate exhibit and must not be counted as an authenticated 2020 @seradotwav edit. See the evidence register for exhibit availability.",
           "The <a href=\"/seraphine-misogyny/\">misogyny investigation</a> and its <a href=\"/OSINT/misogyny/manifest.json\">provenance manifest</a> catalogue reported gendered insults and accounts of player harassment. They provide context for the human consequences under investigation, not proof that a particular artwork caused a particular incident."
         ]
       },
@@ -1004,7 +1004,7 @@ export const pages: ResearchPage[] = [
         "heading": "Contemporaneous community recognition — October 2020",
         "paragraphs": [
           "A <a href=\"https://www.reddit.com/r/loreofleague/comments/jb3jfb\">14 October 2020 r/loreofleague discussion</a> explicitly invokes Dreamsong and the Brackern’s shared singing during debate about Seraphine’s characterisation. It predates several examined influencer videos. The archived search excerpt documents the Dreamsong reference in contemporary community discussion.",
-          "Additional <a href=\"https://www.reddit.com/r/loreofleague/comments/jkr2my\">late-October discussion</a> and its <a href=\"https://www.reddit.com/r/leagueoflegends/comments/jkuxlu\">cross-post</a> likewise explore the relationship between Dreamsong, human hearing and Seraphine. They should not be counted as independent corroboration of Riot’s narrative."
+          "Additional <a href=\"https://www.reddit.com/r/loreofleague/comments/jkr2my\">late-October discussion</a> and its <a href=\"https://www.reddit.com/r/leagueoflegends/comments/jkuxlu\">cross-post</a> likewise explore the relationship between Dreamsong, human hearing and Seraphine. These are related community discussions; Riot’s primary sources provide the narrative evidence."
         ]
       },
       {
