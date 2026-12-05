@@ -4,7 +4,14 @@ const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-1
 ---
 <aside class="red-notice" lang="en-GB" aria-label="Project red notice">
   <strong>RED NOTICE — FAO: ELON MUSK <a href="https://x.com/elonmusk" target="_blank" rel="noopener noreferrer">(X)</a> AND ASHA SHARMA <a href="https://x.com/asha_shar" target="_blank" rel="noopener noreferrer">(XBOX CEO)</a></strong>
-  <p><b>P1 — INVESTIGATION HANDOVER: IPI · <a href={root + 'cto-legal-statement/#main'} target="_self">CTO STATUS: OFF SICK</a></b> On <time datetime="2026-12-05T15:55:52Z">5 December 2026 at 15:55:52 UTC</time>, the CTO passed the investigation and supporting exhibits over to the Institute of Professional Investigators (IPI) for independent review, requesting dissemination amongst its investigators. IPI acknowledgement pending. Active development temporarily paused. <a href={root + 'OSINT/2026-12-05-ipi-correspondence.md'}>OSINT communication metadata</a> · <a href="https://github.com/seraphine-lore/seraphine-lore.github.io/tree/main/public/OSINT">Public OSINT evidence repository</a>. <b>INTEGRITY ABOVE ALL.</b> <b>SEE. YOU. NEXT. MISSION.</b> — Rundas 2.0</p>
+  <section class="notice-prerequisite" aria-label="Pre-review briefing">
+    <p><b>P0 — PREREQUISITE: NON-NEGOTIABLE</b></p>
+    <p><a href="https://m.youtube.com/watch?v=jIYBod0ge3Y&amp;pp=ygUGTWdzIDIg" target="_blank" rel="noopener noreferrer">The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat</a></p>
+    <p><small>Required viewing before commencing the investigation review.</small></p>
+    <button type="button" data-prerequisite-play aria-controls="prerequisite-player" aria-expanded="false" hidden>Play embedded video</button>
+    <div id="prerequisite-player" hidden></div>
+  </section>
+  <p><b>P1 — INVESTIGATION HANDOVER: THE IPI · <a href={root + 'cto-legal-statement/#main'} target="_self">CTO STATUS: OFF SICK</a></b> On <time datetime="2026-12-05T15:55:52Z">5 December 2026 at 15:55:52 UTC</time>, the CTO passed the investigation and supporting exhibits over to the Institute of Professional Investigators (IPI) for independent review, requesting dissemination amongst its investigators. Acknowledgement from the IPI pending. Active development temporarily paused. <a href={root + 'OSINT/2026-12-05-ipi-correspondence.md'}>OSINT communication metadata</a> · <a href="https://github.com/seraphine-lore/seraphine-lore.github.io/tree/main/public/OSINT">Public OSINT evidence repository</a>. <b>INTEGRITY ABOVE ALL.</b> <b>SEE. YOU. NEXT. MISSION.</b> — Rundas 2.0</p>
   <p><b>MAJOR FINDING — GOOGLE AI / GEMINI</b>: The CTO reports repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. The CTO also reports that Google AI displayed his location without his permission. <a href="https://share.google/aimode/0BDNv2yzrcPUD2Ir3">Public conversation evidence</a> · <a href={root + 'seraphine-ai-misinformation/#main'}>AI misinformation investigation</a> · <a href={root + 'OSINT/seo/2026-12-06-google-ai-shared-conversation.md'}>OSINT provenance</a>. Multiple share URLs refer to one underlying conversation, as confirmed by the CTO.</p>
   <p><b>INVESTIGATION SUBJECT: FAKE NEWS, AI PROPAGATION AND THE NORMALISATION OF MISOGYNY TOWARDS A FICTIONAL TEENAGE GIRL — AND THE HARASSMENT OF REAL PLAYERS</b>. <a href={root + 'seraphine-misogyny/#main'}>Dated player harassment and sexism reports</a>.</p>
   <p><a href="https://x.com/goldendoggyxx/status/2112944215269265494">@goldendoggyxx — 21 October 2026 discussion</a>: questioned influencer misinformation about Seraphine, six years after her release. Commentary from <a href="https://x.com/deicideares">DeicideAres (@deicideares)</a> followed on <a href="https://x.com/deicideares/status/2113284073640845328">22 October 2026</a>.</p>
@@ -32,7 +39,34 @@ const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-1
     <time datetime="2026-12-03T07:40:00+07:00">Earlier engagement captures: 07:40–07:41 WIB</time>
   </a>
 </aside>
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-prerequisite-play]');
+  const player = document.getElementById('prerequisite-player');
+  if (button && player) {
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      if (!player.querySelector('iframe')) {
+        const iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/jIYBod0ge3Y?autoplay=1&playsinline=1';
+        iframe.title = 'The Most Profound Moment in Gaming History — Max Derrat';
+        iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        player.append(iframe);
+      }
+      player.hidden = false;
+      button.setAttribute('aria-expanded', 'true');
+      button.hidden = true;
+      player.querySelector('iframe')?.focus();
+    });
+  }
+</script>
 <style>
+  .notice-prerequisite { margin: .6rem auto; }
+  .notice-prerequisite button { font: inherit; padding: .4rem .8rem; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .3rem; cursor: pointer; }
+  .notice-prerequisite button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  #prerequisite-player { max-width: 640px; margin: .6rem auto; }
+  #prerequisite-player :global(iframe) { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; }
   .red-notice { background: #43090e; color: #fff; border-bottom: 2px solid #e06b76; text-align: center; padding: .8rem 1rem; line-height: 1.45; }
   .red-notice strong { display: block; font-size: .94rem; letter-spacing: .055em; color: #ffd3d7; }
   .red-notice p { margin: .28rem auto; max-width: 85rem; font-size: .88rem; }
