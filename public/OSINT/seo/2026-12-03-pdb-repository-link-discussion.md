@@ -9,7 +9,7 @@
 
 A participant asked why the repository link was being posted repeatedly. The project author explained that the linked material addresses claims concerning the IP. The participant subsequently explained that they were curious and had not opened the link because they were cautious about unfamiliar URLs.
 
-The screenshot documents link-sharing and a subsequent discussion. It does not establish whether the links were crawled, indexed, or affected search ranking. The participant's stated caution is not evidence of misconduct.
+**Evidence status:** Link-sharing discussion captured; crawling, indexing and ranking effects unverified.
 
 ## Screenshot provenance
 
