@@ -21,7 +21,7 @@ A decentralised framework for voluntary research and constructive public discuss
 >
 > **Additional evidence:** The 21 October post displayed **414K views, 1.2K likes, 239 reposts and 117 replies**, and endorsed an analysis examined in the existing source audit. [Polarised commentary — evidence comparison](https://seraphine-lore.github.io/seraphine-polarised-commentary/).
 >
-> **2. 22 October — amplification of the disputed lore claim:** [@deicideares — 22 October 2026 commentary](https://x.com/deicideares/status/2113284073640845328) — **14K likes · 263.3K views · 545 reposts · 87 replies · 866 bookmarks** ([5 December, 07:48 capture](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-commentary-engagement.webp)).
+> **2. 22 October — FAKE NEWS investigation: six years of recurring lore misinformation:** [@deicideares — 22 October 2026 commentary](https://x.com/deicideares/status/2113284073640845328) — **14K likes · 263.3K views · 545 reposts · 87 replies · 866 bookmarks** ([5 December, 07:48 capture](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-commentary-engagement.webp)).
 >
 > **3. The primary-source correction:** The assertion that Seraphine's ability to hear the Brackern clashes with Skarner's original lore is contradicted by the documented narrative parallels:
 >
