@@ -1329,6 +1329,14 @@ The investigator reports two Reddit account restrictions in November 2026, separ
 
 **Further reading:** [Reddit shadowban case study — full chronology and 15 screenshot exhibits](/seraphine-reddit-shadowban/).
 
+#### 7.7. December 2026 — MAJOR FINDING: Google AI / Gemini
+
+The CTO reports repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. The CTO also reports that Google AI displayed his location without his permission.
+
+[Public conversation evidence](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [OSINT provenance record](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md) · [Dedicated AI misinformation investigation](/seraphine-ai-misinformation/).
+
+Full transcript cross-examination and location-permission verification pending. Multiple share URLs refer to one underlying conversation, as confirmed by the CTO.
+
 ### 8. Six years later, the original evidence still exists
 
 The source trail includes Riot's dated original intent article, biography publication, public developer clarifications, historical videos and potentially recoverable wiki revisions. 
