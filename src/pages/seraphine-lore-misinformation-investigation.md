@@ -1335,7 +1335,7 @@ The CTO reports repeated gaslighting by Google AI / Gemini despite the system re
 
 [Public conversation evidence](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [OSINT provenance record](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md) · [Dedicated AI misinformation investigation](/seraphine-ai-misinformation/).
 
-Full transcript cross-examination and location-permission verification pending. Multiple share URLs refer to one underlying conversation, as confirmed by the CTO.
+Multiple share URLs refer to one underlying conversation, as confirmed by the CTO.
 
 ### 8. Six years later, the original evidence still exists
 
