@@ -84,6 +84,10 @@ A decentralised framework for voluntary research and constructive public discuss
 >
 > **Estimated minimum reading and review time: 8+ hours.**
 >
+> **P0 — PREREQUISITE: PRE-REVIEW BRIEFING (PRODUCT DISCOVERY)**
+>
+> [Required viewing before commencing the investigation review](https://m.youtube.com/watch?v=jIYBod0ge3Y&pp=ygUGTWdzIDIg).
+>
 > *Editorial summary of feedback reported by the investigator; reading time is an estimate.*
 
 **CTO — Personal statement**
