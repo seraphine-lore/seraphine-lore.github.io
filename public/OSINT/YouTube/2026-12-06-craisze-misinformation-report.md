@@ -27,6 +27,6 @@ The CTO reports making five earlier requests to amend the video's title or remov
 
 The report raises concerns that academic framing may lend undue authority to repeated secondary claims in downstream search retrieval and LLM-generated answers, and identifies potential consequences for players experiencing harassment. The underlying claims are examined in the [existing timestamped video audit](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
-The report does not establish actual ingestion by an LLM, a measured effect on AI outputs, or the creator's intent. The original screenshot and verbatim report text are retained privately rather than republished. This record is for evidence preservation, not a request for further contact or reporting.
+**Evidence status:** Actual LLM ingestion and impact unmeasured; original screenshot and report text retained privately.
 
 **Status:** Submission reported by CTO; YouTube decision not established.
