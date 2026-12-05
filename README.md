@@ -13,15 +13,15 @@ A fictional, decentralised framework for voluntary research and constructive pub
 > [!CAUTION]
 > **RED NOTICE — FAO: ELON MUSK (X) AND ASHA SHARMA**
 >
-> **INVESTIGATION SUBJECT: FAKE NEWS, AI PROPAGATION AND THE NORMALISATION OF MISOGYNY TOWARDS A FICTIONAL TEENAGE GIRL**
+> **INVESTIGATION SUBJECT: FAKE NEWS, AI PROPAGATION AND THE NORMALISATION OF MISOGYNY TOWARDS A FICTIONAL TEENAGE GIRL — AND THE HARASSMENT OF REAL PLAYERS.** [Dated player harassment and sexism reports](https://seraphine-lore.github.io/seraphine-misogyny/).
 >
-> **4 December 2026 · 06:45 — INFORMATION INTEGRITY**
+> **5 December 2026 · 07:54 WIB — INFORMATION INTEGRITY UPDATE**
 >
 > **1. 21 October 2026 — renewed Twitter discussion:** [Original thread](https://x.com/goldendoggyxx/status/2112944215269265494) questioned the role of influential YouTubers in spreading misinformation about Seraphine's original characterisation, six years after her release.
 >
 > **Additional evidence:** The 21 October post displayed **414K views, 1.2K likes, 239 reposts and 117 replies**, and endorsed an analysis examined in the existing source audit. [Polarised commentary — evidence comparison](https://seraphine-lore.github.io/seraphine-polarised-commentary/).
 >
-> **2. 22 October — amplification of the disputed lore claim:** [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) — **10,000+ likes** ([existing investigation record](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/); latest estimate approximately 14,000).
+> **2. 22 October — amplification of the disputed lore claim:** [22 October 2026 esports commentary](https://x.com/deicideares/status/2113284073640845328) — **14K likes · 263.3K views · 545 reposts · 87 replies · 866 bookmarks** ([5 December, 07:48 capture](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-commentary-engagement.webp)).
 >
 > **3. The primary-source correction:** The assertion that Seraphine's ability to hear the Brackern clashes with Skarner's original lore is contradicted by the documented narrative parallels:
 >
@@ -30,7 +30,9 @@ A fictional, decentralised framework for voluntary research and constructive pub
 >
 > **4. The investigator's boosted X post linking the research:** **133 views. BOOST PAUSED.** Screenshot captured at 06:45.
 >
-> **The popular claim and the primary-source correction received markedly different recorded engagement.** The earlier like count is recorded in the linked investigation; the correction post's view count and paused-boost status are visible in the supplied screenshot.
+> **The popular claim and the primary-source correction received markedly different recorded engagement.** Both figures are now screenshot-supported. The correction post capture was made on 4 December; the original commentary metrics were captured on 5 December.
+>
+> **5 December — X reporting timeline:** 07:53–07:54, additional-context report form captured. At 07:54, six notifications displayed “We received your report” (55 seconds, 6 minutes, 11 hours × 2, 16 hours × 2). The investigator reports no satisfactory resolution; the captures establish receipt, not the outcome of each report. [Report receipts](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-report-receipts.webp) · [Dated evidence record](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-reporting-and-engagement.md).
 >
 > [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
 >

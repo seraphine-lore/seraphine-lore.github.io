@@ -60,7 +60,7 @@ export const pages: ResearchPage[] = [
         "heading": "22 October — the opposing interpretation resurfaces",
         "paragraphs": [
           "The <a href=\"https://x.com/deicideares/status/2113284073640845328\">following day's esports commentary by @deicideares</a> repeated a negative interpretation, according to the main report. The <a href=\"/october-2026-source-provenance/\">October case study</a> records the subsequent discussion, source offer and reported acknowledgement of a reference error.",
-          "The main investigation records over 10,000 likes for the esports commentary; the later estimate is approximately 14,000. The investigator's separate December post linking the research displayed 133 views and paused promotion. These are different measures on different posts."
+          "The 5 December 2026 screenshot now records 14K likes, 263.3K views, 545 reposts, 87 replies and 866 bookmarks for the esports commentary (07:48 device time). The investigator's separate December post linking the research displayed 133 views and paused promotion. These are different measures on different posts."
         ]
       },
       {
