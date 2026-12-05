@@ -1,7 +1,7 @@
-## WE ARE ZER0 — Federation principles
+## #WeAreZer0 — NPO Project Federation Mission Statement
 
 **INTEGRITY. EVIDENCE. ACCOUNTABILITY.**  
-**TRUTH > ENGAGEMENT.**  
+**TRUTH >>>>>> ENGAGEMENT.**  
 HUNTtheTRUTH — not the individual.
 
 A decentralised framework for voluntary research and constructive public discussion.
