@@ -80,7 +80,16 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
   <a href={root + 'seraphine-vs-2xko/'} hreflang="en-GB" target="_blank" rel="noopener noreferrer">{comparison}</a>
   <a class="research-horror-link" href={root + 'seraphine-it-that-sings-skarner-custom-skin/'} hreflang="en-GB" target="_blank" rel="noopener noreferrer">{artwork}</a>
 </nav>
+{placement === 'footer' && (
+  <nav class="about-footer" aria-label="About">
+    <strong>About</strong>
+    <a href={root + 'cto-legal-statement/'} hreflang="en-GB" target="_self">CTO — Legal &amp; Disability Rights{locale !== 'en-GB' ? ' (EN)' : ''}</a>
+  </nav>
+)}
 <style>
+  .about-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem 1rem; padding: 1rem; border-top: 1px solid var(--line); text-align: center; font-size: .85rem; }
+  .about-footer a { color: var(--gold-pale); text-decoration: underline; text-underline-offset: .2em; }
+  .about-footer a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
   .research-quick-links {
     display: flex;
     flex-wrap: wrap;
