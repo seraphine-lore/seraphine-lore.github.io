@@ -1,0 +1,79 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+const videoUrl = 'https://youtu.be/ODri8WY4dr0?si=2C_yQIZwDHhHVY6R';
+const embedUrl = 'https://www.youtube-nocookie.com/embed/ODri8WY4dr0?autoplay=1&playsinline=1';
+---
+<SiteLayout title="CTO — Disability Rights & Freedom of Expression" description="Personal statement by the CTO on disability rights, independent thought and freedom of expression." breadcrumbLabel="CTO — Personal statement">
+  <header class="simple-hero">
+    <div class="container narrow">
+      <p class="eyebrow">ABOUT · CTO PERSONAL STATEMENT</p>
+      <h1>CTO — Disability Rights &amp; Freedom of Expression</h1>
+      <p><time datetime="2026-12-06">6 December 2026</time></p>
+    </div>
+  </header>
+  <article class="container narrow cto-statement">
+    <p>I am a disabled individual, Lead Product Software Engineer (SWE), CTO and independent investigator with private detective training.</p>
+    <p>My disability does not diminish my intelligence, professional competence, independence of thought or fundamental right to freedom of expression.</p>
+    <p>I have the same right as anyone else to question established narratives, challenge misinformation, criticise organisations and express my own opinions.</p>
+    <p>Under Article 10 of the <a href="https://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I" target="_blank" rel="noopener noreferrer">Human Rights Act 1998</a>, freedom of expression includes the freedom to hold opinions and communicate information and ideas.</p>
+    <p>The <a href="https://www.legislation.gov.uk/ukpga/2010/15" target="_blank" rel="noopener noreferrer">Equality Act 2010</a> provides legal protection against disability discrimination, including duties concerning reasonable adjustments where applicable.</p>
+    <p>My disability must not be used as a reason to dismiss my research, disregard the evidence I present or undermine my professional judgement.</p>
+    <p>Disagreement with my conclusions is entirely legitimate. I expect those conclusions to be challenged through evidence, factual accuracy and constructive discussion.</p>
+    <p>I have experienced significant distress during this investigation. As of <strong>5 December 2026</strong>, I have temporarily stepped away from active development to prioritise my health.</p>
+    <p>My work should be judged on its evidence, engineering integrity and factual accuracy.</p>
+    <p><strong>Disability does not invalidate independent thought.</strong></p>
+    <p><strong>INTEGRITY ABOVE ALL.</strong></p>
+    <p>— (Master) Chief Technology Officer</p>
+    <p><strong>Riot Games ID: Rundas#117</strong></p>
+    <p><em>Feel free to hunt me — on the Rift.</em></p>
+    <p><em>As Rundas knows, the bounty-hunter's world is simple: HUNT or be HUNTED.</em></p>
+    <p><strong>SEE. YOU. NEXT. MISSION.</strong></p>
+    <section class="escape" aria-labelledby="escape-heading">
+      <h2 id="escape-heading">ESCAPE?</h2>
+      <div class="escape-choices" id="escape-choices" hidden>
+        <button type="button" data-escape aria-controls="escape-player" aria-expanded="false">YES</button>
+        <span aria-hidden="true">|</span>
+        <button type="button" data-escape aria-controls="escape-player" aria-expanded="false">NO</button>
+      </div>
+      <p>;)</p>
+      <div id="escape-player" data-embed-url={embedUrl} hidden></div>
+      <noscript><p><a href={videoUrl} target="_blank" rel="noopener noreferrer">YES</a> | <a href={videoUrl} target="_blank" rel="noopener noreferrer">NO</a></p></noscript>
+      <p><a href={videoUrl} target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+    </section>
+  </article>
+</SiteLayout>
+<script>
+  const choices = document.getElementById('escape-choices');
+  const player = document.getElementById('escape-player');
+  if (choices && player) {
+    const buttons = choices.querySelectorAll<HTMLButtonElement>('button[data-escape]');
+    choices.hidden = false;
+    const reveal = () => {
+      if (!player.querySelector('iframe')) {
+        const iframe = document.createElement('iframe');
+        iframe.title = 'ESCAPE? — YouTube video';
+        iframe.src = player.dataset.embedUrl ?? '';
+        iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        player.append(iframe);
+      }
+      player.hidden = false;
+      buttons.forEach(button => button.setAttribute('aria-expanded', 'true'));
+    };
+    buttons.forEach(button => button.addEventListener('click', reveal));
+  }
+</script>
+<style>
+  .cto-statement { padding-block: 1.5rem 3rem; }
+  .cto-statement p { line-height: 1.75; margin-block: 1rem; }
+  .cto-statement a { text-decoration: underline; text-underline-offset: .2em; }
+  .escape { margin-top: 2.5rem; padding: 1.5rem; border: 1px solid var(--line); text-align: center; }
+  .escape h2 { letter-spacing: .15em; }
+  .escape-choices:not([hidden]) { display: flex; gap: 1rem; justify-content: center; align-items: center; }
+  .escape-choices button { font: inherit; font-weight: 700; letter-spacing: .12em; padding: .7rem 1.3rem; background: transparent; color: var(--gold-pale); border: 1px solid currentColor; cursor: pointer; }
+  .escape-choices button:hover { background: var(--gold-pale); color: #080e19; }
+  .escape-choices button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  #escape-player { margin-top: 1rem; }
+  #escape-player :global(iframe) { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; }
+</style>
