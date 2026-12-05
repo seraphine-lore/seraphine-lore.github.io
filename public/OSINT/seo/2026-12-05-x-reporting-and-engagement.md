@@ -19,7 +19,7 @@ The investigator reports repeated complaints without a satisfactory resolution. 
 
 ## Additional case-email evidence — 08:21
 
-A further inbox screenshot supplied on 5 December displays three case-related email previews under “Yesterday”, including two beginning “Thanks for reporting” and a reply beginning “We're glad you wrote. Unfortunately, the e...”. The investigator reports that the complaints did not produce a satisfactory resolution. These inbox previews document correspondence; the complete message bodies were not available from the connected mailbox, and the screenshot does not establish a final disposition.
+A further inbox screenshot supplied on 5 December displays three case-related email previews under “Yesterday”, including two beginning “Thanks for reporting” and a reply beginning “We're glad you wrote. Unfortunately, the e...”. The investigator reports that the complaints did not produce a satisfactory resolution. **Evidence status:** Email previews captured; final disposition unknown.
 
 ![Redacted case-email inbox evidence](2026-12-05-x-case-email-evidence.webp)
 
