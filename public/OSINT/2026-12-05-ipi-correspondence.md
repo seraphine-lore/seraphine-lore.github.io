@@ -13,6 +13,6 @@
 | Original SHA-256 | eb317885afe801e545c1b0ba241c9e951e0a7c2981039af21b7df370f1ca81a4 |
 | Attachments | Seven image exhibits |
 
-The original sent-message export was supplied by the CTO and parsed locally. The fingerprint identifies the supplied file, not an independently authenticated delivery receipt. The correspondence requests independent review and dissemination amongst IPI investigators. IPI acknowledgement, acceptance and onward circulation are unconfirmed. Private sender, CC, BCC, message identifier, original email contents and exhibits are not republished here.
+**Source:** Original Outlook EML export. The correspondence requests independent review and dissemination amongst IPI investigators. IPI acknowledgement, acceptance and onward circulation remain unconfirmed. Private sender, CC, BCC, message identifier, original email contents and exhibits are not republished.
 
 **CTO STATUS: OFF SICK** Active development temporarily paused.
