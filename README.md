@@ -1,3 +1,15 @@
+## WE ARE ZER0 — Federation principles
+
+**INTEGRITY. EVIDENCE. ACCOUNTABILITY.**  
+**TRUTH > ENGAGEMENT.**  
+HUNTtheTRUTH — not the individual.
+
+A fictional, decentralised framework for voluntary research and constructive public discussion.
+
+[Principles](docs/we-are-zero/PRINCIPLES.md) · [COMPLICITY SAFETY ACT — proposed concept](docs/we-are-zero/COMPLICITY-SAFETY-ACT.md) · [PRIME CASE STUDY 001](docs/we-are-zero/CASE-STUDY-001.md) · [MISSION INTEL: 0 → 1 → P → 0](docs/we-are-zero/MISSION-INTEL.md)
+
+---
+
 > [!CAUTION]
 > **RED NOTICE — FAO: ELON MUSK (X) AND ASHA SHARMA**
 >
