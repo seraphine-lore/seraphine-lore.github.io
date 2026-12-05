@@ -15,4 +15,4 @@
 
 The original sent-message export was supplied by the CTO and parsed locally. The fingerprint identifies the supplied file, not an independently authenticated delivery receipt. The correspondence requests independent review and dissemination amongst IPI investigators. IPI acknowledgement, acceptance and onward circulation are unconfirmed. Private sender, CC, BCC, message identifier, original email contents and exhibits are not republished here.
 
-**CTO STATUS: OFF SICK — RECOVERY.** Active development temporarily paused.
+**CTO STATUS: OFF SICK** Active development temporarily paused.
