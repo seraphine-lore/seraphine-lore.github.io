@@ -21,7 +21,6 @@ Eight original Reddit share URLs supplied on 6 December 2026. Preserved for retr
 - The account displayed **High CQS**. In the [previously recorded community profile inspection](https://seraphine-lore.github.io/seraphine-reddit-shadowban/), u/Wombat_7379 stated: “Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.” The existing case study records the subsequent restrictions and unresolved cause.
 - The GitHub investigation crossposts in r/leagueoflegends and r/SkarnerMains are already covered by the [moderation event log](moderation-event-log.md). No new permalink for either crosspost was supplied with this batch. The recorded r/leagueoflegends moderator-removal capture is distinct from the earlier crosspost capture without a visible removal notice.
 - The investigator's concern is the contrast between visibility of original lore and secondary commentary. See the moderation event log for the recorded post-level outcomes and attribution.
-- R02: separate technical complaint, retained for retrieval.
 
 ## Related records
 
