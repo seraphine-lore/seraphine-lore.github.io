@@ -1,12 +1,17 @@
-<!-- Apply the new-tab default before scripts run, including without JavaScript.
-     Omitting href preserves the current document URL for fragment links. -->
-<base target="_blank" />
+<!-- Internal navigation uses the current tab; external HTTP(S) links retain new tabs. -->
 <script>
   const linkSelector = 'a[href], area[href]';
 
   const prepareLink = (link: Element) => {
     if (!link.matches(linkSelector)) return;
-    if (link.getAttribute('target') !== '_blank') link.setAttribute('target', '_blank');
+    const raw = link.getAttribute('href');
+    if (!raw) return;
+    let destination: URL;
+    try { destination = new URL(raw, document.baseURI); } catch { return; }
+    if (!['http:', 'https:'].includes(destination.protocol)) return;
+    const target = destination.origin === window.location.origin ? '_self' : '_blank';
+    if (link.getAttribute('target') !== target) link.setAttribute('target', target);
+    if (target === '_self') return;
     const rel = new Set((link.getAttribute('rel') ?? '').split(/\s+/).filter(Boolean));
     if (!rel.has('noopener') || !rel.has('noreferrer')) {
       rel.add('noopener');
