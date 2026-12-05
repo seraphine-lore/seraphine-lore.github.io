@@ -2,7 +2,7 @@
 
 **INTEGRITY. EVIDENCE. ACCOUNTABILITY.**
 
-WE ARE ZER0 is a fictional, decentralised framework for voluntary, independent research and constructive public discussion. Its purpose is to test public factual claims against their sources and reduce online harassment.
+WE ARE ZER0 is a decentralised framework for voluntary, independent research and constructive public discussion. Its purpose is to test public factual claims against their sources and reduce online harassment.
 
 **TRUTH > ENGAGEMENT**
 
