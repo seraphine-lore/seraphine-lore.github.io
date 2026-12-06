@@ -11,6 +11,27 @@ const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-1
       <iframe src="https://www.youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1" title="The Most Profound Moment in Gaming History — Max Derrat" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
   </section>
+  <section class="culture-comparison" aria-labelledby="culture-comparison-heading">
+    <p class="eyebrow">JUNE 2021 — NOVEMBER 2026</p>
+    <h2 id="culture-comparison-heading">Five years and five months later</h2>
+    <p>Original horror artwork and the later <em>It That Sings</em> custom skin, whose creator identified the earlier artwork as a main reference.</p>
+    <details>
+      <summary>View the two archived exhibits (disturbing fictional body-horror imagery)</summary>
+      <div class="culture-exhibits">
+        <figure>
+          <h3>June 2021 — original artwork</h3>
+          <img src={root + 'OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png'} alt="Archived 2021 Reddit artwork and engagement capture" loading="lazy" decoding="async" />
+          <figcaption>+29.2k Reddit score · 915 comments</figcaption>
+        </figure>
+        <figure>
+          <h3>November 2026 — It That Sings</h3>
+          <img src={root + 'OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg'} alt="Archived 2026 custom-skin showcase and engagement capture" loading="lazy" decoding="async" />
+          <figcaption>+517 Reddit score · 38 comments · 115,907 X views · 1,453 X likes · 3,262 Instagram likes · 4,710 Instagram shares</figcaption>
+        </figure>
+      </div>
+    </details>
+    <p><a href={root + 'seraphine-it-that-sings-skarner-custom-skin/'}>Full cultural-propagation case study</a> · <a href={root + 'OSINT/community-culture/manifest.json'}>Evidence provenance</a></p>
+  </section>
   <p><b>P1 — INVESTIGATION HANDOVER: THE IPI · <a href={root + 'cto-legal-statement/#main'} target="_self">CTO STATUS: OFF SICK</a></b> On <time datetime="2026-12-05T15:55:52Z">5 December 2026 at 15:55:52 UTC</time>, the CTO passed the investigation and supporting exhibits over to the Institute of Professional Investigators (IPI) for independent review, requesting dissemination amongst its investigators. Acknowledgement from the IPI pending. Active development temporarily paused. <a href={root + 'OSINT/2026-12-05-ipi-correspondence.md'}>OSINT communication metadata</a> · <a href="https://github.com/seraphine-lore/seraphine-lore.github.io/tree/main/public/OSINT">Public OSINT evidence repository</a>. <b>INTEGRITY ABOVE ALL.</b> <b>SEE. YOU. NEXT. MISSION.</b> — Rundas 2.0</p>
   <p><b>MAJOR FINDING — GOOGLE AI / GEMINI</b>: The CTO reports repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. The CTO also reports that Google AI displayed his location without his permission. <a href="https://share.google/aimode/0BDNv2yzrcPUD2Ir3">Public conversation evidence</a> · <a href={root + 'seraphine-ai-misinformation/#main'}>AI misinformation investigation</a> · <a href={root + 'OSINT/seo/2026-12-06-google-ai-shared-conversation.md'}>OSINT provenance</a>. Multiple share URLs refer to one underlying conversation, as confirmed by the CTO.</p>
   <p><b>INVESTIGATION SUBJECT: FAKE NEWS, AI PROPAGATION AND THE NORMALISATION OF PARASOCIAL HATRED AND MISOGYNY TOWARDS A <a href="https://x.com/seradotwav">FICTIONAL TEENAGE GIRL</a> — AND THE HARASSMENT OF REAL PLAYERS</b>. <a href={root + 'seraphine-misogyny/#main'}>Dated player harassment and sexism reports</a>.</p>
@@ -40,6 +61,14 @@ const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-1
   </a>
 </aside>
 <style>
+  .culture-comparison { padding-block: 2rem; text-align: center; }
+  .culture-comparison h2 { font-family: var(--serif); color: var(--gold-pale); font-size: clamp(1.5rem, 4vw, 2.4rem); }
+  .culture-comparison summary { cursor: pointer; color: var(--gold-pale); padding: .75rem; border: 1px solid var(--line); }
+  .culture-exhibits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1rem; }
+  .culture-exhibits figure { margin: 0; min-width: 0; }
+  .culture-exhibits img { display: block; width: 100%; height: auto; max-width: 340px; margin-inline: auto; }
+  .culture-exhibits figcaption { font-size: .85rem; margin-top: .5rem; }
+  @media (max-width: 600px) { .culture-exhibits { grid-template-columns: 1fr; } }
   .notice-prerequisite { margin: .6rem auto; }
   #prerequisite-player { max-width: 640px; margin: .6rem auto; }
   #prerequisite-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; }
