@@ -58,7 +58,7 @@ jobs:
           gh release create "$tag" \
             --repo "$GITHUB_REPOSITORY" \
             --target "$revision" \
-            --title "HUNTtheTRUTH $tag" \
+            --title "SERAPHINE-LORE $tag" \
             --generate-notes
 
           printf '### Release %s\n\n- Commit: %s\n' "$tag" "$revision" >> "$GITHUB_STEP_SUMMARY"
