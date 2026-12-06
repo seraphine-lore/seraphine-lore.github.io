@@ -104,7 +104,7 @@ A decentralised framework for voluntary research and constructive public discuss
 
 **3 December 2026 · 08:04 WIB:** the latest modmail capture records a 28-day restriction on messaging the r/leagueoflegends moderators, imposed at 08:00. The moderators indicated at 07:55 that the account was not banned. [Dated evidence and scope of the restriction](https://seraphine-lore.github.io/operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03).
 
-# Seraphine Lore – HUNTtheTRUTH
+# SERAPHINE-LORE
 
 **The Truth Is Never What It Seems.**
 
