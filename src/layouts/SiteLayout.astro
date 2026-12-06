@@ -26,7 +26,7 @@ const isNotFound = /^\/404(?:\/|\.html)?$/.test(Astro.url.pathname);
 const canonical = new URL(isNotFound ? href('404.html') : Astro.url.pathname, Astro.site).toString();
 const siteName = 'SERAPHINE-LORE';
 const baseTitle = title.replace(/\s*(?:\||–|—)\s*(?:HUNTtheTRUTH|SERAPHINE-LORE)\s*$/i, '').trim();
-const siteTitle = `${baseTitle}${pageType === 'home' ? ' – ' : ' | '}SERAPHINE-LORE | #operation-dreamSONG`;
+const siteTitle = `${baseTitle}${pageType === 'home' ? ' – ' : ' | '}SERAPHINE-LORE | #operation-nightmareELEGY`;
 const homeUrl = new URL(root, Astro.site).href;
 const imageSlug = pageType === 'home' ? 'home' : Astro.url.pathname.split('/').filter(Boolean).pop();
 const ogImage = new URL(href(`og/${imageSlug}.png`), Astro.site).href;
