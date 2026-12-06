@@ -13,27 +13,6 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
   title="Seraphine Lore Misinformation Investigation | SERAPHINE-LORE"
   description="Investigating Seraphine and Skarner’s original lore, DreamSONG, Riot’s 2020 developer evidence, influencer narratives, AI and Wikipedia. #operation-nightmareELEGY"
 >
-  <section class="container culture-comparison" aria-labelledby="culture-comparison-heading">
-    <p class="eyebrow">JUNE 2021 — NOVEMBER 2026</p>
-    <h2 id="culture-comparison-heading">Five years and five months later</h2>
-    <p>Original horror artwork and the later <em>It That Sings</em> custom skin, whose creator identified the earlier artwork as a main reference.</p>
-    <details>
-      <summary>View the two archived exhibits (disturbing fictional body-horror imagery)</summary>
-      <div class="culture-exhibits">
-        <figure>
-          <h3>June 2021 — original artwork</h3>
-          <img src={href('OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png')} alt="Archived 2021 Reddit artwork and engagement capture" loading="lazy" decoding="async" />
-          <figcaption>+29.2k Reddit score · 915 comments</figcaption>
-        </figure>
-        <figure>
-          <h3>November 2026 — It That Sings</h3>
-          <img src={href('OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg')} alt="Archived 2026 custom-skin showcase and engagement capture" loading="lazy" decoding="async" />
-          <figcaption>+517 Reddit score · 38 comments · 115,907 X views · 1,453 X likes · 3,262 Instagram likes · 4,710 Instagram shares</figcaption>
-        </figure>
-      </div>
-    </details>
-    <p><a href={href('seraphine-it-that-sings-skarner-custom-skin/')}>Full cultural-propagation case study</a> · <a href={href('OSINT/community-culture/manifest.json')}>Evidence provenance</a></p>
-  </section>
   <section class="hero">
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="hero-lines" aria-hidden="true"></div>
@@ -242,15 +221,6 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
 </SiteLayout>
 
 <style>
-  .culture-comparison { padding-block: 2rem; text-align: center; }
-  .culture-comparison h2 { font-family: var(--serif); color: var(--gold-pale); font-size: clamp(1.5rem, 4vw, 2.4rem); }
-  .culture-comparison summary { cursor: pointer; color: var(--gold-pale); padding: .75rem; border: 1px solid var(--line); }
-  .culture-exhibits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1rem; }
-  .culture-exhibits figure { margin: 0; min-width: 0; }
-  .culture-exhibits img { display: block; width: 100%; height: auto; max-width: 340px; margin-inline: auto; }
-  .culture-exhibits figcaption { font-size: .85rem; margin-top: .5rem; }
-  @media (max-width: 600px) { .culture-exhibits { grid-template-columns: 1fr; } }
-
   .premise p a, .premise h3 a, .feature-content p a { color: var(--gold-pale); text-decoration: underline; text-underline-offset: .2em; }
   .primary-source-card { flex-direction:column; justify-content:center; gap:.8rem; padding:2rem 1.25rem; min-width:0; min-height:0; text-decoration:none; transition:border-color .2s,background .2s; }
   .primary-source-card .feature-visual-kicker,.primary-source-card .feature-visual-footer { position:static; max-width:100%; text-align:center; overflow-wrap:anywhere; }
