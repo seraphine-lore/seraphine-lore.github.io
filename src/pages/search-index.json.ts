@@ -78,7 +78,7 @@ export async function GET() {
   revisions.forEach((row, i) => add('Seraphine biography revision ' + (i + 1), row[0], 'Biography revision',
     '/seraphine-lore-changes/#revision-' + (i + 1), row.slice(1).join(' ')));
 
-  add('HUNTtheTRUTH — Seraphine lore misinformation investigation', '', 'Homepage', '/',
+  add('SERAPHINE-LORE — Seraphine lore misinformation investigation', '', 'Homepage', '/',
     'Riot Games Skarner Brackern player harassment YouTube influencers original lore biography changes AI misinformation Dreamsong');
   add('Interactive influencer evidence matrix', '17 videos and seven evidence pillars', 'Evidence tool',
     '/seraphine-youtube/#influencer-evidence-matrix', 'Necrit TBSkyen NickyBoi Skooch ProGuides Craisze omissions selective presentation evidence comparison');
