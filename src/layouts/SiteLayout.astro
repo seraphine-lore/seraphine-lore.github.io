@@ -6,6 +6,7 @@ import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import InvestigationUpdate from '../components/InvestigationUpdate.astro';
 import SiteSearch from '../components/SiteSearch.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
+import videos from '../data/videos.json';
 
 interface Props {
   title: string;
@@ -20,6 +21,7 @@ interface Props {
 const { title, description, pageType = 'article', headline = title, breadcrumbLabel = headline, investigationChild = false, youtubeChild = false } = Astro.props;
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
+const videoDate = (date: string) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(date + 'T00:00:00Z'));
 const isNotFound = /^\/404(?:\/|\.html)?$/.test(Astro.url.pathname);
 const canonical = new URL(isNotFound ? href('404.html') : Astro.url.pathname, Astro.site).toString();
 const siteName = 'Seraphine Lore – HUNTtheTRUTH';
@@ -133,6 +135,11 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
             <a href={href('seraphine-player-harassment/')}>Seraphine harassment and player abuse</a>
             <a href={href('seraphine-misogyny/')}>Seraphine misogyny and sexist abuse</a>
             <a href={href('seraphine-controversy/')}>Why is Seraphine controversial?</a>
+            <a href={href('seraphine-polarised-commentary/')}>Polarised commentary and selective source use — October–December 2026</a>
+            <a href={href('october-2026-source-provenance/')}>October 2026 esports commentary and correction visibility</a>
+            <a href={href('operation-dreamsong/')}>Operation DreamSONG — December 2026 Reddit evidence</a>
+            <a href={href('seraphine-gore/')}>Historical Seraphine image-edit evidence</a>
+            <a href={href('seraphine-likeness-allegation/')}>2020 likeness allegation and contemporary responses</a>
           </div>
           <div class="footer-group">
             <strong>Influencer cross-examinations</strong>
@@ -142,6 +149,17 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
             <a href={href('seraphine-nickyboi/')}>NickyBoi — Seraphine lore investigation</a>
             <a href={href('seraphine-skooch/')}>Skooch — Seraphine lore investigation</a>
             <a href={href('seraphine-proguides/')}>ProGuides — Seraphine lore investigation</a>
+            {videos.filter(video => video.creator === 'Craisze').map(video => (
+              <a href={href(`${video.slug}/`)}>{video.creator} — Academic Retrospective · <time datetime={video.published}>{videoDate(video.published)}</time></a>
+            ))}
+            <details class="footer-video-details">
+              <summary>Individual video examinations ({videos.filter(video => video.creator !== 'Craisze').length})</summary>
+              <div class="footer-video-list">
+                {videos.filter(video => video.creator !== 'Craisze').map(video => (
+                  <a href={href(`${video.slug}/`)}>{video.creator} — {video.title} · <time datetime={video.published}>{videoDate(video.published)}</time></a>
+                ))}
+              </div>
+            </details>
           </div>
           <div class="footer-group">
             <strong>Background and commercial context</strong>
@@ -197,6 +215,12 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
     gap: 16px;
     min-width: 0;
   }
+
+  .footer-video-details { width: 100%; min-width: 0; }
+  .footer-video-details summary { cursor: pointer; font-size: .85rem; color: var(--gold-pale); }
+  .footer-video-details summary:focus-visible { outline: 2px solid var(--gold-pale); outline-offset: 4px; }
+  .footer-video-list { display: grid; gap: 12px; margin-top: 12px; }
+  .footer-video-list a { overflow-wrap: anywhere; }
 
   @media (min-width: 721px) {
     .footer-grid {
