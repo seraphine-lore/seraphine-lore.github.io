@@ -15,6 +15,17 @@ const embedUrl = 'https://www.youtube-nocookie.com/embed/ODri8WY4dr0?autoplay=1&
     <p>I am a disabled individual, Lead Product Software Engineer (SWE), Chief Technology Officer (CTO) and independent investigator with private detective training.</p>
     <p>My experience across both fields exceeds 13 years. I also served in the Royal Naval Reserve (RNR) for three years.</p>
     <p>I hold a degree in mathematics and a Chartered Management Institute (CMI) leadership qualification.</p>
+    <section class="escape" aria-labelledby="detective-heading">
+      <p><em>My detective skills...</em></p>
+      <h2 id="detective-heading">SURE YOU WANT TO SEE?</h2>
+      <div class="escape-choices" id="detective-choices" hidden>
+        <button type="button" data-escape aria-controls="detective-player" aria-expanded="false">YES</button>
+        <span aria-hidden="true">|</span>
+        <button type="button" data-escape aria-controls="detective-player" aria-expanded="false">NO</button>
+      </div>
+      <div id="detective-player" data-embed-url="https://www.youtube-nocookie.com/embed/Qi71x5hoaN8?autoplay=1&amp;playsinline=1" hidden></div>
+      <noscript><p><a href="https://youtu.be/Qi71x5hoaN8?is=5XuRfqhsemBUNenu" target="_blank" rel="noopener noreferrer">YES</a> | <a href="https://youtu.be/Qi71x5hoaN8?is=5XuRfqhsemBUNenu" target="_blank" rel="noopener noreferrer">NO</a></p></noscript>
+    </section>
     <p>My disability does not diminish my intelligence, professional competence, independence of thought or fundamental right to freedom of expression.</p>
     <p>I have the same right as anyone else to question established narratives, challenge misinformation, criticise organisations and express my own opinions.</p>
     <p>Under Article 10 of the <a href="https://www.legislation.gov.uk/ukpga/1998/42/schedule/1/part/I" target="_blank" rel="noopener noreferrer">Human Rights Act 1998</a>, freedom of expression includes the freedom to hold opinions and communicate information and ideas.</p>
@@ -46,15 +57,16 @@ const embedUrl = 'https://www.youtube-nocookie.com/embed/ODri8WY4dr0?autoplay=1&
   </article>
 </SiteLayout>
 <script>
-  const choices = document.getElementById('escape-choices');
-  const player = document.getElementById('escape-player');
-  if (choices && player) {
+  for (const [prefix, title] of [['escape', 'ESCAPE? — YouTube video'], ['detective', 'Detective skills — YouTube video']]) {
+    const choices = document.getElementById(prefix + '-choices');
+    const player = document.getElementById(prefix + '-player');
+    if (!choices || !player) continue;
     const buttons = choices.querySelectorAll<HTMLButtonElement>('button[data-escape]');
     choices.hidden = false;
     const reveal = () => {
       if (!player.querySelector('iframe')) {
         const iframe = document.createElement('iframe');
-        iframe.title = 'ESCAPE? — YouTube video';
+        iframe.title = title;
         iframe.src = player.dataset.embedUrl ?? '';
         iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
         iframe.allowFullscreen = true;
@@ -77,6 +89,6 @@ const embedUrl = 'https://www.youtube-nocookie.com/embed/ODri8WY4dr0?autoplay=1&
   .escape-choices button { font: inherit; font-weight: 700; letter-spacing: .12em; padding: .7rem 1.3rem; background: transparent; color: var(--gold-pale); border: 1px solid currentColor; cursor: pointer; }
   .escape-choices button:hover { background: var(--gold-pale); color: #080e19; }
   .escape-choices button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-  #escape-player { margin-top: 1rem; }
-  #escape-player :global(iframe) { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; }
+  #escape-player, #detective-player { margin-top: 1rem; }
+  #escape-player :global(iframe), #detective-player :global(iframe) { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; }
 </style>
