@@ -10,8 +10,10 @@ test('all document layouts use the exact operation suffix in browser and social 
     .filter(([, source]) => /<title>/.test(source));
   assert.equal(documentLayouts.length, 11);
   for (const [name, source] of documentLayouts) {
-    assert.match(source, /const siteTitle = `[^\n]*HUNTtheTRUTH \| #operation-dreamSONG`;/, name);
+    assert.match(source, /const siteTitle = `[^\n]*SERAPHINE-LORE \| #operation-dreamSONG`;/, name);
     assert.ok(source.includes('<title>{siteTitle}</title>'), name);
+    assert.match(source, /property="og:site_name" content=(?:\{siteName\}|"SERAPHINE-LORE")/, name);
+    assert.match(source, /class="wordmark"[^>]*>[\s\S]*?SERAPHINE-LORE/, name);
     assert.ok(source.includes('property="og:title" content={siteTitle}'), name);
     assert.ok(source.includes('name="twitter:title" content={siteTitle}'), name);
     assert.ok(source.includes('name="twitter:description" content={description}'), name);
