@@ -2,6 +2,29 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v0.9.1 — Patch (6 December 2026)
+
+### Branding and UX
+
+- Standardise the public identity as SERAPHINE-LORE and the package name as `seraphine-lore`; align all 11 document layouts, browser and social titles, structured data, social preview artwork, internal search, README and future release titles.
+- Adopt #operation-nightmareELEGY in active site metadata and update metadata regression assertions. Preserve historical DreamSONG evidence and existing URLs.
+- Replace the favicon with a monochrome blackletter S SVG.
+- Remove redundant prerequisite viewing copy while retaining the MGS2 player and video link.
+- Extend shared footer navigation with five dated research articles, the Craisze examination and an expandable list of the remaining 16 dated video examinations.
+- Add the October 2026 esports commentary examination to the main report contents.
+- Update the CTO personal statement and add the linked Corruption soundtrack reference within its gaming context.
+
+### Evidence and transparency
+
+- Record YouTube report acknowledgements dated 5 and 6 December 2026 in the existing video-report evidence register.
+- Consolidate the NPO expenditure register and README financial transparency section: £324.42 in recorded purchase payments across 21 transactions, a separate approximate £33 personal expenditure statement, and the redacted receipt-index ZIP download.
+- Record the 6 December 2026, 12:41 Google Search capture for `Seraphine lore Skarner`, including the displayed Reddit snippet and AI Overview wording; link the dated observation from the README P1 downstream data update.
+
+### Release and backup
+
+- Advance the package version to 0.9.1 using the existing tagged-release workflow.
+- Retain the scheduled full Git mirror backup and checksum verification.
+
 ## v0.9.0 — Pro update (6 December 2026)
 
 ### Research and OSINT
