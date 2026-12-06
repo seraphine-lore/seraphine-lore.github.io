@@ -10,7 +10,7 @@ interface Meta { title: string; description: string; original: string }
 interface Props extends Partial<Meta> { frontmatter?: Meta }
 const { frontmatter, ...props } = Astro.props;
 const { title = '瑟菈紛背景故事調查', description = '', original = '/' } = frontmatter ?? props;
-const siteTitle = `${title} | HUNTtheTRUTH | #operation-dreamSONG`;
+const siteTitle = `${title} | SERAPHINE-LORE | #operation-dreamSONG`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=zh-TW';
 const sourceUrl = new URL(original, Astro.site).href;
@@ -29,6 +29,7 @@ const sourceUrl = new URL(original, Astro.site).href;
     {translatedAlternates(original).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:title" content={siteTitle} />
+    <meta property="og:site_name" content="SERAPHINE-LORE" />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
@@ -44,7 +45,7 @@ const sourceUrl = new URL(original, Astro.site).href;
     <header class="topbar">
       <InvestigationUpdate />
       <div class="topbar-inner">
-        <a class="wordmark" href="/zh-tw/">✧ HUNTtheTRUTH</a>
+        <a class="wordmark" href="/zh-tw/">✧ SERAPHINE-LORE</a>
         <nav class="topnav" aria-label="主要導覽">
           <a href="/zh-tw/">首頁</a>
           <a href="/zh-tw/tbskyen/">TBSkyen</a>
