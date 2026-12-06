@@ -24,14 +24,14 @@ const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 const videoDate = (date: string) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(date + 'T00:00:00Z'));
 const isNotFound = /^\/404(?:\/|\.html)?$/.test(Astro.url.pathname);
 const canonical = new URL(isNotFound ? href('404.html') : Astro.url.pathname, Astro.site).toString();
-const siteName = 'Seraphine Lore – HUNTtheTRUTH';
-const baseTitle = title.replace(/\s*(?:\||–|—)\s*HUNTtheTRUTH\s*$/i, '').trim();
-const siteTitle = `${baseTitle}${pageType === 'home' ? ' – ' : ' | '}HUNTtheTRUTH | #operation-dreamSONG`;
+const siteName = 'SERAPHINE-LORE';
+const baseTitle = title.replace(/\s*(?:\||–|—)\s*(?:HUNTtheTRUTH|SERAPHINE-LORE)\s*$/i, '').trim();
+const siteTitle = `${baseTitle}${pageType === 'home' ? ' – ' : ' | '}SERAPHINE-LORE | #operation-dreamSONG`;
 const homeUrl = new URL(root, Astro.site).href;
 const imageSlug = pageType === 'home' ? 'home' : Astro.url.pathname.split('/').filter(Boolean).pop();
 const ogImage = new URL(href(`og/${imageSlug}.png`), Astro.site).href;
 const publisher = { '@type': 'Organization', '@id': `${homeUrl}#publisher`, name: siteName, url: homeUrl, sameAs: ['https://github.com/seraphine-lore'] };
-const website = { '@type': 'WebSite', '@id': `${homeUrl}#website`, name: siteName, alternateName: ['Seraphine Lore', 'HUNTtheTRUTH', '#operation-dreamSONG'], description: pageType === 'home' ? description : undefined, url: homeUrl, inLanguage: 'en-GB', publisher: { '@id': publisher['@id'] } };
+const website = { '@type': 'WebSite', '@id': `${homeUrl}#website`, name: siteName, alternateName: ['Seraphine Lore', 'seraphine-lore.github.io'], description: pageType === 'home' ? description : undefined, url: homeUrl, inLanguage: 'en-GB', publisher: { '@id': publisher['@id'] } };
 const breadcrumbs = [
   { name: 'Home', url: homeUrl },
   ...(investigationChild ? [{ name: 'Full investigation', url: new URL(href('seraphine-lore-misinformation-investigation/'), Astro.site).href }] : []),
@@ -88,7 +88,7 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
       <InvestigationUpdate />
       <div class="topbar-inner">
         <a class="wordmark" href={href('')} aria-label={`${siteName} homepage`}>
-          <span class="wordmark-symbol" aria-hidden="true">✧</span> Seraphine Lore – HUNT<span>the</span>TRUTH
+          <span class="wordmark-symbol" aria-hidden="true">✧</span> SERAPHINE-LORE
         </a>
         <nav aria-label="Primary navigation" class="topnav">
           <a href={href('seraphine-lore-misinformation-investigation/')}><strong>Full investigation</strong></a>
