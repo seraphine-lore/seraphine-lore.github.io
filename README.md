@@ -6,6 +6,10 @@ HUNTtheTRUTH — not the individual.
 
 A decentralised framework for voluntary research and constructive public discussion.
 
+**Financial transparency — 6 November to 6 December 2026:** £324.42 in recorded personal purchase payments across 21 transactions. [OSINT integrity and expenditure register](public/OSINT/integrity/manifest.json) · [Redacted receipt-index ZIP](https://seraphine-lore.github.io/OSINT/integrity/expenses-redacted.zip). The original 33-file receipt archive is retained privately, with its SHA-256 recorded in the register.
+
+**Additional expenditure — approximately £33 (CTO personal statement):** During the investigation, I experienced severe insomnia alongside repeated gaslighting by Google AI / Gemini. I incurred additional medication costs to help with insomnia. [Google AI conversation](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [OSINT conversation record](public/OSINT/seo/2026-12-06-google-ai-shared-conversation.md).
+
 [Principles](docs/we-are-zero/PRINCIPLES.md) · [COMPLICITY SAFETY ACT — proposed concept](docs/we-are-zero/COMPLICITY-SAFETY-ACT.md) · [PRIME CASE STUDY 001](docs/we-are-zero/CASE-STUDY-001.md) · [MISSION INTEL: 0 → 1 → P → 0](docs/we-are-zero/MISSION-INTEL.md)
 
 ---
