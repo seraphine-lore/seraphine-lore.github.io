@@ -265,6 +265,8 @@ Approximate cumulative views recorded November 2026. Every title links to its in
 
 ### Evidence baseline for influencer cross-examinations — original developer intent and subsequent biography revisions
 
+#### October 2026 esports commentary — source provenance and correction visibility
+
 The [October 2026 supplementary source-provenance examination](/october-2026-source-provenance/) applies the same cross-examination dimensions to social-media research and correction visibility. It distinguishes discoverability from availability, a source offer from demonstrated access, and engagement from proof of factual accuracy. It is separate from the 17-video sample.
 
 ### Eight historical evidence pillars
