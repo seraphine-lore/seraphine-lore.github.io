@@ -1,6 +1,6 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Seraphine Lore Misinformation: Influencer Bias, Google AI and Wikipedia | HUNTtheTRUTH"
+title: "Seraphine Lore Misinformation: Influencer Bias, Google AI and Wikipedia | SERAPHINE-LORE"
 h1: "Seraphine Lore Misinformation: A Cross-Functional Product Team Investigates Six Years of Influencer Narratives"
 description: "Riot published Seraphine’s empathy and Brackern lore on League’s official website before the backlash. Cross-examination of YouTube omissions, Google AI citations and Wikipedia’s six-year gap."
 ---
