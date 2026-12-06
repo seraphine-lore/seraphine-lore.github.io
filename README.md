@@ -17,8 +17,6 @@ A decentralised framework for voluntary research and constructive public discuss
 >
 > [The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat](https://m.youtube.com/watch?v=jIYBod0ge3Y&pp=ygUGTWdzIDIg)
 >
-> Required viewing before commencing the investigation review.
->
 > **INVESTIGATION SUBJECT: FAKE NEWS, AI PROPAGATION AND THE NORMALISATION OF MISOGYNY TOWARDS A FICTIONAL TEENAGE GIRL — AND THE HARASSMENT OF REAL PLAYERS.** [Dated player harassment and sexism reports](https://seraphine-lore.github.io/seraphine-misogyny/).
 >
 > **5 December 2026 · 07:54 WIB — INFORMATION INTEGRITY UPDATE**
@@ -92,7 +90,7 @@ A decentralised framework for voluntary research and constructive public discuss
 >
 > **P0 — PREREQUISITE: PRE-REVIEW BRIEFING (PRODUCT DISCOVERY)**
 >
-> [Required viewing before commencing the investigation review](https://m.youtube.com/watch?v=jIYBod0ge3Y&pp=ygUGTWdzIDIg).
+> [The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat](https://m.youtube.com/watch?v=jIYBod0ge3Y&pp=ygUGTWdzIDIg)
 >
 > *Editorial summary of feedback reported by the investigator; reading time is an estimate.*
 
