@@ -10,7 +10,7 @@ interface Meta { title: string; description: string; original: string }
 interface Props extends Partial<Meta> { frontmatter?: Meta }
 const { frontmatter, ...props } = Astro.props;
 const { title = 'Investigación sobre Seraphine', description = '', original = '/' } = frontmatter ?? props;
-const siteTitle = `${title} | SERAPHINE-LORE | #operation-dreamSONG`;
+const siteTitle = `${title} | SERAPHINE-LORE | #operation-nightmareELEGY`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=es';
 const sourceUrl = new URL(original, Astro.site).href;
