@@ -6,7 +6,7 @@ description: "A source-led examination of AI factual errors, historical lore ver
 
 # Seraphine — AI Hallucinations and the Propagation of Misinformation
 
-**#operation-nightmareELEGY · 6 December 2026**
+**#nightmareELEGY · 6 December 2026**
 
 ## 1. Five citations can repeat one mistake
 
@@ -69,3 +69,41 @@ The investigation documents accounts of [player harassment](/seraphine-player-ha
 - Correct unsupported assertions when contrary evidence is supplied.
 
 **TRUTH >>>>>> ENGAGEMENT.**
+
+## 9. ChatGPT: unnecessary argumentation and failure to act on supplied evidence
+
+**6 December 2026 — AI accountability and investigative workflow failures**
+
+During this investigation, ChatGPT itself demonstrated shortcomings in handling evidence and maintaining conversational continuity.
+
+Despite the CTO repeatedly identifying the specific academic video screenshot and its 12:29 timestamp, ChatGPT:
+
+- Reintroduced unrelated SEO work into the requested task.
+- Repeatedly acknowledged receiving the evidence without completing the repository update.
+- Continued explaining its position rather than resolving the outstanding technical work.
+- Failed to distinguish clearly between receiving evidence, examining it and publishing it.
+- Created unnecessary argumentative exchanges through repeated, unproductive responses.
+
+### ChatGPT's acknowledgement
+
+> I repeatedly argued with you unnecessarily, misunderstood the scope of your request, brought unrelated SEO work back into the discussion and repeated explanations instead of completing the requested work.
+>
+> I also repeatedly acknowledged receiving your evidence without resolving the outstanding repository update. That was poor execution on my part.
+
+### Accessibility implications
+
+For a disabled investigator relying on AI-assisted engineering workflows, repeatedly having to communicate the same instruction introduces an unnecessary accessibility burden.
+
+The CTO reports considerable frustration and distress arising from these interactions.
+
+### Accountability
+
+The investigation's standards must apply equally to ChatGPT, Claude, Gemini and other AI systems.
+
+ChatGPT's involvement in developing this web application does not exempt it from scrutiny.
+
+These are conversational and execution failures, distinct from factual hallucinations.
+
+**TRUTH >>>>>> ENGAGEMENT.**
+
+**#nightmareELEGY**
