@@ -44,4 +44,16 @@ The report raises concerns that academic framing may lend undue authority to rep
 
 **Evidence status:** Actual LLM ingestion and impact unmeasured; original screenshot and report text retained privately.
 
-**Status:** YouTube acknowledgement of a video report dated 5 December 2026 captured; removal requested by CTO; review outcome not established.
+### 6 December 2026 — second YouTube acknowledgement
+
+Email timestamp displayed: 16:07. Screenshot clock: 16:36.
+
+> Thank you for your video report on 6 December 2026. We'll take a careful look at this content.
+
+A different report identifier is visible from the 5 December acknowledgement. The CTO identifies this report as relating to the same academic retrospective. The email excerpt does not identify the video or reproduce the submitted report text.
+
+| Original filename | Actual format | Dimensions | Bytes | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| 1000301493.png | WebP | 709 × 1536 | 52,448 | `2cb6374e3d8eff8d7727de77d46e425bb938fe529e31318802d679cc3fc58752` |
+
+**Status: TWO YOUTUBE REPORT ACKNOWLEDGEMENTS RECORDED — REVIEW OUTCOME NOT ESTABLISHED.** The screenshot is preserved separately; the public record does not reproduce the private report identifier.
