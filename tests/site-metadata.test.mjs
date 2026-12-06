@@ -10,7 +10,7 @@ test('all document layouts use the exact operation suffix in browser and social 
     .filter(([, source]) => /<title>/.test(source));
   assert.equal(documentLayouts.length, 11);
   for (const [name, source] of documentLayouts) {
-    assert.match(source, /const siteTitle = `[^\n]*SERAPHINE-LORE \| #operation-dreamSONG`;/, name);
+    assert.match(source, /const siteTitle = `[^\n]*SERAPHINE-LORE \| #operation-nightmareELEGY`;/, name);
     assert.ok(source.includes('<title>{siteTitle}</title>'), name);
     assert.match(source, /property="og:site_name" content=(?:\{siteName\}|"SERAPHINE-LORE")/, name);
     assert.match(source, /class="wordmark"[^>]*>[\s\S]*?SERAPHINE-LORE/, name);
@@ -23,5 +23,5 @@ test('all document layouts use the exact operation suffix in browser and social 
 test('homepage metadata names the investigation and historical evidence', () => {
   const source = readFileSync(new URL('../src/pages/index.astro', import.meta.url), 'utf8');
   assert.match(source, /title="Seraphine Lore Misinformation Investigation/);
-  assert.match(source, /description="[^"]*DreamSONG[^"]*#operation-dreamSONG"/);
+  assert.match(source, /description="[^"]*DreamSONG[^"]*#operation-nightmareELEGY"/);
 });
