@@ -46,6 +46,12 @@ The acknowledgement establishes what the response said, not the contents of its 
 
 The CTO's account of his interactions and location-permission concerns is preserved in the [shared conversation](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) and [OSINT provenance record](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md). The three share URLs refer to one conversation according to the CTO.
 
+**Direct Google AI / Gemini conversation links:**
+
+- [Primary reference (latest share)](https://share.google/aimode/0BDNv2yzrcPUD2Ir3)
+- [Earlier share 01](https://share.google/aimode/0RAc1RAjwHD1Fs4s6)
+- [Earlier share 02](https://share.google/aimode/FJErmTcTq4QsQV38N)
+
 ## 6. P1 — corrective search visibility
 
 On 6 December 2026 at 12:41 (displayed device time), the query **Seraphine lore Skarner** displayed a Reddit snippet discussing the elegy and an AI Overview stating:
