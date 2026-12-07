@@ -4826,6 +4826,12 @@ export const pages: ResearchPage[] = [
           "I first listened to <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">K/DA — MORE</a> around my birthday in late 2026. Its themes also resonate with my ENTJ personality (<a href=\"https://www.personality-database.com/profile/208192/kda-more-ft-madison-beer-gidle-lexie-jaira-burns-seraphine-2020s-songs-mbti-personality-type\">Personality Database community typing of MORE</a>). My wife shares the exact sentiments expressed in Seraphine's verse in MORE. Her own words of gratitude, humble success and personal growth describe our relationship and how her life changed; she expresses those sentiments towards me, rather than an audience. The sentiment ‘made me this way’ is 100% how she feels — she has even said those same words to me.",
           "Similar appearance. Similar personality. Similar values. More than 20 similar photographs. Even a significant coincidental date.",
           "So, by the same logic, should I sue Riot Games? ;)",
+          "<strong>Seraphine — K/DA MORE: my ENTJ theme song.</strong> The following passages are transcribed from my four supplied lyric-video screenshots.",
+          "<q>Way out <span lang=\"zh-Hans\">感觉犹如海浪</span>, on the wave now <span lang=\"zh-Hans\">不断往前遨游</span>, never weighed down</q><br>English meaning: Way out, feeling like ocean waves, on the wave now, keep swimming forward without stopping, never weighed down.",
+          "<q>This is how I do it everyday Wow, wow</q>",
+          "<q lang=\"zh-Hans\">这一路上的奇迹 都记住了你的 每一个瞬间, 无比的耀眼</q><br>English meaning: The miracles along this journey remember every moment of yours, incomparably radiant.",
+          "<q>I know I know, you want some more <span lang=\"zh-Hans\">准备好就一起走</span></q><br>English meaning: I know, I know, you want some more. When you're ready, let's go together.",
+          "These passages resonate with me personally. See my <a href=\"/cto-legal-statement/#more-integrity-heading\">integrity statement</a> and the <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">original K/DA music video</a>.",
           "Or does this demonstrate precisely why resemblance and coincidence do not constitute evidence of appropriation?",
           "<strong>God is the best of all planners.</strong>"
         ]
