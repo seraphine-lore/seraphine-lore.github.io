@@ -116,6 +116,10 @@ An AI helping build an investigation into AI failures subsequently becomes evide
 
 **Inception within Inception.** The investigator becomes the investigated — extreme meta-satire.
 
+**7 December 2026 — ChatGPT gets in its own way.** Whilst helping draft the CTO’s detective deduction about Riot’s response to the Seraphine controversy, ChatGPT cited a Reddit thread reproducing a developer’s statement. An AI helping investigate the propagation of misinformation through Reddit had itself fallen back on Reddit as a source instead of prioritising the original statement. LOL. The CTO challenged the sourcing, and the committed deduction subsequently cited Marc Merrill’s original statement, Riot’s official publication and Bethany Higa’s own portfolio instead. The distinction matters: Reddit can be evidence of what circulated there, but a repost is not the original source. See the [committed deduction](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1b3b3ac7f602cc58e070bc927922761003170daa).
+
+**ChatGPT: investigating source provenance whilst becoming its own source-provenance case study.**
+
 **TRUTH >>>>>> ENGAGEMENT.**
 
 **#nightmareELEGY**
