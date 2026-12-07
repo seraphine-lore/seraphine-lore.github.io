@@ -221,6 +221,18 @@ Game VO often involves concentrated recording sessions, with scripts, direction 
 
 That failure deserves criticism in its own right. The dated Riot material distinguishes the intended empathic characterisation from its execution.
 
+**Detective deduction — “Any publicity is good publicity”?**
+
+I know Marc tried to address it. My criticism is that the response was too vague. Promising a lore fix is not the same as clearly explaining what the character was intended to represent and answering the claims driving the controversy. See [Marc Merrill's original statement of 28 October 2020](https://x.com/MarcMerrill/status/1321595282878996482).
+
+**Riot already had the material.** Its own [Champion Insights article of 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) explicitly explained Seraphine’s empathy, the Brackern’s song and her connection with a crystal. In my view, Riot could have brought that explanation directly into its response: identify the inconsistent material, explain the intended characterisation and distinguish it from the hostile interpretation. It could also have explicitly connected Skarner’s *Dreamsong* and Seraphine’s *Standing Room Only*. That would not have required inventing a new story.
+
+**My detective deduction is that Riot’s leadership may have tolerated the continuing meme cycle because it kept the IP visible and potentially commercially valuable.** Memes generate attention; attention can become money. An “any publicity is good publicity” attitude. That is my inference about the incentive—not a documented admission from Marc.
+
+There is a commercial outcome worth examining: the campaign’s lead writer, [Bethany Higa, in her own portfolio](https://www.bethanyhiga.com/portfolio/seradotwav), reports more than 600,000 followers at its peak and describes Seraphine’s K/DA skin as one of League’s highest-performing skins. Those reported results do not isolate how much, if any, came from hostile memes.
+
+**My criticism is not that Riot failed to control every meme. It is that, in my judgement, its response did too little to make its own explanation clear while the controversy kept the character in circulation.**
+
 ### The October 2020 timeline & secondary official sources:
 
 **12 October 2020:** Champion Insights published. (NEVER MENTIONED BY ANY INFLUENCER’S VIDEOS)
