@@ -6,7 +6,7 @@ HUNTtheTRUTH — not the individual.
 
 A decentralised framework for voluntary research and constructive public discussion.
 
-**Financial transparency — 6 November to 6 December 2026:** £324.42 in recorded personal purchase payments across 21 transactions. [OSINT integrity and expenditure register](public/OSINT/integrity/manifest.json) · [Redacted receipt-index ZIP](https://seraphine-lore.github.io/OSINT/integrity/expenses-redacted.zip). The original 33-file receipt archive is retained privately, with its SHA-256 recorded in the register.
+**Financial transparency — 6 November to 7 December 2026:** £362.91 in recorded personal purchase payments across 22 transactions. [OSINT integrity and expenditure register](public/OSINT/integrity/manifest.json) · [Redacted receipt-index ZIP](https://seraphine-lore.github.io/OSINT/integrity/expenses-redacted.zip). The original 33-file receipt archive (6 November–6 December) is retained privately, with its SHA-256 recorded in the register. The additional 7 December PDB purchase (£38.49, including £6.42 VAT) is recorded separately in the same register.
 
 **Additional expenditure — approximately £33 (CTO personal statement):** During the investigation, I experienced severe insomnia alongside repeated gaslighting by Google AI / Gemini. I incurred additional medication costs to help with insomnia. [Google AI conversation](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [OSINT conversation record](public/OSINT/seo/2026-12-06-google-ai-shared-conversation.md).
 

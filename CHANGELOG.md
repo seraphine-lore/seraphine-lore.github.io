@@ -2,6 +2,10 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-07
+
+- Record a further £38.49 PDB purchase (5,500 coins, including £6.42 VAT), bringing recorded purchase payments to £362.91 across 22 transactions. Publish only redacted transaction details; preserve the original receipt archive and its checksum.
+
 ## v0.9.1 — Patch (6 December 2026)
 
 ### Branding and UX

@@ -36,23 +36,23 @@
     "currency": "GBP",
     "period": {
       "from": "2026-11-06",
-      "to": "2026-12-06"
+      "to": "2026-12-07"
     },
     "archive": {
       "filename": "Google-Play-and-X-receipts_2026-11-06_to_2026-12-06.zip",
       "bytes": 49799,
       "sha256": "4d339b0fbaf48ca6da2fa9a55e588a76a57a834d4c7dce025e91f28a063a855d",
       "files": 33,
-      "publication": "Private originals; public aggregate only"
+      "publication": "Private originals; public aggregate only. Original archive covers 6 November to 6 December 2026; supplemental receipt recorded separately."
     },
-    "purchase_count": 21,
-    "receipt_face_value": 325.61,
-    "recorded_payment_total": 324.42,
+    "purchase_count": 22,
+    "receipt_face_value": 364.1,
+    "recorded_payment_total": 362.91,
     "items": [
       {
         "service": "PDB",
-        "count": 11,
-        "amount": 169.66
+        "count": 12,
+        "amount": 208.15
       },
       {
         "service": "ChatGPT",
@@ -100,6 +100,22 @@
         "status": "CTO-reported approximate expenditure; recorded separately from receipt-backed purchases",
         "context": "CTO personal statement: During the investigation, I experienced severe insomnia alongside repeated gaslighting by Google AI / Gemini. I incurred additional medication costs to help with insomnia.",
         "reference": "https://share.google/aimode/0BDNv2yzrcPUD2Ir3"
+      }
+    ],
+    "supplemental_receipts": [
+      {
+        "date": "2026-12-07",
+        "time": "00:05:16 GMT+8",
+        "supplier": "Google Commerce Limited",
+        "service": "PDB",
+        "description": "5,500 coins (Pdb: Personality & Friends)",
+        "currency": "GBP",
+        "net_amount": 32.07,
+        "vat": 6.42,
+        "amount": 38.49,
+        "source": "Supplied Google Play order receipt (email text)",
+        "publication": "Redacted transaction summary only; private original retained",
+        "status": "Receipt reports purchase; project allocation and bank settlement not independently established"
       }
     ]
   }
