@@ -4814,6 +4814,7 @@ export const pages: ResearchPage[] = [
         "points": [
           "Both ENFP, as a personal comparison.",
           "Both share the underlying belief expressed in <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus\">Heartsong Seraphine's lore</a>: responding to cruelty with kindness and choosing hope.",
+          "My wife has experienced workplace bullying and difficult experiences in her life. Meanwhile, I have observed what I consider attention farming around the fictional Seraphine IP. Yet my wife continues to believe that every person is kind deep down. I cannot share that belief to the same extent; in this respect, we are opposites. As <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus\">Heartsong Seraphine's lore</a> puts it: <q>When the world was cruel, Seraphine was kind. When her heart grew heavy, she chose to hope.</q> That is the personal parallel I see in her.",
           "My wife shares her birthday with a significant date in October associated with Seraphine. (Specific date REDACTED for privacy.)",
           "The investigator reports more than 20 photographs on social media, taken across multiple years, that coincidentally resemble photographs from @seradotwav. They were taken independently, without prior knowledge of that account on my part."
         ]
