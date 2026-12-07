@@ -1,14 +1,13 @@
 {
-  "asset": "seraphine-childhood-dreams.webp",
-  "description": "Childhood Dreams cover artwork cropped from the investigator-supplied YouTube search screenshot.",
-  "source_filename": "1000329583.png",
-  "source_dimensions": { "width": 709, "height": 1536 },
-  "source_sha256": "23373b8625486863ddf0833dfb58cae214fd091ab46f9dd628a21352dd5e06f3",
-  "crop_pixels": { "left": 156, "top": 227, "right_exclusive": 555, "bottom_exclusive": 626 },
-  "processing": "Cropped the first result's cover artwork, removing the surrounding phone and YouTube interface; encoded as WebP quality 75. No generative editing or changes to the artwork.",
-  "output_dimensions": { "width": 399, "height": 399 },
-  "output_bytes": 16056,
-  "output_sha256": "18c1c5d330f2d5745b713bee71d7b20926239fc4cb9d24f50c29c7f7618401f5",
+  "asset": "seraphine-childhood-dreams.jpg",
+  "description": "Full YouTube search screenshot uploaded by the investigator, replacing the previous cropped artwork.",
+  "processing": "Original repository-uploaded JPEG bytes retained without cropping, re-encoding or alteration. File extension corrected to match the JPEG signature.",
+  "output_dimensions": {
+    "width": 945,
+    "height": 2048
+  },
+  "output_bytes": 149247,
+  "git_blob_sha1": "ff511b98d5c4e1bf445013f72a872797fa1aae5c",
   "listening_link": "https://www.youtube.com/watch?v=2y9nE6E1cow",
-  "listening_link_source": "Childhood Dreams, Seraphine - Topic; the published description credits Seraphine and Jasmine Clarke, with Absofacto among the producers. The artwork displayed here is from the supplied screenshot, not a downloaded video thumbnail."
+  "listening_link_source": "Childhood Dreams, Seraphine - Topic; published credits include Jasmine Clarke and Absofacto."
 }

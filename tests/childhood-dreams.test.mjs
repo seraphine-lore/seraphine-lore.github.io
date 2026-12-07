@@ -28,18 +28,17 @@ test('the existing warning, closed disclosure and both archived exhibits remain'
 
 test('the uploaded Childhood Dreams artwork matches its recorded checksum', () => {
   const metadata = JSON.parse(read('public/images/seraphine-childhood-dreams.source.json'));
-  const image = readFileSync(new URL('../public/images/seraphine-childhood-dreams.webp', import.meta.url));
-  assert.equal(image.subarray(0, 4).toString(), 'RIFF');
-  assert.equal(image.subarray(8, 12).toString(), 'WEBP');
+  const image = readFileSync(new URL('../public/images/seraphine-childhood-dreams.jpg', import.meta.url));
+  assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255]);
   assert.equal(image.length, metadata.output_bytes);
-  assert.equal(createHash('sha256').update(image).digest('hex'), metadata.output_sha256);
-  assert.match(childhood, /images\/seraphine-childhood-dreams\.webp/);
+  assert.equal(createHash('sha1').update(`blob ${image.length}\0`).update(image).digest('hex'), metadata.git_blob_sha1);
+  assert.match(childhood, /images\/seraphine-childhood-dreams\.jpg/);
 });
 
 test('the artwork has responsive sizing, accessible text and an intentional listening link', () => {
-  assert.match(childhood, /width="399" height="399"/);
-  assert.match(childhood, /alt="Childhood Dreams cover artwork[^"\n]+"/);
-  assert.match(childhood, /width: min\(100%, 399px\)/);
+  assert.match(childhood, /width="945" height="2048"/);
+  assert.match(childhood, /alt="YouTube search screenshot[^"\n]+"/);
+  assert.match(childhood, /width: min\(100%, 445px\)/);
   assert.match(childhood, /height: auto/);
   assert.match(childhood, /:focus-visible/);
   assert.match(childhood, /https:\/\/www\.youtube\.com\/watch\?v=2y9nE6E1cow/);
