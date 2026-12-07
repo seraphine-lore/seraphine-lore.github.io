@@ -1,0 +1,26 @@
+---
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+const videoUrl = 'https://www.youtube.com/watch?v=2y9nE6E1cow';
+---
+<section class="childhood-dreams" aria-labelledby="childhood-dreams-heading">
+  <h2 id="childhood-dreams-heading">Seraphine — Childhood Dreams</h2>
+  <figure>
+    <a class="childhood-artwork" href={videoUrl} target="_blank" rel="noopener noreferrer" aria-label="Listen to Childhood Dreams by Seraphine on YouTube">
+      <img src={root + 'images/seraphine-childhood-dreams.webp'} width="399" height="399" alt="Childhood Dreams cover artwork showing Seraphine as a child holding a blue guitar." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>
+      <span>Jasmine Clarke · Absofacto</span>
+      <a href={videoUrl} target="_blank" rel="noopener noreferrer">Listen on YouTube</a>
+    </figcaption>
+  </figure>
+</section>
+<style>
+  .childhood-dreams { max-width: 640px; margin: 1.5rem auto 0; text-align: center; }
+  .childhood-dreams h2 { margin: 0 0 1rem; font-family: var(--serif); font-size: clamp(1.4rem, 4vw, 2rem); color: var(--gold-pale); }
+  .childhood-dreams figure { margin: 0; }
+  .childhood-artwork { display: block; width: min(100%, 399px); margin-inline: auto; }
+  .childhood-artwork img { display: block; width: 100%; height: auto; }
+  .childhood-dreams figcaption { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem 1rem; margin-top: .65rem; font-size: .9rem; line-height: 1.5; }
+  .childhood-dreams a { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
+  .childhood-dreams a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+</style>
