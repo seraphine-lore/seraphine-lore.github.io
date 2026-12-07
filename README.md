@@ -21,7 +21,7 @@ A decentralised framework for voluntary research and constructive public discuss
 >
 > [The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat](https://m.youtube.com/watch?v=jIYBod0ge3Y&pp=ygUGTWdzIDIg)
 >
-> **INVESTIGATION SUBJECT: FAKE NEWS, AI PROPAGATION AND THE NORMALISATION OF PARASOCIAL HATRED AND MISOGYNY TOWARDS A [FICTIONAL TEENAGE GIRL](https://x.com/seradotwav) — AND THE HARASSMENT OF REAL PLAYERS.** [Dated player harassment and sexism reports](https://seraphine-lore.github.io/seraphine-misogyny/).
+> **INVESTIGATION SUBJECT: FAKE NEWS, AI PROPAGATION AND THE NORMALISATION OF PARASOCIAL HATRED AND MISOGYNY TOWARDS A [FICTIONAL TEENAGE GIRL](https://x.com/seradotwav) — AND THE HARASSMENT OF REAL PLAYERS, INCLUDING SAFEGUARDING CONCERNS FOR MINORS.** [Dated player harassment and sexism reports](https://seraphine-lore.github.io/seraphine-misogyny/).
 >
 > **P1 — CTO BREAKTHROUGH: AI DOWNSTREAM DATA FIXES IN PROGRESS · 6 December 2026, 12:41 (device time)**
 >
@@ -422,6 +422,8 @@ In its subsequent reply, Claude acknowledges that it described the feedback mech
 
 ### The teenage audience — parasocial marketing, monetisation and the duty to apply the same standard
 
+**CHILD SAFEGUARDING CONCERNS:** Teenage audiences include MINORS. The exact ages of individual viewers and affected players are not established.
+
 The concern about vulnerable teenage audiences was explicitly raised by TBSkyen himself in his [12 October 2020 video, *Let's think out loud about Seraphine and what she's selling for 28 minutes*](https://seraphine-lore.github.io/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/) (approximately 147,639 recorded views). The original spoken transcript supplies a particularly revealing comparison between his predictions of corporate exploitation, his own commercial model and his later acknowledgement of actual abusive comments.
 
 **12 October 2020 — the stated commercial mechanism (07:53–07:58):**
@@ -456,7 +458,7 @@ At **26:03–26:23**, he expressly acknowledges that Seraphine never directly as
 
 **The central irony:** If the vulnerability of a hypothetical 13-year-old was sufficient reason to scrutinise Riot's commercial storytelling, the same concern for young audiences should also apply to influential creators' own emotionally charged commentary. A teenager who enjoyed [@seradotwav](https://x.com/seradotwav), [K/DA's music](https://www.youtube.com/watch?v=3VTkBuxU4yk) or playing [Seraphine](https://www.leagueoflegends.com/en-us/champions/seraphine/) was entitled to enjoy those things without facing [bullying](https://seraphine-lore.github.io/seraphine-player-harassment/), [sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/) or pressure to accept [an inaccurate account of the character](https://seraphine-lore.github.io/seraphine-original-lore/). The risk of parasocial influence applies to commentators as well as corporate campaigns. The creators' documented concerns about potential exploitation sit alongside their own acknowledged commercial incentives and subsequent accounts of actual community hostility.
 
-The [original 12-video sample](https://seraphine-lore.github.io/seraphine-youtube/) recorded 5,739,260 cumulative views. This establishes the scale of the selected commentary, not the number or ages of distinct viewers. The investigation documents player harassment and the creators' public acknowledgements; it does not establish the number of affected minors or attribute every individual incident to a particular video. Criticism of a marketing campaign does not justify harassment of its audience, and defending young audiences requires factual accuracy as well as scrutiny of commercial practices.
+The [original 12-video sample](https://seraphine-lore.github.io/seraphine-youtube/) recorded 5,739,260 cumulative views. This establishes the scale of the selected commentary, not the number or ages of distinct viewers. The investigation documents player harassment and the creators' public acknowledgements; it does not establish the number of affected MINORS or attribute every individual incident to a particular video. Criticism of a marketing campaign does not justify harassment of its audience, and defending young audiences requires factual accuracy as well as scrutiny of commercial practices.
 
 [Full timestamped cross-examination](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Marketing controversy](https://seraphine-lore.github.io/seraphine-marketing-controversy/) · [Player harassment evidence](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/).
 

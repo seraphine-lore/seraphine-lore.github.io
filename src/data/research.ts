@@ -4616,9 +4616,9 @@ export const pages: ResearchPage[] = [
   {
     "slug": "seraphine-it-that-sings-skarner-custom-skin",
     "title": "It That Sings — Horror Imagery of Seraphine, a Fictional Feminine Teenage Girl",
-    "description": "Seraphine, a fictional feminine late-teen girl: the 2021 horror artwork, its influence on a 2026 custom skin, recorded engagement and concerns for young fans.",
+    "description": "Seraphine, a fictional feminine late-teen girl: the 2021 horror artwork, its influence on a 2026 custom skin, recorded engagement and safeguarding concerns for young fans, including MINORS.",
     "eyebrow": "COMMUNITY CULTURE · JUNE 2021–NOVEMBER 2026",
-    "lead": "More than five years after a horror illustration depicting Seraphine, a fictional, feminine late-teen girl, circulated in 2021, a November 2026 custom Skarner skin incorporated Seraphine’s head into a monstrous model. The developer identified the earlier artwork as a principal reference. The documented relationship between these two publications provides a cultural-propagation case study alongside the investigation’s distinct evidence of harassment of real players, including concerns for teenage girl fans. The League Wiki lists Seraphine as 18; Riot’s public champion profile does not specify a numerical age.",
+    "lead": "More than five years after a horror illustration depicting Seraphine, a fictional, feminine late-teen girl, circulated in 2021, a November 2026 custom Skarner skin incorporated Seraphine’s head into a monstrous model. The developer identified the earlier artwork as a principal reference. The documented relationship between these two publications provides a cultural-propagation case study alongside the investigation’s distinct evidence of harassment of real players, including safeguarding concerns for teenage fans, including MINORS. The League Wiki lists Seraphine as 18; Riot’s public champion profile does not specify a numerical age.",
     "sections": [
       {
         "heading": "June 2021 — horror artwork depicting a fictional feminine teenage girl",
