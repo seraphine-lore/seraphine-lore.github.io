@@ -31,6 +31,7 @@ const posts = [
     "id": "i-made-this-custom-skin-for-skarner-for-halloween-with-a-few-days-of-delay",
     "title": "I made this custom skin for Skarner for Halloween (with a few days of delay)",
     "subreddit": "r/SkarnerMains",
+    "sourceUrl": "https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/",
     "relatedResearchUrl": "/seraphine-it-that-sings-skarner-custom-skin/",
     "captureTime": "13:00",
     "displayedAge": "19d",
@@ -92,6 +93,8 @@ const href = (path: string) => `${root}${path.replace(/^\//, '')}`;
         <p>{post.subreddit} · Captured 2 December 2026 at {post.captureTime} (device time).</p>
         <p><strong>{post.displayedScore} score · {post.displayedComments} comments</strong></p>
         <p>{post.observation}</p>
+        {post.sourceUrl && <p><a href={post.sourceUrl} target="_blank" rel="noopener noreferrer">Original Reddit post</a></p>}
+        {post.id === 'i-made-this-custom-skin-for-skarner-for-halloween-with-a-few-days-of-delay' && <p><a href={href('seraphine-it-that-sings-skarner-custom-skin/')}>Full case study</a> · <a href={href('/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg')} target="_blank" rel="noopener noreferrer">Existing Instagram showcase and engagement screenshot (2 December 2026)</a></p>}
         {post.captures.map(capture => {
           const path = archive + 'public-posts/' + capture.filename;
           return existsSync(resolve(process.cwd(), 'public', path)) && <figure><img src={href(path)} width={capture.width} height={capture.height} alt={post.title + ' — public post and engagement'} loading="lazy" /></figure>;
