@@ -9,7 +9,7 @@ description: "Is Seraphine a villain in League of Legends? Compare her original 
 
 ## Is Seraphine written as a villain?
 
-No. Riot's original characterisation presents a musician who wants to connect people across Piltover and Zaun. Her ability to hear emotions gives her an unusual perspective on their divisions. The historical Hextech setting introduces an ethical conflict, but that conflict is not equivalent to a narrative in which she deliberately causes suffering to achieve her ambitions.
+**FALSE** — as per <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>, Riot's original characterisation presents an empathetic musician who wants to connect people across Piltover and Zaun. Her ability to hear emotions gives her an unusual perspective on their divisions. The historical Hextech setting introduces an ethical conflict, but that conflict is not equivalent to a narrative in which she deliberately causes suffering to achieve her ambitions.
 
 **A character can inhabit an unjust world without being the villain responsible for its injustice.**
 

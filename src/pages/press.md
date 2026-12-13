@@ -51,7 +51,7 @@ The evidence register preserves original captures and source links where availab
 
 ## Intelligence shared with the IPI
 
-On **5 December 2026 at 15:55:52 UTC**, the CTO shared intelligence and seven image exhibits with the Institute of Professional Investigators (IPI), requesting independent review and dissemination amongst its investigators. See the [outgoing correspondence metadata](/OSINT/2026-12-05-ipi-correspondence.md). Key concerns of this investigation are **SEXUAL HARASSMENT OF PLAYERS, COMMUNITY MISOGYNY, PARASOCIAL HATRED AND MINORS SAFEGUARDING**.
+On **5 December 2026 at 15:55:52 UTC**, the CTO shared intelligence and seven image exhibits with the Institute of Professional Investigators (IPI). See the [outgoing correspondence metadata](/OSINT/2026-12-05-ipi-correspondence.md). Key concerns of this investigation are **SEXUAL HARASSMENT OF PLAYERS, COMMUNITY MISOGYNY, PARASOCIAL HATRED AND MINORS SAFEGUARDING**.
 
 ## Media enquiries and editorial accountability
 

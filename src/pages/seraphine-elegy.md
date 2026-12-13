@@ -39,7 +39,7 @@ See [Seraphine DreamSONG](/seraphine-dreamsong/) for the distinct historical and
 
 ## The ELEGY directly contradicts the FALSE NARRATIVE
 
-The accusation that Seraphine is selfish or indifferent towards the Brackern is **OBJECTIVELY WRONG** as a description of Riot's original characterisation. Riot explicitly distinguished the limits of her ability to save the trapped souls from a lack of concern for them in [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020. Her ELEGY expresses grief and remembrance. The FALSE NARRATIVE omits the very official lore that directly contradicts its premise.
+**FALSE** — as per <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>, Seraphine cares for the trapped Brackern despite the limits of her ability to save them. Her ELEGY expresses grief and remembrance, not indifference. The accusation of selfishness or indifference is **OBJECTIVELY WRONG** as a description of Riot's original characterisation. The FALSE NARRATIVE omits the official lore that directly contradicts its premise.
 
 The [historical audio corrections](/seraphine-audio-trivia/) document the voice-over controversy. Vocal delivery does not reverse the meaning of the ELEGY or erase Riot's original narrative evidence.
 

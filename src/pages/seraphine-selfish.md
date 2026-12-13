@@ -9,7 +9,7 @@ description: "Is Seraphine selfish? Examine Riot's original October 2020 charact
 
 ## No — ambition is not selfishness
 
-The categorical accusation that Seraphine cares only about herself is **OBJECTIVELY WRONG** as a description of Riot's original October 2020 characterisation. Her musical ambition serves her desire to connect with and uplift others. Riot explicitly establishes her concern for the trapped Brackern. The FALSE NARRATIVE omits this decisive context.
+**FALSE** — as per <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>, Seraphine's musical ambition serves her desire to connect with and uplift others. Riot explicitly establishes her concern for the trapped Brackern. The claim that she cares only about herself is **OBJECTIVELY WRONG** as a description of her original characterisation. The FALSE NARRATIVE omits this decisive context.
 
 **A microphone is not evidence of selfishness. Neither is an audience.**
 

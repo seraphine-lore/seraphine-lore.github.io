@@ -60,6 +60,6 @@ Skarner's later rework changed the Brackern and Hextech narrative framework. Tha
 - [Is Seraphine a sociopath?](/seraphine-sociopath/)
 - [Is Seraphine a psychopath?](/seraphine-psychopath/)
 
-The claim that Riot's original narrative depicts Seraphine as an indifferent, malicious character is **OBJECTIVELY WRONG**. The official developer explanation establishes empathy and concern for the trapped Brackern. The FALSE NARRATIVE omits that evidence; the ethical conflict of Hextech does not reverse it.
+**FALSE** — as per <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>, Seraphine cares for the trapped Brackern and seeks to uplift others. The claim that Riot's original narrative depicts her as indifferent or malicious is **OBJECTIVELY WRONG**. The FALSE NARRATIVE omits that evidence; the ethical conflict of Hextech does not reverse it.
 
 - [Is Seraphine a villain?](/seraphine-villain/)

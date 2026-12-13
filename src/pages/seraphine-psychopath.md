@@ -7,7 +7,7 @@ description: "Is Seraphine a psychopath? No: Riot's original 2020 lore establish
 
 **#nightmareELEGY**
 
-**No.** Riot Games' original documented characterisation of Seraphine does not support the psychopath label. Her empathy, concern for struggling people and attempts to communicate through music are central to the original narrative.
+**FALSE** — as per <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>, empathy, concern for others and musical connection are central to Seraphine's original characterisation. The accusation of indifference contradicts the official lore.
 
 The accusation that Seraphine is indifferent to the Brackern contradicts Riot's official developer explanation. A more dramatic label cannot turn that FALSE NARRATIVE into canon.
 

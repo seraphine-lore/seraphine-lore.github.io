@@ -50,7 +50,7 @@ The [influencer evidence matrix](/seraphine-sociopath/) documents omissions of t
 
 ## Conclusion
 
-The accusation that Seraphine perpetrated the attack on Skarner's family is **OBJECTIVELY WRONG**. Skarner's original biography identifies the human thieves responsible; Riot's 12 October 2020 developer article establishes Seraphine's empathy and concern for the trapped souls. The separate ethical question of Hextech use does not transfer responsibility for the original attack to Seraphine.
+The accusation that Seraphine perpetrated the attack on Skarner's family is **FALSE** — as per <a href="https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html" target="_blank" rel="noopener noreferrer">Skarner's original Riot biography (12 May 2016, contemporary archive)</a>, human crystal thieves perpetrated the attack, not Seraphine. <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a> establishes her empathy and concern for the trapped souls. The separate ethical question of Hextech use does not transfer responsibility for the original attack to Seraphine.
 
 ## Related questions
 

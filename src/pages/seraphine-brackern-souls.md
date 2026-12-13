@@ -69,7 +69,7 @@ Criticism of the writing should compare both sides of that narrative evidence. P
 
 ## Verdict — does Seraphine exploit Brackern souls?
 
-The claim that Seraphine is indifferent to the suffering of the Brackern is **OBJECTIVELY WRONG** as a description of the original lore. Riot's official developer explanation, her ELEGY and her continuing attempts at communication directly contradict that FALSE NARRATIVE. Her use of Hextech does not erase this evidence of her concern.
+**FALSE** — the claim that Seraphine is indifferent to the suffering of the Brackern directly contradicts <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>. Her ELEGY and her continuing attempts at communication reinforce that official explanation. The FALSE NARRATIVE ignores her concern; her use of Hextech does not erase it.
 
 The later Skarner rework changes the lore framework; read the [historical versus revised continuity comparison](/seraphine-skarner-brackern-retcon/) rather than projecting newer canon backwards into 2020.
 
