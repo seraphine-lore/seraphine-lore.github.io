@@ -418,7 +418,23 @@
       "originalSha256": "59ca1e8ba126e2682454cfb2ddb7aceb312ca96766ca9c3bff7739d4553ec102",
       "sha256": "59ca1e8ba126e2682454cfb2ddb7aceb312ca96766ca9c3bff7739d4553ec102",
       "gitBlobSha": "4bb65c1a658add11e6d84d6e6cda9d4289f8ef12",
-      "sourceNote": "Original supplied WebP bytes, preserved unchanged. The screenshot shows the platform's filter-removal notice but does not identify the specific rule or filter trigger. The full post permalink is not visible."
+      "sourceNote": "Original supplied WebP bytes, preserved unchanged. The screenshot shows the platform's filter-removal notice but does not identify the specific rule or filter trigger. The investigator subsequently supplied the post share URL.",
+      "sourceUrl": "https://www.reddit.com/r/coolgithubprojects/s/69nANGrodc"
+    },
+    {
+      "subreddit": "r/coolgithubprojects",
+      "type": "submission-status-observation",
+      "sourceUrl": "https://www.reddit.com/r/coolgithubprojects/s/xW5NqDCVZN",
+      "relatedSubmissionUrl": "https://www.reddit.com/r/coolgithubprojects/s/69nANGrodc",
+      "captureDate": "2026-12-14",
+      "deviceTime": "01:17",
+      "displayedAge": "1m",
+      "displayedViews": 9,
+      "displayedScore": 1,
+      "displayedCommentCount": 0,
+      "title": "SERAPHINE-LORE: An Astro-powered investigation into SIX years of League of Legends misinformation — even Wikipedia omitted official lore, AI retrieval now amplifies FALSE NARRATIVES, SEO contamination | 155 research pages, 11 languages, first-page Google visibility achieved",
+      "observation": "The second submission appears in the supplied profile screenshot with nine views and no visible removal indicator at capture. Its subsequent moderation status is not established.",
+      "sourceNote": "Investigator supplied the share URL and profile screenshot. No new image binary published in this update."
     }
   ]
 }
