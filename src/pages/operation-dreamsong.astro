@@ -48,7 +48,7 @@ const posts = [
         "originalSha256": "d9cd63cf9267995785a5cc4aa6d96f3172e6b6ccfc365f81f87a142fc8f3e7dc",
         "sha256": "5116168d624b71e28700e05d72728ebd4d65992aa23336e68d757355e30d9798",
         "sourceNote": "Cropped to the public post and displayed engagement.",
-        "uploadStatus": "pending"
+        "uploadStatus": "optional archival preservation — not required for publication"
       }
     ]
   }
@@ -94,7 +94,7 @@ const href = (path: string) => `${root}${path.replace(/^\//, '')}`;
         <p><strong>{post.displayedScore} score · {post.displayedComments} comments</strong></p>
         <p>{post.observation}</p>
         {post.sourceUrl && <p><a href={post.sourceUrl} target="_blank" rel="noopener noreferrer">Original Reddit post</a></p>}
-        {post.id === 'i-made-this-custom-skin-for-skarner-for-halloween-with-a-few-days-of-delay' && <p><a href={href('seraphine-it-that-sings-skarner-custom-skin/')}>Full case study</a> · <a href={href('/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg')} target="_blank" rel="noopener noreferrer">Existing Instagram showcase and engagement screenshot (2 December 2026)</a></p>}
+        {post.id === 'i-made-this-custom-skin-for-skarner-for-halloween-with-a-few-days-of-delay' && <div><p><a href={href('seraphine-it-that-sings-skarner-custom-skin/')}>Full case study</a></p><figure><a href="https://www.instagram.com/legacyforgeskins/" target="_blank" rel="noopener noreferrer"><img src={href('OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg')} alt="Legacy Forge Skins Instagram showcase of It That Sings" loading="lazy" /></a><figcaption>Instagram showcase, captured 2 December 2026 — the same custom skin shown in the README. Reddit engagement figures above refer to the original Reddit post.</figcaption></figure></div>}
         {post.captures.map(capture => {
           const path = archive + 'public-posts/' + capture.filename;
           return existsSync(resolve(process.cwd(), 'public', path)) && <figure><img src={href(path)} width={capture.width} height={capture.height} alt={post.title + ' — public post and engagement'} loading="lazy" /></figure>;
