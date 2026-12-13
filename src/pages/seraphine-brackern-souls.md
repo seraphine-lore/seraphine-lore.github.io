@@ -69,7 +69,7 @@ Criticism of the writing should compare both sides of that narrative evidence. P
 
 ## Verdict — does Seraphine exploit Brackern souls?
 
-The original story places her inside an ethically compromised technological society. Her use of Hextech deserves scrutiny, but the original developer explanation, her elegy and her continuing attempts at communication contradict the simplistic portrayal of a singer indifferent to the suffering of a soul.
+The claim that Seraphine is indifferent to the suffering of the Brackern is **OBJECTIVELY WRONG** as a description of the original lore. Riot's official developer explanation, her ELEGY and her continuing attempts at communication directly contradict that FALSE NARRATIVE. Her use of Hextech does not erase this evidence of her concern.
 
 The later Skarner rework changes the lore framework; read the [historical versus revised continuity comparison](/seraphine-skarner-brackern-retcon/) rather than projecting newer canon backwards into 2020.
 

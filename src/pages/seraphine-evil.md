@@ -60,6 +60,6 @@ Skarner's later rework changed the Brackern and Hextech narrative framework. Tha
 - [Is Seraphine a sociopath?](/seraphine-sociopath/)
 - [Is Seraphine a psychopath?](/seraphine-psychopath/)
 
-The original narrative supports an empathetic character facing a morally complicated world. Criticism of that world's technology and Riot's execution remains legitimate; the categorical accusation of evil is not supported by the examined characterisation.
+The claim that Riot's original narrative depicts Seraphine as an indifferent, malicious character is **OBJECTIVELY WRONG**. The official developer explanation establishes empathy and concern for the trapped Brackern. The FALSE NARRATIVE omits that evidence; the ethical conflict of Hextech does not reverse it.
 
 - [Is Seraphine a villain?](/seraphine-villain/)

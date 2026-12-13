@@ -9,7 +9,7 @@ description: "Is Seraphine a psychopath? No: Riot's original 2020 lore establish
 
 **No.** Riot Games' original documented characterisation of Seraphine does not support the psychopath label. Her empathy, concern for struggling people and attempts to communicate through music are central to the original narrative.
 
-The accusation that she knowingly exploits the Brackern deserves examination. A more dramatic label does not make that accusation any more accurate.
+The accusation that Seraphine is indifferent to the Brackern contradicts Riot's official developer explanation. A more dramatic label cannot turn that FALSE NARRATIVE into canon.
 
 ## Psychopath or sociopath? A different word is not new evidence
 
@@ -34,7 +34,7 @@ The [original biography](/seraphine-champion-biography/) of 13 October 2020 plac
 | <span data-nosnippet="">Public performance proves that she only cares about herself.</span> | The original biography gives her a motivation centred on helping others and bridging divisions. |
 | <span data-nosnippet="">The disputed voice line is the whole story.</span> | The [historical dialogue and biography revisions](/seraphine-lore-changes/) need to be assessed alongside the pre-release developer explanation. |
 
-Criticism of the Hextech premise and of Riot's inconsistent narrative execution remains legitimate. The failure is turning those criticisms into a definitive personality label whilst disregarding the contrary material.
+The historical Hextech premise does not establish the psychopath characterisation. Riot's primary sources establish her empathy and concern for the trapped souls; the accusation omits the very evidence that contradicts it.
 
 ## Why was the original explanation sidelined?
 
@@ -52,4 +52,4 @@ A widely repeated interpretation does not become primary-source evidence merely 
 - [Champion Insights source examination](/seraphine-champion-insights/) — the official developer evidence.
 - [Primary-source archive](/primary-source-archive/) — historical evidence and provenance.
 
-The psychopath characterisation fails when measured against the actual story. This is a literary assessment, not a clinical diagnosis.
+The psychopath label is **OBJECTIVELY WRONG** as a description of Riot's documented original characterisation. Its premise of indifference contradicts the official lore.

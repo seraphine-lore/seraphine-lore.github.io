@@ -13,7 +13,7 @@ An elegy is an expression of grief or remembrance, especially for the dead. In S
 
 The original dialogue explicitly includes the words **“All I can do is sing their elegy.”** See the [historical voice-over record](/seraphine-voice-lines/) and [League Wiki audio archive](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio) for the context and recordings.
 
-That choice of word matters. Mourning another's suffering and being responsible for causing it are distinct propositions. The limited agency expressed by the line should be considered alongside the developer's explanation of what Seraphine can and cannot do.
+The ELEGY expresses mourning for the Brackern. Mourning their suffering does not make Seraphine responsible for causing it. Riot's original developer explanation establishes the limits of her ability to intervene.
 
 ## The biography — 29 October 2020
 
@@ -37,11 +37,11 @@ The comparison is not an assertion that the two characters met, that the elegy p
 
 See [Seraphine DreamSONG](/seraphine-dreamsong/) for the distinct historical and communication-focused analysis and [Skarner DreamSONG](/skarner-dreamsong/) for the original story and its unnamed survivor.
 
-## Intended meaning versus vocal delivery
+## The ELEGY directly contradicts the FALSE NARRATIVE
 
-A cheerful vocal delivery can reasonably be criticised when the subject is grief. That contrast was part of the launch-era controversy and is discussed in the [historical audio corrections](/seraphine-audio-trivia/). Criticism of Riot’s execution cannot erase the meaning of elegy or the published characterisation surrounding it.
+The accusation that Seraphine is selfish or indifferent towards the Brackern is **OBJECTIVELY WRONG** as a description of Riot's original characterisation. Riot explicitly distinguished the limits of her ability to save the trapped souls from a lack of concern for them in [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020. Her ELEGY expresses grief and remembrance. The FALSE NARRATIVE omits the very official lore that directly contradicts its premise.
 
-Criticise the voice-over for its inconsistent delivery. Test accusations of selfishness or indifference against the complete characterisation, including the passages that contradict them.
+The [historical audio corrections](/seraphine-audio-trivia/) document the voice-over controversy. Vocal delivery does not reverse the meaning of the ELEGY or erase Riot's original narrative evidence.
 
 ## From musical mourning to empathy
 

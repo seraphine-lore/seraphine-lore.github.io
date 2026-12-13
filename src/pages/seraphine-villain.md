@@ -31,11 +31,11 @@ Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news
 
 The [Brackern souls analysis](/seraphine-brackern-souls/) examines the technology and its ethical implications. The [Skarner family fact-check](/seraphine-killed-skarners-family/) addresses responsibility for the original attack, and the [hearing the Brackern article](/seraphine-hears-the-brackern/) examines communication and understanding.
 
-## A writing problem is not necessarily a villain reveal
+## The FALSE NARRATIVE contradicts Riot's original characterisation
 
-The cheerful delivery of the original Skarner interaction clashes with its subject of loss and deserves criticism. The [audio trivia article](/seraphine-audio-trivia/) records the relevant developer context and subsequent Wiki corrections. A listener may find the delivery insensitive without concluding that the writers intended a secretly malicious character.
+The claim that Riot wrote Seraphine as an indifferent or malicious villain is **OBJECTIVELY WRONG**. [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) establishes empathy as central to her character and explicitly distinguishes the limits of her ability to rescue the Brackern from indifference. The [audio trivia article](/seraphine-audio-trivia/) records the original Skarner interaction, developer context and subsequent Wiki corrections.
 
-A stronger version of the criticism asks whether the story adequately confronts the contradiction between Seraphine's empathy and her use of Hextech. That is a worthwhile narrative question. It is not answered by attaching a villain label and ignoring the material that complicates it.
+The ethical conflict surrounding Hextech does not establish a villainous motive. Omitting Riot's explanation of Seraphine's concern for the Brackern substitutes a FALSE NARRATIVE for the original characterisation.
 
 ## Consistent comparisons
 

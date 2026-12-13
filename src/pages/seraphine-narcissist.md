@@ -9,7 +9,7 @@ description: "Is Seraphine a narcissist? Examine the original League of Legends 
 
 ## A stage is not a personality
 
-Is Seraphine a narcissist? The original narrative supplies substantial evidence against that characterisation. She is a performer whose abilities allow her to hear the emotions of others, and whose ambition is to connect people through music. Enjoying attention, wanting an audience and appearing confident on a stage do not, by themselves, establish a fundamentally self-centred character.
+**No.** The original official lore contradicts the categorical narcissist characterisation. She is a performer whose abilities allow her to hear the emotions of others, and whose ambition is to connect people through music. Enjoying attention, wanting an audience and appearing confident on a stage do not, by themselves, establish a fundamentally self-centred character.
 
 **Being the centre of a performance is not the same as believing you are the centre of the universe.**
 
@@ -31,9 +31,9 @@ The original biography, published on 13 October, connects her musical ambitions 
 | Her stage draws attention to her. | Riot's original explanation describes music as a means of connection, not simply personal admiration. |
 | She benefits from Hextech. | The ethics of her technology deserve examination, but do not establish a particular personality or motivation. |
 | She cannot rescue the Brackern. | The original developer article expressly distinguishes her inability to save them from a lack of concern. |
-| Her original dialogue with Skarner sounds insensitive. | That is a genuine criticism of the released voice-over. It does not erase the contradictory characterisation documented in the original sources. |
+| Her original dialogue with Skarner sounds insensitive. | Vocal delivery does not override the original sources' explicit explanation of her empathy and concern. |
 
-The strongest criticism is the tension between her compassionate intentions and her participation in a society built partly on Hextech. Riot's execution of that tension was open to criticism. But a serious critique must confront the evidence of her motivations instead of treating it as irrelevant.
+Her participation in the historical Hextech system does not establish narcissism. Riot's original developer article explains her compassionate motivations and the limits of her ability to rescue the Brackern.
 
 [DreamSONG and the Brackern narrative](/seraphine-helped-brackern-skarner/) · [Six historical biography revisions](/seraphine-lore-changes/).
 
@@ -49,9 +49,7 @@ Influential interpretations can become accepted summaries of lore even when the 
 
 ## The verdict
 
-The original lore does not support the categorical claim that Seraphine's personality is defined by narcissism. Her fame and ambitions are part of the story, but so are empathy, musical connection and concern for others. Treating the former as evidence whilst ignoring the latter is an incomplete character analysis.
-
-**Criticise the writing if the writing fails. Do not mistake the failure of the writing for evidence of a different personality.**
+The categorical claim that narcissism defines Seraphine's personality is **OBJECTIVELY WRONG** as an account of Riot's original characterisation. The official lore establishes empathy, musical connection and concern for others as central to her motivations. The FALSE NARRATIVE selectively foregrounds fame while omitting that primary-source evidence.
 
 ## Related questions
 

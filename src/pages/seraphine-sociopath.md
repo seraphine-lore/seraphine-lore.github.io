@@ -117,7 +117,7 @@ In his [6 January 2022 public thread](https://x.com/NickyBoiYT/status/1478992366
 
 The public discussion should be held to a basic standard: represent the source fairly, distinguish the fictional character from the company's commercial decisions, and correct errors instead of allowing an unsupported moral label to become accepted lore.
 
-**The verdict:** the sociopath characterisation is a remarkably poor reading of Riot's documented original narrative. It mistakes shortcomings in execution for a fundamentally different character and fails to account for the very source whose artwork appears in the critique.
+**The verdict:** the sociopath characterisation is **OBJECTIVELY WRONG** as a description of Riot's documented original narrative. The accusation of indifference directly contradicts Riot's 12 October 2020 explanation of Seraphine's empathy and concern for the Brackern. The FALSE NARRATIVE excludes the relevant narrative context of the very official source whose artwork appears in the critique.
 
 There is nothing sophisticated about dismissing the evidence that contradicts your conclusion. The stronger the accusation, the greater the obligation to read the source in full.
 
