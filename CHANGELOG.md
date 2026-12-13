@@ -2,6 +2,31 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.0.0 — #operation-nightmareELEGY (13 December 2026)
+
+### Research and evidence
+
+- Consolidate 70 development commits into the 169-file monster release ([136e45c](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/136e45c23caed11d95569fc5e639c22298f45ab9)), authored by Scentaraphine while the CTO is off sick. Preserve the existing Git history.
+- Add 61 dedicated research pages addressing FALSE NARRATIVES, community MISOGYNY, SEXUAL HARASSMENT, parasocial hatred, influencer ATTENTION FARMING and MINORS safeguarding.
+- Expand League Wiki corrections, ChatGPT, Claude and Gemini accountability, dated evidence registers, DreamSONG, ELEGY, @seradotwav and musical research.
+- Expand the research directory and shared navigation; the final source audit records 155 reachable content routes, no orphan pages and no unresolved internal destinations. Missing evidence files remain recorded separately.
+
+### Dark Arts of SEO, multilingual navigation and accessibility
+
+- Record the dated top-ten average Google visibility milestone within three days of repository creation, 160% growth in search impressions and 217% growth in generative AI impressions during the recorded comparison.
+- Implement shared JSON-LD across eleven document layouts, reciprocal hreflang, consistent localised homepage research navigation, revised Open Graph metadata and social cards, and updated favicon.
+- Preserve quoted evidence while protecting 76 literal misleading-quotation spans with `data-nosnippet` and targeted table-renderer controls.
+- Improve skip links, keyboard focus, 44px navigation targets, search controls, mobile wrapping and reduced-motion behaviour. Rendered accessibility validation remains outstanding.
+
+### Security and release engineering
+
+- Advance the package version from 0.9.1 to 1.0.0. Upgrade Astro 7.4.13 to 7.4.14 and Sharp 0.34.5 to 0.35.6; retain @astrojs/sitemap 3.7.6. Address the Sharp librsvg advisory GHSA-wq5f-xc86-pv6w.
+- Generate and commit the npm v3 lockfile from the official registry; verify its SHA-256 and a clean `npm ci`.
+- Complete the full npm audit: zero critical, high or low findings; four moderate package findings in the Astro/SVGO/CSS dependency chain remain. Reject npm's proposed breaking Astro 5 downgrade. Preserve the [audit report](docs/npm-audit-2026-12-13.json) and [remediation record](docs/dependency-security-audit-2026-12-13.md).
+- Fix the CI research-navigation test to verify generated video evidence via the YouTube register without disabling existing checks ([15e9487](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/15e948783c498ebde2750b2475242709e80ff73d)).
+- Validate all 107 regression tests, a production build of 156 pages and 125 generated 1200 × 630 social-card PNGs on the isolated [release validation run](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49098308050).
+- Retain the existing Pages deployment, tagged-release workflow and verified backup automation. Live publication is checked separately.
+
 ## 2026-12-07
 
 - Record a further £38.49 PDB purchase (5,500 coins, including £6.42 VAT), bringing recorded purchase payments to £362.91 across 22 transactions. Publish only redacted transaction details; preserve the original receipt archive and its checksum.

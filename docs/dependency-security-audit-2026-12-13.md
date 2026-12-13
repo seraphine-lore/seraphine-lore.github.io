@@ -36,3 +36,24 @@ Sources:
 4. Review full transitive findings and apply only justified updates.
 
 No dependency versions, workflow files or investigation content changed by this audit. The existing CI/CD and scheduled backups remain unchanged. The recommendations are pending compatibility and registry verification.
+
+## Remediation completed — v1.0.0 (13 December 2026)
+
+Validation was performed on the isolated release candidate `8c4814d` in [GitHub Actions run 49098308050](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49098308050). The original source-level audit above is retained as historical evidence.
+
+| Check | Result |
+| --- | --- |
+| Astro | 7.4.14 |
+| Sharp | 0.35.6 |
+| @astrojs/sitemap | 3.7.6 (unchanged) |
+| npm lockfile | v3; 321 dependency entries plus root |
+| Lockfile SHA-256 | `cff558f9cc92cc5590bdb43db6d022e4b2b9d4339782346f08af82123be7e558` |
+| Clean npm ci | Passed |
+| Regression tests after generation | 107 passed, 0 failed |
+| Production build | Passed; 156 pages |
+| Social PNG verification | 125 images, each 1200 × 630 |
+| npm audit | 0 critical, 0 high, 4 moderate, 0 low |
+
+The full registry audit is preserved in [npm-audit-2026-12-13.json](npm-audit-2026-12-13.json). Its four moderate package findings are Astro, SVGO, css-select and css-what, arising from three css-what advisories (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff). Resolved versions: SVGO 4.1.0, css-select 6.0.0, css-what 7.0.0. npm proposes Astro 5.15.9 as a breaking major-version downgrade; this was not applied. The remaining remediation is to monitor upstream compatible patches and assess any overrides separately. No zero-vulnerability claim is made. Workflow permission hardening and immutable action pinning remain deferred.
+
+The isolated validation workflow was not added to the main release; existing deployment, release and backup workflows are unchanged.
