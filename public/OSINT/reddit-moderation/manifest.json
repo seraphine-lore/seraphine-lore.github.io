@@ -394,6 +394,31 @@
       "height": 1536,
       "originalSha256": "cc362820553634a957dd1594a8ce17f8bb2ac654fb2c679f186c053b67d277a2",
       "sourceNote": "Subreddit attributed by submitter; the screenshot shows the Moderators screen but not the community name. Status and tenure are UI labels at capture; they do not establish individual participation in any removal. Aggregate record only; original screenshot retained in the conversation, not republished."
+    },
+    {
+      "filename": "2026-12-14-coolgithubprojects-reddit-filter-removal.webp",
+      "originalFilename": "1000368045.png",
+      "subreddit": "r/coolgithubprojects",
+      "type": "explicit-reddit-filter-removal-notice",
+      "captureDate": "2026-12-14",
+      "deviceTime": "00:58",
+      "displayedAge": "46m",
+      "displayedScore": 0,
+      "displayedCommentCount": 1,
+      "title": "Seraphine Lore: Six years of League of Legends misinformation due to misogyny that contaminated search engines & AI outputs - so I built an Astro web app that reached Google's top 10 in a few days | Wikipedia itself didn't have official sources from Riot Games",
+      "removalNotice": "Sorry, this post was removed by Reddit’s filters.",
+      "observation": "The browser capture explicitly attributes the post removal to Reddit's filters. The post retains one visible comment by its author.",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "bytes": 77170,
+      "path": "public/OSINT/reddit-moderation/2026-12-14-coolgithubprojects-reddit-filter-removal.webp",
+      "uploadStatus": "uploaded",
+      "originalFormat": "WebP",
+      "originalSha256": "59ca1e8ba126e2682454cfb2ddb7aceb312ca96766ca9c3bff7739d4553ec102",
+      "sha256": "59ca1e8ba126e2682454cfb2ddb7aceb312ca96766ca9c3bff7739d4553ec102",
+      "gitBlobSha": "4bb65c1a658add11e6d84d6e6cda9d4289f8ef12",
+      "sourceNote": "Original supplied WebP bytes, preserved unchanged. The screenshot shows the platform's filter-removal notice but does not identify the specific rule or filter trigger. The full post permalink is not visible."
     }
   ]
 }
