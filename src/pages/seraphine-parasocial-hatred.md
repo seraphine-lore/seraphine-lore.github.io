@@ -13,7 +13,7 @@ Why does a fictional musician introduced to League of Legends in October 2020 st
 
 A player is entitled to dislike Seraphine's design, writing, marketing or gameplay. They are equally entitled to enjoy her. Neither preference confers moral superiority over another player. **Disliking a fictional champion does not entitle anyone to mistreat the human being playing her.**
 
-This article examines negative parasocial relationships and anti-fandom as research frameworks for understanding recurring hostility. It complements the [Seraphine player abuse study](/seraphine-player-abuse/) rather than repeating its chronological evidence register.
+Negative parasocial relationships and anti-fandom provide frameworks for examining recurring hostility. The [Seraphine player abuse study](/seraphine-player-abuse/) contains the chronological evidence.
 
 ## What is negative parasocial attachment?
 

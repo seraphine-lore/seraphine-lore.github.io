@@ -46,8 +46,6 @@ Sources: [Riot's champion profile](https://www.leagueoflegends.com/en-us/champio
 
 ## Where facts end and interpretations begin
 
-The distinction matters particularly for a character with different fictional settings and historical revisions.
-
 | Question | Evidence status |
 | --- | --- |
 | Is Seraphine empathetic? | Explicitly documented as a creative objective. |

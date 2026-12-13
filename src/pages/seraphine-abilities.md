@@ -29,7 +29,7 @@ See the [League Wiki ability reference](https://wiki.leagueoflegends.com/en-us/S
 
 **CTO deduction:** In the original 2020 continuity, Seraphine's healing music could plausibly provide relief or healing to the Brackern consciousnesses within nearby Hextech crystals. Her W is an unusually relevant piece of supporting gameplay evidence for that interpretation, because its restorative effect is associated with her music and extends to others around her.
 
-This is not a claim that the game engine treats Hextech crystals as targetable allies. It is an interpretation of what a combat mechanic may represent within the fictional world.
+This deduction concerns the story, not the game’s targeting rules for Hextech crystals.
 
 Consider the evidence together:
 

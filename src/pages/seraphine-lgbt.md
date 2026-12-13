@@ -82,7 +82,7 @@ A player's choice of champion tells us nothing reliable about that player's orie
 
 ## SONG, childhood and safeguarding
 
-This recording belongs to Seraphine's wider musical identity, which includes [Childhood Dreams](/seraphine-childhood-dreams/) and its cover artwork portraying her as a child with a guitar. Her original Runeterra chronology identifies her as 17 in 996 AN ([League Wiki, citing Riot Reav3](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)). That childhood musical identity provides a stark contrast with the [2021 artwork depicting her fictional dismemberment](/seraphine-is-so-pretty/) and its acknowledged reuse as a reference for the [2026 It That Sings custom skin](/seraphine-it-that-sings-skarner-custom-skin/). The [SONG catalogue](/seraphine-songs/) connects this evidence to the investigation of [parasocial hatred](/seraphine-parasocial-hatred/), [community MISOGYNY](/seraphine-misogyny/), [sexual harassment and player abuse research](/seraphine-player-harassment/) and [MINORS safeguarding](/seraphine-child-safeguarding/). These are separate fictional and real-world evidence categories.
+Seraphine’s musical representation also includes [Childhood Dreams](/seraphine-childhood-dreams/) and its cover artwork portraying her as a child with a guitar. Her original Runeterra chronology identifies her as 17 in 996 AN ([League Wiki, citing Riot Reav3](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)). That childhood musical identity provides a stark contrast with the [2021 artwork depicting her fictional dismemberment](/seraphine-is-so-pretty/) and its acknowledged reuse as a reference for the [2026 It That Sings custom skin](/seraphine-it-that-sings-skarner-custom-skin/). The [SONG catalogue](/seraphine-songs/) connects this evidence to the investigation of [parasocial hatred](/seraphine-parasocial-hatred/), [community MISOGYNY](/seraphine-misogyny/), [sexual harassment and player abuse research](/seraphine-player-harassment/) and [MINORS safeguarding](/seraphine-child-safeguarding/). These are separate fictional and real-world evidence categories.
 
 ## Frequently asked questions
 
@@ -108,6 +108,6 @@ The combined material makes a bisexual reading worth taking seriously. It should
 
 Related research: [Original lore](/seraphine-original-lore/) · [Seraphine sexism](/seraphine-sexism/) · [Seraphine player abuse](/seraphine-player-abuse/) · [Seraphine Belle Delphine](/seraphine-belle-delphine/) · [Seraphine accessibility](/seraphine-accessibility/).
 
-**Research scope:** 12 December 2026. Official release metadata, the campaign writer's account, Riot developer articles, game dialogue transcripts and dated community discussions. The recording links and their published chapter descriptions were checked; the audio was not independently auditioned in this environment. No private personal information or new image exhibits are included.
+**Research scope:** 12 December 2026. Official release metadata, the campaign writer's account, Riot developer articles, game dialogue transcripts and dated community discussions. The review covers recording links and published chapter descriptions, not an independent listening review.
 
 [The original @seradotwav campaign — creative intent, representation and community reception](/seraphine-seradotwav/).

@@ -39,9 +39,9 @@ See [Seraphine DreamSONG](/seraphine-dreamsong/) for the distinct historical and
 
 ## Intended meaning versus vocal delivery
 
-A cheerful vocal delivery can reasonably be criticised when the subject is grief. That contrast was part of the launch-era controversy and is discussed in the [historical audio corrections](/seraphine-audio-trivia/). Riot's execution can be criticised without erasing the meaning of the word elegy or the published characterisation surrounding it.
+A cheerful vocal delivery can reasonably be criticised when the subject is grief. That contrast was part of the launch-era controversy and is discussed in the [historical audio corrections](/seraphine-audio-trivia/). Criticism of Riot’s execution cannot erase the meaning of elegy or the published characterisation surrounding it.
 
-The distinction matters particularly when the criticism moves from an inconsistency in the voice-over to accusations of selfishness or indifference. The former concerns how the writing and performance communicate intent. The latter requires an examination of the complete characterisation, including the passages that contradict it.
+Criticise the voice-over for its inconsistent delivery. Test accusations of selfishness or indifference against the complete characterisation, including the passages that contradict them.
 
 ## From musical mourning to empathy
 

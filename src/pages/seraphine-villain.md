@@ -27,13 +27,13 @@ A protagonist is a central figure in a story; an antagonist obstructs another ch
 
 ## Read the original developer explanation
 
-Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October 2020, describes the intended characterisation and the limits of her ability to rescue the Brackern. The distinction matters: a story about a person who cannot resolve a historical injustice is not automatically a story about someone who endorses it.
+Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October 2020, describes the intended characterisation and the limits of her ability to rescue the Brackern. Inability to resolve a historical injustice does not imply endorsement of it.
 
 The [Brackern souls analysis](/seraphine-brackern-souls/) examines the technology and its ethical implications. The [Skarner family fact-check](/seraphine-killed-skarners-family/) addresses responsibility for the original attack, and the [hearing the Brackern article](/seraphine-hears-the-brackern/) examines communication and understanding.
 
 ## A writing problem is not necessarily a villain reveal
 
-The original Skarner interaction can reasonably be criticised for the contrast between its cheerful delivery and the subject of loss. The [audio trivia article](/seraphine-audio-trivia/) records the relevant developer context and subsequent Wiki corrections. A listener may find the delivery insensitive without concluding that the writers intended a secretly malicious character.
+The cheerful delivery of the original Skarner interaction clashes with its subject of loss and deserves criticism. The [audio trivia article](/seraphine-audio-trivia/) records the relevant developer context and subsequent Wiki corrections. A listener may find the delivery insensitive without concluding that the writers intended a secretly malicious character.
 
 A stronger version of the criticism asks whether the story adequately confronts the contradiction between Seraphine's empathy and her use of Hextech. That is a worthwhile narrative question. It is not answered by attaching a villain label and ignoring the material that complicates it.
 

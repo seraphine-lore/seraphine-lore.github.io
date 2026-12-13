@@ -214,7 +214,7 @@ const initial=sampled.filter(v=>v.published.startsWith('2020'));
 const initialTotal=initial.reduce((sum,v)=>sum+v.views,0);
 const indexBody=[
   'A chronological reference map of the YouTube videos examined in HUNTtheTRUTH. Each title links to our own timestamped evidence and primary-source comparison, not to the original YouTube upload. Commercial criticism, lore claims, subsequent revision reviews and later source propagation are distinguished.',
-  '**'+videos.length+' examined videos · '+sampled.length+' in the quantified audience sample · approximately '+sampleTotal.toLocaleString('en-GB')+' cumulative views.** The original '+initial.length+'-video 2020 sample accounts for approximately '+initialTotal.toLocaleString('en-GB')+' views. All 17 examined videos are included in the quantified sample.',
+  '**'+videos.length+' examined videos · '+sampled.length+' in the quantified audience sample · approximately '+sampleTotal.toLocaleString('en-GB')+' cumulative views.** The original '+initial.length+'-video 2020 sample accounts for approximately '+initialTotal.toLocaleString('en-GB')+' views.',
   ...groups.map(([heading,items])=>'## '+heading+'\n\n'+[
     '| Published | Creator | Video and examination | Recorded views | Evidence focus |',
     '| --- | --- | --- | --- | --- |',

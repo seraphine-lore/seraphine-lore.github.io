@@ -11,11 +11,11 @@ description: "A detailed evidence-led investigation of abuse towards Seraphine p
 
 A fictional musician does not queue for League of Legends. A human being does. A fictional character cannot be insulted out of a match, intimidated into changing roles or persuaded that a hobby is no longer worth pursuing. A human being can.
 
-The distinction is fundamental. A player does not inherit the moral responsibility of a fictional character by selecting that character. They do not become responsible for Riot's monetisation decisions, the launch campaign, the original voice-over, the Hextech system or six years of arguments about Runeterra. They are participating in a multiplayer game using an option the developer deliberately made available to them.
+A player does not inherit the moral responsibility of a fictional character by selecting that character. They do not become responsible for Riot's monetisation decisions, the launch campaign, the original voice-over, the Hextech system or six years of arguments about Runeterra. They are participating in a multiplayer game using an option the developer deliberately made available to them.
 
 **If your argument against a champion requires making another player's evening miserable, you have ceased to make an argument about the champion. You are now the problem.**
 
-This article examines the player experience, rather than merely the quality of the lore commentary. It expands the [Seraphine player harassment register](/seraphine-player-harassment/) with eight newly located public discussions, Riot's own intervention records and independent research on gender discrimination in online games. The [broader harassment overview](/seraphine-harassment/) and [misogyny evidence register](/seraphine-misogyny/) remain separate resources.
+The investigation expands the [Seraphine player harassment register](/seraphine-player-harassment/) with eight newly located public discussions, Riot's own intervention records and independent research on gender discrimination in online games. The [broader harassment overview](/seraphine-harassment/) and [misogyny evidence register](/seraphine-misogyny/) remain separate resources.
 
 ## Evidence at a glance
 
@@ -34,9 +34,9 @@ Fifteen distinct Reddit threads are now listed across the original and supplemen
 
 The newly retrieved [29 October 2020 launch-day discussion](https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/) is particularly important. Its author describes three normal matches, with hostility appearing in champion select, disruptive interactions during play, repeated pings and an insulting post-match message. The player explicitly considers giving up Seraphine despite enjoying her.
 
-This is not an account published years later to fit an established retrospective narrative. It was posted on the day the champion became playable. It predates most of the subsequent controversy's lifespan and sits alongside the already archived [30 October 2020 account](https://www.reddit.com/r/SeraphineMains/comments/jl4et7/), which describes bans, verbal harassment and criticism for purchasing her cosmetic.
+The author posted this account on the day the champion became playable, before most of the subsequent controversy. It sits alongside the already archived [30 October 2020 account](https://www.reddit.com/r/SeraphineMains/comments/jl4et7/), which describes bans, verbal harassment and criticism for purchasing her cosmetic.
 
-On [6 November 2020](https://www.reddit.com/r/SeraphineMains/comments/jozaox/), another author describes having newly purchased the champion, seeing teammates ban her when hovered and facing behaviour they considered deliberate sabotage when she was selected. They compare the reaction with their experience of other unpopular champions. The comparison is personal testimony, not a controlled measurement of champion-specific toxicity.
+On [6 November 2020](https://www.reddit.com/r/SeraphineMains/comments/jozaox/), another author describes having newly purchased the champion, seeing teammates ban Seraphine when the author hovered her and experiencing conduct the author considered deliberate sabotage after selecting her. The author compares that reaction with their experience of other unpopular champions.
 
 What makes these accounts significant is the mechanism: the dispute begins with a champion choice, sometimes before any performance can be evaluated. A player cannot have performed badly in a match that has not started.
 

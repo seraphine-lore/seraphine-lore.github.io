@@ -4,8 +4,6 @@ title: "Seraphine — Autism, ADHD and Neurodiversity in Gaming Fanbases"
 description: "Research questions and source comparisons concerning Seraphine and online gaming communities."
 ---
 
-# Seraphine — Autism, ADHD and Neurodiversity in Gaming Fanbases
-
 **#nightmareELEGY**
 
 ## CTO / Detective — Working Hypothesis
@@ -28,8 +26,8 @@ See also [Attention Farming and Online Fanbase Behaviour](/seraphine-attention-f
 
 ## Related research
 
-- [seraphine polarised commentary](/seraphine-polarised-commentary/)
-- [seraphine likeness allegation](/seraphine-likeness-allegation/)
-- [seraphine it that sings skarner custom skin](/seraphine-it-that-sings-skarner-custom-skin/)
-- [seraphine ai misinformation](/seraphine-ai-misinformation/)
-- [seraphine original lore](/seraphine-original-lore/)
+- [Seraphine — Polarised Commentary](/seraphine-polarised-commentary/)
+- [Seraphine — Likeness Allegation](/seraphine-likeness-allegation/)
+- [It That Sings — Skarner Custom Skin](/seraphine-it-that-sings-skarner-custom-skin/)
+- [Seraphine — AI Misinformation](/seraphine-ai-misinformation/)
+- [Seraphine — Original Lore](/seraphine-original-lore/)

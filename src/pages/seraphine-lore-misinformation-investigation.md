@@ -426,7 +426,7 @@ Narrative writer Rayla “Jellbug” Heide explicitly established **deep empathy
 
 Daniel “Istogaiden” Couts then explained that hextech crystals contain Brackern souls, including Skarner's family, and that **song is important to the Brackern and that their song continues from their crystals**. Seraphine is the first person able to hear their songs through the crystals. She forms a connection with one particular crystal, loses herself in its song and, through that experience, begins learning to manage her own powers.
 
-Riot goes further explicitly. Seraphine is constantly overwhelmed by the songs of Piltover and Zaun's citizens and the trapped souls around her. She cannot necessarily save those souls, **but that does not mean she doesn't care about them**.
+Riot goes further: the songs of Piltover and Zaun’s citizens and the trapped souls around her constantly overwhelm Seraphine. She cannot necessarily save those souls, **but that does not mean she doesn't care about them**.
 
 And here's the crucial part that keeps getting overlooked: 
 
@@ -1446,7 +1446,7 @@ And this brings us directly back to the SEO and AI problem.
 
 Wikipedia is a widely consulted reference source: readers may encounter it directly, through search results or through AI systems retrieving it. The citation audit documents the omission of contemporaneous primary evidence alongside secondary reporting. Here, Riot's original developer explanation was publicly available before Seraphine's release.
 
-That distinction matters because the article's citations may appear to corroborate a settled account of the controversy while primarily documenting what commentators and fans said. Reporting that people criticised Seraphine does not establish their interpretation of her knowledge or motives as fact. The omitted developer explanation explicitly distinguishes inability to rescue the Brackern from indifference towards them. The personal-fame accusation is unsupported by Riot Games’ primary-source evidence and contradicts the altruistic motivation established in the original biography.
+Wikipedia's citations may appear to corroborate a settled account of the controversy, but they primarily document what commentators and fans said. Reporting their criticism does not establish their interpretation of Seraphine's knowledge or motives as fact. The omitted developer explanation explicitly distinguishes inability to rescue the Brackern from indifference towards them. The personal-fame accusation is unsupported by Riot Games’ primary-source evidence and contradicts the altruistic motivation established in the original biography.
 
 AI retrieval of Wikipedia and multiple dependent secondary sources can reproduce the same incomplete interpretation.
 

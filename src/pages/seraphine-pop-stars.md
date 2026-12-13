@@ -45,7 +45,7 @@ The [Genie release booklet](https://www.genie.co.kr/detail/albumInfo?axnm=816022
 | Solidarity | Shared determination rather than individual achievement alone. |
 | Artistic individuality | A softer arrangement can express the same confidence through a different musical identity. |
 
-The original celebrates collective ambition and refusal to be intimidated. Seraphine's rendition offers an alternative expression of that determination: confidence need not be loud. This is a musical interpretation, not a claim about the writers' private intentions. No lyrics are reproduced here.
+The original celebrates collective ambition and refusal to be intimidated. Seraphine's rendition offers an alternative expression of that determination: confidence need not be loud. No lyrics are reproduced here.
 
 ## From Childhood Dreams to MORE
 

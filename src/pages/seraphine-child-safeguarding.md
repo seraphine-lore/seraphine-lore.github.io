@@ -11,7 +11,7 @@ description: "Child safeguarding in League of Legends communities: documented Se
 
 A fictional character cannot experience harassment. The people who play her, follow her music, share her artwork and participate in gaming communities can. Some of those people may be children. The responsibility to make online spaces suitable for their intended audiences does not disappear because a dispute originated in fictional lore.
 
-The investigation distinguishes the fictional teenage character Seraphine from real younger players. The ages of the individuals in the archived player accounts are not established. Nor does the popularity of a post tell us how many minors encountered it. This article examines the safeguards that should exist wherever younger audiences may participate, not an allegation that a particular child was harmed by a particular creator.
+Seraphine is a fictional teenager; real younger players need safeguards. The archived player accounts do not identify their authors’ ages, and post engagement figures do not count MINORS separately. The following safeguards address younger audiences without attributing individual harm to a specific creator.
 
 **A child's ability to enjoy a game should not depend on their willingness to tolerate abuse.**
 

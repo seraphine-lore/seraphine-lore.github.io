@@ -59,7 +59,7 @@ The subsequent response states that Seraphine heard the Brackern's song, sang th
 
 [Original corrected-answer screenshot](/OSINT/gemini/2026-12-12/1000361300.webp).
 
-The key distinction is between a claim that Seraphine and Skarner were canonically friends, which the evidence does not establish, and the original narrative's parallel themes of song, remembrance and communication. For the latter, compare the [original Riot material](/primary-source-archive/) and [DreamSONG narrative analysis](/seraphine-helped-brackern-skarner/).
+The original narrative connects Seraphine and Skarner through song, remembrance and communication; the cited sources do not confirm a canonical friendship. Compare the [original Riot material](/primary-source-archive/) and [DreamSONG narrative analysis](/seraphine-helped-brackern-skarner/).
 
 ## Feedback and real-player consequences
 

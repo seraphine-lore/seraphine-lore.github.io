@@ -96,7 +96,7 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 
 These counts come from the existing [attention farming](/seraphine-attention-farming/), [player abuse](/seraphine-player-abuse/) and [corrections](/seraphine-corrections/) registers. Views are cumulative recorded counts across selected publications, not unique viewers, income or proof of agreement. A corrected AI answer is not proof of a model-wide fix. Wiki timestamps retain their recorded timezone status; exact audio revision IDs and the historical-lore edit timestamp remain outstanding.
 
-This is a selected chronology of evidence held in the local archive as of 12 December 2026, not a claim to have captured every publication or incident. Original publications, public testimony, captures and investigator analysis remain separately identifiable in the linked records.
+This chronology draws on selected evidence in the archive as of 12 December 2026. The linked records distinguish original publications, public testimony, captures and investigator analysis.
 
 **Read next:** [Fact Check](/seraphine-fact-check/) · [FAQ](/seraphine-faq/) · [Primary-source archive](/primary-source-archive/) · [Corrections](/seraphine-corrections/) · [Wiki corrections](/seraphine-wiki-corrections/).
 

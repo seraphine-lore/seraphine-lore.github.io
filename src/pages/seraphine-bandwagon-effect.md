@@ -13,7 +13,7 @@ The Seraphine controversy is not simply a case of many people expressing the sam
 
 **The popularity of a false narrative cannot make it true. Nor does an opportunity to generate views excuse the failure to check it.**
 
-The [primary-source archive](/primary-source-archive/) and [main investigation](/seraphine-lore-misinformation-investigation/) preserve the original material, the dates on which it became available, and timestamped comparisons with commentary. This article examines the bandwagon mechanism and the incentive to sustain it, rather than duplicating the complete [hate train chronology](/seraphine-hate-train/).
+The [primary-source archive](/primary-source-archive/) and [main investigation](/seraphine-lore-misinformation-investigation/) preserve the original material, the dates on which it became available, and timestamped comparisons with commentary. See the [hate train chronology](/seraphine-hate-train/) for the sequence of events.
 
 ## The false narratives that acquired momentum
 

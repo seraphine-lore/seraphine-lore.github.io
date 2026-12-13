@@ -72,4 +72,4 @@ The complete available audio and transcript sets can be browsed at the [League W
 
 ## Source and ownership notice
 
-Seraphine, League of Legends, associated character dialogue and recordings are the intellectual property of Riot Games and relevant rights holders. This independent fan research provides selected quotations for criticism, commentary and reference, with links to the publicly accessible original sources. Public availability is not a claim of public-domain status. The Wiki transcriptions were consulted; recordings were not individually auditioned for this article.
+Seraphine, League of Legends, associated character dialogue and recordings are the intellectual property of Riot Games and relevant rights holders. This independent fan research provides selected quotations for criticism, commentary and reference, with links to the publicly accessible original sources. Public availability is not a claim of public-domain status. The article draws on Wiki transcriptions rather than a separate listening review.

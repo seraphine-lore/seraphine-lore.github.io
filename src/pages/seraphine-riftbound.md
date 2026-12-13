@@ -42,7 +42,7 @@ The Legend allows the player to exhaust the Legend and three friendly units as a
 
 Riot's [original Champion Insights: Seraphine, published 12 October 2020](https://www.leagueoflegends.com/en-au/news/dev/champion-insights-seraphine/) places empathy, music and connection at the centre of her design. Her [official champion profile](https://www.leagueoflegends.com/en-us/champions/seraphine/) describes her use of music to bring people together across Piltover and Zaun.
 
-The Riftbound design is thematically consistent with those ideas: cooperation, inspiration, a growing audience and abilities that benefit from allies acting together. That is a character-design comparison, not a claim that trading-card mechanics independently settle disputed historical lore.
+The Riftbound design is thematically consistent with those ideas: cooperation, inspiration, a growing audience and abilities that benefit from allies acting together. The comparison concerns character design; trading-card mechanics cannot independently settle disputed historical lore.
 
 It is worth appreciating what the character actually does across Riot's games. The **Starry-Eyed Songstress** has a mechanical identity that rewards coordination and makes the collective performance matter.
 

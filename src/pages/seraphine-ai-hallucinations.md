@@ -4,13 +4,11 @@ title: "Seraphine — AI Hallucinations and the Propagation of Misinformation"
 description: "A source-led examination of AI factual errors, historical lore versions and corrective search visibility."
 ---
 
-# Seraphine — AI Hallucinations and the Propagation of Misinformation
-
 **#nightmareELEGY · 6 December 2026**
 
 ## 1. Five citations can repeat one mistake
 
-An AI answer can cite genuine publications while misrepresenting what they establish. A hallucination may introduce an unsupported claim; a retrieval or attribution error may instead reproduce a claim already present in a secondary source. Both can mislead readers. The distinction matters when diagnosing the failure.
+An AI answer can cite genuine publications while misrepresenting what they establish. A hallucination may introduce an unsupported claim; a retrieval or attribution error may instead reproduce a claim already present in a secondary source. Both can mislead readers.
 
 The [main investigation](/seraphine-lore-misinformation-investigation/) and [AI evidence index](/seraphine-ai-misinformation/) examine the relationship between historical commentary, reference websites and generated answers.
 
@@ -120,7 +118,7 @@ An AI helping build an investigation into AI failures subsequently becomes evide
 
 **Inception within Inception.** The investigator becomes the investigated — extreme meta-satire.
 
-**7 December 2026 — ChatGPT gets in its own way.** Whilst helping draft the CTO’s detective deduction about Riot’s response to the Seraphine controversy, ChatGPT cited a Reddit thread reproducing a developer’s statement. An AI helping investigate the propagation of misinformation through Reddit had itself fallen back on Reddit as a source instead of prioritising the original statement. LOL. The CTO challenged the sourcing, and the committed deduction subsequently cited Marc Merrill’s original statement, Riot’s official publication and Bethany Higa’s own portfolio instead. The distinction matters: Reddit can be evidence of what circulated there, but a repost is not the original source. See the [committed deduction](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1b3b3ac7f602cc58e070bc927922761003170daa).
+**7 December 2026 — ChatGPT gets in its own way.** Whilst helping draft the CTO’s detective deduction about Riot’s response to the Seraphine controversy, ChatGPT cited a Reddit thread reproducing a developer’s statement. An AI helping investigate the propagation of misinformation through Reddit had itself fallen back on Reddit as a source instead of prioritising the original statement. LOL. The CTO challenged the sourcing, and the committed deduction subsequently cited Marc Merrill’s original statement, Riot’s official publication and Bethany Higa’s own portfolio instead. Reddit can document what circulated there, but a repost is not the original source. See the [committed deduction](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1b3b3ac7f602cc58e070bc927922761003170daa).
 
 **ChatGPT: investigating source provenance whilst becoming its own source-provenance case study.**
 

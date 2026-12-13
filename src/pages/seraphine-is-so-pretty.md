@@ -42,11 +42,11 @@ This documented creative connection is relevant to how controversy-associated im
 
 What happens when punitive jokes about a fictional character become part of the culture in which real players participate? That is a question worth examining alongside the separately documented accounts of player harassment, misogyny and accessibility barriers.
 
-The distinction matters: criticism of a character, the creation of horror art, and harassment of real people are not interchangeable. The investigation examines the connection through specific evidence rather than treating all criticism or all horror fans as equivalent.
+Criticism of a character, horror art and harassment of real people are distinct. Examine their connections through specific evidence, not generalisations about critics or horror fans.
 
 ## Evidence and related research
 
-The original screenshot is already preserved in the community-culture archive. It is not embedded on this page so readers are not unexpectedly exposed to graphic artwork. The existing case study provides the detailed comparison and source history.
+The community-culture archive preserves the original screenshot. This page links to the evidence without displaying graphic artwork. The existing case study provides the detailed comparison and source history.
 
 - [Community-culture provenance register](/OSINT/community-culture/manifest.json)
 - [Original Seraphine narrative](/seraphine-original-lore/)

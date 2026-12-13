@@ -31,7 +31,7 @@ For selected dialogue and its characterisation, see [Seraphine quotes and their 
 | Wild Rift | Mobile-game dialogue, musical abilities and match interactions. | [Wild Rift audio archive](https://wiki.leagueoflegends.com/en-us/WR%3ASeraphine/Audio) |
 | Legends of Runeterra | Summoning, card interactions, family, fans, rivals and performance. | [LoR Seraphine dialogue archive](https://wiki.leagueoflegends.com/en-us/LoR%3ASeraphine) |
 
-The League Wiki's indexed audio page marks Heartsong as pending transcription. A missing transcript should not be mistaken for an absence of recorded dialogue. Skin audio sets and historical versions should be identified explicitly when citing an interaction.
+The [Wiki correction record](/seraphine-wiki-corrections/) documents Terrinice’s Heartsong transcription contributions on 17 November 2026. Cite the relevant skin audio set and historical version when examining an interaction.
 
 ## Classic Seraphine — a character who listens
 
@@ -71,7 +71,7 @@ These exchanges illustrate how a recognisable character trait can be adapted to 
 
 ## Heartsong — separate audio evidence
 
-Heartsong has its own audio tab in the main archive. Use the original recording set when examining individual lines, and distinguish music, sound effects and spoken dialogue. The wiki's current indexed transcription notice means this page does not claim that every Heartsong line has a verified written transcript.
+Heartsong has its own audio tab in the main archive. Use the original recording set when examining individual lines, and distinguish music, sound effects and spoken dialogue.
 
 ## Wild Rift — music in match interactions
 
@@ -109,7 +109,7 @@ LoR therefore offers additional characterisation beyond the short interactions p
 
 ## Voice-over meaning matrix — dialogue in context
 
-The following is a thematic index, not a verbatim transcript. Each row summarises a group of recordings in original wording and explains its possible characterisation. Follow the audio-set links above for individual recordings. Coverage is by available dialogue category, not a claim that every recording has been individually auditioned.
+The thematic index summarises available dialogue categories and their characterisation. Follow the audio-set links above for the individual recordings and transcripts.
 
 | Audio set / trigger | Dialogue in our own words | Meaning and characterisation |
 | --- | --- | --- |
@@ -132,7 +132,7 @@ The following is a thematic index, not a verbatim transcript. Each row summarise
 | Battle Dove — shop, pings and recall | She discusses equipment, squad coordination and returning to base. | Practical teamwork alongside the musical persona. |
 | Wild Rift — movement, abilities and match events | Musical encouragement and performance imagery accompany the mobile game's interactions. | A consistent presentation across platforms. |
 | LoR — Ekko, Scratch and family | Admiration, creative rivalry and family affection emerge in character-specific exchanges. | Social awkwardness and affection add depth beyond the stage persona. |
-| Heartsong — audio set | The archive provides a separate recording category, with transcription incomplete. | Individual meanings require verified recordings; no dialogue is invented here. |
+| Heartsong — audio set | The archive provides a separate recording category. | [Heartsong lore and audio research](/seraphine-heartsong/). |
 
 ## Keanu Reeves, BLACKPINK and pop-culture references
 
@@ -169,6 +169,6 @@ See [Is Seraphine selfish?](/seraphine-selfish/), [Is Seraphine a narcissist?](/
 
 Seraphine, League of Legends, Wild Rift, Legends of Runeterra, the original characters, dialogue, audio recordings, music and related game assets belong to Riot Games or their respective rights holders. This independent fan research project claims no ownership of those third-party materials. Riot Games does not endorse or sponsor this project. See [Riot Games' fan-project policy](https://www.riotgames.com/en/legal).
 
-The linked League Wiki is a community reference. The in-game dialogue excerpts are attributed to the relevant game and audio set; the accompanying research and analysis are original to this project. Full transcripts and recordings remain available through the linked archives. This page does not redistribute audio files.
+The linked League Wiki is a community reference. The project attributes dialogue excerpts to the relevant game and audio set and provides original research and analysis. Full transcripts and recordings remain available through the linked archives. This page does not redistribute audio files.
 
-**Source review:** 12 December 2026. The indexed audio and historical transcript records were consulted; direct archive retrieval was restricted and the recordings were not independently auditioned in this environment.
+**Source review:** 12 December 2026. The review used indexed audio and historical transcript records; limited archive access prevented a separate listening review.

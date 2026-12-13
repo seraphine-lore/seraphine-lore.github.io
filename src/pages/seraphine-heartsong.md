@@ -37,7 +37,7 @@ See the [complete Seraphine skins catalogue](/seraphine-skins/) for release date
 
 ## Heartsong audio and voice-over
 
-Heartsong has its own audio set in the [League Wiki audio archive](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio). Select the Heartsong tab for the relevant recordings. The indexed archive still displays a transcription-in-progress notice. This article therefore does not invent dialogue or present a complete written transcript.
+Heartsong has its own audio set in the [League Wiki audio archive](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio). Select the Heartsong tab for the relevant recordings. The [Wiki correction record](/seraphine-wiki-corrections/) documents Heartsong transcription contributions on 17 November 2026.
 
 See the [Seraphine audio reference](/seraphine-audio/) and [audio trivia and Wiki contributions](/seraphine-audio-trivia/) for context and source links. Audio sets should be cited by skin and interaction rather than conflating them with the original champion's voice-over.
 
@@ -45,11 +45,11 @@ See the [Seraphine audio reference](/seraphine-audio/) and [audio trivia and Wik
 
 In the [existing personal similarities section](/seraphine-likeness-allegation/#finding-meta-satire-nightmaresong-2026), the CTO describes a parallel between the skin's emphasis on kindness and hope and the qualities he admires in his wife. That comparison concerns her values as he experiences them in their relationship.
 
-Art can be meaningful because it gives a recognisable expression to personal experience. The comparison is a personal reading of a fictional work, not a claim that the skin was modelled on a particular person. See also the [Made Me This Way song analysis and personal interpretation](/seraphine-made-me-this-way/).
+The CTO draws a personal parallel with the skin’s themes, not a claim about its creative origins. See also the [Made Me This Way song analysis and personal interpretation](/seraphine-made-me-this-way/).
 
 ## SONG, childhood and safeguarding
 
-This recording belongs to Seraphine's wider musical identity, which includes [Childhood Dreams](/seraphine-childhood-dreams/) and its cover artwork portraying her as a child with a guitar. Her original Runeterra chronology identifies her as 17 in 996 AN ([League Wiki, citing Riot Reav3](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)). That childhood musical identity provides a stark contrast with the [2021 artwork depicting her fictional dismemberment](/seraphine-is-so-pretty/) and its acknowledged reuse as a reference for the [2026 It That Sings custom skin](/seraphine-it-that-sings-skarner-custom-skin/). The [SONG catalogue](/seraphine-songs/) connects this evidence to the investigation of [parasocial hatred](/seraphine-parasocial-hatred/), [community MISOGYNY](/seraphine-misogyny/), [sexual harassment and player abuse research](/seraphine-player-harassment/) and [MINORS safeguarding](/seraphine-child-safeguarding/). These are separate fictional and real-world evidence categories.
+Heartsong returns to the musical themes of hope and connection found in earlier works such as [Childhood Dreams](/seraphine-childhood-dreams/) and its cover artwork portraying her as a child with a guitar. Her original Runeterra chronology identifies her as 17 in 996 AN ([League Wiki, citing Riot Reav3](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)). That childhood musical identity provides a stark contrast with the [2021 artwork depicting her fictional dismemberment](/seraphine-is-so-pretty/) and its acknowledged reuse as a reference for the [2026 It That Sings custom skin](/seraphine-it-that-sings-skarner-custom-skin/). The [SONG catalogue](/seraphine-songs/) connects this evidence to the investigation of [parasocial hatred](/seraphine-parasocial-hatred/), [community MISOGYNY](/seraphine-misogyny/), [sexual harassment and player abuse research](/seraphine-player-harassment/) and [MINORS safeguarding](/seraphine-child-safeguarding/). These are separate fictional and real-world evidence categories.
 
 ## Frequently asked questions
 

@@ -52,4 +52,4 @@ A widely repeated interpretation does not become primary-source evidence merely 
 - [Champion Insights source examination](/seraphine-champion-insights/) — the official developer evidence.
 - [Primary-source archive](/primary-source-archive/) — historical evidence and provenance.
 
-The point is not to diagnose a fictional character or anyone who criticises her. It is to evaluate a claim about the character against the actual story. On that basis, the psychopath characterisation fails.
+The psychopath characterisation fails when measured against the actual story. This is a literary assessment, not a clinical diagnosis.

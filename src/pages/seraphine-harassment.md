@@ -37,9 +37,9 @@ The [five-commentator Champion Insights matrix](/seraphine-sociopath/) examines 
 
 ## Criticism is not harassment
 
-A negative review, a disagreement about the lore or a complaint about balance can be expressed without personal insults. Nor does affection for a fictional character make a player accountable for that character's fictional actions.
+Players can write negative reviews, disagree about lore or complain about balance without personal insults. Nor does affection for a fictional character make a player accountable for that character's fictional actions.
 
-The distinction matters particularly when criticism turns into sexist or sexuality-based insults. Selecting a feminine champion is not an invitation for strangers to speculate about someone's gender, sexuality or personal life.
+Selecting a feminine champion is not an invitation for sexist or sexuality-based insults or speculation about a player’s gender, sexuality or personal life.
 
 ## Accessibility and safeguarding
 

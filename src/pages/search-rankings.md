@@ -85,7 +85,7 @@ All ten indexed URLs had matching declared and Google-selected canonicals, succe
 
 ## The CTO — engineering experience demonstrated through delivery
 
-The technical work behind this investigation is not simply writing articles and hoping Google finds them. The CTO has directed an engineering programme spanning search architecture, accessible information design, multilingual discovery, evidence provenance, automated regression testing and version-controlled recovery.
+The CTO has directed an engineering programme spanning search architecture, accessible information design, multilingual discovery, evidence provenance, automated regression testing and version-controlled recovery.
 
 At the preceding local milestone (`4fbd61b`), the project had delivered:
 
@@ -99,6 +99,8 @@ At the preceding local milestone (`4fbd61b`), the project had delivered:
 | Orphan pages in source-level audit | 0 |
 | Unresolved internal destinations in source-level audit | 0 |
 | Maximum source-level navigation depth | 2 links |
+
+**v1.0.0 — 13 December 2026:** The monster release consolidated 70 development commits into one 169-file commit and added 61 dedicated research pages. The final source audit found 155/155 reachable content routes, zero orphan pages and zero unresolved internal destinations. GitHub Actions passed all 107 tests, built 156 pages and verified 125 social-card PNGs during release validation. Both the tagged release and Pages deployment succeeded. See the [v1.0.0 release](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v1.0.0).
 
 **The mark of an experienced CTO is not a title alone: it is the ability to turn research into a maintainable, testable, accessible system and measure the outcome.** The Git history, source-level audits, and first-party Search Console data document the work. The ranking data predates measurement of the latest local changes; their impact will be evaluated separately.
 

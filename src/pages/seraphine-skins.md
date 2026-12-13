@@ -42,7 +42,7 @@ This progression is relevant to character analysis because confidence and recogn
 
 ## How the alternate designs express characterisation
 
-The following is original editorial interpretation of the named themes and documented skin premises, not a claim that every skin shares one continuity.
+The following interpretations compare named themes and documented skin premises across separate continuities.
 
 | Design | Characterisation and artistic reading |
 | --- | --- |

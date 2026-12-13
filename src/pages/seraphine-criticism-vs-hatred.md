@@ -48,7 +48,7 @@ Riot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en
 | <span data-nosnippet="">She performs on a stage, therefore her only motive is personal fame.</span> | Performance and motive are not equivalent. See the [selfishness](/seraphine-selfish/) and [narcissism](/seraphine-narcissist/) analyses. |
 | <span data-nosnippet="">A popular commentator said it, therefore the original lore confirms it.</span> | Follow the source chain and compare the actual wording with the claim. See the [character assassination analysis](/seraphine-character-assassination/). |
 
-These are examples of flawed reasoning, not a claim that every person who has criticised Seraphine has made these arguments. The [main investigation](/seraphine-lore-misinformation-investigation/) preserves the individual commentary audits. A factual correction addresses the proposition; it does not depend on proving the speaker's private motives.
+The [main investigation](/seraphine-lore-misinformation-investigation/) identifies who made each argument. Correct the factual claim without speculating about the speaker’s private motives.
 
 **If the evidence contradicts an accusation, the accusation needs correcting — not a more dramatic adjective.**
 
