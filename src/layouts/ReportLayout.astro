@@ -106,7 +106,7 @@ const sections = tocGroups.map((group, index) => ({
   }),
 })).filter((section) => section.links.length > 0);
 ---
-<SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1 ?? frontmatter.title} breadcrumbLabel="Full investigation">
+<SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1 ?? frontmatter.title} breadcrumbLabel={Astro.url.pathname === '/seraphine-lore-misinformation-investigation/' ? 'Full investigation' : (frontmatter.h1 ?? frontmatter.title)} featuredImage={frontmatter.featuredImage} pageType={Astro.url.pathname === '/seraphine-faq/' ? 'page' : Astro.url.pathname === '/press/' ? 'collection' : 'article'}>
   <header class="simple-hero report-hero">
     <div class="container narrow">
       <p class="eyebrow">HUNTTHETRUTH · RIOT’S OFFICIAL LORE OMITTED FROM INFLUENCER NARRATIVES</p>

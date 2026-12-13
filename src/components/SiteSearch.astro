@@ -1,7 +1,7 @@
 ---
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 ---
-<div class="site-search" data-site-search data-index={root + 'search-index.json'}>
+<div class="site-search" lang="en-GB" data-site-search data-index={root + 'search-index.json'}>
   <form role="search" aria-label="Site research" class="search-form">
     <label for="research-search" class="search-label">Search research</label>
     <div class="search-input-row">
@@ -17,7 +17,7 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
     <ul data-search-list aria-label="Search results"></ul>
     <button type="button" data-search-more hidden>Show more results</button>
   </div>
-  <noscript><p><a href="/sources/">Browse the source register</a> · <a href="/seraphine-youtube/">Browse video evidence</a></p></noscript>
+  <noscript><p><a href={root + 'research/'}>Browse all research</a> · <a href="/sources/">Browse the source register</a> · <a href="/seraphine-youtube/">Browse video evidence</a></p></noscript>
 </div>
 <script>
   import { rankEntries, snippet } from '../lib/research-search.mjs';
@@ -74,7 +74,7 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
     const search = async () => {
       const id = ++request;
       const query = input.value.trim();
-      if (query.length < 2) { panel.hidden = true; return; }
+      if (query.length < 2) { panel.hidden = false; list.replaceChildren(); more.hidden = true; status.textContent = 'Enter at least two characters to search.'; return; }
       panel.hidden = false;
       list.replaceChildren();
       more.hidden = true;
@@ -118,10 +118,10 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 <style is:global>
 .site-search { position:relative; width:min(1170px,calc(100% - 48px)); margin:0 auto; padding:.2rem 0 .85rem; }
 .search-form { max-width:680px; margin-inline:auto; }
-.search-label { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
+.search-label { display:block; margin-bottom:.25rem; color:var(--ink); font-size:.85rem; font-weight:600; }
 .search-input-row { display:flex; gap:.5rem; }
-.search-input-row input { flex:1; min-width:0; width:100%; padding:.6rem .8rem; background:var(--panel); border:1px solid var(--line); border-radius:.35rem; font:inherit; color:var(--ink); }
-.site-search button { padding:.5rem .8rem; border:1px solid var(--line); border-radius:.35rem; font:inherit; color:var(--ink); background:var(--panel-2); cursor:pointer; }
+.search-input-row input { min-height:44px; flex:1; min-width:0; width:100%; padding:.6rem .8rem; background:var(--panel); border:1px solid var(--line); border-radius:.35rem; font:inherit; color:var(--ink); }
+.site-search button { min-height:44px; padding:.5rem .8rem; border:1px solid var(--line); border-radius:.35rem; font:inherit; color:var(--ink); background:var(--panel-2); cursor:pointer; }
 .site-search :is(button,input):focus-visible { outline:2px solid var(--gold-pale); outline-offset:2px; }
 .search-panel { position:absolute; left:50%; transform:translateX(-50%); top:100%; width:min(680px,100%); max-height:min(65vh,560px); overflow:auto; overscroll-behavior:contain; background:var(--panel); border:1px solid var(--line); border-radius:.4rem; box-shadow:0 12px 28px rgba(0,0,0,.45); padding:.7rem; z-index:20; }
 .search-panel[hidden], .site-search button[hidden] { display:none; }

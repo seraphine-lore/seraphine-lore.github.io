@@ -1,0 +1,20 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { researchGroups } from '../lib/research-navigation.mjs';
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+---
+<SiteLayout title="Seraphine Research Directory — Player Abuse, Lore, SONGS and Evidence" headline="Seraphine Research Directory" description="Browse the investigation by topic: sexual harassment, community misogyny, influencer attention farming, original lore, SONGS, AI corrections and primary sources." pageType="collection">
+  <header class="simple-hero"><div class="container narrow"><p class="eyebrow">HUNTtheTRUTH · #JusticeForSkarnerPhine</p><h1>Seraphine Research Directory</h1><p>Start with the human impact, or go straight to the subject you want to investigate. Every category and article link is visible.</p></div></header>
+  <div class="container directory">
+    <nav aria-label="Research categories"><ul class="directory-index">{researchGroups.map(group => <li><a href={'#' + group.id} target="_self">{group.title}</a></li>)}</ul></nav>
+    {researchGroups.map(group => <section id={group.id}><h2>{group.title}</h2><ul class="directory-links">{group.entries.map(([slug, label]) => <li><a href={root + slug + '/'} target="_self">{label}</a></li>)}</ul></section>)}
+    <p>For individual video cross-examinations and historical source records, use the <a href={root + 'seraphine-youtube/'} target="_self">YouTube evidence register</a> and <a href={root + 'primary-source-archive/'} target="_self">primary-source archive</a>.</p>
+    <p><strong>INTEGRITY ABOVE ALL.</strong></p>
+  </div>
+</SiteLayout>
+<style>
+  .directory { padding-block: 2rem 4rem; }
+  .directory section { margin-block: 2rem; scroll-margin-top: 1rem; }
+  .directory-index, .directory-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: .25rem 1rem; list-style: none; padding: 0; }
+  .directory a { display: inline-flex; align-items: center; min-height: 44px; color: var(--gold-pale); text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; max-width: 100%; }
+</style>

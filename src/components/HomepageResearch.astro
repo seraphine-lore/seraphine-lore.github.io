@@ -1,0 +1,53 @@
+---
+import { researchGroups } from '../lib/research-navigation.mjs';
+import { homepageLocales } from '../lib/homepage-locales.mjs';
+interface Props { locale?: string }
+const { locale = 'en-GB' } = Astro.props;
+const copy = homepageLocales[locale];
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+const href = (slug: string) => `${root}${slug}/`;
+// Curated entry points, not a second copy of the full directory.
+const selections = [
+  { id: 'human-impact', title: 'Sexual harassment, player abuse and community MISOGYNY', description: 'Read the dated player accounts, research on sexist abuse, parasocial hatred and safeguarding, including the history of fictional horror imagery and dismemberment.', slugs: ['seraphine-player-abuse','seraphine-misogyny','seraphine-player-harassment','seraphine-parasocial-hatred','seraphine-child-safeguarding','seraphine-it-that-sings-skarner-custom-skin'] },
+  { id: 'misinformation', title: 'FALSE NARRATIVES and influencer ATTENTION FARMING', description: 'Examine the omitted primary sources, the recorded views incentives and the amplification of the controversy.', slugs: ['seraphine-lore-misinformation-investigation','seraphine-attention-farming','seraphine-bandwagon-effect','seraphine-youtube'] },
+  { id: 'lore', title: 'Original lore, DreamSONG and ELEGY', description: 'Compare the original Riot publications with the claims made about Seraphine and Skarner.', slugs: ['seraphine-fact-check','seraphine-original-lore','seraphine-dreamsong','seraphine-elegy','seraphine-faq'] },
+  { id: 'corrections', title: 'Wiki, SEO and AI corrections', description: 'Read the documented before-and-after records and the three-provider AI comparison.', slugs: ['seraphine-corrections','seraphine-wiki-corrections','seraphine-seo','seraphine-ai-comparison'] },
+  { id: 'music', title: 'SONGS, gameplay and positive characterisation', description: 'Explore the recordings, musical origins, abilities and fanbase.', slugs: ['seraphine-songs','seraphine-childhood-dreams','seraphine-abilities','seraphine-fanbase'] },
+  { id: 'evidence', title: 'Evidence and press', description: 'Access the chronological evidence, primary-source archive, research methodology and media briefing.', slugs: ['press','seraphine-investigation-timeline','investigation-methodology','primary-source-archive'] }
+];
+const labels = new Map(researchGroups.flatMap(group => group.entries));
+const localLabels = new Map(selections.flatMap(group => group.slugs).map((slug, i) => [slug, copy?.labels[i]]));
+---
+<section class="home-research" aria-labelledby="home-research-heading">
+  <div class="container">
+    <h2 id="home-research-heading">{copy?.heading ?? 'Explore the investigation'}</h2>
+    {copy && <p>{copy.destination}</p>}
+    <div class="home-research-grid">
+      {selections.map((group, index) => (
+        <section class:list={['home-topic', { 'human-impact': group.id === 'human-impact' }]} aria-labelledby={`home-${group.id}`}>
+          <h3 id={`home-${group.id}`}>{copy?.titles[index] ?? group.title}</h3>
+          {!copy && <p>{group.description}</p>}
+          <ul>{group.slugs.map(slug => <li><a href={href(slug)} hreflang="en-GB">{localLabels.get(slug) ?? labels.get(slug)}{copy ? " (EN)" : ""}</a></li>)}</ul>
+          <a class="category-link" href={`${href('research')}#${group.id}`} hreflang="en-GB">{copy?.category ?? "All articles in this category"}{copy ? " (EN)" : ""} <span aria-hidden="true">→</span><span class="topic-context">: {copy?.titles[index] ?? group.title}</span></a>
+        </section>
+      ))}
+    </div>
+    <p class="directory-action"><a class="cta" href={href('research')} hreflang="en-GB">{copy?.directory ?? "Browse the full research directory"}{copy ? " (EN)" : ""} <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+<style>
+  .home-research { padding-block: clamp(2rem, 5vw, 4rem); background: var(--panel); }
+  h2 { font: normal clamp(1.8rem, 4vw, 2.7rem)/1.2 var(--serif); color: var(--ink); margin: 0 0 1.5rem; }
+  .home-research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .home-topic { border: 1px solid var(--line); padding: clamp(1rem, 2vw, 1.5rem); min-width: 0; background: var(--panel-2); }
+  .human-impact { grid-column: 1 / -1; border-color: var(--gold); }
+  h3 { font: normal clamp(1.3rem, 2.5vw, 1.8rem)/1.25 var(--serif); color: var(--ink); margin: 0 0 .65rem; }
+  p { color: var(--muted); margin: 0 0 .65rem; }
+  ul { list-style: none; padding: 0; margin: .5rem 0; display: grid; gap: .15rem .75rem; }
+  .human-impact ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  a:not(.cta) { min-height: 44px; display: flex; align-items: center; width: fit-content; max-width: 100%; color: var(--gold-pale); text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
+  .category-link { font-size: .85rem; }
+  .topic-context { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .directory-action { margin: 1.5rem 0 0; }
+  @media(max-width: 640px) { .home-research-grid, .human-impact ul { grid-template-columns: minmax(0, 1fr); } }
+</style>

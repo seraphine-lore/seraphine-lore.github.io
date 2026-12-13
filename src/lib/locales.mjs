@@ -60,3 +60,10 @@ export function translatedAlternates(originalPath) {
     ? languageDestinations(originalPath).filter(item => item.code !== 'en-GB')
     : [];
 }
+
+// Only genuine mapped reading destinations form alternate-language clusters.
+export function hreflangAlternates(originalPath) {
+  const path = originalPath.replace(/\/?$/, '/');
+  if (!translatedAlternates(path).length) return [];
+  return [...languageDestinations(path), { code: 'x-default', href: path }];
+}

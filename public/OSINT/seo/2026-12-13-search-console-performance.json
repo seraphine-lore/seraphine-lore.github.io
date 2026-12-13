@@ -1,0 +1,349 @@
+{
+  "retrieved": "2026-12-13",
+  "source": "Google Search Console via OpenSEO",
+  "property": "https://seraphine-lore.github.io/",
+  "search_type": "web",
+  "data_state": "final",
+  "date_timezone": "Pacific Time",
+  "requested_range": [
+    "2026-11-26",
+    "2026-12-10"
+  ],
+  "missing_daily_rows": [
+    "2026-11-26"
+  ],
+  "milestone": {
+    "date": "2026-12-03",
+    "email_displayed_time": "17:13",
+    "timezone": "not established",
+    "notification": "Page indexing issues successfully fixed for site",
+    "original_capture_record": "2026-12-03-google-search-console-validation.md",
+    "supplementary_capture_sha256": "7b75a1b5b1e5c0ca34049bab0601fff2f9bb833864aad506889f6e9e43d4434f"
+  },
+  "daily_rows": [
+    {
+      "date": "2026-11-27",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "generative_ai_impressions": 0,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-11-28",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "generative_ai_impressions": 0,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-11-29",
+      "impressions": 17,
+      "clicks": 2,
+      "position": 6.5,
+      "generative_ai_impressions": 1,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-11-30",
+      "impressions": 21,
+      "clicks": 0,
+      "position": 6.5,
+      "generative_ai_impressions": 1,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-01",
+      "impressions": 65,
+      "clicks": 0,
+      "position": 6.8,
+      "generative_ai_impressions": 5,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-02",
+      "impressions": 87,
+      "clicks": 0,
+      "position": 11.1,
+      "generative_ai_impressions": 5,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-03",
+      "impressions": 74,
+      "clicks": 1,
+      "position": 7.3,
+      "generative_ai_impressions": 11,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-04",
+      "impressions": 61,
+      "clicks": 0,
+      "position": 9.8,
+      "generative_ai_impressions": 3,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-05",
+      "impressions": 86,
+      "clicks": 2,
+      "position": 12.5,
+      "generative_ai_impressions": 7,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-06",
+      "impressions": 76,
+      "clicks": 0,
+      "position": 10.4,
+      "generative_ai_impressions": 5,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-07",
+      "impressions": 105,
+      "clicks": 1,
+      "position": 10.1,
+      "generative_ai_impressions": 10,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-08",
+      "impressions": 68,
+      "clicks": 0,
+      "position": 7.6,
+      "generative_ai_impressions": 8,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-09",
+      "impressions": 44,
+      "clicks": 1,
+      "position": 7.4,
+      "generative_ai_impressions": 2,
+      "generative_ai_clicks": 0
+    },
+    {
+      "date": "2026-12-10",
+      "impressions": 54,
+      "clicks": 0,
+      "position": 8.3,
+      "generative_ai_impressions": 3,
+      "generative_ai_clicks": 0
+    }
+  ],
+  "selected_query_rows": [
+    {
+      "query": "seraphine controversy",
+      "impressions": 11,
+      "clicks": 0,
+      "position": 5.5
+    },
+    {
+      "query": "seraphine lore skarner",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.3
+    },
+    {
+      "query": "seraphine hate",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5
+    },
+    {
+      "query": "seraphine old lore",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 6.8
+    },
+    {
+      "query": "seraphine original lore",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "query": "seraphine skarner lore",
+      "impressions": 11,
+      "clicks": 0,
+      "position": 7.8
+    },
+    {
+      "query": "seraphine lore",
+      "impressions": 53,
+      "clicks": 1,
+      "position": 8.7
+    },
+    {
+      "query": "seraphine and skarner",
+      "impressions": 9,
+      "clicks": 0,
+      "position": 8.7
+    },
+    {
+      "query": "brackern",
+      "impressions": 17,
+      "clicks": 0,
+      "position": 9.1
+    }
+  ],
+  "page_rows": [
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-controversy/",
+      "impressions": 226,
+      "clicks": 1,
+      "position": 6.8
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-original-lore/",
+      "impressions": 140,
+      "clicks": 1,
+      "position": 9.9
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/",
+      "impressions": 117,
+      "clicks": 0,
+      "position": 9.3
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/",
+      "impressions": 85,
+      "clicks": 1,
+      "position": 9.9
+    },
+    {
+      "url": "https://seraphine-lore.github.io/",
+      "impressions": 71,
+      "clicks": 3,
+      "position": 8.3
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-champion-insights/",
+      "impressions": 63,
+      "clicks": 0,
+      "position": 13.4
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-player-harassment/",
+      "impressions": 59,
+      "clicks": 0,
+      "position": 7.8
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-tbskyen/",
+      "impressions": 48,
+      "clicks": 0,
+      "position": 9.6
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-misinformation/",
+      "impressions": 27,
+      "clicks": 0,
+      "position": 7.8
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-youtube/",
+      "impressions": 15,
+      "clicks": 0,
+      "position": 25.3
+    },
+    {
+      "url": "https://seraphine-lore.github.io/sitemap-index.xml",
+      "impressions": 13,
+      "clicks": 1,
+      "position": 2.4
+    }
+  ],
+  "inspection_rows": [
+    {
+      "url": "https://seraphine-lore.github.io/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-controversy/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-original-lore/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-champion-insights/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-misinformation/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-player-harassment/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-tbskyen/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-youtube/",
+      "coverage": "Submitted and indexed"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-gore/",
+      "coverage": "URL is unknown to Google"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-lgbt/",
+      "coverage": "URL is unknown to Google"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-songs/",
+      "coverage": "URL is unknown to Google"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-seradotwav/",
+      "coverage": "URL is unknown to Google"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-fact-check/",
+      "coverage": "URL is unknown to Google"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-wiki-corrections/",
+      "coverage": "URL is unknown to Google"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-faq/",
+      "coverage": "URL is unknown to Google"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/seraphine-ai-comparison/",
+      "coverage": "URL is unknown to Google"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/press/",
+      "coverage": "URL is unknown to Google"
+    },
+    {
+      "url": "https://seraphine-lore.github.io/research/",
+      "coverage": "URL is unknown to Google"
+    }
+  ],
+  "notes": [
+    "Transcribed from connector results retrieved 13 December 2026; query rows are a selection, not the complete query export.",
+    "Daily property totals and URL-level totals use different aggregation. Generative AI is a subset of overall web performance.",
+    "Inspections read Google’s stored status, not a live crawl. Unknown URLs are not necessarily indexing errors.",
+    "Supplementary email screenshot is not republished because it contains an email address."
+  ]
+}

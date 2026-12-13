@@ -34,21 +34,23 @@ That's why I believe these findings deserve to be examined openly, with the orig
 
 Sharing my own frame of reference: I started playing League around 2020 and became interested in its lore after rewatching *Arcane* in 2026. In 2026, I also read the Ashe, Lux and Zed comics, which I've thoroughly enjoyed.
 
-What prompted me to investigate Seraphine's original lore controversy was a trending Twitter discussion on 21 October, started by [@goldendoggyxx (formerly @astral\_fizzy)](https://x.com/goldendoggyxx/status/2112944215269265494), questioning the role of influential YouTubers in spreading misinformation about her original characterisation. This was a key point - as it highlights the same controversy being revived despite being 6 years later. 
+What prompted me to investigate Seraphine's original lore controversy was a renewed Twitter discussion on 21 October 2026, started by [@goldendoggyxx (formerly @astral\_fizzy)](https://x.com/goldendoggyxx/status/2112944215269265494). The post criticised League YouTubers for enabling the hate train, ignoring developer blogs and conducting poor research. Six years after the original controversy, that criticism was worth examining. But it contained a remarkable contradiction: the same post singled out T B Skyen's analysis as fair and unbiased.
 
-The following day, an [esports player, @deicideares](https://x.com/deicideares/status/2113284073640845328), responded by repeating the familiar negative perception of Seraphine, attracting considerable engagement. 
+**You cannot condemn selective research and then give your preferred commentator a free pass for the very same problem.** Our [timestamped T B Skyen cross-examination](/seraphine-tbskyen/) identifies the missing context in his treatment of Seraphine's original biography and Brackern narrative. Riot's [Champion Insights](/seraphine-champion-insights/) was already available on 12 October 2020, before his first video. A defence of Seraphine that disregards that evidence is not a satisfactory rebuttal of misinformation either.
 
-I challenged his interpretation using Riot's original primary sources. **To his credit, he acknowledged that he had got a key reference wrong.** Credit to both of them, for providing me the evidential context from both sides of polarising opinions to fuel my intuition. 
+The following day, [esports player DeicideAres (@deicideares)](https://x.com/deicideares/status/2113284073640845328) quoted the discussion and claimed that Seraphine clashed with the old lore. The irony is that the original evidence concerning Skarner's DreamSONG and Seraphine's ability to hear the Brackern is precisely what should have been examined before making such a claim to a large audience.
 
-That’s the thing with evidence and facts - social media doesn’t care (we all know this I hope) and outputs emotions as normalised consensus, not the actual evidence. 
+I challenged his interpretation using Riot's original primary sources, and he acknowledged that he had got a key reference wrong. In our subsequent correspondence, he expressed opposition to misinformation and indicated a willingness to discuss the evidence. I offered five surviving sources; he initially explained that historical material had been removed and that he had not been on Twitter at the time. A request to repost the correction was deferred. In our private discussion he cited Worlds commitments, and no collaboration to publicly amplify my findings was recorded in this investigation. He was happy for me to share the context of our exchange. My original assessment gave him considerable credit; I am revisiting that assessment because an acknowledgement and a public correction with meaningful visibility are two different things.
 
-Even the co-founder of Riot and the designer for the IP before/on the 29th October release was *completely ignored* in favour of popular influencers - it’s about outputting emotion, not actual logic to observe a new product neutrally. 
+**If opposing misinformation is the principle, it should apply just as readily when the correction challenges your own popular statement.** Historical research can be difficult, and esports commitments may be genuine. Neither resolves the original factual question. Once surviving sources are offered, difficulty finding old tweets is not an answer to the evidence itself. Nobody is obliged to collaborate with me, but declining to amplify a correction does not make the original claim more accurate.
 
-e.g. eSports player negative opinion tweet at 10k+ likes so high spread of that opinion becoming ‘normalised’. But my correction and his own admission? Got exactly 1 like. 
+The [archived engagement records](/october-2026-source-provenance/#recorded-visibility) show the scale of the imbalance. The 21 October discussion displayed 414K views and 1.2K likes on 4 December. The 22 October esports commentary displayed 263.3K views and 14K likes on 5 December. The subsequent conditional response and decision not to repost each displayed one like. These are distinct posts and exposure periods, not a controlled comparison.
 
-We then had a productive chat via DM; he was open to help sharing that misinformation did occur but as an eSports player was understandably busy with Worlds and was not available to help retweet my observations at the time. He was happy for me to share the context of that Twitter trend and his subsequent agreement and wanting to talk to me. If he reads this then I credit him and also the first user who got the trend going which gave me the gut feeling that something wasn’t right. 
+The original account also records that my correction and his acknowledgement received one like. The wider influencer investigation examines how even the October 2020 statements of Riot's co-founder and the champion designer were overlooked in favour of popular interpretations.
 
-[October 2026 esports commentary — source provenance, correction chronology and December promotion evidence](/october-2026-source-provenance/).
+This is the **ATTENTION-FARMING problem** that I want to examine: the controversy repeatedly attracts substantial engagement, whereas scrutiny of the historical evidence attracts comparatively little. That is my criticism of the observable incentives and outcomes, not a claim to know either participant's private intentions. Whether a post defends or criticises Seraphine is irrelevant to the standard of research it should meet.
+
+[October 2026 esports commentary — source provenance, correction chronology and December promotion evidence](/october-2026-source-provenance/) · [Polarised commentary](/seraphine-polarised-commentary/) · [Attention farming](/seraphine-attention-farming/).
 
 This is aimed at misinformation and the consequences from a SDLC point of view. 
 
@@ -281,6 +283,18 @@ Approximate cumulative views recorded November 2026. Every title links to its in
 
 The [October 2026 supplementary source-provenance examination](/october-2026-source-provenance/) applies the same cross-examination dimensions to social-media research and correction visibility. It distinguishes discoverability from availability, a source offer from demonstrated access, and engagement from proof of factual accuracy. It is separate from the 17-video sample.
 
+The 21 October discussion is also relevant to this examination. Both sides of the renewed debate must be tested against the same primary sources, regardless of which champion or commentator they favour.
+
+| Documented public statement or exchange | Evidence and critical assessment |
+| --- | --- |
+| 21 October — criticism of YouTubers for enabling the hate train and ignoring developer blogs, combined with endorsement of T B Skyen | [Archived engagement capture](/OSINT/seo/2026-12-04-october-discussion-engagement.md). The [T B Skyen audit](/seraphine-tbskyen/) challenges that endorsement using the same developer evidence the post says other commentators neglected. |
+| 22 October — claim that Seraphine clashed with the old lore | [Archived engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md). The [original DreamSONG narrative](/skarner-dreamsong/) and [Seraphine's Brackern connection](/seraphine-helped-brackern-skarner/) are directly relevant counterevidence. |
+| 29 October — explanation concerning removed material and lack of access to old tweets | [October source-access chronology](/october-2026-source-provenance/#october-exchange). The difficulty of finding some historical material did not remove the surviving official developer article or the archived primary sources. |
+| 29 October — offer of five surviving sources | The same chronology records the investigator's offer and conditional willingness to discuss privately. A source offer is not proof that the recipient read every source. |
+| 30 October and subsequent discussion — deferred repost, reference correction and Worlds commitments | The investigator's account records the acknowledged error and the explanations for not sharing immediately. The archived exchange records a limit on public sharing; it does not record a subsequent public retraction of the original claim. |
+
+**An evidence standard that changes depending on whose opinion you favour is no standard at all.** The original error deserves correction irrespective of whether the audience welcomes it. See the [polarised commentary case study](/seraphine-polarised-commentary/) for the comparison of both positions and the [player abuse investigation](/seraphine-player-abuse/) for the separate evidence concerning the treatment of real players.
+
 ### Eight historical evidence pillars
 
 1. Skarner's [Dreamsong (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/): SING, HEAR, SONG, ELEGY.
@@ -402,7 +416,7 @@ That comparison omits Riot's [*Champion Insights: Seraphine*](https://www.league
 
 NickyBoi's 24 October video (YouTube video ID: bDa0p_xx_KA) | [Riot's *Champion Insights: Seraphine* (12 October 2020)](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)
 
-At \~10:47–11:32, NickyBoi invokes the same hatred based narrative regarding Brackern souls and Skarner's family, then characterises Seraphine as a *“NARCISSISTIC, SELFISH SOCIOPATH”*. 
+At \~10:47–11:32, NickyBoi invokes the same hatred based narrative regarding Brackern souls and Skarner's family, then characterises Seraphine as a *“<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>”*.
 
 At \~11:33–12:28, he ridicules her motivations and concludes that she lacks meaningful progression or goals. At \~16:20–16:45, he calls her gameplay, base design and lore afterthoughts to selling a skin i.e. recognition and grouping same concerns with the audience to attract viewers to his video as is called ‘clickbait’.
 
@@ -426,11 +440,11 @@ Riot also documented why she belonged in Piltover and Zaun, how the region's tec
 
 **All of this was publicly available on 12 October 2020.** 
 
-Yet NickyBoi's 24 October video portrayed her as a narcissistic, selfish sociopath.
+Yet NickyBoi's 24 October video portrayed her as a <span data-nosnippet="">narcissistic, selfish sociopath</span>.
 
-**Visual evidence — 10:07 / 18:15:** A screenshot (30 November 2026; original file `1000293780.png`) shows three Seraphine concept designs and their accompanying platform explorations displayed in NickyBoi’s video, during the chapter labelled “LiterallyNoOne - Boondogglery”. The artwork corresponds to the design material identified in Riot’s [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020). [Watch the source frame at 10:07](https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s). Approximately 40 seconds later, the audited 10:47–11:32 segment characterises Seraphine as a narcissistic, selfish sociopath. The screenshot fixes the artwork use to a reproducible timestamp; the sequence strengthens the documented contrast between selected visual material and omitted narrative context. [Visual exhibit](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Individual video examination](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/).
+**Visual evidence — 10:07 / 18:15:** A screenshot (30 November 2026; original file `1000293780.png`) shows three Seraphine concept designs and their accompanying platform explorations displayed in NickyBoi’s video, during the chapter labelled “LiterallyNoOne - Boondogglery”. The artwork corresponds to the design material identified in Riot’s [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020). [Watch the source frame at 10:07](https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s). Approximately 40 seconds later, the audited 10:47–11:32 segment characterises Seraphine as a <span data-nosnippet="">narcissistic, selfish sociopath</span>. The screenshot fixes the artwork use to a reproducible timestamp; the sequence strengthens the documented contrast between selected visual material and omitted narrative context. [Visual exhibit](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Individual video examination](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/).
 
-**Plausible deniability — likely intentional selective presentation, based on the documented source overlap:** NickyBoi's video displays concept artwork from Riot's *Champion Insights: Seraphine* (visual capture at **10:07**, followed by the 10:47–11:32 characterisation) while presenting Seraphine as a “NARCISSISTIC, SELFISH SOCIOPATH”. The same official article, published twelve days earlier, directly describes her deep empathy, the Brackern souls and their song, her connection to the crystal, and Riot's explicit distinction between being unable to save trapped souls and not caring about them. This is a materially stronger omission than merely failing to discover a separate webpage. On the evidence that he used artwork originating in that article while excluding its directly relevant narrative explanations, intentional selection of favourable material is **likely**. The documented finding is the use of the article’s artwork alongside omission of its narrative explanations. His standing as a League commentator, the article's publication on Riot's official site and the twelve-day interval further weaken an innocent-oversight explanation.
+**Plausible deniability — likely intentional selective presentation, based on the documented source overlap:** NickyBoi's video displays concept artwork from Riot's *Champion Insights: Seraphine* (visual capture at **10:07**, followed by the 10:47–11:32 characterisation) while presenting Seraphine as a “<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>”. The same official article, published twelve days earlier, directly describes her deep empathy, the Brackern souls and their song, her connection to the crystal, and Riot's explicit distinction between being unable to save trapped souls and not caring about them. This is a materially stronger omission than merely failing to discover a separate webpage. On the evidence that he used artwork originating in that article while excluding its directly relevant narrative explanations, intentional selection of favourable material is **likely**. The documented finding is the use of the article’s artwork alongside omission of its narrative explanations. His standing as a League commentator, the article's publication on Riot's official site and the twelve-day interval further weaken an innocent-oversight explanation.
 
 NickyBoi's video **uses concept art taken directly from Riot's *Champion Insights: Seraphine*** — the very same article that **explicitly established empathy as her defining character trait**, the same article saying **song is important to the Brackern and that their song continues from their crystals**.
 
@@ -438,9 +452,9 @@ The article also explained how Seraphine connected with a particular crystal's s
 
 Yet his visual-design criticism draws directly from that publication, while his lore criticism omits the narrative explanations published alongside the artwork.
 
-This raises a straightforward question: **how does someone use Riot's own development article to criticise Seraphine's visual design, yet overlook the explicit narrative context in that same source when portraying her as a narcissistic, selfish sociopath?**
+This raises a straightforward question: **how does someone use Riot's own development article to criticise Seraphine's visual design, yet overlook the explicit narrative context in that same source when portraying her as a <span data-nosnippet="">narcissistic, selfish sociopath</span>?**
 
-Riot deserves criticism for horrendous rushed QA. But that doesn't explain why NickyBoi used Riot's own canon lore article to criticise Seraphine's visual design, only to ignore its extensive narrative explanations when portraying her as a narcissistic, selfish sociopath i.e. [cherry picking](https://en.wikipedia.org/wiki/Cherry_picking) / [strawman argument](https://en.wikipedia.org/wiki/Straw_man).
+Riot deserves criticism for horrendous rushed QA. But that doesn't explain why NickyBoi used Riot's own canon lore article to criticise Seraphine's visual design, only to ignore its extensive narrative explanations when portraying her as a <span data-nosnippet="">narcissistic, selfish sociopath</span> i.e. [cherry picking](https://en.wikipedia.org/wiki/Cherry_picking) / [strawman argument](https://en.wikipedia.org/wiki/Straw_man).
 
 **And this is where the wider problem begins.** The backlash against Seraphine was already well underway…. Rather than challenging the prevailing narrative with the primary evidence available to him, NickyBoi consciously reinforced and strengthened the backlash, presenting an interpretation that aligned with what an already hostile audience wanted to hear. Obviously, any authentic video would have provided the full context so the audience can make an informed opinion. 
 
@@ -1088,7 +1102,7 @@ In Part 2, published on the same day, TBSkyen describes her purpose at 00:26–0
 
 [Dedicated TBSkyen cross-examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) · [All six biography revisions](/seraphine-lore-changes/). · [Part 2 — Seraphine's lore makes her toothless](/tbskyen-seraphines-lore-makes-her-toothless-part-2/).
 
-**NickyBoi — 6 January 2022.** Having characterised Seraphine as a “NARCISSISTIC, SELFISH SOCIOPATH” on 24 October 2020 (10:47–11:32), whilst displaying artwork originating from Riot's developer article explaining her empathy, NickyBoi subsequently wrote:
+**NickyBoi — 6 January 2022.** Having characterised Seraphine as a “<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>” on 24 October 2020 (10:47–11:32), whilst displaying artwork originating from Riot's developer article explaining her empathy, NickyBoi subsequently wrote:
 
 > It’s been nothing but a viscous CYCLE OF HATE for well over a year now, something I can’t help but feel I HELPED ENCOURAGED
 
@@ -1226,7 +1240,7 @@ The Skooch–NickyBoi relationship provides a concrete example: reciprocal recom
 
 At 15:14–15:21, Craisze narrates the crystal's elegy. Seconds later, at 15:29–15:35:
 
-> Seraphine HEARD their anguish, and instead of helping them, she is using it to unite the people of Zaun and Piltover and to BUILD HER OWN FAME AND SUCCESS.
+> <span data-nosnippet="">Seraphine HEARD their anguish, and instead of helping them, she is using it to unite the people of Zaun and Piltover and to BUILD HER OWN FAME AND SUCCESS.</span>
 
 At 20:17–20:26, Craisze states:
 
@@ -1335,7 +1349,7 @@ The first acknowledgement is a concrete, contemporary example of an AI response 
 
 This case complements the Google AI Overview captures of 26 November 2026 and the October 2026 Craisze retrospective: secondary interpretations remain present in contemporary explanations of the controversy six years after release. The screenshot documents the AI's acknowledgement; the preceding answers are not visible in this capture.
 
-**Further reading:** [Dedicated AI misinformation evidence index](/seraphine-ai-misinformation/) — the four Google queries, Claude’s acknowledgement and original-source comparisons.
+**Further reading:** [Dedicated AI misinformation evidence index](/seraphine-ai-misinformation/) — the four Google queries, Claude’s acknowledgement and original-source comparisons. [Dedicated Claude evidence index](/seraphine-claude/) consolidates both dated cases and ten archived screenshots.
 
 #### 7.6. Reddit — November 2026: visibility of evidence-based corrections
 

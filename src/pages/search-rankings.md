@@ -1,0 +1,115 @@
+---
+layout: ../layouts/ReportLayout.astro
+title: "Search Rankings — Google Search Console, SEO Performance and the CTO's Engineering"
+h1: "Search Rankings — The Dark Arts of SEO"
+description: "First-party Google Search Console data: top-ten average position three calendar days after repository creation, 160% growth in web impressions and the CTO's technical SEO engineering."
+---
+
+**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
+
+## 3 DECEMBER 2026 — THE SEO MILESTONE
+
+**+160% GOOGLE SEARCH IMPRESSIONS. +217% GENERATIVE AI IMPRESSIONS.**
+
+The CTO's engineering-led investigation is achieving measurable search visibility. On 3 December 2026, Google Search Console confirmed that the page-indexing issue had been successfully fixed. A supplementary email capture shows the date and displayed time, 17:13. The original notification and its provenance are preserved in the [Dark Arts of SEO evidence register](/seraphine-seo/).
+
+These are first-party Google measurements, retrieved via the connected OpenSEO integration on 13 December 2026. Not third-party traffic estimates. Not a manually selected search screenshot.
+
+## TOP-TEN GOOGLE VISIBILITY IN THREE DAYS
+
+**THREE DAYS from repository creation to the first recorded top-ten average search position.** The CTO established the website repository and committed the GitHub Pages implementation on 26 November 2026 (`14bdb41`, `1d9e249`). By 29 November, Google Search Console recorded an average position of **6.5**, with 17 impressions and two clicks.
+
+| Date | Milestone | Google impressions | Average position |
+| --- | --- | ---: | ---: |
+| 26 November 2026 | Repository and website implementation | No daily row returned | — |
+| 29 November 2026 | First recorded search impressions and clicks | 17 | **6.5** |
+| 30 November 2026 | Continued top-ten average visibility | 21 | **6.5** |
+| 1 December 2026 | Five calendar days after repository creation | 65 | **6.8** |
+| 3 December 2026 | Google confirms indexing fix | 74 | **7.3** |
+
+**First-page-equivalent average visibility in just three calendar days.** This is an early, measurable result of the CTO's website engineering, not a claim that every keyword ranked on page one within that time. The three-day interval compares the dated Git history with Google's reporting dates, not an exact elapsed-time measurement from public deployment. The nine selected top-ten query averages below cover the longer measurement window ending 10 December.
+
+## BEFORE vs AFTER
+
+| Metric | 26 November–2 December | 4–10 December | Change |
+| --- | ---: | ---: | ---: |
+| Google web impressions | 190 | **494** | **+160%** |
+| Google web clicks | 2 | **4** | +100% |
+| Click-through rate | 1.05% | 0.81% | −0.24 percentage points |
+| Generative AI impressions | 12 | **38** | **+217%** |
+| Generative AI clicks | 0 | 0 | — |
+
+Two equal seven-day windows, excluding the milestone date. On 3 December itself, Google recorded 74 web impressions, one click and 11 generative AI impressions. The requested range starts on 26 November; Google returned no daily row for that date. Totals use the available rows. The comparison records growth around the milestone, not proof that the indexing fix alone caused it.
+
+## Google keyword rankings
+
+Selected queries, 26 November–10 December 2026. Lower average position is better.
+
+| Search query | Average position | Impressions | Clicks |
+| --- | ---: | ---: | ---: |
+| seraphine controversy | **5.5** | 11 | 0 |
+| seraphine lore skarner | **6.3** | 3 | 0 |
+| seraphine hate | **6.5** | 2 | 0 |
+| seraphine old lore | **6.8** | 4 | 0 |
+| seraphine original lore | **7.0** | 4 | 0 |
+| seraphine skarner lore | **7.8** | 11 | 0 |
+| seraphine lore | **8.7** | 53 | 1 |
+| seraphine and skarner | **8.7** | 9 | 0 |
+| brackern | **9.1** | 17 | 0 |
+
+**Nine selected search queries averaged positions within the top ten.** Seraphine controversy averaged 5.5. This is Google's average position metric across recorded impressions, not a guaranteed fifth or sixth organic blue link for every searcher. Device, country and result format can change placement. Several queries have small impression samples.
+
+## Best-performing content pages
+
+| Page | Impressions | Average position |
+| --- | ---: | ---: |
+| [Controversy](/seraphine-controversy/) | 226 | 6.8 |
+| [Original Lore](/seraphine-original-lore/) | 140 | 9.9 |
+| [Helped Brackern and Skarner](/seraphine-helped-brackern-skarner/) | 117 | 9.3 |
+| [Full investigation](/seraphine-lore-misinformation-investigation/) | 85 | 9.9 |
+| [Homepage](/) | 71 | 8.3 |
+| [Champion Insights](/seraphine-champion-insights/) | 63 | 13.4 |
+| [Player Harassment](/seraphine-player-harassment/) | 59 | 7.8 |
+
+The [player harassment evidence register](/seraphine-player-harassment/) already averaged position 7.8. The objective is to make the human impact, including SEXUAL HARASSMENT and community MISOGYNY, discoverable alongside the original lore evidence.
+
+## Indexing inspection — 13 December 2026
+
+| Stored Google status | Count |
+| --- | ---: |
+| Submitted and indexed | 10 |
+| URL is unknown to Google | 10 |
+| Total selected URLs inspected | 20 |
+
+All ten indexed URLs had matching declared and Google-selected canonicals, successful fetches and robots.txt access. The ten unknown URLs include newer articles; unknown is not a diagnosis of a technical failure. This is a sample, not the complete site index inventory. [See the selected URL results and daily data](/OSINT/seo/2026-12-13-search-console-performance.json).
+
+## The CTO — engineering experience demonstrated through delivery
+
+The technical work behind this investigation is not simply writing articles and hoping Google finds them. The CTO has directed an engineering programme spanning search architecture, accessible information design, multilingual discovery, evidence provenance, automated regression testing and version-controlled recovery.
+
+At the preceding local milestone (`4fbd61b`), the project had delivered:
+
+| Engineering achievement | Verified local milestone |
+| --- | ---: |
+| New content and research-directory pages | 60 |
+| Local Git commits | 65 |
+| Automated regression tests passing | 99 |
+| Language layouts with shared structured data | 11 |
+| Identified content routes reachable from the homepage | 154/154 |
+| Orphan pages in source-level audit | 0 |
+| Unresolved internal destinations in source-level audit | 0 |
+| Maximum source-level navigation depth | 2 links |
+
+**The mark of an experienced CTO is not a title alone: it is the ability to turn research into a maintainable, testable, accessible system and measure the outcome.** The Git history, source-level audits, and first-party Search Console data document the work. The ranking data predates measurement of the latest local changes; their impact will be evaluated separately.
+
+The next objective is sustained visibility for evidence-backed research, particularly the articles concerning real players. Rank is not proof of factual accuracy. Source quality and accountability remain the standard.
+
+## Evidence and measurement
+
+[Recorded Search Console data (JSON)](/OSINT/seo/2026-12-13-search-console-performance.json) · [Indexing validation record](/OSINT/seo/2026-12-03-google-search-console-validation.md) · [Google explanation of position and impressions](https://support.google.com/webmasters/answer/7042828)
+
+Search type: web; data state: final; dates use Google's Pacific Time reporting convention. Generative AI impressions are included within overall web performance, not an additional traffic total. Page-level and property-level aggregates can differ. The query table is a selected subset, not a complete keyword export. The supplementary notification screenshot is retained separately rather than republishing the account email address.
+
+[Dark Arts of SEO](/seraphine-seo/) · [Corrections](/seraphine-corrections/) · [Investigation Methodology](/investigation-methodology/) · [All research](/research/)
+
+**INTEGRITY ABOVE ALL.**

@@ -11,7 +11,7 @@ const isVideo = frontmatter.evidenceKind === 'video';
 const isIndex = frontmatter.evidenceKind === 'video-index';
 const video = videos.find(v => v.slug === Astro.url.pathname.split('/').filter(Boolean).pop());
 ---
-<SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1} breadcrumbLabel={frontmatter.breadcrumbLabel ?? frontmatter.name} pageType={isIndex ? 'collection' : 'article'} investigationChild={!isVideo && !isIndex} youtubeChild={isVideo}>
+<SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1} featuredImage={frontmatter.featuredImage} breadcrumbLabel={frontmatter.breadcrumbLabel ?? frontmatter.name} pageType={isIndex ? 'collection' : 'article'} investigationChild={!isVideo && !isIndex} youtubeChild={isVideo}>
   <header class="simple-hero report-hero"><div class="container narrow"><p class="eyebrow">{isIndex ? 'YOUTUBE EVIDENCE REGISTER' : isVideo ? `VIDEO EVIDENCE · ${frontmatter.name}` : `INFLUENCER CROSS-EXAMINATION · ${frontmatter.name}`}</p><h1>{frontmatter.h1}</h1><p>{frontmatter.description}</p><FeaturedImage image={frontmatter.featuredImage} /></div></header>
   <div class="container report-shell">
     <nav class="report-related" aria-label="Research navigation"><a href="/">Home</a><a href="/seraphine-lore-misinformation-investigation/">Full investigation</a><a href="/seraphine-original-lore/">Original lore</a><a href="/sources/">Sources</a>{!isIndex && <a href="/seraphine-youtube/">YouTube evidence</a>}</nav>

@@ -30,3 +30,6 @@
 .report-body img { max-width:100%; height:auto; }
 .report-body .table-scroll { max-width:100%; min-width:0; }
 .report-body .table-scroll > table { display:table; overflow:visible; margin:0; }
+
+/* Standalone contents links have large targets without changing inline citations. */
+.report-toc-links a { display:inline-flex; align-items:center; min-height:44px; }

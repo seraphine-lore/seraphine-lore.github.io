@@ -1,0 +1,55 @@
+{
+  "capture_date": "2026-12-12",
+  "device_time": "17:10\u201317:11",
+  "revision_timezone": null,
+  "captures": [
+    {
+      "original": "1000361385.png",
+      "filename": "1000361385.webp",
+      "sha256": "6667fb8aa0fc2934fbb1cbdf5485b49a31fe5815b55e756ee99cf51f8ed78394",
+      "bytes": 52392
+    },
+    {
+      "original": "1000361386.png",
+      "filename": "1000361386.webp",
+      "sha256": "2c0a78fffc83b9ab7388ce9a77979eb9655bf63b29222ec94395a00a17cb8f2e",
+      "bytes": 46012
+    },
+    {
+      "original": "1000361387.png",
+      "filename": "1000361387.webp",
+      "sha256": "8451b6254cb070f3055185bbf9d8b5a8c17c9030588698cd92e9a37216888a4f",
+      "bytes": 43522
+    },
+    {
+      "original": "1000361388.png",
+      "filename": "1000361388.webp",
+      "sha256": "d78ff6151ae86a9383c3201b34f7b601a2788253bdc0be3eee4765152b203f74",
+      "bytes": 90552
+    },
+    {
+      "original": "1000361389.png",
+      "filename": "1000361389.webp",
+      "sha256": "3fc10d89ccffb9afe5c130393d413fe540f86adaa612256dbb8594101b0380d0",
+      "bytes": 102968
+    },
+    {
+      "original": "1000361390.png",
+      "filename": "1000361390.webp",
+      "sha256": "921539bddb9bd5c27db75806b2481c9c440fcb7101edfa6f5af2482fd60411f2",
+      "bytes": 99600
+    },
+    {
+      "original": "1000361391.png",
+      "filename": "1000361391.webp",
+      "sha256": "6b971f4082a168492f0e1e8ba839da7df078398bac90a517a4ad2ae53aca840b",
+      "bytes": 99672
+    },
+    {
+      "original": "1000361392.png",
+      "filename": "1000361392.webp",
+      "sha256": "06ae424a7c351d23efadbf5bd0a9683dcbddb351631c3658d2bec6023fbff6ae",
+      "bytes": 77104
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
+const quote = 'Seraphine heard their anguish, and instead of helping them, she is using it to unite the people of Zaun and Piltover and to build her own fame and success.';
+const files = ['src/pages/index.astro', 'src/pages/seraphine-lore-misinformation-investigation.md', 'src/data/research.ts'];
+test('all three reproduced accusations retain their wording inside a valid data-nosnippet span', () => {
+  for (const file of files) {
+    const source = read(file).replaceAll('\\"', '"');
+    const match = source.match(/<span data-nosnippet="">([^<]+)<\/span>/gi) ?? [];
+    assert.ok(match.some(value => value.toLowerCase() === `<span data-nosnippet="">${quote.toLowerCase()}</span>`), file);
+    assert.equal(source.toLowerCase().split(quote.toLowerCase()).length, 2, file);
+  }
+});
+test('homepage retains corrective evidence and indexable description outside the excluded quotation', () => {
+  const source = read(files[0]);
+  assert.match(source, /description="Investigating sexual harassment and player abuse, community misogyny/);
+  assert.match(source, /<blockquote><p>because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING\.<\/p><\/blockquote>/);
+  assert.equal((source.match(/data-nosnippet/g) ?? []).length, 3);
+});
+
+test('fact-check assertions are excluded individually, leaving rebuttals and search questions visible', () => {
+  const source = read('src/pages/seraphine-fact-check.md');
+  assert.match(source, /\| <span data-nosnippet="">Seraphine killed Skarner's family\.<\/span> \| Contradicted by/);
+  assert.match(source, /Did Seraphine kill Skarner's family\? No:/);
+  assert.match(source, /\| Seraphine uses Brackern souls\. \| Requires context:/);
+  const faq = read('src/pages/seraphine-faq.md');
+  assert.doesNotMatch(faq, /data-nosnippet/);
+});
+
+test('abbreviated hostile quotations and dynamic table excerpts receive valid snippet controls', () => {
+  const source = read('src/data/research.ts').replaceAll('\\"', '"');
+  assert.doesNotMatch(source, /<q>to build her own fame and success<\/q>/i);
+  assert.match(source, /<q><span data-nosnippet="">to build her own fame and success<\/span><\/q>/);
+  assert.match(read('src/pages/[slug].astro'), /<span data-nosnippet="">\{value\}<\/span> : value/);
+  assert.match(source, /<q>because to her, everyone matters—especially those who are struggling\.<\/q>/);
+});

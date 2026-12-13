@@ -130,6 +130,7 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
   @keyframes escape-reveal { to { visibility: visible; } }
   .soundtrack-meta .escape-prompt-question { font-weight: 700; color: var(--gold-pale, #ecd7aa); }
   .site-soundtrack { pointer-events: none; width: min(9rem, calc(100% - 1.5rem)); }
-  .soundtrack-title { pointer-events: auto; }
+  .soundtrack-title { pointer-events: auto; min-height:44px; }
+  @media (prefers-reduced-motion:reduce) { .soundtrack-meta { animation:none; visibility:visible; } }
   @media print { .site-soundtrack { display: none; } }
 </style>

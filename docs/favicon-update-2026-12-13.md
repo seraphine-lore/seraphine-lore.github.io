@@ -1,0 +1,5 @@
+# Champion-select favicon — 13 December 2026
+
+The 11 document layouts now declare Riot's original Seraphine champion square portrait, using the versioned Data Dragon asset URL `https://ddragon.leagueoflegends.com/cdn/15.13.1/img/champion/Seraphine.png`. The old gold SVG remains in `public/favicon.svg` for rollback, but is no longer declared as a competing icon. No social cards or article content changed.
+
+Google's [favicon guidelines](https://developers.google.com/search/docs/appearance/favicon-in-search) permit an absolute CDN URL and recommend a square image larger than 48 × 48 pixels. Riot documents Data Dragon assets at https://developer.riotgames.com/docs/lol. The exact portrait URL is also recorded in https://gist.github.com/Michael-Ziluck/0db6f78db337e2d0065c545bee5b653e. Direct image retrieval failed in the local environment, so asset bytes, dimensions and browser rendering have not been independently checked. No new build-time network dependency was added. Google selects and refreshes the displayed favicon after crawling; appearance is not guaranteed. A larger search-result thumbnail is separate from the favicon.

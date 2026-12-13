@@ -11,7 +11,20 @@
       "description": "On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 thanked the investigator for the edit to Universe:The Starry-Eyed Songstress. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.",
       "classification": "Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.",
       "sha256": "83c06cbe8ef82cbd6faaaaca763ace95cc0c16e27ff4d4ed6fe075a893487ec5",
-      "uploadStatus": "pending"
+      "uploadStatus": "pending",
+      "repository_file_integrity": {
+        "observed_sha256": "4fb22fbdae46b9803da25a8f97d21867583557c409583093c9ca6846998013e0",
+        "observed_bytes": 292757,
+        "status": "does not match recorded original SHA-256; original digest retained; cause not established"
+      }
+    }
+  ],
+  "additional_records": [
+    {
+      "record": "fixes/audio/record.md",
+      "manifest": "fixes/audio/manifest.json",
+      "captureDate": "2026-12-12",
+      "count": 8
     }
   ]
 }

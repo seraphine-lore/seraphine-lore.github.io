@@ -1,0 +1,121 @@
+{
+  "record_date": "2026-12-12",
+  "source": "CTO-supplied original screenshots",
+  "share_url": "https://share.google/aimode/XuQYP7dJMGH6Ao4uM",
+  "query": "seraphine and skarner friends",
+  "time_basis": "Displayed device times, timezone not shown; capture order differs from conversation order.",
+  "shared_transcript_status": "Link supplied by CTO; external retrieval unsuccessful during preparation.",
+  "originals_preserved": true,
+  "exhibits": [
+    {
+      "original_filename": "1000361297.png",
+      "public_filename": "1000361297.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 104682,
+      "sha256": "4d094c35a5ca11a6333e6ee46a9b9131a492222f9dfee7f089a193687ed37f9d",
+      "displayed_device_time": "14:12",
+      "description": "Initial answer to “seraphine and skarner friends”; prompt time 14:06; Reddit and YouTube source chips visible."
+    },
+    {
+      "original_filename": "1000361298.png",
+      "public_filename": "1000361298.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 102396,
+      "sha256": "d7920fca517d91682d39aabc3e4c6f559a9d8eefdd3eaf97806edffcd9fcd761",
+      "displayed_device_time": "14:12",
+      "description": "Continuation of initial answer; community memes, custom concepts, cooperative crystal interpretation and moral questions."
+    },
+    {
+      "original_filename": "1000361288.png",
+      "public_filename": "1000361288.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 73964,
+      "sha256": "6d9e980d294dae9b7e7496278f130d5afd1b0028f0975d3c47617e50999738b2",
+      "displayed_device_time": "14:08",
+      "description": "Response acknowledges blurred distinction between community memes and canon; states no exploitation or malice. Only the visible portion is transcribed."
+    },
+    {
+      "original_filename": "1000361299.png",
+      "public_filename": "1000361299.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 88366,
+      "sha256": "2782cb5441a00254135f84f9da1cf55b2123982a5a9f7f251892c65eab46a5a2",
+      "displayed_device_time": "14:12",
+      "description": "Response to database-contamination question (prompt displayed at 14:08); model describes secondary narrative in training data and search retrieval."
+    },
+    {
+      "original_filename": "1000361300.png",
+      "public_filename": "1000361300.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 79828,
+      "sha256": "352307cc7b9e4c2ff795fcda64f8201c2f2aad143479a48c22da5b01e2437fe4",
+      "displayed_device_time": "14:12",
+      "description": "Continuation of model response; original empathy and elegy contrasted with current canon."
+    },
+    {
+      "original_filename": "1000361292.png",
+      "public_filename": "1000361292.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 51584,
+      "sha256": "a134ff3d1a8ae7b866f86b4a337065fdcf62f298adda23cc6d93cd3e567dee66",
+      "displayed_device_time": "14:11",
+      "description": "Feedback form, visible portion of entered text requests correction and links to project."
+    },
+    {
+      "original_filename": "1000361293.png",
+      "public_filename": "1000361293.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 51510,
+      "sha256": "0d1914d5cef81ed5304b3512823b574f9b76623b84af754485ff513ab6570201",
+      "displayed_device_time": "14:11",
+      "description": "Feedback form scrolled to project misogyny evidence URL."
+    },
+    {
+      "original_filename": "1000361294.png",
+      "public_filename": "1000361294.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 49110,
+      "sha256": "88262a1ce87426f03ae57bc2185fe44b0453164d1c5ec23cefba727e9d302082",
+      "displayed_device_time": "14:11",
+      "description": "Feedback form scrolled to gendered-abuse-directed-at-real-players anchor."
+    },
+    {
+      "original_filename": "1000361295.png",
+      "public_filename": "1000361295.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 48206,
+      "sha256": "5f82b1e1f02d9dc12e3655889d6e9f4aa2c73f1c98179eee09ac603c3df078b6",
+      "displayed_device_time": "14:11",
+      "description": "Other category selected; Submit button enabled."
+    },
+    {
+      "original_filename": "1000361296.png",
+      "public_filename": "1000361296.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 62706,
+      "sha256": "d21448a1f95d9224401a711f0d7bfdab5fa43033b5ba75fe603e561d355fc731",
+      "displayed_device_time": "14:11",
+      "description": "Feedback acknowledgement “Thanks for letting us know”; corrected response visible."
+    }
+  ]
+}

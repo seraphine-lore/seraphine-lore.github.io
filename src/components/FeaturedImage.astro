@@ -17,6 +17,11 @@ const available = Boolean(publicPath && existsSync(resolve(process.cwd(), 'publi
     {image.caption && <figcaption>{image.caption}</figcaption>}
   </figure>
 )}
+{image && !available && (
+  <figure class="featured-evidence">
+    <figcaption><strong>Image not available in the public archive.</strong> {image.alt}{image.caption && <> — {image.caption}</>}</figcaption>
+  </figure>
+)}
 <style>
   .featured-evidence { margin: 2rem auto 0; max-width: 740px; }
   .featured-evidence img { display: block; width: auto; max-width: 100%; max-height: 540px; height: auto; margin-inline: auto; object-fit: contain; border: 1px solid var(--line); }

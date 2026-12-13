@@ -1,4 +1,4 @@
-# The IPI — outgoing investigation correspondence
+# The IPI — intelligence shared, outgoing correspondence
 
 | Field | Recorded value |
 | --- | --- |
@@ -13,6 +13,6 @@
 | Original SHA-256 | eb317885afe801e545c1b0ba241c9e951e0a7c2981039af21b7df370f1ca81a4 |
 | Attachments | Seven image exhibits |
 
-**Source:** Original Outlook EML export. The correspondence requests independent review and dissemination amongst investigators of the IPI. Acknowledgement, acceptance and onward circulation by the IPI remain unconfirmed. Private sender, CC, BCC, message identifier, original email contents and exhibits are not republished.
+**Source:** Original Outlook EML export. The CTO shared intelligence and seven image exhibits with the IPI, requesting independent review and dissemination amongst its investigators. This is a record of outgoing correspondence. Private sender, CC, BCC, message identifier, original email contents and exhibits are not republished.
 
 **CTO STATUS: OFF SICK** Active development temporarily paused.

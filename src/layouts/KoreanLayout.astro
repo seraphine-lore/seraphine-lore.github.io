@@ -1,11 +1,13 @@
 ---
 import '../styles/global.css';
+import { socialCard } from '../lib/social-cards.mjs';
+import { buildStructuredData, serializeStructuredData } from '../lib/structured-data.mjs';
 import AllLinksNewTab from '../components/AllLinksNewTab.astro';
 import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import InvestigationUpdate from '../components/InvestigationUpdate.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
-import { translatedAlternates } from '../lib/locales.mjs';
+import { hreflangAlternates } from '../lib/locales.mjs';
 interface Meta { title: string; description: string; original: string }
 interface Props extends Partial<Meta> { frontmatter?: Meta }
 const { frontmatter, ...props } = Astro.props;
@@ -14,6 +16,8 @@ const siteTitle = `${title} | SERAPHINE-LORE | #operation-nightmareELEGY`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=ko';
 const sourceUrl = new URL(original, Astro.site).href;
+const card = socialCard({ path: original, site: Astro.site, headline: title, translated: true });
+const structuredData = serializeStructuredData(buildStructuredData({ homeUrl: new URL('/', Astro.site).href, canonical, title, description, language: 'ko-KR', pageType: original === '/' ? 'page' : 'article' }));
 ---
 <!doctype html>
 <html lang="ko-KR">
@@ -24,24 +28,30 @@ const sourceUrl = new URL(original, Astro.site).href;
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#080e19" />
     <title>{siteTitle}</title>
+    <script type="application/ld+json" set:html={structuredData} />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {translatedAlternates(original).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {hreflangAlternates(original).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
+    <link rel="icon" type="image/png" href="https://ddragon.leagueoflegends.com/cdn/15.13.1/img/champion/Seraphine.png" />
     <meta property="og:title" content={siteTitle} />
     <meta property="og:site_name" content="SERAPHINE-LORE" />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={original === '/' ? 'website' : 'article'} />
     <meta property="og:locale" content="ko_KR" />
-    <meta property="og:image" content={new URL('/og/home.png', Astro.site).href} />
+    <meta property="og:image" content={card.url} />
+    <meta property="og:image:type" content={card.type} />
+    <meta property="og:image:width" content={String(card.width)} />
+    <meta property="og:image:height" content={String(card.height)} />
+    <meta property="og:image:alt" content={card.alt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={siteTitle} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={card.url} />
+    <meta name="twitter:image:alt" content={card.alt} />
   </head>
   <body class="article" data-soundtrack-present>
-    <button type="button" class="skip-link" data-skip-to="main" hidden>본문으로 건너뛰기</button>
-    <noscript><a class="skip-link" href="#main" target="_blank" rel="noopener noreferrer">본문으로 건너뛰기</a></noscript>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
     <header class="topbar">
       <InvestigationUpdate />
       <div class="topbar-inner">

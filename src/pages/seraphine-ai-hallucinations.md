@@ -42,6 +42,8 @@ The existing investigation records an AI acknowledgement that it had treated a s
 
 The acknowledgement establishes what the response said, not the contents of its training corpus.
 
+[Dedicated Claude evidence index](/seraphine-claude/) — the November acknowledgement and nine December exhibits.
+
 ## 5. Google AI / Gemini — December 2026
 
 The CTO's account of his interactions and location-permission concerns is preserved in the [shared conversation](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) and [OSINT provenance record](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md). The three share URLs refer to one conversation according to the CTO.
@@ -51,6 +53,8 @@ The CTO's account of his interactions and location-permission concerns is preser
 - [Primary reference (latest share)](https://share.google/aimode/0BDNv2yzrcPUD2Ir3)
 - [Earlier share 01](https://share.google/aimode/0RAc1RAjwHD1Fs4s6)
 - [Earlier share 02](https://share.google/aimode/FJErmTcTq4QsQV38N)
+
+**12 December 2026 update:** [Gemini conversation index](/seraphine-gemini/) includes the new conversation, ten original screenshots, source-framing correction and feedback acknowledgement.
 
 ## 6. P1 — corrective search visibility
 
@@ -123,3 +127,7 @@ An AI helping build an investigation into AI failures subsequently becomes evide
 **TRUTH >>>>>> ENGAGEMENT.**
 
 **#nightmareELEGY**
+
+[ChatGPT accountability — evidence handling and source-provenance corrections](/seraphine-chatgpt/).
+
+[Compare ChatGPT, Claude and Gemini — documented failures and corrections](/seraphine-ai-comparison/).

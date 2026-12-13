@@ -1,0 +1,38 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
+const layouts = readdirSync(new URL('../src/layouts/', import.meta.url)).filter(n => n.endsWith('.astro')).map(n => [n,read('src/layouts/'+n)]).filter(([,s])=>s.includes('<title>'));
+test('all document layouts expose a native same-page skip link before the notice and a focusable main landmark',()=>{
+ assert.equal(layouts.length,11);
+ for(const [name,s] of layouts){
+  assert.match(s, /<a class="skip-link" href="#main">[^<]+<\/a>\s*<header class="topbar">/,name);
+  assert.match(s, /<main id="main" tabindex="-1">/,name);
+  assert.doesNotMatch(s,/data-skip-to|class="skip-link"[^>]*target=/,name);
+ }
+});
+test('link normalisation keeps same-origin navigation in the same tab',()=>{
+ assert.match(read('src/components/AllLinksNewTab.astro'),/destination\.origin === window\.location\.origin \? '_self' : '_blank'/);
+});
+test('primary navigation, language selector, search and soundtrack controls have 44px targets',()=>{
+ assert.match(read('src/styles/global.css'),/\.topnav a \{[^}]*min-height:44px/);
+ for(const p of ['LanguageSelector','SiteSearch','HomeSoundtrack'])assert.match(read(`src/components/${p}.astro`),/min-height:44px/);
+ assert.match(read('src/styles/report.css'),/\.report-toc-links a \{[^}]*min-height:44px/);
+});
+test('keyboard focus is visible and skip link is revealed on focus',()=>{
+ const s=read('src/styles/global.css');
+ assert.match(s,/\.skip-link:focus \{[^}]*clip-path:none/);
+ assert.match(s,/\.table-scroll:focus-visible \{[^}]*outline:2px/);
+ assert.match(s,/#main:focus-visible \{[^}]*outline:2px/);
+});
+test('search has persistent visible label, short-query feedback and no-script research access',()=>{
+ const s=read('src/components/SiteSearch.astro');
+ assert.match(s,/<label for="research-search" class="search-label">Search research/);
+ assert.match(s,/\.search-label \{ display:block/);
+ assert.match(s,/Enter at least two characters to search/);
+ assert.match(s,/<noscript>[\s\S]*Browse all research/);
+ assert.match(s,/role="status" aria-live="polite"/);
+});
+test('reduced motion removes the timed soundtrack reveal without changing playback',()=>{
+ assert.match(read('src/components/HomeSoundtrack.astro'),/prefers-reduced-motion:reduce\) \{ \.soundtrack-meta \{ animation:none; visibility:visible;/);
+});

@@ -3,11 +3,11 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 
 const layouts = new URL('../src/layouts/', import.meta.url);
-test('all document layouts place the update at the top of the header', () => {
+test('all document layouts place the project notice first, before the always-visible header navigation', () => {
   const docs = readdirSync(layouts).filter(name => name.endsWith('.astro')).map(name => [name, readFileSync(new URL(name, layouts), 'utf8')]).filter(([, source]) => source.includes('<title>'));
   assert.ok(docs.length >= 11);
   for (const [name, source] of docs) {
-    assert.match(source, /<header class="topbar">\s*<InvestigationUpdate\s*\/>/, name);
+    assert.match(source, /<header class="topbar">\s*<InvestigationUpdate\s*\/>\s*<div class="topbar-inner">[\s\S]*?<ResearchQuickLinks[^>]*placement="header"[^>]*\/>[\s\S]*?<\/header>/, name);
   }
 });
 test('update links to an existing evidence anchor and uses a timestamp', () => {

@@ -1,5 +1,10 @@
 ---
 import '../styles/global.css';
+import { hreflangAlternates } from '../lib/locales.mjs';
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { socialCard } from '../lib/social-cards.mjs';
+import { buildStructuredData, serializeStructuredData } from '../lib/structured-data.mjs';
 import AllLinksNewTab from '../components/AllLinksNewTab.astro';
 import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
@@ -11,14 +16,16 @@ import videos from '../data/videos.json';
 interface Props {
   title: string;
   description: string;
-  pageType?: 'home' | 'article' | 'collection';
+  pageType?: 'home' | 'article' | 'collection' | 'page';
   headline?: string;
+  featuredImage?: { src: string };
+  citations?: string[];
   breadcrumbLabel?: string;
   investigationChild?: boolean;
   youtubeChild?: boolean;
 }
 
-const { title, description, pageType = 'article', headline = title, breadcrumbLabel = headline, investigationChild = false, youtubeChild = false } = Astro.props;
+const { title, description, pageType = 'article', headline = title, breadcrumbLabel = headline, investigationChild = false, youtubeChild = false, featuredImage, citations = [] } = Astro.props;
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 const videoDate = (date: string) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(date + 'T00:00:00Z'));
@@ -28,26 +35,16 @@ const siteName = 'SERAPHINE-LORE';
 const baseTitle = title.replace(/\s*(?:\||–|—)\s*(?:HUNTtheTRUTH|SERAPHINE-LORE)\s*$/i, '').trim();
 const siteTitle = `${baseTitle}${pageType === 'home' ? ' – ' : ' | '}SERAPHINE-LORE | #operation-nightmareELEGY`;
 const homeUrl = new URL(root, Astro.site).href;
-const imageSlug = pageType === 'home' ? 'home' : Astro.url.pathname.split('/').filter(Boolean).pop();
-const ogImage = new URL(href(`og/${imageSlug}.png`), Astro.site).href;
-const publisher = { '@type': 'Organization', '@id': `${homeUrl}#publisher`, name: siteName, url: homeUrl, sameAs: ['https://github.com/seraphine-lore'] };
-const website = { '@type': 'WebSite', '@id': `${homeUrl}#website`, name: siteName, alternateName: ['Seraphine Lore', 'seraphine-lore.github.io'], description: pageType === 'home' ? description : undefined, url: homeUrl, inLanguage: 'en-GB', publisher: { '@id': publisher['@id'] } };
+const card = socialCard({ path: Astro.url.pathname, site: Astro.site, headline });
 const breadcrumbs = [
   { name: 'Home', url: homeUrl },
   ...(investigationChild ? [{ name: 'Full investigation', url: new URL(href('seraphine-lore-misinformation-investigation/'), Astro.site).href }] : []),
   ...(youtubeChild ? [{ name: 'YouTube evidence', url: new URL(href('seraphine-youtube/'), Astro.site).href }] : []),
   { name: breadcrumbLabel, url: canonical },
 ];
-const graph = pageType === 'home' ? [publisher, website] : [publisher, website, {
-  '@type': pageType === 'collection' ? 'CollectionPage' : 'Article', '@id': `${canonical}#${pageType === 'collection' ? 'collection' : 'article'}`, headline, description, url: canonical, image: ogImage,
-  mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
-  isPartOf: { '@id': website['@id'] }, publisher: { '@id': publisher['@id'] }, inLanguage: 'en-GB',
-}, {
-  '@type': 'BreadcrumbList', itemListElement: breadcrumbs.map((crumb, index) => ({
-    '@type': 'ListItem', position: index + 1, name: crumb.name, item: crumb.url,
-  })),
-}];
-const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+const imagePath = featuredImage?.src.replace(/^\/+/, '');
+const articleImage = imagePath && existsSync(resolve(process.cwd(), 'public', imagePath)) ? new URL(href(imagePath), Astro.site).href : undefined;
+const structuredData = serializeStructuredData(buildStructuredData({ homeUrl, canonical, title: headline, description, pageType, breadcrumbs: pageType === 'home' ? [] : breadcrumbs, image: articleImage, citations, isNotFound }));
 ---
 <!doctype html>
 <html lang="en-GB">
@@ -63,27 +60,28 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
     <meta property="og:title" content={siteTitle} />
     <meta property="og:site_name" content={siteName} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content={pageType === 'article' ? 'article' : 'website'} />
+    <meta property="og:type" content={!isNotFound && pageType === 'article' ? 'article' : 'website'} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={ogImage} />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={headline} />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:image" content={card.url} />
+    <meta property="og:image:type" content={card.type} />
+    <meta property="og:image:width" content={String(card.width)} />
+    <meta property="og:image:height" content={String(card.height)} />
+    <meta property="og:image:alt" content={card.alt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={siteTitle} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={ogImage} />
-    <meta name="twitter:image:alt" content={headline} />
-    <link rel="icon" type="image/svg+xml" sizes="any" href={href('favicon.svg')} />
+    <meta name="twitter:image" content={card.url} />
+    <meta name="twitter:image:alt" content={card.alt} />
+    <link rel="icon" type="image/png" href="https://ddragon.leagueoflegends.com/cdn/15.13.1/img/champion/Seraphine.png" />
     <link rel="canonical" href={canonical} />
+    {hreflangAlternates(Astro.url.pathname).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
     <link rel="sitemap" href={href('sitemap-index.xml')} />
     <title>{siteTitle}</title>
-    <script type="application/ld+json" set:html={structuredData} />
+    {structuredData && <script type="application/ld+json" set:html={structuredData} /> }
   </head>
-  <body class={pageType === 'collection' ? 'article' : pageType} data-soundtrack-present>
-    <button type="button" class="skip-link" data-skip-to="main" hidden>Skip to main content</button>
-    <noscript><a class="skip-link" href="#main" target="_blank" rel="noopener noreferrer">Skip to main content</a></noscript>
+  <body class={pageType === 'home' ? 'home' : 'article'} data-soundtrack-present>
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header class="topbar">
       <InvestigationUpdate />
       <div class="topbar-inner">
@@ -100,8 +98,8 @@ const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@grap
         </nav>
         <LanguageSelector locale="en-GB" original={isNotFound ? root : Astro.url.pathname} />
       </div>
-      <SiteSearch />
       <ResearchQuickLinks locale="en-GB" placement="header" />
+      <SiteSearch />
     </header>
     <main id="main" tabindex="-1">
       {pageType !== 'home' && (

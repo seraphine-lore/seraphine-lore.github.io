@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import SiteLayout from '../layouts/SiteLayout.astro';
+import HomepageResearch from '../components/HomepageResearch.astro';
 import { pages } from '../data/research';
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
@@ -11,7 +12,7 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
 <SiteLayout
   pageType="home"
   title="Seraphine Lore Misinformation Investigation | SERAPHINE-LORE"
-  description="Investigating Seraphine and Skarner’s original lore, DreamSONG, Riot’s 2020 developer evidence, influencer narratives, AI and Wikipedia. #operation-nightmareELEGY"
+  description="Investigating sexual harassment and player abuse, community misogyny, parasocial hatred, influencer attention farming, Seraphine and Skarner’s original lore, DreamSONG, AI and Wiki corrections. #operation-nightmareELEGY"
 >
   <section class="hero">
     <div class="hero-glow" aria-hidden="true"></div>
@@ -21,6 +22,14 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
       <p class="hero-overline">THE TRUTH IS NEVER WHAT IT SEEMS</p>
       <h1><em>Seraphine Lore</em><span>MISINFORMATION INVESTIGATION</span></h1>
       <div class="hero-rule"><span>✧</span></div>
+      <p class="hero-deck">Real players have faced harassment for choosing a fictional character. The investigation examines community MISOGYNY, parasocial hatred, sexual harassment, influencer ATTENTION FARMING and the FALSE NARRATIVES surrounding Seraphine.</p>
+    </div>
+  </section>
+
+  <HomepageResearch />
+
+  <section class="hero-evidence section-space" aria-label="Original investigation introduction">
+    <div class="container hero-content">
       {hasCover && (
         <figure class="hero-cover">
           <a class="hero-cover-link" href={href('seraphine-reddit-shadowban/#finding-the-meta-irony-skarners-dreamsong-could-not-be-heard')} aria-label="The meta-irony — Skarner’s DreamSONG could not be heard" target="_blank" rel="noopener noreferrer">
@@ -155,7 +164,7 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
       <p><strong>Three Shorts, approximately 2,092,000 views and 135,000 likes combined.</strong> Parts 2 and 3 identify her altruistic motivation, whilst Part 1 repeats the career-exploitation accusation contradicted by Riot’s primary-source evidence. The artwork in Part 3 presents the same selective-source pattern examined in <a href={href('seraphine-nickyboi/')} target="_blank" rel="noopener noreferrer">NickyBoi</a>’s coverage.</p>
       <p><a href={href('tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/')} target="_blank" rel="noopener noreferrer">Read the dedicated Part 3 cross-examination</a> · <a href={href('seraphine-tbskyen/')} target="_blank" rel="noopener noreferrer">Examine all seven TBSkyen videos</a></p>
       <h3><a href={href('seraphine-nickyboi/')} target="_blank" rel="noopener noreferrer">NickyBoi</a> — 6 January 2022</h3>
-      <p><a href={href('seraphine-nickyboi/')} target="_blank" rel="noopener noreferrer">NickyBoi</a> publicly reflected on his contribution to the hostility surrounding Seraphine more than a year after his October 2020 video, in which he characterised her as a <q>NARCISSISTIC, SELFISH SOCIOPATH</q> (10:47–11:32).</p>
+      <p><a href={href('seraphine-nickyboi/')} target="_blank" rel="noopener noreferrer">NickyBoi</a> publicly reflected on his contribution to the hostility surrounding Seraphine more than a year after his October 2020 video, in which he characterised her as a <q><span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span></q> (10:47–11:32).</p>
       <blockquote><p>It’s been nothing but a viscous CYCLE OF HATE for well over a year now, something I can’t help but feel I HELPED ENCOURAGED</p></blockquote>
       <blockquote><p>THE SHEER AMOUNT OF HATRED festered from that video KEEPS ME UP AT NIGHT sometimes</p></blockquote>
       <p>He condemned attacks on Seraphine players, reported receiving threats himself and distinguished criticism of a fictional character from hostility towards real people.</p>
@@ -164,7 +173,7 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
       <p><em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em></p>
       <p><strong>Approximately 61,000 views · 1,300 likes</strong> (captured 29 November 2026)</p>
       <p>The essay, described as originating in master's-level coursework, incorporates historical influencer accusations at 12:32–13:25, explicitly refers back to those creators at 14:58–15:02 and uses a Reddit interpretation at 15:52–16:02. At 15:14–15:21 it narrates the Brackern's ELEGY about unchecked hatred, but then states at 15:29–15:35:</p>
-      <blockquote><p>Seraphine HEARD their anguish, and instead of helping them, she is using it to unite the people of Zaun and Piltover and to BUILD HER OWN FAME AND SUCCESS.</p></blockquote>
+      <blockquote><p><span data-nosnippet="">Seraphine HEARD their anguish, and instead of helping them, she is using it to unite the people of Zaun and Piltover and to BUILD HER OWN FAME AND SUCCESS.</span></p></blockquote>
       <p>Compare Seraphine's <a href={href('seraphine-original-lore/')} target="_blank" rel="noopener noreferrer">original biography</a> (13 October 2020):</p>
       <blockquote><p>because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING.</p></blockquote>
       <p>The essay describes the revised ELEGY wording as original lore, without presenting the other two interconnected revisions:</p>
@@ -193,7 +202,7 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
       <div class="chapter-grid creator-grid">
         <a class="chapter creator-card" href={href('seraphine-necrit/')} target="_blank" rel="noopener noreferrer"><h3>Necrit</h3><p>Compared just two of six biography revisions, omitting the ELEGY, hope of HEARING the crystal and inclusive listening objective. Narrated Standing Room Only’s evidence of struggle and altruism, then discounted its significance. His November review also omitted Riot’s official champion theme.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
         <a class="chapter creator-card" href={href('seraphine-tbskyen/')} target="_blank" rel="noopener noreferrer"><h3>TBSkyen</h3><p>Compared only three of six revisions. Repeated the career-exploitation accusation in Part 1 while acknowledging toxic comments; Parts 2 and 3 identify her altruistic motivation. Part 3 also displays artwork from Riot’s omitted developer explanation. His own coverage undermines the accusation.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
-        <a class="chapter creator-card" href={href('seraphine-nickyboi/')} target="_blank" rel="noopener noreferrer"><h3>NickyBoi</h3><p>Displayed Riot’s concept artwork at 10:07, then labelled its explicitly empathy-driven character a narcissistic, selfish sociopath at 10:47–11:32. Later claimed the Brackern aspect was removed despite revisions retaining it, and publicly acknowledged his perceived contribution to the hate cycle.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
+        <a class="chapter creator-card" href={href('seraphine-nickyboi/')} target="_blank" rel="noopener noreferrer"><h3>NickyBoi</h3><p>Displayed Riot’s concept artwork at 10:07, then labelled its explicitly empathy-driven character a <span data-nosnippet="">narcissistic, selfish sociopath</span> at 10:47–11:32. Later claimed the Brackern aspect was removed despite revisions retaining it, and publicly acknowledged his perceived contribution to the hate cycle.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
         <a class="chapter creator-card" href={href('seraphine-skooch/')} target="_blank" rel="noopener noreferrer"><h3>Skooch</h3><p>Contrasted K/DA promotion with the Runeterra biography while excluding Riot’s substantial developer article. Recommended NickyBoi, then collaborated with him after the corrections were available. Explicitly acknowledged exploiting Seraphine coverage for every view he could obtain.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
         <a class="chapter creator-card" href={href('seraphine-proguides/')} target="_blank" rel="noopener noreferrer"><h3>ProGuides</h3><p>Explicitly consulted Champion Insights for the K/DA distinction and platform designs, then omitted the same article’s explanation that Seraphine could not rescue the trapped souls when criticising her lack of a rescue mission. Its challenge to the Sona-copy bandwagon makes this selective use particularly clear.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
         <a class="chapter creator-card" href={href('craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/')} target="_blank" rel="noopener noreferrer"><h3>Craisze</h3><p>An academic retrospective in name, but its lore argument reuses the earlier influencers and a Reddit interpretation. Presents revised wording as original, omits key revisions and repeats the unsupported fame accusation. Six years of available evidence go unexamined; the investigation identifies no discussion of Legends of Runeterra’s 2022 characterisation.</p><span class="chapter-arrow" aria-hidden="true">↗</span></a>
@@ -235,6 +244,10 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
   .source-accountability blockquote { margin:1.25rem 0; padding:.1rem 1rem; border-left:2px solid var(--gold); }
   .source-accountability a { color:var(--gold-pale); text-underline-offset:.2em; }
   .source-accountability-links a { display:inline-block; padding:.5rem 0; font-weight:700; font-size:.85rem; }
+  .hero { min-height: 0; }
+  .hero .hero-content { padding-block: clamp(2.5rem, 6vw, 5rem); }
+  .hero-evidence { text-align: center; background: #0c1522; }
+  .hero-evidence .hero-content { padding-block: 0; }
   .hero-cover { margin: 0 auto 28px; width: min(100%, 480px); }
   .hero-cover-link { display: block; }
   .hero-cover-link:hover img { border-color: var(--gold); }

@@ -24,7 +24,7 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slug)).filter((p): p is ResearchPage => Boolean(p));
 ---
-<SiteLayout title={page.title} description={page.description} youtubeChild={Boolean(video)} breadcrumbLabel={video?.title ?? page.title}>
+<SiteLayout title={page.title} description={page.description} featuredImage={page.featuredImage} citations={page.references.map(reference => reference.url)} pageType={isSources ? 'collection' : 'article'} youtubeChild={Boolean(video)} breadcrumbLabel={video?.title ?? page.title}>
   <header class="simple-hero">
     <div class="container narrow">
       <p class="eyebrow">{page.eyebrow}</p>
@@ -60,7 +60,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
             <div class="table-scroll" role="region" tabindex="0" aria-label={section.heading}>
               <table class="evidence-table">
                 <thead><tr>{section.table.headers.map((header) => <th scope="col">{header}</th>)}</tr></thead>
-                <tbody>{section.table.rows.map((row) => <tr>{row.map((value) => <td>{value}</td>)}</tr>)}</tbody>
+                <tbody>{section.table.rows.map((row) => <tr>{row.map((value) => <td>{/“(?:to build her own fame and success|narcissistic, selfish sociopath)”/i.test(value) ? <span data-nosnippet="">{value}</span> : value}</td>)}</tr>)}</tbody>
               </table>
             </div>
           )}

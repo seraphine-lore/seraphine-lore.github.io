@@ -1,4 +1,5 @@
 ---
+import { prioritySlugs, priorityLabels, researchGroups } from '../lib/research-navigation.mjs';
 interface Props {
   locale?: string;
   placement?: 'header' | 'footer';
@@ -73,13 +74,34 @@ const labels: Record<string, string[]> = {
   ]
 };
 const [heading, github, comparison, artwork] = labels[locale] ?? labels['en-GB'];
+const activePath = Astro.url.pathname.replace(/\/?$/, '/');
+const linkLabels = priorityLabels[locale as keyof typeof priorityLabels] ?? priorityLabels['en-GB'];
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 ---
-<nav class:list={['research-quick-links', 'research-quick-links--' + placement]} aria-label={heading}>
-  <a href="https://github.com/seraphine-lore/seraphine-lore.github.io" target="_blank" rel="noopener noreferrer">{github} <span aria-hidden="true">↗</span></a>
-  <a href={root + 'seraphine-vs-2xko/'} hreflang="en-GB" target="_blank" rel="noopener noreferrer">{comparison}</a>
-  <a class="research-horror-link" href={root + 'seraphine-it-that-sings-skarner-custom-skin/'} hreflang="en-GB" target="_blank" rel="noopener noreferrer">{artwork}</a>
-</nav>
+{placement === 'header' ? (
+  <nav class="research-quick-links research-quick-links--header" aria-label={heading}>
+    <ul class="research-priority-list">
+      {prioritySlugs.map((slug, index) => locale === 'en-GB' && slug === 'seraphine-lore-misinformation-investigation' ? null : (
+        <li><a class:list={[slug === 'seraphine-it-that-sings-skarner-custom-skin' && 'research-horror-link', index === 0 && 'research-impact-link']} href={root + slug + '/'} hreflang="en-GB" lang={locale} target="_self" aria-current={activePath === root + slug + '/' ? 'page' : undefined}>{linkLabels[index]}{locale !== 'en-GB' ? ' (EN)' : ''}</a></li>
+      ))}
+    </ul>
+  </nav>
+) : (
+  <nav class="research-quick-links research-quick-links--footer" aria-label={heading + ' — EN'}>
+    <div class="research-footer-groups" lang="en-GB">
+      {researchGroups.map(group => (
+        <div class="research-footer-group">
+          <a class="research-group-title" href={root + 'research/#' + group.id} hreflang="en-GB" target="_self">{group.title}</a>
+          {group.entries.slice(0, 2).map(([slug, label]) => <a href={root + slug + '/'} hreflang="en-GB" target="_self">{label}</a>)}
+        </div>
+      ))}
+    </div>
+    <a href={root + 'research/'} hreflang="en-GB" target="_self">{linkLabels[prioritySlugs.indexOf('research')]}{locale !== 'en-GB' ? ' (EN)' : ''}</a>
+    <a href="https://github.com/seraphine-lore/seraphine-lore.github.io" target="_blank" rel="noopener noreferrer">{github} <span aria-hidden="true">↗</span></a>
+    <a href={root + 'seraphine-vs-2xko/'} hreflang="en-GB" target="_self">{comparison}</a>
+    <a href={root + 'seraphine-it-that-sings-skarner-custom-skin/'} hreflang="en-GB" target="_self">{artwork}</a>
+  </nav>
+)}
 {placement === 'footer' && (
   <nav class="about-footer" aria-label="About">
     <strong>About</strong>
@@ -127,9 +149,20 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
   }
   .research-quick-links a.research-horror-link:hover { background: #a32a38; color: #fff; }
   .research-quick-links a.research-horror-link:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .research-priority-list { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .6rem; padding: 0; margin: 0; width: 100%; }
+  .research-priority-list li { min-width: 0; max-width: 100%; }
+  .research-priority-list a { min-height: 44px; padding: .45rem .65rem; font-size: .88rem; font-weight: 600; max-width: 100%; }
+  .research-priority-list .research-horror-link { min-height: 44px; display: flex; align-items: center; }
+  .research-priority-list .research-impact-link { border: 1px solid var(--gold); border-radius: .3rem; }
+  .research-quick-links a[aria-current="page"] { text-decoration-thickness: 3px; }
+  .research-footer-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); width: min(1170px, 100%); gap: 1rem; text-align: start; }
+  .research-footer-group { display: flex; flex-direction: column; gap: .25rem; min-width: 0; }
+  .research-footer-group .research-group-title { font-weight: 700; }
   .research-quick-links--footer { margin-top: 1rem; }
   @media (max-width: 720px) {
     .research-quick-links { gap: .45rem .85rem; padding: .55rem .75rem; }
-    .research-quick-links a { font-size: .76rem; }
+    .research-quick-links a { font-size: .82rem; }
+    .research-priority-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .research-priority-list a { width: 100%; justify-content: center; }
   }
 </style>

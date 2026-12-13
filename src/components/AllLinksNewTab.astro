@@ -29,7 +29,6 @@
     if (document.documentElement.dataset.newTabLinks === 'ready') return;
     document.documentElement.dataset.newTabLinks = 'ready';
     prepareSubtree(document);
-    document.querySelectorAll('button[data-skip-to]').forEach(button => button.removeAttribute('hidden'));
 
     // Search results, language suggestions and finding permalinks arrive later.
     // Write attributes only when needed, so our observer cannot loop on itself.
@@ -59,14 +58,7 @@
     document.addEventListener('click', prepareActivatedLink, true);
     document.addEventListener('auxclick', prepareActivatedLink, true);
 
-    // Skipping navigation is an action within this document, not a new-page link.
-    document.addEventListener('click', event => {
-      const button = event.target instanceof Element ? event.target.closest<HTMLButtonElement>('button[data-skip-to]') : null;
-      const destination = button?.dataset.skipTo ? document.getElementById(button.dataset.skipTo) : null;
-      if (!destination) return;
-      destination.focus({ preventScroll: true });
-      destination.scrollIntoView({ block: 'start' });
-    });
+
   };
 
   if (document.readyState === 'loading') {

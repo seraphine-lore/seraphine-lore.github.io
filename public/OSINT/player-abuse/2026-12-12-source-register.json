@@ -1,0 +1,125 @@
+{
+  "research_date": "2026-12-12",
+  "method": "Public web search results showing dated post or reply text; deduplicated by thread ID against baseline source tree. Summaries only, no player handles, match IDs, screenshots or game logs collected. Dates reflect displayed source dates. Existing evidence retained separately.",
+  "discussions": [
+    {
+      "id": "PA-09",
+      "date": "29 October 2020",
+      "thread_id": "jkk4gs",
+      "title": "Launch-day account",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/",
+      "summary": "The writer describes hostile comments across three normal matches, repeated pings, teammates taking farm, and post-game personal insults. They say the experience could make them stop playing Seraphine.",
+      "classification": "First-hand account; no match logs retrieved."
+    },
+    {
+      "id": "PA-10",
+      "date": "6 November 2020",
+      "thread_id": "jozaox",
+      "title": "Early-release account",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jozaox/",
+      "summary": "A new Seraphine player describes allied bans after hovering, teammates deliberately losing according to their account, and being blamed for losses. They compare their experience unfavourably with other controversial champion picks.",
+      "classification": "First-hand account; intent of teammates not independently established."
+    },
+    {
+      "id": "PA-11",
+      "date": "19 January 2021",
+      "thread_id": "l0na80",
+      "title": "Allied ban and personal insults",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/l0na80/",
+      "summary": "A normal-draft support player reports that a teammate banned their hovered Seraphine and directed personal and disability-related insults at them.",
+      "classification": "First-hand account; no game-chat records retrieved."
+    },
+    {
+      "id": "PA-12",
+      "date": "4 September 2021",
+      "thread_id": "phhjzo",
+      "title": "Ranked role dispute",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/phhjzo/",
+      "summary": "A commenter recounts an allied ban after being told to play a tank support, nearly dodging the game and subsequently muting the teammate.",
+      "classification": "First-hand reply, not the thread author; dated 4 September from reply context."
+    },
+    {
+      "id": "PA-13",
+      "date": "6 September 2024",
+      "thread_id": "1faqo14",
+      "title": "Retrospective participation impact",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1faqo14/",
+      "summary": "A player since launch describes harassment in blind pick and allied bans in draft, and says the experience reduced their motivation to play League. They attribute part of the hostility to YouTube commentary.",
+      "classification": "First-hand retrospective; attribution to influencers is the writer’s assessment."
+    },
+    {
+      "id": "PA-14",
+      "date": "19 June 2025",
+      "thread_id": "1lfchcf",
+      "title": "Role-based harassment including within fandom",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1lfchcf/",
+      "summary": "A player describes ridicule from opponents, teammates and other Seraphine players after trying mid, and returning to support because of the experience.",
+      "classification": "First-hand account; includes intra-community conduct."
+    },
+    {
+      "id": "PA-15",
+      "date": "12 November 2025",
+      "thread_id": "1ouvxxy",
+      "title": "Ranked toxicity and mixed experiences",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1ouvxxy/",
+      "summary": "A support player describes rude comments in three ranked matches. Replies describe both post-match flaming and supportive teammates.",
+      "classification": "Contextual account: the post does not establish that the champion choice caused the insults."
+    },
+    {
+      "id": "PA-16",
+      "date": "1 December 2025",
+      "thread_id": "1pbgzjo",
+      "title": "Recurring allied bans and response to Riot announcement",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1pbgzjo/",
+      "summary": "A player describes frequently having Seraphine banned while hovering her and comments on Riot’s announced change to champion select.",
+      "classification": "First-hand retrospective about bans; the platform announcement is independently sourced."
+    }
+  ],
+  "platform_sources": [
+    {
+      "label": "Riot — Patch 25.20: allied hover ban pilot",
+      "url": "https://www.leagueoflegends.com/en-gb/news/game-updates/patch-25-20-notes/"
+    },
+    {
+      "label": "Riot — Ranked 2026 developer update",
+      "url": "https://www.leagueoflegends.com/en-ph/news/dev/dev-ranked-2026/"
+    },
+    {
+      "label": "Riot — Patch 25.24: global hover-ban change",
+      "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-24-notes/"
+    },
+    {
+      "label": "Riot — Patch 26.1: lobby hostage detection",
+      "url": "https://www.leagueoflegends.com/en-gb/news/game-updates/patch-26-1-notes/"
+    },
+    {
+      "label": "Riot — Bans for severely abusive chat",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-bans-for-severely-abusive-chat/"
+    },
+    {
+      "label": "Riot — Player Reporting Guide and FAQ",
+      "url": "https://support.riotgames.com/en-us/league-of-legends/security/player-reporting-guide-and-faq"
+    },
+    {
+      "label": "Riot — Community Pact",
+      "url": "https://www.riotgames.com/en/community-pact"
+    }
+  ],
+  "academic_sources": [
+    {
+      "label": "Zhou and Peterson — Women’s Experiences of Sexual Harassment in Online Gaming (2024 online; 2025 issue)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38712842/",
+      "scope": "Abstract reviewed; not Seraphine-specific"
+    },
+    {
+      "label": "Nguyen et al. — Gender Discrimination in Virtual Gaming Communities: Vietnam’s League of Legends Community (2026)",
+      "url": "https://www.vjol.info.vn/jossh/en/article/view/146250/",
+      "scope": "Abstract reviewed; not Seraphine-specific"
+    },
+    {
+      "label": "Nguyenová — Harassment of women in the League of Legends community (2026 conference abstract)",
+      "url": "https://www.muni.cz/en/research/publications/2557158",
+      "scope": "Abstract reviewed; not Seraphine-specific"
+    }
+  ]
+}
