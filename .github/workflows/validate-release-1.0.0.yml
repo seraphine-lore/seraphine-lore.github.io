@@ -1,0 +1,50 @@
+name: Validate v1.0.0 dependencies
+
+on:
+  push:
+    branches: ['release/v1.0.0-validation']
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout candidate
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          registry-url: https://registry.npmjs.org
+      - name: Resolve lockfile
+        run: |
+          npm view astro@7.4.14 version engines peerDependencies --json
+          npm view sharp@0.35.6 version engines --json
+          npm view @astrojs/sitemap@3.7.6 version peerDependencies --json
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+      - name: Export exact generated lockfile
+        run: |
+          node --input-type=module -e 'import {readFileSync} from "node:fs"; import {createHash} from "node:crypto"; const b=readFileSync("package-lock.json"); console.log("LOCK_SHA256 "+createHash("sha256").update(b).digest("hex")); const s=b.toString("base64"); for(let i=0;i<s.length;i+=4096) console.log("LOCK_CHUNK "+(i/4096)+" "+s.slice(i,i+4096));'
+      - name: Clean dependency installation
+        run: npm ci --no-audit --no-fund
+      - name: Full npm audit
+        run: |
+          set +e
+          npm audit --json > "$RUNNER_TEMP/npm-audit.json"
+          result=$?
+          set -e
+          cat "$RUNNER_TEMP/npm-audit.json"
+          echo "NPM_AUDIT_EXIT $result"
+          node --input-type=module -e 'import {readFileSync} from "node:fs"; const a=JSON.parse(readFileSync(process.env.RUNNER_TEMP+"/npm-audit.json")); if(!a.metadata?.vulnerabilities || a.error) process.exit(1); console.log("AUDIT_COUNTS "+JSON.stringify(a.metadata.vulnerabilities));'
+      - name: Generate evidence and run all regression tests
+        run: node scripts/generate-influencer-pages.mjs && node --test tests/*.test.mjs
+      - name: Full production build
+        run: npm run build && python3 scripts/indexnow.py manifest dist
+      - name: Verify generated social images
+        run: |
+          node --input-type=module -e 'import sharp from "sharp"; import {readdirSync,statSync} from "node:fs"; import {join} from "node:path"; const walk=p=>readdirSync(p).flatMap(n=>{const f=join(p,n);return statSync(f).isDirectory()?walk(f):[f]}); const images=walk("dist").filter(p=>p.endsWith(".png")&&p.includes("/og/")); if(!images.length) throw Error("No generated OG images"); for(const p of images){const m=await sharp(p).metadata();if(m.width!==1200||m.height!==630) throw Error("Unexpected card size: "+p);} console.log("OG_IMAGES_VERIFIED "+images.length);'
