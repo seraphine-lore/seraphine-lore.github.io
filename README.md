@@ -8,7 +8,6 @@ A decentralised framework for voluntary research and constructive public discuss
 
 **Financial transparency — 6 November to 7 December 2026:** £362.91 in recorded personal purchase payments across 22 transactions. [OSINT integrity and expenditure register](public/OSINT/integrity/manifest.json) · [Redacted receipt-index ZIP](https://seraphine-lore.github.io/OSINT/integrity/expenses-redacted.zip). The original 33-file receipt archive (6 November–6 December) is retained privately, with its SHA-256 recorded in the register. The additional 7 December PDB purchase (£38.49, including £6.42 VAT) is recorded separately in the same register.
 
-**Additional expenditure — approximately £33 (CTO personal statement):** During the investigation, I experienced severe insomnia alongside repeated gaslighting by Google AI / Gemini. I incurred additional medication costs to help with insomnia. [Google AI conversation](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [OSINT conversation record](public/OSINT/seo/2026-12-06-google-ai-shared-conversation.md).
 
 [Principles](docs/we-are-zero/PRINCIPLES.md) · [COMPLICITY SAFETY ACT — proposed concept](docs/we-are-zero/COMPLICITY-SAFETY-ACT.md) · [PRIME CASE STUDY 001](docs/we-are-zero/CASE-STUDY-001.md) · [MISSION INTEL: 0 → 1 → P → 0](docs/we-are-zero/MISSION-INTEL.md)
 
@@ -102,10 +101,7 @@ A decentralised framework for voluntary research and constructive public discuss
 >
 > *Editorial summary of feedback reported by the investigator; reading time is an estimate.*
 
-**CTO — Personal statement**
-
-> “Caused me to sign off sick in anger, given my passion for my main role. Inferior Fi.”
-
+**[CTO — Personal statement](https://seraphine-lore.github.io/cto-legal-statement/)**
 [![INVESTIGATION UPDATE — June 2021: 29.2K Reddit score and 915 comments on horror artwork depicting fictional teenage character Seraphine; 12 November 2026, 5 years and 5 months later: 517 score and 38 comments on the custom skin; 3.4K views and 16 comments on the investigation post removed by r/youtubedrama moderators. r/leagueoflegends imposed a 28-day modmail mute at 08:00 WIB. Evidence update: 3 December 2026, 08:04 WIB.](.github/assets/investigation-update.svg)](https://seraphine-lore.github.io/operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03)
 
 **3 December 2026 · 13:41 WIB — INTELLIGENCE DISCLOSURE:** Investigation correspondence has been addressed to Reddit Support, Reddit Press, Security and Data Protection, Riot Games, WIRED UK, The Guardian and the BBC. BCC recipients remain confidential. [Dated correspondence record](https://seraphine-lore.github.io/operation-dreamsong/#correspondence-2026-12-03).

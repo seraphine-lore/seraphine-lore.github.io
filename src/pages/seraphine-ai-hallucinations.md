@@ -100,9 +100,8 @@ Despite the CTO repeatedly identifying the specific academic video screenshot an
 
 ### Accessibility implications
 
-For a disabled investigator relying on AI-assisted engineering workflows, repeatedly having to communicate the same instruction introduces an unnecessary accessibility burden.
+Repeatedly communicating the same instruction disrupts AI-assisted engineering workflows and creates an unnecessary accessibility burden.
 
-The CTO reports considerable frustration and distress arising from these interactions.
 
 ### Accountability
 

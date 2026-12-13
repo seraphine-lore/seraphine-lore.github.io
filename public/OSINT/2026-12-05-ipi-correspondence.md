@@ -15,4 +15,4 @@
 
 **Source:** Original Outlook EML export. The CTO shared intelligence and seven image exhibits with the IPI. This is a record of outgoing correspondence. Private sender, CC, BCC, message identifier, original email contents and exhibits are not republished.
 
-**CTO STATUS: OFF SICK** Active development temporarily paused.
+Active development temporarily paused.

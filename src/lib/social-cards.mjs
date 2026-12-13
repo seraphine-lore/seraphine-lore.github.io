@@ -8,7 +8,7 @@ export const standaloneCards = [
   { slug: 'research', title: 'Seraphine Research Directory', category: 'RESEARCH DIRECTORY' },
   { slug: 'operation-dreamsong', title: 'Operation DreamSONG', category: 'RESEARCH ARTICLE' },
   { slug: 'october-2026-source-provenance', title: 'October 2026 Esports Commentary — Seraphine Lore and Correction Visibility', category: 'SOURCE PROVENANCE' },
-  { slug: 'cto-legal-statement', title: 'CTO — Disability Rights & Freedom of Expression', category: 'PERSONAL STATEMENT' },
+  { slug: 'cto-legal-statement', title: 'CTO — Freedom of Expression', category: 'PERSONAL STATEMENT' },
 ];
 
 export function cardSlug(path = '/') {

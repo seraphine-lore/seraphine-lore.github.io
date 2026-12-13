@@ -85,17 +85,6 @@
       }
     },
     "status": "Receipt copies inspected and reconciled; individual project allocation and bank settlement not independently established. Direct X Ads invoices absent from supplied archive.",
-    "additional_reported_costs": [
-      {
-        "description": "Medication to help with insomnia during the investigation",
-        "currency": "GBP",
-        "approximate_amount": 33,
-        "reported_on": "2026-12-06",
-        "status": "CTO-reported approximate expenditure; recorded separately from receipt-backed purchases",
-        "context": "CTO personal statement: During the investigation, I experienced severe insomnia alongside repeated gaslighting by Google AI / Gemini. I incurred additional medication costs to help with insomnia.",
-        "reference": "https://share.google/aimode/0BDNv2yzrcPUD2Ir3"
-      }
-    ],
     "supplemental_receipts": [
       {
         "date": "2026-12-07",

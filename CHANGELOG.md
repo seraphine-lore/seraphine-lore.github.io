@@ -6,7 +6,7 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ### Research and evidence
 
-- Consolidate 70 development commits into the 169-file monster release ([136e45c](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/136e45c23caed11d95569fc5e639c22298f45ab9)), authored by Scentaraphine while the CTO is off sick. Preserve the existing Git history.
+- Consolidate 70 development commits into the 169-file monster release ([136e45c](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/136e45c23caed11d95569fc5e639c22298f45ab9)), authored by Scentaraphine. Preserve the existing Git history.
 - Add 61 dedicated research pages addressing FALSE NARRATIVES, community MISOGYNY, SEXUAL HARASSMENT, parasocial hatred, influencer ATTENTION FARMING and MINORS safeguarding.
 - Expand League Wiki corrections, ChatGPT, Claude and Gemini accountability, dated evidence registers, DreamSONG, ELEGY, @seradotwav and musical research.
 - Expand the research directory and shared navigation; the final source audit records 155 reachable content routes, no orphan pages and no unresolved internal destinations. Missing evidence files remain recorded separately.
@@ -46,7 +46,7 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 ### Evidence and transparency
 
 - Record YouTube report acknowledgements dated 5 and 6 December 2026 in the existing video-report evidence register.
-- Consolidate the NPO expenditure register and README financial transparency section: £324.42 in recorded purchase payments across 21 transactions, a separate approximate £33 personal expenditure statement, and the redacted receipt-index ZIP download.
+- Consolidate the NPO expenditure register and README financial transparency section: £324.42 in recorded purchase payments across 21 transactions and the redacted receipt-index ZIP download.
 - Record the 6 December 2026, 12:41 Google Search capture for `Seraphine lore Skarner`, including the displayed Reddit snippet and AI Overview wording; link the dated observation from the README P1 downstream data update.
 
 ### Release and backup
@@ -62,20 +62,20 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 - Archive six X report-receipt notifications, redacted case correspondence and paused correction promotion (133 views).
 - Expand the Craisze retrospective analysis to address academic framing, source dependency and downstream LLM retrieval risks; record the CTO's YouTube report and five reported prior corrective requests.
 - Add the Google AI / Gemini shared-conversation case to the evidence index, consolidated report and shared notice; preserve three share URLs for one reported conversation.
-- Preserve the 5 December outgoing correspondence to the IPI, seven-exhibit metadata and CTO sick-leave status; acknowledgement remains pending.
+- Preserve the 5 December outgoing correspondence to the IPI, seven-exhibit metadata; acknowledgement remains pending.
 - Archive explicit r/leagueoflegends moderator-removal notices and r/SkarnerMains crosspost removal; extend the moderation event log and record the moderator-roster snapshot.
 - Preserve eight supplementary Reddit source URLs, High CQS and the recorded community profile-inspection quotation, Lux meme engagement and original-lore discussion references.
 - Add historical likeness-allegation analysis, Riot's denial, Sidhu's earlier gameplay-inspiration statement, Wikipedia correction chronology and NightmareSONG personal reflection.
 - Expand the Medium reception comparison with three contemporary responses (2K, 716 and 702 displayed claps) and original screenshot metadata; image binaries not republished.
 - Register October 2020 wiki revision provenance, reported historical image-edit evidence and Google Search Console indexing-validation evidence; archive SEO screenshots and update the image register.
 - Extend the original DreamSONG narrative context and Seraphine's elegy references; highlight the 2XKO comparison (5.74M versus 912K sampled views, 6.29×; 0.658% of launch-era roster).
-- Preserve dated organisational correspondence, CPO reading estimate, CTO personal testimony and one-hour project estimate; original MINISO post permalink remains outstanding.
+- Preserve dated organisational correspondence, CPO reading estimate, CTO personal testimony and one-hour project estimate.
 
 ### Website, navigation and presentation
 
 - Introduce the shared RED NOTICE and investigation-update evidence links; prioritise the P0 video briefing, the IPI handover and Google AI finding.
 - Add executive X profile links and the Metal Gear Solid 2 pre-review video with an immediately visible responsive YouTube player, native cover image and no autoplay.
-- Add the CTO disability-rights and freedom-of-expression statement, linked from OFF SICK in the header and the new shared About footer section.
+- Add the CTO freedom-of-expression statement, linked from the shared notice and About footer section.
 - Add the ESCAPE? Easter egg to the CTO statement: YES and NO reveal the same embedded video.
 - Restore same-tab internal navigation, including evidence anchors; retain new-tab external links and keyboard skip navigation.
 - Replace recurring ESCAPE prompt timing with a CSS-only delay and bypass repeated alerts on linked articles.
