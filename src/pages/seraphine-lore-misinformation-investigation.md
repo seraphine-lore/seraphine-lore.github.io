@@ -257,15 +257,15 @@ Approximate cumulative views recorded November 2026. Every title links to its in
 | Influencer | Video title | Published | Views | Notes |
 | --- | --- | --- | --- | --- |
 | Skooch | [The Most CRINGE Thing Riot Has Done](/skooch-the-most-cringe-thing-riot-has-done/) | 12 Oct 2020 | ≈500,000 | Commercial and parasocial marketing criticism; contextual evidence, not lore misinformation |
-| T B Skyen | [Let's think out loud about Seraphine and what she's selling for 28 minutes](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/) | 12 Oct 2020 | ≈147,639 | Commercialisation and potential parasocial hypocrisy; transcript pending |
+| T B Skyen | [Let's think out loud about Seraphine and what she's selling for 28 minutes](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/) | 12 Oct 2020 | ≈147,639 | Commercialisation and potential parasocial hypocrisy |
 | T B Skyen | [seraphine's stage is canonically powered by the souls of the innocent](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/) | 13 Oct 2020 | ≈209,062 | Skarner/Seraphine thumbnail; Brackern controversy |
-| T B Skyen | [ok but now let's try to be CONSTRUCTIVE about seraphine](/tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine/) | 14 Oct 2020 | ≈153,938 | Constructive criticism; lore relevance pending transcript |
-| Necrit | [Rift News: Seraphine Backlash, Ranked Rewards & New Skins](/necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins/) | 14 Oct 2020 | ≈215,095 | Early backlash coverage; transcript pending |
+| T B Skyen | [ok but now let's try to be CONSTRUCTIVE about seraphine](/tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine/) | 14 Oct 2020 | ≈153,938 | Constructive criticism; repeated career-exploitation claim and recognised authorial intent |
+| Necrit | [Rift News: Seraphine Backlash, Ranked Rewards & New Skins](/necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins/) | 14 Oct 2020 | ≈215,095 | Early backlash coverage; character motivation and primary-source omissions |
 | Skooch | [How Seraphine got WORSE](/skooch-how-seraphine-got-worse/) | 16 Oct 2020 | ≈286,181 | Biography comparison omits Champion Insights |
 | Necrit | [Was Seraphine Forced Into Runeterra?](/necrit-was-seraphine-forced-into-runeterra/) | 18 Oct 2020 | ≈378,859 | Influencer cross-references: description links to Skooch's video and T B Skyen's channel |
 | ProGuides Challenger League of Legends Guides | [Why SO MANY League Players HATE Seraphine (Design, Kit, Lore) - League of Legends](/proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends/) | 24 Oct 2020 | 352,390 | Transcript audited: cites and uses Champion Insights for K/DA distinction and stage concepts, but omits its Brackern inability-to-save explanation in lore criticism. See detailed audit. |
 | NickyBoi | [Why Seraphine is Everything Wrong with Modern League of Legends](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) | 24 Oct 2020 | ≈2,000,000 | Uses Champion Insights artwork; recommends Skooch |
-| Necrit | [They Changed Seraphine's Lore - Is it Better?](/necrit-they-changed-seraphines-lore-is-it-better/) | 4 Nov 2020 | ≈330,081 | Lore revision commentary; transcript pending |
+| Necrit | [They Changed Seraphine's Lore - Is it Better?](/necrit-they-changed-seraphines-lore-is-it-better/) | 4 Nov 2020 | ≈330,081 | Lore revision commentary; two of six biography changes explicitly compared |
 | Skooch | [My Final Thoughts On Seraphine](/skooch-my-final-thoughts-on-seraphine/) | 6 Nov 2020 | ≈246,015 | Recommends NickyBoi; acknowledges developers lacked malicious intentions |
 | Skooch (with NickyBoi) | [Can we talk about this? Seraphine](/skooch-can-we-talk-about-this-seraphine/) | 14 Nov 2020 | ≈920,000 | Direct collaboration; post-revision lore claims; explicit acknowledgement of views incentive |
 
