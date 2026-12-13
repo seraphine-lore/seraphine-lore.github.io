@@ -35,7 +35,10 @@ test('the uploaded Childhood Dreams artwork matches its recorded checksum', () =
   assert.match(childhood, /images\/seraphine-childhood-dreams\.jpg/);
 });
 
-test('the artwork has responsive sizing, accessible text and an intentional listening link', () => {
+test('the artwork is non-interactive with responsive sizing and a separate listening link', () => {
+  assert.match(childhood, /<div class="childhood-artwork">\s*<img [^>]+\/>\s*<\/div>/);
+  assert.doesNotMatch(childhood, /<a[^>]*class="childhood-artwork"/);
+  assert.match(childhood, /<figcaption>[\s\S]*?<a href=\{videoUrl\} target="_blank" rel="noopener noreferrer">Listen on YouTube<\/a>/);
   assert.match(childhood, /width="945" height="2048"/);
   assert.match(childhood, /alt="YouTube search screenshot[^"\n]+"/);
   assert.match(childhood, /width: min\(100%, 445px\)/);
