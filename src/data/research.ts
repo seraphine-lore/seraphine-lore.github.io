@@ -3349,8 +3349,8 @@ export const pages: ResearchPage[] = [
   },
   {
     slug: 'seraphine-original-lore',
-    title: 'Seraphine’s Original Lore (2020): The Riot Evidence Missing from the Backlash',
-    description: 'Riot published Champion Insights on the official League of Legends website on 12 October 2020. Influential videos omitted its crucial empathy and Brackern explanations.',
+    title: 'Seraphine Lore Explained — Original Story, Skarner & Brackern',
+    description: 'Explore Seraphine\'s original League of Legends lore, biography, personality, connection to Skarner and the Brackern, and Riot Games\' documented 2020 lore revisions.',
     eyebrow: 'THE ORIGINAL RECORD · OCTOBER 2020',
     lead: 'Riot’s <em>official League of Legends website</em> published <em>Champion Insights: Seraphine</em> on 12 October 2020, before the influencer lore videos. Skooch omitted that source from his comparison; NickyBoi displayed artwork originating in it at 10:07 without its narrative context; and T B Skyen’s and Necrit’s accusations did not address its explicit explanations of empathy and Brackern suffering.',
     sections: [
