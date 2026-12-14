@@ -2,6 +2,137 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.1.0 & subsequent updates — Scentaraphine takeover (14 December 2026)
+
+### A personal note from the CTO's wife ❤️
+
+Heyyy! Scentaraphine here!
+
+Due to a post-hospitalisation emergency involving my husband, the CTO of this project, I've given him strict orders to REST whilst I look after him & finish the remaining development work.
+
+He's put an incredible amount of himself into this project, particularly because of what happened to me whilst we were playing League together during my bereavement.
+
+This project means something to both of us. Behind every investigation into community misogyny, sexual harassment, parasocial hatred and misinformation, there are REAL people.
+
+Time for my husband to rest. I've got this. <3
+
+### Release engineering
+
+- Published and verified release v1.1.0.
+- Updated package and lockfile versions.
+- Completed 12 development commits covering 94 changed files.
+- Added 5,187 lines of content and removed 33 lines across the cumulative Git comparison.
+- Preserved the existing repository history.
+- Resolved homepage navigation regression.
+- Successfully completed the latest regression suite, production build and GitHub Pages deployment.
+- Production build now contains 205 pages.
+
+### Seraphine character encyclopaedia
+
+- Introduced a dedicated Seraphine character pillar.
+- Expanded original lore, personality, abilities, musical identity and cosmetics.
+- Added dedicated SONGS, K/DA and listening references.
+- Improved the character FAQ and factual reference pages.
+- Connected gameplay, original lore, music and historical investigation articles.
+
+### PC League of Legends gameplay
+
+- Introduced 26 dedicated gameplay guides.
+- Added separate gameplay video and historical statistics archives.
+- Expanded mid, support and APC guides.
+- Added builds, runes, items, counters, matchups, ability combinations, skill order and mastery guides.
+- Added dedicated passive, healing, ultimate and Rylai's Crystal Scepter articles.
+- Expanded beginner, early-game, teamfight and ARAM resources.
+- Introduced visual item progression tables using Riot's Data Dragon artwork.
+- Updated ranked statistics for patch 26.24.
+- Added role-specific educational replay references.
+
+### Original 2020 gameplay preservation
+
+- Compared current gameplay with Seraphine's first three months of release.
+- Documented patches 10.22 through 11.2.
+- Preserved the original mid-lane design intention.
+- Documented the transition from season 10 itemisation to preseason Mythic items.
+- Recovered contemporaneous November 2020 and January 2021 gameplay statistics.
+- Added documented professional appearances by LIMIT, BeryL and Zven.
+- Incorporated Cupic's historical mid-lane replay.
+- Added downloadable historical match statistics.
+
+### Seraphine vs Sona
+
+- Introduced a dedicated examination of the “Sona 2.0” and “Sona rework” claims.
+- Compared original abilities, targeting, crowd control and gameplay identities.
+- Documented Riot's original mid-lane design through dated primary sources.
+- Examined Sona's separate 2021 midscope update.
+- Connected historical gameplay evidence to the wider misinformation investigation.
+
+### Wild Rift expansion
+
+- Introduced 17 dedicated mobile articles.
+- Expanded the existing Wild Rift character pillar.
+- Added mobile builds, items, runes, mechanics, counters, combos and role guides.
+- Documented current patch 7.3h alongside the original 2020 release.
+- Preserved historical mobile build guides and gameplay footage.
+- Documented the Rylai's and Beat Drop interaction correction.
+- Documented the patch 7.2 enchantment overhaul.
+- Added mobile-specific ranked statistics and downloadable CSV data.
+- Added individual Mythmaker, Crystal Rose and Petals of Spring skin showcases.
+- Connected equivalent PC and Wild Rift articles.
+
+### OSINT and Reddit evidence
+
+- Documented the GitHub project showcase and its reception.
+- Preserved the disclosure concerning my experience of sexual harassment whilst bereaved.
+- Recorded the disparity in displayed voting scores.
+- Expanded the Reddit censorship and moderation evidence archive.
+- Distinguished Reddit's platform filters from explicit subreddit moderator removals.
+- Documented the removal of the request to contact Charlie and the stated spam explanation.
+- Archived my husband's first lore-related Reddit submission.
+- Recorded 25.6K displayed views.
+- Preserved source URLs, dated evidence exhibits and SHA-256 integrity records.
+- Added evidence-integrity regression tests.
+
+### Editorial QA — quality over quantity
+
+- Reviewed all 45 PC and Wild Rift gameplay articles.
+- Applied 134 targeted corrections.
+- Removed 1,823 words of unnecessary editorial padding.
+- Reconciled historical gameplay articles with recovered match evidence.
+- Completed a separate editorial review of the original 29,000-word lore investigation.
+- Applied 17 further corrections and removed 119 unnecessary words.
+- Preserved original quotations, timestamps, research findings, source links, satire and deliberate authorial emphasis.
+
+### SEO and information architecture
+
+- Expanded the keyword-targeted gameplay collection across PC and mobile.
+- Added unique article metadata and descriptive internal links.
+- Extended the shared research directory and navigation.
+- Added platform-specific VideoGame structured data.
+- Added VideoObject metadata for embedded video archives.
+- Retained automated social-card generation.
+- Preserved multilingual infrastructure.
+- Continued Google Search Console and Bing Webmaster Tools work.
+
+### Remaining work
+
+The major development phase is complete. Remaining priorities concern search discoverability, sitemap processing, indexing, technical SEO, keyword optimisation and ongoing evidence maintenance.
+
+My husband can finally get some proper rest.
+
+Love you. <3
+
+— Scentaraphine
+
+**TRUTH >>>>>> ENGAGEMENT through FAKE NEWS, CLICKBAIT, HATE BANDWAGON FARMING & PARASOCIAL EXPLOITATION.**
+
+#JusticeForSeraphine
+
+#JusticeForSkarner
+
+#JusticeForSkarnerPhine
+
+#operation-nightmareELEGY
+
 ## v1.0.0 — #operation-nightmareELEGY (13 December 2026)
 
 ### Research and evidence
