@@ -57,6 +57,8 @@ The acknowledgement records the contribution and the thank-you notification. It 
 
 The supplied [oldid 3146159 comparison](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=3146159) belongs to the historical comparison evidence, not the verified revision ID of our 2026 contribution. The archived history screenshot records 29 October 2020 at 20:43 and +4,538 bytes; the exact relationship between that history entry and the supplied oldid has not been independently established. See the [historical provenance record](/OSINT/Wikipedia/league-wiki-october-2020-revision-provenance.md).
 
+[Spideraxe30 and Seraphine — historical wiki sourcing and editorial accountability](/seraphine-spideraxe30/).
+
 ## Original OSINT evidence — audio corrections
 
 The eight supplied screenshots are preserved byte-for-byte, with their actual WebP format, original filename mapping and SHA-256 checksums. The device clock in the captures reads 17:10–17:11 on the supplied 12 December 2026 evidence set. Those capture times are separate from the revision times.
