@@ -58,7 +58,7 @@ Riot 的[官方发布记录](https://www.leagueoflegends.com/en-us/news/tags/ser
 
 Riot 的[官方发布记录](https://www.leagueoflegends.com/en-us/news/tags/seraphine/)显示，英雄主题曲与 Standing Room Only 同时发布：2020 年 10 月 29 日 20:00 UTC。[The Starry-Eyed Songstress](https://www.youtube.com/watch?v=O11UcwRctAE)由 Jasmine Clarke 演唱，词曲署名 Riot Music Team。歌词涉及孤独、脆弱、坚持与接纳不完美。
 
-2021 年 Riot 的[凯特琳主题曲创作文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)指出，萨勒芬妮的主题曲体现了皮尔特沃夫的音乐特色。2023 年的[英雄主题曲制作文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了音乐、叙事、设计及美术团队之间的合作。英雄主题曲也是官方角色塑造的证据。[主题曲及 Riot Music 资料分析（英文）](/seraphine-champion-theme-song/)。
+2021 年 Riot 的[凯特琳主题曲创作文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)指出，萨勒芬妮的主题曲体现了皮尔特沃夫的音乐特色。2023 年的[英雄主题曲制作文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了音乐、叙事、设计及美术团队之间的合作。英雄主题曲也是官方角色塑造的证据。[主题曲及 Riot Music 资料分析](/zh-cn/seraphine-champion-theme-song/)。
 
 ## 资料来源
 
@@ -75,4 +75,4 @@ Riot 的[官方发布记录](https://www.leagueoflegends.com/en-us/news/tags/ser
 
 ## 延伸阅读
 
-[萨勒芬妮背景故事详解](/zh-cn/seraphine-original-lore/) · [六处传记修订](/zh-cn/seraphine-lore-changes/) · [萨勒芬妮与壳人族](/zh-cn/seraphine-brackern/) · [开发者文章分析（英文）](/seraphine-champion-insights/) · [萨勒芬妮性格](/zh-cn/seraphine-personality/) · [原始语音](/zh-cn/seraphine-voice-lines/) · [官方主题曲（英文）](/seraphine-champion-theme-song/) · [短篇故事分析（英文）](/seraphine-standing-room-only/) · [斯卡纳传记](/zh-cn/skarner-biography/)。
+[萨勒芬妮背景故事详解](/zh-cn/seraphine-original-lore/) · [六处传记修订](/zh-cn/seraphine-lore-changes/) · [萨勒芬妮与壳人族](/zh-cn/seraphine-brackern/) · [开发者文章分析](/zh-cn/seraphine-champion-insights/) · [萨勒芬妮性格](/zh-cn/seraphine-personality/) · [原始语音](/zh-cn/seraphine-voice-lines/) · [官方主题曲](/zh-cn/seraphine-champion-theme-song/) · [短篇故事分析](/zh-cn/seraphine-standing-room-only/) · [斯卡纳传记](/zh-cn/skarner-biography/)。

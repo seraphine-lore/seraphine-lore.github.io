@@ -55,9 +55,9 @@ Rayla Heide 的 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/ska
 
 Daniel Couts 的 [Standing Room Only（2020 年 10 月 29 日）](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/)描绘她与水晶的双向联系及继续聆听的决心。[Sidhu 同日的澄清](https://twitter.com/JeevunSidhu/status/1321936795597066241)说明她让壳人族的声音被听见的可能性。这些资料共同确立了与人类传讯者主题相呼应的叙事角色。
 
-Riot 的[官方英雄主题曲（英文）](/seraphine-champion-theme-song/)提供了进一步的原始角色塑造证据。[2021 年作曲文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)将主题曲与皮尔特沃夫联系起来；[2023 年音乐团队文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了以叙事为指导的作曲过程。
+Riot 的[官方英雄主题曲](/zh-cn/seraphine-champion-theme-song/)提供了进一步的原始角色塑造证据。[2021 年作曲文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)将主题曲与皮尔特沃夫联系起来；[2023 年音乐团队文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了以叙事为指导的作曲过程。
 
-[斯卡纳原始传记](/zh-cn/skarner-biography/) · [Dreamsong：九项叙事联系及幸存者身份](/zh-cn/skarner-dreamsong/) · [Standing Room Only：双向聆听（英文）](/seraphine-standing-room-only/) · [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [视频证据对照](/seraphine-youtube/#influencer-evidence-matrix)。
+[斯卡纳原始传记](/zh-cn/skarner-biography/) · [Dreamsong：九项叙事联系及幸存者身份](/zh-cn/skarner-dreamsong/) · [Standing Room Only：双向聆听](/zh-cn/seraphine-standing-room-only/) · [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [视频证据对照](/seraphine-youtube/#influencer-evidence-matrix)。
 
 ## 资料来源
 
@@ -74,7 +74,7 @@ Riot 的[官方英雄主题曲（英文）](/seraphine-champion-theme-song/)提�
 
 ## 延伸阅读
 
-- [开发者文章（英文）](/seraphine-champion-insights/)
+- [开发者文章](/zh-cn/seraphine-champion-insights/)
 - [传记修订](/zh-cn/seraphine-lore-changes/)
 - [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/)
 - [萨勒芬妮与斯卡纳](/zh-cn/seraphine-skarner/)

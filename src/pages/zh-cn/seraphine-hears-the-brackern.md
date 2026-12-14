@@ -56,7 +56,7 @@ Daniel Couts 的[官方短篇故事](https://universe.leagueoflegends.com/en_US/
 
 译文：但我永远不会停止尝试聆听。
 
-参阅[完整短篇故事分析（英文）](/seraphine-standing-room-only/)，了解演出背景及她所能介入的限度。故事并没有解决海克斯科技的所有伦理问题，但直接挑战了她对其中意识毫无兴趣的说法。
+参阅[完整短篇故事分析](/zh-cn/seraphine-standing-room-only/)，了解演出背景及她所能介入的限度。故事并没有解决海克斯科技的所有伦理问题，但直接挑战了她对其中意识毫无兴趣的说法。
 
 ## 为什么遗漏开发者说明很重要？
 
@@ -68,7 +68,7 @@ Daniel Couts 的[官方短篇故事](https://universe.leagueoflegends.com/en_US/
 
 ## 结论 — 萨勒芬妮能听见壳人族吗？
 
-在原始设定中，答案是肯定的。Riot 在上线争议发生前已经明确确立了这一能力。她的理解有限，她的关心有文献记载，而短篇故事发展了双向聆听的情节。后来的[斯卡纳与壳人族设定改写（英文）](/seraphine-skarner-brackern-retcon/)改变了历史框架，应当单独考察。
+在原始设定中，答案是肯定的。Riot 在上线争议发生前已经明确确立了这一能力。她的理解有限，她的关心有文献记载，而短篇故事发展了双向聆听的情节。后来的[斯卡纳与壳人族设定改写](/zh-cn/seraphine-skarner-brackern-retcon/)改变了历史框架，应当单独考察。
 
 相关：[萨勒芬妮使用壳人族灵魂吗？](/zh-cn/seraphine-brackern-souls/) · [她杀害了斯卡纳的亲族吗？（英文）](/seraphine-killed-skarners-family/) · [萨勒芬妮自私吗？（英文）](/seraphine-selfish/)。
 

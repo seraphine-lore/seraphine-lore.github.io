@@ -75,7 +75,7 @@ Daniel Couts 的[官方短篇故事](https://universe.leagueoflegends.com/en_US/
 
 **错误（FALSE）**——认为萨勒芬妮对壳人族的苦难漠不关心的主张，直接与 [Champion Insights: Seraphine（Riot Games，2020 年 10 月 12 日）](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)相矛盾。她的**挽歌（ELEGY）**以及持续尝试交流的行为进一步支持了这一官方解释。这种**错误叙事**忽略了她的关心，而使用海克斯科技并不能抹去这种关心。
 
-后来斯卡纳的重做改变了背景故事的框架；应阅读[历史与修订设定对照（英文）](/seraphine-skarner-brackern-retcon/)，而不是将较新的设定追溯套用到 2020 年。
+后来斯卡纳的重做改变了背景故事的框架；应阅读[历史与修订设定对照](/zh-cn/seraphine-skarner-brackern-retcon/)，而不是将较新的设定追溯套用到 2020 年。
 
 **不要把一种虚构技术的伦理问题，混同于证明某个角色具有恶意。**
 

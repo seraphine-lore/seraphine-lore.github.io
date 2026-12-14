@@ -97,4 +97,4 @@ Riot 的 [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/cham
 
 ## 延伸阅读
 
-[萨勒芬妮使用壳人族灵魂吗？](/zh-cn/seraphine-brackern-souls/) · [萨勒芬妮能听见壳人族吗？](/zh-cn/seraphine-hears-the-brackern/) · [原始背景故事](/zh-cn/seraphine-original-lore/) · [萨勒芬妮与斯卡纳](/zh-cn/seraphine-skarner/) · [为壳人族发声（英文）](/seraphine-helped-brackern-skarner/) · [斯卡纳传记](/zh-cn/skarner-biography/) · [主题曲（英文）](/seraphine-champion-theme-song/) · [资料来源（英文）](/sources/)。
+[萨勒芬妮使用壳人族灵魂吗？](/zh-cn/seraphine-brackern-souls/) · [萨勒芬妮能听见壳人族吗？](/zh-cn/seraphine-hears-the-brackern/) · [原始背景故事](/zh-cn/seraphine-original-lore/) · [萨勒芬妮与斯卡纳](/zh-cn/seraphine-skarner/) · [为壳人族发声（英文）](/seraphine-helped-brackern-skarner/) · [斯卡纳传记](/zh-cn/skarner-biography/) · [主题曲](/zh-cn/seraphine-champion-theme-song/) · [资料来源（英文）](/sources/)。

@@ -13,13 +13,13 @@ original: "/seraphine-personality/"
 
 Riot 的[官方发布日期记录](https://www.leagueoflegends.com/en-us/news/tags/seraphine/)显示，英雄主题曲与 Standing Room Only 同时发布：2020 年 10 月 29 日 20:00 UTC。[The Starry-Eyed Songstress](https://www.youtube.com/watch?v=O11UcwRctAE) 由 Jasmine Clarke 演唱，词曲署名为 Riot Music Team。歌词涉及孤独、脆弱、坚持与接受不完美。
 
-Riot 的[2021 年凯特琳主题曲创作文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)明确以萨勒芬妮的主题曲作为皮尔特沃夫音乐特色的例子。[2023 年英雄主题曲制作文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了音乐、叙事、设计和美术团队的合作。英雄主题曲是官方角色塑造的一手资料。[主题曲及 Riot Music 资料分析（英文）](/seraphine-champion-theme-song/)。
+Riot 的[2021 年凯特琳主题曲创作文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)明确以萨勒芬妮的主题曲作为皮尔特沃夫音乐特色的例子。[2023 年英雄主题曲制作文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了音乐、叙事、设计和美术团队的合作。英雄主题曲是官方角色塑造的一手资料。[主题曲及 Riot Music 资料分析](/zh-cn/seraphine-champion-theme-song/)。
 
 ## 共情 — 原始设计基础
 
 Rayla Heide 在 2020 年 10 月 12 日的 [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)中解释，团队将萨勒芬妮设计为通过音乐感知他人情绪的角色。文章描述她希望与他人建立联系并鼓舞他们。
 
-[开发者文章的证据分析（英文）](/seraphine-champion-insights/)。
+[开发者文章的证据分析](/zh-cn/seraphine-champion-insights/)。
 
 ## 原始动机 — 2020 年 10 月 13 日
 
@@ -33,7 +33,7 @@ Rayla Heide 在 2020 年 10 月 12 日的 [Champion Insights](https://www.league
 
 原始传记确立了她童年因难以承受的情绪听觉而陷入困境。Standing Room Only 描绘她面对分裂的观众时的苦恼、怯场，以及通过聆听他人而重新获得的决心。
 
-[短篇故事分析（英文）](/seraphine-standing-room-only/)。
+[短篇故事分析](/zh-cn/seraphine-standing-room-only/)。
 
 ## 她与壳人族的关系
 
@@ -61,9 +61,9 @@ Rayla Heide 的 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/ska
 
 Daniel Couts 的 [Standing Room Only（2020 年 10 月 29 日）](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/)描绘她与水晶的双向联系及继续聆听的决心。[Sidhu 同日的澄清](https://twitter.com/JeevunSidhu/status/1321936795597066241)说明她让壳人族的声音被听见的可能性。这些资料共同确立了与人类传讯者主题相呼应的叙事角色。
 
-Riot 的[官方英雄主题曲（英文）](/seraphine-champion-theme-song/)提供了进一步的原始角色塑造证据。[2021 年作曲文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)将主题曲与皮尔特沃夫联系起来；[2023 年音乐团队文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了以叙事为指导的作曲过程。
+Riot 的[官方英雄主题曲](/zh-cn/seraphine-champion-theme-song/)提供了进一步的原始角色塑造证据。[2021 年作曲文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)将主题曲与皮尔特沃夫联系起来；[2023 年音乐团队文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了以叙事为指导的作曲过程。
 
-[斯卡纳原始传记](/zh-cn/skarner-biography/) · [Dreamsong：九项叙事联系及幸存者身份](/zh-cn/skarner-dreamsong/) · [Standing Room Only：双向聆听（英文）](/seraphine-standing-room-only/) · [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [视频证据对照](/seraphine-youtube/#influencer-evidence-matrix)。
+[斯卡纳原始传记](/zh-cn/skarner-biography/) · [Dreamsong：九项叙事联系及幸存者身份](/zh-cn/skarner-dreamsong/) · [Standing Room Only：双向聆听](/zh-cn/seraphine-standing-room-only/) · [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [视频证据对照](/seraphine-youtube/#influencer-evidence-matrix)。
 
 ## 资料来源
 
@@ -76,11 +76,11 @@ Riot 的[官方英雄主题曲（英文）](/seraphine-champion-theme-song/)提�
 
 ## 延伸阅读
 
-- [开发者文章（英文）](/seraphine-champion-insights/)
+- [开发者文章](/zh-cn/seraphine-champion-insights/)
 - [原始背景故事](/zh-cn/seraphine-original-lore/)
 - [原始语音](/zh-cn/seraphine-voice-lines/)
-- [短篇故事（英文）](/seraphine-standing-room-only/)
+- [短篇故事](/zh-cn/seraphine-standing-room-only/)
 - [壳人族代言（英文）](/seraphine-helped-brackern-skarner/)
 - [错误信息（英文）](/seraphine-misinformation/)
 - [原始传记](/zh-cn/seraphine-champion-biography/)
-- [英雄主题曲（英文）](/seraphine-champion-theme-song/)
+- [英雄主题曲](/zh-cn/seraphine-champion-theme-song/)

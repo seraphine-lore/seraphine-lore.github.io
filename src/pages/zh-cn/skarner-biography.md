@@ -33,13 +33,13 @@ Rayla Heide 的 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/ska
 
 Riot 于 2020 年 10 月 12 日发布的开发者文章，确立了萨勒芬妮听见壳人族灵魂的能力及她与其歌声之间充满共情的联系。她的原始挽歌表达他们的苦难。[Jeevun Sidhu 于 10 月 29 日的澄清](https://twitter.com/JeevunSidhu/status/1321936795597066241)确立她原定的代言意愿。
 
-[壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [萨勒芬妮原始英雄传记](/zh-cn/seraphine-champion-biography/) · [官方英雄主题曲（英文）](/seraphine-champion-theme-song/)。
+[壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [萨勒芬妮原始英雄传记](/zh-cn/seraphine-champion-biography/) · [官方英雄主题曲](/zh-cn/seraphine-champion-theme-song/)。
 
 ## 历史设定与 2024 年重做
 
 Riot 于 2024 年的重做以斯卡纳的以绪塔尔故事取代原来恕瑞玛水晶先锋的叙事。历史资料被单独保存，以便分析 2020 年针对萨勒芬妮的说法。
 
-[斯卡纳设定改写时间线（英文）](/seraphine-skarner-brackern-retcon/)。
+[斯卡纳设定改写时间线](/zh-cn/seraphine-skarner-brackern-retcon/)。
 
 ## Dreamsong、萨勒芬妮与人类传讯者（2016–2020 年）
 
@@ -49,9 +49,9 @@ Rayla Heide 的 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/ska
 
 Daniel Couts 的 [Standing Room Only（2020 年 10 月 29 日）](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/)描绘她与水晶的双向联系及继续聆听的决心。[Sidhu 同日的澄清](https://twitter.com/JeevunSidhu/status/1321936795597066241)说明她让壳人族的声音被听见的可能性。这些资料共同确立了与人类传讯者主题相呼应的叙事角色。
 
-Riot 的[官方英雄主题曲（英文）](/seraphine-champion-theme-song/)提供了进一步的原始角色塑造证据。[2021 年作曲文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)将主题曲与皮尔特沃夫联系起来；[2023 年音乐团队文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了以叙事为指导的作曲过程。
+Riot 的[官方英雄主题曲](/zh-cn/seraphine-champion-theme-song/)提供了进一步的原始角色塑造证据。[2021 年作曲文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)将主题曲与皮尔特沃夫联系起来；[2023 年音乐团队文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了以叙事为指导的作曲过程。
 
-[Dreamsong：九项叙事联系及幸存者身份](/zh-cn/skarner-dreamsong/) · [Standing Room Only：双向聆听（英文）](/seraphine-standing-room-only/) · [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [视频证据对照](/seraphine-youtube/#influencer-evidence-matrix)。
+[Dreamsong：九项叙事联系及幸存者身份](/zh-cn/skarner-dreamsong/) · [Standing Room Only：双向聆听](/zh-cn/seraphine-standing-room-only/) · [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [视频证据对照](/seraphine-youtube/#influencer-evidence-matrix)。
 
 ## 资料来源
 
@@ -70,6 +70,6 @@ Riot 的[官方英雄主题曲（英文）](/seraphine-champion-theme-song/)提�
 - [萨勒芬妮与斯卡纳](/zh-cn/seraphine-skarner/)
 - [壳人族](/zh-cn/seraphine-brackern/)
 - [壳人族代言（英文）](/seraphine-helped-brackern-skarner/)
-- [设定改写（英文）](/seraphine-skarner-brackern-retcon/)
+- [设定改写](/zh-cn/seraphine-skarner-brackern-retcon/)
 - [萨勒芬妮传记](/zh-cn/seraphine-champion-biography/)
-- [主题曲（英文）](/seraphine-champion-theme-song/)
+- [主题曲](/zh-cn/seraphine-champion-theme-song/)

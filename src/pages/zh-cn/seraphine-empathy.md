@@ -25,7 +25,7 @@ original: "/seraphine-empathy/"
 
 原始设计还赋予她对于自己能够听见的海克斯水晶中壳人族意识的一种特殊责任。同一篇开发者文章描述了她能够介入的限度。共情与解救能力是不同的事。认识到苦难，并不会自动赋予结束苦难的力量。
 
-参阅 [Champion Insights 资料分析（英文）](/seraphine-champion-insights/)与[原始背景故事对照](/zh-cn/seraphine-original-lore/)。
+参阅 [Champion Insights 资料分析](/zh-cn/seraphine-champion-insights/)与[原始背景故事对照](/zh-cn/seraphine-original-lore/)。
 
 ## 行动中的共情 — Standing Room Only
 
@@ -37,7 +37,7 @@ Schala 因学术上遭到拒绝而感到挫折，Roland 担心自己技艺的未
 
 故事结尾，她与水晶重新建立联系，并承诺继续聆听。这比假定她只将水晶中的意识视为能源，更能说明她的动机。
 
-完整背景参见[短篇故事分析（英文）](/seraphine-standing-room-only/)。
+完整背景参见[短篇故事分析](/zh-cn/seraphine-standing-room-only/)。
 
 ## 证据矩阵 — 聆听、关心与行动
 
@@ -64,7 +64,7 @@ Rayla Heide 于 2016 年创作的 [DreamSONG](/zh-cn/skarner-dreamsong/)确立�
 
 Riot 将[萨勒芬妮官方英雄主题曲](https://www.youtube.com/watch?v=O11UcwRctAE)与 Standing Room Only 同时发布。由 Jasmine Clarke 演唱的作品将脆弱、孤独及坚持表现为角色塑造的核心因素。
 
-Riot 的[2023 年英雄主题曲制作文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)描述了叙事、音乐、美术与游戏设计团队的合作。因此，主题曲是相关的角色塑造一手资料。它在符文之地内的具体演出属于另一个问题，参见[英雄主题曲分析（英文）](/seraphine-champion-theme-song/)。
+Riot 的[2023 年英雄主题曲制作文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)描述了叙事、音乐、美术与游戏设计团队的合作。因此，主题曲是相关的角色塑造一手资料。它在符文之地内的具体演出属于另一个问题，参见[英雄主题曲分析](/zh-cn/seraphine-champion-theme-song/)。
 
 ## 游戏机制中体现的共情
 
@@ -100,8 +100,8 @@ Riot 的[2023 年英雄主题曲制作文章](https://www.riotgames.com/en/news/
 
 **原始故事讲述的是学习聆听。这样的角色塑造值得按照其本身的内容去理解。**
 
-相关 2026 年平行世界解读：[Heartsong 萨勒芬妮（英文）](/seraphine-heartsong/)。
+相关 2026 年平行世界解读：[Heartsong 萨勒芬妮](/zh-cn/seraphine-heartsong/)。
 
-延伸阅读：[萨勒芬妮挽歌 — 哀悼、音乐纪念与不受遏制的仇恨（英文）](/seraphine-elegy/)。
+延伸阅读：[萨勒芬妮挽歌 — 哀悼、音乐纪念与不受遏制的仇恨](/zh-cn/seraphine-elegy/)。
 
 延伸阅读：[萨勒芬妮技能 — 音乐疗愈及壳人族推论（英文）](/seraphine-abilities/)。

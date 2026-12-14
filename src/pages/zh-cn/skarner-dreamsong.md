@@ -57,15 +57,15 @@ Standing Room Only 开头，萨勒芬妮在皮尔特沃夫与祖安短暂和谐�
 
 Dreamsong 的叙事悲剧不仅是水晶被盗，还在于交流失败及由此加剧的仇恨。萨勒芬妮最初听见壳人族歌声的能力，以及后来明确继续聆听的决心，提供了一条相互补充的发展路径。
 
-在萨勒芬妮发布数年前，歌唱与聆听已经是斯卡纳原始故事的基础。参阅[历史设定改写分析（英文）](/seraphine-skarner-brackern-retcon/)和[各创作者证据矩阵](/seraphine-youtube/#influencer-evidence-matrix)。
+在萨勒芬妮发布数年前，歌唱与聆听已经是斯卡纳原始故事的基础。参阅[历史设定改写分析](/zh-cn/seraphine-skarner-brackern-retcon/)和[各创作者证据矩阵](/seraphine-youtube/#influencer-evidence-matrix)。
 
 ## Dreamsong、萨勒芬妮与人类传讯者（2016–2020 年）
 
 上述详细对照属于同一历史证据框架：斯卡纳的歌声、人类无法听见歌声、幸存的人类传讯者、萨勒芬妮听见壳人族的能力，以及她在短篇故事中的双向交流。
 
-Riot 的[官方英雄主题曲（英文）](/seraphine-champion-theme-song/)提供了进一步的原始角色塑造证据。[2021 年作曲文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)将主题曲与皮尔特沃夫联系起来；[2023 年音乐团队文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了以叙事为指导的作曲过程。
+Riot 的[官方英雄主题曲](/zh-cn/seraphine-champion-theme-song/)提供了进一步的原始角色塑造证据。[2021 年作曲文章](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/)将主题曲与皮尔特沃夫联系起来；[2023 年音乐团队文章](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music)记录了以叙事为指导的作曲过程。
 
-[斯卡纳原始传记](/zh-cn/skarner-biography/) · [Standing Room Only：双向聆听（英文）](/seraphine-standing-room-only/) · [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [视频证据对照](/seraphine-youtube/#influencer-evidence-matrix)。
+[斯卡纳原始传记](/zh-cn/skarner-biography/) · [Standing Room Only：双向聆听](/zh-cn/seraphine-standing-room-only/) · [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/) · [视频证据对照](/seraphine-youtube/#influencer-evidence-matrix)。
 
 ## 资料来源
 
@@ -80,10 +80,10 @@ Riot 的[官方英雄主题曲（英文）](/seraphine-champion-theme-song/)提�
 ## 延伸阅读
 
 - [壳人族代言证据（英文）](/seraphine-helped-brackern-skarner/)
-- [斯卡纳及壳人族设定改写（英文）](/seraphine-skarner-brackern-retcon/)
+- [斯卡纳及壳人族设定改写](/zh-cn/seraphine-skarner-brackern-retcon/)
 - [原始背景故事](/zh-cn/seraphine-original-lore/)
-- [Standing Room Only（英文）](/seraphine-standing-room-only/)
+- [Standing Room Only](/zh-cn/seraphine-standing-room-only/)
 - [传记六处修订](/zh-cn/seraphine-lore-changes/)
 - [资料来源（英文）](/sources/)
 - [斯卡纳原始传记](/zh-cn/skarner-biography/)
-- [官方英雄主题曲（英文）](/seraphine-champion-theme-song/)
+- [官方英雄主题曲](/zh-cn/seraphine-champion-theme-song/)
