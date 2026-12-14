@@ -22,11 +22,12 @@ export function buildStructuredData({ homeUrl, canonical, title, description, la
     const articleImage = image || gameplay?.image;
     const article = { '@type': 'Article', '@id': articleId, headline: title, description, url: canonical, inLanguage: language, mainEntityOfPage: { '@id': pageId }, isPartOf: { '@id': websiteId }, publisher: { '@id': publisherId }, ...(articleImage ? { image: articleImage } : {}), ...(urls.length ? { citation: urls } : {}) };
     if (gameplay) {
-      const gameId = new URL('#league-of-legends', homeUrl).href;
-      const characterId = new URL('seraphine/#character', homeUrl).href;
+      const mobile = gameplay.platform === 'mobile';
+      const gameId = new URL(mobile ? '#wild-rift' : '#league-of-legends', homeUrl).href;
+      const characterId = new URL(mobile ? 'seraphine-wild-rift/#character' : 'seraphine/#character', homeUrl).href;
       article.about = [{ '@id': characterId }, { '@id': gameId }];
-      graph.push({ '@type':'VideoGame', '@id':gameId, name:'League of Legends', gamePlatform:'PC', url:'https://www.leagueoflegends.com/' });
-      graph.push({ '@type':'Thing', '@id':characterId, name:'Seraphine', description:'The Starry-Eyed Songstress, a playable League of Legends champion.', url:'https://www.leagueoflegends.com/en-us/champions/seraphine/' });
+      graph.push({ '@type':'VideoGame', '@id':gameId, name:mobile ? 'League of Legends: Wild Rift' : 'League of Legends', gamePlatform:mobile ? ['Android','iOS'] : 'PC', url:mobile ? 'https://wildrift.leagueoflegends.com/' : 'https://www.leagueoflegends.com/' });
+      graph.push({ '@type':'Thing', '@id':characterId, name:'Seraphine', description:mobile ? 'The Starry-Eyed Songstress, a playable Wild Rift champion.' : 'The Starry-Eyed Songstress, a playable League of Legends champion.', url:mobile ? 'https://wildrift.leagueoflegends.com/en-us/champions/seraphine/' : 'https://www.leagueoflegends.com/en-us/champions/seraphine/' });
       if (gameplay.videos?.length) {
         const videoNodes = gameplay.videos.map(v => ({ '@type':'VideoObject', '@id':canonical + '#video-' + v.id, name:v.name, description:v.description, uploadDate:v.uploadDate, thumbnailUrl:v.thumbnailUrl, embedUrl:v.embedUrl, url:v.watchUrl }));
         article.video = videoNodes.map(v => ({ '@id':v['@id'] }));

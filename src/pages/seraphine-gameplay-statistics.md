@@ -17,6 +17,8 @@ citations:
   - "https://gol.gg/champion/champion-stats/152/season-S11/split-ALL/tournament-ALL/"
 ---
 
+**Mobile version:** [Seraphine Wild Rift statistics](/seraphine-wild-rift-statistics/).
+
 ## The first three months: 29 October 2020 – 29 January 2021
 
 Seraphine's original gameplay was not confined to support. The following dated records document her early solo-queue reception, subsequent balance changes and actual professional appearances in support and bot carry. Historical observations must be read in the context of their patch, rather than applied to today's client.

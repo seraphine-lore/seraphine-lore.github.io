@@ -56,3 +56,34 @@ jobs:
           INDEXNOW_EXTRA: ${{ inputs.indexnow_urls }}
         run: python3 scripts/indexnow.py submit "$RUNNER_TEMP/indexnow-before.json" --extra "$INDEXNOW_EXTRA"
 
+  release:
+    name: Publish v1.1.0 release after successful deployment
+    needs: deploy
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout validated source
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Publish the version transition
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          version=$(node -p "require('./package.json').version")
+          previous=$(git show HEAD^:package.json | node -e "let s='';process.stdin.on('data',d=>s+=d);process.stdin.on('end',()=>console.log(JSON.parse(s).version))")
+          if [ "$version" != "1.1.0" ] || [ "$previous" != "1.0.0" ]; then
+            echo "Not the v1.1.0 version transition; no release created."
+            exit 0
+          fi
+          tag="v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release already exists; not modifying it."
+            exit 0
+          fi
+          gh release create "$tag" --target "$GITHUB_SHA" --title "v1.1.0 — Seraphine gameplay and historical archive" --notes-file RELEASE-v1.1.0.md

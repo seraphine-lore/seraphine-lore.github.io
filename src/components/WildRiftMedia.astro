@@ -1,0 +1,21 @@
+---
+import { getWildRiftMedia, videoTime } from '../data/wild-rift-media.mjs';
+interface Props { media: NonNullable<ReturnType<typeof getWildRiftMedia>> }
+const { media } = Astro.props;
+---
+<section class="wr-media" aria-labelledby="wr-media-heading">
+  <h2 id="wr-media-heading">{media.gallery ? 'Wild Rift original and later gameplay footage' : 'Related Wild Rift gameplay footage'}</h2>
+  <div class="wr-grid">
+  {(media.gallery ? media.videos : [media.preview]).map(video => <article id={'video-'+video.id}>
+    <h3>{video.name}</h3>
+    <p>{video.creator} · <time datetime={video.uploadDate}>{video.uploadDate}</time></p>
+    {media.gallery ? <div class="wr-video"><iframe src={video.embedUrl} title={video.name} loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div> : <a href={video.watchUrl}><img src={video.thumbnailUrl} alt={'YouTube preview for '+video.name} loading="lazy" decoding="async" width="480" height="360" /></a>}
+    <p>{video.description} <a href={video.watchUrl}>Watch on YouTube</a>.</p>
+    {media.gallery && video.chapters.length>0 && <ul>{video.chapters.map(([seconds,label])=><li><a href={video.watchUrl+'&t='+seconds+'s'}>{videoTime(seconds)} — {label}</a></li>)}</ul>}
+  </article>)}
+  </div>
+  <p><a href="/seraphine-wild-rift-videos/">Full Wild Rift video archive</a> · <a href="/seraphine-wild-rift-guide/">Mobile gameplay guide</a></p>
+</section>
+<style>
+.wr-media{margin-block:2rem}.wr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.5rem}.wr-grid article{min-width:0}.wr-grid img{max-width:100%;height:auto;display:block}.wr-video{aspect-ratio:16/9;width:100%;background:#15141c}.wr-video iframe{width:100%;height:100%;border:0}
+</style>

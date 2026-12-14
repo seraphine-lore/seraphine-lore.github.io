@@ -1186,10 +1186,10 @@ export const pages: ResearchPage[] = [
   },
   {
     "slug": "seraphine-wild-rift",
-    "title": "Seraphine in Wild Rift: 2020 Release, K/DA and Mobile Legends Competition",
-    "description": "Seraphine’s October 2020 Wild Rift debut coincided with Riot’s Asian mobile MOBA launch and K/DA campaign. Examine the release timeline and Mobile Legends market context.",
+    "title": "Seraphine Wild Rift: Builds, Gameplay & Original 2020 Release",
+    "description": "Explore Seraphine in Wild Rift: mobile builds, items, runes, roles, gameplay videos, original 2020 release and the K/DA campaign.",
     "eyebrow": "PRODUCT STRATEGY · MOBILE MOBA · OCTOBER 2020",
-    "lead": "Seraphine was not simply a new League of Legends PC champion. Riot previewed her in Wild Rift before her PC launch, then featured her in a coordinated K/DA campaign during the mobile game’s regional open beta. The timing is important commercial context for the original controversy.",
+    "lead": "Seraphine was not simply a new League of Legends PC champion. Riot previewed her in Wild Rift before her PC launch, then featured her in a coordinated K/DA campaign during the mobile game’s regional open beta. The timing is important commercial context for the original controversy. Explore the dedicated mobile gameplay collection below; Wild Rift has its own balance, shop and release history.",
     "sections": [
       {
         "heading": "When did Seraphine arrive in Wild Rift?",
@@ -1255,6 +1255,14 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "The <a href=\"/seraphine-vs-2xko/\">Seraphine versus 2XKO audience comparison</a> examines the recorded attention surrounding one optional champion relative to a standalone game’s end of active development. The <a href=\"/league-of-legends-business-model/\">business model</a> and <a href=\"/seraphine-marketing-controversy/\">marketing controversy</a> articles explain the broader commercial context."
         ]
+      },
+      {
+        "heading": "Wild Rift gameplay, builds and historical archive",
+        "paragraphs": [
+          "Playing on mobile? The dedicated guides compare the current Wild Rift patch 7.3h with the first three months of Seraphine’s release, while preserving this article’s original commercial and historical analysis.",
+          "<a href=\"/seraphine-wild-rift-guide/\">Wild Rift gameplay guide</a> · <a href=\"/seraphine-wild-rift-build/\">Wild Rift builds</a> · <a href=\"/seraphine-wild-rift-items/\">Wild Rift items</a> · <a href=\"/seraphine-wild-rift-runes/\">Wild Rift runes</a> · <a href=\"/seraphine-wild-rift-kit/\">Wild Rift abilities</a> · <a href=\"/seraphine-wild-rift-mid/\">Wild Rift mid</a> · <a href=\"/seraphine-wild-rift-support/\">Wild Rift support</a> · <a href=\"/seraphine-wild-rift-apc/\">Wild Rift dragon-lane APC</a> · <a href=\"/seraphine-wild-rift-combos/\">Wild Rift combos</a> · <a href=\"/seraphine-wild-rift-tips/\">Wild Rift tips</a> · <a href=\"/seraphine-wild-rift-counters/\">Wild Rift counters</a> · <a href=\"/seraphine-wild-rift-aram/\">Wild Rift ARAM &amp; AAA ARAM</a> · <a href=\"/seraphine-wild-rift-skins/\">Wild Rift skins</a> · <a href=\"/seraphine-wild-rift-vs-pc/\">Wild Rift vs PC</a> · <a href=\"/seraphine-wild-rift-patch-history/\">Wild Rift patch history</a> · <a href=\"/seraphine-wild-rift-videos/\">Wild Rift videos &amp; tutorials</a> · <a href=\"/seraphine-wild-rift-statistics/\">Wild Rift statistics</a>",
+          "For the desktop version, use the <a href=\"/seraphine-guide/\">PC gameplay guide</a>."
+        ]
       }
     ],
     "references": [
@@ -1297,6 +1305,10 @@ export const pages: ResearchPage[] = [
       {
         "label": "PocketGamer.biz — Mobile Legends market figures (16 January 2020)",
         "url": "https://www.pocketgamer.biz/mobile-legends-500-million-usd-revenue/"
+      },
+      {
+        "label": "Riot — Wild Rift patch 7.3h, 9 December 2026",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/"
       }
     ],
     "related": [
@@ -1306,7 +1318,9 @@ export const pages: ResearchPage[] = [
       "seraphine-vs-2xko",
       "seraphine-controversy",
       "seraphine-player-harassment",
-      "seraphine-original-lore", "seraphine-kda"]
+      "seraphine-original-lore",
+      "seraphine-kda"
+    ]
   },
   {
     "slug": "seraphine-player-harassment",

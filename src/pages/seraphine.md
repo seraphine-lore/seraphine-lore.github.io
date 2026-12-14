@@ -104,6 +104,8 @@ Read [K/DA Seraphine](/seraphine-kda/), [@seradotwav's original campaign](/serap
 
 ## Seraphine abilities and gameplay
 
+**Playing on mobile?** Explore [Seraphine Wild Rift](/seraphine-wild-rift/), [mobile builds](/seraphine-wild-rift-build/), [items](/seraphine-wild-rift-items/), [runes](/seraphine-wild-rift-runes/) and the [Wild Rift gameplay guide](/seraphine-wild-rift-guide/).
+
 **Want to play Seraphine?** Start with our [complete gameplay guide](/seraphine-guide/), [kit](/seraphine-kit/), [builds by role](/seraphine-build/), [items](/seraphine-items/), [runes](/seraphine-runes/), [tips](/seraphine-tips/) and [combos](/seraphine-combos/). Explore [mid](/seraphine-mid/), [APC](/seraphine-apc/), [support](/seraphine-support/) and [Seraphine vs Sona](/seraphine-vs-sona/). Every gameplay guide compares patch 26.24 with the first three months (29 October 2020–29 January 2021). See [gameplay patch history](/seraphine-patch-history/).
 
 Riot classifies Seraphine as a mage and support. Her spells combine area damage, protective effects and crowd control. Playing near allies is especially relevant to her passive and ultimate.

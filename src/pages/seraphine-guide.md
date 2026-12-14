@@ -22,6 +22,8 @@ citations:
   - https://www.leagueoflegends.com/en-gb/event/seraphine-abilities-rundown/
 ---
 
+**Mobile version:** [Seraphine Wild Rift guide](/seraphine-wild-rift-guide/).
+
 **PC League of Legends · Current snapshot: patch 26.24 (8 December 2026); reviewed 14 December 2026. Historical comparison: 29 October 2020–29 January 2021.**
 
 [Seraphine character guide](/seraphine/)

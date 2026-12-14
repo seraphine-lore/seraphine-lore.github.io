@@ -18,6 +18,8 @@ citations:
   - "https://www.youtube.com/watch?v=fBgxtuBgghE"
 ---
 
+**Mobile version:** [Seraphine Wild Rift videos](/seraphine-wild-rift-videos/).
+
 ## Learn from the original footage
 
 The October 2020 Champion Spotlight and November tutorials preserve the champion's original mid-lane and support design. The January 2021 Cupic replay and the two professional matches illustrate different uses of the same kit: farming mid, protecting a marksman from support, and farming bot as an ability-power carry.

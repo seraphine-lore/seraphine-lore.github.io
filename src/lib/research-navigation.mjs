@@ -55,8 +55,28 @@ export const researchGroups = [
     ["seraphine-gameplay-videos", "Gameplay videos and screenshots"],
     ["seraphine-gameplay-statistics", "Historical gameplay statistics"]
   ] },
+  { title: 'Wild Rift — mobile gameplay and historical archive', id: 'wild-rift', entries: [
+    ['seraphine-wild-rift','Wild Rift character and launch guide'],
+    ["seraphine-wild-rift-guide","Wild Rift gameplay guide"],
+    ["seraphine-wild-rift-build","Wild Rift builds"],
+    ["seraphine-wild-rift-items","Wild Rift items"],
+    ["seraphine-wild-rift-runes","Wild Rift runes"],
+    ["seraphine-wild-rift-kit","Wild Rift abilities"],
+    ["seraphine-wild-rift-mid","Wild Rift mid"],
+    ["seraphine-wild-rift-support","Wild Rift support"],
+    ["seraphine-wild-rift-apc","Wild Rift dragon-lane APC"],
+    ["seraphine-wild-rift-combos","Wild Rift combos"],
+    ["seraphine-wild-rift-tips","Wild Rift tips"],
+    ["seraphine-wild-rift-counters","Wild Rift counters"],
+    ["seraphine-wild-rift-aram","Wild Rift ARAM & AAA ARAM"],
+    ["seraphine-wild-rift-skins","Wild Rift skins"],
+    ["seraphine-wild-rift-vs-pc","Wild Rift vs PC"],
+    ["seraphine-wild-rift-patch-history","Wild Rift patch history"],
+    ["seraphine-wild-rift-videos","Wild Rift videos & tutorials"],
+    ["seraphine-wild-rift-statistics","Wild Rift statistics"]
+  ] },
   { title: 'SONGS, gameplay and fanbase', id: 'music', entries: [
-    ['seraphine-songs','SONG catalogue'], ['seraphine-champion-theme-song','Champion theme SONG'], ['seraphine-childhood-dreams','Childhood Dreams'], ['seraphine-more','MORE'], ['seraphine-all-the-things-she-said','All the Things She Said'], ['seraphine-pop-stars','POP/STARS'], ['seraphine-made-me-this-way','Made Me This Way'], ['seraphine-heartsong','Heartsong'], ['seraphine-audio','Audio'], ['seraphine-audio-trivia','Audio trivia'], ['seraphine-abilities','Abilities'], ['seraphine-skins','Skins'], ['seraphine-riftbound','Riftbound'], ['seraphine-riftbound-deck','Riftbound deck'], ['seraphine-fanbase','Fanbase'], ['seraphine-kda','K/DA'], ['seraphine-seradotwav','@seradotwav — original social-media campaign'], ['seraphine-wild-rift','Wild Rift'] ] },
+    ['seraphine-songs','SONG catalogue'], ['seraphine-champion-theme-song','Champion theme SONG'], ['seraphine-childhood-dreams','Childhood Dreams'], ['seraphine-more','MORE'], ['seraphine-all-the-things-she-said','All the Things She Said'], ['seraphine-pop-stars','POP/STARS'], ['seraphine-made-me-this-way','Made Me This Way'], ['seraphine-heartsong','Heartsong'], ['seraphine-audio','Audio'], ['seraphine-audio-trivia','Audio trivia'], ['seraphine-abilities','Abilities'], ['seraphine-skins','Skins'], ['seraphine-riftbound','Riftbound'], ['seraphine-riftbound-deck','Riftbound deck'], ['seraphine-fanbase','Fanbase'], ['seraphine-kda','K/DA'], ['seraphine-seradotwav','@seradotwav — original social-media campaign'] ] },
   { title: 'AI accountability, SEO and corrections', id: 'corrections', entries: [
     ['seraphine-ai-comparison','AI comparison'], ['seraphine-corrections','Corrections'], ['seraphine-ai-hallucinations','AI hallucinations'], ['seraphine-chatgpt','ChatGPT'], ['seraphine-claude','Claude'], ['seraphine-gemini','Gemini'], ['seraphine-seo','Dark Arts of SEO'], ['search-rankings','Search Rankings — Google performance'], ['seraphine-wiki-corrections','Wiki corrections'], ['seraphine-ai-misinformation','AI misinformation'] ] },
   { title: 'Evidence, methodology and media', id: 'evidence', entries: [
