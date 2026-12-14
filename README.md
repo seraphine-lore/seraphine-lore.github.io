@@ -14,7 +14,9 @@ A decentralised framework for voluntary research and constructive public discuss
 ---
 
 > [!CAUTION]
-> **RED NOTICE — FAO: ELON MUSK [(X)](https://x.com/elonmusk) AND ASHA SHARMA [(XBOX CEO)](https://x.com/asha_shar)**
+> **RED NOTICE — FAO: ASHA SHARMA [(XBOX CEO)](https://x.com/asha_shar)**
+>
+> **CTO — POST-HOSPITALISATION RECOVERY:** The CTO is resting and recovering following hospitalisation and a subsequent emergency. The development work committed between 13 and 14 December 2026 was completed by Scentaraphine, his wife, whilst she looks after him. [Full changelog and personal note](CHANGELOG.md).
 >
 > **P0 — PREREQUISITE: NON-NEGOTIABLE**
 >

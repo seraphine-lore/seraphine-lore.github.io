@@ -19,3 +19,16 @@ test('update links to an existing evidence anchor and uses a timestamp', () => {
   assert.match(banner, /<a href=\{url\}\s+target="_self"\s+rel="noopener noreferrer">/);
   assert.ok(banner.includes('2026-12-03T07:40:00+07:00'));
 });
+
+test('red notice addresses Asha Sharma and records the dated development handover', () => {
+  const banner = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8');
+  const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  for (const source of [banner, readme]) {
+    assert.match(source, /RED NOTICE — FAO: ASHA SHARMA/);
+    assert.doesNotMatch(source, /RED NOTICE[^\n]*ELON MUSK/);
+    assert.match(source, /CTO — POST-HOSPITALISATION RECOVERY/);
+    assert.match(source, /Scentaraphine, his wife/);
+  }
+  assert.match(banner, /datetime="2026-12-13"/);
+  assert.match(banner, /datetime="2026-12-14"/);
+});
