@@ -12,7 +12,9 @@ test('each Chinese lore alternate is a published article with Chinese metadata a
     assert.ok(source.includes('original: '+JSON.stringify(original)), href);
     assert.match(source, /title: ".*[\u3400-\u9fff]/);
     assert.match(source, /description: ".*[\u3400-\u9fff]/);
-    assert.ok(source.split('---')[2].length > 1000, href);
+    const frontmatter = source.match(/^---\r?\n[\s\S]*?\r?\n---\r?\n/);
+    assert.ok(frontmatter, href + ' frontmatter');
+    assert.ok(source.slice(frontmatter[0].length).trim().length > 1000, href);
     assert.ok(home.includes('href="'+href+'"'), href);
     assert.deepEqual(hreflangAlternates(original).map(x=>x.code), ['en-GB','zh-CN','x-default']);
   }
