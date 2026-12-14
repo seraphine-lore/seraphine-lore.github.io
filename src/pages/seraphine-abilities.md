@@ -9,6 +9,8 @@ description: "Explore Seraphine's passive, Q, W, E and R, the narrative meaning 
 
 New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
+For practical mechanics rather than characterisation analysis, see [Seraphine kit](/seraphine-kit/), [combos](/seraphine-combos/), [gameplay guide](/seraphine-guide/) and [Seraphine vs Sona](/seraphine-vs-sona/).
+
 ## What do Seraphine's abilities tell us about her character?
 
 Seraphine's gameplay translates musical perception, performance and cooperation into a playable champion. Her ability to protect and restore allies is especially relevant to her historical relationship with the Brackern: both Skarner's original story and Seraphine's characterisation connect song with suffering, emotional communication and the desire to help.

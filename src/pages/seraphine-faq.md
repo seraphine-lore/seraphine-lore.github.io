@@ -97,6 +97,14 @@ Direct answers first. Evidence and further reading immediately afterwards. Every
 
 ## Games and cosmetics
 
+### How do I play Seraphine?
+
+Start with the [gameplay guide](/seraphine-guide/), [beginner guide](/seraphine-beginner-guide/), [kit](/seraphine-kit/) and [role-specific builds](/seraphine-build/).
+
+### Is Seraphine Sona 2.0 or a Sona rework?
+
+No. She was released as a new champion with a different kit. Riot originally designed her for mid; Sona received her own separate update in 2021. [Compare the historical and gameplay evidence](/seraphine-vs-sona/).
+
 ### Does Seraphine heal allies?
 
 **Yes.** Surround Sound provides shielding and can heal allies; exact mechanics depend on the patch. The CTO's suggestion that her music may also offer restorative relief to Brackern consciousnesses is a narrative deduction, not an explicitly confirmed event. [Abilities and healing deduction](/seraphine-abilities/).

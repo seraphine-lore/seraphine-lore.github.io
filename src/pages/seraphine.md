@@ -18,7 +18,7 @@ citations:
 
 ## Who is Seraphine?
 
-**Seraphine, the Starry-Eyed Songstress, is a musical mage and support champion in League of Legends.** Born in Piltover to parents from Zaun, she hears the emotional songs of other people and uses her musical talent to help bring the two cities together. She became playable on 29 October 2020, during patch 10.22.
+**Seraphine, the Starry-Eyed Songstress, is a musical mage and support champion in League of Legends.** Riot originally designed her for mid lane, as confirmed in its [September 2020 roadmap](https://www.leagueoflegends.com/en-us/news/dev/champion-roadmap-september-2020/) and [patch 13.21 notes](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-13-21-notes/). Born in Piltover to parents from Zaun, she hears the emotional songs of other people and uses her musical talent to help bring the two cities together. She became playable on 29 October 2020, during patch 10.22.
 
 Her design combines musical magic, emotional sensitivity and the desire to connect with others. Outside the original Runeterra setting, Riot also introduced her as an aspiring virtual musician who would collaborate with K/DA. These are two distinct fictional settings, connected by her love of music.
 
@@ -37,6 +37,7 @@ Her design combines musical magic, emotional sensitivity and the desire to conne
 | PC release | 29 October 2020 — [patch 10.22](https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-22-notes/) |
 | Region | Piltover and Zaun |
 | Official role | Support / Mage |
+| Original intended position (2020) | Mid-lane mage |
 | Official difficulty | Low |
 | Historical age | 17 in 996 AN, as attributed to Riot Reav3 by [League Wiki](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia) |
 | Associated music | Solo recordings, K/DA MORE and the official champion theme |
@@ -103,6 +104,8 @@ Read [K/DA Seraphine](/seraphine-kda/), [@seradotwav's original campaign](/serap
 
 ## Seraphine abilities and gameplay
 
+**Want to play Seraphine?** Start with our [complete gameplay guide](/seraphine-guide/), [kit](/seraphine-kit/), [builds by role](/seraphine-build/), [items](/seraphine-items/), [runes](/seraphine-runes/), [tips](/seraphine-tips/) and [combos](/seraphine-combos/). Explore [mid](/seraphine-mid/), [APC](/seraphine-apc/), [support](/seraphine-support/) and [Seraphine vs Sona](/seraphine-vs-sona/). Every gameplay guide compares patch 26.24 with the first three months (29 October 2020–29 January 2021). See [gameplay patch history](/seraphine-patch-history/).
+
 Riot classifies Seraphine as a mage and support. Her spells combine area damage, protective effects and crowd control. Playing near allies is especially relevant to her passive and ultimate.
 
 | Ability | Function |
@@ -159,7 +162,7 @@ See [the full misinformation investigation](/seraphine-lore-misinformation-inves
 
 ### Is Seraphine a support or a mage?
 
-Both. Riot lists her as Support / Mage. Her official roles are not a restriction on which positions players can choose in a match.
+Both. Riot lists her as Support / Mage. Riot's [patch 13.21 notes](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-13-21-notes/) explicitly identify her original mid-lane design. Her official roles are not a restriction on which positions players can choose in a match. See [Seraphine mid](/seraphine-mid/), [APC](/seraphine-apc/) and [support](/seraphine-support/).
 
 ### How old is Seraphine?
 

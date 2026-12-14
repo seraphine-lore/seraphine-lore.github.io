@@ -4,7 +4,7 @@ import '../styles/report.css';
 
 type Heading = { depth: number; slug: string; text: string };
 const { frontmatter, headings = [] } = Astro.props as {
-  frontmatter: { title: string; h1: string; description: string; citations?: string[] };
+  frontmatter: { title: string; h1: string; description: string; citations?: string[]; intro?: string; eyebrow?: string };
   headings?: Heading[];
 };
 const sections = headings.filter(heading => heading.depth === 2);
@@ -12,9 +12,9 @@ const sections = headings.filter(heading => heading.depth === 2);
 <SiteLayout title={frontmatter.title} headline={frontmatter.title} description={frontmatter.description} breadcrumbLabel={frontmatter.h1} citations={frontmatter.citations ?? []} pageType="article">
   <header class="simple-hero report-hero">
     <div class="container narrow">
-      <p class="eyebrow">LEAGUE OF LEGENDS · THE STARRY-EYED SONGSTRESS</p>
+      <p class="eyebrow">{frontmatter.eyebrow ?? 'LEAGUE OF LEGENDS · THE STARRY-EYED SONGSTRESS'}</p>
       <h1>{frontmatter.h1}</h1>
-      <p>Original lore, SONGS, K/DA, abilities, skins and the story behind the controversy.</p>
+      <p>{frontmatter.intro ?? 'Original lore, SONGS, K/DA, abilities, skins and the story behind the controversy.'}</p>
     </div>
   </header>
   <div class="container report-shell character-shell">
