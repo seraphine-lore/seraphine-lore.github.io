@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { createSoundtrackController, playbackPosition, validPlaybackState } from '../src/lib/soundtrack.mjs';
 
 class AudioDouble extends EventTarget {
@@ -225,4 +226,16 @@ test('restored positions wrap at the loop boundary and old snapshots do not inve
   assert.equal(playbackPosition(state, 180, 3_000_000), 179);
   assert.equal(validPlaybackState({ ...state, version: 1 }), null);
   assert.equal(validPlaybackState(null), null);
+});
+
+test('ESCAPE? presents two immediate choices that activate the same soundtrack handler, with a separate pause control', () => {
+  const source = readFileSync(new URL('../src/components/HomeSoundtrack.astro', import.meta.url), 'utf8');
+  assert.match(source, /<strong id="escape-prompt-question">ESCAPE\?<\/strong>/);
+  assert.equal((source.match(/data-soundtrack-choice="(?:yes|no)"/g) || []).length, 2);
+  assert.match(source, /choices\.forEach\(choice => choice\.addEventListener\('click', playSoundtrack\)\)/);
+  assert.match(source, /if \(audio\.paused\) void audio\.play\(\)/);
+  assert.match(source, /if \(!audio\.paused\) audio\.pause\(\)/);
+  assert.match(source, /if \(playing\) toggle\.hidden = false/);
+  assert.match(source, /Either plays ♫/);
+  assert.match(source, /<audio loop preload="metadata"/);
 });

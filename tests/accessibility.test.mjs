@@ -33,6 +33,11 @@ test('search has persistent visible label, short-query feedback and no-script re
  assert.match(s,/<noscript>[\s\S]*Browse all research/);
  assert.match(s,/role="status" aria-live="polite"/);
 });
-test('reduced motion removes the timed soundtrack reveal without changing playback',()=>{
- assert.match(read('src/components/HomeSoundtrack.astro'),/prefers-reduced-motion:reduce\) \{ \.soundtrack-meta \{ animation:none; visibility:visible;/);
+test('soundtrack choices are immediately visible without an animated or timed reveal',()=>{
+ const s=read('src/components/HomeSoundtrack.astro');
+ assert.match(s,/role="group" aria-labelledby="escape-prompt-question"/);
+ assert.match(s,/data-soundtrack-choice="yes"[^>]*>YES<\/button>/);
+ assert.match(s,/data-soundtrack-choice="no"[^>]*>NO<\/button>/);
+ assert.doesNotMatch(s,/escape-reveal|visibility:\s*hidden|animation\s*:/);
+ assert.match(s,/\.soundtrack-choices button:focus-visible, \.soundtrack-toggle:focus-visible \{[^}]*outline:/);
 });
