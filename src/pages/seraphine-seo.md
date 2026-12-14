@@ -76,6 +76,8 @@ For each new search observation, retain the exact query, displayed result, captu
 
 ## Related research
 
+[Reddit censorship and discourse](/seraphine-reddit-censorship/) examines the recorded filtering incident and a later personal remark in a Reddit discussion.
+
 [14 December Reddit project showcase — player harassment and reception](/seraphine-reddit-project-showcase/) records the displayed response to the project and its human motivation.
 
 - [Primary-source archive](/primary-source-archive/)

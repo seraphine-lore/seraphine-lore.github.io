@@ -1,0 +1,40 @@
+{
+  "captureDate": "2026-12-14",
+  "dateBasis": "Submission date; device clock displayed in private original",
+  "deviceTime": "18:17",
+  "subreddit": "r/Cr1TiKaL",
+  "observations": {
+    "parent": {
+      "displayedAge": "9d",
+      "labels": [
+        "Edited",
+        "Removed"
+      ],
+      "displayedText": "Comment deleted by user"
+    },
+    "reply": {
+      "displayedAge": "8d",
+      "displayedScore": 5,
+      "displayedText": "Are you mentally ok?"
+    },
+    "authorResponse": {
+      "displayedAge": "3m",
+      "displayedScore": 1,
+      "displayedAnalyticsCount": 3
+    }
+  },
+  "original": {
+    "sha256": "9ffb3deea155464ab2f8dbe8489cff2e9f982c39e4d48e03b24e0447cbae76f2",
+    "format": "WebP",
+    "publication": "Private original"
+  },
+  "publicExhibits": [
+    {
+      "filename": "2026-12-14-discussion-redacted.png",
+      "sha256": "7c0613eec2cfefe3f299043c5fd734ab064dd0485f790359da9560db7dace2e8",
+      "width": 709,
+      "height": 782,
+      "changes": "Crop and redaction of account identifiers, avatars, author reply and share link. Visible vote values and parent-comment labels unchanged."
+    }
+  ]
+}

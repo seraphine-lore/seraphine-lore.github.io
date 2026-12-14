@@ -66,6 +66,8 @@ The initial filtering event and the later discussion are separate platform obser
 
 ## Evidence and related research
 
+[Reddit censorship and discourse](/seraphine-reddit-censorship/) records the separate r/Cr1TiKaL exchange and the earlier filtering context.
+
 - [Exhibit register and SHA-256 provenance](/OSINT/reddit-showcase/manifest.json)
 - [Reddit moderation research](/seraphine-reddit-shadowban/)
 - [Player abuse investigation](/seraphine-player-abuse/)
