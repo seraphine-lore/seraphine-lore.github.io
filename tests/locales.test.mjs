@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { preferredLocale, languageDestinations, translatedAlternates } from '../src/lib/locales.mjs';
+import { preferredLocale, languageDestinations, translatedAlternates, hreflangAlternates, simplifiedChineseArticles, simplifiedChineseDestination } from '../src/lib/locales.mjs';
 test('British English is the fallback', () => {
   assert.equal(preferredLocale([]), 'en-GB');
   assert.equal(preferredLocale(['id-ID','it-IT']), 'en-GB');
@@ -49,4 +49,15 @@ test('mapped articles and fallback guides retain English originals', () => {
   assert.equal(translatedAlternates('/skarner-dreamsong/').length, 0);
   assert.deepEqual(translatedAlternates('/seraphine-tbskyen/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR','vi-VN','tr-TR','fr-FR','de-DE','pl-PL','zh-TW']);
   assert.deepEqual(translatedAlternates('/').map(x=>x.code), ['pt-BR','es','zh-CN','ko-KR','vi-VN','tr-TR','fr-FR','de-DE','pl-PL','zh-TW']);
+});
+
+test('new Simplified Chinese lore pages have only genuine reciprocal alternates', () => {
+  assert.ok(simplifiedChineseArticles.length >= 5);
+  for (const path of simplifiedChineseArticles) {
+    assert.equal(simplifiedChineseDestination(path), '/zh-cn' + path);
+    assert.equal(languageDestinations(path).find(x=>x.code==='zh-CN').href, '/zh-cn' + path);
+    assert.deepEqual(hreflangAlternates(path).map(x=>[x.code,x.href]), [['en-GB',path],['zh-CN','/zh-cn'+path],['x-default',path]]);
+    assert.equal(languageDestinations(path).find(x=>x.code==='zh-TW').href, '/zh-tw/');
+  }
+  assert.equal(simplifiedChineseDestination('/seraphine-gemini/'), null);
 });

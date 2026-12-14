@@ -14,7 +14,6 @@ const { frontmatter, ...props } = Astro.props;
 const { title = '萨勒芬妮背景故事调查', description = '', original = '/' } = frontmatter ?? props;
 const siteTitle = `${title} | SERAPHINE-LORE | #operation-nightmareELEGY`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=zh-CN';
 const sourceUrl = new URL(original, Astro.site).href;
 const card = socialCard({ path: original, site: Astro.site, headline: title, translated: true });
 const structuredData = serializeStructuredData(buildStructuredData({ homeUrl: new URL('/', Astro.site).href, canonical, title, description, language: 'zh-CN', pageType: original === '/' ? 'page' : 'article' }));
@@ -58,6 +57,8 @@ const structuredData = serializeStructuredData(buildStructuredData({ homeUrl: ne
         <a class="wordmark" href="/zh-cn/">✧ SERAPHINE-LORE</a>
         <nav class="topnav" aria-label="主导航">
           <a href="/zh-cn/">首页</a>
+          <a href="/zh-cn/seraphine-original-lore/">原始背景故事</a>
+          <a href="/zh-cn/seraphine-brackern/">壳人族</a>
           <a href="/zh-cn/tbskyen/">TBSkyen</a>
           <a href="/zh-cn/seraphine-lore-changes/">六处修订</a>
           <a href="/sources/" lang="en-GB">资料来源（英文）</a>
@@ -81,9 +82,9 @@ const structuredData = serializeStructuredData(buildStructuredData({ homeUrl: ne
     <footer class="footer">
       <div class="container narrow">
         <h2>资料来源与翻译</h2>
-        <p>中文译文仅供阅读参考，不能替代原始资料。档案中的其他页面仍为英文，可使用浏览器自带的网页翻译功能，或打开<a href={translateHelp} target="_blank" rel="noopener noreferrer">Google 翻译（网页）</a>并输入网页地址。</p>
+        <p>中文译文供阅读参考，核查确切引文时请参阅原始资料。尚未翻译的文章仍提供英文原文。</p>
         <p>英文原文: <a href={original} lang="en-GB">{sourceUrl}</a></p>
-        <p><a href="/zh-cn/">返回中文阅读指南</a> · <a href="/">英文首页</a></p>
+        <p><a href="/zh-cn/">返回简体中文首页</a> · <a href="/">英文首页</a></p>
         <ResearchQuickLinks locale="zh-CN" placement="footer" />
       </div>
     </footer>

@@ -34,6 +34,22 @@ export function preferredLocale(locales = []) {
   return 'en-GB';
 }
 
+// Only published Simplified Chinese translations are mapped to article equivalents.
+export const simplifiedChineseArticles = [
+  "/seraphine-original-lore/",
+  "/seraphine-champion-biography/",
+  "/seraphine-brackern/",
+  "/seraphine-brackern-souls/",
+  "/seraphine-hears-the-brackern/"
+];
+const chineseArticleSet = new Set(simplifiedChineseArticles);
+export function simplifiedChineseDestination(originalPath) {
+  const path = originalPath.replace(/\/?$/, '/');
+  if (path === '/seraphine-tbskyen/') return '/zh-cn/tbskyen/';
+  if (path === '/seraphine-lore-changes/' || chineseArticleSet.has(path)) return '/zh-cn' + path;
+  return null;
+}
+
 // Translated guides are not identical to the consolidated English reports.
 export function languageDestinations(originalPath = '/') {
   const original = originalPath.replace(/\/?$/, '/');
@@ -43,7 +59,7 @@ export function languageDestinations(originalPath = '/') {
     { ...languages[0], href: original },
     { ...languages[1], href: '/pt-br/' + suffix },
     { ...languages[2], href: '/es/' + suffix },
-    { ...languages[3], href: '/zh-cn/' + suffix },
+    { ...languages[3], href: simplifiedChineseDestination(original) ?? '/zh-cn/' },
     { ...languages[4], href: '/ko-kr/' + suffix },
     { ...languages[5], href: '/vi-vn/' + suffix },
     { ...languages[6], href: '/tr-tr/' + suffix },
@@ -55,15 +71,17 @@ export function languageDestinations(originalPath = '/') {
 }
 
 export function translatedAlternates(originalPath) {
+  const path = originalPath.replace(/\/?$/, '/');
   const supported = ['/', '/seraphine-tbskyen/', '/seraphine-lore-changes/'];
-  return supported.includes(originalPath)
-    ? languageDestinations(originalPath).filter(item => item.code !== 'en-GB')
-    : [];
+  const destinations = languageDestinations(path);
+  if (supported.includes(path)) return destinations.filter(item => item.code !== 'en-GB');
+  return chineseArticleSet.has(path) ? destinations.filter(item => item.code === 'zh-CN') : [];
 }
 
 // Only genuine mapped reading destinations form alternate-language clusters.
 export function hreflangAlternates(originalPath) {
   const path = originalPath.replace(/\/?$/, '/');
-  if (!translatedAlternates(path).length) return [];
-  return [...languageDestinations(path), { code: 'x-default', href: path }];
+  const alternates = translatedAlternates(path);
+  if (!alternates.length) return [];
+  return [{ ...languages[0], href: path }, ...alternates, { code: 'x-default', href: path }];
 }
