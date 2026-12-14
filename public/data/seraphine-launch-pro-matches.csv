@@ -1,0 +1,5 @@
+date,league,team,opponent,player,role,result,duration,kills,deaths,assists,cs_per_min,damage_per_min,kill_participation_pct,source,video
+2021-01-23,LEC,S04,XL,LIMIT,support,loss,41:08,0,4,7,0.8,102,70,https://gol.gg/players/player-matchlist/1833/season-S11/split-Spring/tournament-ALL/,https://www.youtube.com/watch?v=bJjxAhfxvl0
+2021-01-27,LCK,DWG KIA,GEN,BeryL,support,win,26:56,1,0,10,0.9,206,73.3,https://gol.gg/players/player-matchlist/2184/season-ALL/split-ALL/tournament-LCK%20Spring%202021/,
+2021-01-29,LCK,DWG KIA,HLE,BeryL,support,win,29:42,1,4,21,0.8,489,88,https://gol.gg/players/player-matchlist/2184/season-ALL/split-ALL/tournament-LCK%20Spring%202021/,
+2021-01-29,LCS Lock In,C9,100T,Zven,bot carry,loss,31:03,1,2,4,7.2,335,83.3,https://gol.gg/players/player-matchlist/481/season-ALL/split-Spring/tournament-ALL/,https://www.youtube.com/watch?v=LioH_DBOaN8

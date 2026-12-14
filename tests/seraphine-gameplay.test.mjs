@@ -30,7 +30,7 @@ test('unique routes, titles and descriptions; meaningful headings, sources and i
 });
 test('every route is reachable from gameplay directory and hub',()=>{
   const group=researchGroups.find(g=>g.id==='gameplay');assert.ok(group);
-  assert.deepEqual(new Set(group.entries.map(e=>e[0])),new Set(slugs));
+  assert.deepEqual(new Set(group.entries.map(e=>e[0])),new Set([...slugs,'seraphine-gameplay-videos','seraphine-gameplay-statistics']));
   for(const slug of slugs.filter(s=>s!=='seraphine-guide')) assert.ok(pages.get('seraphine-guide').includes(`](/${slug}/)`),slug);
   assert.ok(read('src/pages/seraphine.md').includes('](/seraphine-guide/)'));
   assert.ok(read('src/layouts/SiteLayout.astro').includes("href('seraphine-guide/')"));

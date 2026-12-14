@@ -1,0 +1,39 @@
+---
+import { formatVideoTime, videoLink, recentReplays, getGameplayMedia } from '../data/gameplay-media.mjs';
+interface Props { media: NonNullable<ReturnType<typeof getGameplayMedia>> }
+const { media } = Astro.props;
+---
+<section class="gameplay-media" aria-labelledby="gameplay-media-heading">
+  <h2 id="gameplay-media-heading">{media.gallery ? 'Watch Seraphine gameplay and tutorials' : 'Gameplay screenshots and instructional footage'}</h2>
+  {media.gallery && <p>Original videos from the release period and later coaching. The footage is dated: consult the current gameplay guides for patch 26.24 balance.</p>}
+  {media.gallery && <div class="gameplay-video-grid">
+    {media.videos.map(video => <article id={'video-' + video.id}>
+      <h3>{video.name}</h3>
+      <p>{video.creator} · <time datetime={video.uploadDate}>{video.uploadDate}</time></p>
+      <div class="gameplay-video"><iframe src={video.embedUrl} title={video.name} loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <p>{video.description} <a href={video.watchUrl}>Watch on YouTube</a>.</p>
+      {video.chapters.length > 0 && <ul class="gameplay-chapters">{video.chapters.map(([seconds,label]) => <li><a href={videoLink(video,seconds)}>{formatVideoTime(seconds)} — {label}</a></li>)}</ul>}
+    </article>)}
+  </div>}
+  {media.gallery && <p>For more recent matches, <a href={recentReplays}>Seraphine Challenger Replays</a> includes patch 26.23 footage across roles.</p>}
+  {media.gallery && <h2 id="gameplay-screenshots">Official ability demonstrations and release-era screenshots</h2>}
+  <div class="gameplay-shot-grid">
+    {media.screenshots.map(shot => <figure>
+      <img src={shot.src} alt={shot.alt} loading="lazy" decoding="async" />
+      <figcaption><strong>{shot.title}</strong><br />{shot.caption}<br /><a href={shot.source}>Source: {shot.credit}</a>.</figcaption>
+    </figure>)}
+  </div>
+  {!media.gallery && <p>These are original gameplay demonstration images, not newly captured patch 26.24 matches.</p>}
+  {media.links.length > 0 && <ul>{media.links.map(({video,seconds}) => <li><a href={videoLink(video,seconds)}>{video.name}{seconds > 0 ? ' — ' + formatVideoTime(seconds) : ''}</a> ({video.uploadDate})</li>)}</ul>}
+  <p><a href="/seraphine-gameplay-videos/">Full video and screenshot library</a> · <a href="/seraphine-gameplay-statistics/">Historical gameplay statistics</a> · <a href="/seraphine-guide/">Gameplay guide</a></p>
+</section>
+<style>
+.gameplay-media { margin-block: 2rem; }
+.gameplay-video-grid,.gameplay-shot-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 22rem),1fr)); gap:1.5rem; }
+.gameplay-video-grid article,.gameplay-shot-grid figure { min-width:0; margin:0; }
+.gameplay-video { aspect-ratio:16/9; width:100%; background:#15141c; }
+.gameplay-video iframe { width:100%; height:100%; border:0; }
+.gameplay-shot-grid img { display:block; width:100%; height:auto; border-radius:.4rem; }
+.gameplay-shot-grid figcaption { margin-top:.5rem; }
+.gameplay-chapters { padding-inline-start:1.25rem; }
+</style>

@@ -51,7 +51,9 @@ export const researchGroups = [
     ["seraphine-mastery", "Mastery and replay review"],
     ["seraphine-patch-history", "Gameplay patch history"],
     ["seraphine-streamers", "Streamers and learning resources"],
-    ["seraphine-vs-sona", "Seraphine vs Sona — Sona 2.0 and rework"]
+    ["seraphine-vs-sona", "Seraphine vs Sona — Sona 2.0 and rework"],
+    ["seraphine-gameplay-videos", "Gameplay videos and screenshots"],
+    ["seraphine-gameplay-statistics", "Historical gameplay statistics"]
   ] },
   { title: 'SONGS, gameplay and fanbase', id: 'music', entries: [
     ['seraphine-songs','SONG catalogue'], ['seraphine-champion-theme-song','Champion theme SONG'], ['seraphine-childhood-dreams','Childhood Dreams'], ['seraphine-more','MORE'], ['seraphine-all-the-things-she-said','All the Things She Said'], ['seraphine-pop-stars','POP/STARS'], ['seraphine-made-me-this-way','Made Me This Way'], ['seraphine-heartsong','Heartsong'], ['seraphine-audio','Audio'], ['seraphine-audio-trivia','Audio trivia'], ['seraphine-abilities','Abilities'], ['seraphine-skins','Skins'], ['seraphine-riftbound','Riftbound'], ['seraphine-riftbound-deck','Riftbound deck'], ['seraphine-fanbase','Fanbase'], ['seraphine-kda','K/DA'], ['seraphine-seradotwav','@seradotwav — original social-media campaign'], ['seraphine-wild-rift','Wild Rift'] ] },

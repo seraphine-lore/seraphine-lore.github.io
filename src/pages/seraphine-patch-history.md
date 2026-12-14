@@ -56,6 +56,10 @@ Patch 10.23 made E deal 100% damage to minions at all ranks instead of the earli
 
 Patch 10.24 is a particularly useful system checkpoint: Riot adjusted Moonstone’s healing/ramp, reduced Luden’s and Liandry’s effects, and made Tear easier to stack. It also documented mid cannon-minion changes that were actually implemented in 10.23.
 
+## Historical match statistics and footage
+
+The [historical gameplay statistics archive](/seraphine-gameplay-statistics/) records November 2020 and January 2021 community win-rate snapshots and four sourced January professional matches. Compare their builds and match footage in the [video archive](/seraphine-gameplay-videos/).
+
 ## How to use this archive
 
 When you watch a gameplay video, identify its actual patch rather than inferring it only from the upload date. PBE videos may use unreleased systems; videos can be uploaded after recording. Compare the original tooltip, relevant patch changes and shop rules. Where the source only establishes item availability, do not convert it into a claim of popularity or win rate.

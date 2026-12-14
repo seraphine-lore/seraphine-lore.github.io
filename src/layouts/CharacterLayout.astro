@@ -1,5 +1,8 @@
 ---
 import SiteLayout from './SiteLayout.astro';
+import GameplayMedia from '../components/GameplayMedia.astro';
+import { getGameplayMedia } from '../data/gameplay-media.mjs';
+const gameplay = getGameplayMedia(Astro.url.pathname);
 import '../styles/report.css';
 
 type Heading = { depth: number; slug: string; text: string };
@@ -9,7 +12,7 @@ const { frontmatter, headings = [] } = Astro.props as {
 };
 const sections = headings.filter(heading => heading.depth === 2);
 ---
-<SiteLayout title={frontmatter.title} headline={frontmatter.title} description={frontmatter.description} breadcrumbLabel={frontmatter.h1} citations={frontmatter.citations ?? []} pageType="article">
+<SiteLayout title={frontmatter.title} headline={frontmatter.title} description={frontmatter.description} breadcrumbLabel={frontmatter.h1} citations={frontmatter.citations ?? []} pageType="article" gameplay={gameplay}>
   <header class="simple-hero report-hero">
     <div class="container narrow">
       <p class="eyebrow">{frontmatter.eyebrow ?? 'LEAGUE OF LEGENDS · THE STARRY-EYED SONGSTRESS'}</p>
@@ -23,7 +26,9 @@ const sections = headings.filter(heading => heading.depth === 2);
       <ul>{sections.map(heading => <li><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
     </nav>
     <article class="report-body character-body">
+      {gameplay?.gallery && <GameplayMedia media={gameplay} />}
       <slot />
+      {gameplay && !gameplay.gallery && <GameplayMedia media={gameplay} />}
     </article>
     <div class="report-end-link"><a href="#main">↑ Back to top</a></div>
   </div>

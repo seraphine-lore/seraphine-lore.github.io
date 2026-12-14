@@ -54,6 +54,10 @@ The original gameplay rhythm—aim spells, select Echo and extend R through cham
 2. Know the kit? Work through [combos](/seraphine-combos/), [early game](/seraphine-early-game/) and [teamfights](/seraphine-teamfights/).
 3. Already a main? Review deaths and lost objectives using the [mastery guide](/seraphine-mastery/). Compare builds only after identifying the problem they need to solve.
 
+## Gameplay footage and historical statistics
+
+Watch [original and modern instructional gameplay](/seraphine-gameplay-videos/) with official ability screenshots and chapter links. The [historical gameplay statistics archive](/seraphine-gameplay-statistics/) includes contemporaneous win-rate snapshots, original professional builds and a downloadable match dataset.
+
 ## Explore every gameplay guide
 
 **Learn the champion:** [Beginner guide](/seraphine-beginner-guide/) · [Kit and mechanics](/seraphine-kit/) · [Stage Presence — passive](/seraphine-passive/) · [Encore — ultimate](/seraphine-ultimate/) · [Surround Sound — healing](/seraphine-healing/) · [Ability combos](/seraphine-combos/) · [Practical tips](/seraphine-tips/).

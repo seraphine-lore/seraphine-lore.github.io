@@ -51,6 +51,10 @@ These links are educational resources, not endorsements, exhaustive creator rank
 
 These documented early resources show how people taught Seraphine's gameplay near launch. They do not measure all players or establish historical best builds. Compare each video's shop against 10.23 and subsequent changes, and use 11.2 as the requested cutoff. Avoid treating PBE footage as a live release test.
 
+## Original and modern instructional footage
+
+The [gameplay video library](/seraphine-gameplay-videos/) includes eight embedded videos, original ability screenshots and chapter links for the 2020 guides and 2026 coaching session. Compare actual January 2021 professional games with the [historical statistics archive](/seraphine-gameplay-statistics/).
+
 ## How to learn from a replay instead of copying it
 
 Choose a role and find a replay with a similar opponent. Pause before an important trade or teamfight. Predict the player's next spell, then compare their choice. Write down one decision you can try, such as saving E for a diver or aiming R through a teammate. When the video is from 2020, separate enduring mechanics from outdated damage numbers, runes and item effects. That is more useful than copying a highlight's final build.
