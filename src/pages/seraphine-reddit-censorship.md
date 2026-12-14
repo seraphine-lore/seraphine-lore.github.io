@@ -99,6 +99,8 @@ Criticism of the project should engage with its published sources, methods and c
 
 ## Related evidence
 
+[First lore-related Reddit share — the revived Seraphine controversy](/seraphine-hate-train-revived/) preserves the original post title, engagement snapshot and subsequent link to the Brackern research.
+
 - [Exhibit register and SHA-256 provenance](/OSINT/reddit-censorship/manifest.json)
 - [Reddit moderation research](/seraphine-reddit-shadowban/)
 - [Reddit project showcase and player harassment](/seraphine-reddit-project-showcase/)

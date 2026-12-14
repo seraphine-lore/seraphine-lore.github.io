@@ -1,0 +1,99 @@
+{
+  "captureDate": "2026-12-14",
+  "displayedDeviceTime": "19:21",
+  "subreddit": "r/loreofleague",
+  "sourceUrl": "https://www.reddit.com/r/loreofleague/s/HosB65csuS",
+  "displayedPostAge": "1mo",
+  "exactSubmissionDate": null,
+  "firstLoreShareBasis": "Author identifies this as their first lore-related Reddit submission.",
+  "originals": [
+    {
+      "filename": "1000368323.png",
+      "format": "WEBP",
+      "width": 709,
+      "height": 1536,
+      "sha256": "e2a30c6f8e0d1137f780d11197e3dd52c07dea31728c2b97a76f1313a519848d",
+      "observation": "Original post title and visible opening paragraphs; displayed post age 1mo."
+    },
+    {
+      "filename": "1000368321.png",
+      "format": "WEBP",
+      "width": 709,
+      "height": 1536,
+      "sha256": "5dea76497923f37b030740d050e7b364cf848abdecf95216eb62578fb465d9d3",
+      "observation": "Discussion view showing two distinct deleted/removed comment placeholders, a surviving discussion of pre-Arcane Hextech, and the author’s reply."
+    },
+    {
+      "filename": "1000368320.png",
+      "format": "WEBP",
+      "width": 709,
+      "height": 1536,
+      "sha256": "24003f66caf86f192884d078321a488faeda693a64a4f8b4c0bade7837597470",
+      "observation": "Overlapping view of the same discussion and the author’s reply; not an additional deletion."
+    },
+    {
+      "filename": "1000368324.png",
+      "format": "WEBP",
+      "width": 709,
+      "height": 1536,
+      "sha256": "1a9c682a59401098638e7a52411a3f223fed05deb54f2f5b81ac5b47197fd4b1",
+      "observation": "19:25 device clock; 25.6k displayed post views, two deleted/removed placeholders, surviving Hextech discussion and author’s subsequent reply linking the Brackern article."
+    }
+  ],
+  "notes": [
+    "The source URL could not be retrieved during this review; the supplied captures remain the primary record.",
+    "Two distinct comment placeholders show both Removed and Comment deleted by user; the overlapping screenshot is not a third deletion.",
+    "The capture does not establish when the comments were deleted, their original contents or the reason for deletion."
+  ],
+  "followUpCapture": {
+    "displayedDeviceTime": "19:25",
+    "displayedViews": "25.6k",
+    "displayedReplyAge": "1m",
+    "displayedReplyScore": 1,
+    "authorEvidenceUrl": "https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/",
+    "observation": "The surviving discussion raises broader continuity questions. The two placeholders overlap earlier captures; they are not counted as new deletions. The author’s later response links the Brackern article. Neither the deletion timing relative to earlier evidence nor the reason is visible."
+  },
+  "publicExhibits": [
+    {
+      "filename": "first-lore-post-title.png",
+      "sha256": "3e77966091037de3b54a971263bbda42dc7a96bcd4975d1062e977aaaff4f570",
+      "source": "1000368323.png",
+      "crop": [
+        19,
+        220,
+        687,
+        443
+      ],
+      "width": 668,
+      "height": 223
+    },
+    {
+      "filename": "2026-12-14-first-lore-views-and-deletion.png",
+      "sha256": "862457c55ca9bd1cdac77b5931f44f6af46f67fec2bc18ef5a49f26e22ca96e1",
+      "source": "1000368324.png",
+      "crop": [
+        13,
+        112,
+        690,
+        360
+      ],
+      "changes": "Deleted-account avatar masked; other user content excluded by crop.",
+      "width": 677,
+      "height": 248
+    },
+    {
+      "filename": "2026-12-14-first-lore-evidence-link.png",
+      "sha256": "2536063b89383c2548d52142bb5e25a4116397ee667bafa9394890921c9dde53",
+      "source": "1000368324.png",
+      "crop": [
+        74,
+        963,
+        689,
+        1108
+      ],
+      "changes": "Crop of author’s CTO HAX label and evidence link; surrounding personal remarks and account identifiers excluded.",
+      "width": 615,
+      "height": 145
+    }
+  ]
+}

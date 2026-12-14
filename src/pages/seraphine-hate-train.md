@@ -111,6 +111,8 @@ The archive documents renewed controversy and recurring imagery in 2026. It cann
 
 ## Related research
 
+[Seraphine hate train and lore controversy revived six years later](/seraphine-hate-train-revived/) records my first lore-related Reddit share, the captured discussion and its 25.6k displayed views.
+
 [Seraphine parasocial hatred](/seraphine-parasocial-hatred/) · [Seraphine double standards](/seraphine-double-standards/) · [Seraphine harassment](/seraphine-harassment/) · [Seraphine SEO](/seraphine-seo/) · [Primary-source archive](/primary-source-archive/).
 
 **Research scope:** This synthesis uses the existing dated repository evidence and case studies. No new audience survey, platform analytics, screenshots or external source retrieval were performed for this article. Recorded figures refer to the original captures.
