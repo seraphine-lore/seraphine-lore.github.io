@@ -165,6 +165,10 @@ An evidence-led engineering programme could study reports by game phase and cham
 
 The present register preserves specific accounts. A voluntary, anonymous survey could examine how often harassment occurs, whether players change roles or stop playing, and which controls they find helpful. Participation should never require identifying a suspected offender. The purpose is improved product design and player welfare, not a public list of people to punish.
 
+## 14 December 2026 — project showcase and player harassment
+
+The [Reddit project showcase case study](/seraphine-reddit-project-showcase/) records the author’s clarification about his wife’s sexual harassment and the visible reception of that disclosure.
+
 ## Conclusion — share the stage, not the blame
 
 In the original [Champion Insights](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/), Riot described a design intended to encourage cooperation between players. Seraphine's team-oriented abilities were part of that design. The contrast between the intended cooperative experience and the documented hostility deserves criticism in its own right.

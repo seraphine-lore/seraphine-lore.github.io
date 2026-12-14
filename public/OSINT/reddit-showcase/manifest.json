@@ -1,0 +1,72 @@
+{
+  "caseId": "reddit-showcase-2026-12-14",
+  "captureDate": "2026-12-14",
+  "deviceTime": "17:59",
+  "subreddit": "r/coolgithubprojects",
+  "sourceFilename": "1000368288.png",
+  "originalFormat": "WebP",
+  "originalDimensions": [
+    709,
+    1536
+  ],
+  "originalSha256": "bd1af3ca2fa83546eb49d89110fe69a7dc1cc29fb6ed12e338b3c1b27b396154",
+  "publicExhibits": [
+    {
+      "filename": "2026-12-14-showcase-post-metrics.png",
+      "cropBox": [
+        17,
+        231,
+        699,
+        501
+      ],
+      "sha256": "05549bb99c8345fc8d4341f588deba4ce876d0dbc2c13e79f3712755e2ccde31"
+    },
+    {
+      "filename": "2026-12-14-showcase-comment-score.png",
+      "cropBox": [
+        566,
+        665,
+        676,
+        709
+      ],
+      "sha256": "e5348ccc6710c1a4aeaae63eb5a45cbfceea6ba449d40aab9c82f4884c7afa4e"
+    },
+    {
+      "filename": "2026-12-14-showcase-disclosure.png",
+      "cropBox": [
+        28,
+        785,
+        700,
+        1041
+      ],
+      "sha256": "8c057ce29db6e5a1068ad696a59dbf5e8a398e7c1352280b3216bd2e84a5f73d"
+    }
+  ],
+  "note": "Public exhibits are unmodified pixel crops, omitting account names, avatars and third-party comment text. The original source is preserved separately.",
+  "observations": {
+    "post": {
+      "displayedViews": "1.4k",
+      "displayedScore": 0,
+      "displayedCommentCount": 3,
+      "viewerUpvoteSelected": true
+    },
+    "earlierComment": {
+      "displayedAge": "16h",
+      "displayedScore": 4,
+      "viewerDownvoteSelected": true
+    },
+    "authorDisclosure": {
+      "displayedAge": "4h",
+      "displayedScore": 0,
+      "displayedViews": 2,
+      "viewerUpvoteSelected": true
+    },
+    "authorFollowUp": {
+      "displayedAge": "Now",
+      "displayedScore": 1,
+      "displayedViews": 0
+    },
+    "collapsedRepliesLabel": "1 more reply"
+  },
+  "limitations": "Single capture. Vote identities, individual reasons, exact totals and subsequent scores are not displayed. The collapsed reply and full original post are not visible."
+}
