@@ -10,12 +10,12 @@ test('26 guides have sourced screenshots and dated modern and historical video l
   for(const slug of Object.keys(gameplayRoutes)){
     const media=getGameplayMedia('/seraphine-'+slug+'/');
     assert.equal(media.screenshots.length,1);
-    assert.equal(media.links.length,2);
+    assert.equal(media.links.length,media.replays?.length ? 1 : 2);
     assert.equal(media.videos.length,0);
     assert.ok(media.image.startsWith('https://'));
     assert.equal(media.image,media.screenshots[0].src);
-    assert.ok(media.links[0].video.uploadDate.startsWith('2026'));
-    assert.ok(media.links[1].video.uploadDate<'2021-01-30');
+    if (!media.replays?.length) assert.ok(media.links[0].video.uploadDate.startsWith('2026'));
+    assert.ok(media.links.at(-1).video.uploadDate<'2021-01-30');
   }
 });
 test('gallery contains real source-attributed stills and unique dated video embeds',()=>{
@@ -41,4 +41,12 @@ test('historical match CSV contains four dated source-linked records inside the 
   const rows=readFileSync(new URL('../public/data/seraphine-launch-pro-matches.csv',import.meta.url),'utf8').trim().split('\n').slice(1);
   assert.equal(rows.length,4);
   assert.ok(rows.every(r=>r.slice(0,10)>='2020-10-29'&&r.slice(0,10)<='2021-01-29'&&r.includes('https://gol.gg/')));
+});
+
+test('role-specific replay listings replace generic coaching on lane and matchup guides',()=>{
+  for(const [slug,opponent] of [['mid','Orianna'],['apc','Aurora'],['support','Alistar'],['counters','Braum'],['matchups','Rakan']]){
+    const m=getGameplayMedia('/seraphine-'+slug+'/');
+    assert.ok(m.replays.some(r=>r.title.includes(opponent)&&r.title.includes('26.23')&&r.url.startsWith('https://www.youtube.com/@SeraphineChallengerReplays/search?query=')));
+    assert.equal(m.links.length,1);
+  }
 });

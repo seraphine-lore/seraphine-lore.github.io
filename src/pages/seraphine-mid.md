@@ -42,6 +42,8 @@ Seraphine mid is a ranged farming mage with useful teamfight control. Begin with
 
 Current Q's missing-health damage rules differ from launch: do not assume an injured minion takes the old bonus. Get used to the actual damage of your Q and attacks at different item levels. At objectives, your value comes from being alive to use repeated spells and an extended R.
 
+**Patch 26.24 mid snapshot:** [MetaBot](https://metabot.gg/en/league/champion/Seraphine/build?role=MIDDLE) records 119 Emerald+ games with 53.8% wins on 12 December. Its separate recent pro/Challenger build listing includes Blackfire Torch → Archangel's Staff → Rylai's. Against Orianna, manage the wave outside her ball's threat area and save E for her commitment or allied jungle setup. The replay section below includes a patch 26.23 Master match against Orianna.
+
 ## First three months — 29 October 2020 to 29 January 2021
 
 **Mid lane was Seraphine's original intended position.** Riot's September 2020 roadmap described the forthcoming mid-lane mage. 10.22 introduced her on 29 October. In 10.23, Riot changed Passive/Q scaling and E's minion damage to differentiate mid and support. In 10.25, Riot specifically addressed solo-lane survival against aggressive opponents through improved health growth and personal shielding. The 11.1 January hotfix repaired Q's Tear interaction.

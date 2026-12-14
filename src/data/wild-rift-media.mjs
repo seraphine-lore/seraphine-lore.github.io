@@ -132,6 +132,29 @@ export const wildRiftVideos = [
     "thumbnailUrl": "https://i.ytimg.com/vi/tJqC5eMw8EM/hqdefault.jpg"
   }
 ];
+export const skinShowcases = [
+  {
+    "id": "AsJyNvKwigA",
+    "name": "Mythmaker Seraphine",
+    "description": "In-game skin showcase.",
+    "watchUrl": "https://www.youtube.com/watch?v=AsJyNvKwigA",
+    "thumbnailUrl": "https://i.ytimg.com/vi/AsJyNvKwigA/hqdefault.jpg"
+  },
+  {
+    "id": "jQREhmSLUr4",
+    "name": "Crystal Rose Seraphine",
+    "description": "In-game skin showcase.",
+    "watchUrl": "https://www.youtube.com/watch?v=jQREhmSLUr4",
+    "thumbnailUrl": "https://i.ytimg.com/vi/jQREhmSLUr4/hqdefault.jpg"
+  },
+  {
+    "id": "ntB3St9Rwz8",
+    "name": "Petals of Spring Seraphine",
+    "description": "In-game skin showcase.",
+    "watchUrl": "https://www.youtube.com/watch?v=ntB3St9Rwz8",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ntB3St9Rwz8/hqdefault.jpg"
+  }
+];
 export const wildRiftRoutes = {
   "guide": 0,
   "build": 2,
@@ -157,6 +180,7 @@ export function getWildRiftMedia(pathname) {
   const key = slug.slice('seraphine-wild-rift-'.length);
   if (!Object.hasOwn(wildRiftRoutes,key)) return undefined;
   const video=wildRiftVideos[wildRiftRoutes[key]];
-  return { platform:'mobile', image:video.thumbnailUrl, gallery:key==='videos', videos:key==='videos'?wildRiftVideos:[], preview:video };
+  const showcases = key==='skins' ? skinShowcases : [];
+  return { platform:'mobile', image:showcases[0]?.thumbnailUrl ?? video.thumbnailUrl, gallery:key==='videos', videos:key==='videos'?wildRiftVideos:[], preview:video, showcases };
 }
 export function videoTime(seconds) { return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'); }

@@ -10,6 +10,8 @@ citations:
   - https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/
   - https://www.leagueoflegends.com/en-us/champions/seraphine/
   - https://kpm.gg/lol/champions/seraphine/build
+  - https://metabot.gg/en/league/champion/Seraphine/build
+  - https://developer.riotgames.com/docs/lol#data-dragon
   - https://metabot.gg/en/league/champion/Seraphine/build?role=UTILITY
   - https://metabot.gg/en/league/champion/Seraphine/build?role=MIDDLE
   - https://metabot.gg/en/league/champion/Seraphine/build?role=BOTTOM
@@ -38,7 +40,21 @@ Patch 26.24 build examples by role:
 | Mid | Doran's Ring and potions | Consider Blackfire Torch, Archangel's and Rylai's; choose based on mana, safety and damage | Arcane Comet with Precision; Flash/Teleport |
 | APC | Doran's Ring and potions | Blackfire Torch, Rylai's Crystal Scepter and Imperial Mandate; consider Archangel's | Arcane Comet, Precision; Flash/Teleport or Barrier |
 
-The mid recommendation is illustrative: the reviewed 12 December MetaBot mid snapshot had only 119 Emerald+ games, so its sample is too small to rank a universal best item confidently. The separate bot sample had 489 games and recorded Blackfire, Rylai's and Mandate as common choices. The support dataset is larger and supports Helia as a common purchase. Refresh role and rank filters before using a live build.
+### Ranked results and purchase progression
+
+| Role | Patch 26.24 Emerald+ games | Win rate | Dataset update (UTC) |
+| --- | ---: | ---: | --- |
+| [Support](https://metabot.gg/en/league/champion/Seraphine/build) | 8,075 | 50.8% | 13 Dec 2026 |
+| [Mid](https://metabot.gg/en/league/champion/Seraphine/build?role=MIDDLE) | 119 | 53.8% | 12 Dec 2026 |
+| [APC](https://metabot.gg/en/league/champion/Seraphine/build?role=BOTTOM) | 844 | 48.5% | 13 Dec 2026 |
+
+| Role | Example completed-item progression |
+| --- | --- |
+| Support | <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/6620.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Echoes of Helia → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3158.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Ionian Boots of Lucidity → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/6617.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Moonstone Renewer → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3116.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Rylai's Crystal Scepter |
+| Mid | <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/2503.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Blackfire Torch → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3003.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Archangel's Staff → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3116.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Rylai's Crystal Scepter |
+| APC | <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/2503.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Blackfire Torch → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3116.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Rylai's Crystal Scepter → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/4005.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Imperial Mandate; <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3158.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Ionian Boots of Lucidity and the <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3003.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Archangel's Staff → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3040.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Seraph's Embrace mana route are alternatives according to game state. |
+
+The support progression follows MetaBot's published sequence; Helia was its first item in 59% of games. The mid example is the source's recent pro/Challenger three-item combination, not an optimum inferred from the 119 ranked games. Invade's bot snapshot identifies Blackfire, Rylai's and Mandate as a played core; MetaBot separately records Seraph's among popular later purchases. Buy Tear early if choosing its stacking route. Item artwork: [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon), asset version 16.24.1.
 
 Buy mana components if spell costs are limiting your farm. On support, prioritise affordable protection or control when your carry is threatened.
 
@@ -70,7 +86,8 @@ For the reasoning behind each item see [items](/seraphine-items/); for full rune
 - [Riot — Patch 26.24, 8 December 2026](https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/)
 - [Riot — Seraphine champion profile](https://www.leagueoflegends.com/en-us/champions/seraphine/)
 - [kpm.gg — support build, patch 26.24](https://kpm.gg/lol/champions/seraphine/build)
-- [MetaBot — support build, patch 26.24](https://metabot.gg/en/league/champion/Seraphine/build?role=UTILITY)
+- [MetaBot — updated support build, 13 December 2026](https://metabot.gg/en/league/champion/Seraphine/build)
+- [MetaBot — earlier support build snapshot, 12 December 2026](https://metabot.gg/en/league/champion/Seraphine/build?role=UTILITY)
 - [MetaBot — mid build, patch 26.24](https://metabot.gg/en/league/champion/Seraphine/build?role=MIDDLE)
 - [MetaBot — bot carry build, patch 26.24](https://metabot.gg/en/league/champion/Seraphine/build?role=BOTTOM)
 - [Invade — bot carry data, patch 26.24](https://invade.lol/champions/seraphine/statistics?role=bot)

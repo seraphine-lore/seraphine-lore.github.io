@@ -15,6 +15,7 @@ citations:
   - "https://thegamehaus.com/wild-rift/wild-rift-seraphine-support-build-guide/2020/12/04/"
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-1-1/"
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-3-4/"
+  - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/"
 ---
 
 **Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
@@ -31,7 +32,16 @@ Choose your role before buying items. The support build prioritises protection, 
 
 WildRiftFire's 7.3h support recommendation includes Ionian Boots of Lucidity. SeeMeta's 12 December China Diamond+ data also records Black Mist Scythe with Imperial Mandate and Rylai's as an alternative core. Those are distinct strategies: choose healing when protection matters and control when allies can follow up on your slows and roots.
 
-The 1 December **7.3g** mid snapshot suggests Blackfire Torch, Boots of Mana and Infinity Orb. A comparable APC sample is unavailable.
+### Complete mobile item paths
+
+| Role | Starting item | Example completed inventory |
+| --- | --- | --- |
+| Support — 7.3h | Spectral Sickle | Black Mist Scythe → Ionian Boots of Lucidity → Echoes of Helia → Ardent Censer → Harmonic Echo → Staff of Flowing Water |
+| Mid — 7.3g example, 1 December | Amplifying Tome | Blackfire Torch → Boots of Mana → Infinity Orb → Rabadon's Deathcap → Banshee's Veil → Cryptbloom |
+
+The [support inventory](https://www.wildriftfire.com/guide/seraphine) follows WildRiftFire's 7.3h guide. Spectral Sickle upgrades through the support quest. Replace Staff of Flowing Water with Mikael's Blessing against crowd control, Morellonomicon against healing or Oceanid's Trident against shields. The [mid sequence](https://www.wildriftmeta.com/champions/seraphine/builds/mid/) is the published 7.3g example; a comparable mobile APC sample is unavailable.
+
+Riot's [July 2026 enchantment overhaul](https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/) moved active enchantments from boots into separate items and restricted access by class. Redemption, Locket of the Iron Solari, Seeker's Armguard and Zhonya's Hourglass are examples. Choose an eligible active item in place of another inventory item when its effect is needed; the old boot-enchantment system no longer applies.
 
 ## First three months — October 2020 to January 2021
 
@@ -44,6 +54,8 @@ On a farming role, favour AP and mana when your team lacks damage. Against assas
 See [item decision table](/seraphine-wild-rift-items/), [rune setups](/seraphine-wild-rift-runes/) and [support](/seraphine-wild-rift-support/) for individual choices.
 
 ## Sources and related guides
+
+- [Riot — patch 7.2 enchantment system rework, 3 July 2026](https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/)
 
 - [Riot — Wild Rift Seraphine champion profile](https://wildrift.leagueoflegends.com/en-us/champions/seraphine/)
 - [Riot — patch 7.3h, 9 December 2026](https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/)

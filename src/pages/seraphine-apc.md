@@ -38,6 +38,8 @@ APC means ability-power carry. You occupy the farming bot-lane position rather t
 
 Agree who farms and when to push. Against a traditional marksman, your ranged spells and crowd control are tools, but you still need an answer to sustained damage and an escape path. At champion select, consider whether your team already has a large amount of magic damage.
 
+**Patch 26.24 APC snapshot:** [MetaBot](https://metabot.gg/en/league/champion/Seraphine/build?role=BOTTOM) records 844 Emerald+ games with 48.5% wins on 13 December. Blackfire Torch, Rylai's and Seraph's Embrace are prominent purchases. [Invade](https://invade.lol/champions/seraphine/statistics?role=bot) also records Blackfire → Rylai's → Imperial Mandate as a played core. Against Aurora, avoid chasing into her mobility and keep your farming wave under control while waiting for allied crowd control.
+
 ## First three months — 29 October 2020 to 29 January 2021
 
 The 2020 release kit rewarded nearby allies through Notes, conditional control and R extension. The same mechanics work in a duo lane. 10.23 improved mid-oriented minion damage and scaling, which also matters to a farming bot player, while the new Mythic shop changed mana and damage item options.

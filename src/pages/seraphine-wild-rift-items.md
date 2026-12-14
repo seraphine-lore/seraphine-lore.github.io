@@ -16,6 +16,7 @@ citations:
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-1-1/"
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-3-4/"
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-2-4a/"
+  - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/"
 ---
 
 **Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
@@ -36,7 +37,15 @@ Support Seraphine prioritises healing, shielding and crowd control; farming role
 | Oceanid's Trident | Enemy shielding is a meaningful obstacle. |
 | Mana/AP items and penetration | A farming mage needs waveclear, damage and the ability to keep casting. |
 
-The linked build resources cover the mobile shop and its current item effects.
+### Active items after patch 7.2
+
+Riot's [July 2026 enchantment overhaul](https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/) moved active enchantments from boots into separate items and restricted access by class. Redemption, Locket of the Iron Solari, Seeker's Armguard and Zhonya's Hourglass are examples. Choose an eligible active item in place of another inventory item when its effect is needed; the old boot-enchantment system no longer applies.
+
+| Item | Practical use |
+| --- | --- |
+| Redemption | Area healing during grouped fights. |
+| Locket of the Iron Solari | Protect nearby allies against incoming burst. |
+| Seeker's Armguard / Zhonya's Hourglass | Defensive options for an eligible mage threatened by a dive. |
 
 ## First three months — October 2020 to January 2021
 
@@ -49,6 +58,8 @@ Against healing, consider Morellonomicon; against shielding, Oceanid's Trident. 
 For complete purchase paths, use [Wild Rift build](/seraphine-wild-rift-build/); for the control interaction, read [combos](/seraphine-wild-rift-combos/) and [patch history](/seraphine-wild-rift-patch-history/).
 
 ## Sources and related guides
+
+- [Riot — patch 7.2 enchantment system rework, 3 July 2026](https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/)
 
 - [Riot — Wild Rift Seraphine champion profile](https://wildrift.leagueoflegends.com/en-us/champions/seraphine/)
 - [Riot — patch 7.3h, 9 December 2026](https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/)

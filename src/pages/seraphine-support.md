@@ -40,6 +40,8 @@ Support Seraphine trades with spells, protects allies, sets up control and prepa
 
 Protect the ally able to carry the fight, and cast R or E when teammates can follow up.
 
+**Patch 26.24 support snapshot:** [MetaBot](https://metabot.gg/en/league/champion/Seraphine/build) records 8,075 Emerald+ games with 50.8% wins on 13 December. Helia was the first completed item in 59% of games; the published progression follows with Lucidity boots, Moonstone and Rylai's. Against Alistar or Rakan, keep control available for their engage rather than spending it on low-value poke. Against Braum, wait for his projectile shield to expire before committing Encore.
+
 ## First three months — 29 October 2020 to 29 January 2021
 
 Support was a recognised role from the beginning, even though Riot intended mid first. The November 2020 S10 support guide records double W against poke, ally-extended R and CC follow-up. Riot's 10.23 notes explicitly distinguish support's E-max control from mid's scaling and farming.

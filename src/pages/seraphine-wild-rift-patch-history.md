@@ -20,6 +20,7 @@ citations:
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-1h/"
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3/"
   - "https://www.riftpatchnotes.com/champion/seraphine"
+  - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/"
 ---
 
 **Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
@@ -38,6 +39,7 @@ citations:
 | Aug 2021 · 2.4a | Beat Drop's damage/control order fixed for Rylai's. |
 | Sep 2022 · 3.4 | Support quest items added. |
 | Jun 2026 · 7.1h | W healing and R charm durations increased. |
+| 8 Jul 2026 · 7.2 | Enchantments become standalone active items; access varies by class. |
 | Sep 2026 · 7.3 | Wider ranked, items and map changes. |
 | 9 Dec 2026 · 7.3h | Latest patch at review; no direct Seraphine change listed. |
 
@@ -47,11 +49,15 @@ RiftPatchNotes provides a broader champion-specific change index; Riot's dated n
 
 The 29 October 2020–29 January 2021 archive draws on official launch footage, contemporary build guides and Riot patch notes. The 22–27 October preview predates this period; historical ranked match totals are unavailable.
 
+Riot's [July 2026 enchantment overhaul](https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/) moved active enchantments from boots into separate items and restricted access by class. Redemption, Locket of the Iron Solari, Seeker's Armguard and Zhonya's Hourglass are examples. Choose an eligible active item in place of another inventory item when its effect is needed; the old boot-enchantment system no longer applies.
+
 ## How to use the timeline
 
 If a guide mentions percentage CDR, check whether it predates 1.1. If it includes a support quest item, it belongs to a later period. If it describes Rylai's single-cast root as established behaviour, identify whether it was published after the 2.4a fix. This timeline is the companion to [item history](/seraphine-wild-rift-items/), [platform comparison](/seraphine-wild-rift-vs-pc/) and [statistics](/seraphine-wild-rift-statistics/).
 
 ## Sources and related guides
+
+- [Riot — patch 7.2 enchantment system rework, 3 July 2026](https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/)
 
 - [Riot — Wild Rift Seraphine champion profile](https://wildrift.leagueoflegends.com/en-us/champions/seraphine/)
 - [Riot — patch 7.3h, 9 December 2026](https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/)

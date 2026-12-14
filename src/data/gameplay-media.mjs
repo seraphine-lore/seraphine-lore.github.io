@@ -486,15 +486,96 @@ export const gameplayRoutes = {
   ]
 };
 export const recentReplays = 'https://www.youtube.com/@SeraphineChallengerReplays';
+// Match titles from the replay channel listing, checked 14 December 2026.
+export const replayListings = [
+  {
+    "key": "orianna",
+    "title": "Seraphine Mid vs Orianna - NA Master Patch 26.23",
+    "study": "Wave control and spacing against Orianna."
+  },
+  {
+    "key": "aurora",
+    "title": "Seraphine Bot vs Aurora - EUW Challenger Patch 26.23",
+    "study": "Farming and trading against a mobile ranged opponent."
+  },
+  {
+    "key": "alistar",
+    "title": "Seraphine Support vs Alistar - EUW Grandmaster Patch 26.23",
+    "study": "Spacing against engage and timing defensive control."
+  },
+  {
+    "key": "rakan",
+    "title": "Seraphine Support vs Rakan - KR Grandmaster Patch 26.23",
+    "study": "Positioning when the opponent can close distance quickly."
+  },
+  {
+    "key": "braum",
+    "title": "Seraphine Support vs Braum - TW Challenger Patch 26.23",
+    "study": "Cast selection against projectile interception."
+  }
+];
+const replayRoutes = {
+  "guide": [
+    "orianna",
+    "aurora",
+    "alistar"
+  ],
+  "mid": [
+    "orianna"
+  ],
+  "apc": [
+    "aurora"
+  ],
+  "support": [
+    "alistar",
+    "rakan",
+    "braum"
+  ],
+  "counters": [
+    "alistar",
+    "rakan",
+    "braum"
+  ],
+  "matchups": [
+    "orianna",
+    "aurora",
+    "alistar",
+    "rakan",
+    "braum"
+  ],
+  "early-game": [
+    "orianna",
+    "aurora"
+  ],
+  "teamfights": [
+    "rakan",
+    "braum"
+  ],
+  "mastery": [
+    "orianna",
+    "aurora"
+  ],
+  "streamers": [
+    "orianna",
+    "aurora",
+    "alistar"
+  ]
+};
+export function getReplayListings(slug) {
+  const keys = slug === 'gameplay-videos' ? replayListings.map(r => r.key) : replayRoutes[slug] ?? [];
+  return keys.map(key => replayListings.find(r => r.key === key)).map(r => ({ ...r, url: recentReplays + '/search?query=' + encodeURIComponent(r.title) }));
+}
 export function videoLink(video, seconds = 0) { return video.watchUrl + (seconds ? '&t=' + seconds + 's' : ''); }
 export function formatVideoTime(seconds) { const h = Math.floor(seconds/3600), m = Math.floor(seconds%3600/60), s = String(seconds%60).padStart(2,'0'); return h ? h + ':' + String(m).padStart(2,'0') + ':' + s : m + ':' + s; }
 export function getGameplayMedia(pathname) {
   const slug = pathname.replace(/^\/+|\/+$/g,'').replace(/^seraphine-/,'');
-  if (slug === 'gameplay-videos') return { gallery: true, image: screenshots[0].src, screenshots, videos, links: [] };
+  if (slug === 'gameplay-videos') return { gallery: true, image: screenshots[0].src, screenshots, videos, links: [], replays: getReplayListings(slug) };
   if (slug === 'gameplay-statistics') return { gallery: false, image: screenshots[5].src, screenshots: [screenshots[5]], videos: [], links: [{video: videos[4], seconds: 1857},{video: videos[6],seconds:0}] };
   const entry = gameplayRoutes[slug];
   if (!entry || !pathname.replace(/^\//,'').startsWith('seraphine-')) return undefined;
   const [id, modern, historical, seconds] = entry;
   const shot = screenshots.find(s => s.id === id);
-  return { gallery:false, image:shot.src, screenshots:[shot], videos:[], links:[{video:videos[7],seconds:modern},{video:videos[historical],seconds}] };
+  const replays = getReplayListings(slug);
+  const links = replays.length ? [{video:videos[historical],seconds}] : [{video:videos[7],seconds:modern},{video:videos[historical],seconds}];
+  return { gallery:false, image:shot.src, screenshots:[shot], videos:[], links, replays };
 }

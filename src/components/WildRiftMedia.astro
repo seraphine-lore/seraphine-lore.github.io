@@ -4,9 +4,13 @@ interface Props { media: NonNullable<ReturnType<typeof getWildRiftMedia>> }
 const { media } = Astro.props;
 ---
 <section class="wr-media" aria-labelledby="wr-media-heading">
-  <h2 id="wr-media-heading">{media.gallery ? 'Wild Rift original and later gameplay footage' : 'Related Wild Rift gameplay footage'}</h2>
+  <h2 id="wr-media-heading">{media.gallery ? 'Wild Rift original and later gameplay footage' : media.showcases.length ? 'Individual skin showcases' : 'Related Wild Rift gameplay footage'}</h2>
   <div class="wr-grid">
-  {(media.gallery ? media.videos : [media.preview]).map(video => <article id={'video-'+video.id}>
+  {media.showcases.length > 0 ? media.showcases.map(video => <article id={'video-'+video.id}>
+    <h3>{video.name}</h3>
+    <a href={video.watchUrl}><img src={video.thumbnailUrl} alt={'YouTube preview of '+video.name} loading="lazy" decoding="async" width="480" height="360" /></a>
+    <p><a href={video.watchUrl}>Watch the skin showcase</a>.</p>
+  </article>) : (media.gallery ? media.videos : [media.preview]).map(video => <article id={'video-'+video.id}>
     <h3>{video.name}</h3>
     <p>{video.creator} · <time datetime={video.uploadDate}>{video.uploadDate}</time></p>
     {media.gallery ? <div class="wr-video"><iframe src={video.embedUrl} title={video.name} loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div> : <a href={video.watchUrl}><img src={video.thumbnailUrl} alt={'YouTube preview for '+video.name} loading="lazy" decoding="async" width="480" height="360" /></a>}

@@ -12,6 +12,9 @@ citations:
   - "https://www.youtube.com/watch?v=7ou1SsXl2D4"
   - "https://www.youtube.com/watch?v=Dztyq2ZRAmQ"
   - "https://wiki.leagueoflegends.com/en-us/WR%3ASeraphine"
+  - "https://www.youtube.com/watch?v=AsJyNvKwigA"
+  - "https://www.youtube.com/watch?v=jQREhmSLUr4"
+  - "https://www.youtube.com/watch?v=ntB3St9Rwz8"
 ---
 
 **Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
@@ -39,11 +42,19 @@ Use the official champion profile for the artwork, and the live shop for pricing
 
 The K/DA ALL OUT campaign was part of the original Wild Rift rollout. Riot's event trailer is dated evidence of that mobile campaign. The [Wild Rift pillar](/seraphine-wild-rift/) records the original K/DA rollout and marketing chronology.
 
+## Watch individual Wild Rift skin showcases
+
+Compare the animations, spell effects and appearance of Mythmaker, Crystal Rose and Petals of Spring using the individual video previews below.
+
 ## Compare the two catalogues
 
 Players interested in desktop appearances should consult the separate [PC skin guide](/seraphine-skins/). Explore the [mobile video archive](/seraphine-wild-rift-videos/) for the original champion demonstration. If you are choosing a cosmetic, check the preview for the sound and visual clarity you prefer before purchasing.
 
 ## Sources and related guides
+
+- [Mythmaker Seraphine — in-game showcase](https://www.youtube.com/watch?v=AsJyNvKwigA)
+- [Crystal Rose Seraphine — in-game showcase](https://www.youtube.com/watch?v=jQREhmSLUr4)
+- [Petals of Spring Seraphine — in-game showcase](https://www.youtube.com/watch?v=ntB3St9Rwz8)
 
 - [Riot — Wild Rift Seraphine champion profile](https://wildrift.leagueoflegends.com/en-us/champions/seraphine/)
 - [Riot — patch 7.3h, 9 December 2026](https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/)

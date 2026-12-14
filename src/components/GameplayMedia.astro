@@ -15,7 +15,7 @@ const { media } = Astro.props;
       {video.chapters.length > 0 && <ul class="gameplay-chapters">{video.chapters.map(([seconds,label]) => <li><a href={videoLink(video,seconds)}>{formatVideoTime(seconds)} — {label}</a></li>)}</ul>}
     </article>)}
   </div>}
-  {media.gallery && <p>For more recent matches, <a href={recentReplays}>Seraphine Challenger Replays</a> includes patch 26.23 footage across roles.</p>}
+  {media.replays?.length > 0 && <div><h3>Role-specific replay listings — patch 26.23</h3><ul>{media.replays.map(replay => <li><a href={replay.url}>{replay.title}</a> — {replay.study}</li>)}</ul><p>Match titles from <a href={recentReplays}>Seraphine Challenger Replays</a>. Each link searches the channel for that replay.</p></div>}
   {media.gallery && <h2 id="gameplay-screenshots">Official ability demonstrations and release-era screenshots</h2>}
   <div class="gameplay-shot-grid">
     {media.screenshots.map(shot => <figure>

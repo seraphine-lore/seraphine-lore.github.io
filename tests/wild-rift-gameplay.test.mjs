@@ -58,3 +58,16 @@ test('historical chronology avoids projecting later items, modes or Rylai intera
   const csv=read('public/data/seraphine-wild-rift-statistics.csv').trim().split('\n');
   assert.equal(csv.length,7);assert.ok(csv.slice(1).every(row=>row.includes(',CN,')&&row.startsWith('2026-12-')));
 });
+
+test('mobile guides document the standalone active-item system and skin-specific media',()=>{
+  for(const slug of ['build','items','patch-history','vs-pc']){
+    const page=read('src/pages/seraphine-wild-rift-'+slug+'.md');
+    assert.match(page,/patch-7-2-enchantment-system-rework/);
+    assert.match(page,/7\.2/);
+  }
+  const skins=getWildRiftMedia('/seraphine-wild-rift-skins/');
+  assert.equal(skins.showcases.length,3);
+  assert.equal(skins.image,skins.showcases[0].thumbnailUrl);
+  assert.ok(skins.showcases.every(s=>s.watchUrl.endsWith(s.id)&&s.thumbnailUrl.includes(s.id)));
+  assert.equal(getWildRiftMedia('/seraphine-wild-rift-mid/').showcases.length,0);
+});

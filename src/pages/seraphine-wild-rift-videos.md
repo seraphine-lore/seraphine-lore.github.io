@@ -30,6 +30,10 @@ The April 2021 Po Jelly tutorial covers both mobile roles, abilities, combos, it
 
 NaFi's June 2026 support gameplay and Royal's October 2026 mid gameplay predate patch 7.3h. Compare them with the [current build](/seraphine-wild-rift-build/) and [patch history](/seraphine-wild-rift-patch-history/).
 
+## Skin-specific gameplay previews
+
+The [mobile skin catalogue](/seraphine-wild-rift-skins/) includes individual Mythmaker, Crystal Rose and Petals of Spring showcases.
+
 ## How to watch a replay
 
 Pause before a trade and predict which ability will repeat. Check whether the player manually aims or relies on automatic targeting. When a teamfight starts, trace the initial Encore line and whether it reaches additional champions. Review the reason for the first item purchase; do not automatically copy the shop from a different patch.
