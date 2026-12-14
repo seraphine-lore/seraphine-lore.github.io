@@ -7,6 +7,8 @@ description: "A source-backed guide to Seraphine's origins, empathy, original Br
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
+New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
+
 ## Who is Seraphine?
 
 Seraphine, the Starry-Eyed Songstress, is a musical champion in League of Legends. Her official profile identifies Piltover as her birthplace and Zaun as her parents' place of origin. Her unusual perception of other people's emotions is expressed through music; her performances seek to connect the two cities. She joined the playable roster on 29 October 2020 in patch 10.22.

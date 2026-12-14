@@ -7,6 +7,8 @@ description: "Explore every listed Seraphine skin, K/DA Ultimate forms, Legendar
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
+New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
+
 ## All Seraphine skins in League of Legends
 
 Seraphine's skins offer different visual and musical interpretations of the same champion, from her original Runeterra design to a modern pop musician, a magical heroine and a science-fiction rescue specialist. This guide separates the catalogue facts from the interpretation of each design, and distinguishes official cosmetics from community-made modifications.

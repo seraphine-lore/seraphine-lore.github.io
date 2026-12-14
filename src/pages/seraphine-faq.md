@@ -7,6 +7,8 @@ description: "Direct answers to questions about Seraphine, Skarner, Brackern sou
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
+New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
+
 Direct answers first. Evidence and further reading immediately afterwards. Every answer is visible without opening a disclosure or accordion. For the full claim-by-claim evidence matrix, see [Seraphine Fact Check](/seraphine-fact-check/).
 
 **Jump to:** [Original lore](#original-lore) · [False narratives and community conduct](#false-narratives-and-community-conduct) · [SONG and characterisation](#song-and-characterisation) · [Games and cosmetics](#games-and-cosmetics) · [Corrections and sources](#corrections-and-sources).

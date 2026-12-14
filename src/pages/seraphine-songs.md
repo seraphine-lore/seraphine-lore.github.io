@@ -7,6 +7,8 @@ description: "Explore Seraphine's six core 2020 recordings: Childhood Dreams, PO
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
+New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
+
 ## All Seraphine songs — discography and listening guide
 
 Seraphine's music is part of her identity, both as the Piltovan musician in Runeterra and as an independent artist in the fictional K/DA music universe. This guide connects the six core recordings associated with Riot's 2020 character introduction to their original release sources and our more detailed articles.

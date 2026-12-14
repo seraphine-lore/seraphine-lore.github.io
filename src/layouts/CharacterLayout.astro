@@ -1,0 +1,40 @@
+---
+import SiteLayout from './SiteLayout.astro';
+import '../styles/report.css';
+
+type Heading = { depth: number; slug: string; text: string };
+const { frontmatter, headings = [] } = Astro.props as {
+  frontmatter: { title: string; h1: string; description: string; citations?: string[] };
+  headings?: Heading[];
+};
+const sections = headings.filter(heading => heading.depth === 2);
+---
+<SiteLayout title={frontmatter.title} headline={frontmatter.title} description={frontmatter.description} breadcrumbLabel={frontmatter.h1} citations={frontmatter.citations ?? []} pageType="article">
+  <header class="simple-hero report-hero">
+    <div class="container narrow">
+      <p class="eyebrow">LEAGUE OF LEGENDS · THE STARRY-EYED SONGSTRESS</p>
+      <h1>{frontmatter.h1}</h1>
+      <p>Original lore, SONGS, K/DA, abilities, skins and the story behind the controversy.</p>
+    </div>
+  </header>
+  <div class="container report-shell character-shell">
+    <nav class="character-contents" aria-label="On this page">
+      <h2>Explore Seraphine</h2>
+      <ul>{sections.map(heading => <li><a href={'#' + heading.slug}>{heading.text}</a></li>)}</ul>
+    </nav>
+    <article class="report-body character-body">
+      <slot />
+    </article>
+    <div class="report-end-link"><a href="#main">↑ Back to top</a></div>
+  </div>
+</SiteLayout>
+<style>
+  .character-contents { max-width: 970px; margin: 0 auto 2rem; padding: 1.25rem 1.5rem; border: 1px solid var(--line); border-radius: 12px; }
+  .character-contents h2 { font-size: 1.25rem; margin: 0 0 .75rem; color: var(--gold-pale); }
+  .character-contents ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: .25rem 1rem; margin: 0; padding: 0; list-style: none; }
+  .character-contents a { color: var(--gold-pale); min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: .2em; }
+  .character-body :global(h2:first-child) { margin-top: 1.5rem; }
+  .character-body :global(.character-art) { margin: 1.5rem 0; }
+  .character-body :global(.character-art img) { display: block; width: 100%; height: auto; border-radius: 8px; }
+  .character-body :global(.character-art figcaption) { font-size: .85rem; margin-top: .5rem; color: #b6c2cc; }
+</style>
