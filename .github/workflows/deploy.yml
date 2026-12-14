@@ -31,7 +31,7 @@ jobs:
         uses: withastro/action@v6
         with:
           package-manager: npm
-          build-cmd: node --test tests/*.test.mjs && npm run build && python3 scripts/indexnow.py manifest dist
+          build-cmd: node --test tests/*.test.mjs && python3 -m unittest discover -s tests -p test_sitemaps.py && npm run build && python3 scripts/indexnow.py manifest dist && python3 scripts/sitemaps.py dist
 
   deploy:
     needs: build

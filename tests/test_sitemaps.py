@@ -1,0 +1,81 @@
+import json
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+import xml.etree.ElementTree as ET
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from sitemaps import generate, xml_urls, ORIGIN, NS
+
+
+class SitemapTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.dist = Path(self.tmp.name)
+        self.pages = {}
+
+    def page(self, route, meta="", canonical=None):
+        url = ORIGIN + route
+        path = self.dist / route.lstrip("/") / "index.html"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(
+            f'<html><head><link rel="canonical" href="{canonical or url}">{meta}</head>'
+            '<body><main>Content</main></body></html>', encoding="utf-8")
+        self.pages[url] = "test"
+        return url
+
+    def fixture(self, legacy):
+        (self.dist / "indexnow-manifest.json").write_text(
+            json.dumps({"commit": "test", "pages": self.pages}), encoding="utf-8")
+        (self.dist / "sitemap-index.xml").write_text(
+            f'<sitemapindex xmlns="{NS}"><sitemap><loc>{ORIGIN}/sitemap-0.xml</loc>'
+            '</sitemap></sitemapindex>', encoding="utf-8")
+        root = ET.Element("urlset", xmlns=NS)
+        for url in legacy:
+            ET.SubElement(ET.SubElement(root, "url"), "loc").text = url
+        (self.dist / "sitemap-0.xml").write_bytes(ET.tostring(root))
+
+    def test_formats_match_and_originals_unchanged(self):
+        home = self.page("/")
+        translated = self.page("/pt-br/")
+        article = self.page("/seraphine-guide/")
+        noindex = self.page("/hidden/", '<meta name="robots" content="follow, noindex">')
+        googlebot = self.page("/private/", '<meta name="googlebot" content="none">')
+        redirect = self.page("/old/", '<meta http-equiv="refresh" content="0;url=/">')
+        self.fixture([home, translated, article, noindex, googlebot, redirect, home])
+        originals = {name: (self.dist / name).read_bytes()
+                     for name in ("sitemap-index.xml", "sitemap-0.xml")}
+        expected = sorted([home, translated, article])
+        self.assertEqual(generate(self.dist), expected)
+        self.assertEqual((self.dist / "sitemap.txt").read_text().splitlines(), expected)
+        self.assertEqual(xml_urls(self.dist / "sitemap.xml"), expected)
+        for name, content in originals.items():
+            self.assertEqual((self.dist / name).read_bytes(), content)
+
+    def test_rejects_noncanonical_page(self):
+        home = self.page("/")
+        wrong = self.page("/wrong/", canonical=home)
+        self.fixture([home, wrong])
+        with self.assertRaisesRegex(ValueError, "canonical does not match"):
+            generate(self.dist)
+
+    def test_rejects_offsite_manifest_url(self):
+        home = self.page("/")
+        self.pages["https://example.org/"] = "test"
+        self.fixture([home])
+        with self.assertRaisesRegex(ValueError, "Invalid canonical sitemap URL"):
+            generate(self.dist)
+
+    def test_refuses_overwrite(self):
+        home = self.page("/")
+        self.fixture([home])
+        (self.dist / "sitemap.xml").write_text("existing content")
+        with self.assertRaisesRegex(ValueError, "Refusing to overwrite"):
+            generate(self.dist)
+        self.assertEqual((self.dist / "sitemap.xml").read_text(), "existing content")
+
+
+if __name__ == "__main__":
+    unittest.main()
