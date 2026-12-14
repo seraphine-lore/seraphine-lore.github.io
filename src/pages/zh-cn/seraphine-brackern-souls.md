@@ -19,9 +19,9 @@ original: "/seraphine-brackern-souls/"
 
 ## 2016 年 — 壳人族的生命水晶（namestone）是什么？
 
-[斯卡纳的历史传记（英文）](/skarner-biography/)保存在[2016 年 5 月 12 日的同期档案](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html)中。壳人族的水晶保存祖先的记忆和意识，它们与水晶的联系是自身身份及集体存在不可分割的一部分。人类盗贼发动袭击，从沉睡的壳人族身上取走生命水晶，斯卡纳随后听见亲族的呼唤。
+[斯卡纳的历史传记](/zh-cn/skarner-biography/)保存在[2016 年 5 月 12 日的同期档案](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html)中。壳人族的水晶保存祖先的记忆和意识，它们与水晶的联系是自身身份及集体存在不可分割的一部分。人类盗贼发动袭击，从沉睡的壳人族身上取走生命水晶，斯卡纳随后听见亲族的呼唤。
 
-[DreamSONG（英文）](/skarner-dreamsong/)描绘了人类武器消耗生命水晶并造成伤害的情形。这是某种特定用途可能伤害其中生命的重要证据，但并不证明所有装置的运作方式完全相同，也不是对萨勒芬妮舞台的描述。
+[DreamSONG](/zh-cn/skarner-dreamsong/)描绘了人类武器消耗生命水晶并造成伤害的情形。这是某种特定用途可能伤害其中生命的重要证据，但并不证明所有装置的运作方式完全相同，也不是对萨勒芬妮舞台的描述。
 
 历史版[卡蜜尔传记](https://universe.leagueoflegends.com/en_US/story/champion/camille/)还将壳人族水晶的采集置于皮尔特沃夫更广泛的商业历史中。这一伦理问题早于萨勒芬妮的登场。关于袭击者的身份，参阅[萨勒芬妮杀害了斯卡纳的亲族吗？（英文）](/seraphine-killed-skarners-family/)。
 
@@ -53,7 +53,7 @@ Riot 的[六处传记修订](/zh-cn/seraphine-lore-changes/)改变了水晶说�
 
 评估后来评论时，第三、第五、第六处修订——挽歌、希望听见水晶，以及包容性的结尾动机——尤为重要。它们使“萨勒芬妮对这个意识完全漠不关心”的解读更难成立。
 
-Riot 的[10 月 29 日开发者澄清](https://twitter.com/JeevunSidhu/status/1321936795597066241)保存在[一手资料档案（英文）](/primary-source-archive/)中，并区分了玩家对壳人族灵魂的认知与萨勒芬妮自身的理解，说明了她原本为它们发声的意愿。原始相遇语音仍是可以合理批评的发布内容；参阅[语音证据（英文）](/seraphine-voice-lines/)。
+Riot 的[10 月 29 日开发者澄清](https://twitter.com/JeevunSidhu/status/1321936795597066241)保存在[一手资料档案（英文）](/primary-source-archive/)中，并区分了玩家对壳人族灵魂的认知与萨勒芬妮自身的理解，说明了她原本为它们发声的意愿。原始相遇语音仍是可以合理批评的发布内容；参阅[语音证据](/zh-cn/seraphine-voice-lines/)。
 
 ## Standing Room Only — 水晶是故事的参与者
 

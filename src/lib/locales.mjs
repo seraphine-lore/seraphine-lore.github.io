@@ -40,7 +40,13 @@ export const simplifiedChineseArticles = [
   "/seraphine-champion-biography/",
   "/seraphine-brackern/",
   "/seraphine-brackern-souls/",
-  "/seraphine-hears-the-brackern/"
+  "/seraphine-hears-the-brackern/",
+  "/skarner-biography/",
+  "/seraphine-skarner/",
+  "/seraphine-personality/",
+  "/seraphine-voice-lines/",
+  "/seraphine-empathy/",
+  "/skarner-dreamsong/"
 ];
 const chineseArticleSet = new Set(simplifiedChineseArticles);
 export function simplifiedChineseDestination(originalPath) {

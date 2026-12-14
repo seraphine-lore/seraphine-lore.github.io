@@ -1,6 +1,7 @@
 ---
 import { researchGroups } from '../lib/research-navigation.mjs';
 import { homepageLocales } from '../lib/homepage-locales.mjs';
+import { simplifiedChineseDestination } from '../lib/locales.mjs';
 interface Props { locale?: string }
 const { locale = 'en-GB' } = Astro.props;
 const copy = homepageLocales[locale];
@@ -21,13 +22,13 @@ const localLabels = new Map(selections.flatMap(group => group.slugs).map((slug, 
 <section class="home-research" aria-labelledby="home-research-heading">
   <div class="container">
     <h2 id="home-research-heading">{copy?.heading ?? 'Explore the investigation'}</h2>
-    {copy && <p>{copy.destination}</p>}
+    {copy && <p>{locale === 'zh-CN' ? '已完成的简体中文文章提供中文链接；尚未翻译的文章保留英文原文。' : copy.destination}</p>}
     <div class="home-research-grid">
       {selections.map((group, index) => (
         <section class:list={['home-topic', { 'human-impact': group.id === 'human-impact' }]} aria-labelledby={`home-${group.id}`}>
           <h3 id={`home-${group.id}`}>{copy?.titles[index] ?? group.title}</h3>
           {!copy && <p>{group.description}</p>}
-          <ul>{group.slugs.map(slug => <li><a href={href(slug)} hreflang="en-GB">{localLabels.get(slug) ?? labels.get(slug)}{copy ? " (EN)" : ""}</a></li>)}</ul>
+          <ul>{group.slugs.map(slug => { const translated = locale === 'zh-CN' ? simplifiedChineseDestination(href(slug)) : null; return <li>{translated ? <a href={translated} hreflang="zh-CN">{localLabels.get(slug) ?? labels.get(slug)}</a> : <a href={href(slug)} hreflang="en-GB">{localLabels.get(slug) ?? labels.get(slug)}{copy ? " (EN)" : ""}</a>}</li>; })}</ul>
           <a class="category-link" href={`${href('research')}#${group.id}`} hreflang="en-GB">{copy?.category ?? "All articles in this category"}{copy ? " (EN)" : ""} <span aria-hidden="true">→</span><span class="topic-context">: {copy?.titles[index] ?? group.title}</span></a>
         </section>
       ))}

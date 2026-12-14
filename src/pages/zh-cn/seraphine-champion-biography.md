@@ -52,7 +52,7 @@ Riot 的[官方发布记录](https://www.leagueoflegends.com/en-us/news/tags/ser
 
 [Standing Room Only](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/)于 2020 年 10 月 29 日发布，描绘了萨勒芬妮的情绪困扰、双向聆听及她继续听取水晶歌声的决心。[原始挽歌语音](https://wiki.leagueoflegends.com/en-us/Seraphine/History)表达了壳人族的苦难。[Jeevun Sidhu 的澄清](https://twitter.com/JeevunSidhu/status/1321936795597066241)说明了预期中她为壳人族发声的意愿。
 
-[原始角色塑造（英文）](/seraphine-personality/) · [原始语音（英文）](/seraphine-voice-lines/)。
+[原始角色塑造](/zh-cn/seraphine-personality/) · [原始语音](/zh-cn/seraphine-voice-lines/)。
 
 ## 官方英雄主题曲 — 2020 年 10 月 29 日
 
@@ -75,4 +75,4 @@ Riot 的[官方发布记录](https://www.leagueoflegends.com/en-us/news/tags/ser
 
 ## 延伸阅读
 
-[萨勒芬妮背景故事详解](/zh-cn/seraphine-original-lore/) · [六处传记修订](/zh-cn/seraphine-lore-changes/) · [萨勒芬妮与壳人族](/zh-cn/seraphine-brackern/) · [开发者文章分析（英文）](/seraphine-champion-insights/) · [萨勒芬妮性格（英文）](/seraphine-personality/) · [原始语音（英文）](/seraphine-voice-lines/) · [官方主题曲（英文）](/seraphine-champion-theme-song/) · [短篇故事分析（英文）](/seraphine-standing-room-only/) · [斯卡纳传记（英文）](/skarner-biography/)。
+[萨勒芬妮背景故事详解](/zh-cn/seraphine-original-lore/) · [六处传记修订](/zh-cn/seraphine-lore-changes/) · [萨勒芬妮与壳人族](/zh-cn/seraphine-brackern/) · [开发者文章分析（英文）](/seraphine-champion-insights/) · [萨勒芬妮性格](/zh-cn/seraphine-personality/) · [原始语音](/zh-cn/seraphine-voice-lines/) · [官方主题曲（英文）](/seraphine-champion-theme-song/) · [短篇故事分析（英文）](/seraphine-standing-room-only/) · [斯卡纳传记](/zh-cn/skarner-biography/)。

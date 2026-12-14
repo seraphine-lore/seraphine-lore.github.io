@@ -21,7 +21,7 @@ Riot 于 2020 年 10 月 12 日发布的 [Champion Insights: Seraphine](https://
 
 ## SING、HEAR、SONG、ELEGY — 歌唱、聆听、歌声与挽歌的原始叙事联系
 
-Rayla Heide 2016 年的 [DreamSONG（英文）](/skarner-dreamsong/)描绘了斯卡纳尝试通过歌声向人类传达自己的悲痛。[2016 年 5 月的叙事问答](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html)解释了壳人族通过旋律交流的方式，并指出一位未具名的人类幸存者能够传达斯卡纳的信息。
+Rayla Heide 2016 年的 [DreamSONG](/zh-cn/skarner-dreamsong/)描绘了斯卡纳尝试通过歌声向人类传达自己的悲痛。[2016 年 5 月的叙事问答](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html)解释了壳人族通过旋律交流的方式，并指出一位未具名的人类幸存者能够传达斯卡纳的信息。
 
 四年后，Champion Insights 确立了萨勒芬妮能够听见水晶中意识的能力。她的原始语音通过挽歌表达纪念。[壳人族发声对照分析（英文）](/seraphine-helped-brackern-skarner/)详细探讨了这一主题联系。
 
@@ -64,7 +64,7 @@ Daniel Couts 的[官方短篇故事](https://universe.leagueoflegends.com/en_US/
 
 若主张萨勒芬妮完全掌握观众了解的一切，就必须面对原始开发者说明和后续澄清。**引用灵魂的存在却忽略她理解能力的限度，并不是对叙事的完整审查。**
 
-原始相遇语音仍然可以受到批评；参阅[语音证据（英文）](/seraphine-voice-lines/)。承认 Riot 的叙事存在不一致，并不意味着需要忽略其他已经发布的证据。
+原始相遇语音仍然可以受到批评；参阅[语音证据](/zh-cn/seraphine-voice-lines/)。承认 Riot 的叙事存在不一致，并不意味着需要忽略其他已经发布的证据。
 
 ## 结论 — 萨勒芬妮能听见壳人族吗？
 
