@@ -35,6 +35,60 @@
       "width": 709,
       "height": 782,
       "changes": "Crop and redaction of account identifiers, avatars, author reply and share link. Visible vote values and parent-comment labels unchanged."
+    },
+    {
+      "filename": "2026-12-14-moistcr1tikal-post-removal.webp",
+      "sha256": "dc83ff65138dd308ecf215c075e13d9f56da9eb1e0731355489746de1d05e3fc",
+      "width": 709,
+      "height": 878,
+      "changes": "Lossless crop of decoded original; author account identifier redacted; removal notice and submission retained.",
+      "sourceOriginal": "1000368304.png"
+    },
+    {
+      "filename": "2026-12-14-moistcr1tikal-moderation-reason.webp",
+      "sha256": "cfca153063ffd59a3dca0c23276444a1f1771b7d8a8614e780b6ca83b8560611",
+      "width": 709,
+      "height": 259,
+      "changes": "Lossless crop of decoded original; unrelated comments excluded; collective moderation notice and displayed views retained.",
+      "sourceOriginal": "1000368306.png"
     }
-  ]
+  ],
+  "additionalModerationCase": {
+    "subreddit": "r/moistcr1tikal",
+    "sourceUrl": "https://www.reddit.com/r/moistcr1tikal/s/Ug2KUjfyKj",
+    "captureDate": "2026-12-14",
+    "deviceTimes": [
+      "18:25",
+      "18:26"
+    ],
+    "post": {
+      "title": "Product Engineer needs to share GH project with Charlie. How to get in touch please?",
+      "displayedAge": "12d",
+      "approximateSubmissionDate": "2026-12-02",
+      "flair": "Question",
+      "displayedScore": 0,
+      "displayedComments": 7,
+      "displayedViews": "1.6k",
+      "removalNotice": "Removed by r/moistcr1tikal mods"
+    },
+    "moderation": {
+      "displayedAge": "4d",
+      "approximateCommentDate": "2026-12-10",
+      "pinned": true,
+      "locked": true,
+      "statement": "Spam is against the rules, see rules for more info"
+    },
+    "originals": [
+      {
+        "filename": "1000368304.png",
+        "format": "WebP",
+        "sha256": "ca4b09e6e0661b68e6f00c9c7a9c5819135a21f5ab1bdc052e673341fcc390c1"
+      },
+      {
+        "filename": "1000368306.png",
+        "format": "WebP",
+        "sha256": "b84da9732538f2957cac001c4397aeec526b163a0eb19735b3a94ae9be8dc1ad"
+      }
+    ]
+  }
 }

@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Reddit Censorship — Seraphine Research and Personal Remarks"
 h1: "Reddit censorship — from post filtering to public discourse"
-description: "Dated Reddit evidence of project filtering and a subsequent discussion that shifted from Seraphine research to a personal question."
+description: "Dated Reddit evidence of Seraphine project filtering, moderator spam classification and public discourse about the investigation."
 ---
 
 **HUNTtheTRUTH · Reddit censorship and discourse · 14 December 2026**
@@ -12,6 +12,65 @@ description: "Dated Reddit evidence of project filtering and a subsequent discus
 The earlier [Reddit moderation archive](/seraphine-reddit-shadowban/) records the removal of a GitHub project showcase by Reddit's filters. The [project showcase case study](/seraphine-reddit-project-showcase/) documents a subsequent discussion about the project's human motivation, including sexual harassment of real players.
 
 These incidents raise two connected questions: whether research is allowed to reach an audience, and whether the discussion addresses the evidence once it reaches that audience.
+
+## Approximately 2 December 2026 — a request to contact Charlie removed as spam
+
+[Original Reddit submission](https://www.reddit.com/r/moistcr1tikal/s/Ug2KUjfyKj) · r/moistcr1tikal · screenshots captured on 14 December at 18:25 and 18:26.
+
+I approached the community to ask how to contact Charlie about the self-funded, non-profit engineering project. I explained that the previously published email address was no longer working. I also explicitly asked the moderators to keep an open mind.
+
+The original title was:
+
+> Product Engineer needs to share GH project with Charlie. How to get in touch please?
+
+The post explained:
+
+> This isnt about self promotion, but this product engineering led project is on my profile, nonprofit, paid myself it, multiple engineers etc helped.
+
+And:
+
+> I've had horrendous experience with mods so please keep an open mind
+
+The post also contained a reference to Skarner as meta satire. The visible body contains no direct GitHub link, payment request or advertisement, although it directs readers towards the project on my profile.
+
+<figure>
+  <img src="/OSINT/reddit-censorship/2026-12-14-moistcr1tikal-post-removal.webp" alt="The original request to contact Charlie, with Question flair, score zero, seven comments and an explicit notice that subreddit moderators removed the submission" width="709" height="878" loading="lazy" />
+  <figcaption>18:25 — original post, Question flair, displayed age of 12 days, and the explicit subreddit moderator removal notice. The author's account identifier is redacted.</figcaption>
+</figure>
+
+### The moderator's explanation
+
+The second capture shows 1.6k views and a pinned, locked moderation comment, displayed as four days old:
+
+> Spam is against the rules, see rules for more info
+
+<figure>
+  <img src="/OSINT/reddit-censorship/2026-12-14-moistcr1tikal-moderation-reason.webp" alt="Reddit screenshot showing 1.6 thousand views and the pinned, locked moderator comment citing spam" width="709" height="259" loading="lazy" />
+  <figcaption>18:26 — the collective moderation account cites spam. Unrelated comments are excluded from the crop.</figcaption>
+</figure>
+
+| Evidence | Recorded observation |
+| --- | --- |
+| Post's stated purpose | Request for contact information regarding the engineering project |
+| Displayed post age | 12 days, approximately 2 December 2026 |
+| Flair | Question |
+| Engagement | 1.6k displayed views; score 0; seven comments |
+| Removal attribution | Removed by r/moistcr1tikal mods |
+| Stated reason | Spam |
+| Moderator comment age | Four days, approximately 10 December 2026 |
+| Individual explanation | No specific passage or conduct identified in the visible moderation comment |
+
+### Finding — a generic label is not an adequate explanation
+
+Calling something spam does not explain what made that particular submission spam. The post asked for a way to contact a commentator, disclosed the non-profit nature of the project and explained the failed email attempt. The moderation response supplied no case-specific reasoning.
+
+A community can restrict promotional submissions, including posts directing people to an author's profile. But a meaningful explanation would identify the applicable rule and the conduct that breached it. The screenshots document the decision and its stated category, not the full moderation history or the moderators' private reasoning.
+
+The irony is that the project examines influencer accountability, misinformation, misogyny and online harassment — precisely the sorts of online controversies that motivated me to approach Charlie in the first place. I wanted him to consider the research; the moderation decision is not a response from Charlie himself.
+
+**The distinction matters: the earlier showcase was explicitly removed by Reddit's filters. This submission was explicitly removed by subreddit moderators, with spam cited as the reason.**
+
+The supplied Reddit share URL is retained for readers. The original screenshots remain privately preserved; the published exhibits are lossless crops of their decoded pixels with the specified redaction.
 
 ## 14 December 2026 — the recorded exchange
 

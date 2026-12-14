@@ -27,3 +27,18 @@ test('censorship research is linked in the directory and related articles', () =
     assert.ok(read('src/pages/'+s+'.md').toString('utf8').includes('(/'+slug+'/)'));
   }
 });
+
+test('subreddit moderator removal retains the exact reason and source link', () => {
+  const c=manifest.additionalModerationCase;
+  assert.equal(c.subreddit,'r/moistcr1tikal');
+  assert.deepEqual(c.deviceTimes,['18:25','18:26']);
+  assert.equal(c.post.removalNotice,'Removed by r/moistcr1tikal mods');
+  assert.equal(c.post.displayedViews,'1.6k');
+  assert.equal(c.post.displayedComments,7);
+  assert.equal(c.post.displayedAge,'12d');
+  assert.equal(c.moderation.statement,'Spam is against the rules, see rules for more info');
+  assert.ok(article.includes(c.sourceUrl));
+  assert.ok(article.includes(c.moderation.statement));
+  assert.ok(article.includes(c.post.title));
+  assert.equal(manifest.publicExhibits.length,3);
+});
