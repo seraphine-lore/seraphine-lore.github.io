@@ -55,10 +55,19 @@ jobs:
             fi
           fi
 
-          gh release create "$tag" \
-            --repo "$GITHUB_REPOSITORY" \
-            --target "$revision" \
-            --title "SERAPHINE-LORE $tag" \
-            --generate-notes
+          notes="RELEASE-$tag.md"
+          if [[ -f "$notes" ]]; then
+            gh release create "$tag" \
+              --repo "$GITHUB_REPOSITORY" \
+              --target "$revision" \
+              --title "SERAPHINE-LORE $tag" \
+              --notes-file "$notes"
+          else
+            gh release create "$tag" \
+              --repo "$GITHUB_REPOSITORY" \
+              --target "$revision" \
+              --title "SERAPHINE-LORE $tag" \
+              --generate-notes
+          fi
 
           printf '### Release %s\n\n- Commit: %s\n' "$tag" "$revision" >> "$GITHUB_STEP_SUMMARY"
