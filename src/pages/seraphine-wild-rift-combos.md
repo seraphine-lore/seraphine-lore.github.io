@@ -16,7 +16,7 @@ citations:
   - "https://www.youtube.com/watch?v=PntuncWVMwU"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current combos — patch 7.3h
 
@@ -30,11 +30,11 @@ Numbers refer to Wild Rift ability buttons: 1 High Note, 2 Surround Sound, 3 Bea
 | Teamfight | 4 through an ally → 3 → 1 | Let the team follow up while the enemy is controlled. |
 | Peel | 3 or 4 on the engager, then 2 | Protect the threatened carry instead of chasing a different opponent. |
 
-Rylai's can provide a slow that changes a single Beat Drop into a root. Check the target and the actual damage/control ordering in training. These sequences are options, not fixed scripts: if the first spell misses, reassess before committing more mana.
+Rylai's can provide a slow that changes a single Beat Drop into a root. Check the target and the actual damage/control ordering in training. If the first spell misses, save your remaining mana for a safer follow-up.
 
 ## First three months — October 2020 to January 2021
 
-The original October overview and November skill tutorial show the founding Echo and ally-extension ideas. However, Riot's August 2021 patch 2.4a explicitly fixed the mobile Rylai's and Beat Drop interaction. A combo relying on that item interaction should not be presented as confirmed launch-patch behaviour. KDU's September 2021 tutorial is a useful later demonstration (combo chapter at 3:49), outside the requested three-month window.
+The original October overview and November skill tutorial show the founding Echo and ally-extension ideas. However, Riot's August 2021 patch 2.4a explicitly fixed the mobile Rylai's and Beat Drop interaction. KDU's September 2021 tutorial demonstrates later combos (3:49), after the fix.
 
 ## Practice on mobile
 

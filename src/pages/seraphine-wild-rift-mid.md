@@ -17,19 +17,19 @@ citations:
   - "https://www.youtube.com/watch?v=tJqC5eMw8EM"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current mid lane — patch 7.3h
 
 Mid Seraphine has farming income and is responsible for managing her wave and supplying magic damage. Use a ranged basic attack or a carefully aimed first ability for last hits; avoid spending every spell if the enemy jungler is missing. A prepared repeated third ability gives you a way to defend yourself when an opponent closes the gap.
 
-A 7.3g mid snapshot, dated 1 December, suggests Amplifying Tome into Blackfire Torch, Boots of Mana and Infinity Orb. It also gives Q → E → W as a skill priority. Use this as a candidate, not a verified 7.3h win-rate optimum. Defence or a cheaper useful component can be more important than a predetermined damage item.
+A 7.3g mid snapshot, dated 1 December, suggests Amplifying Tome into Blackfire Torch, Boots of Mana and Infinity Orb. It also gives Q → E → W as a skill priority. This is the 7.3g example; comparable 7.3h mid data is unavailable.
 
 At level 5, look for an Encore through a teammate when rotating to a river fight. Do not give up a full wave and expose your turret for a roam that your team cannot follow. Against assassins, keep a defensive spell ready and avoid standing where a single dash removes your escape route.
 
 ## First three months — October 2020 to January 2021
 
-Riot's mobile overview demonstrates the same ranged area-damage and Echo identity that makes wave management possible. Contemporary mobile sources document damage-oriented builds even for support, including Luden's Echo. That is evidence of the early mobile shop and player strategies, not a measured historical mid win rate. The first official ranked season started 8 January 2021.
+Riot's mobile overview demonstrates the same ranged area-damage and Echo identity that makes wave management possible. Contemporary mobile sources document damage-oriented builds even for support, including Luden's Echo. Archived mobile mid win rates are unavailable. The first official ranked season started 8 January 2021.
 
 ## Mid-lane review checklist
 

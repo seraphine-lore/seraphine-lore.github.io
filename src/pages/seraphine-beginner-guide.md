@@ -41,11 +41,11 @@ For a straightforward support starting point, consider Aery, a support quest ite
 
 A player learning Seraphine in the first three months had the same central abilities to practise. Riot's original rundown introduced the Echo, aimed Q, conditional W, E escalation and extending ultimate. A 1 November 2020 tutorial covered mid and support basics, and Riot clarified the role-specific balancing in 10.23. In 10.25 her self-shield was strengthened to improve solo-lane survival.
 
-The big difference for a new player was the rapid switch from the old October shop to the November Mythic shop. A beginner watching a launch guide today can still learn the original ability ideas but must not copy its shop or numerical cooldowns. The original W heal also increased with ally count, unlike the current rule. Read [patch history](/seraphine-patch-history/) when comparing footage.
+The November Mythic shop replaced the October shop two weeks after release. The original W heal increased with ally count. See [patch history](/seraphine-patch-history/) for the changes when comparing footage.
 
 ## Your first three games
 
-In game one, concentrate on using the correct Echo. In game two, concentrate on not walking into an unwarded area alone. In game three, watch for one safe R extension and one useful defensive W. Don't judge your learning by whether you won these matches. If you have difficulty processing the amount of information on screen, practise a single skill at a time, use the accessibility options available in your client and choose a low-pressure mode.
+In game one, concentrate on using the correct Echo. In game two, concentrate on not walking into an unwarded area alone. In game three, watch for one safe R extension and one useful defensive W. If you have difficulty processing the amount of information on screen, practise a single skill at a time, use the accessibility options available in your client and choose a low-pressure mode.
 
 You can revisit the [accessibility article](/seraphine-accessibility/) for the broader player-experience context.
 

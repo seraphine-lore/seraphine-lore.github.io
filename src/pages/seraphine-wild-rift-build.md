@@ -17,11 +17,11 @@ citations:
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-3-4/"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current build — patch 7.3h
 
-Choose your role before buying items. The support build prioritises protection, repeated utility and a support income item; the mid build spends farming income on mana, damage and penetration. The following paths are starting points, not universal best builds.
+Choose your role before buying items. The support build prioritises protection, repeated utility and a support income item; the mid build spends farming income on mana, damage and penetration.
 
 | Role | Starting direction | Core options | Later decisions |
 | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Choose your role before buying items. The support build prioritises protection, 
 
 WildRiftFire's 7.3h support recommendation includes Ionian Boots of Lucidity. SeeMeta's 12 December China Diamond+ data also records Black Mist Scythe with Imperial Mandate and Rylai's as an alternative core. Those are distinct strategies: choose healing when protection matters and control when allies can follow up on your slows and roots.
 
-The 1 December mid snapshot is from **7.3g**, not a direct measurement of 7.3h. It suggests Blackfire Torch, Boots of Mana and Infinity Orb as a damage direction. Consult the mobile shop before purchasing. APC is a niche adaptation here, not a statistically established top build.
+The 1 December **7.3g** mid snapshot suggests Blackfire Torch, Boots of Mana and Infinity Orb. A comparable APC sample is unavailable.
 
 ## First three months — October 2020 to January 2021
 
@@ -39,7 +39,7 @@ A 4 December support guide documents separate AP, mana-stacking and healing appr
 
 ## Adapt your build in a match
 
-When your team lacks damage and you are farming, favour AP and mana. If an assassin reaches you before you can cast, prioritise survival. As support, don't divert limited gold into a full mage inventory just because the previous game went well. Reassess after each objective fight: did your team need damage, protection or dependable control?
+On a farming role, favour AP and mana when your team lacks damage. Against assassins, prioritise survival. On support, spend limited gold on the protection or control your carry needs.
 
 See [item decision table](/seraphine-wild-rift-items/), [rune setups](/seraphine-wild-rift-runes/) and [support](/seraphine-wild-rift-support/) for individual choices.
 

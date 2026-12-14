@@ -38,7 +38,7 @@ Seraphine is a ranged mage-enchanter whose biggest decisions are which basic abi
 | Mid | Manage waves, survive dives, rotate with priority | Doran's Ring; mana/AP items and appropriate boots | Q first; choose E or W by game state |
 | Bot APC | Farm, provide magic damage and set up allies | Blackfire Torch, Rylai's and situational utility | Q → E → W |
 
-These are examples, not mandatory orders. Current support and APC samples are available in the linked build resources; the mid sample is small. A support who needs peel can choose differently from a farming mage. Start with [kit](/seraphine-kit/), then use the [build guide](/seraphine-build/) and your role page.
+The support and APC builds draw on the linked datasets; the mid sample is small. Start with [kit](/seraphine-kit/), then use the [build guide](/seraphine-build/) and your role page.
 
 In lane, look for safe trades when the opponent spends a key ability. As the map opens, move with allies rather than walking alone into fog. In fights, keep a teammate between you and the enemy front line without standing on top of them. Use Encore when the team can follow up, and keep W ready for real incoming damage.
 
@@ -46,9 +46,9 @@ In lane, look for safe trades when the opponent spends a key ability. As the map
 
 Riot released Seraphine on 29 October 2020 in 10.22 after identifying a mid-lane mage slot in its September roadmap. Her early support adoption was substantial enough that Riot explicitly addressed the role split in 10.23. Passive and Q scaling were changed to reward levels and E became more useful for clearing minions. Patch 10.25 then improved solo-lane durability. The January 2021 11.1 hotfix fixed Q's interaction with Tear stacking; the three-month window ends in 11.2.
 
-The original gameplay rhythm—aim spells, select Echo and extend R through champions—already existed. In 10.22 the shop used season 10 items; 10.23 introduced Mythics and ability haste. A launch guide and a January guide therefore cannot be treated as the same build. The later 13.21 notes independently confirm her initial mid-lane design and subsequent player preference for support.
+The original gameplay rhythm—aim spells, select Echo and extend R through champions—already existed. In 10.22 the shop used season 10 items; 10.23 introduced Mythics and ability haste. The later 13.21 notes independently confirm her initial mid-lane design and subsequent player preference for support.
 
-[Ticanamy's 1 November 2020 tutorial](/seraphine-streamers/) is a useful historical teaching example covering both mid and support, rather than a prescription for today's shop.
+[Ticanamy's 1 November 2020 tutorial](/seraphine-streamers/) covers both mid and support before the Mythic item system.
 
 ## Choose a learning route
 
@@ -74,7 +74,7 @@ Watch [original and modern instructional gameplay](/seraphine-gameplay-videos/) 
 
 ## Which role should I learn first?
 
-Choose support if you enjoy allied utility and vision. Choose mid if you want solo-lane farming and wave management, or APC if you want to farm with a partner. Be transparent with your team about damage composition. No role requires you to stop enjoying the character's musical identity.
+Choose support if you enjoy allied utility and vision. Choose mid if you want solo-lane farming and wave management, or APC if you want to farm with a partner. Be transparent with your team about damage composition.
 
 ## Sources and further reading
 

@@ -39,13 +39,13 @@ Patch 26.18 removed the rank-based reduction in E's base cooldown, leaving it at
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-The early 10.23 design deliberately separated farming Seraphine from support. Riot described higher-level mid players gaining more damage through Passive and Q, with E becoming better at clearing minions. For support, Riot explicitly identified E-max as a route to consistent crowd control. That is evidence of a period design recommendation, not necessarily every player's chosen order.
+The early 10.23 design deliberately separated farming Seraphine from support. Riot described higher-level mid players gaining more damage through Passive and Q, with E becoming better at clearing minions. For support, Riot explicitly identified E-max as a route to consistent crowd control.
 
 10.25 added solo-lane durability through health growth and self-shield rather than a new spell. Compare October footage with the original rundown and November footage with 10.23, then use 11.2 as the January endpoint. Modern Q/W/E and Q/E/W data describe current players, not the first three months.
 
 ## Read the skill order in context
 
-If you max Q but use it only to miss moving targets, extra ranks do not fix your execution. If you choose W-oriented utility but cast W too early, healing and shield value may be wasted. Compare the role's job with your own spell usage. Inspect the client for rank-specific damage, duration, cost and cooldowns instead of copying a sequence without understanding it.
+Max Q when farming or trading is your priority. Choose W-oriented utility for protection and time its shield before damage. Compare the rank-specific damage, duration and cooldowns when choosing your next skill point.
 
 ## Sources and further reading
 

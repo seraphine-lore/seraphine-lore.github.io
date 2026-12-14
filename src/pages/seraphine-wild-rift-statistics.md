@@ -19,11 +19,11 @@ citations:
   - "https://www.youtube.com/watch?v=VPW8fQYU8F0"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current ranked statistics — December 2026
 
-The mobile figures below are snapshots of Chinese-server ranked data reported by specialist sites. They are not worldwide win rates or PC statistics.
+Chinese-server ranked snapshots from Wild Rift Pocket and SeeMeta:
 
 | Date | Rank / role | Win | Pick | Ban | Source |
 | --- | --- | --- | --- | --- | --- |
@@ -34,11 +34,11 @@ The mobile figures below are snapshots of Chinese-server ranked data reported by
 | 12 Dec | Diamond+ support | 49.1% | Not recorded in this snapshot | Not recorded | SeeMeta |
 | 13 Dec | Diamond+ support | 49.5% | 7.5% | Not recorded | Wild Rift Pocket |
 
-The 2 December rows predate 7.3h and the 12–13 December rows follow the 9 December patch publication. Differences can reflect time, rank and the changing population. SeeMeta also records Black Mist Scythe / Echoes of Helia / Ardent Censer at a reported 50.6% win rate in 25.1% of games in its item-core sample. This is observational, not proof that choosing those items causes an improvement.
+The 2 December rows predate 7.3h and the 12–13 December rows follow the 9 December patch publication. SeeMeta also records Black Mist Scythe / Echoes of Helia / Ardent Censer at a reported 50.6% win rate in 25.1% of games in its item-core sample. This is an observed item-core win rate, not a causal estimate.
 
 ## First three months — October 2020 to January 2021
 
-Official 1.0, 1.1 and 2.0 records establish the preview, system changes and first ranked season. A 4 December guide records early player strategies, and the October overview and November tutorial preserve the original kit. A region- and rank-defined mobile win-rate series for this three-month window has not been recovered. No desktop figures are substituted for missing Wild Rift data.
+Official 1.0, 1.1 and 2.0 records establish the preview, system changes and first ranked season. A 4 December guide records early player strategies, and the October overview and November tutorial preserve the original kit. Archived region- and rank-defined mobile win rates for this period are unavailable.
 
 ## Interpret the evidence
 

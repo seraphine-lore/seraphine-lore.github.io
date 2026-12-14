@@ -17,7 +17,7 @@ citations:
   - "https://www.youtube.com/watch?v=VPW8fQYU8F0"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current abilities — patch 7.3h
 
@@ -29,13 +29,13 @@ citations:
 | 3: Beat Drop | Line damage and escalating control based on existing movement impairment. | Coordinate with allied slows and roots. |
 | 4: Encore | Line charm that extends through allied or enemy champions. | Line up an ally between you and opponents. |
 
-The mobile ultimate is first learned at level 5. The champion has four ranks for each basic ability and three for Encore. Use the mobile client for current cooldowns and mana costs; the similar PC names do not imply identical values.
+The mobile ultimate is first learned at level 5. The champion has four ranks for each basic ability and three for Encore. See [Wild Rift vs PC](/seraphine-wild-rift-vs-pc/) for differences between the platforms.
 
 Patch 7.1h raised the second ability's base healing ratio from 5% to 6%, and the ultimate's charm durations to 1.25/1.5/1.75 seconds. Mobile healing and control have not followed the same balance path as PC.
 
 ## First three months — October 2020 to January 2021
 
-The 29 October Champion Overview and November skill tutorial document the original double cast and team-based attack and ultimate mechanics. One important historical distinction is that Riot corrected Beat Drop's ordering with Rylai's in patch 2.4a in August 2021; the later root behaviour should not be attributed to the first three months.
+The 29 October Champion Overview and November skill tutorial document the original double cast and team-based attack and ultimate mechanics. Riot fixed Beat Drop's interaction with Rylai's in patch 2.4a (August 2021), after the launch period.
 
 ## Practice sequence
 

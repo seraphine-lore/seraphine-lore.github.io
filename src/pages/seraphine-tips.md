@@ -43,13 +43,13 @@ See the [kit guide](/seraphine-kit/) for mechanics and [teamfights](/seraphine-t
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-Most of these habits already mattered in October 2020. The November S10 support guide described playing around squishiness, preserving double W against poke, waiting for allied control and extending the ultimate through allies. It also warned against projectile-blocking abilities. These are useful contemporaneous observations, not retrospective descriptions of a modern build.
+Most of these habits already mattered in October 2020. The November S10 support guide described playing around squishiness, preserving double W against poke, waiting for allied control and extending the ultimate through allies. It also warned against projectile-blocking abilities.
 
 Two important differences: after 10.23 E gained full minion damage and Riot adjusted Q/Notes scaling, so using E to farm became more attractive for mid but less desirable when unintentionally pushing a support lane. After 10.25 personal shielding improved for solo play. Launch W healing scaled with allied participation, unlike the modern post-25.19 rule. When watching old footage, check the patch before interpreting an apparent damage or healing discrepancy.
 
 ## A ten-game improvement challenge
 
-Pick two habits: one lane habit and one teamfight habit. For example, count accidental wave pushes on support and missed Echo uses in fights. After each replay, record what happened, whether a different spell would help, and one concrete adjustment. Stop measuring when the habit becomes consistent; move to another skill. The aim is better decisions, not a forced win streak.
+Pick two habits: one lane habit and one teamfight habit. For example, count accidental wave pushes on support and missed Echo uses in fights. After each replay, record what happened, whether a different spell would help, and one concrete adjustment. Once the habit becomes consistent, move to another skill.
 
 ## Sources and further reading
 

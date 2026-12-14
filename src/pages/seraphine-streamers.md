@@ -28,7 +28,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-Use creator guides for decisions and replay explanation, and statistics sites for patch-specific observations. A video title or claimed rank does not independently establish a player's current rank or the effectiveness of a specific build.
+Creator tutorials and patch-specific build resources:
 
 | Resource | What to learn |
 | --- | --- |
@@ -38,7 +38,7 @@ Use creator guides for decisions and replay explanation, and statistics sites fo
 | [Invade — bot](https://invade.lol/champions/seraphine/statistics?role=bot) | Bot carry starting items and purchase paths. |
 | [kpm.gg — support](https://kpm.gg/lol/champions/seraphine/build) | Support rune and item choices. |
 
-These links are educational resources, not endorsements, exhaustive creator rankings or guarantees of present-day streaming availability. Check the patch shown in the footage and whether the creator explains why a decision works.
+Check the patch shown in the footage before copying item choices.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
@@ -49,7 +49,7 @@ These links are educational resources, not endorsements, exhaustive creator rank
 | [November 2020 S10 support guide — MOBAFire](https://www.mobafire.com/league-of-legends/build/november-2020-s10-seraphine-support-guide-583386) | Archived season 10 support advice, including double W, Ashe/Miss Fortune slows and ally-extended R. |
 | [Riot — original abilities rundown](https://www.leagueoflegends.com/en-gb/event/seraphine-abilities-rundown/) | Primary source for the mechanics demonstrated in period content. |
 
-These documented early resources show how people taught Seraphine's gameplay near launch. They do not measure all players or establish historical best builds. Compare each video's shop against 10.23 and subsequent changes, and use 11.2 as the requested cutoff. Avoid treating PBE footage as a live release test.
+The October PBE preview predates release. The November tutorial and guide document early mid and support teaching before the Mythic shop; compare later builds with [patch history](/seraphine-patch-history/).
 
 ## Original and modern instructional footage
 

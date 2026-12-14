@@ -16,11 +16,11 @@ citations:
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-2-0/"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current gameplay — patch 7.3h
 
-Seraphine is a ranged mage-support whose ability choices depend on the team around her. Begin with mid or support, the positions documented in the mobile champion reference. The dragon-lane APC approach is an alternative farming assignment, not a default ranked recommendation.
+Seraphine is a ranged mage-support. Start with mid or support, the roles documented in the mobile champion reference. Dragon-lane APC is an alternative farming role.
 
 Learn to aim skillshots with the ability buttons instead of relying entirely on automatic targeting. Before a fight, prepare the Echo you need: damage with 1, protection with 2, or control with 3. At level 5, Encore becomes a major teamfight tool. Its line can extend through a friendly champion, so you do not need to stand at the front.
 
@@ -28,7 +28,7 @@ During laning, decide whether you are farming or supporting someone else. After 
 
 ## First three months — October 2020 to January 2021
 
-Riot's temporary champion test ran 22–27 October PT, before the regional rollout and K/DA event. The 29 October mobile overview and 17 November skill guide preserve the original ability concept. Patch 1.1 replaced CDR with haste; patch 2.0 introduced the first official ranked season on 8 January. Treat those changes as part of the historical gameplay environment.
+Riot's temporary champion test ran 22–27 October PT, before the regional rollout and K/DA event. The 29 October mobile overview and 17 November skill guide preserve the original ability concept. Patch 1.1 replaced CDR with haste; patch 2.0 introduced the first official ranked season on 8 January.
 
 ## Choose your next guide
 

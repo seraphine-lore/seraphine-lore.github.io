@@ -21,7 +21,7 @@ citations:
 
 ## The first three months: 29 October 2020 – 29 January 2021
 
-Seraphine's original gameplay was not confined to support. The following dated records document her early solo-queue reception, subsequent balance changes and actual professional appearances in support and bot carry. Historical observations must be read in the context of their patch, rather than applied to today's client.
+Seraphine's original gameplay was not confined to support. The following dated records document her early solo-queue reception, subsequent balance changes and actual professional appearances in support and bot carry.
 
 ## Archived solo-queue snapshots
 
@@ -30,7 +30,7 @@ Seraphine's original gameplay was not confined to support. The following dated r
 | 2 November 2020 · 10.22 | 46.24% win rate; approximately 20% role share | 48.35% win rate; approximately 76% role share | Not recorded | [Contemporaneous community transcription of Lolalytics](https://www.reddit.com/r/leagueoflegends/comments/jmmmec) |
 | 22 January 2021 · early 11.2 | Above 55% win rate | Described as among the top two supports | Above 57% win rate | [Contemporaneous community discussion](https://www.reddit.com/r/leagueoflegends/comments/l2c5qb/seraphine_is_currently_holding_a_55_win_rate_for/) |
 
-The November role shares refer to the distribution of Seraphine games reported in the post, not her overall champion pick rate. The original source filters, region, rank range and sample sizes are not preserved in these transcriptions. The January figures are early-patch observations, not the final 11.2 averages. They establish what was being reported at the time, rather than independently reconstructed population estimates.
+The November role shares refer to the distribution of Seraphine games reported in the post, not her overall champion pick rate. The original source filters, region, rank range and sample sizes are not preserved in these transcriptions. The January figures are early-patch observations, not the final 11.2 averages.
 
 Riot developer Reav3 [responded to the November discussion](https://devtrackers.gg/leagueoflegends/p/e62e6eb9-seraphine-as-a-mid-lane-mage-turned-out-exactly-as-people-feared), acknowledging weak mid performance and outlining changes intended to improve her mid-lane waveclear. [Patch 10.23](https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-23-notes/) subsequently changed her scaling and E damage against minions. On 2 February, just outside the three-month window, Riot's [11.3 patch notes](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-11-3-notes/) addressed excessive strength across her roles.
 

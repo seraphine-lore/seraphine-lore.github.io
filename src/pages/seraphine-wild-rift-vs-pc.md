@@ -18,7 +18,7 @@ citations:
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-2-0/"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current mobile versus PC gameplay
 
@@ -34,7 +34,7 @@ Both games express Seraphine's identity through Echo, Notes, protection, area da
 | Healing balance | Riot's 7.1h increased mobile W healing ratio | PC 25.19 removed the nearby-ally healing multiplier |
 | Patches | 7.3h snapshot (9 December 2026) | 26.24 snapshot (8 December 2026) |
 
-When playing mobile, apply the familiar concept of Echo selection rather than copying desktop spell numbers or a PC item build. Confirm mobile values in the current client. Riot's 2.4a fixed mobile Beat Drop's interaction with Rylai's in 2021, illustrating why platform-specific history matters.
+Riot fixed mobile Beat Drop's interaction with Rylai's in patch 2.4a (2021). The platforms share Echo selection, but ability values and item effects differ.
 
 ## First three months — October 2020 to January 2021
 

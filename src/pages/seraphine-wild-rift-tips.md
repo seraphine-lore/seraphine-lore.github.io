@@ -16,7 +16,7 @@ citations:
   - "https://www.youtube.com/watch?v=VCmWx5AlfFA"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current practical tips — patch 7.3h
 
@@ -26,7 +26,7 @@ citations:
 
 **In teamfights:** stay close enough to protect allies, but do not stack directly on the frontline. If enemies are waiting to engage, hold a control spell until the threat appears. When your frontline commits, look for Encore passing through that ally instead of walking forward for a shorter direct cast.
 
-**After a fight:** review your mana and cooldowns before chasing. Move with teammates into areas without vision rather than checking them alone. Use your next reset to buy items that solve the problems you just observed.
+**After a fight:** review your mana and cooldowns before chasing. Move with teammates into areas without vision rather than checking them alone.
 
 ## First three months — October 2020 to January 2021
 
@@ -34,7 +34,7 @@ Early mobile guides already discuss area damage affecting farm, mana pressure an
 
 ## A three-match improvement exercise
 
-In match one, concentrate on Echo selection. In match two, review missed aimed abilities and cast timing. In match three, concentrate on the allied extension of Encore and shielding before damage. Record one improvement opportunity from each replay. Avoid changing build, role and playstyle simultaneously if you want to see what actually helped.
+In match one, concentrate on Echo selection. In match two, review missed aimed abilities and cast timing. In match three, concentrate on the allied extension of Encore and shielding before damage. Record one improvement opportunity from each replay.
 
 [Complete guide](/seraphine-wild-rift-guide/) · [Combos](/seraphine-wild-rift-combos/) · [Replay resources](/seraphine-wild-rift-videos/)
 

@@ -25,7 +25,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-Avoid treating a counter list as a ban order detached from role and sample size. Seraphine is threatened by opponents who force close combat, stop travelling spells or undo poke before it matters.
+Seraphine struggles against opponents who close distance, block projectiles or undo her poke.
 
 | Threat | Examples | What Seraphine can do |
 | --- | --- | --- |
@@ -35,17 +35,17 @@ Avoid treating a counter list as a ban order detached from role and sample size.
 | Long-range pressure | Xerath, Lux | Move unpredictably, avoid overlapping with allies and use safe wave control. |
 | Sustain and protection | Soraka, Lulu | Trade with purpose, coordinate focus and assess anti-heal only against actual healing. |
 
-The patch 26.24 matchup datasets differ by rank and sample. For example, the reviewed MetaBot support snapshot lists Braum as difficult, whereas other matchups vary between providers. No fixed numerical ranking is asserted here. For matchup-specific practice see [matchups](/seraphine-matchups/).
+The patch 26.24 matchup datasets differ by rank and sample. For example, the reviewed MetaBot support snapshot lists Braum as difficult, whereas other matchups vary between providers. For matchup-specific practice see [matchups](/seraphine-matchups/).
 
 ## First three months — 29 October 2020 to 29 January 2021
 
 Riot's December 2020 patch 10.25 explicitly identified Zed, Fizz and Akali as examples of aggressive mid opponents causing problems for Seraphine. Riot increased health growth and strengthened her personal W shield in response. That is primary-source evidence of an early counterplay problem and of the intended solo-lane use.
 
-A November 2020 S10 support guide also warned players about Braum's shield and Yasuo's wind wall, and recommended safer play around enemy cooldowns. Both observations are consistent with her original skillshot-based design. The specific historical win rates of individual opponents were not recovered; do not interpret these examples as a ranked 2020 counter table.
+A November 2020 S10 support guide also warned players about Braum's shield and Yasuo's wind wall, and recommended safer play around enemy cooldowns. Both observations are consistent with her original skillshot-based design. Archived 2020 matchup win rates are unavailable.
 
 ## How to choose your ban
 
-Review your last few losses. Was the deciding problem a particular champion's ability, a wave management mistake, a vision failure or a bad teamfight angle? Ban the matchup you personally cannot yet manage, then practise a plan for the next hardest class of opponents. Against blockers, save Encore until the blocker is unavailable; against assassins, use control defensively. A ban does not replace that skill.
+Review your last few losses. Was the deciding problem a particular champion's ability, a wave management mistake, a vision failure or a bad teamfight angle? Ban the matchup you personally cannot yet manage, then practise a plan for the next hardest class of opponents. Against blockers, save Encore until the blocker is unavailable; against assassins, use control defensively.
 
 ## Sources and further reading
 

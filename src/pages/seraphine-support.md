@@ -38,7 +38,7 @@ Support Seraphine trades with spells, protects allies, sets up control and prepa
 | Partner takes a trade | Use W just before damage and plan the delayed heal if enabled. |
 | Objective is approaching | Set up safe vision with teammates; return before the fight. |
 
-Don't confuse a high assist count with successful decisions. Protect the carry who can actually contribute, and use R or E when someone can follow. A support build with strong utility can outperform a damage-heavy shopping list that leaves the team without protection.
+Protect the ally able to carry the fight, and cast R or E when teammates can follow up.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
@@ -46,7 +46,7 @@ Support was a recognised role from the beginning, even though Riot intended mid 
 
 In 10.22, supports used the old item system, including Spellthief's Edge and options such as Athene's. In 10.23, Moonstone Renewer and Imperial Mandate arrived as alternative Mythics; Staff of Flowing Water was added as a legendary. This introduced materially different enchanter build choices before January 2021. The original Moonstone combat-heal ramp and ally-count W scaling should not be read as current effects. Riot later stated in 13.21 that players had overwhelmingly favoured support despite its performance issues.
 
-In 10.24, Riot adjusted Moonstone’s combat heal and repaired its activation behaviour when an ally was in champion combat. The 10.23 version is not interchangeable with January’s version.
+In 10.24, Riot adjusted Moonstone’s combat heal and repaired its activation behaviour when an ally was in champion combat. The [historical match archive](/seraphine-gameplay-statistics/) records LIMIT on 23 January and BeryL on 27 and 29 January 2021 using Guardian; Moonstone Renewer, Lucidity boots and Shard of True Ice feature in their support inventories.
 
 ## When to play for damage or protection
 

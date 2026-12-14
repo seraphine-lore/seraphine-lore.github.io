@@ -27,7 +27,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-Standard ARAM is a different mode from Summoner's Rift and ARAM: Mayhem. Do not copy a ranked support purchase sequence without considering the single-lane team composition and mode-specific balance. In the reviewed 26.24 ARAM data, Q → E → W and damage-oriented Dark Harvest or Arcane Comet pages are common. Sources differ on the preferred core: kpm.gg lists Malignance, Sorcerer's Shoes, Rylai's and Liandry's; METAsrc highlights Luden's Echo. These are examples from different samples, not conflicting universal rules.
+Standard ARAM is a different mode from Summoner's Rift and ARAM: Mayhem. Do not copy a ranked support purchase sequence without considering the single-lane team composition and mode-specific balance. In the reviewed 26.24 ARAM data, Q → E → W and damage-oriented Dark Harvest or Arcane Comet pages are common. Sources differ on the preferred core: kpm.gg lists Malignance, Sorcerer's Shoes, Rylai's and Liandry's; METAsrc highlights Luden's Echo. The two sites use different samples.
 
 | Team need | Build direction |
 | --- | --- |
@@ -42,7 +42,7 @@ Use R through your own front line, then layer E. Avoid exhausting mana during lo
 
 Seraphine's release kit naturally supported grouped fights: Notes, group W and an ultimate extending through champions. The early ARAM shop initially used season 10 items, then 10.23 introduced the preseason system (and separate ARAM adjustments). In January 2021, players still operated under Mythic item restrictions. The original W heal multiplied with nearby allies, unlike today's W; ARAM's grouped nature makes that an important historical distinction.
 
-No archived first-three-month ARAM build sample or complete mode-specific modifier series was recovered in this pass. The historical comparison is a reconstruction from the launch mechanics and dated system changes, not a claim about a particular 2020 ARAM win rate. See the original 10.23 ARAM section for the period's separate balance rules.
+Archived launch-period ARAM build statistics and the complete modifier series are unavailable. The 10.23 ARAM notes document the mode-specific balance changes.
 
 ## Use the single lane intelligently
 

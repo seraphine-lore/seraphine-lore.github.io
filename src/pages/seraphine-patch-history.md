@@ -31,7 +31,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-This is a selected gameplay chronology, not an exhaustive register of every bugfix. Current reference patch: 26.24, published 8 December 2026.
+Selected champion and system changes through patch 26.24 (8 December 2026).
 
 | Patch | Material change |
 | --- | --- |
@@ -54,9 +54,9 @@ The Echo mechanic and champion-based Encore extension are original features; the
 | January 2021 · 11.1 | Q's Tear stacking bug fixed in a hotfix; Archangel's and Lucidity boots changed. |
 | 20 January 2021 · 11.2 notes | Latest patch inside the 29 January cutoff. |
 
-Patch 10.23 made E deal 100% damage to minions at all ranks instead of the earlier rank-dependent reduced damage. Note AP scaling became level-dependent (6/7/8/9% at levels 1/6/11/16). This supports the stated original mid-lane intention. The 11.3 nerfs arrived after the requested three-month window and must not be retroactively included in January 29 gameplay.
+Patch 10.23 made E deal 100% damage to minions at all ranks instead of the earlier rank-dependent reduced damage. Note AP scaling became level-dependent (6/7/8/9% at levels 1/6/11/16). This supports the stated original mid-lane intention. The 11.3 nerfs followed on 2 February 2021.
 
-Patch 10.24 is a particularly useful system checkpoint: Riot adjusted Moonstone’s healing/ramp, reduced Luden’s and Liandry’s effects, and made Tear easier to stack. It also documented mid cannon-minion changes that were actually implemented in 10.23.
+Patch 10.24 adjusted Moonstone’s healing/ramp, reduced Luden’s and Liandry’s effects, and made Tear easier to stack. It also documented mid cannon-minion changes that were actually implemented in 10.23.
 
 ## Historical match statistics and footage
 

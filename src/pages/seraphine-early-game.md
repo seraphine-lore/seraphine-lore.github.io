@@ -40,13 +40,13 @@ Never automatically shove every wave. Q travels and lands over an area, E moves 
 
 The launch patch's solo-lane wave management differed from patch 10.23, which increased E's minion damage to full damage at every rank while reducing its base damage and changing Q's rank scaling. This gave mid Seraphine more comfortable waveclear. 10.25 then improved survivability against aggressive opponents, adding health growth and a stronger personal W shield.
 
-The first two weeks used season 10 itemisation and cooldown reduction. After 10.23, mana components and ability haste changed purchase timings; the January 11.1 Q/Tear stacking fix also matters for players reconstructing early scaling purchases. The original Q and E damage rules must be consulted for historical last-hit drills, not modern thresholds.
+The first two weeks used season 10 itemisation and cooldown reduction. After 10.23, mana components and ability haste changed purchase timings; the January 11.1 Q/Tear stacking fix also matters for players reconstructing early scaling purchases.
 
 The 10.24 notes document a 10.23 change to mid cannon minions: reduced gold and increased attack speed against towers. They also revised Tear and AP Mythics. The farming economy and item timings changed during the window, not only Seraphine’s Q and E.
 
 ## Replay your first five minutes
 
-For each missed minion or bad trade, label the cause: positioning, timing, mana, wave state or the opponent's cooldown. If you play support, substitute unintended farm damage and lost quest opportunities for raw CS. Check your first recall and ask whether you could have prepared the wave more safely. Pick one correction for the next game, not a rigid farm target that ignores matchup difficulty.
+For each missed minion or bad trade, label the cause: positioning, timing, mana, wave state or the opponent's cooldown. If you play support, substitute unintended farm damage and lost quest opportunities for raw CS. Check your first recall and ask whether you could have prepared the wave more safely. Choose one correction for the next game.
 
 ## Sources and further reading
 

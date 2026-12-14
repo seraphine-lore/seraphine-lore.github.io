@@ -24,7 +24,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-Rylai's Crystal Scepter is a control item whose damaging spell slow can interact with Beat Drop's slow-to-root rule. On PC, the commonly used interaction lets a single E root a target when the item's slow applies in time; an Echo E can provide stronger subsequent control. The outcome still depends on the target being hittable and not protected by immunity, blocking or relevant status effects. Test the interaction in the current client before relying on it in ranked play.
+Rylai's Crystal Scepter is a control item whose damaging spell slow can interact with Beat Drop's slow-to-root rule. On PC, the commonly used interaction lets a single E root a target when the item's slow applies in time; an Echo E can provide stronger subsequent control. Spell shields, projectile blockers and crowd-control immunity can prevent the root or stun.
 
 | Situation | Value of Rylai's |
 | --- | --- |
@@ -37,9 +37,9 @@ Current support and APC data both show Rylai's as a common purchase. It is not m
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-The original October 2020 rundown already defined Beat Drop's conditional control: a slowed opponent could be rooted, and an immobilised opponent could be stunned. Rylai's existed in the launch shop and remained available in the preseason 10.23 item system, so it was a relevant period control option. The dated early patch notes establish the spell and item context, not a measured historical Rylai's pick rate or a frame-by-frame test of every version's effect ordering.
+The original October 2020 rundown already defined Beat Drop's conditional control: a slowed opponent could be rooted, and an immobilised opponent could be stunned. Rylai's existed in the launch shop and remained available in the preseason 10.23 item system, so it was a relevant period control option. The early patch notes establish item availability and the spell rules; archived Rylai's pick rates and exact effect-order tests are unavailable.
 
-10.23 also changed E's base damage and minion damage, while Riot's 26.18 change later made its base cooldown flat across ranks. A current Rylai's purchase should be evaluated using current costs and E timings rather than the original item and spell numbers. Do not confuse PC with the separately patched Wild Rift interaction.
+10.23 also changed E's base damage and minion damage, while Riot's 26.18 change later made its base cooldown flat across ranks. The separately patched mobile interaction is documented in [Wild Rift items](/seraphine-wild-rift-items/).
 
 ## Test before you buy
 

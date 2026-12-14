@@ -15,11 +15,11 @@ citations:
   - "https://www.wildriftmeta.com/champions/seraphine/builds/mid/"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current counterplay — patch 7.3h
 
-Seraphine is vulnerable when opponents reach her before she can establish a safe spell line. Separate the mechanical threat from a statistical counter list. A matchup can be difficult because of range, wave pressure, engage, immunity or sustained damage.
+Seraphine is vulnerable when opponents reach her before she can establish a safe spell line. Range, wave pressure, engage, immunity and sustained damage can all cause problems.
 
 | Threat | Example | Response |
 | --- | --- | --- |
@@ -28,11 +28,11 @@ Seraphine is vulnerable when opponents reach her before she can establish a safe
 | Long-range damage | Lux or Brand | Dodge the important setup spell before committing to a trade. Avoid stacking with allies. |
 | Mobile assassin | Zed or Fizz in mid | Respect their access to your backline; preserve control, defensive choices and a safe retreat. |
 
-These are counterplay examples, not a current ranked ordering. SeeMeta's China Diamond+ 12 December support page identifies Brand, Lux and Yuumi among difficult statistical matchups. Its sampled region and rank should not be confused with a universal personal counter list.
+SeeMeta's 12 December China Diamond+ support data identifies Brand, Lux and Yuumi among difficult matchups.
 
 ## First three months — October 2020 to January 2021
 
-The 4 December guide explicitly warned about using a slow-scaling mana build into Blitzcrank. This is a dated example of adjusting item choices to immediate lane pressure rather than a 2020 matchup win-rate dataset. The champion roster and item system have expanded since the release, so present-day matchup lists must not be projected onto October 2020.
+The 4 December guide explicitly warned about using a slow-scaling mana build into Blitzcrank. The contemporary advice favoured immediate lane survival over slow mana scaling. Archived 2020 matchup win rates are unavailable.
 
 ## Choose one adaptation
 

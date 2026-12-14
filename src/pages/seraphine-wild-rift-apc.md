@@ -17,11 +17,11 @@ citations:
   - "https://seemeta.com/en/wild-rift/champions/seraphine"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current APC approach — patch 7.3h
 
-An APC is an ability-power champion assigned the farming position in the duo lane. It is not synonymous with playing support. A farming Seraphine can use waveclear and spell damage with an allied support, but the current sources primarily document support and mid. There is no sufficient mobile APC sample here to recommend a universal meta build or win rate.
+An APC is an ability-power carry who farms the duo lane with an allied support. Current sources primarily cover support and mid; mobile APC build and win-rate samples are insufficient.
 
 Consider this assignment if your team has enough sustained physical damage and your support understands the plan. A teammate with reliable slows or immobilisation makes the third ability easier to chain. Before entering ranked, test your waveclear, mana and damage against neutral objectives with the current mobile shop.
 
@@ -29,11 +29,11 @@ For items, adapt the farming route in [the mid guide](/seraphine-wild-rift-mid/)
 
 ## First three months — October 2020 to January 2021
 
-Contemporary mobile support advice documents damage and utility build paths, but does not establish a historical mobile APC win rate. The original ability footage demonstrates the area spells and allied interaction that make such a role adaptation possible. The January ranked launch sets the endpoint context; desktop Seraphine APC statistics cannot be relabelled as mobile statistics.
+Contemporary mobile support advice documents damage and utility build paths, but does not establish a historical mobile APC win rate. The original ability footage demonstrates the area spells and allied interaction that make such a role adaptation possible. The first official Wild Rift ranked season began on 8 January 2021.
 
 ## Decide whether the pick fits your team
 
-Ask who will damage objectives, whether the team has physical damage, and whether the opposing duo can punish a low-mobility mage. If the answer is unclear, practise the normal mid or support assignment first. The value of an APC pick depends on the whole draft, not solely the champion's damage on a highlight reel.
+Ask who will damage objectives, whether the team has physical damage, and whether the opposing duo can punish a low-mobility mage.
 
 [Builds](/seraphine-wild-rift-build/) · [Available mobile statistics](/seraphine-wild-rift-statistics/) · [Support role](/seraphine-wild-rift-support/)
 

@@ -18,23 +18,23 @@ citations:
   - "https://www.youtube.com/watch?v=tJqC5eMw8EM"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Watch the original mobile gameplay
 
-The October 2020 official overview and November 2020 skill guide are release-period footage. They demonstrate the original ability identity and touch-oriented presentation without being a current item recommendation. The December 2020 Game Haus article includes actual period build images; its screenshots are available at the original publication linked below.
+The October 2020 official overview and November 2020 skill guide are release-period footage. They show the original abilities and touch controls. The December 2020 Game Haus article includes actual period build images; its screenshots are available at the original publication linked below.
 
 ## Learn from later guides and recent matches
 
 The April 2021 Po Jelly tutorial covers both mobile roles, abilities, combos, items and runes. KDU's September 2021 guide includes a later Rylai's demonstration. Both are outside the first three months, and their shop and balance context is historical.
 
-NaFi's June 2026 support gameplay and Royal's October 2026 mid gameplay are useful modern-era examples, but neither is a verified 7.3h match. Compare them with the [current build](/seraphine-wild-rift-build/) and [patch history](/seraphine-wild-rift-patch-history/).
+NaFi's June 2026 support gameplay and Royal's October 2026 mid gameplay predate patch 7.3h. Compare them with the [current build](/seraphine-wild-rift-build/) and [patch history](/seraphine-wild-rift-patch-history/).
 
 ## How to watch a replay
 
 Pause before a trade and predict which ability will repeat. Check whether the player manually aims or relies on automatic targeting. When a teamfight starts, trace the initial Encore line and whether it reaches additional champions. Review the reason for the first item purchase; do not automatically copy the shop from a different patch.
 
-The screenshots and videos retain their original source attribution. Video cover images are previews, not newly captured in-game screenshots. The mobile [statistics archive](/seraphine-wild-rift-statistics/) distinguishes actual data from tutorial examples.
+Video thumbnails are source previews. For ranked figures, see the mobile [statistics archive](/seraphine-wild-rift-statistics/).
 
 ## Sources and related guides
 

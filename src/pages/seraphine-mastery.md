@@ -25,7 +25,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-Mastery means making the right decision consistently, not simply having a high mastery score. Separate the mistakes you control from the outcomes you cannot control. Review matches by role, patch and opponent class.
+Review matches by role, patch and matchup. Track Echo selection, spell accuracy, positioning and resource management.
 
 | Diagnostic | Evidence to record | Adjustment |
 | --- | --- | --- |
@@ -35,13 +35,13 @@ Mastery means making the right decision consistently, not simply having a high m
 | Farming or support economy | Missed waves or unsafe quest/vision actions | Plan recall and objective arrival. |
 | Item choice | Which item solved the game's actual problem | Compare role and threat, not just final inventory. |
 
-Review a close win and a close loss. A high-damage game can contain preventable positioning mistakes. A low-damage support game may be excellent if protection and crowd control allowed allies to win safely. Use [teamfight](/seraphine-teamfights/) and [early-game](/seraphine-early-game/) drills to target one problem at a time.
+Review a close win and a close loss. Check preventable positioning mistakes in both, as well as the timing of shields and crowd control. Use [teamfight](/seraphine-teamfights/) and [early-game](/seraphine-early-game/) drills to target one problem at a time.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
 The original Echo and Encore mechanics already provided a skill ceiling: choose the repeated spell, aim the skillshots and extend R through allies. November 2020 player advice emphasised using ally control and safe positioning; 10.23 and 10.25 show why historical replay review must distinguish waveclear, scaling and survival changes. A player adapting to the January Mythic shop also needed different item decisions.
 
-For historical practice, compare 10.22 and 10.23 spell patterns without treating raw damage as a comparable score. The original W ally-count multiplier, the old item effects and later healing/ratio changes make a direct numerical performance comparison misleading. Evaluate repeatable decisions such as spell timing and team coordination instead.
+When reviewing 2020 replays, compare spell timing and team coordination. Damage and healing totals depend on the old items, ratios and W ally-count multiplier.
 
 ## A four-session practice cycle
 

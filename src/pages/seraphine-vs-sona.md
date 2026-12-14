@@ -45,7 +45,7 @@ citations:
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-Seraphine launched in 10.22 as a separate champion. She already had Echo and the extending ultimate; Sona did not yet have Accelerando. In 10.23 Riot deliberately changed the mid/support split and the item system. In 10.25 it improved Seraphine's solo-lane durability. Patch 11.1 fixed Q's Tear stacking, and [11.2](https://www.leagueoflegends.com/en-us/news/game-updates/patch-11-2-notes/) was the final patch in the requested period. Sona's 11.16 midscope arrived well after this cutoff. The comparison below separates original mechanics from later additions.
+Seraphine launched in 10.22 as a separate champion. She already had Echo and the extending ultimate; Sona did not yet have Accelerando. In 10.23 Riot deliberately changed the mid/support split and the item system. In 10.25 it improved Seraphine's solo-lane durability. Patch 11.1 fixed Q's Tear stacking; [11.2](https://www.leagueoflegends.com/en-us/news/game-updates/patch-11-2-notes/) was the final patch before 29 January 2021. Sona's 11.16 midscope arrived well after this cutoff. The comparison below separates original mechanics from later additions.
 
 [Return to gameplay hub](/seraphine-guide/) · [Full patch history](/seraphine-patch-history/).
 
@@ -96,7 +96,7 @@ Sona's ability auras also reward proximity to allies. That is a genuine similari
 
 The comparison circulated on 12–13 October 2020, before the live release of Seraphine. [ONE Esports](https://www.oneesports.gg/league-of-legends/heres-how-the-lol-community-is-reacting-to-seraphine/) documented the Sona 2.0 reaction and the developer response. [Dexerto's contemporary coverage](https://www.dexerto.com/league-of-legends/league-of-legends-fans-slam-trash-similarities-between-seraphine-sona-1431262/) reproduced the Sona rework comparison. A [RealSport101 article, originally dated 13 October 2020](https://realsport101.com/article/league-of-legends-seraphine-sona-clone-upgrade-spells-kit-design), goes further, describing the kit as an “exact replica”. The displayed article has since been updated on 23 February 2026, so its current wording should not be assumed to reproduce the original version verbatim.
 
-[GameRiv's 13 October 2020 coverage](https://gameriv.com/riot-defends-seraphine-from-all-the-sona-2-0-hates-stating-people-should-try-out-first-before-judging/) records lead champion producer Ryan “Reav3” Mireles explaining why Seraphine plays differently: aimed spells, repeated casting and the rhythm of sequencing abilities. It also reports the intended mid-lane mage position. The original linked developer comment could not be retrieved directly in this research pass; this is contemporaneous secondary reporting of the developer statement.
+[GameRiv's 13 October 2020 coverage](https://gameriv.com/riot-defends-seraphine-from-all-the-sona-2-0-hates-stating-people-should-try-out-first-before-judging/) records lead champion producer Ryan “Reav3” Mireles explaining why Seraphine plays differently: aimed spells, repeated casting and the rhythm of sequencing abilities. It also reports the intended mid-lane mage position. Source: contemporary GameRiv reporting of the developer comment; the original comment is unavailable in this archive.
 
 | Claim | Cross-examination | Finding |
 | --- | --- | --- |

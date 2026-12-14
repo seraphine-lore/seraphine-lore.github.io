@@ -36,7 +36,7 @@ For support, current data shows Helia and Moonstone as utility options. W-orient
 
 At release, Riot's abilities rundown stated that if Seraphine was already shielded, she could heal nearby allies, with the amount of restoration increasing with nearby allied participation. This was part of the cooperation-focused design described in Champion Insights. 10.25 strengthened the personal W shield to help against aggressive mid opponents; it did not create an unconditional instant heal.
 
-Preseason 10.23 introduced the original Moonstone Renewer with a combat-healing ramp and Staff of Flowing Water with movement speed/AP buffs when healing or shielding allies. Those are historical item effects. The group-count healing multiplier remained part of the early three-month gameplay and was only removed in 25.19, years later. Present-day W should therefore not be demonstrated with the launch formula.
+Preseason 10.23 introduced the original Moonstone Renewer with a combat-healing ramp and Staff of Flowing Water with movement speed/AP buffs when healing or shielding allies. The group-count healing multiplier remained until patch 25.19.
 
 The 10.24 notes revised Moonstone’s original effect: a larger starting heal, lower ramp cap and a bugfix allowing eligible allied combat to trigger it correctly. This is a separate historical item change from the W healing multiplier.
 
@@ -44,7 +44,7 @@ The 10.24 notes revised Moonstone’s original effect: a larger starting heal, l
 
 Before using W, ask whether damage is imminent, who is within reach, whether a shield already exists, and whether you need the Echo for control instead. A perfectly timed single W can prevent a burst while saving the next Echo. Double W becomes valuable when the team needs restoration and you can remain safe. Against anti-heal, shielding and positioning retain value even when restoration is reduced.
 
-For the separate lore connection between W and the Brackern see [Seraphine abilities](/seraphine-abilities/). It is a narrative analysis, not a combat targeting claim.
+For the narrative connection between W and the Brackern, see [Seraphine abilities](/seraphine-abilities/).
 
 ## Sources and further reading
 

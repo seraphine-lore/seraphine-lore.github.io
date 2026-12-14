@@ -24,7 +24,7 @@ citations:
 
 The October 2020 Champion Spotlight and November tutorials preserve the champion's original mid-lane and support design. The January 2021 Cupic replay and the two professional matches illustrate different uses of the same kit: farming mid, protecting a marksman from support, and farming bot as an ability-power carry.
 
-The August 2026 coaching session covers modern decision-making, including enchanter and mage builds, the comparison with Sona, laning and matchups. It predates patch 26.24; use the [current builds](/seraphine-build/) and [item guide](/seraphine-items/) for the latest balance.
+The August 2026 coaching session covers enchanter and mage builds, the comparison with Sona, laning and matchups. For patch 26.24, see [current builds](/seraphine-build/) and the [item guide](/seraphine-items/).
 
 ## Study by topic
 

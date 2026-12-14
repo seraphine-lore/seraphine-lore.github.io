@@ -14,11 +14,11 @@ citations:
   - "https://wiki.leagueoflegends.com/en-us/WR%3ASeraphine"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current official skin catalogue
 
-The mobile champion profile lists the following appearances. This catalogue distinguishes the mobile game from desktop League; it is not a claim that every cosmetic is permanently purchasable.
+The official mobile champion profile lists these appearances:
 
 | Appearance | Theme |
 | --- | --- |
@@ -33,11 +33,11 @@ The mobile champion profile lists the following appearances. This catalogue dist
 | Petals of Spring Seraphine | Petals of Spring |
 | Prestige Petals of Spring Seraphine | Prestige variant |
 
-Use the official champion profile for the artwork, and the live shop for pricing, rarity, regional availability and event acquisition rules. Desktop skin prices and the PC K/DA Ultimate form system are not evidence for the mobile skin product. Cosmetics have different audio and visual effects but do not imply a different standard champion kit.
+Use the official champion profile for the artwork, and the live shop for pricing, rarity, regional availability and event acquisition rules. Mobile prices and acquisition rules differ from PC, including K/DA ALL OUT. Cosmetics change audio and visuals, not the standard champion kit.
 
 ## First three months — October 2020 to January 2021
 
-The K/DA ALL OUT campaign was part of the original Wild Rift rollout. Riot's event trailer is dated evidence of that mobile campaign. The current catalogue is not a launch catalogue: do not attribute later themes to the original 2020 shop merely because they are present today. The release and marketing history remains preserved in the [Wild Rift pillar](/seraphine-wild-rift/).
+The K/DA ALL OUT campaign was part of the original Wild Rift rollout. Riot's event trailer is dated evidence of that mobile campaign. The [Wild Rift pillar](/seraphine-wild-rift/) records the original K/DA rollout and marketing chronology.
 
 ## Compare the two catalogues
 

@@ -36,13 +36,13 @@ Before a fight, identify your team's main threat and vulnerable carry. Stand whe
 | Extended fight | Track Echo, cooldowns and Notes; reposition between casts. |
 | Fight lost | Retreat with surviving teammates; do not chase a lost objective alone. |
 
-W healing no longer has the old ally-count multiplier, but a well-positioned cast can still help several champions. Q damage and E frequency were adjusted in 2026, so a successful teamfight is about good spell choice and follow-up rather than copying old damage thresholds.
+W healing no longer has the old ally-count multiplier, but a well-positioned cast can still help several champions. Q damage and E cooldown changed in 2026; see [patch history](/seraphine-patch-history/).
 
 ## First three months — 29 October 2020 to 29 January 2021
 
 Cooperative teamfighting is part of the original design, not an accident of subsequent support play. Riot's launch article described Encore extending through any champion and the original W heal benefiting from a nearby group. The November S10 support guide describes aiming R through teammates and following with E/Q. A mid Seraphine in October could therefore bring allied utility without having been designed exclusively as a support.
 
-From 10.23 onward, Mythic options introduced new ways to specialise in damage or allied utility. In December 10.25 the stronger personal shield improved solo survivability. The January window still used the original group-scaled W; 25.19 eventually removed the per-target ally-count multiplier. Present-day teamfight positioning should not encourage unsafe stacking simply to imitate an obsolete formula.
+From 10.23 onward, Mythic options introduced new ways to specialise in damage or allied utility. In December 10.25 the stronger personal shield improved solo survivability. The January window still used the original group-scaled W; 25.19 eventually removed the per-target ally-count multiplier.
 
 ## Review one objective fight
 

@@ -18,11 +18,11 @@ citations:
   - "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-2-4a/"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current items — patch 7.3h
 
-An item is good when it solves a problem in your current role. Support Seraphine can convert gold into healing, shielding or crowd control; a farming Seraphine can afford more spell damage.
+Support Seraphine prioritises healing, shielding and crowd control; farming roles can invest more in spell damage.
 
 | Item or category | When to consider it |
 | --- | --- |
@@ -36,15 +36,15 @@ An item is good when it solves a problem in your current role. Support Seraphine
 | Oceanid's Trident | Enemy shielding is a meaningful obstacle. |
 | Mana/AP items and penetration | A farming mage needs waveclear, damage and the ability to keep casting. |
 
-The item suggestions come from the linked current build resources; read the in-client tooltips for live prices and effects. Do not use PC item costs or PC support quest names for Wild Rift.
+The linked build resources cover the mobile shop and its current item effects.
 
 ## First three months — October 2020 to January 2021
 
-The 4 December 2020 guide contains build screenshots and documents both Luden's Echo and Harmonic Echo, plus the then-available Awakened Soul Stealer. This was before the December ability-haste conversion. Riot's patch 3.4 introduced modern support quest items much later. An additional mobile-specific distinction is the patch 2.4a fix that made Rylai's slow correctly turn Beat Drop into a root; don't retroactively apply that fix to the launch patch.
+The 4 December 2020 guide contains build screenshots and documents both Luden's Echo and Harmonic Echo, plus the then-available Awakened Soul Stealer. This was before the December ability-haste conversion. Riot's patch 3.4 introduced modern support quest items much later. Patch 2.4a later fixed Rylai's interaction with Beat Drop, allowing the item's slow to turn a single cast into a root.
 
 ## Purchase checklist
 
-Ask whether you are expected to farm. Check opponents' healing, shielding and burst. Consider whether your existing mana and haste are adequate. Buy the component you can afford without missing a useful reset, then choose boots based on threats. A support should not blindly copy a mid full-build screenshot.
+Against healing, consider Morellonomicon; against shielding, Oceanid's Trident. On farming roles, prioritise mana when clearing waves is expensive. On support, buy affordable utility and choose boots for the lane threats.
 
 For complete purchase paths, use [Wild Rift build](/seraphine-wild-rift-build/); for the control interaction, read [combos](/seraphine-wild-rift-combos/) and [patch history](/seraphine-wild-rift-patch-history/).
 

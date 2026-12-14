@@ -30,7 +30,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-Use these 26.24 templates as starting points. They reflect the reviewed patch data, not a claim that one completed build wins every match.
+Patch 26.24 build examples by role:
 
 | Role | Start | Item direction | Runes / spells |
 | --- | --- | --- | --- |
@@ -40,11 +40,11 @@ Use these 26.24 templates as starting points. They reflect the reviewed patch da
 
 The mid recommendation is illustrative: the reviewed 12 December MetaBot mid snapshot had only 119 Emerald+ games, so its sample is too small to rank a universal best item confidently. The separate bot sample had 489 games and recorded Blackfire, Rylai's and Mandate as common choices. The support dataset is larger and supports Helia as a common purchase. Refresh role and rank filters before using a live build.
 
-Buy components on the gold you actually have. Choose early mana if you cannot farm consistently; choose safety or utility when a threatened carry needs help. A completed six-slot build is not the normal endpoint of every support match.
+Buy mana components if spell costs are limiting your farm. On support, prioritise affordable protection or control when your carry is threatened.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-At launch (10.22) the old shop contained items such as Luden's Echo, Athene's Unholy Grail and the original Archangel's line. A period-appropriate example is a mage with Doran's Ring and a mana/AP core, or a support with Spellthief's Edge and an enchanter core. These are reconstructed options, not verified historical pick-rate leaders.
+At launch (10.22) the old shop contained items such as Luden's Echo, Athene's Unholy Grail and the original Archangel's line. A period-appropriate example is a mage with Doran's Ring and a mana/AP core, or a support with Spellthief's Edge and an enchanter core.
 
 Patch 10.23 introduced a new one-Mythic system: choose between damage/mana options such as Luden's Tempest or Liandry's Anguish, or utility options such as Moonstone Renewer or Imperial Mandate. Staff of Flowing Water became a new allied-buff item. The old Athene's was removed; the new Seraph's Embrace lost its old active shield. In 11.1 Riot changed Archangel's recipe and stats, buffed Lucidity boots and fixed Q Tear stacking. Read the shop section of the original patch notes for the exact period values.
 
@@ -54,15 +54,13 @@ Patch 10.23 introduced a new one-Mythic system: choose between damage/mana optio
 | Support | Spellthief's Edge → Athene's Unholy Grail → situational protection | Spellthief's Edge → Moonstone Renewer **or** Imperial Mandate → Staff of Flowing Water or situational utility |
 | Bot APC | Doran's Ring and a mana/AP core | One mage or utility Mythic, then mana/control items appropriate to the team |
 
-These are reconstructed legal period examples rather than verified most-played builds; confirm the exact item effects and costs for the specific sub-patch. A current build might reuse an old name without reusing the old effect.
-
-The modern Helia/Blackfire templates must never be labelled as October 2020 builds. Similar item names may conceal entirely different effects.
+Historical examples use items available in the period; archived build pick rates are unavailable.
 
 On 23 November, the 10.24 notes reduced Luden’s burst and movement-speed effects, reduced Liandry’s damage scaling, revised Moonstone’s heal and improved Tear stacking. In other words, even two early Mythic-era builds can differ substantially.
 
 ## A build decision before your first recall
 
-Ask what is stopping you from performing your job: mana, survival, lack of control, or damage. Buy for that failure mode. If an ally already supplies reliable slows, Rylai's may be less urgent. If the enemy has strong healing, coordinate anti-heal instead of duplicating expensive purchases. If the enemy can reach you freely, prioritise a useful defensive purchase and safer positioning.
+Prioritise mana if you run out while clearing waves. If an ally already supplies reliable slows, Rylai's may be less urgent. If the enemy has strong healing, coordinate anti-heal instead of duplicating expensive purchases. If the enemy can reach you freely, prioritise a useful defensive purchase and safer positioning.
 
 For the reasoning behind each item see [items](/seraphine-items/); for full rune pages see [runes](/seraphine-runes/).
 

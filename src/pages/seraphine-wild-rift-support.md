@@ -17,7 +17,7 @@ citations:
   - "https://www.youtube.com/watch?v=VCmWx5AlfFA"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current support — patch 7.3h
 
@@ -30,15 +30,15 @@ Start with the appropriate support income item and play alongside your farming p
 | Ally is farming safely | Avoid clearing the wave without agreement. |
 | Objective teamfight | Position within reach of teammates but outside enemy initiation range. |
 
-The 12 December China Diamond+ snapshot records multiple support cores. Do not treat the most-played combination as the best possible choice for every match. Aery and protection runes are a sensible place to begin; adjust your second summoner spell to your carry and enemy lane.
+The 12 December China Diamond+ snapshot records multiple support cores. Aery and protection runes are a sensible place to begin; adjust your second summoner spell to your carry and enemy lane.
 
 ## First three months — October 2020 to January 2021
 
-The 4 December 2020 support guide distinguishes a damage setup, a mana-stacking route and a healing route. It discusses mana pressure and the risk of taking a carry's minions with area damage. The modern quest items arrived with patch 3.4, so early mobile support resource management was different. Riot's January ranked launch also means the early competitive environment was still developing.
+The 4 December 2020 support guide distinguishes a damage setup, a mana-stacking route and a healing route. It discusses mana pressure and the risk of taking a carry's minions with area damage. The modern quest items arrived with patch 3.4, so early mobile support resource management was different. The first official ranked season began on 8 January 2021.
 
 ## Play the role, not just the champion
 
-Track the ally who is best positioned to carry the next fight. Save your ultimate to protect that player or catch enemies when the team can follow. Healing after allies have moved out of range does little. On the next replay, check whether your shield arrived in time, whether you could have used a safer cast line and whether your support item generated value without exposing you.
+Track the ally who is best positioned to carry the next fight. Save your ultimate to protect that player or catch enemies when the team can follow. Stay within W range until the delayed heal lands. On the next replay, check whether your shield arrived in time, whether you could have used a safer cast line and whether your support item generated value without exposing you.
 
 [Build paths](/seraphine-wild-rift-build/) · [Runes](/seraphine-wild-rift-runes/) · [Counterplay](/seraphine-wild-rift-counters/)
 

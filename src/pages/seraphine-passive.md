@@ -30,13 +30,13 @@ Stage Presence has two related but distinct components. Echo repeats every third
 | Protect/heal nearby allies | W | Damage or crowd control may be less immediate. |
 | Lock down a target | E | Both waves must connect or your control chain may fail. |
 
-Spend Notes when the extended attack is safe, not because an indicator tells you they are available. In a teamfight, keep track of the next basic cast as allies move and the fight changes. With no mana, the perfect Echo sequence is unusable.
+Spend Notes when the extended attack is safe, not because an indicator tells you they are available. In a teamfight, keep track of the next basic cast as allies move and the fight changes.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-Riot's launch rundown already described the third-cast Echo and Notes generated near allies. Patch 10.23 then replaced the original flat 7.5% AP ratio per Note with level-based 6/7/8/9% AP scaling, part of the attempt to reward higher-level mid players. This is a precise example of balance changing without replacing the passive's identity.
+Riot's launch rundown already described the third-cast Echo and Notes generated near allies. Patch 10.23 then replaced the original flat 7.5% AP ratio per Note with level-based 6/7/8/9% AP scaling, part of the attempt to reward higher-level mid players.
 
-The first three months end before 11.3, which subsequently reduced Note base damage. Distinguish the launch ratio, the 10.23 values and later tuning when reading old tooltips. The present passive retains the central sequencing decision, but historical damage values should not be inserted into modern combo calculations.
+Patch 11.3, after the three-month period, reduced Note base damage.
 
 ## Echo management drill
 

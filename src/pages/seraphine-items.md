@@ -40,13 +40,13 @@ citations:
 | Ionian Boots of Lucidity | More frequent spell use | Magic penetration or defensive boots address a more pressing problem. |
 | Zhonya's Hourglass | Active stasis against predictable dives | You are never threatened and utility offers more. |
 
-The support data reviewed shows Helia, Rylai's and Moonstone as common options; bot data includes Blackfire, Rylai's, Mandate and Archangel's. This is a decision guide rather than a guaranteed optimal ranking. Check the client tooltips for current cost, stats and passive interactions.
+The reviewed support data shows Helia, Rylai's and Moonstone as common purchases; bot data includes Blackfire, Rylai's, Mandate and Archangel's.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
 **10.22:** Luden's Echo and Athene's Unholy Grail belonged to the old shop. Spellthief's Edge was available to supports. Old Seraph's Embrace included defensive functionality that changed in preseason.
 
-**10.23–11.2:** Riot introduced Mythic items. Moonstone's original combat healing ramp, Mandate's original slow/immobilisation mark, and Staff of Flowing Water's AP and movement-speed effect belonged to this specific ruleset. Luden's became Luden's Tempest; Liandry's became Liandry's Anguish. Rylai's remained a control option. Tear became a starter and the new Seraph's lost its shield; patch 11.1 then adjusted Archangel's and Lucidity boots. Today's similarly named items do not necessarily reproduce those effects. A January reconstruction can therefore include a single utility Mythic plus a compatible legendary, or a single mage Mythic plus mana/AP options, without mixing two Mythics.
+**10.23–11.2:** Riot introduced Mythic items. Moonstone's original combat healing ramp, Mandate's original slow/immobilisation mark, and Staff of Flowing Water's AP and movement-speed effect belonged to this specific ruleset. Luden's became Luden's Tempest; Liandry's became Liandry's Anguish. Rylai's remained a control option. Tear became a starter and the new Seraph's lost its shield; patch 11.1 then adjusted Archangel's and Lucidity boots. January builds allowed one Mythic: utility or damage, followed by compatible Legendary items.
 
 10.24 also revised the new shop: Moonstone’s initial heal became 60–90 with a maximum 100% combat ramp; Tear gained starting mana and required fewer bonus mana stacks. Luden’s and Liandry’s damage effects were reduced. These are 10.24 values, not the current tooltips.
 
@@ -54,7 +54,7 @@ The support data reviewed shows Helia, Rylai's and Moonstone as common options; 
 
 Check your role's income, then check whether the item effect will actually trigger in the fights you are taking. As support, a Control Ward and useful component can matter more than saving for a spectacular late item. On mid or APC, do not permanently sacrifice waveclear for a support purchase if your composition needs you to deal damage.
 
-If allies buy anti-heal, examine whether they can apply it consistently before adding Morellonomicon yourself. If opponents build magic resistance, consider penetration; if they repeatedly burst you, change positioning as well as items. Item choices address problems, not just popular build images.
+If allies buy anti-heal, examine whether they can apply it consistently before adding Morellonomicon yourself. If opponents build magic resistance, consider penetration; if they repeatedly burst you, change positioning as well as items.
 
 ## Sources and further reading
 

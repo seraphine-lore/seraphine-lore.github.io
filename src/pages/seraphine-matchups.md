@@ -32,13 +32,13 @@ citations:
 | Support versus Braum | Do not spend both E and R into his shield. | Look for a flank angle from safety or wait until the shield is unavailable. |
 | APC versus Caitlyn lane | Prioritise farming and avoiding trap/poke sequences. | Coordinate control with your support rather than fighting an isolated range duel. |
 
-These are qualitative play plans. Use role/rank-specific match history for a current statistical assessment. The same champion can be much more dangerous when paired with a strong engage partner. Account for both opponents in a bot-lane matchup.
+In bot lane, account for both opponents: a strong engage partner can change how a marksman plays the lane.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
 The first three months provide specific evidence for matchup analysis. Riot noted difficulties with aggressive mid opponents in 10.25 and named Zed, Fizz and Akali. The self-shield and health growth buffs were meant to improve survival in one-on-one play. A November support guide identifies Braum's ability to intercept Seraphine's projectiles, and cites Ashe and Miss Fortune as helpful slowing partners.
 
-These champions existed in the historical window, but their kits, balance and items have evolved. The pre-10.23 old shop, the Mythic preseason and January 11.2 need separate analysis. Do not copy present-day matchup statistics into the historical record.
+The [patch history](/seraphine-patch-history/) covers the changes to the early shop and champion balance.
 
 ## A repeatable matchup worksheet
 

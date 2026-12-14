@@ -27,7 +27,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-APC means ability-power carry. You occupy the farming bot-lane position rather than the support position and contribute magic damage, control and protection. In the 26.24 bot dataset reviewed, Blackfire Torch, Rylai's and Imperial Mandate were common purchases; Archangel's is a mana option. Consider Arcane Comet, Manaflow Band, Transcendence and a Precision secondary page, Q → E → W and Flash/Teleport or Barrier based on the lane. The reviewed sample is modest and cannot establish a universal best build.
+APC means ability-power carry. You occupy the farming bot-lane position rather than the support position and contribute magic damage, control and protection. In the 26.24 bot dataset reviewed, Blackfire Torch, Rylai's and Imperial Mandate were common purchases; Archangel's is a mana option. Consider Arcane Comet, Manaflow Band, Transcendence and a Precision secondary page, Q → E → W and Flash/Teleport or Barrier based on the lane. The reviewed bot sample contains 489 matches.
 
 | Partner type | Your plan |
 | --- | --- |
@@ -40,9 +40,9 @@ Agree who farms and when to push. Against a traditional marksman, your ranged sp
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-The 2020 release kit rewarded nearby allies through Notes, conditional control and R extension. Those mechanics make a duo-lane mage carry a plausible historical strategy; the original mid-first design does not prevent players choosing another farming position. 10.23 improved mid-oriented minion damage and scaling, which also matters to a farming bot player, while the new Mythic shop changed mana and damage item options.
+The 2020 release kit rewarded nearby allies through Notes, conditional control and R extension. The same mechanics work in a duo lane. 10.23 improved mid-oriented minion damage and scaling, which also matters to a farming bot player, while the new Mythic shop changed mana and damage item options.
 
-The reviewed period guide focuses on mid/support, not a measured APC population. We have not recovered a complete October–January bot-APC pick-rate or build dataset. Riot's 13.21 notes later explicitly recognised bot APC as an established role, but that is a 2023 observation, not a 2020 statistic. A historical APC build can be reconstructed from available items such as Luden's Tempest or Liandry's Anguish after 10.23, without pretending those were universally most-played.
+On 29 January 2021, Zven played bot Seraphine with Taric in the LCS Lock In. He recorded 7.2 CS/min and used Summon Aery, Moonstone Renewer, Staff of Flowing Water, Ardent Censer, Tear and Lucidity boots. The [historical match archive](/seraphine-gameplay-statistics/) also records a January community snapshot reporting APC win rate above 57%; the original population filters and sample size are unavailable. Riot's 13.21 notes later recognised bot APC as an established role. Luden's Tempest or Liandry's Anguish were also available after 10.23 for farming mage builds.
 
 ## Carry priorities from lane to objectives
 

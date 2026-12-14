@@ -36,11 +36,11 @@ citations:
 | E — Beat Drop | Travels in a line; slow becomes root on a slowed target, and stronger control can produce a stun. | Coordinate with an ally's slow or immobilisation. |
 | R — Encore | Charms enemies; striking an allied or enemy champion extends the travel distance. | Aim through teammates towards enemies. |
 
-R does not consume your prepared basic-spell Echo. In 26.14 Riot reduced Q's AP ratio to 40%; 26.18 made E's base cooldown 11 seconds at every rank. Those changes affect damage and repeated control, not the purpose of the kit. Do not copy launch spell ratios into the current client.
+R does not consume your prepared basic-spell Echo. In 26.14 Riot reduced Q's AP ratio to 40%; 26.18 made E's base cooldown 11 seconds at every rank.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-The official October 2020 rundown documents all five abilities, including the Echo mechanic, Notes, a ground-targeted Q, W's conditional group restoration, E's status-dependent control and Encore's champion-based extension. Their broad structure has survived; numbers and some conditions have not.
+The October 2020 rundown already documents all five abilities: Echo and Notes, ground-targeted Q, conditional W healing, E's escalating crowd control and Encore's champion-based extension.
 
 10.23 changed Q base and AP scaling and made E deal full damage to minions at every rank. 10.25 gave Seraphine a stronger personal shield and health growth. The 11.1 January hotfix repaired Q's Tear stacking. Launch W healing also benefited from the number of nearby allies; 25.19 removed that multiplier. The current Q's missing-health bonus no longer applies to minions. These differences are material to farming and healing practice.
 
@@ -50,7 +50,7 @@ For exact historical values consult the dated patch entries rather than a modern
 
 In Practice Tool, aim Q at a moving target, then land E before Q. Prepare an Echo and deliberately spend it on each of Q, W and E in separate attempts. Test a single E on an unaffected target, then on a slowed one. Finally watch a teamfight replay for an R extension through a friendly champion; note the original cast line versus its final reach.
 
-A spell that misses cannot provide its intended damage or crowd control. Reliability comes before theoretical damage. See [Seraphine combos](/seraphine-combos/) and [passive management](/seraphine-passive/).
+See [Seraphine combos](/seraphine-combos/) and [passive management](/seraphine-passive/).
 
 ## Sources and further reading
 

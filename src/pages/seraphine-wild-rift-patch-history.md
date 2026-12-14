@@ -22,7 +22,7 @@ citations:
   - "https://www.riftpatchnotes.com/champion/seraphine"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Patch history and current balance
 
@@ -45,7 +45,7 @@ RiftPatchNotes provides a broader champion-specific change index; Riot's dated n
 
 ## First three months — October 2020 to January 2021
 
-The requested common comparison window runs 29 October to 29 January, with the preceding temporary mobile preview separately identified. The contemporary evidence is a combination of official launch footage, dated build advice and patch records. It documents early design and systems rather than a complete quantitative match archive.
+The 29 October 2020–29 January 2021 archive draws on official launch footage, contemporary build guides and Riot patch notes. The 22–27 October preview predates this period; historical ranked match totals are unavailable.
 
 ## How to use the timeline
 

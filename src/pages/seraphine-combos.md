@@ -45,13 +45,13 @@ Wait for projectile travel and the target's actual status; a cast order alone do
 
 Riot's release rundown already defined Echo, W's existing-shield condition, E's escalation and R extension. A November 2020 S10 player guide gives examples of single E into double Q, double E into Q, and an ultimate extended through an ally followed by E and Q. The basic sequences are recognisable today.
 
-The rewards were different. 10.23 changed the damage distribution of Notes, Q and E; 10.25 improved the self-shield. The launch W heal also rewarded larger allied groups more strongly. The 26.14 Q AP nerf and 26.18 E cooldown adjustment mean older combo damage and repeated-control timings cannot be copied into present-day practice.
+Patch 10.23 changed the damage distribution of Notes, Q and E; 10.25 improved the self-shield. The launch W heal also rewarded larger allied groups more strongly. The 26.14 Q AP nerf and 26.18 E cooldown adjustment mean older combo damage and repeated-control timings cannot be copied into present-day practice.
 
 ## Practice priorities
 
 Start with Echo E → Q on a moving target. Next, deliberately use R when Echo is ready and verify that the next basic spell still repeats. Test defensive W timing when a teammate is about to take damage. Finish by reviewing an ordinary game: write down why you chose the particular Echo. Do not judge a defensive combo by damage numbers alone.
 
-If both E casts miss, the sequence failed regardless of the theoretical control. Take easy follow-up opportunities rather than forcing long-range highlights.
+Take easy follow-up opportunities rather than forcing long-range highlights.
 
 ## Sources and further reading
 

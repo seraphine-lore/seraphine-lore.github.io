@@ -31,13 +31,13 @@ Encore is a line-shaped spell that charms enemy champions. Its reach increases w
 | Enemy divers approach your carry | Consider R defensively to stop the follow-up, not only to initiate. |
 | Projectile-blocking ability available | Wait for it to be spent or use another safe angle. |
 
-Don't walk into melee range just to hit more champions. If the first target is missed, extension through that target does not occur. Follow a successful charm with E while its control still applies and use Q where enemies will be. Current base cooldown and rank values can be checked in the client and the mechanics reference.
+Don't walk into melee range just to hit more champions. If the first target is missed, extension through that target does not occur. Follow a successful charm with E while its control still applies and use Q where enemies will be.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
 The October 2020 abilities rundown explicitly included the extending range through allies and enemies. The design article connects that feature to cooperation: the audience increases the reach of Seraphine's performance. A November 2020 support guide similarly described aiming through allies and following with E and Q, with warnings about Braum and Yasuo blocking projectiles.
 
-This mechanic was present during 10.22, 10.23, 10.25 and January 11.2. It is not a late addition that made her distinct from Sona. Sona's Crescendo stuns in a line but lacks the equivalent champion-extension mechanic. Numerical cooldowns and damage have changed since launch; the historical distinction is the targeting and control, not a comparison of present-day values.
+This mechanic was present during 10.22, 10.23, 10.25 and January 11.2. It is not a late addition that made her distinct from Sona. Sona's Crescendo stuns in a line but lacks the equivalent champion-extension mechanic.
 
 ## Replay drill: the missed Encore
 

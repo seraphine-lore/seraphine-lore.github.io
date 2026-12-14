@@ -31,7 +31,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-Seraphine mid is a ranged farming mage with useful teamfight control. Begin with Doran's Ring and potions, a mana-oriented build direction, Flash/Teleport when appropriate, and Q-first for farming. Arcane Comet is a common option in the reviewed mid data. Only 119 Emerald+ mid matches were present in the 12 December 2026 MetaBot sample: treat the build examples as starting points, not a definitive best build.
+Seraphine mid is a ranged farming mage with useful teamfight control. Begin with Doran's Ring and potions, a mana-oriented build direction, Flash/Teleport when appropriate, and Q-first for farming. Arcane Comet is a common option in the reviewed mid data. The 12 December 2026 MetaBot mid sample contains 119 Emerald+ matches.
 
 | Lane situation | Response |
 | --- | --- |
@@ -44,9 +44,9 @@ Current Q's missing-health damage rules differ from launch: do not assume an inj
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-**Mid lane was Seraphine's original intended position.** Riot's September 2020 roadmap described the forthcoming mid-lane mage. 10.22 introduced her on 29 October. In 10.23, Riot changed Passive/Q scaling and E's minion damage to differentiate mid and support. In 10.25, Riot specifically addressed solo-lane survival against aggressive opponents through improved health growth and personal shielding. The 11.1 January hotfix repaired Q's Tear interaction, with 11.2 still inside the first three months.
+**Mid lane was Seraphine's original intended position.** Riot's September 2020 roadmap described the forthcoming mid-lane mage. 10.22 introduced her on 29 October. In 10.23, Riot changed Passive/Q scaling and E's minion damage to differentiate mid and support. In 10.25, Riot specifically addressed solo-lane survival against aggressive opponents through improved health growth and personal shielding. The 11.1 January hotfix repaired Q's Tear interaction.
 
-A 14 October PBE video explicitly presents mid AP gameplay; it is pre-release testing, not live 10.22 evidence. The 1 November tutorial documents both mid and support after launch. Riot's later 13.21 notes confirm the original mid design despite the popularity of support. The season 10 mana/AP shop was replaced by Mythics in November, so a period mid build must be tied to the correct patch.
+A 14 October PBE video explicitly presents mid AP gameplay; it is pre-release testing, not live 10.22 evidence. The 1 November tutorial documents both mid and support after launch. Riot's later 13.21 notes confirm the original mid design despite the popularity of support. A 2 November community snapshot records 46.24% mid win rate; a 22 January discussion reports over 55%. Rank filters and sample sizes are unavailable. Cupic's January mid replay and both snapshots are linked in the [historical statistics archive](/seraphine-gameplay-statistics/) and [video library](/seraphine-gameplay-videos/).
 
 The 10.24 notes also documented a 10.23 mid-lane cannon-minion adjustment (less gold and faster tower attacks), improved Tear’s stacking and reduced the power of some AP Mythics. That matters when comparing early mid-lane recall timings and builds.
 

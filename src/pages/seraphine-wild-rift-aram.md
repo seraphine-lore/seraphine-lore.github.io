@@ -14,7 +14,7 @@ citations:
   - "https://wiki.leagueoflegends.com/en-us/WR%3ASeraphine"
 ---
 
-**Mobile League of Legends: Wild Rift · Reviewed 14 December 2026 (patch 7.3h). Historical comparison: 29 October 2020–29 January 2021; earlier preview dates identified separately.**
+**Wild Rift · Patch 7.3h · Reviewed 14 December 2026 · Launch archive: 29 October 2020–29 January 2021.**
 
 ## Current ARAM — patch 7.3h
 
@@ -26,7 +26,7 @@ In AAA ARAM, augments can change how a champion functions. Evaluate an augment b
 
 ## First three months — October 2020 to January 2021
 
-There was no original Wild Rift ARAM queue during Seraphine's launch window. Riot announced the mode's first limited test in patch 2.2, starting 5 April 2021. Therefore an October 2020 mobile ARAM build or historical win rate would be anachronistic. Her release-era kit can explain why she later suited the mode, but it cannot document games that did not yet exist.
+There was no original Wild Rift ARAM queue during Seraphine's launch window. Riot announced the mode's first limited test in patch 2.2, starting 5 April 2021.
 
 ## A useful fight plan
 

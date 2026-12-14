@@ -33,11 +33,11 @@ citations:
 | APC | Arcane Comet, Manaflow Band, Transcendence, Scorch | Legend: Haste, Cut Down | Damage and reliable spell pressure. |
 | ARAM | Dark Harvest or Arcane Comet | Precision options such as Presence of Mind | Frequent fights and mana demands. |
 
-Current support data also shows Gathering Storm and Inspiration alternatives. Aery is a useful general choice for supportive spell use; Comet rewards landed damage, especially with control. Select your defensive shard and secondary path according to the opponents and role. Confirm the full rune page in the client; the small mid sample does not justify a definitive secondary pair for all matches. Current bot and ARAM sources provide mode-specific examples.
+Current support data also shows Gathering Storm and Inspiration alternatives. Aery is a useful general choice for supportive spell use; Comet rewards landed damage, especially with control. Select your defensive shard and secondary path according to the opponents and role. The mid sample is small; use the matchup to choose your secondary runes.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-Runes Reforged was already present when Seraphine launched in October 2020. Aery and Comet existed, and a 1 November tutorial covered distinct mid and support pages. Those are historical options, not proof that one keystone had the highest win rate.
+Runes Reforged was already present when Seraphine launched in October 2020. Aery and Comet existed, and a 1 November tutorial covered distinct mid and support pages. The tutorial provides period examples; it does not report comparative win rates.
 
 Patch 10.23 changed important runes: Transcendence moved from cooldown reduction to ability haste and a takedown effect; Presence of Mind replaced permanent resource stacking with combat regeneration; Cosmic Insight moved away from increasing the CDR cap towards item and summoner haste. The rune-stat shard changed from scaling CDR to ability haste. Do not transplant modern Legend: Haste or modern secondary-tree availability into a 2020 page. Use the original notes to reconstruct a valid historical page; e.g. Comet with Manaflow Band for a mage or Aery with protection-oriented choices for support, with the appropriate patch's actual minor runes.
 
@@ -48,7 +48,7 @@ Patch 10.23 changed important runes: Transcendence moved from cooldown reduction
 | Mid/APC | Arcane Comet, Manaflow Band, Transcendence, Scorch | Inspiration: Biscuit Delivery, Cosmic Insight |
 | Support | Summon Aery, Manaflow Band, Transcendence, Scorch | Resolve: Font of Life, Revitalize |
 
-These runes were available in the period, but this is an editorial reconstruction rather than a preserved exact pick-rate leader. Read 10.23 for the changed effects; a season 10 rune name is not proof of an unchanged season 11 rune.
+Example pages reconstructed from runes available at the time. See patch 10.23 for changes to their effects.
 
 ## Choose a rune for the next game
 

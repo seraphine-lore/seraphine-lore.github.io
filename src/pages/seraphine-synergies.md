@@ -24,7 +24,7 @@ citations:
 
 ## Current gameplay — patch 26.24
 
-Choose partners by what they enable, not merely by a leaderboard. These examples are mechanical combinations rather than a patch-specific ranking.
+Allied slows, roots and engagement abilities create opportunities for Beat Drop and Encore.
 
 | Partner | Interaction | Practical plan |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ A ranged ally can also act as an Encore extension point. Decide who starts the f
 
 The cooperation objective was explicit in Riot's October 2020 Champion Insights. The release kit tied Notes and W to nearby allies and let R extend through champions. A November 2020 S10 support guide specifically lists Ashe and Miss Fortune as useful partners because their slows strengthen E, providing contemporaneous support for those mechanical synergies.
 
-The original W heal multiplied with the number of nearby allies. That was a stronger incentive for group-sized per-target restoration in the first three months than in the current post-25.19 kit. The 10.23 Moonstone/Staff changes also created new allied-utility item combinations. These observations explain synergies, not the historical win-rate ranking of each duo.
+The original W heal multiplied with the number of nearby allies. That was a stronger incentive for group-sized per-target restoration in the first three months than in the current post-25.19 kit. The 10.23 Moonstone/Staff changes also created new allied-utility item combinations.
 
 ## Agree on a simple duo plan
 
