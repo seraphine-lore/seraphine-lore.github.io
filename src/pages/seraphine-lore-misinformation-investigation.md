@@ -688,6 +688,8 @@ Despite explicitly examining the revised biography, Necrit compares only two of 
 
 #### T B Skyen — 12 October 2020: Let's think out loud about Seraphine and what she's selling for 28 minutes
 
+**PARASOCIAL MONETISATION — whose business model is being criticised?** Compare his Patreon admission at 07:38–10:18 with his concession at 25:55–26:40 that Riot had been careful and that Seraphine had not directly asked followers to buy merchandise to support her journey. The feared exploitation and the conduct he actually describes are not the same thing.
+
 **7:38–10:18 — condemning a business model he openly practises:** T B Skyen admits: “I leverage a PARASOCIAL RELATIONSHIP with my audience to get people to SUBSCRIBE TO MY PATREON.” He explains that presenting an appealing public persona, requesting donations and promoting merchandise are necessary parts of his business. He is candid about his discomfort with these practices, but the admission is significant: the commercial use of audience attachment is not unique to Riot, and it is a mechanism he personally employs. His proposed distinction is that he, as a real person, must live with the moral consequences of his choices.
 
 **11:29–13:12 — reducing the character to a sales mechanism:** He says the vast majority of Seraphine's followers know she is fictional, yet describes her as a marketing project created to sell K/DA skins and “a business model with a pretty face and a costume attached to it.” That criticism concerns the K/DA promotional persona; the Runeterra narrative establishes her altruistic motivations. Earlier, at 0:57–1:25, he himself distinguishes the two versions of Seraphine.
@@ -705,6 +707,8 @@ Despite explicitly examining the revised biography, Necrit compares only two of 
 **Plausible deniability:** This first video is principally an unscripted criticism of K/DA marketing, not a detailed examination of the original Runeterra biography. It was published on 12 October, the same date as Riot's *Champion Insights: Seraphine*. He expressly promises later, more detailed examinations. The stronger findings here concern his acknowledged participation in parasocial monetisation, his escalating allegations of corporate manipulation and his own concessions that Riot had been careful. The video establishes a strongly negative framing before his subsequent lore examinations, analysed below.
 
 #### T B Skyen — 13 October 2020: seraphine's stage is canonically powered by the souls of the innocent
+
+**CANONICALLY? Where is the original developer evidence supporting the characterisation of indifference?** At 11:45–12:55 he infers indifference; at 16:04–16:40 he recognises the intended empathy. Riot had already addressed the distinction between inability to rescue and indifference on 12 October 2020. Compare the official source with the accusation, not the number of people repeating it.
 
 **6:30–10:15 — source access and recognised intent:** T B Skyen reads Seraphine's original biography, including her overwhelming emotional hearing, her parents' efforts to help her, the kind Brackern consciousness within the crystal, and her wish to reconcile Piltover and Zaun. At approximately 16:04–16:40 he expressly recognises that she is supposed to be sympathetic, naive, optimistic and empathetic. These admissions establish that the intended altruistic characterisation was available to him from the biography itself.
 
@@ -728,6 +732,8 @@ The matching title documents the recurrence of the same wording in community dis
 
 #### T B Skyen — 14 October 2020: ok but now let's try to be CONSTRUCTIVE about seraphine
 
+**Proposing a storyline built on the very characterisation Riot had ALREADY established.** At 03:54–04:54 he rejects a secret-villain interpretation; at 07:28–08:13 he describes the young idealist’s empathetic listening. The protest-singer proposal builds on these existing narrative foundations.
+
 **00:42–01:05 — the accusation repeated:** In his third consecutive Seraphine video, T B Skyen again describes her using a Brackern soul to power her stage for a personal music career, apparently without moral scruples. Riot's [*Champion Insights: Seraphine*](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October on the official League of Legends website, explicitly establishes deep empathy, her formative connection with the crystal's song, and her desire to connect with and uplift others. Crucially, it distinguishes her inability to save trapped souls from indifference to their suffering. His repeated allegation does not account for that developer explanation.
 
 **01:05–03:16 — rejection of the crystal's benevolence:** He acknowledges the objection that the Brackern consciousness is written as willing to help Seraphine, but calls that very writing choice the problem. He contrasts Skarner's traumatic history with the kind crystal in Seraphine's story, criticising the implications of making a soul apparently comfortable with hextech use. That criticism concerns Riot's narrative execution; her published relationship with the crystal concerns listening and guidance. *Champion Insights* expressly explains that song is important to the Brackern, that their song continues from their crystals, and that listening to a particular crystal helps Seraphine understand her own powers.
@@ -745,6 +751,8 @@ The matching title documents the recurrence of the same wording in community dis
 **Finding:** Repeated selective characterisation; demonstrated awareness of Riot's intended empathy; likely intentional continuation of the selfish-exploitation accusation contradicted by Riot’s primary-source evidence; substantive but separate criticism of Riot's narrative execution.
 
 #### TBSkyen — 27 January 2021: What’s the Deal with Seraphine?
+
+**PLAUSIBLE DENIABILITY? Compare ALL SIX revisions before drawing that conclusion.** 107 days after Champion Insights and 90 days after the six biography revisions, the 75-minute review examines just THREE of SIX changes in its direct comparison. Missing: the ELEGY (#3), the hope of HEARING the crystal (#5), and EVERYONE DESERVES TO BE HEARD (#6). His conclusion rests on an incomplete comparison. At 40:23–44:00 he examines K/DA MORE, including lyrics and vocal performance, but the saved spoken transcript contains no explicit examination of Seraphine’s own official champion SONG.
 
 **Champion theme — transcript-confirmed omission:** The saved transcript (1,009 lines, 00:00–1:15:52) contains no explicit discussion of the official champion theme, its lyrics or Jasmine Clarke's performance. The review examines Brackern song and personality at 03:44–05:07, the proposed protest-singer direction at 25:32–29:10 and K/DA's MORE, including lyrics and vocal performance, at 40:23–44:00. [Official champion theme evidence](/seraphine-champion-theme-song/).
 
@@ -845,6 +853,8 @@ The extended research window, repeated examinations, demonstrated familiarity wi
 
 #### TBSkyen — 18 June 2021: The Seraphine hate is wildly disproportionate
 
+**HATRED LEFT UNCHECKED.** At 00:35–00:39 he acknowledges slurs and violent insults in the comments he receives. Seconds earlier, at 00:28–00:34, he repeats the career-exploitation interpretation. Compare that wording with his own acknowledgement of Seraphine’s motivation in Parts 2 and 3, published the SAME DAY.
+
 **Video:** TBSkyen Shorts — *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*. Published 18 June 2021. YouTube ID: `htpGH8LQ6tg`. Approximately 936,000 views and 70,000 likes, recorded 29 November 2026 from the video metadata capture and supplied timestamped transcript.
 
 **00:00–00:07 — explicit acknowledgement of toxicity:** “the discourse around her is FRANKLY TOXIC”.
@@ -873,6 +883,8 @@ The June Short therefore documents continued repetition of the career-exploitati
 
 #### TBSkyen — 18 June 2021: Seraphine's lore makes her toothless (Part 2)
 
+**Part 2 supplies the narrative context missing from Part 1’s accusation.** At 00:26–00:31 he identifies her aim of healing the city she loves. At 00:32–00:42 he identifies the protest-singer potential. The three revisions missing from his January comparison already reinforce these foundations.
+
 **Video:** TBSkyen Shorts — *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*. Published 18 June 2021. Approximately 331,000 views and 24,000 likes, recorded 29 November 2026 from the video metadata capture and supplied timestamped transcript.
 
 **Hatred left unchecked — the satire writes itself.** The original biography of 13 October 2020 states: “The voice of her hextech crystal had spoken of what HATRED LEFT UNCHECKED could accomplish.” The revised biography of 29 October 2020 states: “Her hextech crystal had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish.”
@@ -894,6 +906,8 @@ The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combin
 [Dedicated Part 2 cross-examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/) · [Part 1 cross-examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/).
 
 #### TBSkyen — 18 June 2021: Seraphine looks out of place in Piltover and Zaun (Part 3)
+
+**SELECTIVE PRESENTATION OF PRIMARY-SOURCE EVIDENCE — 00:27 / 00:59.** Over EIGHT MONTHS after Champion Insights, the Short displays concept artwork from that original Riot article without its Brackern and empathy explanations. Its own subtitle identifies LOVE of her home cities as her driving motivation. Compare the Part 1 accusation and Part 2’s acknowledgement of her desire to heal those cities. All three Shorts were published on 18 June 2021.
 
 **Video:** TBSkyen Shorts — *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*. Published 18 June 2021. Approximately 825,000 views and 41,000 likes, recorded 29 November 2026 from the video metadata capture. The screenshot at 00:27 captures both the official concept artwork and the acknowledgement of Seraphine's driving motivation.
 

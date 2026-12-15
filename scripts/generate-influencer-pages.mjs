@@ -31,7 +31,7 @@ const config = [
     "TBSkyen’s Seraphine Lore Misinformation",
     "TBSkyen’s Seraphine Lore Misinformation: Brackern Claims and Omitted Evidence",
     "Cross-examining TBSkyen’s Seraphine character reviews, Brackern exploitation accusations and omitted Riot lore evidence through dated primary sources.",
-    "TBSkyen’s January 2021 review recognised the intended empathy but compared only three of six biography changes. His three Shorts of 18 June 2021 acknowledged disproportionate hostility, twice identified her altruistic motivation and displayed official concept artwork from the developer article containing the omitted narrative context. The evidence traces seven videos and the subsequent Patreon outreach.",
+    "SEVEN VIDEOS. One recurring source-completeness problem. On 27 January 2021, 107 days after Champion Insights, TBSkyen compared only THREE of SIX biography revisions whilst questioning Riot’s plausible deniability. On 18 June 2021, his same-day trilogy acknowledged disproportionate hostility, repeated the career-exploitation interpretation, twice identified her altruistic motivation and displayed official concept artwork from the developer article containing the omitted narrative explanation. Compare the dates, his own words and the original Riot sources below.",
     [
       [
         "T B Skyen — 12 October",
