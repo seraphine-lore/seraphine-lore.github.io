@@ -1,0 +1,45 @@
+---
+layout: ../layouts/ReportLayout.astro
+title: "FirstRespawn — What If You Were Born as Seraphine? (25 November 2026)"
+h1: "FirstRespawn — What If You Were Born as Seraphine?"
+description: "A fair Instagram fan retelling of Seraphine's official League of Legends biography and a December 2026 example of misinformation in its comments."
+---
+
+## 25 November 2026 — credit where credit is due
+
+[FirstRespawn](https://www.instagram.com/firstrespawn/) published a fan video introducing Seraphine's story with the question “What if you were born as Seraphine?” The caption explicitly credits the official League of Legends Universe biography, *The Starry-Eyed Songstress*. It describes her childhood sensitivity to noise, the workshop in Piltover, songs others cannot hear, the Hextech crystal with its own voice, the journey to Zaun and the stage on the Entresol.
+
+**Credit to FirstRespawn for citing the original lore.** The captured caption is a fair summary of these elements of her story.
+
+## 15 December 2026 — engagement snapshot
+
+| Field | Recorded detail |
+| --- | --- |
+| Platform | Instagram |
+| Creator | FirstRespawn |
+| Displayed publication date | 25 November |
+| Capture | 15 December 2026, 14:55–14:56 |
+| Likes | 7,600 |
+| Comments | 72 |
+| Reposts | 319 |
+| Shares | 1,830 |
+| Likes on the family-killing comment | 544 |
+
+The publication year follows the December 2026 capture and the displayed relative comment age. The exact publication time and Reel permalink were not supplied.
+
+## A false accusation beneath a fair retelling
+
+One comment asks about the supposed killing of Skarner's family. It had 544 likes at capture. The historical [Skarner biography](/skarner-biography/) identifies human crystal thieves as responsible for the raid, not Seraphine.
+
+**ARGUMENTUM AD POPULUM.** Engagement does not establish factual accuracy. The popularity of this comment illustrates the persistence of a false narrative six years after Seraphine's release, even beneath content that credits Riot's official biography.
+
+The comment's origin is distinct from the creator's retelling; the screenshots do not identify the source from which the commenter learned the claim.
+
+## Read the original sources
+
+- [Skarner's DreamSONG — 2016](/skarner-dreamsong/)
+- [Champion Insights: Seraphine — 12 October 2020](/seraphine-champion-insights/)
+- [Original biography](/seraphine-champion-biography/)
+- [Seraphine's ELEGY for the Brackern](/seraphine-elegy/)
+- [Did Seraphine kill Skarner's family? No.](/seraphine-killed-skarners-family/)
+- [Full lore misinformation investigation](/seraphine-lore-misinformation-investigation/)
