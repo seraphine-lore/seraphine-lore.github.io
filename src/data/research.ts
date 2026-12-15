@@ -1681,6 +1681,14 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
+        "heading": "12:29 — Marketing and misalignments: cross-examination",
+        "paragraphs": [
+          "The supplied screenshot captures the video at <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w&amp;t=749s\">12:29 / 22:37 — Marketing and misalignments</a>, immediately before the historical commentary montage examined below. The visible subtitles introduce the discussion of Seraphine’s lore. The comments panel displays 247 comments and an earlier edited comment questioning the retrospective’s independent scrutiny of historical influencer claims.",
+          "The screenshot is a record of the video position and public discussion. The historical lore claims themselves are examined against Riot’s original publications in the timestamped evidence below.",
+          "OSINT screenshot filename reserved for manual upload: <code>public/OSINT/YouTube/images/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png</code>. Original supplied file: 1000368657.png (WebP encoding, 709 × 1536 pixels). Original SHA-256: <code>3818d08c491674f0ee8a2bcb89f1f1cbb729b262b247656ea727e1171108f764</code>."
+        ]
+      },
+      {
         "heading": "How historical influencer accusations enter the retrospective",
         "table": {
           "headers": [
