@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 const root = new URL('../src/pages/', import.meta.url);
 const source = readFileSync(new URL('seraphine-lore-misinformation-investigation.md', root), 'utf8');
 const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'));
@@ -140,11 +140,19 @@ function extract(prefix) {
   while(end<lines.length && !new RegExp('^#{1,'+depth+'} ').test(lines[end])) end++;
   return lines.slice(index+1,end).map(line=>line.replace(/^#{3,6}(?= )/, hashes=>'#'.repeat(Math.max(3,hashes.length-depth+2)))).join('\n').trim();
 }
+function redditExhibits(video) {
+  const images = (video?.redditEvidence?.images ?? []).filter(image =>
+    existsSync(new URL('../public' + image.src, import.meta.url)));
+  if (!images.length) return '';
+  return images.map(image =>
+    '[![' + image.alt + '](' + image.src + ')](' + image.src + ')\n\n*' + image.caption + '*'
+  ).join('\n\n');
+}
 for(const [slug,name,title,h1,description,lead,sections] of config){
  const featuredImage=videos.find(v=>v.creatorSlugs.includes(slug)&&v.featuredImage)?.featuredImage;
  const frontmatter = {layout:'../layouts/InfluencerLayout.astro',title, h1,description,name,...(featuredImage?{featuredImage}:{})};
  const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n');
- const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+extract(prefix); }).join('\n\n');
+ const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+[extract(prefix), redditExhibits(video)].filter(Boolean).join('\n\n'); }).join('\n\n');
  const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/). The following cross-examinations are drawn from the [full investigation](/seraphine-lore-misinformation-investigation/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
  writeFileSync(new URL('seraphine-'+slug+'.md',root),content);
 }
@@ -196,6 +204,7 @@ for(const video of videos) {
     'Engagement figures are recorded cumulative views.',
     '## Primary-source cross-examination',
     evidence,
+    redditExhibits(video),
     '## Continue the evidence trail',
     '[YouTube evidence index](/seraphine-youtube/) · [Full investigation](/seraphine-lore-misinformation-investigation/) · [Original lore](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Source register](/sources/)',
     creatorLinks.join(' · '),

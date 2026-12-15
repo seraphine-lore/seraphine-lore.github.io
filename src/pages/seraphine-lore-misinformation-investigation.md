@@ -716,6 +716,16 @@ Despite explicitly examining the revised biography, Necrit compares only two of 
 
 **Plausible deniability — demonstrated awareness of contrary characterisation:** One day had elapsed since *Champion Insights*. Although the short interval and unscripted late-night format limit the inference concerning omission of that particular article, T B Skyen demonstrably examined official biography material and recognised Seraphine's intended empathy and altruistic motivation. His exploitation accusation cannot be attributed solely to ignorance of that characterisation. The central evidential issue is selective interpretation of material he already knew, alongside omission of Riot's explicit distinction between inability to rescue and indifference.
 
+##### Reddit — identical video title and historical lore correction
+
+Two overlapping screenshots supplied on 15 December 2026 record an r/SeraphineMains discussion titled **“seraphine's stage is canonically powered by the souls of the innocent”** — the identical title of [TBSkyen's 13 October 2020 video](https://www.youtube.com/watch?v=xDl7-WITHNo). The thread displays 21 comments; the original post and author are deleted.
+
+The investigator's comment challenges the video's framing, cites the original Riot developer explanation and links directly to [Champion Insights: Seraphine — 12 October 2020](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) and [Riot's original announcement](https://x.com/LeagueOfLegends/status/1316423524597153792). **“Timestamps don't lie.”**
+
+The matching title documents the recurrence of the same wording in community discussion. The deleted account cannot be attributed to the video creator or any particular fan from these captures.
+
+[Individual video cross-examination](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/).
+
 #### T B Skyen — 14 October 2020: ok but now let's try to be CONSTRUCTIVE about seraphine
 
 **00:42–01:05 — the accusation repeated:** In his third consecutive Seraphine video, T B Skyen again describes her using a Brackern soul to power her stage for a personal music career, apparently without moral scruples. Riot's [*Champion Insights: Seraphine*](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October on the official League of Legends website, explicitly establishes deep empathy, her formative connection with the crystal's song, and her desire to connect with and uplift others. Crucially, it distinguishes her inability to save trapped souls from indifference to their suffering. His repeated allegation does not account for that developer explanation.
