@@ -9,6 +9,7 @@ import { buildStructuredData, serializeStructuredData } from '../lib/structured-
 import AllLinksNewTab from '../components/AllLinksNewTab.astro';
 import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
+import { comparisonLabel, influencerEvidenceLabel } from '../lib/research-navigation.mjs';
 import InvestigationUpdate from '../components/InvestigationUpdate.astro';
 import SiteSearch from '../components/SiteSearch.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
@@ -92,14 +93,14 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
           <img class="wordmark-icon" src={seraphinePortraitUrl} alt="Seraphine — League of Legends champion icon" width="40" height="40" decoding="async" /> SERAPHINE-LORE
         </a>
         <nav aria-label="Primary navigation" class="topnav">
-          <a href={href('seraphine-lore-misinformation-investigation/')}><strong>Full investigation</strong></a>
+          <a class="priority-nav-link" href={href('seraphine-player-abuse/')}><strong>SEXUAL HARASSMENT &amp; REAL PLAYER ABUSE</strong></a>
+          <a class="priority-nav-link" href={href('seraphine-lore-misinformation-investigation/')}><strong>Full investigation</strong></a>
+          <a class="priority-nav-link nav-wide" href={href('seraphine-youtube/')}><strong>{influencerEvidenceLabel}</strong></a>
+          <a class="priority-nav-link" href={href('seraphine-lore-misinformation-six-years-later/')}><strong>SIX YEARS OF MISINFORMATION (2020–2026)</strong></a>
           <a href={href('seraphine-controversy/')}>Why is Seraphine controversial?</a>
           <a href={href('seraphine-original-lore/')}>Original lore</a>
           <a href={href('seraphine/')}>Seraphine — character guide</a>
-          <a href={href('seraphine-guide/')}>Gameplay guides &amp; builds</a>
-          <a href={href('seraphine-wild-rift-guide/')}>Wild Rift gameplay &amp; builds</a>
           <a href={href('seraphine-skarner/')}>Seraphine &amp; Skarner</a>
-          <a href={href('seraphine-youtube/')}>YouTube evidence</a>
           <a href={href('sources/')}>Sources</a>
         </nav>
         <LanguageSelector locale="en-GB" original={isNotFound ? root : Astro.url.pathname} />
@@ -126,28 +127,28 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
       <div class="container footer-grid">
         <div class="footer-intro">
           <span class="eyebrow">SERAPHINE · OCTOBER 2020–2026</span>
-          <h2>Official Riot lore omitted. Influencer cherry-picking. Six years of misinformation.</h2>
+          <h2>SEXUAL HARASSMENT. MISOGYNY. PARASOCIAL HATRED. SIX YEARS OF MISINFORMATION.</h2>
+          <p>This investigation began following the sexual harassment of the CTO's wife for simply playing Seraphine whilst she was grieving a bereavement. Behind every fictional character are REAL, SENTIENT people. The investigation documents player abuse, misogyny, bullying, and safeguarding concerns for MINORS.</p>
           <p>Riot published <em>Champion Insights: Seraphine</em> on the <strong>official League of Legends website</strong> on 12 October 2020. Influential YouTube criticism omitted its crucial empathy and Brackern explanations — sometimes while using other parts of that very article. HUNTtheTRUTH documents influencer cross-references, bandwagon effects, source laundering and Google AI citations, alongside <strong><a href="https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500" target="_blank" rel="noopener noreferrer">Wikipedia.org’s six-year omission of Riot’s official developer source</a></strong>.</p>
         </div>
         <nav class="footer-links" aria-label="Research articles">
-          <div class="footer-group">
-            <strong>Investigation and misinformation</strong>
-            <a href={href('seraphine-lore-misinformation-investigation/')}><strong>Full misinformation investigation</strong></a>
-            <a href={href('seraphine-misinformation/')}>How Seraphine lore misinformation spread</a>
-            <a href={href('seraphine-ai-misinformation/')}>AI misinformation evidence index</a>
-            <a href={href('seraphine-reddit-shadowban/')}>Reddit shadowban — correction visibility case study</a>
-            <a href={href('seraphine-player-harassment/')}>Seraphine harassment and player abuse</a>
-            <a href={href('seraphine-misogyny/')}>Seraphine misogyny and sexist abuse</a>
-            <a href={href('seraphine-controversy/')}>Why is Seraphine controversial?</a>
-            <a href={href('seraphine-polarised-commentary/')}>Polarised commentary and selective source use — October–December 2026</a>
-            <a href={href('october-2026-source-provenance/')}>October 2026 esports commentary and correction visibility</a>
-            <a href={href('operation-dreamsong/')}>Operation DreamSONG — December 2026 Reddit evidence</a>
+          <div class="footer-group footer-impact" id="footer-human-impact">
+            <strong>SEXUAL HARASSMENT, MISOGYNY &amp; REAL PLAYER ABUSE</strong>
+            <a class="footer-priority" href={href('seraphine-player-abuse/')}><strong>SEXUAL HARASSMENT &amp; REAL PLAYER ABUSE — six years of evidence</strong></a>
+            <a href={href('seraphine-player-harassment/')}>Seraphine harassment and player abuse — evidence register</a>
+            <a href={href('seraphine-misogyny/')}><strong>Community MISOGYNY and sexist abuse</strong></a>
+            <a href={href('seraphine-parasocial-hatred/')}>Parasocial hatred towards a fictional teenage girl</a>
+            <a class="footer-priority" href={href('seraphine-child-safeguarding/')}><strong>MINORS safeguarding</strong></a>
+            <a href={href('seraphine-harassment/')}>Harassment overview</a>
+            <a href={href('seraphine-bullying/')}>Bullying</a>
+            <a href={href('seraphine-sexism/')}>Sexism</a>
             <a href={href('seraphine-gore/')}>Historical Seraphine image-edit evidence</a>
-            <a href={href('seraphine-likeness-allegation/')}>2020 likeness allegation and contemporary responses</a>
+            <a class="footer-priority" href={href('seraphine-it-that-sings-skarner-custom-skin/')}><strong>Horror imagery of a fictional feminine teenage girl — 2021 artwork: 29.2K Reddit score, 915 comments; 2026 skin showcase: 4,710 Instagram shares</strong></a>
           </div>
-          <div class="footer-group">
-            <strong>Influencer cross-examinations and wiki editorial record</strong>
-            <a href={href('seraphine-youtube/')}><strong>Complete YouTube video evidence</strong></a>
+          <div class="footer-group" id="footer-influencer-evidence">
+            <strong>Influencer manipulation &amp; COMPLICITY — evidence</strong>
+            <a class="footer-priority" href={href('seraphine-youtube/')}><strong>Master evidence index — 17 video examinations · 8.21M cumulative views · eight evidence pillars</strong></a>
+            <a href={href('seraphine-youtube/#influencer-evidence-matrix')}>Interactive evidence matrix — 136 classifications</a>
             <a href={href('seraphine-necrit/')}>Necrit — Seraphine lore investigation</a>
             <a href={href('seraphine-tbskyen/')}>TBSkyen — Seraphine lore investigation</a>
             <a href={href('seraphine-nickyboi/')}>NickyBoi — Seraphine lore investigation</a>
@@ -156,7 +157,8 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
             {videos.filter(video => video.creator === 'Craisze').map(video => (
               <a href={href(`${video.slug}/`)}>{video.creator} — Academic Retrospective · <time datetime={video.published}>{videoDate(video.published)}</time></a>
             ))}
-            <a href={href('seraphine-spideraxe30/')}>Spideraxe30 — League Wiki revision record, 29 October 2020</a>
+            <a href={href('seraphine-attention-farming/')}>Influencer attention farming</a>
+            <a href={href('seraphine-bandwagon-effect/')}>Negative bandwagon effect</a>
             <details class="footer-video-details">
               <summary>Individual video examinations ({videos.filter(video => video.creator !== 'Craisze').length})</summary>
               <div class="footer-video-list">
@@ -166,15 +168,22 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
               </div>
             </details>
           </div>
-          <div class="footer-group">
-            <strong>Background and commercial context</strong>
-            <a href={href('league-of-legends-business-model/')}>League of Legends’ business model</a>
-            <a href={href('seraphine-marketing-controversy/')}>Seraphine’s marketing controversy</a>
-            <a href={href('seraphine-release-controversy/')}>Seraphine’s 2020 release</a>
-            <a href={href('seraphine-wild-rift/')}>Seraphine in Wild Rift — mobile MOBA launch strategy</a>
+          <div class="footer-group" id="footer-misinformation">
+            <strong>Six years of misinformation &amp; downstream AI contamination</strong>
+            <a class="footer-priority" href={href('seraphine-lore-misinformation-investigation/')}><strong>Full misinformation investigation</strong></a>
+            <a class="footer-priority" href={href('seraphine-lore-misinformation-six-years-later/')}><strong>SIX YEARS LATER — misinformation continues (2020–2026)</strong></a>
+            <a href={href('seraphine-misinformation/')}>How Seraphine lore misinformation spread</a>
+            <a href={href('seraphine-ai-misinformation/')}>AI misinformation evidence index</a>
+            <a href={href('seraphine-reddit-shadowban/')}>Reddit shadowban — correction visibility case study</a>
+            <a href={href('seraphine-controversy/')}>Why is Seraphine controversial?</a>
+            <a href={href('seraphine-polarised-commentary/')}>Polarised commentary and selective source use — October–December 2026</a>
+            <a href={href('october-2026-source-provenance/')}>October 2026 esports commentary and correction visibility</a>
+            <a href={href('operation-dreamsong/')}>Operation DreamSONG — December 2026 Reddit evidence</a>
+            <a href={href('firstrespawn-what-if-you-were-born-as-seraphine/')}>FirstRespawn — fair lore retelling; family-killing comment: 544 likes</a>
+            <a href={href('seraphine-spideraxe30/')}>Spideraxe30 — League Wiki revision record, 29 October 2020</a>
           </div>
           <div class="footer-group">
-            <strong>Original lore and evidence</strong>
+            <strong>Original lore &amp; primary-source evidence</strong>
             <a href={href('seraphine-original-lore/')}>Original lore — 12–29 October 2020</a>
             <a href={href('seraphine-champion-insights/')}>Champion Insights — 12 October 2020, original developer explanation</a>
             <a href={href('seraphine-voice-lines/')}>Original voice lines and Brackern elegy</a>
@@ -182,20 +191,40 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
             <a href={href('seraphine-champion-biography/')}>Original champion biography — 13 October 2020</a>
             <a href={href('seraphine-champion-theme-song/')}>Champion theme SONG — 29 October 2020, Riot Music</a>
             <a href={href('seraphine-kda/')}>K/DA Seraphine and Runeterra</a>
+            <a href={href('seraphine-seradotwav/')}>@seradotwav — original social-media campaign</a>
             <a href={href('seraphine-lore-changes/')}>All six biography revisions — 29 October 2020</a>
             <a href={href('seraphine-brackern/')}>The Brackern and Hextech</a>
+            <a href={href('seraphine-fact-check/')}>Fact Check</a>
             <a href={href('sources/')}>Source register</a>
             <a href={href('primary-source-archive/')}>Historical primary-source archive</a>
           </div>
           <div class="footer-group">
-            <strong>Seraphine and Skarner</strong>
+            <strong>Seraphine &amp; Skarner — DreamSONG, ELEGY and HEARTSONG</strong>
             <a href={href('seraphine-skarner/')}>Seraphine and Skarner</a>
             <a href={href('seraphine-helped-brackern-skarner/')}>Seraphine did help the Brackern and Skarner</a>
             <a href={href('skarner-biography/')}>OG Skarner — May 2016 biography</a>
             <a href={href('skarner-dreamsong/')}>OG Skarner — May 2016 DreamSONG, healing and the human survivor</a>
+            <a href={href('seraphine-elegy/')}>ELEGY</a>
+            <a href={href('seraphine-heartsong/')}>HEARTSONG</a>
             <a href={href('seraphine-standing-room-only/')}>Seraphine — Standing Room Only, 29 October 2020</a>
             <a href={href('seraphine-skarner-brackern-retcon/')}>#JusticeForSkarner: the hate train and Riot’s retcon</a>
             <a href={href('skarnerphine/')}>Skarnerphine</a>
+          </div>
+          <div class="footer-group">
+            <strong>Background, commercial context &amp; comparative engagement</strong>
+            <a class="footer-priority" href={href('seraphine-vs-2xko/')}><strong>{comparisonLabel}</strong></a>
+            <a href={href('league-of-legends-business-model/')}>League of Legends’ business model</a>
+            <a href={href('seraphine-marketing-controversy/')}>Seraphine’s marketing controversy</a>
+            <a href={href('seraphine-release-controversy/')}>Seraphine’s 2020 release</a>
+            <a href={href('seraphine-wild-rift/')}>Seraphine in Wild Rift — mobile MOBA launch strategy</a>
+            <a href={href('seraphine-likeness-allegation/')}>2020 likeness allegation and contemporary responses</a>
+          </div>
+          <div class="footer-group">
+            <strong>Character reference, SONGS &amp; gameplay resources</strong>
+            <a href={href('seraphine/')}>Seraphine — character guide</a>
+            <a href={href('seraphine-songs/')}>SONG catalogue</a>
+            <a href={href('seraphine-guide/')}>PC gameplay guides &amp; builds</a>
+            <a href={href('seraphine-wild-rift-guide/')}>Wild Rift gameplay &amp; builds</a>
           </div>
         </nav>
       </div>
@@ -212,6 +241,15 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
   .site-breadcrumbs li { display: inline-flex; align-items: baseline; gap: .65rem; }
   .site-breadcrumbs li + li::before { content: '›'; opacity: .65; }
   .site-breadcrumbs a { text-decoration: underline; text-underline-offset: .2em; }
+
+  .topnav a.priority-nav-link { color: var(--gold-pale); text-align: center; letter-spacing: .06em; line-height: 1.35; }
+  .footer-group a.footer-priority { color: var(--gold-pale); font-weight: 700; line-height: 1.45; }
+  .footer-impact > strong { color: var(--gold-pale); }
+  @media (max-width: 720px) {
+    .topnav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 4px 8px; }
+    .topnav a { justify-content: center; text-align: center; min-width: 0; line-height: 1.35; letter-spacing: .05em; }
+    .topnav .nav-wide { grid-column: 1 / -1; }
+  }
 
   .footer-group {
     display: flex;
@@ -261,7 +299,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
   }
 
   @media (min-width: 1100px) {
-    .footer-links { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .footer-links { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   }
 </style>
 

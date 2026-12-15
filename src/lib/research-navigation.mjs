@@ -1,28 +1,172 @@
 // Central navigation: the human impact comes first. All destinations are real articles.
 export const prioritySlugs = [
   'seraphine-player-abuse', 'seraphine-misogyny', 'seraphine-parasocial-hatred',
-  'seraphine-child-safeguarding', 'seraphine-attention-farming', 'seraphine-fact-check',
+  'seraphine-child-safeguarding', 'seraphine-attention-farming', 'seraphine-youtube',
+  'seraphine-lore-misinformation-six-years-later', 'seraphine-fact-check',
   'seraphine-it-that-sings-skarner-custom-skin', 'seraphine-vs-2xko', 'research', 'seraphine-lore-misinformation-investigation'
 ];
 export const priorityLabels = {
-  'en-GB': ['Sexual harassment & player abuse', 'Community MISOGYNY', 'Parasocial hatred', 'MINORS safeguarding', 'Influencer attention farming', 'Fact Check', 'Horror imagery & dismemberment', 'Seraphine vs 2XKO', 'All research', 'Full investigation'],
-  'ko-KR': ['성희롱 및 플레이어 괴롭힘', '커뮤니티 여성혐오', '준사회적 증오', '미성년자 보호', '인플루언서 조회수 유도', '팩트체크', '공포 이미지와 신체 절단', '세라핀 vs 2XKO', '전체 조사 자료', '전체 조사'],
-  'fr-FR': ['Harcèlement sexuel et abus envers les joueurs', 'Misogynie communautaire', 'Haine parasociale', 'Protection des mineurs', 'Course aux vues des influenceurs', 'Vérification des faits', 'Imagerie horrifique et démembrement', 'Seraphine vs 2XKO', 'Toutes les recherches', 'Enquête complète'],
-  'pl-PL': ['Molestowanie seksualne i nękanie graczy', 'Mizoginia społeczności', 'Nienawiść paraspołeczna', 'Ochrona nieletnich', 'Pogoń influencerów za wyświetleniami', 'Weryfikacja faktów', 'Obrazy grozy i rozczłonkowanie', 'Seraphine vs 2XKO', 'Wszystkie badania', 'Pełne dochodzenie'],
-  'de-DE': ['Sexuelle Belästigung und Spieler-Missbrauch', 'Misogynie in der Community', 'Parasozialer Hass', 'Schutz Minderjähriger', 'Reichweitenjagd der Influencer', 'Faktencheck', 'Horror-Bilder und Zerstückelung', 'Seraphine vs. 2XKO', 'Alle Untersuchungen', 'Vollständige Untersuchung'],
-  'zh-CN': ['性骚扰与玩家欺凌', '社区厌女', '拟社会仇恨', '未成年人保护', '网红流量炒作', '事实核查', '恐怖图像与肢解', '萨勒芬妮与 2XKO', '全部研究', '完整调查'],
-  'tr-TR': ['Cinsel taciz ve oyunculara kötü muamele', 'Toplulukta kadın düşmanlığı', 'Parasosyal nefret', 'Çocukların korunması', 'Fenomenlerin izlenme avcılığı', 'Gerçeklik kontrolü', 'Korku görselleri ve parçalama', 'Seraphine ve 2XKO', 'Tüm araştırmalar', 'Tam inceleme'],
-  'es': ['Acoso sexual y abuso a jugadores', 'Misoginia en la comunidad', 'Odio parasocial', 'Protección de menores', 'Captación de visitas por influencers', 'Verificación de hechos', 'Imágenes de terror y desmembramiento', 'Seraphine vs. 2XKO', 'Toda la investigación', 'Investigación completa'],
-  'pt-BR': ['Assédio sexual e abuso contra jogadores', 'Misoginia na comunidade', 'Ódio parassocial', 'Proteção de menores', 'Busca de visualizações por influenciadores', 'Verificação de fatos', 'Imagens de horror e desmembramento', 'Seraphine vs 2XKO', 'Todas as pesquisas', 'Investigação completa'],
-  'vi-VN': ['Quấy rối tình dục và ngược đãi người chơi', 'Kỳ thị phụ nữ trong cộng đồng', 'Thù ghét cận xã hội', 'Bảo vệ trẻ vị thành niên', 'Câu lượt xem của người có ảnh hưởng', 'Kiểm chứng sự thật', 'Hình ảnh kinh dị và phân thây', 'Seraphine và 2XKO', 'Toàn bộ nghiên cứu', 'Toàn bộ cuộc điều tra'],
-  'zh-TW': ['性騷擾與玩家霸凌', '社群厭女', '擬社會仇恨', '未成年人保護', '網紅流量炒作', '事實查核', '恐怖圖像與肢解', '瑟菈紛與 2XKO', '全部研究', '完整調查']
+  "en-GB": [
+    "SEXUAL HARASSMENT & REAL PLAYER ABUSE",
+    "Community MISOGYNY",
+    "Parasocial hatred",
+    "MINORS safeguarding",
+    "Influencer attention farming",
+    "Influencer manipulation & COMPLICITY — evidence (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "SIX YEARS OF MISINFORMATION (2020–2026)",
+    "Fact Check",
+    "Horror imagery & dismemberment",
+    "Seraphine vs 2XKO — ONE optional, girly, feminine champion (0.658% of the launch-era roster) vs an ENTIRE standalone game — 5.74M vs 912K views (6.29×)",
+    "All research",
+    "Full investigation"
+  ],
+  "ko-KR": [
+    "성희롱 및 플레이어 괴롭힘",
+    "커뮤니티 여성혐오",
+    "준사회적 증오",
+    "미성년자 보호",
+    "인플루언서 조회수 유도",
+    "인플루언서의 여론 조작 및 공모 관련 증거 (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "6년간의 허위 정보 (2020–2026)",
+    "팩트체크",
+    "공포 이미지와 신체 절단",
+    "세라핀 vs 2XKO — 여성스러운 선택형 챔피언 한 명(출시 당시 0.658%) vs 게임 전체 · 574만 vs 91.2만 조회수 (6.29배)",
+    "전체 조사 자료",
+    "전체 조사"
+  ],
+  "fr-FR": [
+    "Harcèlement sexuel et abus envers les joueurs",
+    "Misogynie communautaire",
+    "Haine parasociale",
+    "Protection des mineurs",
+    "Course aux vues des influenceurs",
+    "Manipulation et complicité des influenceurs — examen des preuves (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "SIX ANS DE DÉSINFORMATION (2020–2026)",
+    "Vérification des faits",
+    "Imagerie horrifique et démembrement",
+    "Seraphine vs 2XKO — UNE championne féminine facultative (0,658 % des champions au lancement) vs un jeu ENTIER · 5,74 M vs 912 k vues (×6,29)",
+    "Toutes les recherches",
+    "Enquête complète"
+  ],
+  "pl-PL": [
+    "Molestowanie seksualne i nękanie graczy",
+    "Mizoginia społeczności",
+    "Nienawiść paraspołeczna",
+    "Ochrona nieletnich",
+    "Pogoń influencerów za wyświetleniami",
+    "Manipulacja i współudział influencerów — analiza dowodów (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "SZEŚĆ LAT DEZINFORMACJI (2020–2026)",
+    "Weryfikacja faktów",
+    "Obrazy grozy i rozczłonkowanie",
+    "Seraphine vs 2XKO — JEDNA opcjonalna, dziewczęca bohaterka (0,658% bohaterów w dniu premiery) vs CAŁA gra · 5,74 mln vs 912 tys. wyświetleń (6,29×)",
+    "Wszystkie badania",
+    "Pełne dochodzenie"
+  ],
+  "de-DE": [
+    "Sexuelle Belästigung und Spieler-Missbrauch",
+    "Misogynie in der Community",
+    "Parasozialer Hass",
+    "Schutz Minderjähriger",
+    "Reichweitenjagd der Influencer",
+    "Influencer-Manipulation und Mitverantwortung — Belegprüfung (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "SECHS JAHRE FEHLINFORMATIONEN (2020–2026)",
+    "Faktencheck",
+    "Horror-Bilder und Zerstückelung",
+    "Seraphine vs. 2XKO — EINE optionale, feminine Championin (0,658 % des Kaders bei Veröffentlichung) vs ein GANZES Spiel · 5,74 Mio. vs. 912 Tsd. Aufrufe (6,29×)",
+    "Alle Untersuchungen",
+    "Vollständige Untersuchung"
+  ],
+  "zh-CN": [
+    "性骚扰与玩家欺凌",
+    "社区厌女",
+    "拟社会仇恨",
+    "未成年人保护",
+    "网红流量炒作",
+    "网红操纵舆论与共谋相关证据 (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "六年错误信息（2020–2026）",
+    "事实核查",
+    "恐怖图像与肢解",
+    "萨勒芬妮与 2XKO — 一名可选的女性化英雄（发布时英雄阵容的0.658%）vs 整款游戏 · 574万 vs 91.2万观看量（6.29倍）",
+    "全部研究",
+    "完整调查"
+  ],
+  "tr-TR": [
+    "Cinsel taciz ve oyunculara kötü muamele",
+    "Toplulukta kadın düşmanlığı",
+    "Parasosyal nefret",
+    "Çocukların korunması",
+    "Fenomenlerin izlenme avcılığı",
+    "Fenomenlerin manipülasyonu ve suç ortaklığına ilişkin kanıtlar (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "ALTI YILLIK YANLIŞ BİLGİ (2020–2026)",
+    "Gerçeklik kontrolü",
+    "Korku görselleri ve parçalama",
+    "Seraphine ve 2XKO — TEK isteğe bağlı, feminen şampiyon (çıkış dönemindeki kadronun %0,658’i) vs bütün bir oyun · 5,74 milyon vs 912 bin izlenme (6,29 kat)",
+    "Tüm araştırmalar",
+    "Tam inceleme"
+  ],
+  "es": [
+    "Acoso sexual y abuso a jugadores",
+    "Misoginia en la comunidad",
+    "Odio parasocial",
+    "Protección de menores",
+    "Captación de visitas por influencers",
+    "Manipulación y complicidad de influencers — examen de pruebas (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "SEIS AÑOS DE DESINFORMACIÓN (2020–2026)",
+    "Verificación de hechos",
+    "Imágenes de terror y desmembramiento",
+    "Seraphine vs. 2XKO — UNA campeona femenina opcional (0,658 % del plantel en su lanzamiento) vs un juego ENTERO · 5,74 M vs 912 mil visualizaciones (6,29×)",
+    "Toda la investigación",
+    "Investigación completa"
+  ],
+  "pt-BR": [
+    "Assédio sexual e abuso contra jogadores",
+    "Misoginia na comunidade",
+    "Ódio parassocial",
+    "Proteção de menores",
+    "Busca de visualizações por influenciadores",
+    "Manipulação e cumplicidade de influenciadores — análise das evidências (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "SEIS ANOS DE DESINFORMAÇÃO (2020–2026)",
+    "Verificação de fatos",
+    "Imagens de horror e desmembramento",
+    "Seraphine vs. 2XKO — UMA campeã feminina opcional (0,658% dos campeões no lançamento) vs um jogo INTEIRO · 5,74 mi vs 912 mil visualizações (6,29×)",
+    "Todas as pesquisas",
+    "Investigação completa"
+  ],
+  "vi-VN": [
+    "Quấy rối tình dục và ngược đãi người chơi",
+    "Kỳ thị phụ nữ trong cộng đồng",
+    "Thù ghét cận xã hội",
+    "Bảo vệ trẻ vị thành niên",
+    "Câu lượt xem của người có ảnh hưởng",
+    "Thao túng và sự đồng lõa của người có ảnh hưởng — đối chiếu bằng chứng (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "SÁU NĂM THÔNG TIN SAI LỆCH (2020–2026)",
+    "Kiểm chứng sự thật",
+    "Hình ảnh kinh dị và phân thây",
+    "Seraphine và 2XKO — MỘT tướng nữ tính tuỳ chọn (0,658% số tướng khi ra mắt) vs cả một trò chơi · 5,74 triệu vs 912 nghìn lượt xem (6,29 lần)",
+    "Toàn bộ nghiên cứu",
+    "Toàn bộ cuộc điều tra"
+  ],
+  "zh-TW": [
+    "性騷擾與玩家霸凌",
+    "社群厭女",
+    "擬社會仇恨",
+    "未成年人保護",
+    "網紅流量炒作",
+    "網紅操縱輿論與共謀相關證據 (Skooch, Necrit, TBSkyen, NickyBoi, ProGuides, Craisze)",
+    "六年錯誤資訊（2020–2026）",
+    "事實查核",
+    "恐怖圖像與肢解",
+    "瑟菈紛與 2XKO — 一名可選的女性化英雄（推出時英雄陣容的0.658%）vs 整款遊戲 · 574萬 vs 91.2萬觀看次數（6.29倍）",
+    "全部研究",
+    "完整調查"
+  ]
 };
-// The first two entries in each group are also visible in the shared footer.
+// Research directory and shared footer destinations.
 export const researchGroups = [
   { title: 'Player abuse, MISOGYNY and safeguarding', id: 'human-impact', entries: [
-    ['seraphine-player-abuse','Sexual harassment & player abuse'], ['seraphine-misogyny','Community MISOGYNY'], ['seraphine-player-harassment','Player harassment evidence register'], ['seraphine-harassment','Harassment overview'], ['seraphine-bullying','Bullying'], ['seraphine-sexism','Sexism'], ['seraphine-parasocial-hatred','Parasocial hatred'], ['seraphine-child-safeguarding','MINORS safeguarding'], ['seraphine-criticism-vs-hatred','Criticism vs hatred'], ['seraphine-double-standards','Double standards'], ['seraphine-character-assassination','Character assassination'], ['seraphine-is-so-pretty','Historical horror artwork'], ['seraphine-it-that-sings-skarner-skin','It That Sings — skin research'], ['seraphine-it-that-sings-skarner-custom-skin','Horror imagery & dismemberment'], ['seraphine-belle-delphine','Belle Delphine comparison research'], ['seraphine-lgbt','LGBT representation'], ['seraphine-neurodiversity','Neurodiversity'], ['seraphine-accessibility','Accessibility'], ['seraphine-gore','Horror imagery research'] ] },
+    ['seraphine-player-abuse','SEXUAL HARASSMENT & REAL PLAYER ABUSE'], ['seraphine-misogyny','Community MISOGYNY'], ['seraphine-parasocial-hatred','Parasocial hatred'], ['seraphine-child-safeguarding','MINORS safeguarding'], ['seraphine-player-harassment','Player harassment evidence register'], ['seraphine-harassment','Harassment overview'], ['seraphine-bullying','Bullying'], ['seraphine-sexism','Sexism'], ['seraphine-criticism-vs-hatred','Criticism vs hatred'], ['seraphine-double-standards','Double standards'], ['seraphine-character-assassination','Character assassination'], ['seraphine-is-so-pretty','Historical horror artwork'], ['seraphine-it-that-sings-skarner-skin','It That Sings — skin research'], ['seraphine-it-that-sings-skarner-custom-skin','Horror imagery & dismemberment'], ['seraphine-belle-delphine','Belle Delphine comparison research'], ['seraphine-lgbt','LGBT representation'], ['seraphine-neurodiversity','Neurodiversity'], ['seraphine-accessibility','Accessibility'], ['seraphine-gore','Horror imagery research'] ] },
   { title: 'FALSE NARRATIVES and influencer attention farming', id: 'misinformation', entries: [
-    ['seraphine-lore-misinformation-investigation','Full investigation'], ['seraphine-attention-farming','Attention farming'], ['seraphine-hate-train','Hate train'], ['seraphine-hate-train-revived','Hate train revived — first lore share'],  ['seraphine-bandwagon-effect','Bandwagon effect'], ['seraphine-youtube','YouTube evidence'], ['seraphine-misinformation','Misinformation analysis'], ['seraphine-lore-misinformation-six-years-later','Lore misinformation — six years later (2020–2026)'], ['seraphine-vs-2xko','Seraphine vs 2XKO'], ['seraphine-controversy','Controversy'], ['seraphine-polarised-commentary','Polarised commentary'], ['seraphine-marketing-controversy','Marketing controversy'], ['seraphine-release-controversy','Release controversy'], ['league-of-legends-business-model','League of Legends business model'], ['seraphine-likeness-allegation','Likeness allegation research'] ] },
+    ['seraphine-lore-misinformation-investigation','Full investigation'], ['seraphine-youtube','Influencer cross-examinations — 17 video examinations'], ['seraphine-lore-misinformation-six-years-later','Lore misinformation — six years later (2020–2026)'], ['seraphine-attention-farming','Attention farming'], ['seraphine-hate-train','Hate train'], ['seraphine-hate-train-revived','Hate train revived — first lore share'],  ['seraphine-bandwagon-effect','Bandwagon effect'], ['seraphine-misinformation','Misinformation analysis'], ['seraphine-vs-2xko','Seraphine vs 2XKO'], ['seraphine-controversy','Controversy'], ['seraphine-polarised-commentary','Polarised commentary'], ['seraphine-marketing-controversy','Marketing controversy'], ['seraphine-release-controversy','Release controversy'], ['league-of-legends-business-model','League of Legends business model'], ['seraphine-likeness-allegation','Likeness allegation research'] ] },
   { title: 'Fact checks and original lore', id: 'lore', entries: [
     ['seraphine-fact-check','Fact Check'], ['seraphine','Seraphine — character guide'], ['seraphine-league-of-legends','Seraphine League of Legends — original lore and controversy'], ['seraphine-lol','Seraphine LoL — lore, champion development and music'], ['seraphine-original-lore','Original lore'], ['seraphine-faq','FAQ'], ['seraphine-facts','Facts'], ['seraphine-misunderstood','Misunderstood'], ['seraphine-brackern-souls','Brackern souls'], ['seraphine-hears-the-brackern','HEARING the Brackern'], ['seraphine-killed-skarners-family','Skarner’s family'], ['firstrespawn-what-if-you-were-born-as-seraphine','FirstRespawn — What if you were born as Seraphine? (25 November 2026)'], ['seraphine-innocent','Innocence'], ['seraphine-evil','Evil'], ['seraphine-villain','Villain'], ['seraphine-selfish','Selfishness'], ['seraphine-narcissist','Narcissism'], ['seraphine-sociopath','Sociopath'], ['seraphine-psychopath','Psychopath'], ['seraphine-empathy','Empathy'], ['seraphine-skarner','Seraphine & Skarner'], ['seraphine-dreamsong','DreamSONG'], ['seraphine-elegy','ELEGY'], ['seraphine-quotes','Quotes'], ['seraphine-lore-changes','Six biography revisions'], ['seraphine-champion-insights','Champion Insights'], ['seraphine-champion-biography','Champion biography'], ['skarner-biography','Skarner biography'], ['skarner-dreamsong','Original Skarner DreamSONG'], ['seraphine-standing-room-only','Standing Room Only'], ['seraphine-helped-brackern-skarner','Helping the Brackern'], ['seraphine-skarner-brackern-retcon','Brackern retcon'], ['seraphine-brackern','Brackern research'], ['skarnerphine','SkarnerPhine'], ['seraphine-personality','Personality'], ['seraphine-voice-lines','Voice lines'] ] },
   { title: 'Seraphine gameplay guides and builds', id: 'gameplay', entries: [
@@ -82,3 +226,8 @@ export const researchGroups = [
   { title: 'Evidence, methodology and media', id: 'evidence', entries: [
     ['press','Press and Media'], ['seraphine-investigation-timeline','Investigation timeline'], ['investigation-methodology','Methodology'], ['sources','Source register'], ['primary-source-archive','Primary-source archive'], ['operation-dreamsong','Operation DreamSONG'], ['seraphine-reddit-shadowban','Reddit moderation research'], ['seraphine-reddit-censorship','Reddit censorship and discourse'], ['seraphine-reddit-project-showcase','Reddit showcase — player harassment and reception'], ['october-2026-source-provenance','October 2026 source provenance'] ] }
 ];
+
+export const englishPrimarySlugs = ['seraphine-player-abuse', 'seraphine-youtube', 'seraphine-lore-misinformation-six-years-later', 'seraphine-lore-misinformation-investigation'];
+export const footerGroupOrder = ['human-impact', 'misinformation', 'corrections', 'lore', 'evidence', 'music', 'gameplay', 'wild-rift'];
+export const comparisonLabel = priorityLabels['en-GB'][prioritySlugs.indexOf('seraphine-vs-2xko')];
+export const influencerEvidenceLabel = priorityLabels['en-GB'][prioritySlugs.indexOf('seraphine-youtube')];

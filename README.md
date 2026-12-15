@@ -22,7 +22,9 @@ Our mission is to investigate and correct six years of misinformation surroundin
 **Financial transparency — 6 November to 7 December 2026:** £362.91 in recorded personal purchase payments across 22 transactions. [OSINT integrity and expenditure register](public/OSINT/integrity/manifest.json) · [Redacted receipt-index ZIP](https://seraphine-lore.github.io/OSINT/integrity/expenses-redacted.zip). The original 33-file receipt archive (6 November–6 December) is retained privately, with its SHA-256 recorded in the register. The additional 7 December PDB purchase (£38.49, including £6.42 VAT) is recorded separately in the same register.
 
 
-[Principles](docs/we-are-zero/PRINCIPLES.md) · [COMPLICITY SAFETY ACT — proposed concept](docs/we-are-zero/COMPLICITY-SAFETY-ACT.md) · [PRIME CASE STUDY 001](docs/we-are-zero/CASE-STUDY-001.md)
+[Principles](docs/we-are-zero/PRINCIPLES.md) · [PRIME CASE STUDY 001](docs/we-are-zero/CASE-STUDY-001.md)
+
+**Principle of NPO: [COMPLICITY SAFETY ACT](docs/we-are-zero/COMPLICITY-SAFETY-ACT.md)**
 
 ---
 

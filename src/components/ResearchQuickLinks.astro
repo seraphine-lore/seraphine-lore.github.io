@@ -1,5 +1,5 @@
 ---
-import { prioritySlugs, priorityLabels, researchGroups } from '../lib/research-navigation.mjs';
+import { prioritySlugs, priorityLabels, researchGroups, englishPrimarySlugs, footerGroupOrder } from '../lib/research-navigation.mjs';
 interface Props {
   locale?: string;
   placement?: 'header' | 'footer';
@@ -9,102 +9,95 @@ const labels: Record<string, string[]> = {
   "en-GB": [
     "Featured research",
     "GitHub project",
-    "Seraphine vs 2XKO — ONE optional, girly champion IP (just 0.658% of the launch-era roster) vs an ENTIRE standalone game · 5.74M vs 912K views (6.29×)",
     "Horror imagery of a fictional feminine teenage girl — custom skin, engagement & safeguarding MINORS"
   ],
   "ko-KR": [
     "주요 조사 자료",
     "GitHub 프로젝트",
-    "세라핀 vs 2XKO — 574만 vs 91.2만 조회수 (6.29배) · 출시 당시 챔피언의 0.658% vs 게임 전체 (영어)",
     "가상의 여성스러운 10대 소녀를 묘사한 공포 팬아트 — 커스텀 스킨, 반응 지표와 어린 팬 (영어)"
   ],
   "fr-FR": [
     "Dossiers à découvrir",
     "Projet GitHub",
-    "Seraphine vs 2XKO — 5,74 M vs 912 k vues (×6,29) · 0,658 % des champions au lancement vs un jeu entier (EN)",
     "Imagerie horrifique d’une adolescente fictive et féminine — skin, audience et jeunes fans (EN)"
   ],
   "pl-PL": [
     "Wybrane materiały",
     "Projekt GitHub",
-    "Seraphine vs 2XKO — 5,74 mln vs 912 tys. wyświetleń (6,29×) · 0,658% bohaterów w dniu premiery vs cała gra (EN)",
     "Grafika grozy przedstawiająca fikcyjną, kobiecą nastolatkę — skórka, odbiór i młode fanki (EN)"
   ],
   "de-DE": [
     "Ausgewählte Untersuchungen",
     "GitHub-Projekt",
-    "Seraphine vs. 2XKO — 5,74 Mio. vs. 912 Tsd. Aufrufe (6,29×) · 0,658 % der Champions bei Veröffentlichung vs. ein ganzes Spiel (EN)",
     "Horror-Fanart einer fiktiven, femininen Teenagerin — Custom-Skin, Resonanz und junge Fans (EN)"
   ],
   "zh-CN": [
     "重点调查",
     "GitHub 项目",
-    "萨勒芬妮与 2XKO — 574万 vs 91.2万观看量（6.29倍）· 发布时英雄阵容的0.658% vs 整款游戏（英文）",
     "虚构女性化少女的恐怖同人图 — 自制皮肤、互动数据与年轻粉丝（英文）"
   ],
   "tr-TR": [
     "Öne çıkan araştırmalar",
     "GitHub projesi",
-    "Seraphine ve 2XKO — 5,74 milyon vs 912 bin izlenme (6,29 kat) · çıkış dönemindeki şampiyonların %0,658’i vs bütün bir oyun (EN)",
     "Kurgusal, feminen bir genç kızın korku tasviri — özel kostüm, etkileşim ve genç hayranlar (EN)"
   ],
   "es": [
     "Investigaciones destacadas",
     "Proyecto GitHub",
-    "Seraphine vs. 2XKO — 5,74 M vs 912 mil visualizaciones (6,29×) · 0,658 % de los campeones en su lanzamiento vs un juego entero (EN)",
     "Imagen de terror de una adolescente ficticia y femenina — skin, interacciones y fans jóvenes (EN)"
   ],
   "pt-BR": [
     "Investigações em destaque",
     "Projeto GitHub",
-    "Seraphine vs. 2XKO — 5,74 mi vs 912 mil visualizações (6,29×) · 0,658% dos campeões no lançamento vs um jogo inteiro (EN)",
     "Imagem de terror de uma adolescente fictícia e feminina — skin, engajamento e fãs jovens (EN)"
   ],
   "vi-VN": [
     "Nghiên cứu nổi bật",
     "Dự án GitHub",
-    "Seraphine và 2XKO — 5,74 triệu vs 912 nghìn lượt xem (6,29 lần) · 0,658% số tướng khi ra mắt vs cả một trò chơi (EN)",
     "Tranh kinh dị về cô gái tuổi teen hư cấu, nữ tính — trang phục, tương tác và fan trẻ (EN)"
   ],
   "zh-TW": [
     "重點調查",
     "GitHub 專案",
-    "瑟菈紛與 2XKO — 574萬 vs 91.2萬觀看次數（6.29倍）· 推出時英雄陣容的0.658% vs 整款遊戲（英文）",
     "虛構女性化少女的恐怖同人圖 — 自製造型、互動數據與年輕粉絲（英文）"
   ]
 };
-const [heading, github, comparison, artwork] = labels[locale] ?? labels['en-GB'];
+const [heading, github, artwork] = labels[locale] ?? labels['en-GB'];
 const activePath = Astro.url.pathname.replace(/\/?$/, '/');
 const linkLabels = priorityLabels[locale as keyof typeof priorityLabels] ?? priorityLabels['en-GB'];
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+const comparison = linkLabels[prioritySlugs.indexOf('seraphine-vs-2xko')];
+const wideSlugs = ['seraphine-youtube', 'seraphine-vs-2xko'];
+const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => group.id === id)!).filter(group => locale !== 'en-GB' || ['corrections', 'evidence', 'music', 'gameplay', 'wild-rift'].includes(group.id));
 ---
 {placement === 'header' ? (
   <nav class="research-quick-links research-quick-links--header" aria-label={heading}>
     <ul class="research-priority-list">
-      {prioritySlugs.map((slug, index) => locale === 'en-GB' && slug === 'seraphine-lore-misinformation-investigation' ? null : (
-        <li><a class:list={[slug === 'seraphine-it-that-sings-skarner-custom-skin' && 'research-horror-link', index === 0 && 'research-impact-link']} href={root + slug + '/'} hreflang="en-GB" lang={locale} target="_self" aria-current={activePath === root + slug + '/' ? 'page' : undefined}>{linkLabels[index]}{locale !== 'en-GB' ? ' (EN)' : ''}</a></li>
+      {prioritySlugs.map((slug, index) => locale === 'en-GB' && englishPrimarySlugs.includes(slug) ? null : (
+        <li class:list={[wideSlugs.includes(slug) && 'research-wide-link']}><a class:list={[slug === 'seraphine-it-that-sings-skarner-custom-skin' && 'research-horror-link', (index < 4 || englishPrimarySlugs.includes(slug) || slug === 'seraphine-vs-2xko') && 'research-impact-link']} href={root + slug + '/'} hreflang="en-GB" lang={locale} target="_self" aria-current={activePath === root + slug + '/' ? 'page' : undefined}>{linkLabels[index]}{locale !== 'en-GB' ? ' (EN)' : ''}</a></li>
       ))}
     </ul>
   </nav>
 ) : (
   <nav class="research-quick-links research-quick-links--footer" aria-label={heading + ' — EN'}>
     <div class="research-footer-groups" lang="en-GB">
-      {researchGroups.map(group => (
+      {footerGroups.map(group => (
         <div class="research-footer-group">
           <a class="research-group-title" href={root + 'research/#' + group.id} hreflang="en-GB" target="_self">{group.title}</a>
-          {group.entries.slice(0, 2).map(([slug, label]) => <a href={root + slug + '/'} hreflang="en-GB" target="_self">{label}</a>)}
+          {group.entries.slice(0, group.id === 'human-impact' || group.id === 'misinformation' ? 4 : 2).map(([slug, label]) => <a href={root + slug + '/'} hreflang="en-GB" target="_self">{label}</a>)}
         </div>
       ))}
     </div>
     <a href={root + 'research/'} hreflang="en-GB" target="_self">{linkLabels[prioritySlugs.indexOf('research')]}{locale !== 'en-GB' ? ' (EN)' : ''}</a>
     <a href="https://github.com/seraphine-lore/seraphine-lore.github.io" target="_blank" rel="noopener noreferrer">{github} <span aria-hidden="true">↗</span></a>
-    <a href={root + 'seraphine-vs-2xko/'} hreflang="en-GB" target="_self">{comparison}</a>
-    <a href={root + 'seraphine-it-that-sings-skarner-custom-skin/'} hreflang="en-GB" target="_self">{artwork}</a>
+    {locale !== 'en-GB' && <a class="research-impact-link" href={root + 'seraphine-vs-2xko/'} hreflang="en-GB" target="_self">{comparison} (EN)</a>}
+    {locale !== 'en-GB' && <a href={root + 'seraphine-it-that-sings-skarner-custom-skin/'} hreflang="en-GB" target="_self">{artwork}</a>}
   </nav>
 )}
 {placement === 'footer' && (
   <nav class="about-footer" aria-label="About">
     <strong>About</strong>
+    {locale !== 'en-GB' && <a href={root + 'achievements/'} hreflang="en-GB" target="_self">Project achievements (EN)</a>}
     <a href={root + 'cto-legal-statement/'} hreflang="en-GB" target="_self">CTO — Freedom of Expression{locale !== 'en-GB' ? ' (EN)' : ''}</a>
   </nav>
 )}
@@ -163,6 +156,7 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
     .research-quick-links { gap: .45rem .85rem; padding: .55rem .75rem; }
     .research-quick-links a { font-size: .82rem; }
     .research-priority-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .research-priority-list a { width: 100%; justify-content: center; }
+    .research-priority-list a { width: 100%; justify-content: center; padding: .3rem .45rem; line-height: 1.35; }
+    .research-priority-list .research-wide-link { grid-column: 1 / -1; }
   }
 </style>

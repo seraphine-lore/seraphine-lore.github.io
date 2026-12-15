@@ -50,6 +50,6 @@ test('shared footer identifies the precise historical lore dates and wiki editor
   assert.match(layout, /Original champion biography — 13 October 2020/);
   assert.match(layout, /All six biography revisions — 29 October 2020/);
   assert.match(layout, /Standing Room Only, 29 October 2020/);
-  const group = layout.split('Influencer cross-examinations and wiki editorial record')[1]?.split('</div>')[0] ?? '';
+  const group = layout.split('id="footer-misinformation"')[1]?.split('</div>')[0] ?? '';
   assert.match(group, /Spideraxe30 — League Wiki revision record, 29 October 2020/);
 });

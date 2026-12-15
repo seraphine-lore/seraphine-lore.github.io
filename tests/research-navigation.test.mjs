@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { prioritySlugs, priorityLabels, researchGroups } from '../src/lib/research-navigation.mjs';
+import { prioritySlugs, priorityLabels, researchGroups, englishPrimarySlugs, footerGroupOrder, comparisonLabel, influencerEvidenceLabel } from '../src/lib/research-navigation.mjs';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const files = readdirSync(new URL('../src/pages/', import.meta.url));
 const routes = new Set([...files.map(x => x.replace(/\.(md|astro|mdx)$/, '')), ...Array.from(read('src/data/research.ts').matchAll(/(?:"slug"|\bslug)\s*:\s*["']([^"']+)["']/g), x => x[1]), 'seraphine-youtube']);
@@ -49,4 +49,37 @@ test('notice is explicitly project-labelled and avoids the redundant legal foote
   assert.match(notice, /PROJECT RED NOTICE/);
   assert.match(notice, /INTELLIGENCE SHARED WITH THE IPI/);
   assert.doesNotMatch(notice, /Project editorial alert|Not an official legal notice/);
+});
+
+test('primary navigation foregrounds real player abuse and evidence rather than gameplay', () => {
+  const layout = read('src/layouts/SiteLayout.astro');
+  const header = layout.split('<nav aria-label="Primary navigation"')[1].split('</nav>')[0];
+  for (const slug of englishPrimarySlugs) assert.ok(header.includes("href('" + slug + "/')"), slug);
+  assert.doesNotMatch(header, /seraphine-guide\/|seraphine-wild-rift-guide\//);
+  assert.ok(header.indexOf("seraphine-player-abuse/") < header.indexOf("seraphine-original-lore/"));
+  assert.match(header, /influencerEvidenceLabel/);
+  const footer = layout.split('<footer')[1];
+  for (const slug of ['seraphine-player-abuse','seraphine-misogyny','seraphine-child-safeguarding','seraphine-parasocial-hatred','seraphine-youtube','seraphine-attention-farming','seraphine-bandwagon-effect','seraphine-lore-misinformation-six-years-later','seraphine-guide','seraphine-wild-rift-guide']) {
+    assert.ok(footer.includes("href('" + slug + "/')"), slug);
+  }
+  assert.ok(footer.indexOf('id="footer-human-impact"') < footer.indexOf('id="footer-influencer-evidence"'));
+  assert.ok(footer.indexOf('id="footer-influencer-evidence"') < footer.indexOf('Character reference, SONGS'));
+  assert.ok(footer.includes('comparisonLabel'));
+  assert.match(footer, /17 video examinations · 8.21M cumulative views/);
+  assert.deepEqual(footerGroupOrder.slice(0,3), ['human-impact','misinformation','corrections']);
+  assert.match(read('src/components/ResearchQuickLinks.astro'), /englishPrimarySlugs\.includes\(slug\)/);
+});
+test('all locales retain the comparison statistics and master evidence destination', () => {
+  const creators = ['Skooch','Necrit','TBSkyen','NickyBoi','ProGuides','Craisze'];
+  for (const [locale, labels] of Object.entries(priorityLabels)) {
+    const evidence = labels[prioritySlugs.indexOf('seraphine-youtube')];
+    for (const creator of creators) assert.ok(evidence.includes(creator), locale + ': ' + creator);
+    const comparison = labels[prioritySlugs.indexOf('seraphine-vs-2xko')];
+    assert.match(comparison, /0[.,]658/);
+    assert.match(comparison, /6[.,]29/);
+    assert.match(labels[prioritySlugs.indexOf('seraphine-lore-misinformation-six-years-later')], /2020–2026/);
+  }
+  assert.match(comparisonLabel, /girly, feminine champion/);
+  assert.match(comparisonLabel, /5\.74M vs 912K views \(6\.29×\)/);
+  assert.match(influencerEvidenceLabel, /COMPLICITY — evidence/);
 });
