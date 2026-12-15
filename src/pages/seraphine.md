@@ -16,6 +16,8 @@ citations:
   - https://playriftbound.com/en-us/card-gallery/
 ---
 
+**Explore by topic:** [Seraphine League of Legends — original lore, controversy and misinformation](/seraphine-league-of-legends/) · [Seraphine LoL — champion development, K/DA and music](/seraphine-lol/).
+
 ## Who is Seraphine?
 
 **Seraphine, the Starry-Eyed Songstress, is a musical mage and support champion in League of Legends.** Riot originally designed her for mid lane, as confirmed in its [September 2020 roadmap](https://www.leagueoflegends.com/en-us/news/dev/champion-roadmap-september-2020/) and [patch 13.21 notes](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-13-21-notes/). Born in Piltover to parents from Zaun, she hears the emotional songs of other people and uses her musical talent to help bring the two cities together. She became playable on 29 October 2020, during patch 10.22.
