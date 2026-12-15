@@ -1,6 +1,7 @@
-a12d39cb4dd63bd23ed8f141f8351d42ad2c91ec7f21197568f0e5b4f29e2917  2026-12-15-seraphine-lore-lighthouse-mobile-overview.png
-8ca8ed6ddc3c73e8c117d0df0abdf39033036195455f98bf2edd6c8206c3e52c  2026-12-15-seraphine-lore-lighthouse-mobile-performance-metrics.png
-9f4c603fcf2dbccde310f80ed52cb9d164ebc18371c2301ec020a8efaf50b85e  2026-12-15-seraphine-lore-lighthouse-mobile-accessibility.png
-3f92a3ba3a85dbf9ec545b70b6209c45b2ed8502346b2a85f711f7bf958e9ccc  2026-12-15-seraphine-lore-lighthouse-mobile-best-practices.png
-5c666a3b67ee9ec550b82e6af8b11fb6d4aceaa24b0653bdceb91483f46c7836  2026-12-15-seraphine-lore-lighthouse-mobile-seo.png
-462643f2ff31aab8cb52a08fddffe4e1a480843f5268983a335925d38f61a33a  2026-12-15-seraphine-lore-lighthouse-mobile-agentic-browsing.png
+bd009861bc1cbc8b43eb85fee4d037fe1d47018d588af26143444abb821f1c83  2026-12-15-seraphine-lore-lighthouse-mobile-overview.png
+18ee57ae9d47f4cbf623242c68852f4f8b305e3368f9786e7b898869f9532c2b  2026-12-15-seraphine-lore-lighthouse-mobile-performance-metrics.png
+668f30ca7d822a0444f3b3ccc5cda09cf4971a58abd131f359bddafcf4b8c994  2026-12-15-seraphine-lore-lighthouse-mobile-accessibility.png
+ba5183fb0cf6e6b38388436961401c1179049875cc63eeb7232745b7b42b5d1d  2026-12-15-seraphine-lore-lighthouse-mobile-best-practices.png
+a1e5f0efd5ce8f90aed5713e125bdff1833c15918a419b208fb285e1faa9a31e  2026-12-15-seraphine-lore-lighthouse-mobile-seo.png
+7bb773b28cf34a9406c3249818f1a04770cec9cc42cb7fefa339efd9983e0162  2026-12-15-seraphine-lore-lighthouse-mobile-agentic-browsing.png
+3c82303e02a956bb1596721b0481e2f20640216c6473a9f82cb4243f1d10d4eb  2026-12-15-seraphine-lore-lighthouse-desktop-performance-metrics.png

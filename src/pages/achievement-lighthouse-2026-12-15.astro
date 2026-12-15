@@ -28,23 +28,27 @@ const screenshots = [
   {
     "filename": "2026-12-15-seraphine-lore-lighthouse-mobile-agentic-browsing.png",
     "alt": "Seraphine Lore Lighthouse mobile agentic browsing: two passed audits and five not applicable."
+  },
+  {
+    "filename": "2026-12-15-seraphine-lore-lighthouse-desktop-performance-metrics.png",
+    "alt": "Seraphine Lore Lighthouse desktop performance metrics: first and largest contentful paint 0.3 seconds, total blocking time 0 milliseconds, cumulative layout shift 0, speed index 0.5 seconds."
   }
 ];
 const directory = '/OSINT/achievements/';
 const available = screenshots.filter(image => existsSync(resolve(process.cwd(), 'public/OSINT/achievements', image.filename)));
 ---
-<SiteLayout title="Seraphine Lore Lighthouse 100/100 — Mobile SEO, Accessibility and Performance" headline="Lighthouse: four perfect mobile scores" description="15 December 2026 PageSpeed Insights homepage audit: 100 performance, accessibility, best practices and SEO, with 2/2 agentic browsing audits passed." pageType="article">
+<SiteLayout title="Seraphine Lore Lighthouse 100/100 — Mobile Scores and Desktop Performance" headline="Lighthouse: four perfect mobile scores" description="15 December 2026 PageSpeed Insights homepage audit: 100 performance, accessibility, best practices and SEO, with 2/2 agentic browsing audits passed on mobile; desktop FCP and LCP 0.3 seconds." pageType="article">
   <header class="simple-hero">
     <div class="container narrow">
       <p class="eyebrow">PROJECT ACHIEVEMENT · 15 DECEMBER 2026</p>
       <h1>Lighthouse: 100 / 100 / 100 / 100</h1>
-      <p>Production homepage · Mobile · Slow 4G simulation</p>
+      <p>Production homepage · Mobile and desktop laboratory audits</p>
     </div>
   </header>
   <article class="container report-body">
     <p><a href="/achievements/">All project achievements</a></p>
     <p>At 20:21:06 (GMT+8) on 15 December 2026, two days after the official v1.0.0 release, Google PageSpeed Insights recorded four perfect Lighthouse category scores for <a href="/">the production Seraphine Lore homepage</a>.</p>
-    <h2>Audit results</h2>
+    <h2>Mobile audit results</h2>
     <table>
       <thead><tr><th scope="col">Category</th><th scope="col">Result</th></tr></thead>
       <tbody>
@@ -55,23 +59,24 @@ const available = screenshots.filter(image => existsSync(resolve(process.cwd(), 
         <tr><th scope="row">Agentic browsing</th><td>2/2 applicable audits passed; 5 not applicable</td></tr>
       </tbody>
     </table>
-    <h2>Performance metrics</h2>
+    <h2>Mobile and desktop performance metrics</h2>
     <table>
-      <thead><tr><th scope="col">Metric</th><th scope="col">Result</th></tr></thead>
+      <thead><tr><th scope="col">Metric</th><th scope="col">Mobile</th><th scope="col">Desktop</th></tr></thead>
       <tbody>
-        <tr><th scope="row">First Contentful Paint (FCP)</th><td>1.1 s</td></tr>
-        <tr><th scope="row">Largest Contentful Paint (LCP)</th><td>1.1 s</td></tr>
-        <tr><th scope="row">Total Blocking Time (TBT)</th><td>0 ms</td></tr>
-        <tr><th scope="row">Cumulative Layout Shift (CLS)</th><td>0</td></tr>
-        <tr><th scope="row">Speed Index</th><td>1.5 s</td></tr>
+        <tr><th scope="row">First Contentful Paint (FCP)</th><td>1.1 s</td><td>0.3 s</td></tr>
+        <tr><th scope="row">Largest Contentful Paint (LCP)</th><td>1.1 s</td><td>0.3 s</td></tr>
+        <tr><th scope="row">Total Blocking Time (TBT)</th><td>0 ms</td><td>0 ms</td></tr>
+        <tr><th scope="row">Cumulative Layout Shift (CLS)</th><td>0</td><td>0</td></tr>
+        <tr><th scope="row">Speed Index</th><td>1.5 s</td><td>0.5 s</td></tr>
       </tbody>
     </table>
     <h2>Test conditions and scope</h2>
+    <p>The desktop metrics were captured at 20:21 (GMT+8) on the same date using Lighthouse 13.8.0, emulated desktop and custom throttling, in a single initial page-load session. The desktop screenshot records timings, not the four desktop category scores.</p>
     <p>Google PageSpeed Insights; Lighthouse 13.8.0; emulated Moto G Power; slow 4G throttling; initial load in a single-page session. The report displayed no real-user field data. These are laboratory measurements for the homepage, not site-wide accessibility certification, search-ranking guarantees or measurements of real-user Core Web Vitals.</p>
     <p>The accessibility report retains ten manual checks, and the SEO report identifies structured data for separate validation. The performance report identifies a potential 140 ms saving from render-blocking requests. The experimental agentic browsing category records two passed audits, not a guarantee of AI citations or indexing.</p>
-    <h2>Original screenshot archive</h2>
-    <p>{available.length} of {screenshots.length} original PNG screenshots available in the public archive. <a href="/OSINT/achievements/2026-12-15-lighthouse-sha256.txt">Original SHA-256 checksums</a>.</p>
-    {available.length === 0 && <p>The original screenshots have been registered and are awaiting upload.</p>}
+    <h2>Screenshot archive</h2>
+    <p>{available.length} of {screenshots.length} PNG screenshots available in the public archive. <a href="/OSINT/achievements/2026-12-15-lighthouse-sha256.txt">PNG SHA-256 checksums</a>.</p>
+    {available.length === 0 && <p>The screenshots have been registered and are awaiting upload.</p>}
     <div class="achievement-gallery">
       {available.map(image => (
         <figure>

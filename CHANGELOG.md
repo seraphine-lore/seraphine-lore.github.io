@@ -5,7 +5,8 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 ## 2026-12-15 — Project achievements
 
 - Record the dated mobile PageSpeed Insights homepage audit (20:21 GMT+8): 100/100 performance, accessibility, best practices and SEO; 2/2 applicable agentic browsing audits passed. FCP and LCP 1.1 s, TBT 0 ms, CLS 0 and Speed Index 1.5 s. Laboratory results; no real-user field data reported.
-- Introduce the [project achievements hub](https://seraphine-lore.github.io/achievements/) and [dated Lighthouse milestone](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/), with footer navigation, social cards and SHA-256 registration for six original PNG exhibits. The gallery publishes uploaded originals without broken image references.
+- Introduce the [project achievements hub](https://seraphine-lore.github.io/achievements/) and [dated Lighthouse milestone](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/), with footer navigation, social cards and SHA-256 registration for six mobile screenshot exhibits. The gallery publishes uploaded screenshots without broken image references.
+- Extend the same milestone with desktop FCP and LCP 0.3 s, TBT 0 ms, CLS 0 and Speed Index 0.5 s. Register only the desktop performance-metrics screenshot; retain the three diagnostic captures for private engineering review. Convert the seven supplied WebP-encoded captures to genuine PNG without changing decoded pixels; preserve source and publication checksums.
 
 ## v1.1.0 & subsequent updates — Scentaraphine takeover (14 December 2026)
 
