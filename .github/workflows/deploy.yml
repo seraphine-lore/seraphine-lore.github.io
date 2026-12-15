@@ -21,37 +21,40 @@ concurrency:
 
 jobs:
   build:
-    name: Dreams into reality ♡
+    name: Build and test
     runs-on: ubuntu-latest
     steps:
-      - name: "01 ♡ Checkout source"
+      - name: Checkout source
         uses: actions/checkout@v7
-      - name: "02 ♡ Set up Node.js 24"
+      - name: Set up Node.js 24
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
           node-version: '24'
           cache: npm
-      - name: "03 ♡ Install locked dependencies"
+      - name: Install locked dependencies
         run: npm ci
-      - name: "04 ♡ Generate influencer evidence pages"
+      - name: Generate influencer evidence pages
         run: node scripts/generate-influencer-pages.mjs
-      - name: "05 ♡ Run JavaScript tests"
+      - name: Run JavaScript tests
         run: node --test tests/*.test.mjs
-      - name: "06 ♡ Run Python sitemap tests"
+      - name: Run Python sitemap tests
         run: python3 -m unittest discover -s tests -p test_sitemaps.py
-      - name: "07 ♡ Build Astro site"
+      - name: Build Astro site
         run: npm run build
-      - name: "08 ♡ Generate IndexNow manifest"
+      - name: Generate IndexNow manifest
         run: python3 scripts/indexnow.py manifest dist
-      - name: "09 ♡ Generate and validate sitemaps"
+      - name: Generate and validate sitemaps
         run: python3 scripts/sitemaps.py dist
-      - name: "10 ♡ Upload GitHub Pages artefact"
+      - name: Upload GitHub Pages artefact
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
         with:
-          path: dist
+          path: ./dist/
+          include-hidden-files: true
+          name: github-pages
+          retention-days: 1
 
   deploy:
-    name: Take the stage ♡
+    name: Deploy GitHub Pages
     needs: build
     runs-on: ubuntu-latest
     environment:
@@ -64,10 +67,10 @@ jobs:
         id: indexnow_before
         continue-on-error: true
         run: python3 scripts/indexnow.py snapshot "$RUNNER_TEMP/indexnow-before.json"
-      - name: "ENCORE! ♡ Publish GitHub Pages"
+      - name: Publish GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
-      - name: "Spread the SONG ♡ Notify IndexNow"
+      - name: Notify IndexNow of changed pages
         if: steps.indexnow_before.outcome == 'success'
         continue-on-error: true
         env:
