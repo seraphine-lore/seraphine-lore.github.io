@@ -20,4 +20,4 @@ Encourage a healthier information environment in which people examine evidence b
 
 Independent participants may review public sources and publish their own findings. No participant acquires authority over others. Research concerns claims and documented conduct, not personal punishment. Allegations must be proportionate to evidence, and mistakes must be corrected openly.
 
-[Principles](PRINCIPLES.md) · [Illustrative case study](CASE-STUDY-001.md) · [Mission lifecycle](MISSION-INTEL.md)
+[Principles](PRINCIPLES.md) · [Illustrative case study](CASE-STUDY-001.md)

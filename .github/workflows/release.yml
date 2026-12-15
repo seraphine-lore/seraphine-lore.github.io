@@ -1,15 +1,12 @@
 name: Tagged release
 
+# Automatic releases are handled by deploy.yml after successful Pages deployment.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'package.json'
-      - '.github/workflows/release.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: tagged-release
@@ -41,6 +38,18 @@ jobs:
           tag="v$version"
           revision="$(git rev-parse HEAD)"
 
+          lock_version="$(node -p 'require("./package-lock.json").version')"
+          root_version="$(node -p 'require("./package-lock.json").packages[""].version')"
+          if [[ "$version" != "$lock_version" || "$version" != "$root_version" ]]; then
+            echo "::error::Package and lockfile versions must match."
+            exit 1
+          fi
+          successful_deployments="$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/runs" -f head_sha="$revision" -f branch=main -f status=success -f per_page=20 --jq '.workflow_runs | map(select(.conclusion == "success")) | length')"
+          if [[ "$successful_deployments" -lt 1 ]]; then
+            echo "::error::The exact commit must pass the Pages deployment workflow before a manual release."
+            exit 1
+          fi
+
           if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             echo "Release $tag already exists. Increment package.json version for the next release."
             exit 0
@@ -57,10 +66,11 @@ jobs:
 
           notes="RELEASE-$tag.md"
           if [[ -f "$notes" ]]; then
+            title="$(sed -n '1s/^# //p' "$notes")"
             gh release create "$tag" \
               --repo "$GITHUB_REPOSITORY" \
               --target "$revision" \
-              --title "SERAPHINE-LORE $tag" \
+              --title "${title:-SERAPHINE-LORE $tag}" \
               --notes-file "$notes"
           else
             gh release create "$tag" \
