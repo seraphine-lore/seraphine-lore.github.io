@@ -7,10 +7,17 @@
 ## #WeAreZer0 — NPO Project Federation Mission Statement
 
 **INTEGRITY. EVIDENCE. ACCOUNTABILITY.**  
-**TRUTH >>>>>> ENGAGEMENT.**  
 HUNTtheTRUTH — not the individual.
 
-A decentralised framework for voluntary, independent research and constructive public discussion. Our mission is to correct harmful and misleading narratives that continue to propagate through social media, search engines, online reference platforms and generative AI outputs through primary-source verification, historical preservation and evidence-led correction.
+A decentralised framework for voluntary, independent research founded in response to the SEXUAL HARASSMENT, MISOGYNY, bullying and parasocial hatred directed towards real, sentient players for simply liking or playing a fictional character.
+
+This project began following the sexual harassment of the CTO's wife whilst she was playing Seraphine during her bereavement.
+
+Our mission is to investigate and correct six years of misinformation surrounding Seraphine's original characterisation, its continued propagation through influential content creators, social media, reference websites, search engines and generative AI, and its serious real-world consequences, including safeguarding concerns for MINORS.
+
+**Behind every fictional character are REAL, SENTIENT people who deserve to enjoy gaming without harassment.**
+
+**TRUTH >>>>>> ENGAGEMENT (attention farming, clickbait, misinformation, negative bandwagon farming, malicious sensationalism and the exploitation of parasocial hatred towards a fictional teenage girl for personal or commercial gain).**
 
 **Financial transparency — 6 November to 7 December 2026:** £362.91 in recorded personal purchase payments across 22 transactions. [OSINT integrity and expenditure register](public/OSINT/integrity/manifest.json) · [Redacted receipt-index ZIP](https://seraphine-lore.github.io/OSINT/integrity/expenses-redacted.zip). The original 33-file receipt archive (6 November–6 December) is retained privately, with its SHA-256 recorded in the register. The additional 7 December PDB purchase (£38.49, including £6.42 VAT) is recorded separately in the same register.
 
