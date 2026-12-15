@@ -16,7 +16,7 @@ citations:
   - https://playriftbound.com/en-us/card-gallery/
 ---
 
-**Explore by topic:** [Seraphine League of Legends — original lore, controversy and misinformation](/seraphine-league-of-legends/) · [Seraphine LoL — champion development, K/DA and music](/seraphine-lol/).
+**Explore by topic:** [Seraphine League of Legends — original lore, controversy and misinformation](/seraphine-league-of-legends/) · [Seraphine LoL — lore, champion development, K/DA and music](/seraphine-lol/).
 
 ## Who is Seraphine?
 

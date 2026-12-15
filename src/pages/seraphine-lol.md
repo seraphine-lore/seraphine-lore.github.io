@@ -1,8 +1,8 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Seraphine LoL — Champion History, Songs, K/DA & Riot Games"
-h1: "Seraphine LoL — Champion Development, Music and the League Franchise"
-description: "Explore Seraphine LoL: her 2020 champion design, K/DA songs, mid-lane origins, skins, Wild Rift, Legends of Runeterra and Riftbound appearances."
+title: "Seraphine LoL — Lore, Champion History, Songs & K/DA"
+h1: "Seraphine LoL — Lore, Champion Development and Music"
+description: "Explore Seraphine LoL lore, Skarner and the Brackern, 2020 champion development, K/DA songs, mid-lane origins, skins and appearances across Riot games."
 ---
 
 **SERAPHINE-LORE · SONG · Character appreciation**
@@ -28,6 +28,14 @@ This guide examines her development across the League franchise. It is distinct 
 | October 2026 | Riftbound's Radiance set introduces Seraphine as a playable Legend. |
 
 Explore the [original @seradotwav campaign](/seraphine-seradotwav/), [SONG catalogue](/seraphine-songs/), [patch history](/seraphine-patch-history/) and [Riftbound research](/seraphine-riftbound/) for more detailed release records.
+
+## Seraphine LoL lore — the original musical mage
+
+In her original 2020 Runeterra lore, Seraphine grows up in Piltover with a family from Zaun. Her ability to hear the emotions of others as music initially overwhelms her. A device containing a Hextech crystal helps her manage that ability, and her relationship with its voice helps shape her development as a musician.
+
+Riot's [Champion Insights: Seraphine, published 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), establishes her empathy and ability to hear the Brackern through their crystals. The original narrative connects her to Skarner's struggle to communicate his people's suffering, explored in his 2016 DreamSONG. Her ELEGY and the short story Standing Room Only develop the themes of listening, remembrance and connection.
+
+These themes inform her gameplay and official champion theme. The contemporary K/DA persona and the alternate skin universes, however, have their own distinct narratives. Read the [original lore](/seraphine-original-lore/), [original champion biography](/seraphine-champion-biography/), [Skarner DreamSONG](/skarner-dreamsong/), [ELEGY](/seraphine-elegy/) and [Standing Room Only](/seraphine-standing-room-only/). For the complete historical controversy, six biography revisions and misinformation analysis, see [Seraphine League of Legends](/seraphine-league-of-legends/).
 
 ## How Riot designed a musical champion
 
