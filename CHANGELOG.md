@@ -2,6 +2,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-15 — Lighthouse follow-up: media delivery
+
+- Defer soundtrack source assignment and playback for first visits until either ESCAPE? choice is selected. Preserve looping, saved playback, cross-tab handoff and blocked-play retry behaviour. Add regression checks for first-visit inactivity, explicit activation, returning playback and paused listeners.
+- Generate a separate 96 kbps stereo delivery MP3 during builds, retaining the complete original 7,497,813-byte archive and existing URL. Verify duration, codec, reduction and source integrity using FFmpeg and ffprobe.
+- Optimise the pinned official Riot champion portrait to an 80 px WebP and 48 px PNG favicon at build time; use shared asset resolution across all 11 document layouts. Retain the existing official CDN fallback if portrait generation is unavailable.
+- Preserve the existing CI checks, sitemap generation, IndexNow and deployment pipeline. Ensure FFmpeg is available before the build. No service worker or HTML caching change. New Lighthouse results and actual delivery asset sizes are verified separately after deployment.
+
 ## 2026-12-15 — Project achievements
 
 - Record the dated mobile PageSpeed Insights homepage audit (20:21 GMT+8): 100/100 performance, accessibility, best practices and SEO; 2/2 applicable agentic browsing audits passed. FCP and LCP 1.1 s, TBT 0 ms, CLS 0 and Speed Index 1.5 s. Laboratory results; no real-user field data reported.

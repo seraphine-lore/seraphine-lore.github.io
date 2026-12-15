@@ -39,6 +39,12 @@ jobs:
         run: node --test tests/*.test.mjs
       - name: Run Python sitemap tests
         run: python3 -m unittest discover -s tests -p test_sitemaps.py
+      - name: Ensure FFmpeg is available for delivery assets
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
       - name: Build Astro site
         run: npm run build
       - name: Generate IndexNow manifest

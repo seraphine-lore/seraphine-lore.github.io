@@ -31,9 +31,11 @@ export function playbackPosition(state, duration, now = Date.now()) {
 export function createSoundtrackController({
   audio, id, readState = () => null, writeState = () => {}, broadcast = () => {},
   visible = () => true, render = () => {}, now = Date.now,
+  deferUntilActivated = false, prepareAudio = () => {},
 }) {
   let latest = validPlaybackState(readState());
   let mode = 'idle';
+  let activated = !deferUntilActivated || Boolean(latest);
   let request = 0;
   let suppressedPauses = 0;
   let suppressPlaying = false;
@@ -118,19 +120,24 @@ export function createSoundtrackController({
       void start();
     }
   }
-  async function start() {
+  async function start(explicit = false) {
     if (leaving || pending || !audio.paused) return;
     const saved = validPlaybackState(readState());
     if (saved && comparePlaybackStates(saved, latest) > 0) latest = saved;
     userPaused = latest?.kind === 'paused';
-    if (userPaused) { show('paused'); return; }
+    if (userPaused && !explicit) { show('paused'); return; }
+    // A first visit waits for ESCAPE? before preparing the media source.
+    if (deferUntilActivated && !activated && !latest && !explicit) return;
     if (!visible()) { show(latest?.kind === 'playing' ? 'elsewhere' : 'blocked'); return; }
+    activated = true;
+    if (explicit) userPaused = false;
     restore();
     suppressPlaying = false;
     pending = true;
     const current = ++request;
     show('starting');
     try {
+      prepareAudio();
       await audio.play();
     } catch (error) {
       if (current !== request || leaving) return;
@@ -176,7 +183,7 @@ export function createSoundtrackController({
   audio.addEventListener('error', () => { ++request; pending = false; show('error'); });
 
   return {
-    start, receive, ownsPlayback, getState: () => latest,
+    start, activate: () => start(true), receive, ownsPlayback, getState: () => latest,
     retryBlocked() { if (mode === 'blocked' && !userPaused) void start(); },
     visibilityChanged() {
       if (!visible()) { save(); return; }

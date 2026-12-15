@@ -1,6 +1,7 @@
 ---
+import { soundtrackAssetPath } from '../lib/performance-assets.mjs';
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
-const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
+const audioUrl = `${root}${soundtrackAssetPath()}`;
 ---
 <section class="site-soundtrack" lang="en-GB" aria-label="Site soundtrack" data-home-soundtrack>
   <p class="soundtrack-title"><strong id="escape-prompt-question">ESCAPE?</strong></p>
@@ -10,7 +11,7 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     <button type="button" data-soundtrack-choice="no" aria-label="NO — play soundtrack">NO</button>
   </div>
   <p class="soundtrack-hint" id="escape-prompt-hint">Either plays ♫</p>
-  <audio loop preload="metadata" src={audioUrl} aria-label="ESCAPE? Soundtrack" data-soundtrack-audio>
+  <audio loop preload="none" data-src={audioUrl} aria-label="ESCAPE? Soundtrack" data-soundtrack-audio>
     Your browser does not support the audio player.
   </audio>
 </section>
@@ -31,6 +32,14 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
     };
     const controller = createSoundtrackController({
       audio, id,
+      deferUntilActivated: true,
+      prepareAudio() {
+        if (!audio.hasAttribute('src')) {
+          const source = audio.dataset.src;
+          if (!source) throw new Error('Missing soundtrack source');
+          audio.src = source;
+        }
+      },
       readState,
       writeState(state) {
         try { localStorage.setItem(SOUNDTRACK_STORAGE_KEY, JSON.stringify(state)); }
@@ -42,9 +51,7 @@ const audioUrl = `${root}audio/metroid-prime-2-escape.mp3`;
         widget.dataset.playbackState = mode;
       },
     });
-    const playSoundtrack = () => {
-      if (audio.paused) void audio.play().catch(() => controller.retryBlocked());
-    };
+    const playSoundtrack = () => { void controller.activate(); };
     choices.forEach(choice => choice.addEventListener('click', playSoundtrack));
     const openChannel = () => {
       if (!('BroadcastChannel' in window)) return;

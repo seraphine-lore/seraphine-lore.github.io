@@ -1,4 +1,5 @@
 ---
+import { championAssetUrls } from '../lib/performance-assets.mjs';
 import '../styles/global.css';
 import { socialCard } from '../lib/social-cards.mjs';
 import { buildStructuredData, serializeStructuredData } from '../lib/structured-data.mjs';
@@ -17,6 +18,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const sourceUrl = new URL(original, Astro.site).href;
 const card = socialCard({ path: original, site: Astro.site, headline: title, translated: true });
 const structuredData = serializeStructuredData(buildStructuredData({ homeUrl: new URL('/', Astro.site).href, canonical, title, description, language: 'zh-CN', pageType: original === '/' ? 'page' : 'article' }));
+const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = championAssetUrls();
 ---
 <!doctype html>
 <html lang="zh-CN">
@@ -31,7 +33,7 @@ const structuredData = serializeStructuredData(buildStructuredData({ homeUrl: ne
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {hreflangAlternates(original).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
-    <link rel="icon" type="image/png" href="https://ddragon.leagueoflegends.com/cdn/15.13.1/img/champion/Seraphine.png" />
+    <link rel="icon" type="image/png" href={seraphineFaviconUrl} />
     <meta property="og:title" content={siteTitle} />
     <meta property="og:site_name" content="SERAPHINE-LORE" />
     <meta property="og:description" content={description} />
@@ -54,7 +56,7 @@ const structuredData = serializeStructuredData(buildStructuredData({ homeUrl: ne
     <header class="topbar">
       <InvestigationUpdate />
       <div class="topbar-inner">
-        <a class="wordmark" href="/zh-cn/"><img class="wordmark-icon" src="https://ddragon.leagueoflegends.com/cdn/15.13.1/img/champion/Seraphine.png" alt="Seraphine — League of Legends champion icon" width="40" height="40" decoding="async" /> SERAPHINE-LORE</a>
+        <a class="wordmark" href="/zh-cn/"><img class="wordmark-icon" src={seraphinePortraitUrl} alt="Seraphine — League of Legends champion icon" width="40" height="40" decoding="async" /> SERAPHINE-LORE</a>
         <nav class="topnav" aria-label="主导航">
           <a href="/zh-cn/">首页</a>
           <a href="/zh-cn/seraphine-original-lore/">原始背景故事</a>

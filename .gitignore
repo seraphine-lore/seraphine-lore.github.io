@@ -3,3 +3,9 @@ dist/
 .astro/
 .DS_Store
 .env
+
+# Reproducible delivery assets generated during builds.
+/public/audio/metroid-prime-2-escape-96k.mp3
+/public/audio/metroid-prime-2-escape-96k.mp3.tmp.mp3
+/public/images/seraphine-champion-15.13.1-80.webp
+/public/images/seraphine-champion-15.13.1-48.png

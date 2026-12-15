@@ -30,7 +30,7 @@ class AudioDouble extends EventTarget {
   }
 }
 
-function world({ storage = true } = {}) {
+function world({ storage = true, deferUntilActivated = false } = {}) {
   let state = null;
   let time = 100_000;
   const tabs = [];
@@ -40,9 +40,10 @@ function world({ storage = true } = {}) {
     tab(id, options = {}) {
       const audio = new AudioDouble();
       Object.assign(audio, options);
-      const tab = { id, audio, visible: true, mode: null };
+      const tab = { id, audio, visible: true, mode: null, prepared: 0 };
       tab.controller = createSoundtrackController({
-        audio, id, now: () => time,
+        audio, id, now: () => time, deferUntilActivated,
+        prepareAudio: () => { ++tab.prepared; },
         readState: () => storage ? state : null,
         writeState: (value) => { if (storage) state = structuredClone(value); },
         broadcast: (value) => {
@@ -233,8 +234,58 @@ test('ESCAPE? presents only YES and NO, activating the same soundtrack handler',
   assert.match(source, /<strong id="escape-prompt-question">ESCAPE\?<\/strong>/);
   assert.equal((source.match(/data-soundtrack-choice="(?:yes|no)"/g) || []).length, 2);
   assert.match(source, /choices\.forEach\(choice => choice\.addEventListener\('click', playSoundtrack\)\)/);
-  assert.match(source, /if \(audio\.paused\) void audio\.play\(\)/);
+  assert.match(source, /void controller\.activate\(\)/);
+  assert.match(source, /deferUntilActivated: true/);
+  assert.match(source, /audio\.src = source/);
   assert.doesNotMatch(source, /data-soundtrack-toggle|soundtrack-toggle|>PAUSE</);
   assert.match(source, /Either plays ♫/);
-  assert.match(source, /<audio loop preload="metadata"/);
+  assert.match(source, /<audio loop preload="none" data-src=\{audioUrl\}/);
+  assert.doesNotMatch(source.match(/<audio[^>]*>/)?.[0] || '', /\ssrc=/);
+});
+
+test('first visit performs no media preparation or playback until ESCAPE is chosen', async () => {
+  const site = world({ deferUntilActivated: true });
+  const first = site.tab('first');
+  await first.controller.start();
+  first.controller.visibilityChanged();
+  first.controller.retryBlocked();
+  assert.equal(first.prepared, 0);
+  assert.equal(first.audio.playCalls, 0);
+  await first.controller.activate();
+  assert.equal(first.prepared, 1);
+  assert.equal(first.mode, 'playing');
+  assert.equal(first.audio.loop, true);
+});
+
+test('activated listeners resume across pages and explicit pause requires a new choice', async () => {
+  const site = world({ deferUntilActivated: true });
+  const first = site.tab('first');
+  await first.controller.activate();
+  first.audio.currentTime = 37;
+  first.controller.leave();
+  const next = site.tab('next');
+  await next.controller.start();
+  assert.equal(next.prepared, 1);
+  assert.equal(next.audio.currentTime, 37);
+  next.audio.pause();
+  const third = site.tab('third');
+  await third.controller.start();
+  assert.equal(third.prepared, 0);
+  await third.controller.activate();
+  assert.equal(third.mode, 'playing');
+});
+
+test('blocked returning playback remains retryable after real user interaction', async () => {
+  const site = world({ deferUntilActivated: true });
+  const first = site.tab('first');
+  await first.controller.activate();
+  const second = site.tab('second', { blocked: true });
+  await second.controller.start();
+  assert.equal(second.mode, 'blocked');
+  assert.equal(first.audio.paused, false);
+  second.audio.blocked = false;
+  second.controller.retryBlocked();
+  await Promise.resolve();
+  assert.equal(second.mode, 'playing');
+  assert.equal(first.audio.paused, true);
 });
