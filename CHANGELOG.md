@@ -2,28 +2,46 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
-## 2026-12-15 — Retain external stylesheets
+## v1.2.0 — Information Integrity, Search Discoverability & Engineering Excellence (15 December 2026)
 
-- Reverse the global stylesheet-inlining decision at Scentaraphine's request. Set Astro's inlineStylesheets option to never, preserving external, reusable CSS and avoiding repeated stylesheet payloads in article HTML. Retain the intrinsic image-dimension improvements and update the regression assertion to enforce the revised CSS decision.
+**[PageSpeed Insights: 100/100 across all four categories — Performance, Accessibility, Best Practices and SEO](https://pagespeed.web.dev/analysis/https-seraphine-lore-github-io/wy7gw1w2935tgs6krhzje4?form_factor=desktop).**
 
-## 2026-12-15 — Lighthouse follow-up: rendering
+### Research and evidence
 
-- Enable Astro's native stylesheet inlining to remove separate render-blocking CSS requests, without deferring critical styles or changing the visual design. Recheck first-visit performance and the repeat-navigation trade-off after deployment.
-- Read intrinsic dimensions from actual local images at build time for the two shared notice exhibits and the reusable featured-evidence component. Preserve aspect ratios, responsive width and height rules, lazy loading where already present, accessible alt text and original evidence files.
-- Add regression checks for the local metadata resolver, missing-file handling, and responsive image markup. No soundtrack, caching, sitemap or editorial changes in this update.
+- Strengthen all seven TBSkyen video examinations, including the historical biography revisions, original developer explanation, musical context and dated visual-source records.
+- Publish the [six-year misinformation chronology](https://seraphine-lore.github.io/seraphine-lore-misinformation-six-years-later/) and [FirstRespawn examination](https://seraphine-lore.github.io/firstrespawn-what-if-you-were-born-as-seraphine/). Distinguish FirstRespawn's fair retelling, which credits Riot's original biography, from the separate false family-killing premise in the captured comments (544 likes on 15 December).
+- Extend the original Skarner family and Brackern fact check, the Spideraxe30 historical reference examination and related research links. Publish the three FirstRespawn PNG exhibits with descriptive alt text, source dates and captions.
+- Update the CTO's personal statement, retain the author's wording and personal dedication, and publish both K/DA MORE image exhibits.
+- Preserve original research, dated quotations, historical source versions, evidence provenance and existing public routes.
 
-## 2026-12-15 — Lighthouse follow-up: media delivery
+### Search discoverability and localisation
 
-- Defer soundtrack source assignment and playback for first visits until either ESCAPE? choice is selected. Preserve looping, saved playback, cross-tab handoff and blocked-play retry behaviour. Add regression checks for first-visit inactivity, explicit activation, returning playback and paused listeners.
-- Generate a separate 96 kbps stereo delivery MP3 during builds, retaining the complete original 7,497,813-byte archive and existing URL. Verify duration, codec, reduction and source integrity using FFmpeg and ffprobe.
-- Optimise the pinned official Riot champion portrait to an 80 px WebP and 48 px PNG favicon at build time; use shared asset resolution across all 11 document layouts. Retain the existing official CDN fallback if portrait generation is unavailable.
-- Preserve the existing CI checks, sitemap generation, IndexNow and deployment pipeline. Ensure FFmpeg is available before the build. No service worker or HTML caching change. New Lighthouse results and actual delivery asset sizes are verified separately after deployment.
+- Publish the dedicated Seraphine League of Legends and Seraphine LoL English lore landing pages; expand internal linking and the character reference directory.
+- Expand Simplified Chinese localisation with 18 translated articles, including the historical biography, Champion Insights, DreamSONG, ELEGY and HEARTSONG. Retain reciprocal hreflang and the existing language infrastructure.
+- Generate standalone XML and plain-text canonical sitemaps alongside Astro's original sitemap index and child sitemap. Preserve robots.txt discovery and deployment-integrated IndexNow notifications.
+- Record the 15 December search baseline: 913 Google impressions, 12 clicks and 1.31% CTR in the displayed reporting period; first recorded indexing of 11 pages on 28 November during BETA. Official v1.0.0 release remains 13 December.
+- Record Bing sitemap acceptance and the completed priority Brave, Wiby and Marginalia submissions. Google sitemap fetch failures remain outstanding; submission does not imply indexing. Resume the manual Google priority queue at HEARTSONG (16 remaining at the recorded checkpoint). English lore discovery remains the priority.
 
-## 2026-12-15 — Project achievements
+### Engineering achievements, performance and accessibility
 
-- Record the dated mobile PageSpeed Insights homepage audit (20:21 GMT+8): 100/100 performance, accessibility, best practices and SEO; 2/2 applicable agentic browsing audits passed. FCP and LCP 1.1 s, TBT 0 ms, CLS 0 and Speed Index 1.5 s. Laboratory results; no real-user field data reported.
-- Introduce the [project achievements hub](https://seraphine-lore.github.io/achievements/) and [dated Lighthouse milestone](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/), with footer navigation, social cards and SHA-256 registration for six mobile screenshot exhibits. The gallery publishes uploaded screenshots without broken image references.
-- Extend the same milestone with desktop FCP and LCP 0.3 s, TBT 0 ms, CLS 0 and Speed Index 0.5 s. Register only the desktop performance-metrics screenshot; retain the three diagnostic captures for private engineering review. Convert the seven supplied WebP-encoded captures to genuine PNG without changing decoded pixels; preserve source and publication checksums.
+- Publish the [project achievements hub](https://seraphine-lore.github.io/achievements/) and [Lighthouse achievement](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/), with footer navigation, dedicated social cards, seven original-image PNG exhibits and SHA-256 provenance. Preserve the diagnostic captures separately from the achievement gallery.
+- Record four 100/100 mobile Lighthouse scores and 2/2 applicable mobile agentic browsing audits at 20:21 GMT+8 on 15 December. Original mobile FCP and LCP 1.1 s, TBT 0 ms, CLS 0 and Speed Index 1.5 s; original desktop FCP and LCP 0.3 s, TBT 0 ms, CLS 0 and Speed Index 0.5 s. Link the subsequent desktop report recording four 100/100 scores.
+- Defer first-visit soundtrack source assignment and playback until either ESCAPE? choice is activated. Preserve the looping interaction, saved playback state and cross-tab coordination.
+- Generate a separate 96 kbps stereo MP3 using FFmpeg and ffprobe: 7,497,813 → 2,102,169 bytes (72.0% smaller), approximately 175.12 seconds. Preserve the original file, URL and SHA-256 hash.
+- Generate the 80 px champion portrait WebP (27,763 → 2,146 bytes, 92.3% smaller) and 48 px PNG favicon (2,847 bytes) from the pinned official Riot artwork. Resolve local assets across all 11 document layouts, with the established CDN fallback.
+- Reduce Lighthouse's estimated cache-related savings from 6,753 KiB to 16 KiB (99.76% lower across the recorded runs). Do not equate that diagnostic estimate with actual total network transfer.
+- Extract intrinsic dimensions from actual local files for shared notice exhibits and featured evidence whilst preserving responsive sizing and image integrity.
+- Review and reverse the temporary global stylesheet-inlining experiment; retain external, reusable CSS. No service worker, aggressive HTML caching or unnecessary hosting changes.
+- Preserve native disclosure controls, accessible image descriptions and keyboard navigation.
+
+### Release engineering and documentation
+
+- Consolidate 37 development commits after v1.1.1 (97 changed files, 3,392 additions and 140 deletions before the release documentation commit).
+- Baseline validation: 151 JavaScript tests and four Python tests passed, with 229 canonical URLs and zero sitemap discrepancies or duplicates in the [successful pre-release production deployment](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49556234491).
+- Update the README with the project mission, official release chronology, engineering achievements, evidence directory, delivery status, technical architecture, Node.js 24 and FFmpeg build requirements.
+- Retire the former federation lifecycle protocol and its references in active documentation, retaining the historical record in Git.
+- Synchronise package and lockfile versions to 1.2.0, add dedicated release notes, and require successful build and Pages deployment before publishing the matching release tag. Preserve prior releases and the two-hour verified Git mirror backup.
+- Transition towards maintenance, English search discoverability, representative rendered checks and evidence preservation.
 
 ## v1.1.0 & subsequent updates — Scentaraphine takeover (14 December 2026)
 

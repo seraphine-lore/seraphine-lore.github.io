@@ -1,17 +1,52 @@
+# SERAPHINE-LORE
+
+**The Truth Is Never What It Seems.**
+
+**[Visit the website](https://seraphine-lore.github.io/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Research directory](https://seraphine-lore.github.io/research/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [Project achievements](https://seraphine-lore.github.io/achievements/) · [CHANGELOG](CHANGELOG.md)**
+
 ## #WeAreZer0 — NPO Project Federation Mission Statement
 
 **INTEGRITY. EVIDENCE. ACCOUNTABILITY.**  
 **TRUTH >>>>>> ENGAGEMENT.**  
 HUNTtheTRUTH — not the individual.
 
-A decentralised framework for voluntary research and constructive public discussion.
+A decentralised framework for voluntary, independent research and constructive public discussion. Our mission is to correct harmful and misleading narratives that continue to propagate through social media, search engines, online reference platforms and generative AI outputs through primary-source verification, historical preservation and evidence-led correction.
 
-**Project achievements:** [Engineering and SEO milestones](https://seraphine-lore.github.io/achievements/) · [15 December 2026 — Lighthouse mobile 100/100 across all four scored categories; 2/2 applicable agentic browsing audits passed; desktop FCP and LCP 0.3 s](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/).
+## Release and engineering achievements — v1.2.0
+
+**[PageSpeed Insights: 100/100 across all four categories — Performance, Accessibility, Best Practices and SEO](https://pagespeed.web.dev/analysis/https-seraphine-lore-github-io/wy7gw1w2935tgs6krhzje4?form_factor=desktop).**
+
+| Milestone | Date |
+| --- | --- |
+| Repository initialisation | 25 November 2026 |
+| BETA — first recorded Google indexing (11 pages) | 28 November 2026 |
+| [v1.0.0 — official public release](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v1.0.0) | 13 December 2026 |
+| v1.1.0 and v1.1.1 | 14 December 2026 |
+| v1.2.0 — Information Integrity, Search Discoverability & Engineering Excellence | 15 December 2026 |
+
+| Engineering achievement | Recorded result |
+| --- | ---: |
+| Canonical URLs in validated production build | 229 |
+| JavaScript regression tests | 151 passed |
+| Python sitemap tests | 4 passed |
+| Sitemap consistency | 0 missing canonical URLs; 0 duplicates |
+| Mobile Lighthouse — 15 December 2026 | 100 / 100 / 100 / 100 |
+| Mobile agentic browsing | 2/2 applicable audits passed |
+| Original desktop audit | FCP/LCP 0.3 s; TBT 0 ms; CLS 0 |
+| Soundtrack delivery asset | 7,497,813 → 2,102,169 bytes (72.0% smaller) |
+| Champion portrait delivery asset | 27,763 → 2,146 bytes (92.3% smaller) |
+| Estimated cache-related savings | 6,753 KiB → 16 KiB (99.76% lower across recorded runs) |
+
+[Engineering achievements](https://seraphine-lore.github.io/achievements/) · [Lighthouse screenshot archive](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/) · [Validated pre-release production build](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49556234491).
+
+The PageSpeed results are homepage laboratory audits. The cache comparison measures a Lighthouse optimisation estimate, not actual total transfer.
+
+**Early Google search visibility — 15 December 2026:** 913 impressions, 12 clicks and 1.31% CTR for the displayed 28-day reporting period, including BETA. The coverage export through 11 December records 11 indexed pages from 28 November. [SEO research and discovery](https://seraphine-lore.github.io/seraphine-seo/).
 
 **Financial transparency — 6 November to 7 December 2026:** £362.91 in recorded personal purchase payments across 22 transactions. [OSINT integrity and expenditure register](public/OSINT/integrity/manifest.json) · [Redacted receipt-index ZIP](https://seraphine-lore.github.io/OSINT/integrity/expenses-redacted.zip). The original 33-file receipt archive (6 November–6 December) is retained privately, with its SHA-256 recorded in the register. The additional 7 December PDB purchase (£38.49, including £6.42 VAT) is recorded separately in the same register.
 
 
-[Principles](docs/we-are-zero/PRINCIPLES.md) · [COMPLICITY SAFETY ACT — proposed concept](docs/we-are-zero/COMPLICITY-SAFETY-ACT.md) · [PRIME CASE STUDY 001](docs/we-are-zero/CASE-STUDY-001.md) · [MISSION INTEL: 0 → 1 → P → 0](docs/we-are-zero/MISSION-INTEL.md)
+[Principles](docs/we-are-zero/PRINCIPLES.md) · [COMPLICITY SAFETY ACT — proposed concept](docs/we-are-zero/COMPLICITY-SAFETY-ACT.md) · [PRIME CASE STUDY 001](docs/we-are-zero/CASE-STUDY-001.md)
 
 ---
 
@@ -112,9 +147,7 @@ A decentralised framework for voluntary research and constructive public discuss
 
 **3 December 2026 · 08:04 WIB:** the latest modmail capture records a 28-day restriction on messaging the r/leagueoflegends moderators, imposed at 08:00. The moderators indicated at 07:55 that the account was not banned. [Dated evidence and scope of the restriction](https://seraphine-lore.github.io/operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03).
 
-# SERAPHINE-LORE
-
-**The Truth Is Never What It Seems.**
+## Investigation overview
 
 *Optional gaming soundtrack — if you would like some background music whilst reading, right-click either link on desktop or press and hold it on mobile, then select “Open link in new tab” where available. Listening is entirely optional; you can ignore both links and continue reading.*
 
@@ -347,6 +380,8 @@ The investigation distinguishes Riot's documented quality-assurance failure, inc
 | 11 October 2026 | Craisze's self-described academic retrospective reuses historical influencer clips and Reddit commentary, repeating the accusation that Seraphine knowingly exploited the Brackern for personal fame six years after its original circulation. Riot Games' primary-source evidence does not support the accusation and directly contradicts the alleged motivation. |
 | 21–22 October 2026 | A renewed Twitter discussion raises the role of influencer misinformation; a widely engaged response repeats the historical negative interpretation. |
 | November 2026 | The investigation documents Google Search and AI source attribution and Wikipedia's six-year omission of Riot's original developer article. |
+| 12–25 November 2026 | The custom-skin case and FirstRespawn's fair retelling provide distinct examples of contemporary lore discussion. |
+| 15 December 2026 | A captured comment beneath FirstRespawn's video repeats the family-killing premise and displays 544 likes; the retelling itself credits Riot's original biography. [Six-year chronology](https://seraphine-lore.github.io/seraphine-lore-misinformation-six-years-later/) · [Original lore fact check](https://seraphine-lore.github.io/seraphine-killed-skarners-family/). |
 
 ### The 2026 resurgence
 
@@ -541,7 +576,12 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | Original release | [Seraphine controversy](https://seraphine-lore.github.io/seraphine-controversy/) |
 | Reddit shadowban and correction visibility | [Dedicated incident case study](https://seraphine-lore.github.io/seraphine-reddit-shadowban/) |
 | AI misinformation | [Google AI and Claude evidence index](https://seraphine-lore.github.io/seraphine-ai-misinformation/) |
-| Six-year propagation | [How Seraphine lore misinformation spread](https://seraphine-lore.github.io/seraphine-misinformation/) |
+| Six-year propagation | [How Seraphine lore misinformation spread](https://seraphine-lore.github.io/seraphine-misinformation/) · [Six years later — 2026 evidence](https://seraphine-lore.github.io/seraphine-lore-misinformation-six-years-later/) |
+| Contemporary fair retelling | [FirstRespawn — What If You Were Born as Seraphine?](https://seraphine-lore.github.io/firstrespawn-what-if-you-were-born-as-seraphine/) |
+| Historical family-killing fact check | [Did Seraphine kill Skarner's family?](https://seraphine-lore.github.io/seraphine-killed-skarners-family/) |
+| Character reference | [Seraphine — League of Legends](https://seraphine-lore.github.io/seraphine-league-of-legends/) · [Seraphine LoL](https://seraphine-lore.github.io/seraphine-lol/) |
+| Historical institutional responsibility | [Camille, Clan Ferros and the Brackern](https://seraphine-lore.github.io/seraphine-double-standards/) |
+| Engineering and evidence preservation | [Project achievements](https://seraphine-lore.github.io/achievements/) · [Lighthouse milestone](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/) |
 | Interactive evidence comparison | [Eight-pillar influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix) |
 | Mobile launch and competition | [Seraphine in Wild Rift](https://seraphine-lore.github.io/seraphine-wild-rift/) |
 | Community consequences | [Seraphine player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/) |
@@ -601,10 +641,10 @@ This analogy explains the distinction between intent, execution, feedback and re
 | Influencer audit | 17 video routes, five consolidated creator routes, evidence index, filterable matrix and shareable findings | — |
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; dedicated Google AI and Claude evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
-| Website engineering | Static routes, shared layouts, social previews, website-wide search, browser acceptance and mobile checks | Final regression and accessibility checks |
-| Technical SEO | Canonicals, sitemap, robots.txt, structured data, dedicated research routes, branded SVG favicon and deployment-integrated IndexNow | Search Console indexing requests and monitoring |
+| Website engineering | 229 canonical URLs, shared layouts, social previews, local search, optimised media, responsive intrinsic image dimensions and external CSS; 151 JavaScript tests passed | Representative rendered accessibility and performance checks |
+| Technical SEO | Canonicals, four sitemap endpoints, robots.txt, structured data, dedicated lore landing pages, local Seraphine portrait/favicon and deployment-integrated IndexNow; four Python tests passed | Google sitemap processing, manual indexing, keyword and search visibility monitoring |
 | Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted and visible in search index; historical Wikipedia baseline recorded | Individual correction revision IDs (history endpoints inaccessible) |
-| Evidence publication | Evidence registers, image placements and manifests | Upload original images, check links and redirects, reconcile changelog |
+| Evidence publication | Evidence registers, image placements and manifests; FirstRespawn and all seven Lighthouse PNGs uploaded | Ongoing evidence preservation, verification and editorial maintenance |
 
 ### Definition of Done
 
@@ -616,7 +656,8 @@ This analogy explains the distinction between intent, execution, feedback and re
 ### Remaining delivery sequence
 
 1. Search Console indexing requests and monitoring. The [canonical sitemap](https://seraphine-lore.github.io/sitemap-index.xml) supports URL discovery. The deployment also generates a [standalone XML sitemap](https://seraphine-lore.github.io/sitemap.xml) and a [plain-text sitemap](https://seraphine-lore.github.io/sitemap.txt) from the indexable canonical page inventory. These provide alternative Search Console submission formats; Astro's original sitemap and Bing configuration remain unchanged. IndexNow compares published canonical content fingerprints and notifies participating search engines of changed, added or removed pages after publication. See [IndexNow documentation](https://www.indexnow.org/documentation) and [Google's recrawl guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
-2. The [v1.0.0 release](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v1.0.0) completed the source link and redirect audit, 107 regression tests, dependency upgrades, npm audit and changelog reconciliation. Remaining work: evidence image uploads, rendered accessibility checks, live search and sharing validation, and editorial review. Wiki correction revision IDs remain optional evidence housekeeping pending accessible history records.
+2. English lore discovery remains the priority. On 15 December, Bing had accepted its sitemap, the outstanding priority Brave submissions were completed, and the homepage was submitted to Wiby and Marginalia. IndexNow notifies participating engines; submissions do not constitute confirmed indexing. Google reported sitemap fetch failures despite validated build outputs. Leave its four sitemap submissions in place and monitor processing; resume manual priority indexing at [HEARTSONG](https://seraphine-lore.github.io/seraphine-heartsong/) when quota permits (16 priority URLs remaining in the recorded queue).
+3. Refresh Search Console and OpenSEO metrics, review keyword overlap, validate representative rendered pages and maintain evidence links. Further international registration, localisation expansion and TypeScript strict-checking are deferred. Wiki correction revision IDs remain optional evidence housekeeping pending accessible history records.
 
 ### Historical lore comparison and primary-source provenance
 
@@ -655,7 +696,7 @@ The shared navigation includes a local search bar covering structured research s
 
 **Acceptance criteria:** Both soundtracks are clearly marked optional, independently accessible in a separate tab, and unnecessary for understanding any evidence. Cultural and psychological engagement is an intended UX benefit, not a measured outcome.
 
-**Website follow-up — 2 December 2026:** The website uses the supplied *Metroid Prime 2: Echoes — Escape* MP3 in a floating native-audio widget on every page and language layout. Playback is requested automatically and loops when allowed by the browser; a blocked attempt leaves a clear Play action. The widget currently has no close or disable control. Native pause, seeking, mute and volume controls remain available. Shared playback position and volume support continuation between pages, and cooperating tabs hand playback to the newly active player after it starts successfully. Older saved off preferences no longer hide or suppress the widget. Website links, including internal article links, source citations, search results and fragment permalinks, open in a new tab. The original README soundtrack links remain optional. See [browser autoplay behaviour](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay), [HTML link targets](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/base) and [WCAG audio control](https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html).
+**Website follow-up — updated 15 December 2026:** The floating ESCAPE? widget appears across the website. Either YES or NO activates the same native, looping audio. For a first visit, the media source is not assigned or requested until activation. Returning listeners with active saved playback resume when browser policy permits; playback position, volume and cross-tab ownership retain their existing synchronisation. Explicitly paused playback remains paused until a new choice. The build generates a 96 kbps stereo MP3 delivery copy of the supplied *Metroid Prime 2: Echoes — Escape* recording, preserving the full original file and its URL. The widget has no close or disable control and its native player is hidden. Same-origin links use the same tab and external links open separately. The README soundtrack links remain optional. See [audio implementation and source integrity](public/audio/README.md), [browser autoplay behaviour](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay) and [WCAG audio control](https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html).
 
 ## Website architecture
 
@@ -676,7 +717,13 @@ The website uses Astro, TypeScript and Markdown, with GitHub Actions publishing 
 | `public/robots.txt` | Crawler access and canonical sitemap discovery |
 | `src/layouts/` | Shared research layouts, navigation, breadcrumbs and structured data |
 | `src/pages/og/[slug].png.ts` | Individual social preview images |
-| `astro.config.mjs` | Site configuration, sitemap integration and legacy redirects |
+| `scripts/prepare-performance-assets.mjs` | FFmpeg audio compression, source integrity checks and Sharp portrait/favicon generation |
+| `src/lib/performance-assets.mjs` | Shared delivery-asset resolution with original-source fallbacks |
+| `src/lib/soundtrack.mjs` | Deferred first-visit media activation and playback synchronisation |
+| `src/lib/image-dimensions.mjs` | Build-time intrinsic image metadata for responsive evidence images |
+| `scripts/sitemaps.py` | Alternative XML and plain-text canonical sitemaps and validation |
+| `src/pages/achievements.astro` | Dated engineering and research milestone index |
+| `astro.config.mjs` | Site configuration, external reusable stylesheets, sitemap integration and legacy redirects |
 
 Individual video URLs use the creator name and descriptive video title in kebab-case. The YouTube evidence index serves as the logical parent of every video examination. Existing dedicated research pages retain their established routes.
 
@@ -684,16 +731,21 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 
 ## Development
 
-Requires a Node.js version supported by the Astro release specified in `package.json`.
+Requires Node.js 24 (the CI version), npm and FFmpeg/ffprobe on PATH. Use the locked dependencies for reproducible installation.
 
 ```bash
-npm install
+npm ci
 npm run dev
 npm run build
 npm run preview
 ```
 
-The development and build commands generate the video and creator pages from the central evidence before invoking Astro. GitHub Actions publishes the static site to the organisation's GitHub Pages root.
+The development and build commands generate the video and creator pages, prepare optimised media assets, then invoke Astro. The original audio and image evidence are preserved. The production workflow installs FFmpeg if needed, runs the JavaScript and Python tests, validates canonical sitemaps and publishes the static site to the organisation's GitHub Pages root.
+
+```bash
+node --test tests/*.test.mjs
+python3 -m unittest discover -s tests -p test_sitemaps.py
+```
 
 - Repository: `seraphine-lore/seraphine-lore.github.io`
 - Website: https://seraphine-lore.github.io/
@@ -704,8 +756,8 @@ The development and build commands generate the video and creator pages from the
 **Backlog — off-site backup:** Extend the existing two-hour verified Git mirror backup to Google Drive, retaining the ZIP and SHA-256 checksum in a private folder. Separate GitHub Actions OAuth configuration and encrypted credentials required; implementation deferred.
 
 - [Repository ZIP backup](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/workflows/backup.yml) runs every two hours at 17 minutes past the even UTC hours. It can also be run manually. Each successful run uploads a verified full Git mirror ZIP and its SHA-256 checksum as a workflow artifact, with a requested 90-day retention period (subject to repository and organisation policies).
-- [Tagged release workflow](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/workflows/release.yml) creates a release for the stable version in `package.json`, starting with `v0.1.0`. Increment that version on `main` for subsequent releases. The same tag is never overwritten. [Download released source ZIPs](https://github.com/seraphine-lore/seraphine-lore.github.io/releases).
-- The backup and release workflows are independent of the existing Pages deployment.
+- Increment the matching stable version in `package.json` and `package-lock.json`, and provide `RELEASE-vX.Y.Z.md` for subsequent releases. The automatic release job runs only after the matching commit passes the build and Pages deployment. Existing release tags are never overwritten. [Download released source ZIPs](https://github.com/seraphine-lore/seraphine-lore.github.io/releases).
+- The two-hour backup workflow remains independent of Pages deployment. The manual tagged-release workflow checks successful deployment of the exact commit before publishing.
 
 ### Restore a backup
 

@@ -37,7 +37,7 @@ const screenshots = [
 const directory = '/OSINT/achievements/';
 const available = screenshots.filter(image => existsSync(resolve(process.cwd(), 'public/OSINT/achievements', image.filename)));
 ---
-<SiteLayout title="Seraphine Lore Lighthouse 100/100 — Mobile Scores and Desktop Performance" headline="Lighthouse: four perfect mobile scores" description="15 December 2026 PageSpeed Insights homepage audit: 100 performance, accessibility, best practices and SEO, with 2/2 agentic browsing audits passed on mobile; desktop FCP and LCP 0.3 seconds." pageType="article">
+<SiteLayout title="Seraphine Lore PageSpeed Insights 100/100 — Mobile and Desktop" headline="PageSpeed Insights: four perfect scores" description="15 December 2026 homepage PageSpeed Insights audits: 100/100 across performance, accessibility, best practices and SEO; mobile agentic browsing 2/2." pageType="article">
   <header class="simple-hero">
     <div class="container narrow">
       <p class="eyebrow">PROJECT ACHIEVEMENT · 15 DECEMBER 2026</p>
@@ -48,7 +48,10 @@ const available = screenshots.filter(image => existsSync(resolve(process.cwd(), 
   <article class="container report-body">
     <p><a href="/achievements/">All project achievements</a></p>
     <p>At 20:21:06 (GMT+8) on 15 December 2026, two days after the official v1.0.0 release, Google PageSpeed Insights recorded four perfect Lighthouse category scores for <a href="/">the production Seraphine Lore homepage</a>.</p>
-    <h2>Mobile audit results</h2>
+    <h2>Latest desktop result — 100/100 across all four categories</h2>
+    <p><strong>Performance: 100 · Accessibility: 100 · Best Practices: 100 · SEO: 100.</strong></p>
+    <p><a href="https://pagespeed.web.dev/analysis/https-seraphine-lore-github-io/wy7gw1w2935tgs6krhzje4?form_factor=desktop">View the latest desktop PageSpeed Insights report</a>.</p>
+    <h2>Original mobile audit results</h2>
     <table>
       <thead><tr><th scope="col">Category</th><th scope="col">Result</th></tr></thead>
       <tbody>
@@ -59,7 +62,7 @@ const available = screenshots.filter(image => existsSync(resolve(process.cwd(), 
         <tr><th scope="row">Agentic browsing</th><td>2/2 applicable audits passed; 5 not applicable</td></tr>
       </tbody>
     </table>
-    <h2>Mobile and desktop performance metrics</h2>
+    <h2>Original mobile and desktop performance metrics</h2>
     <table>
       <thead><tr><th scope="col">Metric</th><th scope="col">Mobile</th><th scope="col">Desktop</th></tr></thead>
       <tbody>
@@ -71,9 +74,12 @@ const available = screenshots.filter(image => existsSync(resolve(process.cwd(), 
       </tbody>
     </table>
     <h2>Test conditions and scope</h2>
-    <p>The desktop metrics were captured at 20:21 (GMT+8) on the same date using Lighthouse 13.8.0, emulated desktop and custom throttling, in a single initial page-load session. The desktop screenshot records timings, not the four desktop category scores.</p>
+    <p>The desktop metrics were captured at 20:21 (GMT+8) on the same date using Lighthouse 13.8.0, emulated desktop and custom throttling, in a single initial page-load session. The original desktop screenshot records timings; the follow-up desktop report above records all four category scores.</p>
     <p>Google PageSpeed Insights; Lighthouse 13.8.0; emulated Moto G Power; slow 4G throttling; initial load in a single-page session. The report displayed no real-user field data. These are laboratory measurements for the homepage, not site-wide accessibility certification, search-ranking guarantees or measurements of real-user Core Web Vitals.</p>
     <p>The accessibility report retains ten manual checks, and the SEO report identifies structured data for separate validation. The performance report identifies a potential 140 ms saving from render-blocking requests. The experimental agentic browsing category records two passed audits, not a guarantee of AI citations or indexing.</p>
+    <h2>Media delivery optimisation</h2>
+    <p>The successful production build reduced the soundtrack from 7,497,813 to 2,102,169 bytes (72.0%) and the champion portrait from 27,763 to 2,146 bytes (92.3%). Audio loading is deferred for new listeners, responsive image dimensions are generated at build time, and external stylesheets remain reusable between pages.</p>
+    <p><a href="https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49556234491">Validated production build — 151 JavaScript tests, four Python tests and 229 canonical URLs</a>.</p>
     <h2>Screenshot archive</h2>
     <p>{available.length} of {screenshots.length} PNG screenshots available in the public archive. <a href="/OSINT/achievements/2026-12-15-lighthouse-sha256.txt">PNG SHA-256 checksums</a>.</p>
     {available.length === 0 && <p>The screenshots have been registered and are awaiting upload.</p>}
