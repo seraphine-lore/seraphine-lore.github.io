@@ -12,7 +12,7 @@ description: "A fair Instagram fan retelling of Seraphine's official League of L
 **Credit to FirstRespawn for citing the original lore.** The captured caption is a fair summary of these elements of her story.
 
 <figure>
-  <a href="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-official-biography.webp"><img src="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-official-biography.webp" alt="FirstRespawn Instagram video What if you were born as Seraphine — official League of Legends lore biography attribution" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></a>
+  <a href="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-official-biography.png"><img src="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-official-biography.png" alt="FirstRespawn (@firstrespawn) Instagram Reel What If You Were Born as Seraphine? — Seraphine lore and Riot Games official League of Legends Universe biography attribution" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></a>
   <figcaption>FirstRespawn credits Riot’s official biography. Published 25 November 2026; captured 15 December 2026.</figcaption>
 </figure>
 
@@ -33,7 +33,7 @@ description: "A fair Instagram fan retelling of Seraphine's official League of L
 The publication year follows the December 2026 capture and the displayed relative comment age. The exact publication time and Reel permalink were not supplied.
 
 <figure>
-  <a href="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.webp"><img src="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.webp" alt="FirstRespawn Seraphine lore Instagram Reel showing 7600 likes, 72 comments, 319 reposts and 1830 shares" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></a>
+  <a href="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png"><img src="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png" alt="FirstRespawn (@firstrespawn) Instagram Reel What If You Were Born as Seraphine? — Seraphine lore engagement: 7,600 likes, 72 comments, 319 reposts and 1,830 shares" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></a>
   <figcaption>Engagement snapshot, 15 December 2026.</figcaption>
 </figure>
 
@@ -46,7 +46,7 @@ One comment asks about the supposed killing of Skarner's family. It had 544 like
 The comment's origin is distinct from the creator's retelling; the screenshots do not identify the source from which the commenter learned the claim.
 
 <figure>
-  <a href="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.webp"><img src="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.webp" alt="Instagram comment repeating the false Seraphine lore accusation about Skarner’s family, with 544 likes" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></a>
+  <a href="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.png"><img src="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.png" alt="Comment beneath FirstRespawn (@firstrespawn) Instagram Reel What If You Were Born as Seraphine? — false Seraphine lore accusation about Skarner’s family, with 544 likes" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></a>
   <figcaption>Comment misinformation beneath FirstRespawn’s lore retelling, captured 15 December 2026.</figcaption>
 </figure>
 
