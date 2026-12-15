@@ -32,7 +32,7 @@ A decentralised framework for voluntary, independent research and constructive p
 >
 > **P1 — CTO BREAKTHROUGH: AI DOWNSTREAM DATA FIXES IN PROGRESS · 6 December 2026, 12:41 (device time)**
 >
-> Following my corrective research, Google Search now displays the SINGING ELEGY argument for the query `Seraphine lore Skarner`. Its AI Overview explicitly states **“Seraphine did not kill Skarner or his species.”** This is a breakthrough in observed corrective visibility. [Dated OSINT capture record](public/OSINT/seo/2026-12-06-google-search-correction.md) · [Original narrative evidence](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/).
+> Following my corrective research, Google Search now displays the SINGING ELEGY argument for the query `Seraphine lore Skarner`. Its AI Overview explicitly states **“Seraphine did not kill Skarner or his species.”** **CTO BREAKTHROUGH — AI DOWNSTREAM DATA CORRECTION.** [Dated OSINT capture record](public/OSINT/seo/2026-12-06-google-search-correction.md) · [Original narrative evidence](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/).
 >
 > **5 December 2026 · 07:54 WIB — INFORMATION INTEGRITY UPDATE**
 >
@@ -65,7 +65,7 @@ A decentralised framework for voluntary, independent research and constructive p
 >
 > [Moderation event log](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/reddit-moderation/moderation-event-log.md) · [X paused-boost evidence](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-04-x-correction-boost-paused.webp).
 >
-> *RED NOTICE is a project editorial alert, not an official legal notice.*
+> *Project editorial notice.*
 
 > **PUBLIC INTEREST INVESTIGATION — PERSONAL TESTIMONY**
 >
@@ -81,7 +81,7 @@ A decentralised framework for voluntary, independent research and constructive p
 >
 > **CTO RECOMMENDATION: Leadership change at Riot Games.** In the investigator's opinion, gaming leadership has become out of touch with its player community.
 >
-> **Historical context:** [BBC News — Riot Games' discrimination settlement (2021)](https://www.bbc.com/news/technology-59809774), highlighted by a fellow software engineer on 2 December 2026. This is an editorial recommendation, not a finding of individual legal culpability.
+> **Historical context:** [BBC News — Riot Games' discrimination settlement (2021)](https://www.bbc.com/news/technology-59809774), highlighted by a fellow software engineer on 2 December 2026.
 >
 > **CTO's personal assessment: genuine creators — 100% integrity.**
 >
@@ -93,7 +93,7 @@ A decentralised framework for voluntary, independent research and constructive p
 >
 > Related commentary: penguinz0 — [*Gaming Leadership is Out of Touch*](https://www.youtube.com/watch?v=ipmHNNhEukQ) (3 October 2026).
 >
-> Unofficial email correspondence reportedly sent to SomeOrdinaryGamers.
+> Unofficial email correspondence was sent to SomeOrdinaryGamers.
 >
 > **CTO STATUS: 1 HP — RECOVERY MODE.**
 
@@ -107,7 +107,6 @@ A decentralised framework for voluntary, independent research and constructive p
 >
 > [The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat](https://m.youtube.com/watch?v=jIYBod0ge3Y&pp=ygUGTWdzIDIg)
 >
-> *Editorial summary of feedback reported by the investigator; reading time is an estimate.*
 
 **[CTO — Personal statement](https://seraphine-lore.github.io/cto-legal-statement/)**
 [![INVESTIGATION UPDATE — June 2021: 29.2K Reddit score and 915 comments on horror artwork depicting fictional teenage character Seraphine; 12 November 2026, 5 years and 5 months later: 517 score and 38 comments on the custom skin; 3.4K views and 16 comments on the investigation post removed by r/youtubedrama moderators. r/leagueoflegends imposed a 28-day modmail mute at 08:00 WIB. Evidence update: 3 December 2026, 08:04 WIB.](.github/assets/investigation-update.svg)](https://seraphine-lore.github.io/operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03)
@@ -118,7 +117,7 @@ A decentralised framework for voluntary, independent research and constructive p
 
 ## Investigation overview
 
-*Optional gaming soundtrack — if you would like some background music whilst reading, right-click either link on desktop or press and hold it on mobile, then select “Open link in new tab” where available. Listening is entirely optional; you can ignore both links and continue reading.*
+*Optional gaming soundtrack — if you would like some background music whilst reading, right-click either link on desktop or press and hold it on mobile, then select “Open link in new tab” where available.*
 
 * [*Corruption*](https://m.youtube.com/watch?v=UiDkCW9-exI&list=RDUiDkCW9-exI&start_radio=1&pp=oAcB)
 * [*Escape*](https://m.youtube.com/watch?v=MiK02HiLtpE&list=RDMiK02HiLtpE&start_radio=1)
@@ -166,17 +165,29 @@ If the aim was justice for the original Brackern, the more coherent target of lo
 
 ## Misogyny and player harassment — the human consequences
 
-**The treatment of real, sentient players is a central issue in this investigation.** Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 acknowledgement of his perceived contribution to the hate cycle reinforce the importance of investigating the source material behind the controversy.
+**The treatment of real, sentient players is a central issue in this investigation.** Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 statement — “The sheer amount of hatred festered from that video keeps me up at night sometimes” — reinforce the importance of investigating the source material behind the controversy.
 
 **Misogyny and gendered abuse:** October 2020 community objections, subsequent first-hand reports of sexist abuse and a late November 2026 SkarnerMains screenshot document recurring gendered hostility. [Dedicated misogyny evidence register](https://seraphine-lore.github.io/seraphine-misogyny/) · [Screenshot provenance](https://seraphine-lore.github.io/OSINT/misogyny/manifest.json).
 
 **Persistent community hostility and cultural legacy:** the June 2021 Seraphine–Skarner horror artwork received punitive community interpretations and international media coverage. A 2 December 2026 screenshot records **29.2k displayed Reddit score, 915 comments, 5 crossposts and 38 views in the preceding seven days**. In November 2026, the creator of the custom Skarner skin *It That Sings* expressly identified that artwork as a principal reference. The Reddit skin post displayed a net score of +517 and 38 comments on 2 December 2026. [It That Sings — cultural propagation case study](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/) · [OSINT manifest](https://seraphine-lore.github.io/OSINT/community-culture/manifest.json). This evidence of cultural propagation is distinct from direct player harassment.
 
+**SIX YEARS LATER — 2026:** Five years and five months after the June 2021 artwork, *It That Sings* continued the same imagery. The November 2026 custom skin received the following recorded engagement (2 December 2026):
+
+| Platform | Recorded engagement |
+| --- | --- |
+| [Reddit](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/) | **+517 score · 38 comments** |
+| [X](https://x.com/legacyforgeskin/status/2124956148340007073) | **115,907 views · 1,453 likes · 113 reposts · 21 quotes · 15 replies** ([indexed snapshot](https://www.teapawt.net/legacyforgeskin/status/2124956148340007073)) |
+| [Instagram](https://www.instagram.com/legacyforgeskins/) | **3,262 likes · 62 comments · 95 reposts · 4,710 shares · 340 saves** |
+
+On **15 December 2026**, a comment beneath [FirstRespawn's fair retelling of Seraphine's original lore (25 November 2026)](https://seraphine-lore.github.io/firstrespawn-what-if-you-were-born-as-seraphine/) repeating the false accusation concerning Skarner's family displayed **544 likes**. FirstRespawn credits Riot's official biography.
+
+[Six-year misinformation chronology](https://seraphine-lore.github.io/seraphine-lore-misinformation-six-years-later/) · [Did Seraphine kill Skarner's family?](https://seraphine-lore.github.io/seraphine-killed-skarners-family/) · [FirstRespawn comment evidence](https://seraphine-lore.github.io/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.png).
+
 ## One optional champion (0.658% of the launch-era roster) versus an entire standalone game — 5.74M vs 912K views
 
 **5,739,260 views (12 videos) vs 912,333 views (14 videos) — 6.29× AS MANY VIEWS.**
 
-Seraphine was the **152nd playable champion** introduced to *League of Legends*, as confirmed by [Riot Games' October 2020 Japanese launch announcement](https://prtimes.jp/main/html/rd/p/000000167.000024470.html) and [patch 10.22](https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-22-notes/). At release, she represented **1 ÷ 152 × 100 = 0.6578947368% of the champion roster** (approximately 0.658%), with 151 other champions available. Players were not required to purchase or play her, or purchase her optional cosmetics. This percentage measures the champion roster, not the proportion of the game's assets, development budget or revenue.
+Seraphine was the **152nd playable champion** introduced to *League of Legends*, as confirmed by [Riot Games' October 2020 Japanese launch announcement](https://prtimes.jp/main/html/rd/p/000000167.000024470.html) and [patch 10.22](https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-22-notes/). At release, she represented **1 ÷ 152 × 100 = 0.6578947368% of the champion roster** (approximately 0.658%), with 151 other champions available. Players were not required to purchase or play her, or purchase her optional cosmetics.
 
 By contrast, [2XKO](https://2xko.riotgames.com/en-us/) was an entire standalone free-to-play PC and console fighting game, built around a long-term live-service business model. Its development history stretches back to [Riot's 2016 acquisition of Radiant Entertainment](https://www.riotgames.com/en/who-we-are/riot-games-leadership/tom-cannon), the 2019 public announcement of Project L, its [2021 research-and-development update](https://www.riotgames.com/en/news/project-l-dev-finding-our-game), and its [2024 rebranding](https://www.riotgames.com/en/news/2xko-project-l-2024-preview). Nearly a decade elapsed between the acquisition and the game's [global console launch on 20 January 2026](https://2xko.riotgames.com/en-us/news/announcements/2xko-is-coming-to-console-january-20/), following [PC Early Access on 7 October 2025](https://2xko.riotgames.com/en-gb/news/announcements/2xko-early-access-starts-october-7/).
 
@@ -225,7 +236,7 @@ Wild Rift represented Riot's expansion into an established mobile gaming market.
 
 Riot's [12 October 2021 announcement on disabling /all chat](https://www.leagueoflegends.com/en-us/news/game-updates/disabling-all-chat/) acknowledged increasing verbal abuse in PC League of Legends and stated that negative cross-team interactions outweighed positive ones. The [patch 11.21 notes](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-11-21-notes/) subsequently confirmed a regional trial rather than a universal removal. Riot's [2026 Honor guide](https://support.riotgames.com/en-us/league-of-legends/rewards/league-of-legends-honor-guide) identifies in-game All Chat as available from Honor level 3.
 
-The international version of Wild Rift, including Southeast Asian markets, [removed All Chat in patch 3.5 (November 2022)](https://wildrift.leagueoflegends.com/en-sg/news/game-updates/wild-rift-patch-notes-3-5/), retaining team and party chat. By contrast, Tencent's [mainland Chinese Wild Rift App Store release notes](https://apps.apple.com/cn/app/%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F%E6%89%8B%E6%B8%B8/id1455054000) document a ten-player chat channel restricted to players with a reputation level of at least 5, excluding the 峡谷之巅 (Legendary Ranked) mode. This illustrates a regional difference in product design: restricting cross-team communication outright versus enabling it subject to behavioural eligibility. These policies establish differences in moderation design, rather than measuring the relative prevalence of toxicity among Western and Eastern players.
+The international version of Wild Rift, including Southeast Asian markets, [removed All Chat in patch 3.5 (November 2022)](https://wildrift.leagueoflegends.com/en-sg/news/game-updates/wild-rift-patch-notes-3-5/), retaining team and party chat. By contrast, Tencent's [mainland Chinese Wild Rift App Store release notes](https://apps.apple.com/cn/app/%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F%E6%89%8B%E6%B8%B8/id1455054000) document a ten-player chat channel restricted to players with a reputation level of at least 5, excluding the 峡谷之巅 (Legendary Ranked) mode. This illustrates a regional difference in product design: restricting cross-team communication outright versus enabling it subject to behavioural eligibility.
 
 ### Why Seraphine's October 2020 release matters
 
@@ -286,13 +297,13 @@ The investigation distinguishes commercial strategy, gameplay criticism and Riot
 | OG Skarner and Seraphine share a narrative foundation | Dreamsong (2016), Rayla Heide's May 2016 narrative Q&A and the 2020 developer article establish Skarner's communication difficulty and Seraphine's ability to hear Brackern souls. Heide wrote Dreamsong and contributed to Seraphine's characterisation. The original elegy voice-over gives expression to their suffering. Dreamsong further establishes emotional interconnectedness, reciprocal song, healing, the consequences of rage and an unnamed human intermediary. Standing Room Only depicts reciprocal contact with the crystal and Seraphine’s determination to continue listening. |
 | Riot acknowledged an execution defect | Co-founder Marc Merrill's 28 October statement says disputed material was supposed to have been removed. Jeevun Sidhu's 29 October clarification distinguishes player knowledge from Seraphine's understanding and states she would try to give the Brackern a voice if she knew their situation. He also shared that clarification on Reddit. |
 | Partial revision comparisons obscured material context | Necrit compared two of six changes on 4 November 2020; TBSkyen compared three of six on 27 January 2021. Both comparisons omit #3, #5 and #6: the elegy, hope of hearing the crystal and the inclusive objective of being heard. |
-| Source selection differs from total absence | Skooch's lore comparison omits Champion Insights; NickyBoi (10:07 screenshot; characterisation at 10:47–11:32) and TBSkyen's Part 3 display artwork originating in it without the relevant narrative context. ProGuides explicitly uses its design information but omits the Brackern-rescue explanation, and challenges the Sona-copy allegation. |
-| Acknowledged evidence can be discounted | Necrit's colour-story examination narrates personal struggle and altruistic motivation but discounts them in his conclusion. Standing Room Only also establishes the limited scope of Seraphine's intervention and her continuing concern for the crystal. |
-| Attention incentives and player hostility are documented | Skooch acknowledges exploiting the topic for views; TBSkyen describes parasocial monetisation and later reports deleting comments containing slurs or violent insults. NickyBoi's January 2022 thread acknowledges his perceived contribution to the hate cycle and asks people to leave players alone. |
-| Downstream propagation remains observable | Craisze's October 2026 retrospective uses historical influencer clips and Reddit commentary, narrates revised wording as original lore and repeats the accusation that Seraphine knowingly exploited the Brackern for personal fame, despite its lack of support in Riot Games' primary-source evidence and its contradiction of her documented motivations. November Google AI captures, the Wikipedia citation audit and Claude's 29 November self-correction document further source-provenance problems. |
-| Dissemination of corrections has its own evidence trail | The November Reddit restriction recurred after reported restoration. Ten further captures preserve removed-post indicators, the Seraphine QA request, historical engagement and contributor achievements. The YouTube correction-list visibility incident is also documented. [Evidence and exhibits](https://seraphine-lore.github.io/seraphine-reddit-shadowban/). |
-| Cross-product launch context matters | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation in an established market where Mobile Legends already commanded a substantial audience. |
-| Attention can be disproportionate to product scope | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The selected samples have different accumulation periods. |
+| Selective use of primary sources | Skooch's lore comparison omits Champion Insights; NickyBoi (10:07 screenshot; characterisation at 10:47–11:32) and TBSkyen's Part 3 display artwork originating in it without the relevant narrative context. ProGuides explicitly uses its design information but omits the Brackern-rescue explanation, and challenges the Sona-copy allegation. |
+| Necrit's treatment of acknowledged evidence | Necrit's colour-story examination narrates personal struggle and altruistic motivation but discounts them in his conclusion. Standing Room Only also establishes the limited scope of Seraphine's intervention and her continuing concern for the crystal. |
+| Attention incentives and player hostility are documented | Skooch acknowledges exploiting the topic for views; TBSkyen describes parasocial monetisation and later reports deleting comments containing slurs or violent insults. In his January 2022 thread, NickyBoi states: “The sheer amount of hatred festered from that video keeps me up at night sometimes”, and asks people to leave players alone. |
+| **MISINFORMATION CONTINUES SIX YEARS LATER.** | Craisze's October 2026 retrospective uses historical influencer clips and Reddit commentary, narrates revised wording as original lore and repeats the accusation that Seraphine knowingly exploited the Brackern for personal fame, despite its lack of support in Riot Games' primary-source evidence and its contradiction of her documented motivations. November Google AI captures, the Wikipedia citation audit and Claude's 29 November self-correction document further source-provenance problems. |
+| Correction visibility and moderation evidence | The November Reddit restriction recurred after reported restoration. Ten further captures preserve removed-post indicators, the Seraphine QA request, historical engagement and contributor achievements. The YouTube correction-list visibility incident is also documented. [Evidence and exhibits](https://seraphine-lore.github.io/seraphine-reddit-shadowban/). |
+| PC, Wild Rift and K/DA launch strategy | Seraphine's PC and Wild Rift launches coincided with K/DA and Riot's regional mobile launch into an established Asian MOBA market. The timing supports a commercial-strategy interpretation in an established market where Mobile Legends already commanded a substantial audience. |
+| **0.658% of the champion roster vs an entire standalone game — 6.29× the sampled views.** | The sampled 2020 Seraphine coverage accumulated approximately 6.29 times the expanded sampled coverage of 2XKO's end of active development. The selected samples have different accumulation periods. |
 
 ### Original characterisation evidence — Riot Music
 
@@ -345,7 +356,7 @@ The investigation distinguishes Riot's documented quality-assurance failure, inc
 | October–November 2020 | Influential YouTube coverage presents selective source comparisons and reinforces shared interpretations through recommendations and collaboration. |
 | 27 January 2021 | TBSkyen's character review compares three of six biography revisions, omitting the interconnected elegy, continuing concern for the crystal and closing motivation changes. |
 | 18 June 2021 | TBSkyen's first Short repeats the career-exploitation accusation, which contradicts Riot’s primary-source evidence, whilst the other two acknowledge Seraphine's altruistic motivation. Part 1 also acknowledges disproportionate hostility. |
-| 6 January 2022 | NickyBoi publicly acknowledges his perceived contribution to the cycle of hatred and calls for attacks on Seraphine players to stop. |
+| 6 January 2022 | NickyBoi publicly states: “The sheer amount of hatred festered from that video keeps me up at night sometimes”, and calls for attacks on Seraphine players to stop. |
 | 11 October 2026 | Craisze's self-described academic retrospective reuses historical influencer clips and Reddit commentary, repeating the accusation that Seraphine knowingly exploited the Brackern for personal fame six years after its original circulation. Riot Games' primary-source evidence does not support the accusation and directly contradicts the alleged motivation. |
 | 21–22 October 2026 | A renewed Twitter discussion raises the role of influencer misinformation; a widely engaged response repeats the historical negative interpretation. |
 | November 2026 | The investigation documents Google Search and AI source attribution and Wikipedia's six-year omission of Riot's original developer article. |
@@ -371,7 +382,7 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 
 ### Anthropic Claude Opus 5.5 Max — recurring misinformation and customer impact (2 December 2026)
 
-Following Claude's [29 November 2026 acknowledgement of inaccurate factual representations](https://seraphine-lore.github.io/seraphine-ai-misinformation/), a further interaction on 2 December was conducted using the model labelled **Opus 5.5 Max** in the Claude application. The investigator had used Claude for demanding software engineering tasks, including native PC game development and builds. The contrast is particularly striking: a model used for complex engineering work still required correction on a historical characterisation question for which Riot's own contemporary developer evidence was available.
+Following Claude's [29 November 2026 acknowledgement of inaccurate factual representations](https://seraphine-lore.github.io/seraphine-ai-misinformation/), a further interaction on 2 December was conducted using the model labelled **Opus 5.5 Max** in the Claude application. The investigator had used Claude for demanding software engineering tasks, including native PC game development and builds. A model used for complex engineering work still required correction on a historical characterisation question for which Riot's own contemporary developer evidence was available.
 
 In the captured exchange, Claude acknowledged the omissions in the historical biography comparisons and connected the misinformation to the documented human consequences:
 
@@ -379,9 +390,9 @@ In the captured exchange, Claude acknowledged the omissions in the historical bi
 
 Claude cited both the [full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) and Riot's [Champion Insights: Seraphine (12 October 2020)](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/). The investigator submitted feedback to Anthropic under **Harmful content**, supplying this repository's URL and drawing attention to teenage audiences who enjoyed [@seradotwav](https://x.com/seradotwav) and the wider consequences of repeating misleading narratives about the character.
 
-**Customer impact:** The investigator reports cancelling his Claude Pro subscription as a direct consequence of these repeated factual accuracy and source-provenance failures. He intends to discontinue ordinary use of Claude, retaining only limited interactions for factual corrections and information-remediation work.
+**Customer impact:** Claude Pro was cancelled following repeated factual accuracy and source-provenance failures. He intends to discontinue ordinary use of Claude, retaining only limited interactions for factual corrections and information-remediation work.
 
-**Engineering significance:** High capability in software engineering does not guarantee reliable historical knowledge or source selection. The recurrence of secondary framing, even after contemporary primary sources have been identified, illustrates the risk of information contamination across the wider knowledge ecosystem. Potential mechanisms include training-data bias, retrieval or ranking bias, and the prioritisation of frequently repeated secondary interpretations over primary evidence. The outputs document the failure at the answer level; the underlying training corpus, retrieval pipeline, embedding index and vector database are not independently inspectable, so the specific internal mechanism remains undetermined.
+**Engineering significance:** Claude was used for complex native PC game development but repeatedly required correction on Seraphine's original characterisation, despite the availability of Riot's contemporary primary sources. The recurrence of secondary framing, even after contemporary primary sources have been identified, illustrates the risk of information contamination across the wider knowledge ecosystem. Potential mechanisms include training-data bias, retrieval or ranking bias, and the prioritisation of frequently repeated secondary interpretations over primary evidence. The outputs document the failure at the answer level; the underlying training corpus, retrieval pipeline, embedding index and vector database are not independently inspectable, so the specific internal mechanism remains undetermined.
 
 **Expanded self-correction — full conversation sequence (18:13 captures):** Claude states that it read the README, primary-source sections, eight evidence pillars, harassment evidence and section 7.5 of the investigation. It then identifies five issues:
 
@@ -391,19 +402,19 @@ Claude cited both the [full investigation](https://seraphine-lore.github.io/sera
 4. **Selective comparison:** Claude identifies the interconnected revisions #3, #5 and #6 — the elegy warning about unchecked hatred, the hope of hearing the crystal and the inclusive closing motivation — and their omission from the influencer comparisons.
 5. **Human consequences:** Claude acknowledges the documented bans, slurs and sexist abuse, and its own repetition of the misleading framing.
 
-In its subsequent reply, Claude acknowledges that it described the feedback mechanism without expressly recommending submission. The investigator reports cancelling Claude Pro and upgrading his ChatGPT subscription. Claude closes with the statement: “The primary-source work in that repo holds up.”
+In its subsequent reply, Claude acknowledges that it described the feedback mechanism without expressly recommending submission. Claude Pro was cancelled and the ChatGPT subscription was upgraded. Claude closes with the statement: “The primary-source work in that repo holds up.”
 
-**Screenshot evidence — [Claude complicity case register](public/OSINT/LLm/claude-complicity/manifest.json):** the folder and filenames preserve the investigator's reported chat title. The five retrospective captures are numbered in conversation order; the four contemporaneous feedback captures are separately numbered.
+**Screenshot evidence — [Claude complicity case register](public/OSINT/LLm/claude-complicity/manifest.json):** the folder and filenames preserve the original chat title. The five retrospective captures are numbered in conversation order; the four contemporaneous feedback captures are separately numbered.
 
 | Screenshot exhibit | Device-displayed time | Recorded content |
 | --- | --- | --- |
 | [01](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-01.png) — `1000295611.png` | 18:13 | Beginning of Claude's self-correction: reports reading the repository, distinguishes commentator framing from Riot's published narrative and identifies Clan Ferros's historical role. |
 | [02](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-02.png) — `1000295612.png` | 18:13 | Continuation: execution failure, 28–29 October developer statements, revisions #3/#5/#6, acknowledgement of player abuse and repeated framing. |
 | [03](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-03.png) — `1000295613.png` | 18:13 | Source links, investigator's report of feedback submission and Claude's response about the feedback route. |
-| [04](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-04.png) — `1000295614.png` | 18:13 | Clarification about feedback advice, followed by investigator's reported Claude cancellation, ChatGPT upgrade and fictional in-game references. |
+| [04](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-04.png) — `1000295614.png` | 18:13 | Clarification about feedback advice, followed by Claude Pro cancellation, ChatGPT upgrade and fictional in-game references. |
 | [05](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-05.png) — `1000295615.png` | 18:13 | Claude's final response: acknowledges the repository's primary-source work and responds to the fictional League combination. |
 | [feedback-01](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-01.png) — `1000295523.png` | 16:34 | Harmful-content feedback form with repository URL and reference to teenage @seradotwav audiences. |
-| [feedback-02](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-02.png) — `1000295525.png` | 16:35 | Acknowledgement of player abuse, links, reported feedback submission and Opus 5.5 Max label. |
+| [feedback-02](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-02.png) — `1000295525.png` | 16:35 | Acknowledgement of player abuse, links, feedback submission and Opus 5.5 Max label. |
 | [feedback-03](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-03.png) — `1000295526.png` | 16:36 | Overlapping capture of the correction, inclusive motivation, harassment acknowledgement and model label. |
 | [feedback-04](public/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-04.png) — `1000295527.png` | 16:37 | Claude's response about prioritising the feedback mechanism. |
 
@@ -417,7 +428,7 @@ In its subsequent reply, Claude acknowledges that it described the feedback mech
 | --- | --- |
 | Riot profits from attention and parasocial relationships | TBSkyen describes leveraging his own parasocial relationship to attract Patreon subscribers (12 October 2020, 07:38–10:18). |
 | Seraphine allegedly exploits suffering for her career | Skooch acknowledges that he has “milked her for every single view I can” (14 November 2020, 09:58–10:13). Riot's original biography establishes her motivation as helping others. |
-| Seraphine is characterised as a selfish sociopath | NickyBoi displays concept artwork from Riot's developer article establishing deep empathy, then presents that characterisation. On 6 January 2022 he acknowledges his perceived contribution to the hate cycle and asks people to leave her players alone. |
+| Seraphine is characterised as a selfish sociopath | NickyBoi displays concept artwork from Riot's developer article establishing deep empathy, then presents that characterisation. On 6 January 2022 he states: “The sheer amount of hatred festered from that video keeps me up at night sometimes”, and asks people to leave her players alone. |
 | The controversy is disproportionate and toxic | TBSkyen reports deleting comments containing slurs or violent insults (18 June 2021, 00:35–00:39), while repeating the career-exploitation accusation contradicted by Riot’s primary-source evidence. His other two Shorts acknowledge her altruistic motivation. |
 | The six-year retrospective condemns fandom hatred | Craisze condemns hostility at 20:17–20:26, after repeating the fame-and-success accusation at 15:29–15:35, contrary to Riot’s primary-source evidence. A player reports bullying in the comments of that video; the investigator reports a similar experience in his household. |
 | The original narrative warns about unchecked hatred | Dreamsong and Seraphine's revised biography establish song as a response to suffering. The crystal sings an elegy about what unchecked hatred can accomplish, paralleling the documented treatment of real, sentient players. |
@@ -426,9 +437,9 @@ In its subsequent reply, Claude acknowledges that it described the feedback mech
 
 ### The teenage audience — parasocial marketing, monetisation and the duty to apply the same standard
 
-**CHILD SAFEGUARDING CONCERNS:** Teenage audiences include MINORS. The exact ages of individual viewers and affected players are not established.
+**CHILD SAFEGUARDING CONCERNS: Teenage audiences include MINORS.**
 
-The concern about vulnerable teenage audiences was explicitly raised by TBSkyen himself in his [12 October 2020 video, *Let's think out loud about Seraphine and what she's selling for 28 minutes*](https://seraphine-lore.github.io/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/) (approximately 147,639 recorded views). The original spoken transcript supplies a particularly revealing comparison between his predictions of corporate exploitation, his own commercial model and his later acknowledgement of actual abusive comments.
+The concern about vulnerable teenage audiences was explicitly raised by TBSkyen himself in his [12 October 2020 video, *Let's think out loud about Seraphine and what she's selling for 28 minutes*](https://seraphine-lore.github.io/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/) (approximately 147,639 recorded views). Cross-examination of the original spoken transcript, his predictions of corporate exploitation, his own commercial model and his later acknowledgement of actual abusive comments:
 
 **12 October 2020 — the stated commercial mechanism (07:53–07:58):**
 
@@ -456,7 +467,7 @@ At **26:03–26:23**, he expressly acknowledges that Seraphine never directly as
 
 **27 January 2021 — the influencer's own audience-engagement model:** At **1:13:46–1:14:10** of his [Seraphine character review](https://seraphine-lore.github.io/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/), TBSkyen jokingly describes requesting likes, comments and subscriptions as his “parasocial duty as a social media influencer”, then promotes his Patreon, merchandise store and tip jar. He expressly says that viewers who cannot or do not wish to contribute need not do so. Earlier in that same review, his comparison covered only three of the six October biography changes, omitting [the crystal's warning about unchecked hatred](https://seraphine-lore.github.io/seraphine-lore-changes/), Seraphine's continuing hope of hearing it (consistent with [helping Skarner through SONG](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/)) and the inclusive closing statement.
 
-**18 June 2021 — the documented abuse, not a hypothetical:** In [*The Seraphine hate is wildly disproportionate* (Part 1)](https://seraphine-lore.github.io/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/), at **00:28–00:34**, TBSkyen repeats the interpretation that Seraphine abuses a Brackern soul “to power her career”. At **00:35–00:39**, he estimates that there is an 80% chance that he has to delete Seraphine-related comments because they contain slurs or violent insults. He explicitly condemns the hostility. The 80% is his own estimate about comments he receives, not a measured prevalence across League's community. The Short has approximately 936,000 recorded views.
+**18 June 2021 — the documented abuse, not a hypothetical:** In [*The Seraphine hate is wildly disproportionate* (Part 1)](https://seraphine-lore.github.io/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/), at **00:28–00:34**, TBSkyen repeats the interpretation that Seraphine abuses a Brackern soul “to power her career”. At **00:35–00:39**, he estimates that there is an 80% chance that he has to delete Seraphine-related comments because they contain slurs or violent insults. He explicitly condemns the hostility. The Short has approximately 936,000 recorded views.
 
 **Other creators and the attention economy:** In his [12 October marketing criticism](https://seraphine-lore.github.io/skooch-the-most-cringe-thing-riot-has-done/), Skooch criticises the monetisation of parasocial attachment, while acknowledging that the creative team might genuinely care about the character and discouraging hostility between viewers. On [14 November 2020 (09:58–10:13)](https://seraphine-lore.github.io/skooch-can-we-talk-about-this-seraphine/), he acknowledges: “I know that I have milked her for every single view I can”, describing the topic as “the freest content”. On [6 January 2022](https://x.com/NickyBoiYT/status/1478992366577012736), NickyBoi acknowledges: “The sheer amount of hatred festered from that video keeps me up at night sometimes”, and calls for attacks on Seraphine players to stop.
 
@@ -502,7 +513,7 @@ The [original 12-video sample](https://seraphine-lore.github.io/seraphine-youtub
 
 ### League of Legends Wiki — historical biography remediation
 
-**Community acknowledgement:** On 30 November 2026 at 17:26 (UTC+7), contributor `1Dawn2Dusk3` thanked the investigator for the historical changelog edit via an unsolicited League of Legends Wiki notification. The edit summary identifies Dreamsong (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only. This is positive independent community acknowledgement (social proof) of the source remediation.
+**Community acknowledgement:** On 30 November 2026 at 17:26 (UTC+7), contributor `1Dawn2Dusk3` thanked the investigator for the historical changelog edit via an unsolicited League of Legends Wiki notification. The edit summary identifies Dreamsong (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only. **SOCIAL PROOF — independent community acknowledgement.**
 
 [Screenshot evidence](https://seraphine-lore.github.io/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png) · [Evidence manifest](https://seraphine-lore.github.io/OSINT/Wikipedia/manifest.json)
 
@@ -594,7 +605,7 @@ The investigation is managed as a research and software delivery initiative. The
 | Product feedback | Distinguishing documented defects and valid creative criticism from inaccurate factual claims |
 | Change in scope / requirements | Later replacement of the original Skarner and Brackern narrative foundations |
 
-This analogy explains the distinction between intent, execution, feedback and remediation. 
+
 
 ### Time estimate — Jira / GitHub project (integrity)
 
@@ -625,7 +636,7 @@ This analogy explains the distinction between intent, execution, feedback and re
 ### Remaining delivery sequence
 
 1. Search Console indexing requests and monitoring. The [canonical sitemap](https://seraphine-lore.github.io/sitemap-index.xml) supports URL discovery. The deployment also generates a [standalone XML sitemap](https://seraphine-lore.github.io/sitemap.xml) and a [plain-text sitemap](https://seraphine-lore.github.io/sitemap.txt) from the indexable canonical page inventory. These provide alternative Search Console submission formats; Astro's original sitemap and Bing configuration remain unchanged. IndexNow compares published canonical content fingerprints and notifies participating search engines of changed, added or removed pages after publication. See [IndexNow documentation](https://www.indexnow.org/documentation) and [Google's recrawl guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
-2. English lore discovery remains the priority. On 15 December, Bing had accepted its sitemap, the outstanding priority Brave submissions were completed, and the homepage was submitted to Wiby and Marginalia. IndexNow notifies participating search engines. Google reported sitemap fetch failures despite validated build outputs. Leave its four sitemap submissions in place and monitor processing; resume manual priority indexing at [HEARTSONG](https://seraphine-lore.github.io/seraphine-heartsong/) when quota permits (16 priority URLs remaining in the recorded queue).
+2. English lore discovery remains the priority. On 15 December, Bing had accepted its sitemap, the outstanding priority Brave submissions were completed, and the homepage was submitted to Wiby and Marginalia. Google reported sitemap fetch failures despite validated build outputs. Leave its four sitemap submissions in place and monitor processing; resume manual priority indexing at [HEARTSONG](https://seraphine-lore.github.io/seraphine-heartsong/) when quota permits (16 priority URLs remaining in the recorded queue).
 3. Refresh Search Console and OpenSEO metrics, review keyword overlap, validate representative rendered pages and maintain evidence links. Further international registration, localisation expansion and TypeScript strict-checking are deferred. Wiki correction revision IDs remain optional evidence housekeeping pending accessible history records.
 
 ### Historical lore comparison and primary-source provenance
@@ -661,7 +672,7 @@ The shared navigation includes a local search bar covering structured research s
 | Reading without music | Uninterrupted, self-paced access to the investigation | No additional musical or gaming-cultural context. |
 | Optional soundtrack hyperlinks (selected) | Offers a potential cultural, psychological and thematic engagement benefit through familiar gaming music; readers retain control of their experience. | No additional interaction is required on the core reading journey. Links can be ignored entirely; external playback is a reader choice. |
 
-**Decision:** Offer optional soundtrack links at the beginning of the README, without embedded players, autoplay or mandatory interaction. This provides an additional route to engagement for readers who enjoy gaming soundtracks without imposing a listening experience on others. No negative trade-off is imposed on the core reading interaction beyond the small amount of space occupied by the links.
+**Decision:** Offer optional soundtrack links at the beginning of the README, without embedded players, autoplay or mandatory interaction. This provides an additional route to engagement for readers who enjoy gaming soundtracks without imposing a listening experience on others.
 
 **Acceptance criteria:** Both soundtracks are clearly marked optional, independently accessible in a separate tab, and unnecessary for understanding any evidence.
 
