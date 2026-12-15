@@ -99,7 +99,7 @@ The investigation also documents historical omissions in wiki sourcing and examp
 
 A search result, a wiki entry and an AI-generated summary may all depend on the same underlying interpretation. Examining their source provenance is therefore more useful than counting the number of apparent confirmations.
 
-See [wiki corrections](/seraphine-wiki-corrections/), [AI misinformation](/seraphine-ai-misinformation/) and [SEO research](/seraphine-seo/).
+See [wiki corrections](/seraphine-wiki-corrections/), [Spideraxe30 — historical wiki revision record](/seraphine-spideraxe30/), [AI misinformation](/seraphine-ai-misinformation/) and [SEO research](/seraphine-seo/).
 
 ## Misogyny, parasocial hatred and the treatment of players
 

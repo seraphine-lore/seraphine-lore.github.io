@@ -62,6 +62,8 @@ The CTO regards this observation as a significant milestone in the investigation
 
 ## Search and AI source provenance
 
+Compare the [Spideraxe30 wiki revision record](/seraphine-spideraxe30/) with the original Riot sources and the [wiki corrections](/seraphine-wiki-corrections/).
+
 Search results and AI-generated summaries should be compared against the historical documents they describe. The investigation's primary-source archive and biography revision history provide that baseline. A result appearing in a search interface does not itself settle a question about the original narrative.
 
 The Google AI conversation record retains three shared references associated with one conversation. Transcript comparison, cited passages and response provenance are recorded as outstanding work in that evidence record.

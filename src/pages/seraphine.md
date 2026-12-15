@@ -156,7 +156,7 @@ The full investigation compares the original Riot sources with commentary publis
 
 This is an information-quality problem beyond the original game: accurate primary material can be displaced by frequently repeated claims. AI retrieval can amplify those claims when the relevant primary source is absent or not retrieved. An inaccurate answer alone does not identify a model's training data.
 
-See [the full misinformation investigation](/seraphine-lore-misinformation-investigation/), [YouTube evidence register](/seraphine-youtube/), [Wikipedia corrections](/seraphine-wiki-corrections/), [AI hallucinations](/seraphine-ai-hallucinations/), [AI comparison](/seraphine-ai-comparison/), [SEO research](/seraphine-seo/) and [investigation methodology](/investigation-methodology/).
+See [the full misinformation investigation](/seraphine-lore-misinformation-investigation/), [YouTube evidence register](/seraphine-youtube/), [Spideraxe30 — historical wiki revision record](/seraphine-spideraxe30/), [Wikipedia corrections](/seraphine-wiki-corrections/), [AI hallucinations](/seraphine-ai-hallucinations/), [AI comparison](/seraphine-ai-comparison/), [SEO research](/seraphine-seo/) and [investigation methodology](/investigation-methodology/).
 
 ## Frequently asked questions about Seraphine
 

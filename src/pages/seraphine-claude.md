@@ -80,6 +80,8 @@ A useful correction should identify the historical version of the lore, cite the
 
 ## Related evidence
 
+- [Spideraxe30 — historical wiki revision and the complicity wording](/seraphine-spideraxe30/)
+
 - [Riot — Champion Insights: Seraphine, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)
 - [Main investigation](/seraphine-lore-misinformation-investigation/)
 - [AI misinformation evidence index](/seraphine-ai-misinformation/)

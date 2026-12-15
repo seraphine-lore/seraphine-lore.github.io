@@ -23,3 +23,10 @@ test('homepage emphasises historical lore keywords without changing routes', () 
 test('supplementary source-provenance page is linked from homepage', () => {
   assert.match(homepage, /href\('october-2026-source-provenance\/'\)/);
 });
+
+
+test('homepage links the historical wiki editorial audit alongside creator examinations', () => {
+  const section = homepage.split('id="influencer-cross-examinations"')[1]?.split('</section>')[0] ?? '';
+  assert.match(section, /href\('seraphine-spideraxe30\/'\)/);
+  assert.match(section, /Spideraxe30 — League Wiki/);
+});

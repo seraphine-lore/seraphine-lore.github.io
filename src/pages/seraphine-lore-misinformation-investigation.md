@@ -1424,6 +1424,8 @@ The correction register documents the thirteen areas addressed in submissions. O
 
 #### League of Legends Wiki — historical source remediation
 
+[Spideraxe30 — historical wiki revision record and editorial accountability](/seraphine-spideraxe30/) examines the recorded 29 October 2020 edit alongside the disputed changelog wording and Riot’s contemporary developer evidence.
+
 | Previous issue | Correction reported applied |
 | --- | --- |
 | Earlier changelog explanation lacked supporting contemporary developer citations | Add Riot's Champion Insights and original developer clarifications with dates and source links. |
