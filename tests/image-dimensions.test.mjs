@@ -33,7 +33,7 @@ test('notice and featured evidence reserve space whilst retaining responsive CSS
   assert.match(featured, /Image not available in the public archive/);
 });
 
-test('Astro retains styles in the HTML instead of separate render-blocking stylesheets', async () => {
+test('Astro keeps stylesheets external for shared browser caching', async () => {
   const config = await readFile(new URL('../astro.config.mjs', import.meta.url), 'utf8');
-  assert.match(config, /inlineStylesheets:\s*'always'/);
+  assert.match(config, /inlineStylesheets:\s*'never'/);
 });

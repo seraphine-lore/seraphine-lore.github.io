@@ -2,6 +2,10 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-15 — Retain external stylesheets
+
+- Reverse the global stylesheet-inlining decision at Scentaraphine's request. Set Astro's inlineStylesheets option to never, preserving external, reusable CSS and avoiding repeated stylesheet payloads in article HTML. Retain the intrinsic image-dimension improvements and update the regression assertion to enforce the revised CSS decision.
+
 ## 2026-12-15 — Lighthouse follow-up: rendering
 
 - Enable Astro's native stylesheet inlining to remove separate render-blocking CSS requests, without deferring critical styles or changing the visual design. Recheck first-visit performance and the repeat-navigation trade-off after deployment.
