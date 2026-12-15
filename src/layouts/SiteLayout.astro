@@ -145,7 +145,6 @@ const structuredData = serializeStructuredData(buildStructuredData({ homeUrl, ca
           </div>
           <div class="footer-group">
             <strong>Influencer cross-examinations and wiki editorial record</strong>
-            <a href={href('seraphine-spideraxe30/')}>Spideraxe30 — historical wiki revision record</a>
             <a href={href('seraphine-youtube/')}><strong>Complete YouTube video evidence</strong></a>
             <a href={href('seraphine-necrit/')}>Necrit — Seraphine lore investigation</a>
             <a href={href('seraphine-tbskyen/')}>TBSkyen — Seraphine lore investigation</a>
@@ -155,6 +154,7 @@ const structuredData = serializeStructuredData(buildStructuredData({ homeUrl, ca
             {videos.filter(video => video.creator === 'Craisze').map(video => (
               <a href={href(`${video.slug}/`)}>{video.creator} — Academic Retrospective · <time datetime={video.published}>{videoDate(video.published)}</time></a>
             ))}
+            <a href={href('seraphine-spideraxe30/')}>Spideraxe30 — League Wiki revision record, 29 October 2020</a>
             <details class="footer-video-details">
               <summary>Individual video examinations ({videos.filter(video => video.creator !== 'Craisze').length})</summary>
               <div class="footer-video-list">
@@ -173,14 +173,14 @@ const structuredData = serializeStructuredData(buildStructuredData({ homeUrl, ca
           </div>
           <div class="footer-group">
             <strong>Original lore and evidence</strong>
-            <a href={href('seraphine-original-lore/')}>Original 2020 lore</a>
-            <a href={href('seraphine-champion-insights/')}>Champion Insights — original developer explanation</a>
+            <a href={href('seraphine-original-lore/')}>Original lore — 12–29 October 2020</a>
+            <a href={href('seraphine-champion-insights/')}>Champion Insights — 12 October 2020, original developer explanation</a>
             <a href={href('seraphine-voice-lines/')}>Original voice lines and Brackern elegy</a>
             <a href={href('seraphine-personality/')}>Seraphine’s personality and motivations</a>
-            <a href={href('seraphine-champion-biography/')}>Champion biography — The Starry-Eyed Songstress</a>
-            <a href={href('seraphine-champion-theme-song/')}>Champion theme song — Riot Music</a>
+            <a href={href('seraphine-champion-biography/')}>Original champion biography — 13 October 2020</a>
+            <a href={href('seraphine-champion-theme-song/')}>Champion theme SONG — 29 October 2020, Riot Music</a>
             <a href={href('seraphine-kda/')}>K/DA Seraphine and Runeterra</a>
-            <a href={href('seraphine-lore-changes/')}>October 2020 revisions</a>
+            <a href={href('seraphine-lore-changes/')}>All six biography revisions — 29 October 2020</a>
             <a href={href('seraphine-brackern/')}>The Brackern and Hextech</a>
             <a href={href('sources/')}>Source register</a>
             <a href={href('primary-source-archive/')}>Historical primary-source archive</a>
@@ -189,9 +189,9 @@ const structuredData = serializeStructuredData(buildStructuredData({ homeUrl, ca
             <strong>Seraphine and Skarner</strong>
             <a href={href('seraphine-skarner/')}>Seraphine and Skarner</a>
             <a href={href('seraphine-helped-brackern-skarner/')}>Seraphine did help the Brackern and Skarner</a>
-            <a href={href('skarner-biography/')}>OG Skarner — original biography</a>
-            <a href={href('skarner-dreamsong/')}>OG Skarner — Dreamsong, healing and the human survivor</a>
-            <a href={href('seraphine-standing-room-only/')}>Seraphine — Standing Room Only</a>
+            <a href={href('skarner-biography/')}>OG Skarner — May 2016 biography</a>
+            <a href={href('skarner-dreamsong/')}>OG Skarner — May 2016 DreamSONG, healing and the human survivor</a>
+            <a href={href('seraphine-standing-room-only/')}>Seraphine — Standing Room Only, 29 October 2020</a>
             <a href={href('seraphine-skarner-brackern-retcon/')}>#JusticeForSkarner: the hate train and Riot’s retcon</a>
             <a href={href('skarnerphine/')}>Skarnerphine</a>
           </div>

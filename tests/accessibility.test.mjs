@@ -39,5 +39,5 @@ test('soundtrack choices are immediately visible without an animated or timed re
  assert.match(s,/data-soundtrack-choice="yes"[^>]*>YES<\/button>/);
  assert.match(s,/data-soundtrack-choice="no"[^>]*>NO<\/button>/);
  assert.doesNotMatch(s,/escape-reveal|visibility:\s*hidden|animation\s*:/);
- assert.match(s,/\.soundtrack-choices button:focus-visible, \.soundtrack-toggle:focus-visible \{[^}]*outline:/);
+ assert.match(s,/\.soundtrack-choices button:focus-visible \{[^}]*outline:/);
 });

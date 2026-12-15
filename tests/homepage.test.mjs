@@ -30,3 +30,26 @@ test('homepage links the historical wiki editorial audit alongside creator exami
   assert.match(section, /href\('seraphine-spideraxe30\/'\)/);
   assert.match(section, /Spideraxe30 — League Wiki/);
 });
+
+
+test('homepage primary actions prioritise original lore, controversy and misogyny rather than gameplay', () => {
+  const actions = homepage.split('<div class="hero-actions">')[1]?.split('</div>')[0] ?? '';
+  const priorities = ['seraphine-lore-misinformation-investigation/', 'seraphine-original-lore/', 'seraphine-controversy/', 'seraphine-misogyny/', 'seraphine-player-harassment/'];
+  let previous = -1;
+  for (const path of priorities) {
+    const position = actions.indexOf("href('" + path + "')");
+    assert.ok(position > previous, path);
+    previous = position;
+  }
+  assert.doesNotMatch(actions, /seraphine-guide|GAMEPLAY GUIDES/);
+});
+
+test('shared footer identifies the precise historical lore dates and wiki editorial audit', () => {
+  const layout = readFileSync(new URL('../src/layouts/SiteLayout.astro', import.meta.url), 'utf8');
+  assert.match(layout, /Champion Insights — 12 October 2020/);
+  assert.match(layout, /Original champion biography — 13 October 2020/);
+  assert.match(layout, /All six biography revisions — 29 October 2020/);
+  assert.match(layout, /Standing Room Only, 29 October 2020/);
+  const group = layout.split('Influencer cross-examinations and wiki editorial record')[1]?.split('</div>')[0] ?? '';
+  assert.match(group, /Spideraxe30 — League Wiki revision record, 29 October 2020/);
+});
