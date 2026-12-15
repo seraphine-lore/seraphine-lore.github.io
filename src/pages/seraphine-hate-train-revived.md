@@ -59,3 +59,7 @@ The 25.6k figure is the displayed post view count at capture, not a count of peo
 See the [Reddit censorship and discourse archive](/seraphine-reddit-censorship/) for the separately documented filtering and moderator-removal incidents.
 
 **HEAR the SONG. Truth above all.**
+
+## Six years later — October–December 2026
+
+The [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) brings together three distinct exhibits: the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/), and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn credits Riot's official biography; a false family-killing accusation in its comments displayed 544 likes on 15 December. The creator's fair retelling is distinct from the comment. **ARGUMENTUM AD POPULUM — engagement is not evidence of factual accuracy.**

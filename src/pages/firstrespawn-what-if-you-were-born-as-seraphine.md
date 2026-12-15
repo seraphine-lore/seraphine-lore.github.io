@@ -58,3 +58,7 @@ The comment's origin is distinct from the creator's retelling; the screenshots d
 - [Seraphine's ELEGY for the Brackern](/seraphine-elegy/)
 - [Did Seraphine kill Skarner's family? No.](/seraphine-killed-skarners-family/)
 - [Full lore misinformation investigation](/seraphine-lore-misinformation-investigation/)
+
+## Six years later — October–December 2026
+
+The [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) brings together three distinct exhibits: the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/), and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn credits Riot's official biography; a false family-killing accusation in its comments displayed 544 likes on 15 December. The creator's fair retelling is distinct from the comment. **ARGUMENTUM AD POPULUM — engagement is not evidence of factual accuracy.**

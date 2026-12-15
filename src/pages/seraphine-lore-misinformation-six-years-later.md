@@ -1,0 +1,38 @@
+---
+layout: ../layouts/ReportLayout.astro
+title: "Seraphine Lore Misinformation — Six Years Later: The Hate Train Continues (2020–2026)"
+h1: "Seraphine Lore Misinformation — Six Years Later"
+description: "A dated chronology of Seraphine lore misinformation from Riot's original 2020 sources to the October 2026 retrospective, November horror custom skin and December Instagram comment evidence."
+---
+
+## 2016–2020 — read the original lore
+
+Skarner's [2016 DreamSONG](/skarner-dreamsong/) establishes the struggle to communicate Brackern suffering. Riot's [Champion Insights: Seraphine — 12 October 2020](/seraphine-champion-insights/) explains her empathy, the Brackern's SONG and the distinction between inability to rescue the trapped souls and indifference. The [13 October biography](/seraphine-champion-biography/) establishes her motivations; the [six revisions of 29 October](/seraphine-lore-changes/) reinforce the elegy, her wish to hear the crystal and the importance of hearing those who struggle.
+
+**SING. HEAR. SONG. ELEGY.**
+
+## 2021 — incomplete comparisons and hostility
+
+The [27 January 2021 TBSkyen review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) directly compares three of six biography revisions. The omitted changes concern the ELEGY, hearing the crystal and everyone deserving to be heard. His [18 June trilogy](/seraphine-tbskyen/) acknowledges hostility and Seraphine's altruistic motivation while repeating the career-exploitation interpretation. Part 3 shows official concept artwork without the associated developer narrative explanation.
+
+## 11 October 2026 — the “Academic Retrospective”
+
+The [Craisze retrospective cross-examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) documents historical influencer clips, Reddit commentary and a version error: revised biography material is narrated as original lore. Compare the exact timestamps and the six-revision record. Academic branding is not a substitute for primary-source verification.
+
+## 12 November 2026 — It That Sings
+
+The [custom skin case study](/seraphine-it-that-sings-skarner-custom-skin/) documents the reference relationship between the November 2026 horror skin and the June 2021 artwork depicting fictional dismemberment. This is a separate cultural-propagation exhibit, not proof that a particular video caused the artwork. Compare the [player harassment evidence](/seraphine-player-harassment/) and [community misogyny research](/seraphine-misogyny/).
+
+## 25 November 2026 — credit to FirstRespawn
+
+[What if you were born as Seraphine?](/firstrespawn-what-if-you-were-born-as-seraphine/) explicitly credits Riot's official Universe biography and fairly summarises the elements described in its caption. On 15 December the Reel displayed 7,600 likes, 72 comments, 319 reposts and 1,830 shares.
+
+A comment repeating the false accusation that Seraphine killed Skarner's family displayed **544 likes**. The [original Skarner biography](/skarner-biography/) identifies human crystal thieves as the attackers. [Read the family-killing fact check](/seraphine-killed-skarners-family/).
+
+**Credit where credit is due: FirstRespawn cites the official lore. The false comment is not the creator's claim.**
+
+## ARGUMENTUM AD POPULUM — confirmation bias and bandwagon farming
+
+The three 2026 exhibits document distinct forms of recurrence: historical lore errors in commentary, reuse of horror imagery and engagement with a false accusation beneath a fair retelling. Popularity does not verify a claim, and repeated secondary accounts are not independent corroboration. Confirmation bias and bandwagon effects are relevant mechanisms to examine, not a diagnosis of individual commenters.
+
+[Full investigation](/seraphine-lore-misinformation-investigation/) · [Misinformation analysis](/seraphine-misinformation/) · [AI source provenance](/seraphine-ai-misinformation/) · [Primary-source archive](/primary-source-archive/) · [Investigation timeline](/seraphine-investigation-timeline/).
