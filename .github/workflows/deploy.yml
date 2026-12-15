@@ -21,19 +21,37 @@ concurrency:
 
 jobs:
   build:
+    name: Dreams into reality ♡
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout source
+      - name: "01 ♡ Checkout source"
         uses: actions/checkout@v7
-      - name: Generate influencer evidence pages
-        run: node scripts/generate-influencer-pages.mjs
-      - name: Build and upload Astro site
-        uses: withastro/action@v6
+      - name: "02 ♡ Set up Node.js 24"
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
-          package-manager: npm
-          build-cmd: node --test tests/*.test.mjs && python3 -m unittest discover -s tests -p test_sitemaps.py && npm run build && python3 scripts/indexnow.py manifest dist && python3 scripts/sitemaps.py dist
+          node-version: '24'
+          cache: npm
+      - name: "03 ♡ Install locked dependencies"
+        run: npm ci
+      - name: "04 ♡ Generate influencer evidence pages"
+        run: node scripts/generate-influencer-pages.mjs
+      - name: "05 ♡ Run JavaScript tests"
+        run: node --test tests/*.test.mjs
+      - name: "06 ♡ Run Python sitemap tests"
+        run: python3 -m unittest discover -s tests -p test_sitemaps.py
+      - name: "07 ♡ Build Astro site"
+        run: npm run build
+      - name: "08 ♡ Generate IndexNow manifest"
+        run: python3 scripts/indexnow.py manifest dist
+      - name: "09 ♡ Generate and validate sitemaps"
+        run: python3 scripts/sitemaps.py dist
+      - name: "10 ♡ Upload GitHub Pages artefact"
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
+        with:
+          path: dist
 
   deploy:
+    name: Take the stage ♡
     needs: build
     runs-on: ubuntu-latest
     environment:
@@ -46,10 +64,10 @@ jobs:
         id: indexnow_before
         continue-on-error: true
         run: python3 scripts/indexnow.py snapshot "$RUNNER_TEMP/indexnow-before.json"
-      - name: Publish GitHub Pages
+      - name: "ENCORE! ♡ Publish GitHub Pages"
         id: deployment
         uses: actions/deploy-pages@v5
-      - name: Notify IndexNow of changed pages
+      - name: "Spread the SONG ♡ Notify IndexNow"
         if: steps.indexnow_before.outcome == 'success'
         continue-on-error: true
         env:
