@@ -1,0 +1,91 @@
+---
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import '../styles/report.css';
+
+const screenshots = [
+  {
+    "filename": "2026-12-15-seraphine-lore-lighthouse-mobile-overview.png",
+    "alt": "PageSpeed Insights mobile report for Seraphine Lore: 100 performance, accessibility, best practices and SEO; 2 of 2 agentic browsing audits passed."
+  },
+  {
+    "filename": "2026-12-15-seraphine-lore-lighthouse-mobile-performance-metrics.png",
+    "alt": "Seraphine Lore Lighthouse mobile timings: FCP and LCP 1.1 seconds, total blocking time 0 milliseconds, layout shift 0 and speed index 1.5 seconds."
+  },
+  {
+    "filename": "2026-12-15-seraphine-lore-lighthouse-mobile-accessibility.png",
+    "alt": "Seraphine Lore Lighthouse mobile accessibility score of 100 with additional manual checks listed."
+  },
+  {
+    "filename": "2026-12-15-seraphine-lore-lighthouse-mobile-best-practices.png",
+    "alt": "Seraphine Lore Lighthouse mobile best practices score of 100 with trust and safety recommendations."
+  },
+  {
+    "filename": "2026-12-15-seraphine-lore-lighthouse-mobile-seo.png",
+    "alt": "Seraphine Lore Lighthouse mobile SEO score of 100 and ten passed audits; structured data requires separate validation."
+  },
+  {
+    "filename": "2026-12-15-seraphine-lore-lighthouse-mobile-agentic-browsing.png",
+    "alt": "Seraphine Lore Lighthouse mobile agentic browsing: two passed audits and five not applicable."
+  }
+];
+const directory = '/OSINT/achievements/';
+const available = screenshots.filter(image => existsSync(resolve(process.cwd(), 'public/OSINT/achievements', image.filename)));
+---
+<SiteLayout title="Seraphine Lore Lighthouse 100/100 — Mobile SEO, Accessibility and Performance" headline="Lighthouse: four perfect mobile scores" description="15 December 2026 PageSpeed Insights homepage audit: 100 performance, accessibility, best practices and SEO, with 2/2 agentic browsing audits passed." pageType="article">
+  <header class="simple-hero">
+    <div class="container narrow">
+      <p class="eyebrow">PROJECT ACHIEVEMENT · 15 DECEMBER 2026</p>
+      <h1>Lighthouse: 100 / 100 / 100 / 100</h1>
+      <p>Production homepage · Mobile · Slow 4G simulation</p>
+    </div>
+  </header>
+  <article class="container report-body">
+    <p><a href="/achievements/">All project achievements</a></p>
+    <p>At 20:21:06 (GMT+8) on 15 December 2026, two days after the official v1.0.0 release, Google PageSpeed Insights recorded four perfect Lighthouse category scores for <a href="/">the production Seraphine Lore homepage</a>.</p>
+    <h2>Audit results</h2>
+    <table>
+      <thead><tr><th scope="col">Category</th><th scope="col">Result</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Performance</th><td>100/100</td></tr>
+        <tr><th scope="row">Accessibility</th><td>100/100</td></tr>
+        <tr><th scope="row">Best practices</th><td>100/100</td></tr>
+        <tr><th scope="row">SEO</th><td>100/100</td></tr>
+        <tr><th scope="row">Agentic browsing</th><td>2/2 applicable audits passed; 5 not applicable</td></tr>
+      </tbody>
+    </table>
+    <h2>Performance metrics</h2>
+    <table>
+      <thead><tr><th scope="col">Metric</th><th scope="col">Result</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">First Contentful Paint (FCP)</th><td>1.1 s</td></tr>
+        <tr><th scope="row">Largest Contentful Paint (LCP)</th><td>1.1 s</td></tr>
+        <tr><th scope="row">Total Blocking Time (TBT)</th><td>0 ms</td></tr>
+        <tr><th scope="row">Cumulative Layout Shift (CLS)</th><td>0</td></tr>
+        <tr><th scope="row">Speed Index</th><td>1.5 s</td></tr>
+      </tbody>
+    </table>
+    <h2>Test conditions and scope</h2>
+    <p>Google PageSpeed Insights; Lighthouse 13.8.0; emulated Moto G Power; slow 4G throttling; initial load in a single-page session. The report displayed no real-user field data. These are laboratory measurements for the homepage, not site-wide accessibility certification, search-ranking guarantees or measurements of real-user Core Web Vitals.</p>
+    <p>The accessibility report retains ten manual checks, and the SEO report identifies structured data for separate validation. The performance report identifies a potential 140 ms saving from render-blocking requests. The experimental agentic browsing category records two passed audits, not a guarantee of AI citations or indexing.</p>
+    <h2>Original screenshot archive</h2>
+    <p>{available.length} of {screenshots.length} original PNG screenshots available in the public archive. <a href="/OSINT/achievements/2026-12-15-lighthouse-sha256.txt">Original SHA-256 checksums</a>.</p>
+    {available.length === 0 && <p>The original screenshots have been registered and are awaiting upload.</p>}
+    <div class="achievement-gallery">
+      {available.map(image => (
+        <figure>
+          <a href={directory + image.filename}><img src={directory + image.filename} alt={image.alt} loading="lazy" decoding="async" width="709" height="1536" /></a>
+          <figcaption>{image.alt}</figcaption>
+        </figure>
+      ))}
+    </div>
+    <p>Source: Google PageSpeed Insights report captured on 15 December 2026. <a href="https://pagespeed.web.dev/">Run a new PageSpeed Insights test</a>.</p>
+  </article>
+</SiteLayout>
+<style>
+  .achievement-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:1.5rem; }
+  .achievement-gallery figure { margin:0; min-width:0; }
+  .achievement-gallery img { display:block; width:100%; height:auto; max-width:420px; margin-inline:auto; }
+  .achievement-gallery figcaption { margin-top:.75rem; font-size:.9rem; }
+</style>

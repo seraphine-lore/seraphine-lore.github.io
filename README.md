@@ -6,6 +6,8 @@ HUNTtheTRUTH — not the individual.
 
 A decentralised framework for voluntary research and constructive public discussion.
 
+**Project achievements:** [Engineering and SEO milestones](https://seraphine-lore.github.io/achievements/) · [15 December 2026 — Lighthouse mobile 100/100 across all four scored categories; 2/2 applicable agentic browsing audits passed](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/).
+
 **Financial transparency — 6 November to 7 December 2026:** £362.91 in recorded personal purchase payments across 22 transactions. [OSINT integrity and expenditure register](public/OSINT/integrity/manifest.json) · [Redacted receipt-index ZIP](https://seraphine-lore.github.io/OSINT/integrity/expenses-redacted.zip). The original 33-file receipt archive (6 November–6 December) is retained privately, with its SHA-256 recorded in the register. The additional 7 December PDB purchase (£38.49, including £6.42 VAT) is recorded separately in the same register.
 
 
