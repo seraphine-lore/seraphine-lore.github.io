@@ -7,6 +7,8 @@ export default defineConfig({
   site: 'https://seraphine-lore.github.io',
   base: '/',
   trailingSlash: 'always',
+  // The compact static styles avoid extra render-blocking requests on first visits.
+  build: { inlineStylesheets: 'always' },
   integrations: [sitemap()],
   redirects: {
     '/investigation': '/seraphine-lore-misinformation-investigation/',

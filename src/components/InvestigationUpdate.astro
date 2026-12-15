@@ -1,7 +1,10 @@
 ---
 import ChildhoodDreams from './ChildhoodDreams.astro';
+import { publicImageDimensions } from '../lib/image-dimensions.mjs';
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03';
+const redditDimensions = await publicImageDimensions('OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png');
+const instagramDimensions = await publicImageDimensions('OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg');
 ---
 <details class="notice-toggle">
   <summary><span>PROJECT RED NOTICE</span><span class="notice-show">Show notice</span><span class="notice-hide">Hide notice</span></summary>
@@ -25,12 +28,12 @@ const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-1
       <div class="culture-exhibits">
         <figure>
           <h3>June 2021 — original artwork</h3>
-          <img src={root + 'OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png'} alt="Archived 2021 Reddit artwork and engagement capture" loading="lazy" decoding="async" />
+          <img src={root + 'OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png'} alt="Archived 2021 Reddit artwork and engagement capture" width={redditDimensions.width} height={redditDimensions.height} loading="lazy" decoding="async" />
           <figcaption>+29.2k Reddit score · 915 comments</figcaption>
         </figure>
         <figure>
           <h3>November 2026 — It That Sings</h3>
-          <img src={root + 'OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg'} alt="Archived 2026 custom-skin showcase and engagement capture" loading="lazy" decoding="async" />
+          <img src={root + 'OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg'} alt="Archived 2026 custom-skin showcase and engagement capture" width={instagramDimensions.width} height={instagramDimensions.height} loading="lazy" decoding="async" />
           <figcaption>+517 Reddit score · 38 comments · 115,907 X views · 1,453 X likes · 3,262 Instagram likes · 4,710 Instagram shares</figcaption>
         </figure>
       </div>

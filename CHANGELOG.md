@@ -2,6 +2,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-15 — Lighthouse follow-up: rendering
+
+- Enable Astro's native stylesheet inlining to remove separate render-blocking CSS requests, without deferring critical styles or changing the visual design. Recheck first-visit performance and the repeat-navigation trade-off after deployment.
+- Read intrinsic dimensions from actual local images at build time for the two shared notice exhibits and the reusable featured-evidence component. Preserve aspect ratios, responsive width and height rules, lazy loading where already present, accessible alt text and original evidence files.
+- Add regression checks for the local metadata resolver, missing-file handling, and responsive image markup. No soundtrack, caching, sitemap or editorial changes in this update.
+
 ## 2026-12-15 — Lighthouse follow-up: media delivery
 
 - Defer soundtrack source assignment and playback for first visits until either ESCAPE? choice is selected. Preserve looping, saved playback, cross-tab handoff and blocked-play retry behaviour. Add regression checks for first-visit inactivity, explicit activation, returning playback and paused listeners.
