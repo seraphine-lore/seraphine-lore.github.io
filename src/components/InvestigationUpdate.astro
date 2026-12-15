@@ -3,6 +3,8 @@ import ChildhoodDreams from './ChildhoodDreams.astro';
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03';
 ---
+<details class="notice-toggle">
+  <summary><span>PROJECT RED NOTICE</span><span class="notice-show">Show notice</span><span class="notice-hide">Hide notice</span></summary>
 <aside class="red-notice" lang="en-GB" aria-label="Project red notice">
   <strong>PROJECT RED NOTICE — FAO: ASHA SHARMA <a href="https://x.com/asha_shar" target="_blank" rel="noopener noreferrer">(XBOX CEO)</a></strong>
   <p><b>CTO — POST-HOSPITALISATION RECOVERY:</b> The CTO is resting and recovering following hospitalisation and a subsequent emergency. The development work committed between <time datetime="2026-12-13">13 December</time> and <time datetime="2026-12-14">14 December 2026</time> was completed by Scentaraphine, his wife, whilst she looks after him. <a href="https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/CHANGELOG.md">Full changelog and personal note</a>.</p>
@@ -10,7 +12,7 @@ const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-1
     <p><b>P0 — PREREQUISITE: NON-NEGOTIABLE</b></p>
     <p><a href="https://m.youtube.com/watch?v=jIYBod0ge3Y&amp;pp=ygUGTWdzIDIg" target="_blank" rel="noopener noreferrer">The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat</a></p>
     <div id="prerequisite-player">
-      <iframe src="https://www.youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1" title="The Most Profound Moment in Gaming History — Max Derrat" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1" loading="lazy" title="The Most Profound Moment in Gaming History — Max Derrat" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
   </section>
   <ChildhoodDreams />
@@ -63,7 +65,14 @@ const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-1
     <time datetime="2026-12-03T07:40:00+07:00">Earlier engagement captures: 07:40–07:41 WIB</time>
   </a>
 </aside>
+</details>
 <style>
+  .notice-toggle > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 48px; padding: .65rem 1rem; background: #43090e; color: #fff; cursor: pointer; font-size: .85rem; font-weight: 700; border-bottom: 1px solid #e06b76; list-style: none; }
+  .notice-toggle > summary::-webkit-details-marker { display: none; }
+  .notice-toggle > summary:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+  .notice-toggle .notice-hide, .notice-toggle[open] .notice-show { display: none; }
+  .notice-toggle[open] .notice-hide { display: inline; }
+  @media print { .notice-toggle { display: none; } }
   .culture-comparison { padding-block: 2rem; text-align: center; }
   .culture-comparison h2 { font-family: var(--serif); color: var(--gold-pale); font-size: clamp(1.5rem, 4vw, 2.4rem); }
   .culture-comparison summary { cursor: pointer; color: var(--gold-pale); padding: .75rem; border: 1px solid var(--line); }
