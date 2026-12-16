@@ -39,7 +39,7 @@ The ethical question about using Hextech remains legitimate. But an argument tha
 
 **If the concern is the exploitation of the Brackern, start with the people who extracted their crystals. Do not mistake the person who hears their song for the person who caused their suffering.**
 
-See [Did Seraphine kill Skarner's family?](/seraphine-killed-skarners-family/) and [Does Seraphine use Brackern souls?](/seraphine-brackern-souls/).
+See [Clan Ferros and the Brackern genocide](/clan-ferros-genocide/), [Seraphine genocide — fact-check](/seraphine-genocide/), [Did Seraphine kill Skarner's family?](/seraphine-killed-skarners-family/) and [Does Seraphine use Brackern souls?](/seraphine-brackern-souls/).
 
 ## Thresh: hearing a soul is not the same as tormenting one
 

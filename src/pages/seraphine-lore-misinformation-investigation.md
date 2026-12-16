@@ -48,11 +48,11 @@ The [archived engagement records](/october-2026-source-provenance/#recorded-visi
 
 The original account also records that my correction and his acknowledgement received one like. The wider influencer investigation examines how even the October 2020 statements of Riot's co-founder and the champion designer were overlooked in favour of popular interpretations.
 
-This is the **ATTENTION-FARMING problem** that I want to examine: the controversy repeatedly attracts substantial engagement, whereas scrutiny of the historical evidence attracts comparatively little. That is my criticism of the observable incentives and outcomes, not a claim to know either participant's private intentions. Whether a post defends or criticises Seraphine is irrelevant to the standard of research it should meet.
+This is the **ATTENTION-FARMING problem** that I want to examine: the controversy repeatedly attracts substantial engagement, whereas scrutiny of the historical evidence attracts comparatively little. Whether a post defends or criticises Seraphine is irrelevant to the standard of research it should meet.
 
 [October 2026 esports commentary — source provenance, correction chronology and December promotion evidence](/october-2026-source-provenance/) · [Polarised commentary](/seraphine-polarised-commentary/) · [Attention farming](/seraphine-attention-farming/).
 
-This investigation examines misinformation and its consequences from an SDLC perspective. 
+This investigation applies SDLC principles to misinformation and its consequences.
 
 Anyone who liked Skarner and wanted to see his OG lore develop also lost out. I won’t get into the evidence showing that the interest in Skarner was very low until Seraphine’s release. But for irony - Seraphine did actually end up giving him and the Brackern a voice if you think about it. 
 
@@ -292,8 +292,8 @@ The 21 October discussion is also relevant to this examination. Both sides of th
 | 21 October — criticism of YouTubers for enabling the hate train and ignoring developer blogs, combined with endorsement of T B Skyen | [Archived engagement capture](/OSINT/seo/2026-12-04-october-discussion-engagement.md). The [T B Skyen audit](/seraphine-tbskyen/) challenges that endorsement using the same developer evidence the post says other commentators neglected. |
 | 22 October — claim that Seraphine clashed with the old lore | [Archived engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md). The [original DreamSONG narrative](/skarner-dreamsong/) and [Seraphine's Brackern connection](/seraphine-helped-brackern-skarner/) are directly relevant counterevidence. |
 | 29 October — explanation concerning removed material and lack of access to old tweets | [October source-access chronology](/october-2026-source-provenance/#october-exchange). The difficulty of finding some historical material did not remove the surviving official developer article or the archived primary sources. |
-| 29 October — offer of five surviving sources | The same chronology records the investigator's offer and conditional willingness to discuss privately. A source offer is not proof that the recipient read every source. |
-| 30 October and subsequent discussion — deferred repost, reference correction and Worlds commitments | The investigator's account records the acknowledged error and the explanations for not sharing immediately. The archived exchange records a limit on public sharing; it does not record a subsequent public retraction of the original claim. |
+| 29 October — offer of five surviving sources | The same chronology records the investigator's offer and conditional willingness to discuss privately. |
+| 30 October and subsequent discussion — deferred repost, reference correction and Worlds commitments | The correspondence records the acknowledged error and the explanations for not sharing immediately. The archived exchange records a limit on public sharing; it does not record a subsequent public retraction of the original claim. |
 
 **An evidence standard that changes depending on whose opinion you favour is no standard at all.** The original error deserves correction irrespective of whether the audience welcomes it. See the [polarised commentary case study](/seraphine-polarised-commentary/) for the comparison of both positions and the [player abuse investigation](/seraphine-player-abuse/) for the separate evidence concerning the treatment of real players.
 
@@ -376,7 +376,7 @@ The accusation of inaction therefore disregards both the limitations of the char
 
 Both Necrit and TBSkyen omitted revision #3 from their respective biography revision comparisons, despite its direct relevance to the accusations concerning both Seraphine's knowledge of Brackern suffering and her response to it.
 
-The relationship between the crystal's elegy and Seraphine's own singing is particularly significant. Riot explicitly established that song is important to the Brackern and that their song continues from their crystals. By singing their elegy, Seraphine gives expression to their suffering through the very medium that connects her to them. This is not indifference or inaction: it is an artistic response within the limits of her abilities, with the potential to raise awareness of their suffering. Combined with her desire to hear the crystal's voice and her principle that everyone deserves to be heard, these elements establish a narrative foundation for Seraphine potentially developing into a protest singer advocating for the Brackern.
+Riot explicitly established that song is important to the Brackern and that their song continues from their crystals. By singing their elegy, Seraphine gives expression to their suffering through the very medium that connects her to them. This is not indifference or inaction: it is an artistic response within the limits of her abilities, with the potential to raise awareness of their suffering. Combined with her desire to hear the crystal's voice and her principle that everyone deserves to be heard, these elements establish a narrative foundation for Seraphine potentially developing into a protest singer advocating for the Brackern.
 
 #### Combined significance of revisions #3, #5 and #6
 
@@ -410,7 +410,7 @@ The video itself uses audience-engagement techniques, including repeated promoti
 
 In his Seraphine commentary (YouTube video ID: mtDognO_CPM; approximately 02:00), Skooch reads sections of the original biography and criticises the use of a Brackern crystal to power her performance stage (\~02:00–05:00). He then scrolls through extensive K/DA promotional material (\~05:13–06:40) before contrasting it with the much shorter Runeterra biography (\~06:41–06:58), arguing that the in-universe character appeared to be an afterthought. Comparison at approximately 06:41 (YouTube video ID: mtDognO_CPM).
 
-That comparison omits Riot's [*Champion Insights: Seraphine*](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published four days earlier on the same official League of Legends website as the biography. This was not merely a supplementary promotional article: Rayla Heide identifies deep empathy as Seraphine's defining trait; Daniel Couts explains the Brackern souls within hextech crystals, the importance of song to the Brackern and its continuation from their crystals, and Seraphine's connection to a particular crystal that helps her manage overwhelming emotional hearing. Riot expressly distinguishes her inability to save trapped souls from indifference towards them, and explains that she transforms the emotions she hears into music to connect with and uplift others. The article also explains the Piltover/Zaun setting and floating-stage design. Thus the short biography was not the complete published record of Runeterra development. Skooch's comparison could substantiate a disparity in promotional volume, but not the implied absence of this contemporaneous design and narrative work.
+That comparison omits Riot's [*Champion Insights: Seraphine*](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published four days earlier on the same official League of Legends website as the biography. In the article, Rayla Heide identifies deep empathy as Seraphine's defining trait; Daniel Couts explains the Brackern souls within hextech crystals, the importance of song to the Brackern and its continuation from their crystals, and Seraphine's connection to a particular crystal that helps her manage overwhelming emotional hearing. Riot expressly distinguishes her inability to save trapped souls from indifference towards them, and explains that she transforms the emotions she hears into music to connect with and uplift others. The article also explains the Piltover/Zaun setting and floating-stage design. Thus the short biography was not the complete published record of Runeterra development. Skooch's comparison could substantiate a disparity in promotional volume, but not the implied absence of this contemporaneous design and narrative work.
 
 **Plausible deniability — selective primary-source comparison:** Four days had elapsed since Riot published *Champion Insights: Seraphine*, and three days since the original biography. Skooch had already published a substantial examination of Seraphine's commercialisation on 12 October. His 16 October comparison of official K/DA promotional material with the Runeterra biography excludes an entire official developer article detailing her Runeterra characterisation, motivations, magical abilities and relationship with the Brackern. The omission is particularly material because the quantity and substance of Riot's published material form the basis of his argument. His demonstrated research makes selective presentation a credible inference.
 
@@ -478,11 +478,11 @@ The same biography also credits that video with an extraordinary surge in popula
 
 > “This video clearly struck a chord with people in the League of Legends community, as his channel tripled in size over the next three months.”
 
-**So a video criticising Riot for exploiting parasocial attachment reportedly helped triple its influencer's audience, while reinforcing an existing community-wide emotional investment in hating the very character he was discussing.**
+**NickyBoi's Fandom biography credits the video criticising Riot's use of parasocial attachment with tripling his channel's size over the next three months, whilst the video reinforced the existing hostility towards Seraphine.**
 
 Remember, this was the same video that used Riot's *Champion Insights* concept artwork while overlooking its explanations of Seraphine's empathy, the importance of song to the Brackern, her connection with the crystal and her motivations.
 
-From a ***social-engineering*** perspective, the mechanism is particularly interesting: identify an audience's existing emotional response, reinforce it through selective information, and receive engagement and social validation in return. The audience feels understood, the influencer gains visibility, and the prevailing narrative becomes increasingly difficult to challenge.
+From a ***social-engineering*** perspective, the mechanism is clear: identify an audience's existing emotional response, reinforce it through selective information, and receive engagement and social validation in return. The audience feels understood, the influencer gains visibility, and the prevailing narrative becomes increasingly difficult to challenge.
 
 Then, on 6 January 2022, [NickyBoi publicly acknowledged](https://x.com/NickyBoiYT/status/1478992366577012736) feeling that he had helped encourage the cycle of hatred, urging people to stop harassing Seraphine players.
 
@@ -502,7 +502,7 @@ At \~15:09–15:16, **NickyBoi also recommends Skooch's video** and states that 
 
 In a subsequent Seraphine discussion on 6 November 2020, Skooch explicitly recommends NickyBoi's video to viewers (\~13:38–14:00), says he will link it, and goes on to discuss NickyBoi's China-related argument. 
 
-This establishes a concrete influencer-to-influencer amplification link, rather than an assumed shared narrative. In the same discussion (\~05:04–05:30), Skooch explicitly says he does not believe the people who worked on Seraphine had bad intentions: his primary criticism is Riot's commercialisation, not an allegation that the writers deliberately created a cruel character. 
+This documents the direct influencer-to-influencer amplification link. In the same discussion (\~05:04–05:30), Skooch explicitly says he does not believe the people who worked on Seraphine had bad intentions: his primary criticism is Riot's commercialisation, not an allegation that the writers deliberately created a cruel character. 
 
 **Plausible deniability — continued omission following developer clarification:** By 6 November, 25 days had elapsed since *Champion Insights*, 21 days since Skooch's previous lore examination and eight days since Riot's biography revisions and developer clarification. Despite this additional opportunity, Skooch recommends NickyBoi's pre-revision analysis, which characterises Seraphine as a sociopath while using artwork originating from the developer article establishing her empathy. His acknowledgement that Riot's developers lacked malicious intentions distinguishes commercial criticism from creative intent. Nevertheless, his recommendation amplifies the earlier characterisation without supplying the revised elegy (#3), hope of hearing the crystal (#5), inclusive listening objective (#6), or Riot's explanation of inability to rescue. The cumulative evidence weakens an explanation based on initial release confusion or insufficient research opportunity. No individual six-change comparison by Skooch is established.
 
@@ -523,11 +523,11 @@ This establishes a concrete influencer-to-influencer amplification link, rather 
 
 **The elegy and the six revisions:** NickyBoi presents “The brackern fuel our city, our future. All I can do is SING their ELEGY” (03:50–03:56), then treats liberation as an available alternative. This turns evidence of mourning into an accusation of indifference, despite Riot’s explicit explanation of her inability to rescue the trapped souls. Riot had explained: “SONG is important to the brackern, and that SONG continues from their crystals.” The revised biography's elegy (#3), hope of hearing the crystal (#5) and principle that everyone deserves to be heard (#6) directly challenge the assertion that the Brackern aspect was removed entirely.
 
-**Attention economy (09:58–10:13):** Skooch acknowledges, “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can”, describing the subject as “the FREEST CONTENT”. This is direct evidence of his stated incentive to repeatedly cover the controversy, rather than an inference from publication frequency alone. The irony is that he criticises Riot's commercial exploitation of Seraphine while acknowledging his own use of the controversy to generate views.
+**Attention economy (09:58–10:13):** Skooch acknowledges, “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can”, describing the subject as “the FREEST CONTENT”. He explicitly identifies the views incentive behind his repeated coverage. The irony is that he criticises Riot's commercial exploitation of Seraphine while acknowledging his own use of the controversy to generate views.
 
 **Further amplification (10:13–10:39; 10:54–11:23):** Skooch describes NickyBoi's video as probably the best Seraphine video he has seen, directs viewers to it through the description and end-screen annotation, and encourages subscriptions to NickyBoi's channel. Together with the 24 October and 6 November recommendations, this establishes reciprocal amplification followed by direct collaboration.
 
-**Plausible deniability — cumulative evidence and elapsed time:** By 14 November 2020, 33 days had elapsed since Riot published *Champion Insights: Seraphine* (12 October), 31 days since the original biography (13 October), and 16 days since the six biography revisions and developer clarification (29 October). This was not commentary produced during the initial release window.
+**Plausible deniability — cumulative evidence and elapsed time:** By 14 November 2020, 33 days had elapsed since Riot published *Champion Insights: Seraphine* (12 October), 31 days since the original biography (13 October), and 16 days since the six biography revisions and developer clarification (29 October).
 
 NickyBoi had already used concept artwork originating from *Champion Insights* in his 24 October video, 21 days before this collaboration. The article containing that artwork also explained Seraphine's empathy, her connection to the Brackern through song and the distinction between being unable to save them and being indifferent to their suffering. Its narrative explanation remained omitted on 14 November.
 
@@ -581,7 +581,7 @@ He also described his unexpected audience growth from a 5,000-subscriber channel
 
 **12:57–13:47 — Zaun connection:** Necrit questions why Seraphine goes to Zaun and why Piltover begins feeling less like home. His narration had already established her parents' Zaunite origins, her sense of belonging alongside estrangement, her exposure to Zaunite hardship and the division between the two cities. The explanation is present in the source material he narrates; whether the emotional transition was sufficiently developed is a different criticism.
 
-**6:52–7:52 — Brackern characterisation:** Necrit questions why Seraphine is not shocked by hextech's origins and why the crystal's Brackern soul helps her instead of opposing humanity. He then recounts the crystal's kindness and guidance. The critical interpretation assumes the individual Brackern soul ought to be hostile despite its benevolence as written. This matters to the wider Brackern controversy; distinguish a request for additional explanation from a factual claim that the crystal's behaviour was not established.
+**6:52–7:52 — Brackern characterisation:** Necrit questions why Seraphine is not shocked by hextech's origins and why the crystal's Brackern soul helps her instead of opposing humanity. He then recounts the crystal's kindness and guidance. The critical interpretation assumes the individual Brackern soul ought to be hostile despite its benevolence as written. The biography establishes the crystal's benevolence; Necrit questions why the writers chose that behaviour.
 
 **1:18–2:25 — development chronology:** Necrit presents K/DA-first character development and subsequent Runeterra adaptation as obvious. Compare that claim with Heide's account of her initial Runeterra pitch in Champion Insights.
 
@@ -647,13 +647,13 @@ He also described his unexpected audience growth from a 5,000-subscriber channel
 
 **Cross-video pattern:** As documented elsewhere in this section, Necrit’s 14 October, 18 October and 4 November discussions repeatedly acknowledge altruistic motives or emotional struggle while characterising her as inadequately motivated. The 4 November colour story supplies additional, contemporaneously available evidence against the categorical version of that claim.
 
-**13:17–14:25 — motivation acknowledged, then discounted:** After narrating the colour story *Standing Room Only*, Necrit says it does not explain Seraphine's “real motivations” or what she would gain from uniting Piltover and Zaun. He then expressly acknowledges: “She just does it because she wants to make the world happier.” He accepts this is not a bad character trait but argues it does not work in her case. This identifies the actual evaluative disagreement: an altruistic motivation exists, but Necrit rejects it as insufficient for his preferred fantasy narrative. That differs materially from his repeated 14 and 18 October assertions that she has no motivation.
+**13:17–14:25 — motivation acknowledged, then discounted:** After narrating the colour story *Standing Room Only*, Necrit says it does not explain Seraphine's “real motivations” or what she would gain from uniting Piltover and Zaun. He then expressly acknowledges: “She just does it because she wants to make the world happier.” He accepts this is not a bad character trait but argues it does not work in her case. Necrit acknowledges her altruistic motivation but rejects it as insufficient for his preferred fantasy narrative. That differs materially from his repeated 14 and 18 October assertions that she has no motivation.
 
 **7:40–11:36 — ongoing psychological struggle narrated:** Necrit recounts Seraphine's stage fright, self-doubt, fear of failure and emotional connection with Shala and Roland. Their determination helps her regain confidence, and she channels panic, fear and self-doubt into song. This supplies further evidence of emotional difficulties continuing beyond the childhood sensory distress he acknowledged but dismissed in his 18 October examination.
 
 **5:01–13:16 — characterisation in the colour story:** His narration covers Seraphine's awareness of historical injustice between Piltover and Zaun; frustration when the audience divides along city lines; doubt about whether one person can make a difference; emotional renewal through Shala and Roland; and her attempt to transform shared struggles into music. At approximately 12:48–13:16, she still cannot clearly understand the crystal's voice but remains determined to listen. Necrit subsequently summarises the story as adding little beyond the crystal singing when crowds unite, overlooking those additional character elements in his evaluation.
 
-**1:42–3:25 — Riot's Brackern revisions:** Necrit explains that the revised biography makes the crystal's voice difficult to comprehend and its influence less explicit, removing the earlier implication that Seraphine understood the Brackern's fate and ignored it. He characterises the original impression as an accidental communication problem and acknowledges that the changes address the principal Brackern concern. This is important evidence separating Riot's presentation failure from claims of deliberately malicious characterisation.
+**1:42–3:25 — Riot's Brackern revisions:** Necrit explains that the revised biography makes the crystal's voice difficult to comprehend and its influence less explicit, removing the earlier implication that Seraphine understood the Brackern's fate and ignored it. He characterises the original impression as an accidental communication problem and acknowledges that the changes address the principal Brackern concern. His own account identifies a narrative execution failure.
 
 **Other criticisms distinguished:** Necrit continues to criticise the limited depiction of Seraphine's rise to fame and her stage clothing. These are requests for more narrative explanation or aesthetic judgements.
 
@@ -829,9 +829,9 @@ The matching title documents the recurrence of the same wording in community dis
 
 ##### 5. Supplementary detailed audit — transcript-verbatim framing, concessions and source hierarchy
 
-**Extended satire of change #4 (17:57–18:57).** Skyen reads both versions of the sentence and then responds “How nice!” (\~18:23), describing the crystal as having a lovely interior, an en-suite bathroom and a pool (\~18:33–18:47), before sarcastically asserting that it is happy. This is an identifiable instance of *satirical framing of a specific revision*, not merely a passing joke. The joke makes the personifying phrase “new home” the focal point while the same comparison omits the revised elegy, continuing hope of hearing the crystal and “deserves to be HEARD” ending. The omitted revisions supply the wider context for her intended relationship with the crystal.
+**Extended satire of change #4 (17:57–18:57).** Skyen reads both versions of the sentence and then responds “How nice!” (\~18:23), describing the crystal as having a lovely interior, an en-suite bathroom and a pool (\~18:33–18:47), before sarcastically asserting that it is happy. The satire targets change #4. The joke makes the personifying phrase “new home” the focal point while the same comparison omits the revised elegy, continuing hope of hearing the crystal and “deserves to be HEARD” ending. The omitted revisions supply the wider context for her intended relationship with the crystal.
 
-**Source-completeness test.** The three unquoted changes are #3, #5 and #6, not #4. In particular, #3 replaces an apparently intelligible warning about hatred with an elegy, directly relevant to whether the character understands the crystal’s history. Its significance extends beyond historical comprehension. Seraphine's original elegy voice line establishes a response to Brackern suffering within the limits of her abilities. Combined with Riot's original explanation of the cultural importance of song to the Brackern and its continuation from their crystals, this directly challenges the characterisation that she simply does nothing. Skyen's omission therefore leaves two central components of his accusation unexamined: the extent of Seraphine's knowledge and the significance of her response. #5 shows her actively hoping to hear the crystal's voice among the crowd, while #6 establishes that everyone deserves to be heard. Together, they explicitly include the Brackern within her guiding principle, reinforcing the significance of the elegy in #3. The influencer’s conclusion that the retcon merely grants “plausible deniability” (\~17:24–17:37) therefore rests on a partial textual comparison.
+**Source-completeness test.** The three unquoted changes are #3, #5 and #6, not #4. In particular, #3 replaces an apparently intelligible warning about hatred with an elegy, directly relevant to whether the character understands the crystal’s history. Seraphine's original elegy voice line establishes a response to Brackern suffering within the limits of her abilities. Combined with Riot's original explanation of the cultural importance of song to the Brackern and its continuation from their crystals, this directly challenges the characterisation that she simply does nothing. Skyen's omission therefore leaves two central components of his accusation unexamined: the extent of Seraphine's knowledge and the significance of her response. #5 shows her actively hoping to hear the crystal's voice among the crowd, while #6 establishes that everyone deserves to be heard. Together, they explicitly include the Brackern within her guiding principle, reinforcing the significance of the elegy in #3. The influencer’s conclusion that the retcon merely grants “plausible deniability” (\~17:24–17:37) therefore rests on a partial textual comparison.
 
 **Strongest categorical inference (13:03–14:49).** Skyen describes the crystal as telling her about Brackern nature and history, then says she learns of a murdered people and “does nothing”. This conflates the established existence of a communicating consciousness with an asserted degree of intelligible historical knowledge. His own earlier narration says she hears it only vaguely (\~3:44–3:56). The original biography’s ambiguity, 12 October *Champion Insights* discussion of trapped souls and inability to save them, and 29 October revised wording must be considered together. The categorical accusation is stronger than those sources independently prove.
 
@@ -1136,7 +1136,7 @@ In Part 2, published on the same day, TBSkyen describes her purpose at 00:26–0
 
 > I have seriously considered deleting my seraphine video on multiple occasions
 
-These are not allegations attributed to an anonymous commenter. They are his own public acknowledgement of the hostility surrounding his video and his perceived contribution to it.
+NickyBoi publicly acknowledged the hostility surrounding his video and wrote that he felt he had helped encourage the cycle of hate.
 
 [Original Twitter thread — 6 January 2022](https://x.com/NickyBoiYT/status/1478992366577012736) · [NickyBoi cross-examination](/seraphine-nickyboi/).
 
@@ -1194,7 +1194,7 @@ NickyBoi's 6 January 2022 thread explicitly distinguishes his hatred of a fictio
 
 > I still hate Seraphine and everything she stands for, but ffs LEAVE HER PLAYERS ALONE, accept that there are people who like her
 
-TBSkyen's June 2021 Short likewise acknowledges slurs and violent insults and condemns them. These statements matter because they demonstrate that the hostility had become visible to the influencers themselves. NickyBoi expressly acknowledges his perceived contribution; TBSkyen documents the toxicity he encountered whilst repeating the disputed interpretation; Skooch expressly acknowledges his use of the subject to generate views. These are distinct admissions, not interchangeable claims of causation.
+TBSkyen's June 2021 Short acknowledges slurs and violent insults and condemns them. NickyBoi wrote that he felt he had helped encourage the cycle of hate; TBSkyen described the toxicity he encountered whilst repeating the career-exploitation accusation; Skooch acknowledged using the subject to generate views.
 
 Condemning harassment does not correct a misleading account of the source material. Nor does criticism of Riot's execution justify presenting unsupported motives as established characterisation. The public acknowledgements must be read alongside the evidence omissions already documented in this investigation.
 
@@ -1252,7 +1252,7 @@ The original Seraphine sample accumulated approximately **6.29 times** the views
 
 ### 6. Circular reporting and evidence laundering: when ten sources are really one
 
-[Circular reporting](https://en.wikipedia.org/wiki/Circular_reporting) occurs when sources reference one another, creating an appearance of independent corroboration. Evidence laundering occurs when repeated claims acquire apparent credibility through successive publications, even when they trace back to the same unsupported origin. This can give weak claims an appearance of authority. The key test is source independence: three citations do not necessarily represent three independent observations. In [information fusion](https://en.wikipedia.org/wiki/Information_fusion), double-counting dependent evidence is sometimes called data incest.
+[Circular reporting](https://en.wikipedia.org/wiki/Circular_reporting) occurs when sources reference one another, creating an appearance of independent corroboration. Evidence laundering occurs when repeated claims acquire apparent credibility through successive publications, even when they trace back to the same unsupported origin. Three citations derived from the same source do not constitute three independent observations. In [information fusion](https://en.wikipedia.org/wiki/Information_fusion), double-counting dependent evidence is sometimes called data incest.
 
 The Skooch–NickyBoi relationship provides a concrete example: reciprocal recommendations on 24 October and 6 November were followed by NickyBoi delivering the lore segment in Skooch's 14 November video (01:23–04:02), with Skooch repeating its framing and endorsing NickyBoi's video (08:28–08:48; 10:13–11:23). Counting these as independent confirmations would double-count a shared narrative.
 
@@ -1298,7 +1298,7 @@ This is downstream evidence, analytically separate from the original release-per
 
 #### 30 November 2026 — correction dissemination in the video comments
 
-Six screenshots capture the investigator’s efforts to post the [Wikipedia and League Wiki correction list](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) under the retrospective. At 15:37 the list is visible, including the Riot primary sources, biography revisions, historical Clan Ferros context and factual likeness corrections. At 15:38 a newly posted reply reads “My comments keep getting deleted. Log.” with the app’s Reply added confirmation. The investigator reports repeated disappearance of the longer correction list; the moderation mechanism remains unidentified.
+Six screenshots capture the investigator’s efforts to post the [Wikipedia and League Wiki correction list](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) under the retrospective. At 15:37 the list is visible, including the Riot primary sources, biography revisions, historical Clan Ferros context and factual likeness corrections. At 15:38 a newly posted reply reads “My comments keep getting deleted. Log.” with the app’s Reply added confirmation. The longer correction list repeatedly disappeared. The cause of its removal remains unidentified.
 
 Golden Doggy, using the YouTube handle @typicalphathom, criticises the academic framing. The six exhibits are registered under `public/OSINT/YouTube/images/`. [Full correction dissemination incident and exhibits](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
@@ -1369,7 +1369,7 @@ The response also states:
 
 > My training data is full of the 2020 framing, and it showed in this conversation.
 
-The first acknowledgement is a concrete, contemporary example of an AI response admitting that it treated a secondary interpretation and an unsourced wiki formulation as factual authority. Compare the historical primary-source wording in Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020), the [original lore chronology](/seraphine-original-lore/) and the [six biography revisions](/seraphine-lore-changes/). Claude's statement about its training data is recorded verbatim as part of the response, not as independently verified evidence of the contents of its training corpus.
+Claude acknowledged presenting a secondary interpretation and an unsourced Wiki formulation as facts. Compare the historical primary-source wording in Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020), the [original lore chronology](/seraphine-original-lore/) and the [six biography revisions](/seraphine-lore-changes/). Claude's statement about its training data is recorded verbatim as part of the response, not as independently verified evidence of the contents of its training corpus.
 
 This case complements the Google AI Overview captures of 26 November 2026 and the October 2026 Craisze retrospective: secondary interpretations remain present in contemporary explanations of the controversy six years after release. The screenshot documents the AI's acknowledgement; the preceding answers are not visible in this capture.
 
@@ -1377,13 +1377,13 @@ This case complements the Google AI Overview captures of 26 November 2026 and th
 
 #### 7.6. Reddit — November 2026: visibility of evidence-based corrections
 
-The investigator reports two Reddit account restrictions in November 2026, separated by a reported restoration. The evidence includes a High Contributor Quality Score, prior community engagement and removal indicators on research-related and unrelated posts, including the request for independent proofreading. The restriction interrupted dissemination of the source-based corrections.
+I experienced two Reddit account restrictions in November 2026, with restoration between them. The evidence includes a High Contributor Quality Score, prior community engagement and removal indicators on research-related and unrelated posts, including the request for independent proofreading. The restriction interrupted dissemination of the source-based corrections.
 
 **Further reading:** [Reddit shadowban case study — full chronology and 15 screenshot exhibits](/seraphine-reddit-shadowban/).
 
 #### 7.7. December 2026 — MAJOR FINDING: Google AI / Gemini
 
-The CTO reports repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. The CTO also reports that Google AI displayed his location without his permission.
+I experienced repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. Google AI also displayed my location without my permission.
 
 [Public conversation evidence](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [OSINT provenance record](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md) · [Dedicated AI misinformation investigation](/seraphine-ai-misinformation/).
 
@@ -1446,7 +1446,7 @@ The existing criticism was not removed simply because it was negative. **The pur
 
 The correction register documents the thirteen areas addressed in submissions. On 30 November 2026, the investigator also reported publishing an expanded [Wikipedia external links section](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#External_links), bringing together Riot’s official characterisation, historical narrative, developer and music sources, alongside a disclosed link to this investigation. The [article edit history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history) records subsequent editorial changes.
 
-**A cited opinion is evidence that the opinion was expressed, not proof that its underlying factual assertion is correct.** The accusation of knowing Brackern exploitation for personal fame is not established by the original canonical evidence and contradicts the motivation explicitly documented in Riot Games’ primary sources. Attributing that accusation to commentators or fans does not turn it into a fact about Seraphine.
+**ARGUMENTUM AD POPULUM.** The accusation of knowing Brackern exploitation for personal fame contradicts Riot Games’ documented original characterisation. Wikipedia's citations record commentators' claims; Riot's original biography and developer explanation establish Seraphine's motivations.
 
 #### League of Legends Wiki — historical source remediation
 
@@ -1462,7 +1462,7 @@ The previous complicity framing presented a possible interpretation as an establ
 
 **League Wiki — community acknowledgement of historical lore corrections.** On 30 November 2026 at 17:26 (UTC+7), the League of Legends Wiki sent an unsolicited notification that contributor `1Dawn2Dusk3` thanked the investigator for the edit to [Universe:The Starry-Eyed Songstress](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history). The edit summary identifies Dreamsong (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.
 
-This is positive independent community acknowledgement (social proof) of the historical source remediation.
+**SOCIAL PROOF — independent community acknowledgement.**
 
 ![League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png)
 
@@ -1474,7 +1474,7 @@ Wikipedia's citations may appear to corroborate a settled account of the controv
 
 AI retrieval of Wikipedia and multiple dependent secondary sources can reproduce the same incomplete interpretation.
 
-**The documented finding is already significant: six years after the controversy began, the original developer explanation was still absent from [Wikipedia's account of the character](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) - despite that same source being from the exact same official League of Legends site as the Champion biography. **
+**Six years after the controversy began, the original developer explanation was still absent from [Wikipedia's account of the character](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) - despite that same source being from the exact same official League of Legends site as the Champion biography. **
 
 The evidence was there all along.
 

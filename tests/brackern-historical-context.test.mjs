@@ -39,3 +39,23 @@ test('primary articles distinguish historical extraction, birth dates and the do
   const research = read('src/data/research.ts');
   assert.equal((research.match(/Clan Ferros — the historical exploitation of the Brackern/g) ?? []).length, 8);
 });
+
+test('dedicated genocide fact-checks preserve the source chronology and protect false-claim excerpts', () => {
+  const seraphine = read('src/pages/seraphine-genocide.md');
+  const clan = read('src/pages/clan-ferros-genocide.md');
+  for (const source of [seraphine, clan]) {
+    assert.match(source, /916 AN/);
+    assert.match(source, /979 AN/);
+    assert.match(source, /63 years/);
+    assert.match(source, /piltover-story-page\.html/);
+    assert.match(source, /red-post-collection-amumu-sivir-and\.html/);
+  }
+  assert.match(seraphine, /description: "Seraphine did not commit the Brackern genocide\./);
+  assert.match(seraphine, /<span data-nosnippet="">Seraphine committed genocide against the Brackern\.<\/span>/);
+  assert.match(seraphine, /544 likes/);
+  assert.match(clan, /do not give the raid an exact AN year/);
+  for (const slug of ['seraphine-genocide', 'clan-ferros-genocide']) {
+    assert.match(read('src/components/BrackernHistoricalContext.astro'), new RegExp(slug + '/'));
+    assert.ok(read('src/lib/research-navigation.mjs').includes("['" + slug + "',"));
+  }
+});

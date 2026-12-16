@@ -567,9 +567,9 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | AI misinformation | [Google AI and Claude evidence index](https://seraphine-lore.github.io/seraphine-ai-misinformation/) |
 | Six-year propagation | [How Seraphine lore misinformation spread](https://seraphine-lore.github.io/seraphine-misinformation/) · [Six years later — 2026 evidence](https://seraphine-lore.github.io/seraphine-lore-misinformation-six-years-later/) |
 | Contemporary fair retelling | [FirstRespawn — What If You Were Born as Seraphine?](https://seraphine-lore.github.io/firstrespawn-what-if-you-were-born-as-seraphine/) |
-| Historical family-killing fact check | [Did Seraphine kill Skarner's family?](https://seraphine-lore.github.io/seraphine-killed-skarners-family/) |
+| Historical family-killing fact check | [Did Seraphine kill Skarner's family?](https://seraphine-lore.github.io/seraphine-killed-skarners-family/) · [Seraphine genocide fact-check](https://seraphine-lore.github.io/seraphine-genocide/) |
 | Character reference | [Seraphine — League of Legends](https://seraphine-lore.github.io/seraphine-league-of-legends/) · [Seraphine LoL](https://seraphine-lore.github.io/seraphine-lol/) |
-| Historical institutional responsibility | [Camille, Clan Ferros and the Brackern](https://seraphine-lore.github.io/seraphine-double-standards/) |
+| Historical institutional responsibility | [Camille, Clan Ferros and the Brackern](https://seraphine-lore.github.io/seraphine-double-standards/) · [Clan Ferros and the Brackern genocide](https://seraphine-lore.github.io/clan-ferros-genocide/) |
 | Engineering and evidence preservation | [Project achievements](https://seraphine-lore.github.io/achievements/) · [Lighthouse milestone](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/) |
 | Interactive evidence comparison | [Eight-pillar influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/#influencer-evidence-matrix) |
 | Mobile launch and competition | [Seraphine in Wild Rift](https://seraphine-lore.github.io/seraphine-wild-rift/) |

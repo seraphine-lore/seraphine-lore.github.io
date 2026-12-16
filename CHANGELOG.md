@@ -2,6 +2,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-16 — Brackern genocide research and investigation refresh
+
+- Publish dedicated [Seraphine genocide](https://seraphine-lore.github.io/seraphine-genocide/) and [Clan Ferros genocide](https://seraphine-lore.github.io/clan-ferros-genocide/) research pages, with original 2016 sources, historical birth chronology, direct-answer search metadata and targeted snippet controls.
+- Refine the Skarner family fact-check and full investigation through 38 targeted editorial corrections, retaining original quotations, statistical values, headings and source URLs.
+- Link both new articles from the shared historical context, research directory, Clan Ferros comparison and README.
+
 ## 2026-12-16 — Clan Ferros and historical Brackern responsibility
 
 - Add the historical responsibility and chronology across all eleven document layouts, including the homepage and localised articles.
