@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Is Seraphine Innocent? — The Original Brackern Lore and Evidence"
 h1: "Is Seraphine Innocent?"
-description: "Is Seraphine innocent of harming Skarner and the Brackern? Examine historical responsibility, Hextech ethics, Riot's original developer explanation and the evidence behind the accusations."
+description: "Seraphine did not carry out the attack on Skarner's people. The original biography identifies human crystal thieves; Clan Ferros harvested crystals generations earlier."
 ---
 
 **#JusticeForSkarnerPhine · #nightmareELEGY**

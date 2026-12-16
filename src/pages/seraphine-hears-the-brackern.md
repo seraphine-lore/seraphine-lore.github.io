@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Can Seraphine Hear the Brackern? — The Original Lore Answers Yes"
 h1: "Can Seraphine Hear the Brackern?"
-description: "Can Seraphine hear, understand and communicate with the Brackern? Compare Riot's October 2020 Champion Insights, all six biography revisions, Dreamsong and Standing Room Only."
+description: "Yes. Riot's 12 October 2020 Champion Insights establishes Seraphine's ability to HEAR Brackern SONG. Read the original lore, ELEGY and six biography revisions."
 ---
 
 **#JusticeForSkarnerPhine · #nightmareELEGY**

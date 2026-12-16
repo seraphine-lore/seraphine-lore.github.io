@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Is Seraphine Selfish? — What the Original League of Legends Lore Actually Says"
 h1: "Is Seraphine Selfish?"
-description: "Is Seraphine selfish? Examine Riot's original October 2020 characterisation, the Brackern controversy, the difference between ambition and indifference, and the influencer evidence."
+description: "No. Seraphine's original biography and Champion Insights establish empathy, concern for the Brackern and her desire to uplift others through music."
 ---
 
 **#nightmareELEGY**

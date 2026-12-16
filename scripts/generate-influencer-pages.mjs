@@ -177,14 +177,17 @@ for(const video of videos) {
     return '['+item[1]+' consolidated examination](/seraphine-'+slug+'/)';
   });
   const related=videos.filter(v=>v.slug!==video.slug && v.creatorSlugs.some(slug=>video.creatorSlugs.includes(slug)));
+  // The original video title remains verbatim in the evidence table, not as an unqualified search title.
+  const stageClaim = video.slug === 'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent';
+  const heading = stageClaim ? 'TBSkyen — Seraphine’s Brackern stage claim: original lore comparison' : video.creator+' — '+video.title;
   const frontmatter={
     layout:'../layouts/InfluencerLayout.astro',
-    title:video.creator+' — '+video.title+' | Seraphine evidence',
-    h1:video.creator+' — '+video.title,
-    description:video.summary,
+    title:heading+' | Seraphine evidence',
+    h1:heading,
+    description:stageClaim ? 'Riot’s original 12 October 2020 developer explanation establishes Seraphine’s empathy and inability to rescue the trapped Brackern. Examine the 13 October video.' : video.summary,
     name:video.creator,
     evidenceKind:'video',
-    breadcrumbLabel:video.title,
+    breadcrumbLabel:stageClaim ? 'Brackern stage claim — fact-check' : video.title,
     ...(video.featuredImage?{featuredImage:video.featuredImage}:{}),
   };
   const metadata=[

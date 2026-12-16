@@ -1,7 +1,7 @@
 ---
 layout: '../../layouts/ChineseLayout.astro'
 title: "萨勒芬妮使用壳人族灵魂吗？— 原版海克斯科技背景故事详解"
-description: "萨勒芬妮的舞台是否由壳人族灵魂提供动力？对照原始海克斯水晶设定、斯卡纳的生命水晶、挽歌、开发者澄清与2020年背景故事的伦理问题。"
+description: "原始背景故事中，萨勒芬妮使用海克斯水晶并聆听壳人族的歌声。菲罗斯家族在她出生数代前已开采壳人族水晶；她为壳人族唱挽歌。"
 original: "/seraphine-brackern-souls/"
 ---
 

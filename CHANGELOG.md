@@ -2,6 +2,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-16 — Search snippet integrity
+
+- Lead the character and Brackern fact-check descriptions with their answers; retain the original video title in the evidence register.
+- Check every rendered canonical page for titles, descriptions and page-wide snippet directives. Apply targeted static snippet exclusions to reproduced misleading lore phrases, including translated evidence.
+- Preserve visible evidence and existing canonical routes; validate the final HTML before sitemap generation and publication.
+
 ## 2026-12-16 — Brackern genocide research and investigation refresh
 
 - Publish dedicated [Seraphine genocide](https://seraphine-lore.github.io/seraphine-genocide/) and [Clan Ferros genocide](https://seraphine-lore.github.io/clan-ferros-genocide/) research pages, with original 2016 sources, historical birth chronology, direct-answer search metadata and targeted snippet controls.

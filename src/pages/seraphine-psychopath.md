@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Is Seraphine a Psychopath? — Original League of Legends Lore Explained"
 h1: "Is Seraphine a Psychopath?"
-description: "Is Seraphine a psychopath? No: Riot's original 2020 lore establishes empathy and concern for others. Examine the Brackern controversy and the actual primary sources."
+description: "No. Riot's original 2020 lore establishes empathy and concern for others. Compare the historical Brackern evidence and developer explanation."
 ---
 
 **#nightmareELEGY**

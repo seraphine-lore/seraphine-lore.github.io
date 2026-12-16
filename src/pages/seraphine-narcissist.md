@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Is Seraphine a Narcissist? — Fame Is Not the Same as Narcissism"
 h1: "Is Seraphine a Narcissist?"
-description: "Is Seraphine a narcissist? Examine the original League of Legends lore, Riot's October 2020 Champion Insights and the evidence behind the narcissist accusation."
+description: "No. The narcissist accusation contradicts Riot's original empathetic characterisation of Seraphine. Examine the 12 October 2020 developer explanation."
 ---
 
 **#nightmareELEGY**

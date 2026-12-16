@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Is Seraphine Evil? — Original League of Legends Lore and Evidence"
 h1: "Is Seraphine Evil?"
-description: "Is Seraphine evil in League of Legends? Examine the original developer explanation, Hextech ethics, Skarner's biography and the distinction between harmful systems and malicious intent."
+description: "No. Riot's original 2020 lore portrays Seraphine as empathetic and concerned for others. Clan Ferros's Brackern harvesting predates her birth by generations."
 ---
 
 **#JusticeForSkarnerPhine · #nightmareELEGY**

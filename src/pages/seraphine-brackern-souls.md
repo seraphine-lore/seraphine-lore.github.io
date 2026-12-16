@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Does Seraphine Use Brackern Souls? — Original Hextech Lore Explained"
 h1: "Does Seraphine Use Brackern Souls?"
-description: "Does Seraphine use Brackern souls to power her stage? Examine the original Hextech crystals, Skarner's namestones, Seraphine's elegy, Riot's developer clarification and the ethics of the 2020 lore."
+description: "Seraphine uses a Hextech crystal in the original lore and hears its Brackern SONG. Clan Ferros harvested crystals generations before her birth; she sings their ELEGY."
 ---
 
 **#JusticeForSkarnerPhine · #nightmareELEGY**

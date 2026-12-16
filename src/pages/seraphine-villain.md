@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Is Seraphine a Villain? — Original Lore, Characterisation and Evidence"
 h1: "Is Seraphine a Villain?"
-description: "Is Seraphine a villain in League of Legends? Compare her original narrative role, motivations, Brackern connection and the distinction between a flawed story and a villainous character."
+description: "No. Seraphine was written as an empathetic musician who connects people through SONG. Compare Riot's original lore and the historical Brackern evidence."
 ---
 
 **#JusticeForSkarnerPhine · #nightmareELEGY**

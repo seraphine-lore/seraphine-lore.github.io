@@ -1,7 +1,7 @@
 ---
 layout: '../../layouts/ChineseLayout.astro'
 title: "萨勒芬妮能听见壳人族吗？— 原始背景故事的答案是肯定的"
-description: "萨勒芬妮能听见、理解并与壳人族交流吗？对照Riot 2020年10月的开发者文章、六处传记修订、Dreamsong与Standing Room Only。"
+description: "是的。Riot于2020年10月12日发布的开发者文章明确记载萨勒芬妮能听见壳人族的歌声。对照原始背景故事、挽歌及六处传记修订。"
 original: "/seraphine-hears-the-brackern/"
 ---
 

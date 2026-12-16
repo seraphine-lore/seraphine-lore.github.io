@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Is Seraphine a Sociopath? — The Original Lore Destroys the Argument"
 h1: "Is Seraphine a Sociopath?"
-description: "Is Seraphine a sociopath? Examine the original League of Legends lore, Riot’s 2020 developer explanation and the influencer evidence behind the accusation."
+description: "No. Riot conceived Seraphine around deep empathy. Read the original Champion Insights and the timestamped evidence behind the sociopath accusation."
 ---
 
 **#nightmareELEGY**

@@ -37,8 +37,8 @@ jobs:
         run: node scripts/generate-influencer-pages.mjs
       - name: Run JavaScript tests
         run: node --test tests/*.test.mjs
-      - name: Run Python sitemap tests
-        run: python3 -m unittest discover -s tests -p test_sitemaps.py
+      - name: Run Python tests
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
       - name: Ensure FFmpeg is available for delivery assets
         run: |
           if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
@@ -47,6 +47,8 @@ jobs:
           fi
       - name: Build Astro site
         run: npm run build
+      - name: Prepare and validate search snippets
+        run: python3 scripts/search_snippets.py dist
       - name: Generate IndexNow manifest
         run: python3 scripts/indexnow.py manifest dist
       - name: Generate and validate sitemaps

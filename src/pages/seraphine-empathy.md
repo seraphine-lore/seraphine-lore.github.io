@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Empathy — Why Listening and Connection Define Her Original Lore"
 h1: "Seraphine Empathy"
-description: "Is Seraphine empathetic? Explore Riot's original Champion Insights, her biography, Standing Room Only, DreamSONG, the official champion theme and cooperative gameplay design."
+description: "Yes. Riot explicitly designed Seraphine to be deeply empathetic. Explore Champion Insights, her biography, DreamSONG, Standing Room Only and her champion theme."
 ---
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
