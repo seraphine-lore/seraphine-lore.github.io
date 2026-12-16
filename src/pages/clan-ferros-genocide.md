@@ -2,6 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Clan Ferros and the Brackern Genocide — Original Hextech Lore"
 h1: "Clan Ferros and the Brackern Genocide"
+heroSubtitle: "Clan Ferros harvested Brackern crystals generations before Seraphine's birth in 979 AN. Read the original Camille and Skarner biographies."
 description: "Riot's 2016 Camille and Skarner biographies document Brackern crystal theft, mass killing and Clan Ferros's wealth generations before Seraphine's birth."
 ---
 

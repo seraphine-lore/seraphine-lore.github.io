@@ -2,6 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Fact Check — False Lore Narratives, Community Misogyny and Influencer Attention Farming"
 h1: "Seraphine Fact Check"
+heroSubtitle: "Riot published the original evidence on 12 October 2020. FALSE NARRATIVES. Six years of misinformation. Read the primary sources."
 description: "Fact-check false Seraphine lore narratives against Riot’s original sources. Examine community misogyny, influencer cherry-picking, bandwagon amplification, attention farming and real player abuse."
 ---
 

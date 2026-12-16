@@ -2,6 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine — Attention Farming and Online Fanbase Behaviour"
 h1: "Seraphine Attention Farming"
+heroSubtitle: "5,739,260 vs 912,333 sampled views. ONE optional, feminine champion vs an ENTIRE standalone game. 6.29× the attention — whose career benefited?"
 description: "An evidence-led analysis of Seraphine controversy engagement, influencer amplification, commercial incentives and the visibility of corrections from 2020 to 2026."
 ---
 

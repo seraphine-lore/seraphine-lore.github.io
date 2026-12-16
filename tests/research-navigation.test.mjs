@@ -115,7 +115,7 @@ test('human-impact header labels distinguish real harassment from a fictional ch
     assert.ok(labels[parasocial].includes('\n'));
   }
   assert.match(read('src/components/ResearchQuickLinks.astro'), /\.research-priority-label \{ white-space: pre-line; \}/);
-  assert.match(read('src/layouts/ReportLayout.astro'), /frontmatter\.heroSubtitle \?\? 'The Truth Is Never What It Seems'/);
+  assert.match(read('src/layouts/ReportLayout.astro'), /frontmatter\.heroSubtitle \?\? frontmatter\.description/);
 });
 
 test('misogyny and parasocial hatred introductions retain source-linked engagement evidence', () => {
@@ -131,4 +131,22 @@ test('misogyny and parasocial hatred introductions retain source-linked engageme
     for (const slug of ['seraphine-vs-2xko','october-2026-source-provenance','seraphine-it-that-sings-skarner-custom-skin','firstrespawn-what-if-you-were-born-as-seraphine','clan-ferros-genocide']) assert.ok(content.includes('/' + slug + '/'), slug);
   }
   assert.match(parasocial, /10\.1093\/joc\/jqaa034/);
+});
+
+
+test('every report uses its specific subtitle or description and renders a nonempty article contents panel', () => {
+  const layout = read('src/layouts/ReportLayout.astro');
+  assert.match(layout, /frontmatter\.heroSubtitle \?\? frontmatter\.description/);
+  assert.doesNotMatch(layout, /The Truth Is Never What It Seems/);
+  assert.match(layout, /headings\.filter\(\(heading\) => heading\.depth === 2\)/);
+  assert.match(layout, /\{sections\.length > 0 && <nav class="report-toc"/);
+  for (const slug of ['seraphine-player-abuse','seraphine-lore-misinformation-investigation','seraphine-lore-misinformation-six-years-later','seraphine-child-safeguarding','seraphine-attention-farming','seraphine-fact-check','clan-ferros-genocide','seraphine-parasocial-hatred']) {
+    assert.match(read('src/pages/' + slug + '.md'), /^heroSubtitle: ".+"$/m, slug);
+  }
+});
+
+test('MINORS safeguarding records audience awareness and the creators own statements', () => {
+  const article = read('src/pages/seraphine-child-safeguarding.md');
+  for (const phrase of ['13-year-old','24:12–24:28','@seradotwav','I leverage a PARASOCIAL RELATIONSHIP','They have been very careful with Seraphine','I know that I have MILKED HER FOR EVERY SINGLE VIEW I can','80 PERCENT CHANCE','CYCLE OF HATE','LEAVE HER PLAYERS ALONE','8,211,050','29.2K','115,907','4,710','544 likes','COMPLICITY & ACCOUNTABILITY']) assert.ok(article.includes(phrase), phrase);
+  assert.match(article, /https:\/\/www\.youtube\.com\/watch\?v=RTFrfPpw6mk&t=1452s/);
 });

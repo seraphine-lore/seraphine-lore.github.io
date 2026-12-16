@@ -2,6 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Lore Misinformation — Six Years Later: The Hate Train Continues (2020–2026)"
 h1: "Seraphine Lore Misinformation — Six Years Later"
+heroSubtitle: "2020–2026 — 414,000 and 263,300 X views, recurring horror imagery, and a false lore accusation with 544 Instagram likes. SIX YEARS LATER, THE HATE TRAIN CONTINUES."
 description: "A dated chronology of Seraphine lore misinformation from Riot's original 2020 sources to the October 2026 retrospective, November horror custom skin and December Instagram comment evidence."
 ---
 

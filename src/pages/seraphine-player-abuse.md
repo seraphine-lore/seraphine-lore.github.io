@@ -2,6 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Player Abuse — Six Years of Harassment, Bullying and Gameplay Sabotage"
 h1: "Seraphine Player Abuse"
+heroSubtitle: "SEXUAL HARASSMENT. MISOGYNY. BULLYING. GAMEPLAY SABOTAGE. Six years of documented player accounts — real, sentient people, not fictional characters."
 description: "A detailed evidence-led investigation of abuse towards Seraphine players from 2020 to 2026, with first-hand accounts, Riot Games policy changes, gender discrimination research and practical reporting guidance."
 ---
 

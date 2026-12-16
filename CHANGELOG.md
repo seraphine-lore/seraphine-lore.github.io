@@ -2,6 +2,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-16 — Evidence-led headers and MINORS safeguarding
+
+- Review the primary and quick-link header destinations; replace generic report subtitles with article-specific evidence and use each report's own description as the shared fallback.
+- Populate article contents from each article's real headings; retain the full investigation's curated contents and omit empty panels.
+- Expand the MINORS safeguarding article with the October 2020 discussion of a hypothetical 13-year-old, Patreon admission, subsequent public acknowledgement of hostility, 17-video sample and dated 2026 engagement evidence.
+- Retain original source links, article sections, canonical routes, academic references and global snippet checks.
+
 ## 2026-12-16 — Misogyny and parasocial hatred
 
 - Distinguish real females subjected to harassment from parasocial hatred towards a fictional teenage girl in the navigation, with two-line labels across eleven languages.

@@ -2,16 +2,55 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Child Safeguarding — MINORS, Online Gaming and Player Safety"
 h1: "Seraphine Child Safeguarding"
-description: "Child safeguarding in League of Legends communities: documented Seraphine player harassment, graphic fan content, age-appropriate moderation, reporting and practical protection for younger players."
+heroSubtitle: "MINORS. REAL, SENTIENT TEENAGERS. Influencers recognised the vulnerability of young audiences in October 2020. Apply the same safeguarding standard to their own coverage."
+description: "MINORS safeguarding: influencers recognised young audiences in 2020. Read their public statements, the player harassment evidence and the recurring horror imagery."
 ---
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
 ## MINORS — why safeguarding belongs in the discussion
 
-A fictional character cannot experience harassment. The people who play her, follow her music, share her artwork and participate in gaming communities can. Some of those people may be children. The responsibility to make online spaces suitable for their intended audiences does not disappear because a dispute originated in fictional lore.
+**MINORS. REAL, SENTIENT TEENAGERS. The influencers themselves raised concerns about young audiences before Seraphine was even playable.**
 
-Seraphine is a fictional teenager; real younger players need safeguards. The archived player accounts do not identify their authors’ ages, and post engagement figures do not count MINORS separately. The following safeguards address younger audiences without attributing individual harm to a specific creator.
+On 12 October 2020, [TBSkyen's examination of Seraphine's marketing](https://www.youtube.com/watch?v=RTFrfPpw6mk&t=1452s) explicitly discussed a hypothetical **13-year-old** who had not yet learnt to distinguish a fictional social-media persona from reality as he had at age 30 (24:12–24:28). He recognised the vulnerability of young audiences following @seradotwav. At 25:55–26:40, he acknowledged: “They have been very careful with Seraphine.” Compare his earlier admission (07:38–10:18):
+
+> I leverage a PARASOCIAL RELATIONSHIP with my audience to get people to SUBSCRIBE TO MY PATREON.
+
+[Timestamped cross-examination of the 12 October 2020 video](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/).
+
+The original [@seradotwav campaign](/seraphine-seradotwav/) was designed around empathy, kindness and solidarity, with women, LGBTQ+ people and the second-generation Asian diaspora among its intended audiences. The campaign writer's portfolio records more than 600,000 followers at its peak and more than 50 million Spotify listens across its singles.
+
+### The same safeguarding standard applies to influencers
+
+On 14 November 2020, [Skooch's collaboration with NickyBoi](/skooch-can-we-talk-about-this-seraphine/) included this admission (09:58–10:13):
+
+> I know that I have MILKED HER FOR EVERY SINGLE VIEW I can
+
+On 18 June 2021, [TBSkyen's Short](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) acknowledged the toxicity surrounding Seraphine (00:35–00:39):
+
+> when i get comments about seraphine there's like an 80 PERCENT CHANCE that i HAVE TO DELETE THEM because they contain some kind of SLUR OR VIOLENT INSULT
+
+The same Short repeated the career-exploitation accusation despite Riot's original developer explanation. Its companion Shorts acknowledged Seraphine's altruistic motivation. Together the trilogy accumulated approximately 2,092,000 views and 135,000 likes in the 29 November 2026 evidence capture.
+
+On 6 January 2022, [NickyBoi publicly acknowledged](https://x.com/NickyBoiYT/status/1478992366577012736):
+
+> It’s been nothing but a viscous CYCLE OF HATE for well over a year now, something I can’t help but feel I HELPED ENCOURAGED
+
+> THE SHEER AMOUNT OF HATRED festered from that video KEEPS ME UP AT NIGHT sometimes
+
+> I still hate Seraphine and everything she stands for, but ffs LEAVE HER PLAYERS ALONE, accept that there are people who like her
+
+**COMPLICITY & ACCOUNTABILITY.** The investigation's criticism is that continuing to amplify misleading lore and attention-farming narratives, whilst recognising both younger-audience vulnerability and the hostility surrounding the character, is incompatible with the safeguarding standard invoked against Riot. A fictional character cannot experience harassment. Real teenagers who follow her music, enjoy her character and play the game can.
+
+The [full influencer evidence register](/seraphine-youtube/) documents 17 videos, six creators, 8,211,050 cumulative views, eight historical evidence pillars and 136 video–source classifications. The [player abuse investigation](/seraphine-player-abuse/) and [community misogyny research](/seraphine-misogyny/) document the treatment of real, sentient players.
+
+### Six years later — the safeguarding concern continues
+
+The [2021 horror artwork and 2026 custom skin](/seraphine-it-that-sings-skarner-custom-skin/) document the reuse of dismemberment imagery depicting a fictional feminine teenage girl. The original Reddit post displayed a 29.2K score and 915 comments on 2 December 2026; the later custom-skin showcase displayed 115,907 X views and 4,710 Instagram shares. In October 2026, [renewed X discussions](/october-2026-source-provenance/) displayed 414,000 and 263,300 views. On 15 December, a false family-killing accusation beneath [FirstRespawn's fair retelling of Riot's original biography](/firstrespawn-what-if-you-were-born-as-seraphine/) displayed 544 likes.
+
+**HATRED LEFT UNCHECKED.** Protect MINORS from harassment and unexpected graphic content. Hold commentary to the same evidential standard as the corporate campaigns it criticises.
+
+The archived player accounts do not identify their authors’ ages; the engagement figures do not count MINORS separately. The safeguarding concern concerns younger audiences' exposure to the documented hostility.
 
 **A child's ability to enjoy a game should not depend on their willingness to tolerate abuse.**
 
