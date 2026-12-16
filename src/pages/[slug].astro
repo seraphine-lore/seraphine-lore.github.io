@@ -1,4 +1,5 @@
 ---
+import { researchHeroSubtitle } from '../lib/research-hero-subtitles.mjs';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import BiographyRevisionViewer from '../components/BiographyRevisionViewer.astro';
 import SourceProvenance from '../components/SourceProvenance.astro';
@@ -14,6 +15,7 @@ export function getStaticPaths() {
 }
 interface Props { page: ResearchPage }
 const { page } = Astro.props;
+const heroSubtitle = researchHeroSubtitle(Astro.url.pathname);
 const registry = registeredAnchors as Record<string, { heading: string; occurrence: number; id: string; legacy: number }[]>;
 const anchors = resolveFindingAnchors(page.sections, registry[page.slug] ?? []);
 const isRevision = page.slug === 'seraphine-lore-changes';
@@ -29,7 +31,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
     <div class="container narrow">
       <p class="eyebrow">{page.eyebrow}</p>
       <h1>{page.title}</h1>
-      <p set:html={page.lead} />
+      {heroSubtitle ? <p>{heroSubtitle}</p> : <p set:html={page.lead} />}
       <FeaturedImage image={page.featuredImage} />
       {video && <p><a href={href('seraphine-youtube/')}>Complete YouTube video evidence</a></p>}
     </div>
@@ -45,6 +47,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
       <a href="#related">Continue reading</a>
     </aside>
     <article class="article-body research-article">
+      {heroSubtitle && <p set:html={page.lead} />}
       {video && <DreamsongEvidence />}
       {video && <section class="research-section" id="champion-theme-coverage"><h2>Champion theme coverage</h2><p>{video.championThemeCoverage.detail}</p><p><a href="/seraphine-champion-theme-song/">Official champion theme evidence</a></p></section>}
       {isRevision && <BiographyRevisionViewer />}

@@ -1,4 +1,5 @@
 ---
+import { researchHeroSubtitle } from '../lib/research-hero-subtitles.mjs';
 import SiteLayout from './SiteLayout.astro';
 import MarkdownFindingLinks from '../components/MarkdownFindingLinks.astro';
 import FeaturedImage from '../components/FeaturedImage.astro';
@@ -115,7 +116,7 @@ const sections = isFullInvestigation && investigationSections.length ? investiga
     <div class="container narrow">
       <p class="eyebrow">{isFullInvestigation ? 'HUNTTHETRUTH · RIOT’S OFFICIAL LORE OMITTED FROM INFLUENCER NARRATIVES' : 'HUNTtheTRUTH · #JusticeForSkarnerPhine'}</p>
       <h1>{frontmatter.h1 ?? frontmatter.title}</h1>
-      <p>{frontmatter.heroSubtitle ?? frontmatter.description}</p>
+      <p>{researchHeroSubtitle(Astro.url.pathname) ?? frontmatter.heroSubtitle ?? frontmatter.description}</p>
       <FeaturedImage image={frontmatter.featuredImage} />
     </div>
   </header>

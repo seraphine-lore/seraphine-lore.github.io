@@ -718,7 +718,7 @@ Individual video URLs use the creator name and descriptive video title in kebab-
 
 The site uses canonical URLs, XML sitemaps, Article and CollectionPage structured data, breadcrumb navigation, Open Graph metadata and individual social previews to improve discovery of the evidence and its primary-source context.
 
-## Release and engineering achievements — v1.2.0
+## Release and engineering achievements — v1.3.0
 
 **[PageSpeed Insights: 100/100 across all four categories — Performance, Accessibility, Best Practices and SEO](https://pagespeed.web.dev/analysis/https-seraphine-lore-github-io/wy7gw1w2935tgs6krhzje4?form_factor=desktop).**
 
@@ -729,6 +729,7 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 | [v1.0.0 — official public release](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v1.0.0) | 13 December 2026 |
 | v1.1.0 and v1.1.1 | 14 December 2026 |
 | v1.2.0 — Information Integrity, Search Discoverability & Engineering Excellence | 15 December 2026 |
+| v1.3.0 — Evidence & Accountability | 16 December 2026 |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |

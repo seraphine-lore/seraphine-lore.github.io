@@ -2,6 +2,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.3.0 — Evidence & Accountability (16 December 2026)
+
+- Replace the visible hero subtitles of all 18 primary and featured research destinations with author-approved, evidence-led wording. Foreground the timestamped younger-audience and creator admissions, harassment of real players, PARASOCIAL HATRED and the CTO's COMPLICITY assessment.
+- Preserve all existing detailed research leads, article bodies, primary-source quotations, evidence statistics, academic references, canonical routes and search metadata. Keep the original search descriptions independent from visible hero copy.
+- Centralise the 18 visible hero subtitles across the report, research, character, generated influencer and directory layouts; add regression coverage derived from the actual main navigation destinations.
+- Consolidate the 16 December evidence, navigation, Brackern chronology and search-snippet updates below into the next stable release. Synchronise the package and lockfile versions; require successful CI and Pages deployment before publishing the release tag.
+
 ## 2026-12-16 — Evidence-led headers and MINORS safeguarding
 
 - Review the primary and quick-link header destinations; replace generic report subtitles with article-specific evidence and use each report's own description as the shared fallback.

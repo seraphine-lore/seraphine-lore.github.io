@@ -1,3 +1,4 @@
+import { researchHeroSubtitle, researchHeroSubtitles } from '../src/lib/research-hero-subtitles.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -125,7 +126,7 @@ test('misogyny and parasocial hatred introductions retain source-linked engageme
   assert.ok(start >= 0 && finish > start);
   const misogyny = research.slice(start, finish);
   const parasocial = read('src/pages/seraphine-parasocial-hatred.md');
-  assert.match(parasocial, /heroSubtitle: "SIX YEARS\. MILLIONS OF VIEWS\. REAL VICTIMS\."/);
+  assert.match(researchHeroSubtitle('/seraphine-parasocial-hatred/'), /SIX YEARS OF PARASOCIAL HATRED TOWARDS A FICTIONAL TEENAGE GIRL/);
   for (const content of [misogyny, parasocial]) {
     for (const value of ['8,211,050','5,739,260','912,333','0.658%','6.29','414,000','263,300','61,000','29.2K','915','115,907','4,710','544 likes']) assert.ok(content.includes(value), value);
     for (const slug of ['seraphine-vs-2xko','october-2026-source-provenance','seraphine-it-that-sings-skarner-custom-skin','firstrespawn-what-if-you-were-born-as-seraphine','clan-ferros-genocide']) assert.ok(content.includes('/' + slug + '/'), slug);
@@ -149,4 +150,34 @@ test('MINORS safeguarding records audience awareness and the creators own statem
   const article = read('src/pages/seraphine-child-safeguarding.md');
   for (const phrase of ['13-year-old','24:12–24:28','@seradotwav','I leverage a PARASOCIAL RELATIONSHIP','They have been very careful with Seraphine','I know that I have MILKED HER FOR EVERY SINGLE VIEW I can','80 PERCENT CHANCE','CYCLE OF HATE','LEAVE HER PLAYERS ALONE','8,211,050','29.2K','115,907','4,710','544 likes','COMPLICITY & ACCOUNTABILITY']) assert.ok(article.includes(phrase), phrase);
   assert.match(article, /https:\/\/www\.youtube\.com\/watch\?v=RTFrfPpw6mk&t=1452s/);
+});
+
+
+test('every primary and featured research destination has a dedicated evidence-led hero subtitle', () => {
+  const header = read('src/layouts/SiteLayout.astro').split('<nav aria-label="Primary navigation"')[1].split('</nav>')[0];
+  const primary = [...header.matchAll(/href\('([^']+)\/'\)/g)].map(match => match[1]);
+  const expected = [...new Set([...primary, ...prioritySlugs])].sort();
+  assert.equal(expected.length, 18);
+  assert.deepEqual(Object.keys(researchHeroSubtitles).sort(), expected);
+  for (const slug of expected) {
+    assert.ok(researchHeroSubtitle('/' + slug + '/').length > 100, slug);
+    assert.equal(researchHeroSubtitle('/' + slug), researchHeroSubtitles[slug]);
+  }
+  assert.equal(researchHeroSubtitle('/'), undefined);
+  assert.equal(researchHeroSubtitle('/seraphine-guide/'), undefined);
+  for (const path of ['src/layouts/ReportLayout.astro','src/layouts/CharacterLayout.astro','src/layouts/InfluencerLayout.astro','src/pages/[slug].astro','src/pages/research.astro']) {
+    assert.ok(read(path).includes('researchHeroSubtitle(Astro.url.pathname)'), path);
+  }
+  const dynamic = read('src/pages/[slug].astro');
+  assert.ok(dynamic.includes('{heroSubtitle && <p set:html={page.lead} />}'), 'Preserve detailed source-linked leads below the new hero');
+  for (const [slug, phrases] of Object.entries({
+    'seraphine-child-safeguarding': ['13-year-old kid','12 October 2020','@seradotwav','COMPLICITY','PARASOCIAL HATRED'],
+    'seraphine-player-abuse': ['CYCLE OF HATE','REAL, SENTIENT PLAYERS'],
+    'seraphine-misogyny': ['REAL FEMALES HARASSED','8,211,050'],
+    'seraphine-attention-farming': ['MILKED HER FOR EVERY SINGLE VIEW','14 November 2020','6.29×'],
+    'seraphine-parasocial-hatred': ['8.21M','544 Instagram likes'],
+    'seraphine-vs-2xko': ['0.658%','5,739,260','912,333','6.29×'],
+    'seraphine-it-that-sings-skarner-custom-skin': ['29.2K','915','115,907','4,710'],
+    'seraphine-youtube': ['17 VIDEOS','SIX CREATORS','8,211,050','136 VIDEO–SOURCE CLASSIFICATIONS','EIGHT EVIDENCE PILLARS'],
+  })) for (const phrase of phrases) assert.ok(researchHeroSubtitles[slug].includes(phrase), slug + ': ' + phrase);
 });
