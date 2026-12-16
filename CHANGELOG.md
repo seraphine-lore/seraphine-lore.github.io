@@ -2,6 +2,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-16 — Influencer cross-examination subtitles
+
+- Apply the author-approved evidence-led hero subtitles to all 17 individual video examinations and five consolidated creator reports, foregrounding timestamped quotations, recorded audience figures and the specific editorial findings.
+- Preserve the distinction between the documented omissions, public acknowledgements and the CTO's attributed COMPLICITY assessment; retain ProGuides' constructive counterexample.
+- Extend the shared hero resolver without changing the 18 existing main-navigation subtitles, master evidence index, generated article pipeline, source-linked research leads, citations, SEO descriptions or canonical routes.
+- Add independent coverage for all 22 influencer destinations and their registered audience figures; check that reproduced misleading lore excerpts remain subject to the existing search-snippet protections.
+
 ## v1.3.0 — Evidence & Accountability (16 December 2026)
 
 - Replace the visible hero subtitles of all 18 primary and featured research destinations with author-approved, evidence-led wording. Foreground the timestamped younger-audience and creator admissions, harassment of real players, PARASOCIAL HATRED and the CTO's COMPLICITY assessment.

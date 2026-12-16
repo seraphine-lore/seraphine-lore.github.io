@@ -1,5 +1,7 @@
 // Author-approved, evidence-led hero subtitles for the 18 main navigation destinations.
 // Keep SEO descriptions, original detailed leads and source evidence independent.
+import { influencerHeroSubtitles } from './influencer-hero-subtitles.mjs';
+
 export const researchHeroSubtitles = Object.freeze({
   'seraphine-child-safeguarding': `MINORS. REAL, SENTIENT TEENAGERS. TBSkyen himself raised concerns about a “13-year-old kid” following Seraphine's marketing on 12 October 2020. Those young @seradotwav fans could subsequently become League players. The CTO's assessment: knowingly amplifying PARASOCIAL HATRED while recognising younger audiences' vulnerability is COMPLICITY, not safeguarding.`,
   'seraphine-player-abuse': `SEXUAL HARASSMENT. MISOGYNY. BULLYING. GAMEPLAY SABOTAGE. NickyBoi himself acknowledged a “CYCLE OF HATE” he felt he had helped encourage. Six years of reported harassment affecting REAL, SENTIENT PLAYERS. A fictional character cannot suffer harassment. Her players can.`,
@@ -23,5 +25,6 @@ export const researchHeroSubtitles = Object.freeze({
 
 export function researchHeroSubtitle(pathname) {
   const slug = pathname.replace(/^\/+|\/+$/g, '');
-  return Object.hasOwn(researchHeroSubtitles, slug) ? researchHeroSubtitles[slug] : undefined;
+  if (Object.hasOwn(researchHeroSubtitles, slug)) return researchHeroSubtitles[slug];
+  return Object.hasOwn(influencerHeroSubtitles, slug) ? influencerHeroSubtitles[slug] : undefined;
 }

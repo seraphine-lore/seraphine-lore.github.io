@@ -37,6 +37,22 @@ class SnippetTests(unittest.TestCase):
                           '<script>const original = "to power her career";</script>')
         self.assertEqual(protect(source), (source, 0))
 
+    def test_influencer_hero_quote_keeps_visible_rebuttal(self):
+        import subprocess
+        root = Path(__file__).resolve().parents[1]
+        hero = subprocess.check_output(["node", "--input-type=module", "-e",
+            "import { influencerHeroSubtitles } from './src/lib/influencer-hero-subtitles.mjs'; "
+            "process.stdout.write(influencerHeroSubtitles['nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends']);"],
+            cwd=root, text=True)
+        source = document("<header><p>" + hero + "</p></header>")
+        result, count = protect(source)
+        self.assertEqual(count, 1)
+        self.assertIn(SPAN_OPEN + "NARCISSISTIC, SELFISH SOCIOPATH" + SPAN_CLOSE, result)
+        self.assertIn("establishes EMPATHY as her defining trait", result)
+        self.assertEqual(result.replace(SPAN_OPEN, "").replace(SPAN_CLOSE, ""), source)
+        self.assertEqual(protect(result), (result, 0))
+        self.assertEqual(metadata_issues(Scan(result)), [])
+
     def test_localised_quote(self):
         source = document("<p>她正在利用斯卡纳族人的一个灵魂来推动自己的事业。</p>")
         result, count = protect(source)
