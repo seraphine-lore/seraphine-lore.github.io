@@ -2,6 +2,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-16 — Main investigation editorial accountability pass
+
+- Implement the 20 approved editorial findings and two continuity corrections through 33 targeted replacements in the full investigation. Name the relevant creators, foreground their documented omissions, contradictions, public acknowledgements, timestamped evidence and recorded audience figures, and remove redundant conciliatory wording.
+- State the CTO's COMPLICITY judgement directly while distinguishing established source omissions from assessments of intent. Preserve the ProGuides counterexample, original block quotations, source URLs, headings, anchors, metadata, authorial voice and closing satire.
+- Correct the blanket Champion Insights omission claim and same-day publication chronology; update the obsolete reference to planned publication. Retain the existing SEO metadata, canonical routes, snippet controls and RED NOTICE.
+- Validate the article against its original Git blob and regenerate influencer pages; the 162 locally runnable JavaScript tests and 10 Python tests pass against the available v1.3.0 mirror. Current-release CI remains the publication gate.
+
 ## v1.4.0 — Search Integrity & Influencer Evidence (16 December 2026)
 
 - Consolidate the 22 influencer subtitle revisions and complete 231-page search metadata review below, retaining all 18 previously revised main research subtitles.
