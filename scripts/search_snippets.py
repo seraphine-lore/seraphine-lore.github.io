@@ -71,7 +71,7 @@ class Scan(HTMLParser):
         self.close()
         self.flush()
 
-    def offset(self):
+    def source_offset(self):
         line, column = self.getpos()
         return self.offsets[line - 1] + column
 
@@ -140,7 +140,7 @@ class Scan(HTMLParser):
         if self.blocked() or not any(tag == "body" for tag, _ in self.stack):
             self.flush()
             return
-        start = self.offset()
+        start = self.source_offset()
         if self.source[start:start + len(raw)] != raw:
             raise ValueError("HTML parser text offset mismatch")
         if decoded:
@@ -150,7 +150,7 @@ class Scan(HTMLParser):
         self.add(data, data)
 
     def entity(self, name):
-        start = self.offset()
+        start = self.source_offset()
         raw = "&" + name
         if self.source[start + len(raw):start + len(raw) + 1] == ";":
             raw += ";"
