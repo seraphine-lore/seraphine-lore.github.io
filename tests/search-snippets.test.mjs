@@ -16,7 +16,7 @@ test('homepage retains corrective evidence and indexable description outside the
   const source = read(files[0]);
   assert.match(source, /description="Investigating sexual harassment and player abuse, community misogyny/);
   assert.match(source, /<blockquote><p>because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING\.<\/p><\/blockquote>/);
-  assert.equal((source.match(/data-nosnippet/g) ?? []).length, 3);
+  assert.equal((source.match(/data-nosnippet/g) ?? []).length, 7);
 });
 
 test('fact-check assertions are excluded individually, leaving rebuttals and search questions visible', () => {
@@ -34,4 +34,17 @@ test('abbreviated hostile quotations and dynamic table excerpts receive valid sn
   assert.match(source, /<q><span data-nosnippet="">to build her own fame and success<\/span><\/q>/);
   assert.match(read('src/pages/[slug].astro'), /<span data-nosnippet="">\{value\}<\/span> : value/);
   assert.match(source, /<q>because to her, everyone matters—especially those who are struggling\.<\/q>/);
+});
+
+test('homepage additional hostile excerpts remain visible but excluded from Google snippets', () => {
+  const source = read(files[0]);
+  const excerpts = [
+    "her lore is also a bit of a mess ACCIDENTALLY IMPLYING that she's ABUSING THE SOUL of one of skarner's people TO POWER HER CAREER which had to be fixed with a HASTY RETCON",
+    'TO POWER HER CAREER',
+    "“ACCIDENTALLY IMPLYING that she's ABUSING THE SOUL of one of skarner's people TO POWER HER CAREER”",
+    'a sociopath'
+  ];
+  for (const excerpt of excerpts) assert.ok(source.includes('<span data-nosnippet="">' + excerpt + '</span>'), excerpt);
+  assert.match(source, /career-exploitation accusation at 15:29–15:35, contradicted by Riot's original biography and developer explanation/);
+  assert.doesNotMatch(source, /<meta[^>]+content="(?:nosnippet|noindex)/i);
 });
