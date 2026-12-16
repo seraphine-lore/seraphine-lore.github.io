@@ -103,3 +103,32 @@ test('generated YouTube evidence index foregrounds the complete research sample 
   assert.match(index, /17 videos\. 8,211,050 views\. Six years of Seraphine lore misinformation/);
   for (const slug of ['seraphine-player-abuse', 'seraphine-misogyny', 'seraphine-parasocial-hatred', 'seraphine-child-safeguarding']) assert.ok(index.includes('](/' + slug + '/)'));
 });
+
+
+test('human-impact header labels distinguish real harassment from a fictional character', () => {
+  const misogyny = prioritySlugs.indexOf('seraphine-misogyny');
+  const parasocial = prioritySlugs.indexOf('seraphine-parasocial-hatred');
+  assert.equal(priorityLabels['en-GB'][misogyny], 'Community MISOGYNY\nReal females harassed');
+  assert.equal(priorityLabels['en-GB'][parasocial], 'PARASOCIAL HATRED\ntowards Fictional teenage girl');
+  for (const labels of Object.values(priorityLabels)) {
+    assert.ok(labels[misogyny].includes('\n'));
+    assert.ok(labels[parasocial].includes('\n'));
+  }
+  assert.match(read('src/components/ResearchQuickLinks.astro'), /\.research-priority-label \{ white-space: pre-line; \}/);
+  assert.match(read('src/layouts/ReportLayout.astro'), /frontmatter\.heroSubtitle \?\? 'The Truth Is Never What It Seems'/);
+});
+
+test('misogyny and parasocial hatred introductions retain source-linked engagement evidence', () => {
+  const research = read('src/data/research.ts');
+  const start = research.indexOf('"slug": "seraphine-misogyny"');
+  const finish = research.indexOf('"slug": "seraphine-ai-misinformation"', start);
+  assert.ok(start >= 0 && finish > start);
+  const misogyny = research.slice(start, finish);
+  const parasocial = read('src/pages/seraphine-parasocial-hatred.md');
+  assert.match(parasocial, /heroSubtitle: "SIX YEARS\. MILLIONS OF VIEWS\. REAL VICTIMS\."/);
+  for (const content of [misogyny, parasocial]) {
+    for (const value of ['8,211,050','5,739,260','912,333','0.658%','6.29','414,000','263,300','61,000','29.2K','915','115,907','4,710','544 likes']) assert.ok(content.includes(value), value);
+    for (const slug of ['seraphine-vs-2xko','october-2026-source-provenance','seraphine-it-that-sings-skarner-custom-skin','firstrespawn-what-if-you-were-born-as-seraphine','clan-ferros-genocide']) assert.ok(content.includes('/' + slug + '/'), slug);
+  }
+  assert.match(parasocial, /10\.1093\/joc\/jqaa034/);
+});

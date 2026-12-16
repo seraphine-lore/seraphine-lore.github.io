@@ -2,6 +2,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-16 — Misogyny and parasocial hatred
+
+- Distinguish real females subjected to harassment from parasocial hatred towards a fictional teenage girl in the navigation, with two-line labels across eleven languages.
+- Expand both articles with the 2XKO comparison, October 2026 controversy revival, academic retrospective, horror artwork and custom-skin engagement, and the 544-like false family-killing comment beneath FirstRespawn's fair lore retelling.
+- Replace the parasocial-hatred page's generic hero subtitle with its evidence-led introduction. Retain academic references, historical evidence, canonical routes and targeted snippet protections.
+
 ## 2026-12-16 — Header polish and YouTube evidence
 
 - Apply consistent gold navigation text and bordered research buttons, retaining the red horror-imagery treatment and accessible active-page indication.

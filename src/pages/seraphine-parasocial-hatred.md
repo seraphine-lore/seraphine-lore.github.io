@@ -1,19 +1,34 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Seraphine Parasocial Hatred — Anti-Fandom, Online Hostility and Player Harassment"
-h1: "Seraphine Parasocial Hatred"
-description: "Explore negative parasocial relationships, anti-fandom and the distinction between criticism of Seraphine and hostility towards real League of Legends players, with research and historical evidence."
+title: "Seraphine Parasocial Hatred — Six Years of Obsession with a Fictional Teenage Girl"
+h1: "Seraphine Parasocial Hatred — Six Years of Obsession with a Fictional Teenage Girl"
+heroSubtitle: "SIX YEARS. MILLIONS OF VIEWS. REAL VICTIMS."
+description: "8,211,050 sampled YouTube views, six years of Seraphine parasocial hatred, horror imagery, attention farming, recurring misinformation and real player harassment."
 ---
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
 ## When dislike becomes a recurring source of entertainment
 
-Why does a fictional musician introduced to League of Legends in October 2020 still appear in controversy-associated artwork and discussions more than six years later? The persistence of particular themes is worth investigating without confusing every negative opinion with hatred.
+**SIX YEARS OF PARASOCIAL HATRED TOWARDS A FICTIONAL FEMININE TEENAGE GIRL.**
 
-A player is entitled to dislike Seraphine's design, writing, marketing or gameplay. They are equally entitled to enjoy her. Neither preference confers moral superiority over another player. **Disliking a fictional champion does not entitle anyone to mistreat the human being playing her.**
+**17 VIDEOS. SIX CREATORS. 8,211,050 CUMULATIVE YOUTUBE VIEWS.** Riot published her original developer explanation on 12 October 2020: EMPATHY, SONG and HEALING. The evidence was there before the hate train. The irony? Influencers criticised Riot's exploitation of parasocial relationships whilst generating millions of views from controversy surrounding the same fictional character.
 
-Negative parasocial relationships and anti-fandom provide frameworks for examining recurring hostility. The [Seraphine player abuse study](/seraphine-player-abuse/) contains the chronological evidence.
+- **ATTENTION FARMING:** [Seraphine vs 2XKO](/seraphine-vs-2xko/). ONE optional, feminine champion, 1 of 152 — 0.658% of the launch-era roster. 5,739,260 views across 12 videos about her 2020 controversy versus 912,333 views across 14 videos about an ENTIRE standalone Riot Games product reaching the end of active development: **6.29× as many sampled views** (29 November 2026; the original Seraphine sample has had longer to accumulate views).
+- **OCTOBER 2026 CONTROVERSY REVIVAL:** [X discussion evidence](/october-2026-source-provenance/) — the 21 October discussion criticising misinformation and endorsing T B Skyen's analysis displayed 414,000 views and 1,200 likes on 4 December. The 22 October esports commentary displayed 263,300 views, 14,000 likes, 545 reposts, 87 replies and 866 bookmarks on 5 December. The [11 October academic retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) reused historical influencer clips and Reddit interpretations and displayed approximately 61,000 views and 1,300 likes on 29 November.
+- **HORROR IMAGERY & DISMEMBERMENT:** The [June 2021 artwork](/seraphine-is-so-pretty/) displayed a 29.2K Reddit score, 915 comments, five crossposts and 38 views in the preceding seven days on 2 December 2026. Five years and five months later, its imagery returned through the [12 November 2026 custom skin](/seraphine-it-that-sings-skarner-custom-skin/). The creator identified the artwork as a principal reference on 16 November. The custom-skin Reddit post displayed a +517 score and 38 comments on 2 December.
+- **CROSS-PLATFORM AMPLIFICATION:** The 23 November X showcase displayed 115,907 views, 1,453 likes, 113 reposts, 21 quotes and 15 replies on 2 December. The Instagram showcase displayed 3,262 likes, 62 comments, 95 reposts, **4,710 shares** and 340 saves. [Archived platform evidence](/OSINT/community-culture/manifest.json).
+- **FAKE NEWS — DECEMBER 2026:** [FirstRespawn](/firstrespawn-what-if-you-were-born-as-seraphine/) fairly retold Riot's official biography on 25 November. On 15 December, the video displayed 7,600 likes, 72 comments, 319 reposts and 1,830 shares. The prominently displayed comment repeating the false accusation that <span data-nosnippet="">Seraphine killed Skarner's family</span> received **544 likes**. [Clan Ferros harvested Brackern crystals](/clan-ferros-genocide/) generations before Seraphine was even born. Skarner's original biography identifies human crystal thieves as the perpetrators.
+
+**ARGUMENTUM AD POPULUM. CONFIRMATION BIAS. NEGATIVE BANDWAGON FARMING.**
+
+Six years of engagement surrounding a fictional teenage girl. Meanwhile, real females experience sexual harassment and misogyny for simply enjoying or playing the character. See the [player abuse study](/seraphine-player-abuse/) and [community misogyny evidence](/seraphine-misogyny/).
+
+**The fictional girl never existed. The players experiencing sexual harassment and misogyny do.**
+
+**HATRED LEFT UNCHECKED.**
+
+A player is entitled to dislike Seraphine's design, writing, marketing or gameplay. They are equally entitled to enjoy her. **Disliking a fictional champion does not entitle anyone to mistreat the human being playing her.**
 
 ## What is negative parasocial attachment?
 

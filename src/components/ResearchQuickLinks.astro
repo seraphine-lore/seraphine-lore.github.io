@@ -74,7 +74,7 @@ const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => gro
   <nav class="research-quick-links research-quick-links--header" aria-label={heading}>
     <ul class="research-priority-list">
       {prioritySlugs.map((slug, index) => locale === 'en-GB' && englishPrimarySlugs.includes(slug) ? null : (
-        <li class:list={[wideSlugs.includes(slug) && 'research-wide-link']}><a class:list={[slug === 'seraphine-it-that-sings-skarner-custom-skin' && 'research-horror-link']} href={root + slug + '/'} hreflang="en-GB" lang={locale} target="_self" aria-current={activePath === root + slug + '/' ? 'page' : undefined}>{linkLabels[index]}{locale !== 'en-GB' ? ' (EN)' : ''}</a></li>
+        <li class:list={[wideSlugs.includes(slug) && 'research-wide-link']}><a class:list={[slug === 'seraphine-it-that-sings-skarner-custom-skin' && 'research-horror-link']} href={root + slug + '/'} hreflang="en-GB" lang={locale} target="_self" aria-current={activePath === root + slug + '/' ? 'page' : undefined}><span class="research-priority-label">{linkLabels[index]}{locale !== 'en-GB' ? ' (EN)' : ''}</span></a></li>
       ))}
     </ul>
   </nav>
@@ -150,6 +150,7 @@ const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => gro
     font-weight: 600; max-width: 100%; border: 1px solid var(--gold);
     border-radius: .3rem; color: var(--gold-pale); text-decoration: none;
   }
+  .research-priority-label { white-space: pre-line; }
   .research-priority-list a:hover { background: var(--panel-2); color: var(--gold-pale); }
   .research-priority-list a[aria-current="page"] { background: var(--panel-2); box-shadow: inset 0 0 0 1px var(--gold); color: var(--gold-pale); }
   .research-priority-list a.research-horror-link { border-color: var(--gold); border-radius: .3rem; padding: .45rem .65rem; color: #fff; }

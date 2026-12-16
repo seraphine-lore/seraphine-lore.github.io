@@ -12,7 +12,7 @@ type TocEntry = { label: string; heading: string };
 type TocGroup = { title: string; note?: string; links: TocEntry[] };
 
 const { frontmatter, headings = [] } = Astro.props as {
-  frontmatter: { title: string; h1?: string; description: string; featuredImage?: { src: string; alt: string; caption?: string } };
+  frontmatter: { title: string; h1?: string; description: string; heroSubtitle?: string; featuredImage?: { src: string; alt: string; caption?: string } };
   headings?: ReportHeading[];
 };
 
@@ -111,7 +111,7 @@ const sections = tocGroups.map((group, index) => ({
     <div class="container narrow">
       <p class="eyebrow">HUNTTHETRUTH · RIOT’S OFFICIAL LORE OMITTED FROM INFLUENCER NARRATIVES</p>
       <h1>{frontmatter.h1 ?? frontmatter.title}</h1>
-      <p>The Truth Is Never What It Seems</p>
+      <p>{frontmatter.heroSubtitle ?? 'The Truth Is Never What It Seems'}</p>
       <FeaturedImage image={frontmatter.featuredImage} />
     </div>
   </header>
