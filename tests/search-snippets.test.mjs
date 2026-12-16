@@ -48,3 +48,21 @@ test('homepage additional hostile excerpts remain visible but excluded from Goog
   assert.match(source, /career-exploitation accusation at 15:29–15:35, contradicted by Riot's original biography and developer explanation/);
   assert.doesNotMatch(source, /<meta[^>]+content="(?:nosnippet|noindex)/i);
 });
+
+test('Skarner family fact-check uses a direct negative answer and protects every reproduced false assertion', () => {
+  const source = read('src/pages/seraphine-killed-skarners-family.md');
+  assert.match(source, /title: "Did Seraphine Kill Skarner's Family\? — No:/);
+  assert.match(source, /description: "No\. Seraphine did not kill Skarner's family or the Brackern\. Skarner's 2016 biography identifies human crystal thieves as the attackers\./);
+  const claims = [
+    "Seraphine killed Skarner's family.",
+    "Seraphine killed the entire Brackern species.",
+    "Seraphine personally extracted the crystal from a living Brackern.",
+    "Seraphine could simply free the Brackern but chose not to.",
+    "Seraphine has no concern for Skarner's people.",
+    "when Seraphine killed Skarner's family"
+  ];
+  for (const claim of claims) assert.ok(source.includes('<span data-nosnippet="">' + claim + '</span>'), claim);
+  assert.equal((source.match(/data-nosnippet/g) ?? []).length, 6);
+  assert.match(source, /## No\. The original lore identifies the perpetrators\./);
+  assert.match(source, /displays 544 likes/);
+});

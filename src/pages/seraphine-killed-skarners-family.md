@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Did Seraphine Kill Skarner's Family? — No: Read the Original Lore"
 h1: "Did Seraphine Kill Skarner's Family?"
-description: "Did Seraphine kill Skarner's family or the Brackern? Compare Skarner's 2016 biography and Dreamsong with Riot's October 2020 Champion Insights, original Seraphine lore and subsequent revisions."
+description: "No. Seraphine did not kill Skarner's family or the Brackern. Skarner's 2016 biography identifies human crystal thieves as the attackers. Read Riot's original lore."
 ---
 
 **#JusticeForSkarnerPhine · #nightmareELEGY**
@@ -64,7 +64,7 @@ A popular interpretation is still an interpretation. If the original biography i
 
 FirstRespawn's Instagram fan video, [What if you were born as Seraphine?](/firstrespawn-what-if-you-were-born-as-seraphine/), explicitly credits Riot's official Universe biography. Screenshots captured on 15 December 2026 at 14:55–14:56 show 7,600 likes, 72 comments, 319 reposts and 1,830 shares.
 
-A comment asking when Seraphine killed Skarner's family displays 544 likes. The original 2016 Skarner biography identifies human crystal thieves as the attackers. The comment repeats a false premise absent from the official biography.
+A comment asking <span data-nosnippet="">when Seraphine killed Skarner's family</span> displays 544 likes. The original 2016 Skarner biography identifies human crystal thieves as the attackers. The comment repeats a false premise absent from the official biography.
 
 **ARGUMENTUM AD POPULUM — 544 likes do not turn a false accusation into canon.** Credit to FirstRespawn for citing the official lore. The comment is distinct from the creator's own account.
 
