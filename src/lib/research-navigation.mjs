@@ -3,7 +3,7 @@ export const prioritySlugs = [
   'seraphine-player-abuse', 'seraphine-misogyny', 'seraphine-parasocial-hatred',
   'seraphine-child-safeguarding', 'seraphine-attention-farming', 'seraphine-youtube',
   'seraphine-lore-misinformation-six-years-later', 'seraphine-fact-check',
-  'seraphine-it-that-sings-skarner-custom-skin', 'seraphine-vs-2xko', 'research', 'seraphine-lore-misinformation-investigation'
+  'seraphine-it-that-sings-skarner-custom-skin', 'seraphine-vs-2xko', 'research', 'clan-ferros-genocide', 'seraphine-lore-misinformation-investigation'
 ];
 export const priorityLabels = {
   "en-GB": [
@@ -18,6 +18,7 @@ export const priorityLabels = {
     "Horror imagery & dismemberment",
     "Seraphine vs 2XKO — ONE optional, girly, feminine champion (0.658% of the launch-era roster) vs an ENTIRE standalone game — 5.74M vs 912K views (6.29×)",
     "All research",
+    "CLAN FERROS — THE BRACKERN GENOCIDE",
     "Full investigation"
   ],
   "ko-KR": [
@@ -32,6 +33,7 @@ export const priorityLabels = {
     "공포 이미지와 신체 절단",
     "세라핀 vs 2XKO — 여성스러운 선택형 챔피언 한 명(출시 당시 0.658%) vs 게임 전체 · 574만 vs 91.2만 조회수 (6.29배)",
     "전체 조사 자료",
+    "페로스 가문 — 브래컨 집단학살",
     "전체 조사"
   ],
   "fr-FR": [
@@ -46,6 +48,7 @@ export const priorityLabels = {
     "Imagerie horrifique et démembrement",
     "Seraphine vs 2XKO — UNE championne féminine facultative (0,658 % des champions au lancement) vs un jeu ENTIER · 5,74 M vs 912 k vues (×6,29)",
     "Toutes les recherches",
+    "CLAN FERROS — LE GÉNOCIDE DES BRACKERNS",
     "Enquête complète"
   ],
   "pl-PL": [
@@ -60,6 +63,7 @@ export const priorityLabels = {
     "Obrazy grozy i rozczłonkowanie",
     "Seraphine vs 2XKO — JEDNA opcjonalna, dziewczęca bohaterka (0,658% bohaterów w dniu premiery) vs CAŁA gra · 5,74 mln vs 912 tys. wyświetleń (6,29×)",
     "Wszystkie badania",
+    "KLAN FERROS — LUDOBÓJSTWO BRACKERNÓW",
     "Pełne dochodzenie"
   ],
   "de-DE": [
@@ -74,6 +78,7 @@ export const priorityLabels = {
     "Horror-Bilder und Zerstückelung",
     "Seraphine vs. 2XKO — EINE optionale, feminine Championin (0,658 % des Kaders bei Veröffentlichung) vs ein GANZES Spiel · 5,74 Mio. vs. 912 Tsd. Aufrufe (6,29×)",
     "Alle Untersuchungen",
+    "CLAN FERROS — DER VÖLKERMORD AN DEN BRACKERN",
     "Vollständige Untersuchung"
   ],
   "zh-CN": [
@@ -88,6 +93,7 @@ export const priorityLabels = {
     "恐怖图像与肢解",
     "萨勒芬妮与 2XKO — 一名可选的女性化英雄（发布时英雄阵容的0.658%）vs 整款游戏 · 574万 vs 91.2万观看量（6.29倍）",
     "全部研究",
+    "菲罗斯家族——壳人族种族灭绝",
     "完整调查"
   ],
   "tr-TR": [
@@ -102,6 +108,7 @@ export const priorityLabels = {
     "Korku görselleri ve parçalama",
     "Seraphine ve 2XKO — TEK isteğe bağlı, feminen şampiyon (çıkış dönemindeki kadronun %0,658’i) vs bütün bir oyun · 5,74 milyon vs 912 bin izlenme (6,29 kat)",
     "Tüm araştırmalar",
+    "FERROS HANESİ — BRACKERN SOYKIRIMI",
     "Tam inceleme"
   ],
   "es": [
@@ -116,6 +123,7 @@ export const priorityLabels = {
     "Imágenes de terror y desmembramiento",
     "Seraphine vs. 2XKO — UNA campeona femenina opcional (0,658 % del plantel en su lanzamiento) vs un juego ENTERO · 5,74 M vs 912 mil visualizaciones (6,29×)",
     "Toda la investigación",
+    "CLAN FERROS — EL GENOCIDIO DE LOS BRACKERN",
     "Investigación completa"
   ],
   "pt-BR": [
@@ -130,6 +138,7 @@ export const priorityLabels = {
     "Imagens de horror e desmembramento",
     "Seraphine vs. 2XKO — UMA campeã feminina opcional (0,658% dos campeões no lançamento) vs um jogo INTEIRO · 5,74 mi vs 912 mil visualizações (6,29×)",
     "Todas as pesquisas",
+    "CLÃ FERROS — O GENOCÍDIO DOS BRACKERN",
     "Investigação completa"
   ],
   "vi-VN": [
@@ -144,6 +153,7 @@ export const priorityLabels = {
     "Hình ảnh kinh dị và phân thây",
     "Seraphine và 2XKO — MỘT tướng nữ tính tuỳ chọn (0,658% số tướng khi ra mắt) vs cả một trò chơi · 5,74 triệu vs 912 nghìn lượt xem (6,29 lần)",
     "Toàn bộ nghiên cứu",
+    "GIA TỘC FERROS — CUỘC DIỆT CHỦNG BRACKERN",
     "Toàn bộ cuộc điều tra"
   ],
   "zh-TW": [
@@ -158,6 +168,7 @@ export const priorityLabels = {
     "恐怖圖像與肢解",
     "瑟菈紛與 2XKO — 一名可選的女性化英雄（推出時英雄陣容的0.658%）vs 整款遊戲 · 574萬 vs 91.2萬觀看次數（6.29倍）",
     "全部研究",
+    "菲羅斯家族——水晶蠍族種族滅絕",
     "完整調查"
   ]
 };

@@ -83,3 +83,23 @@ test('all locales retain the comparison statistics and master evidence destinati
   assert.match(comparisonLabel, /5\.74M vs 912K views \(6\.29×\)/);
   assert.match(influencerEvidenceLabel, /COMPLICITY — evidence/);
 });
+
+test('research buttons share a border and an accessible active state in every locale', () => {
+  const quick = read('src/components/ResearchQuickLinks.astro');
+  assert.match(quick, /\.research-priority-list a \{[^}]*min-height: 44px;[^}]*border: 1px solid var\(--gold\);/);
+  assert.match(quick, /\.research-priority-list a\[aria-current="page"\] \{ background:/);
+  assert.match(quick, /\.research-priority-list a\.research-horror-link \{ border-color: var\(--gold\)/);
+  assert.match(read('src/styles/global.css'), /\.topnav a,\.topnav a:visited,\.topnav a:hover,\.topnav a:active\{color:var\(--gold-pale\)\}/);
+  assert.match(read('src/layouts/SiteLayout.astro'), /Original lore — 12 October 2020/);
+  assert.equal(prioritySlugs[prioritySlugs.indexOf('research') + 1], 'clan-ferros-genocide');
+  assert.match(priorityLabels['en-GB'][prioritySlugs.indexOf('clan-ferros-genocide')], /CLAN FERROS — THE BRACKERN GENOCIDE/);
+});
+
+test('generated YouTube evidence index foregrounds the complete research sample and human impact', () => {
+  if (!files.includes('seraphine-youtube.md')) return;
+  const index = read('src/pages/seraphine-youtube.md');
+  assert.match(index, /Six Years of Misinformation, Influencer Complicity & Attention Farming/);
+  assert.match(index, /17 VIDEOS\. SIX CREATORS\. 8,211,050 CUMULATIVE VIEWS\. EIGHT EVIDENCE PILLARS\. 136 VIDEO–SOURCE CLASSIFICATIONS\./);
+  assert.match(index, /17 videos\. 8,211,050 views\. Six years of Seraphine lore misinformation/);
+  for (const slug of ['seraphine-player-abuse', 'seraphine-misogyny', 'seraphine-parasocial-hatred', 'seraphine-child-safeguarding']) assert.ok(index.includes('](/' + slug + '/)'));
+});

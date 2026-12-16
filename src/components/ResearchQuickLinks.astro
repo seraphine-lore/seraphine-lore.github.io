@@ -67,14 +67,14 @@ const activePath = Astro.url.pathname.replace(/\/?$/, '/');
 const linkLabels = priorityLabels[locale as keyof typeof priorityLabels] ?? priorityLabels['en-GB'];
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const comparison = linkLabels[prioritySlugs.indexOf('seraphine-vs-2xko')];
-const wideSlugs = ['seraphine-youtube', 'seraphine-vs-2xko'];
+const wideSlugs = ['seraphine-youtube', 'seraphine-vs-2xko', 'seraphine-lore-misinformation-investigation'];
 const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => group.id === id)!).filter(group => locale !== 'en-GB' || ['corrections', 'evidence', 'music', 'gameplay', 'wild-rift'].includes(group.id));
 ---
 {placement === 'header' ? (
   <nav class="research-quick-links research-quick-links--header" aria-label={heading}>
     <ul class="research-priority-list">
       {prioritySlugs.map((slug, index) => locale === 'en-GB' && englishPrimarySlugs.includes(slug) ? null : (
-        <li class:list={[wideSlugs.includes(slug) && 'research-wide-link']}><a class:list={[slug === 'seraphine-it-that-sings-skarner-custom-skin' && 'research-horror-link', (index < 4 || englishPrimarySlugs.includes(slug) || slug === 'seraphine-vs-2xko') && 'research-impact-link']} href={root + slug + '/'} hreflang="en-GB" lang={locale} target="_self" aria-current={activePath === root + slug + '/' ? 'page' : undefined}>{linkLabels[index]}{locale !== 'en-GB' ? ' (EN)' : ''}</a></li>
+        <li class:list={[wideSlugs.includes(slug) && 'research-wide-link']}><a class:list={[slug === 'seraphine-it-that-sings-skarner-custom-skin' && 'research-horror-link']} href={root + slug + '/'} hreflang="en-GB" lang={locale} target="_self" aria-current={activePath === root + slug + '/' ? 'page' : undefined}>{linkLabels[index]}{locale !== 'en-GB' ? ' (EN)' : ''}</a></li>
       ))}
     </ul>
   </nav>
@@ -143,11 +143,17 @@ const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => gro
   .research-quick-links a.research-horror-link:hover { background: #a32a38; color: #fff; }
   .research-quick-links a.research-horror-link:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
   .research-priority-list { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .6rem; padding: 0; margin: 0; width: 100%; }
-  .research-priority-list li { min-width: 0; max-width: 100%; }
-  .research-priority-list a { min-height: 44px; padding: .45rem .65rem; font-size: .88rem; font-weight: 600; max-width: 100%; }
-  .research-priority-list .research-horror-link { min-height: 44px; display: flex; align-items: center; }
-  .research-priority-list .research-impact-link { border: 1px solid var(--gold); border-radius: .3rem; }
-  .research-quick-links a[aria-current="page"] { text-decoration-thickness: 3px; }
+  .research-priority-list li { display: flex; min-width: 0; max-width: 100%; }
+  .research-priority-list a {
+    display: flex; flex: 1; justify-content: center; align-items: center;
+    min-height: 44px; padding: .45rem .65rem; font-size: .88rem;
+    font-weight: 600; max-width: 100%; border: 1px solid var(--gold);
+    border-radius: .3rem; color: var(--gold-pale); text-decoration: none;
+  }
+  .research-priority-list a:hover { background: var(--panel-2); color: var(--gold-pale); }
+  .research-priority-list a[aria-current="page"] { background: var(--panel-2); box-shadow: inset 0 0 0 1px var(--gold); color: var(--gold-pale); }
+  .research-priority-list a.research-horror-link { border-color: var(--gold); border-radius: .3rem; padding: .45rem .65rem; color: #fff; }
+  .research-priority-list a.research-horror-link[aria-current="page"] { background: #a32a38; color: #fff; }
   .research-footer-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); width: min(1170px, 100%); gap: 1rem; text-align: start; }
   .research-footer-group { display: flex; flex-direction: column; gap: .25rem; min-width: 0; }
   .research-footer-group .research-group-title { font-weight: 700; }
@@ -156,7 +162,7 @@ const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => gro
     .research-quick-links { gap: .45rem .85rem; padding: .55rem .75rem; }
     .research-quick-links a { font-size: .82rem; }
     .research-priority-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .research-priority-list a { width: 100%; justify-content: center; padding: .3rem .45rem; line-height: 1.35; }
+    .research-priority-list a, .research-priority-list a.research-horror-link { width: 100%; justify-content: center; padding: .3rem .45rem; line-height: 1.35; }
     .research-priority-list .research-wide-link { grid-column: 1 / -1; }
   }
 </style>

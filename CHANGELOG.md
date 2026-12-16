@@ -2,6 +2,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-16 — Header polish and YouTube evidence
+
+- Apply consistent gold navigation text and bordered research buttons, retaining the red horror-imagery treatment and accessible active-page indication.
+- Date the original lore navigation to 12 October 2020 and place the Clan Ferros genocide article beside All research, with labels in all eleven languages.
+- Lead the YouTube evidence index with 17 videos, six creators, 8,211,050 cumulative views, eight evidence pillars and 136 video–source classifications, alongside the real-player safeguarding research. Preserve the evidence register and its original statistics.
+
 ## 2026-12-16 — Search snippet integrity
 
 - Lead the character and Brackern fact-check descriptions with their answers; retain the original video title in the evidence register.

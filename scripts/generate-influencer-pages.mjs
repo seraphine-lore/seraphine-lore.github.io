@@ -224,8 +224,13 @@ const sampled=videos.filter(v=>v.sample);
 const sampleTotal=sampled.reduce((sum,v)=>sum+v.views,0);
 const initial=sampled.filter(v=>v.published.startsWith('2020'));
 const initialTotal=initial.reduce((sum,v)=>sum+v.views,0);
+const indexTitle = 'Seraphine YouTube — Six Years of Misinformation, Influencer Complicity & Attention Farming';
+const indexDescription = videos.length+' videos. '+sampleTotal.toLocaleString('en-GB')+' views. Six years of Seraphine lore misinformation, omitted Riot evidence, attention farming and documented player harassment.';
 const indexBody=[
-  'A chronological reference map of the YouTube videos examined in HUNTtheTRUTH. Each title links to our own timestamped evidence and primary-source comparison, not to the original YouTube upload. Commercial criticism, lore claims, subsequent revision reviews and later source propagation are distinguished.',
+  '**'+videos.length+' VIDEOS. SIX CREATORS. '+sampleTotal.toLocaleString('en-GB')+' CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. '+videos.length*8+' VIDEO–SOURCE CLASSIFICATIONS.**',
+  "Timestamped cross-examinations documenting omitted primary sources, contradictory lore claims, selective presentation, influencer amplification and commercial incentives. The influencers' own public statements expose the irony: acknowledgements of hatred, slurs and violent insults whilst misinformation surrounding a fictional teenage girl continued to spread.",
+  '**[REAL PLAYERS. SEXUAL HARASSMENT.](/seraphine-player-abuse/) [MISOGYNY.](/seraphine-misogyny/) [PARASOCIAL HATRED.](/seraphine-parasocial-hatred/) [MINORS.](/seraphine-child-safeguarding/)**',
+  'Each video title links to our timestamped cross-examination, with the original upload and primary sources. The evidence separates commercial criticism, lore claims, revision reviews and downstream propagation.',
   '**'+videos.length+' examined videos · '+sampled.length+' in the quantified audience sample · approximately '+sampleTotal.toLocaleString('en-GB')+' cumulative views.** The original '+initial.length+'-video 2020 sample accounts for approximately '+initialTotal.toLocaleString('en-GB')+' views.',
   ...groups.map(([heading,items])=>'## '+heading+'\n\n'+[
     '| Published | Creator | Video and examination | Recorded views | Evidence focus |',
@@ -239,9 +244,9 @@ const indexBody=[
 ].join('\n\n');
 writeMarkdown(indexSlug,{
   layout:'../layouts/InfluencerLayout.astro',
-  title:'Seraphine YouTube: Video Evidence and Lore Misinformation',
-  h1:'Seraphine YouTube: Video Evidence and Lore Misinformation',
-  description:'A chronological index of the YouTube videos examined in the Seraphine lore investigation, with individual video titles, recorded audience figures and primary-source cross-examinations.',
+  title:indexTitle,
+  h1:indexTitle,
+  description:indexDescription,
   name:'YouTube evidence',
   evidenceKind:'video-index',
   breadcrumbLabel:'YouTube evidence',
