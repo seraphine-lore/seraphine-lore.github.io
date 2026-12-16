@@ -19,6 +19,18 @@ This comparison examines the consistency of arguments about fictional conduct. I
 
 Riot's [original Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) describes the family's accumulation of wealth through the extraction of Brackern crystals. It identifies the finite supply of those resources as an incentive to develop synthetic alternatives, and describes the coercive means used to preserve the family's monopoly. The [contemporary 2016 archive](https://www.surrenderat20.net/2016/11/piltover-story-page.html) preserves an early version of that account.
 
+### Historical chronology — the genocidal exploitation of the Brackern
+
+| Event | Original source and chronology |
+| --- | --- |
+| Early crystal harvesting | Camille's great-great-aunt Elicia Ferros discovered the Brackern during the clan's early expeditions. Clan Ferros accumulated its wealth from their crystals. [2016 biography archive](https://www.surrenderat20.net/2016/11/piltover-story-page.html) |
+| Raid on the sleeping Brackern | Riot's [12 May 2016 Skarner biography](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) describes human crystal thieves stealing life stones, killing members of the species and leaving surviving kin in distress. It does not name the individual raiders or give the raid an exact AN date. |
+| 916 AN — Camille's birth | [Historical Wiki chronology](https://leagueoflegends.fandom.com/wiki/Camille). The original biography places the family's accumulated wealth before Camille's birth. |
+| 979 AN — Seraphine's birth | [Historical Wiki chronology](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine). Seraphine was born **63 years after Camille**, and generations after Clan Ferros began harvesting Brackern crystals. |
+| 12 October 2020 — publication of Champion Insights | [Riot's original developer explanation](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) describes the trapped souls, her ability to hear their SONG and her empathy. |
+
+**Historical responsibility:** The Brackern mass killing and genocidal exploitation belong to the history of crystal theft and the extractive industry that enriched Clan Ferros. Seraphine was born generations later. The two original biographies establish the institutional role and the conduct of the human crystal thieves; the exact date of Elicia's expedition and her personal involvement in the specific raid are not stated. The 63-year interval compares the Wiki's birth dates, not a dated raid.
+
 Camille becomes an operative protecting the family's interests and receives Hextech augmentation. This places her in a very different institutional position from Seraphine, a performer whose ability to hear the crystals is unusual. Family responsibility and personal responsibility must still be distinguished: Camille is not automatically responsible for every act of an ancestor, and the precise origin of each individual Hextech component should not be assumed.
 
 Now compare Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) of 12 October 2020. Its explanation connects her empathy, musical perception and the crystal that helps her manage her ability. It addresses her inability to save the trapped Brackern rather than portraying her as their original captor.

@@ -6,6 +6,7 @@ import { buildStructuredData, serializeStructuredData } from '../lib/structured-
 import AllLinksNewTab from '../components/AllLinksNewTab.astro';
 import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
+import BrackernHistoricalContext from '../components/BrackernHistoricalContext.astro';
 import InvestigationUpdate from '../components/InvestigationUpdate.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
 import { hreflangAlternates } from '../lib/locales.mjs';
@@ -79,6 +80,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
       <article class="container narrow article-body pt-content">
         <slot />
       </article>
+      <BrackernHistoricalContext locale="tr-TR" />
     </main>
     <footer class="footer">
       <div class="container narrow">

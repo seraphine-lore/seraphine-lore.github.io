@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Did Seraphine Kill Skarner's Family? — No: Read the Original Lore"
 h1: "Did Seraphine Kill Skarner's Family?"
-description: "No. Seraphine did not kill Skarner's family or the Brackern. Skarner's 2016 biography identifies human crystal thieves as the attackers. Read Riot's original lore."
+description: "No. Clan Ferros harvested Brackern crystals generations before Seraphine's birth in 979 AN. Skarner's original biography identifies human thieves as the attackers."
 ---
 
 **#JusticeForSkarnerPhine · #nightmareELEGY**
@@ -13,7 +13,7 @@ Seraphine is not depicted killing Skarner's family or exterminating the Brackern
 
 **Hearing the victims of a crime does not make someone the perpetrator.**
 
-There is a legitimate ethical question about her use of Hextech in the original setting. There is no justification for replacing that question with an invented account of who attacked Skarner's people.
+**Clan Ferros — generations before Seraphine's birth:** Riot's [2016 Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) ([contemporary archive](https://www.surrenderat20.net/2016/11/piltover-story-page.html)) identifies Brackern crystal harvesting as the source of much of Clan Ferros's fortune and names Camille's great-great-aunt Elicia in the earlier account. Clan Ferros was already wealthy when Camille was born. The historical Wiki chronology dates [Camille's birth to 916 AN](https://leagueoflegends.fandom.com/wiki/Camille) and [Seraphine's birth to 979 AN](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine) — 63 years apart. The genocidal exploitation of the Brackern predates Seraphine's birth by generations. Riot's [2016 Skarner biography](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) identifies human crystal thieves as the perpetrators of the raid. See the [historical responsibility and chronology](/seraphine-double-standards/).
 
 ## 2016 — who actually attacked the Brackern?
 
@@ -21,7 +21,7 @@ The original [Skarner biography and Dreamsong, preserved in a contemporary archi
 
 The distinction between the death of a Brackern's physical body and the continued consciousness within its life stone is essential to this story. Treating every stolen crystal as an already extinguished consciousness loses the very reason Skarner is searching for them.
 
-The perpetrators of the raid are the thieves. The narrative does not identify Seraphine as one of them.
+The perpetrators of the raid are the human crystal thieves. Clan Ferros's earlier Brackern harvesting enriched Piltover's Hextech industry generations before Seraphine's birth.
 
 ## 12 October 2020 — the original developer explanation
 
@@ -74,7 +74,7 @@ Riot's [six historical biography revisions](/seraphine-lore-changes/) and subseq
 
 ## Verdict — did Seraphine kill the Brackern?
 
-No. The original lore identifies the human crystal thieves as responsible for the raid on Skarner's people. Seraphine's role is that of a later listener to Brackern song and a user of Hextech whose relationship with its consciousness raises separate ethical questions.
+No. The original lore identifies human crystal thieves as responsible for the raid on Skarner's people. Clan Ferros made its fortune from Brackern crystals before Camille's birth in 916 AN, decades before Seraphine was born in 979 AN. Seraphine came into an existing Hextech society and became a listener to Brackern SONG.
 
 **The accusation confuses the person hearing the suffering with the people who inflicted it. Read the original story before assigning responsibility.**
 

@@ -9,6 +9,7 @@ import { buildStructuredData, serializeStructuredData } from '../lib/structured-
 import AllLinksNewTab from '../components/AllLinksNewTab.astro';
 import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
+import BrackernHistoricalContext from '../components/BrackernHistoricalContext.astro';
 import { comparisonLabel, influencerEvidenceLabel } from '../lib/research-navigation.mjs';
 import InvestigationUpdate from '../components/InvestigationUpdate.astro';
 import SiteSearch from '../components/SiteSearch.astro';
@@ -121,6 +122,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
         </nav>
       )}
       <slot />
+      {pageType !== 'home' && !isNotFound && <BrackernHistoricalContext />}
     </main>
     <footer class="footer">
       <div class="footer-topline"></div>

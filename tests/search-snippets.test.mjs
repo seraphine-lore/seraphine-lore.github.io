@@ -52,7 +52,7 @@ test('homepage additional hostile excerpts remain visible but excluded from Goog
 test('Skarner family fact-check uses a direct negative answer and protects every reproduced false assertion', () => {
   const source = read('src/pages/seraphine-killed-skarners-family.md');
   assert.match(source, /title: "Did Seraphine Kill Skarner's Family\? — No:/);
-  assert.match(source, /description: "No\. Seraphine did not kill Skarner's family or the Brackern\. Skarner's 2016 biography identifies human crystal thieves as the attackers\./);
+  assert.match(source, /description: "No\. Clan Ferros harvested Brackern crystals generations before Seraphine's birth in 979 AN\. Skarner's original biography identifies human thieves as the attackers\./);
   const claims = [
     "Seraphine killed Skarner's family.",
     "Seraphine killed the entire Brackern species.",

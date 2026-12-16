@@ -137,6 +137,8 @@ Further background:
 
 ## Primary sources: what Riot actually published
 
+**Clan Ferros — generations before Seraphine's birth:** Riot's [2016 Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) ([contemporary archive](https://www.surrenderat20.net/2016/11/piltover-story-page.html)) identifies Brackern crystal harvesting as the source of much of Clan Ferros's fortune and names Camille's great-great-aunt Elicia in the earlier account. Clan Ferros was already wealthy when Camille was born. The historical Wiki chronology dates [Camille's birth to 916 AN](https://leagueoflegends.fandom.com/wiki/Camille) and [Seraphine's birth to 979 AN](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine) — 63 years apart. The genocidal exploitation of the Brackern predates Seraphine's birth by generations. Riot's [2016 Skarner biography](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) identifies human crystal thieves as the perpetrators of the raid. See the [historical responsibility and chronology](/seraphine-double-standards/).
+
 **12 October 2020 — [Riot, Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).** Riot opened by distinguishing the K/DA social-media character from the Runeterra singer. Its explanation then connected Seraphine's personality, magic, relationship with the Brackern and reason for singing. Read the [“SING Your Soul’s SONG” section](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) together rather than isolating the reference to Skarner's family.
 
 This entire initial lore despite literally being on the game’s official website was completely ignored despite being important context.

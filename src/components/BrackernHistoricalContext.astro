@@ -1,0 +1,74 @@
+---
+interface Props { locale?: string; }
+const { locale = 'en-GB' } = Astro.props;
+const translations: Record<string, string[]> = {
+  "en-GB": [
+    "CLAN FERROS — generations before Seraphine's birth",
+    "Clan Ferros accumulated its fortune through the exploitation of Brackern crystals. Skarner's original biography records the mass killing by human crystal thieves. The historical Wiki chronology dates Camille's birth to 916 AN and Seraphine's to 979 AN, 63 years apart. Clan Ferros was already wealthy at Camille's birth.",
+    "Original lore: historical responsibility and chronology"
+  ],
+  "zh-CN": [
+    "菲罗斯家族——早于萨勒芬妮出生数代",
+    "菲罗斯家族通过开采壳人族水晶积累了财富。斯卡纳的原始传记记载了人类水晶盗贼对壳人族的大规模杀戮。历史维基年表记载卡蜜尔出生于916 AN，萨勒芬妮出生于979 AN，相隔63年。卡蜜尔出生时，菲罗斯家族已十分富有。",
+    "原始背景故事：历史责任与年表（英文）"
+  ],
+  "zh-TW": [
+    "菲羅斯家族——早於瑟菈紛出生數代",
+    "菲羅斯家族透過開採水晶蠍族的水晶累積財富。史加納的原始傳記記載人類水晶盜賊對水晶蠍族的大規模殺戮。歷史維基年表記載卡蜜兒出生於916 AN，瑟菈紛出生於979 AN，相隔63年。卡蜜兒出生時，菲羅斯家族已十分富有。",
+    "原始背景故事：歷史責任與年表（英文）"
+  ],
+  "fr-FR": [
+    "CLAN FERROS — plusieurs générations avant la naissance de Seraphine",
+    "Le clan Ferros a bâti sa fortune en exploitant les cristaux des Brackerns. La biographie originale de Skarner décrit leur massacre par des voleurs de cristaux humains. La chronologie historique du Wiki situe la naissance de Camille en 916 AN et celle de Seraphine en 979 AN, soit 63 ans plus tard. Le clan Ferros était déjà riche à la naissance de Camille.",
+    "Lore original : responsabilités historiques et chronologie (EN)"
+  ],
+  "de-DE": [
+    "CLAN FERROS — Generationen vor Seraphines Geburt",
+    "Clan Ferros erlangte seinen Reichtum durch die Ausbeutung der Brackern-Kristalle. Skarners ursprüngliche Biografie beschreibt die Massentötung durch menschliche Kristalldiebe. Die historische Wiki-Chronologie datiert Camilles Geburt auf 916 AN und Seraphines Geburt auf 979 AN, 63 Jahre später. Clan Ferros war bereits bei Camilles Geburt reich.",
+    "Ursprüngliche Lore: historische Verantwortung und Chronologie (EN)"
+  ],
+  "ko-KR": [
+    "페로스 가문 — 세라핀의 탄생보다 여러 세대 이전",
+    "페로스 가문은 브래컨의 수정을 채취하여 부를 축적했다. 스카너의 원래 전기는 인간 수정 도둑에 의한 대규모 살육을 기록한다. 역사 위키 연표에 따르면 카밀은 916 AN, 세라핀은 979 AN에 태어났다. 두 출생 연도의 차이는 63년이며 카밀의 출생 당시 페로스 가문은 이미 부유했다.",
+    "원래 설정: 역사적 책임과 연표 (영어)"
+  ],
+  "pl-PL": [
+    "KLAN FERROS — pokolenia przed narodzinami Seraphine",
+    "Klan Ferros zgromadził majątek dzięki eksploatacji kryształów Brackernów. Pierwotna biografia Skarnera opisuje masowe zabijanie przez ludzkich złodziei kryształów. Historyczna chronologia Wiki podaje narodziny Camille w 916 AN, a Seraphine w 979 AN, 63 lata później. Klan Ferros był już bogaty w chwili narodzin Camille.",
+    "Pierwotna fabuła: odpowiedzialność historyczna i chronologia (EN)"
+  ],
+  "tr-TR": [
+    "FERROS HANESİ — Seraphine'in doğumundan nesiller önce",
+    "Ferros Hanesi servetini Brackern kristallerini sömürerek biriktirdi. Skarner'ın orijinal biyografisi insan kristal hırsızlarının gerçekleştirdiği toplu öldürmeyi anlatır. Tarihsel Wiki kronolojisine göre Camille 916 AN, Seraphine 979 AN yılında doğdu; aralarında 63 yıl vardır. Camille doğduğunda Ferros Hanesi zaten zengindi.",
+    "Orijinal hikâye: tarihsel sorumluluk ve kronoloji (EN)"
+  ],
+  "es": [
+    "CLAN FERROS — generaciones antes del nacimiento de Seraphine",
+    "El clan Ferros acumuló su fortuna explotando los cristales de los Brackern. La biografía original de Skarner describe la matanza perpetrada por ladrones humanos de cristales. La cronología histórica de la Wiki sitúa el nacimiento de Camille en 916 AN y el de Seraphine en 979 AN, 63 años después. El clan Ferros ya era rico al nacer Camille.",
+    "Historia original: responsabilidad histórica y cronología (EN)"
+  ],
+  "pt-BR": [
+    "CLÃ FERROS — gerações antes do nascimento de Seraphine",
+    "O clã Ferros acumulou sua fortuna explorando os cristais dos Brackern. A biografia original de Skarner descreve o massacre cometido por ladrões humanos de cristais. A cronologia histórica da Wiki situa o nascimento de Camille em 916 AN e o de Seraphine em 979 AN, 63 anos depois. O clã Ferros já era rico quando Camille nasceu.",
+    "História original: responsabilidade histórica e cronologia (EN)"
+  ],
+  "vi-VN": [
+    "GIA TỘC FERROS — nhiều thế hệ trước khi Seraphine ra đời",
+    "Gia tộc Ferros tích lũy tài sản nhờ khai thác tinh thể Brackern. Tiểu sử gốc của Skarner ghi lại vụ tàn sát do những kẻ trộm tinh thể là con người gây ra. Niên biểu lịch sử của Wiki ghi Camille sinh năm 916 AN và Seraphine sinh năm 979 AN, cách nhau 63 năm. Gia tộc Ferros đã giàu có khi Camille ra đời.",
+    "Cốt truyện gốc: trách nhiệm lịch sử và niên biểu (EN)"
+  ]
+};
+const [heading, text, link] = translations[locale] ?? translations['en-GB'];
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+---
+<aside class="container brackern-history" aria-label={heading} lang={locale}>
+  <p><strong>{heading}</strong></p>
+  <p>{text}</p>
+  <p><a href={root + 'seraphine-double-standards/'} hreflang="en-GB">{link}</a></p>
+</aside>
+<style>
+  .brackern-history { max-width: 900px; margin-block: 1.5rem; padding: .8rem 1rem; border-inline-start: 2px solid var(--gold); background: var(--panel); font-size: .86rem; }
+  .brackern-history p { margin: .3rem 0; line-height: 1.6; }
+  .brackern-history strong { color: var(--gold-pale); }
+  .brackern-history a { color: var(--gold-pale); text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
+</style>

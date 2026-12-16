@@ -7,6 +7,8 @@ description: "A dated chronology of Seraphine lore misinformation from Riot's or
 
 ## 2016–2020 — read the original lore
 
+**Clan Ferros — generations before Seraphine's birth:** Riot's [2016 Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) ([contemporary archive](https://www.surrenderat20.net/2016/11/piltover-story-page.html)) identifies Brackern crystal harvesting as the source of much of Clan Ferros's fortune and names Camille's great-great-aunt Elicia in the earlier account. Clan Ferros was already wealthy when Camille was born. The historical Wiki chronology dates [Camille's birth to 916 AN](https://leagueoflegends.fandom.com/wiki/Camille) and [Seraphine's birth to 979 AN](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine) — 63 years apart. The genocidal exploitation of the Brackern predates Seraphine's birth by generations. Riot's [2016 Skarner biography](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) identifies human crystal thieves as the perpetrators of the raid. See the [historical responsibility and chronology](/seraphine-double-standards/).
+
 Skarner's [2016 DreamSONG](/skarner-dreamsong/) establishes the struggle to communicate Brackern suffering. Riot's [Champion Insights: Seraphine — 12 October 2020](/seraphine-champion-insights/) explains her empathy, the Brackern's SONG and the distinction between inability to rescue the trapped souls and indifference. The [13 October biography](/seraphine-champion-biography/) establishes her motivations; the [six revisions of 29 October](/seraphine-lore-changes/) reinforce the elegy, her wish to hear the crystal and the importance of hearing those who struggle.
 
 **SING. HEAR. SONG. ELEGY.**

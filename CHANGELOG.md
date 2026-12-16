@@ -2,6 +2,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-16 — Clan Ferros and historical Brackern responsibility
+
+- Add the historical responsibility and chronology across all eleven document layouts, including the homepage and localised articles.
+- Expand the full investigation, Skarner family fact-check, Camille comparison, original lore, Brackern research, six-year misinformation chronology and README with Riot's original biographies and the historical Wiki birth dates: Camille 916 AN; Seraphine 979 AN (63 years later).
+- Preserve the original source distinction between Clan Ferros's crystal-harvesting industry and the human crystal thieves described in Skarner's biography. Retain the original quotations, source links, engagement statistics and snippet protections.
+
 ## v1.2.0 — Information Integrity, Search Discoverability & Engineering Excellence (15 December 2026)
 
 **[PageSpeed Insights: 100/100 across all four categories — Performance, Accessibility, Best Practices and SEO](https://pagespeed.web.dev/analysis/https-seraphine-lore-github-io/wy7gw1w2935tgs6krhzje4?form_factor=desktop).**

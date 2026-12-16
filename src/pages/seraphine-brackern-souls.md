@@ -21,7 +21,9 @@ In [Skarner's historical biography](/skarner-biography/), preserved in the [12 M
 
 [DreamSONG](/skarner-dreamsong/) depicts the harmful draining of a namestone in a human weapon. This is meaningful evidence that a particular use of the crystals can harm their inhabitants. It is not a demonstration that every device works identically, or a description of Seraphine's stage.
 
-The historical [Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) also places Brackern crystal harvesting in the wider commercial history of Piltover. The ethical problem existed before Seraphine's introduction. For the identity of the raiders, read [Did Seraphine kill Skarner's family?](/seraphine-killed-skarners-family/).
+**Clan Ferros — generations before Seraphine's birth:** Riot's [2016 Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) ([contemporary archive](https://www.surrenderat20.net/2016/11/piltover-story-page.html)) identifies Brackern crystal harvesting as the source of much of Clan Ferros's fortune and names Camille's great-great-aunt Elicia in the earlier account. Clan Ferros was already wealthy when Camille was born. The historical Wiki chronology dates [Camille's birth to 916 AN](https://leagueoflegends.fandom.com/wiki/Camille) and [Seraphine's birth to 979 AN](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine) — 63 years apart. The genocidal exploitation of the Brackern predates Seraphine's birth by generations. Riot's [2016 Skarner biography](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) identifies human crystal thieves as the perpetrators of the raid. See the [historical responsibility and chronology](/seraphine-double-standards/).
+
+[Did Seraphine kill Skarner's family?](/seraphine-killed-skarners-family/).
 
 ## 12 October 2020 — Riot explicitly addressed the souls
 

@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import HomepageResearch from '../components/HomepageResearch.astro';
+import BrackernHistoricalContext from '../components/BrackernHistoricalContext.astro';
 import { pages } from '../data/research';
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
@@ -27,6 +28,7 @@ const hasCover = existsSync(resolve(process.cwd(), 'public', coverPath));
   </section>
 
   <HomepageResearch />
+  <BrackernHistoricalContext />
 
   <section class="hero-evidence section-space" aria-label="Original investigation introduction">
     <div class="container hero-content">
