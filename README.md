@@ -630,8 +630,8 @@ The investigation is managed as a research and software delivery initiative. The
 | Influencer audit | 17 video routes, five consolidated creator routes, evidence index, filterable matrix and shareable findings | — |
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; dedicated Google AI and Claude evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
-| Website engineering | 229 canonical URLs, shared layouts, social previews, local search, optimised media, responsive intrinsic image dimensions and external CSS; 151 JavaScript tests passed | Representative rendered accessibility and performance checks |
-| Technical SEO | Canonicals, four sitemap endpoints, robots.txt, structured data, dedicated lore landing pages, local Seraphine portrait/favicon and deployment-integrated IndexNow; four Python tests passed | Google sitemap processing, manual indexing, keyword and search visibility monitoring |
+| Website engineering | 231 canonical URLs, shared layouts, social previews, local search, optimised media, responsive intrinsic image dimensions, external CSS and 40 evidence-led research subtitles; 171 JavaScript tests passed | Representative rendered accessibility and performance checks |
+| Technical SEO | Canonicals, four sitemap endpoints, robots.txt, structured data, dedicated lore landing pages, local Seraphine portrait/favicon, deployment-integrated IndexNow and 231-page metadata review; 12 Python regression tests passed | Google sitemap processing, manual indexing, keyword and search visibility monitoring |
 | Wiki corrections | League Wiki corrections reported applied; Wikipedia corrections submitted and visible in search index; historical Wikipedia baseline recorded | Individual correction revision IDs (history endpoints inaccessible) |
 | Evidence publication | Evidence registers, image placements and manifests; FirstRespawn and all seven Lighthouse PNGs uploaded | Ongoing evidence preservation, verification and editorial maintenance |
 
@@ -718,7 +718,7 @@ Individual video URLs use the creator name and descriptive video title in kebab-
 
 The site uses canonical URLs, XML sitemaps, Article and CollectionPage structured data, breadcrumb navigation, Open Graph metadata and individual social previews to improve discovery of the evidence and its primary-source context.
 
-## Release and engineering achievements — v1.3.0
+## Release and engineering achievements — v1.4.0
 
 **[PageSpeed Insights: 100/100 across all four categories — Performance, Accessibility, Best Practices and SEO](https://pagespeed.web.dev/analysis/https-seraphine-lore-github-io/wy7gw1w2935tgs6krhzje4?form_factor=desktop).**
 
@@ -730,12 +730,13 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 | v1.1.0 and v1.1.1 | 14 December 2026 |
 | v1.2.0 — Information Integrity, Search Discoverability & Engineering Excellence | 15 December 2026 |
 | v1.3.0 — Evidence & Accountability | 16 December 2026 |
+| v1.4.0 — Search Integrity & Influencer Evidence | 16 December 2026 |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |
-| Canonical URLs in validated production build | 229 |
-| JavaScript regression tests | 151 passed |
-| Python sitemap tests | 4 passed |
+| Canonical URLs in validated production build | 231 |
+| JavaScript regression tests | 171 passed |
+| Python regression tests | 12 passed |
 | Sitemap consistency | 0 missing canonical URLs; 0 duplicates |
 | Mobile Lighthouse — 15 December 2026 | 100 / 100 / 100 / 100 |
 | Latest desktop PageSpeed Insights | 100 / 100 / 100 / 100 |
@@ -745,7 +746,7 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 | Champion portrait delivery asset | 27,763 → 2,146 bytes (92.3% smaller) |
 | Lighthouse — estimated cache savings | 6,753 KiB → 16 KiB (99.76% reduction) |
 
-[Engineering achievements](https://seraphine-lore.github.io/achievements/) · [Lighthouse screenshot archive](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/) · [Validated pre-release production build](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49556234491).
+[Engineering achievements](https://seraphine-lore.github.io/achievements/) · [Lighthouse screenshot archive](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/) · [Validated pre-v1.4.0 SEO production build](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49767356667).
 
 **Early Google search visibility — 15 December 2026:** 913 impressions, 12 clicks and 1.31% CTR for the displayed 28-day reporting period, including BETA. The coverage export through 11 December records 11 indexed pages from 28 November. [SEO research and discovery](https://seraphine-lore.github.io/seraphine-seo/).
 

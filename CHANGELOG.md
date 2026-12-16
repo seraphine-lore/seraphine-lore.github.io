@@ -2,6 +2,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.4.0 — Search Integrity & Influencer Evidence (16 December 2026)
+
+- Consolidate the 22 influencer subtitle revisions and complete 231-page search metadata review below, retaining all 18 previously revised main research subtitles.
+- Record the verified pre-release production baseline: 171 JavaScript tests and 12 Python tests passed; 231 canonical pages, 370 targeted snippet exclusions, zero blocking snippet issues, zero shared-description groups and zero missing or duplicate sitemap URLs.
+- Synchronise the package and lockfile versions to 1.4.0, update the README and provide dedicated release notes. Retain the existing validated publication workflow and historical release tags.
+
 ## 2026-12-16 — Search metadata and Google preview review
 
 - Apply the approved before-and-after search title review across all 231 canonical pages and 11 document layouts; remove the operation suffix from browser and social titles while preserving visible site branding.
