@@ -178,13 +178,30 @@ def protect(source):
         result = result[:start] + SPAN_OPEN + result[start:end] + SPAN_CLOSE + result[end:]
     return result, len(merged)
 
+# The approved verbatim video title is permitted ONLY on its own fact-check page,
+# with the corrective prefix, verdict and description intact. Body protection is unchanged.
+STAGE_FACT_CHECK_URL = 'https://seraphine-lore.github.io/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/'
+STAGE_FACT_CHECK_TITLE = "Seraphine Lore FACT CHECK: TBSkyen — “seraphine's stage is canonically powered by the souls of the innocent” — EMPATHY & RESCUE CONTEXT OMITTED"
+STAGE_FACT_CHECK_DESCRIPTION = 'Riot explained why Seraphine could not rescue the Brackern on 12 October 2020. TBSkyen recognises her empathy at 16:04. 209,062 sampled views.'
+
 def metadata_issues(scan):
     issues = []
     fields = {"title": "".join(scan.title), **scan.metadata}
     for key in ("title", "description"):
         if not fields.get(key, "").strip():
             issues.append("Missing " + key)
+    allow_stage_title = (
+        scan.canonical == STAGE_FACT_CHECK_URL
+        and fields.get("title") == STAGE_FACT_CHECK_TITLE
+        and fields.get("description") == STAGE_FACT_CHECK_DESCRIPTION
+        and all(fields.get(key, STAGE_FACT_CHECK_TITLE) == STAGE_FACT_CHECK_TITLE
+                for key in ("og:title", "twitter:title"))
+        and all(fields.get(key, STAGE_FACT_CHECK_DESCRIPTION) == STAGE_FACT_CHECK_DESCRIPTION
+                for key in ("og:description", "twitter:description"))
+    )
     for key, value in fields.items():
+        if key in {"title", "og:title", "twitter:title"} and allow_stage_title:
+            continue
         match = RULE.search(value)
         if match:
             issues.append("Reproduced accusation in " + key + ": " + match.group(0))

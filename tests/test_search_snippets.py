@@ -65,6 +65,18 @@ class SnippetTests(unittest.TestCase):
         self.assertIn("Page-wide snippet suppression", metadata_issues(Scan(source)))
         self.assertEqual(metadata_issues(Scan(document(""))), [])
 
+    def test_exact_stage_fact_check_metadata_exception(self):
+        from search_snippets import STAGE_FACT_CHECK_URL, STAGE_FACT_CHECK_TITLE, STAGE_FACT_CHECK_DESCRIPTION
+        source = document("<p>to power her career</p>", title=STAGE_FACT_CHECK_TITLE,
+                          desc=STAGE_FACT_CHECK_DESCRIPTION)
+        source = source.replace('href="https://seraphine-lore.github.io/"', 'href="' + STAGE_FACT_CHECK_URL + '"')
+        self.assertEqual(metadata_issues(Scan(source)), [])
+        self.assertTrue(metadata_issues(Scan(source.replace(STAGE_FACT_CHECK_URL, "https://seraphine-lore.github.io/"))))
+        self.assertTrue(metadata_issues(Scan(source.replace("FACT CHECK: ", ""))))
+        self.assertTrue(metadata_issues(Scan(source.replace(STAGE_FACT_CHECK_DESCRIPTION, "Uncorrected allegation"))))
+        self.assertTrue(metadata_issues(Scan(source.replace("</head>", '<meta name="twitter:title" content="to power her career"></head>'))))
+        self.assertEqual(protect(source)[1], 1)
+
     def test_canonical_build(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

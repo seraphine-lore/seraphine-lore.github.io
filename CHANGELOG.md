@@ -2,6 +2,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-16 — Search metadata and Google preview review
+
+- Apply the approved before-and-after search title review across all 231 canonical pages and 11 document layouts; remove the operation suffix from browser and social titles while preserving visible site branding.
+- Prioritise Seraphine Lore on English research pages, retain topic-first gameplay and music titles and native-language localisation, and keep the exact original titles of all 17 registered videos with appended evidence judgements.
+- Revise 34 search descriptions; preserve the remaining 197. Keep page titles, Open Graph and Twitter metadata consistent, without altering the existing hero subtitles, article evidence, URLs or RED NOTICE toggle.
+- Preserve the existing targeted snippet exclusions and add a narrowly scoped exception for the exact quoted TBSkyen stage-claim title only on its own fact-check route, with its corrective prefix, verdict and description intact. Add regression coverage for the title policy, video title preservation and the scoped exception.
+
 ## 2026-12-16 — Influencer cross-examination subtitles
 
 - Apply the author-approved evidence-led hero subtitles to all 17 individual video examinations and five consolidated creator reports, foregrounding timestamped quotations, recorded audience figures and the specific editorial findings.
