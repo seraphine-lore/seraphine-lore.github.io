@@ -2,6 +2,11 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-17 — DeicideAres public commentary
+
+- Add the individual esports-commentary examination with six transcribed public statements, the investigator's public replies, dated engagement figures and original Riot source comparisons. Link from the homepage, influencer examinations, research directory and related chronology.
+- Preserve the existing October source-provenance route and 17-video sample. Record the screenshot filenames and distinguish displayed figures from unrecorded metrics.
+
 ## 2026-12-16 — Main investigation editorial accountability pass
 
 - Implement the 20 approved editorial findings and two continuity corrections through 33 targeted replacements in the full investigation. Name the relevant creators, foreground their documented omissions, contradictions, public acknowledgements, timestamped evidence and recorded audience figures, and remove redundant conciliatory wording.

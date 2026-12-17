@@ -239,6 +239,8 @@ const indexBody=[
   ].join('\n')),
   '## Consolidated creator examinations',
   config.map(([slug,name])=>'- ['+name+'](/seraphine-'+slug+'/)').join('\n')+'\n- [Craisze — downstream retrospective](/'+videos.find(v=>v.creator==='Craisze').slug+'/)',
+  '## Supplementary social-media examination',
+  '[DeicideAres — October 2026 esports commentary](/seraphine-deicideares/): 263,300 recorded views and 14,000 likes on the lore claim; 31 views on the five-source offer. Separate from the 17-video sample.',
   '## Original sources and historical context',
   '[Champion Insights: Seraphine — Riot, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Original lore](/seraphine-original-lore/) · [All six biography revisions](/seraphine-lore-changes/) · [Brackern evidence](/seraphine-helped-brackern-skarner/) · [Champion theme](/seraphine-champion-theme-song/) · [Original Skarner biography](/skarner-biography/) · [Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)',
 ].join('\n\n');

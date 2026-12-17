@@ -51,7 +51,7 @@ The original account also records that my correction and his acknowledgement rec
 
 This is the **ATTENTION-FARMING problem** that I want to examine: the controversy repeatedly attracts substantial engagement, whereas scrutiny of the historical evidence attracts comparatively little. Whether a post defends or criticises Seraphine is irrelevant to the standard of research it should meet.
 
-[October 2026 esports commentary — source provenance, correction chronology and December promotion evidence](/october-2026-source-provenance/) · [Polarised commentary](/seraphine-polarised-commentary/) · [Attention farming](/seraphine-attention-farming/).
+[DeicideAres — individual examination, public statements and engagement](/seraphine-deicideares/) · [October 2026 esports commentary — source provenance, correction chronology and December promotion evidence](/october-2026-source-provenance/) · [Polarised commentary](/seraphine-polarised-commentary/) · [Attention farming](/seraphine-attention-farming/).
 
 This investigation applies SDLC principles to misinformation and its consequences.
 

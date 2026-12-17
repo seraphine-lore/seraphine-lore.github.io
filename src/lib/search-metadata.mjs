@@ -43,6 +43,7 @@ seraphine-brackern-souls§Seraphine Lore: Brackern Souls, Hextech & Her ELEGY
 seraphine-champion-insights§Seraphine Lore: Champion Insights — Riot’s Original Developer Explanation (2020)
 seraphine-child-safeguarding§Seraphine Lore: MINORS Safeguarding & Influencer Accountability§TBSkyen discussed a 13-year-old fan in October 2020. Compare his Patreon admission, later acknowledgement of slurs and the real-player harassment evidence.
 seraphine-controversy§Seraphine Lore: Why Is Seraphine Controversial? — Fact Check§The 2020 controversy combined marketing and design criticism with false lore claims. Compare Riot’s original evidence and the subsequent influencer admissions.
+seraphine-deicideares§Seraphine Lore: DeicideAres — Esports Commentary & Corrections§22 October 2026: 263.3K views and 14K likes on the lore claim; 31 views on the five-source offer. Compare the public statements and original Riot sources.
 seraphine-evil§Seraphine Lore: Not Evil — Riot’s Original Characterisation
 seraphine-fact-check§Seraphine Lore Fact Check: Original Brackern Lore & False Claims§Riot’s 12 October 2020 developer explanation establishes empathy. Compare original sources, six biography revisions, influencer omissions and real-player abuse.
 seraphine-genocide§Seraphine Lore: She Did NOT Commit Brackern Genocide

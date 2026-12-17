@@ -22,6 +22,10 @@ The [27 January 2021 TBSkyen review](/tbskyen-whats-the-deal-with-seraphine-char
 
 The [Craisze retrospective cross-examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) documents historical influencer clips, Reddit commentary and a version error: revised biography material is narrated as original lore. Compare the exact timestamps and the six-revision record. Academic branding is not a substitute for primary-source verification.
 
+## 21–30 October 2026 — esports commentary and correction visibility
+
+The [DeicideAres examination](/seraphine-deicideares/) quotes the 22 October old-lore claim (263,300 displayed views and 14,000 likes at the 5 December capture), the subsequent historical-access explanation, and the investigator's public offer of five surviving sources (31 views). Compare the [October chronology](/october-2026-source-provenance/) and the original Riot publications.
+
 ## 12 November 2026 — It That Sings
 
 The [custom skin case study](/seraphine-it-that-sings-skarner-custom-skin/) documents the reference relationship between the November 2026 horror skin and the June 2021 artwork depicting fictional dismemberment. This is a separate cultural-propagation exhibit, not proof that a particular video caused the artwork. Compare the [player harassment evidence](/seraphine-player-harassment/) and [community misogyny research](/seraphine-misogyny/).
@@ -36,6 +40,6 @@ A comment repeating the false accusation that Seraphine killed Skarner's family 
 
 ## ARGUMENTUM AD POPULUM — confirmation bias and bandwagon farming
 
-The three 2026 exhibits document distinct forms of recurrence: historical lore errors in commentary, reuse of horror imagery and engagement with a false accusation beneath a fair retelling. Popularity does not verify a claim, and repeated secondary accounts are not independent corroboration. Confirmation bias and bandwagon effects are relevant mechanisms to examine, not a diagnosis of individual commenters.
+The four 2026 case studies document distinct forms of recurrence: historical lore errors in video commentary, renewed social-media commentary and unequal correction visibility, reuse of horror imagery and engagement with a false accusation beneath a fair retelling. Popularity does not verify a claim, and repeated secondary accounts are not independent corroboration. Confirmation bias and bandwagon effects are relevant mechanisms to examine, not a diagnosis of individual commenters.
 
 [Full investigation](/seraphine-lore-misinformation-investigation/) · [Misinformation analysis](/seraphine-misinformation/) · [AI source provenance](/seraphine-ai-misinformation/) · [Primary-source archive](/primary-source-archive/) · [Investigation timeline](/seraphine-investigation-timeline/).
