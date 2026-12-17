@@ -1497,7 +1497,7 @@ After all… knowingly exploiting sentient beings for personal gain is precisely
 
 ‘See you next mission’ 
 
-\- Rundas 2.0
+\- [RundasRework#117](/cto-legal-statement/)
 
 ## Six years later — October–December 2026
 
