@@ -7,6 +7,19 @@ description: "First-party Google Search Console data: top-ten average position t
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
+## 18 DECEMBER 2026 — #4 AND #5 FOR SERAPHINE LORE
+
+**FIVE DAYS after the official v1.0.0 release: two consecutive first-page Google results for the primary query `Seraphine lore`.**
+
+| Position recorded by the CTO | Page |
+| --- | --- |
+| **#4** | [Seraphine Lore Misinformation Investigation](/seraphine-lore-misinformation-investigation/) |
+| **#5** | [Seraphine League of Legends — Original Lore, Controversy & Misinformation](/seraphine-league-of-legends/) |
+
+The 00:33 mobile screenshot shows both results above the League of Legends Wiki. The query and numerical positions are recorded by the CTO; the capture does not include the complete results list. These positions are not Search Console averages.
+
+[View the PNG screenshot](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.png) · [Dated evidence and SHA-256](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md) · [Dark Arts of SEO](/seraphine-seo/)
+
 ## 3 DECEMBER 2026 — THE SEO MILESTONE
 
 **+160% GOOGLE SEARCH IMPRESSIONS. +217% GENERATIVE AI IMPRESSIONS.**

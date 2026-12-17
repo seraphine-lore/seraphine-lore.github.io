@@ -19,6 +19,23 @@ Search visibility is not the same as factual accuracy. A popular interpretation 
 
 **+160% web impressions and +217% generative AI impressions** in the seven-day windows around the 3 December indexing milestone. See the [dedicated Search Rankings register](/search-rankings/) for keyword positions, page performance, indexing inspections and the CTO’s engineering milestones.
 
+## 18 December 2026 — TWO first-page Google results for Seraphine lore
+
+**#4 AND #5 — FIVE DAYS after the official v1.0.0 release (13 December 2026).**
+
+At 00:33 (device time), the CTO recorded two consecutive Google organic results for the primary query `Seraphine lore`. Both appeared above the League of Legends Wiki in this capture.
+
+| Position recorded by the CTO | Page |
+| --- | --- |
+| **#4** | [Seraphine Lore Misinformation Investigation](/seraphine-lore-misinformation-investigation/) |
+| **#5** | [Seraphine League of Legends — Original Lore, Controversy & Misinformation](/seraphine-league-of-legends/) |
+
+![Mobile Google search results showing two consecutive Seraphine lore investigation website entries above the League of Legends Wiki, 18 December 2026](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.png)
+
+[PNG screenshot provenance and SHA-256](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md) · [Search Rankings register](/search-rankings/)
+
+The screenshot preserves the two consecutive results. The query and numerical positions are recorded by the CTO; the capture does not include the top of the search results. These are dated search-session positions, separate from Google Search Console averages.
+
 ## 3–6 December 2026 — evidence chronology
 
 | Record date | Documented observation | Evidence record |

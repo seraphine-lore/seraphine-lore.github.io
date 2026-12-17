@@ -219,6 +219,13 @@
     {
       "path": "public/OSINT/reddit-moderation/2026-12-14-coolgithubprojects-reddit-filter-removal.webp",
       "originalFilename": "1000368045.png"
+    },
+    {
+      "path": "public/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.png",
+      "originalFilename": "1000393479.png",
+      "sha256": "6bd30dd66900d645664c01d4a6d6a79b8385f99270bfaefed255042f98358c54",
+      "sourceSha256": "d94a0f4cca1bba83dabd8ba24af66e723308ecf6047ac731f9b5e8275f731d7c",
+      "publicationStatus": "Published lossless PNG conversion of supplied attachment"
     }
   ]
 }

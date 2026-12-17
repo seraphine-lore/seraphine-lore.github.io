@@ -2,6 +2,11 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-18 (UTC+8) — Google first-page SEO milestone
+
+- Archive the CTO's 00:33 mobile Google search capture for `Seraphine lore`, recording two consecutive organic positions (#4 and #5 as counted by the CTO), five calendar days after the official v1.0.0 release.
+- Publish the screenshot as a genuine PNG in OSINT/seo, with original filename, source and PNG SHA-256 checksums and image-register entry. Link the evidence from the SEO and Search Rankings pages; distinguish the individual search observation from Search Console averages.
+
 ## v1.4.1 — Site-wide Seraphine Favicon (18 December 2026, UTC+8)
 
 - Consolidate the site-wide favicon correction, DeicideAres examination, main investigation editorial updates and CTO signature correction since v1.4.0.

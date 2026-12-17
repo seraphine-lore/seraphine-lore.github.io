@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import {readFileSync} from 'node:fs';
 const read = p => readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const data=JSON.parse(read('public/OSINT/seo/2026-12-13-search-console-performance.json'));
@@ -27,4 +28,23 @@ test('three-day ranking milestone matches first recorded impressions',()=>{
  assert.equal((Date.parse(first.date)-Date.parse('2026-11-26'))/86400000,3);
  assert.ok(article.includes('TOP-TEN GOOGLE VISIBILITY IN THREE DAYS'));
  assert.ok(article.includes('not an exact elapsed-time measurement from public deployment'));
+});
+
+
+test('18 December Google search capture preserves the PNG and links both SEO registers',()=>{
+ const path='public/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.png';
+ const bytes=readFileSync(new URL('../'+path,import.meta.url));
+ assert.equal(bytes.length,530011);
+ assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
+ assert.equal(bytes.readUInt32BE(16),709);
+ assert.equal(bytes.readUInt32BE(20),1536);
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),'6bd30dd66900d645664c01d4a6d6a79b8385f99270bfaefed255042f98358c54');
+ const record=read('public/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md');
+ assert.ok(record.includes('1000393479.png'));
+ for(const sha of ['6bd30dd66900d645664c01d4a6d6a79b8385f99270bfaefed255042f98358c54','d94a0f4cca1bba83dabd8ba24af66e723308ecf6047ac731f9b5e8275f731d7c']) assert.ok(record.includes(sha));
+ assert.ok(JSON.parse(read('public/OSINT/image-register.json')).files.some(f=>f.path===path && f.originalFilename==='1000393479.png' && f.sha256==='6bd30dd66900d645664c01d4a6d6a79b8385f99270bfaefed255042f98358c54'));
+ for (const page of ['src/pages/seraphine-seo.md','src/pages/search-rankings.md']) {
+  const source=read(page);
+  for(const term of ['/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.png','/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md','**#4**','**#5**','/seraphine-lore-misinformation-investigation/','/seraphine-league-of-legends/']) assert.ok(source.includes(term),page+': '+term);
+ }
 });
