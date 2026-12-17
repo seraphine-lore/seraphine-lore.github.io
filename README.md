@@ -62,7 +62,7 @@ Our mission is to investigate and correct six years of misinformation surroundin
 >
 > **5 December — X reporting timeline:** 07:53–07:54, additional-context report form captured. At 07:54, six notifications displayed “We received your report” (55 seconds, 6 minutes, 11 hours × 2, 16 hours × 2). The investigator reports that repeated complaints have not resulted in a satisfactory resolution. [Further case-email evidence captured at 08:21](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-case-email-evidence.webp). [Report receipts](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-report-receipts.webp) · [Dated evidence record](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-reporting-and-engagement.md).
 >
-> [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
+> [DeicideAres — individual examination](https://seraphine-lore.github.io/seraphine-deicideares/) · [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
 >
 > **5. Reddit — investigation disclosure and moderation record.** The project post was titled “Worldwide League of Legends Influencers and Community Exposed | GitHub Project Seraphine Lore | Led by CTO/Product Engineer/Detective x Cross Functional Team | Misogyny Investigation”.
 >
@@ -583,6 +583,8 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 | Documentary record | [Source register](https://seraphine-lore.github.io/sources/) |
 
 Consolidated creator examinations and the Craisze retrospective: [Skooch](https://seraphine-lore.github.io/seraphine-skooch/), [Necrit](https://seraphine-lore.github.io/seraphine-necrit/), [TBSkyen](https://seraphine-lore.github.io/seraphine-tbskyen/), [NickyBoi](https://seraphine-lore.github.io/seraphine-nickyboi/), [ProGuides](https://seraphine-lore.github.io/seraphine-proguides/) and [Craisze](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
+
+[DeicideAres — October 2026 esports commentary and correction visibility](https://seraphine-lore.github.io/seraphine-deicideares/).
 
 ## Product delivery framework
 

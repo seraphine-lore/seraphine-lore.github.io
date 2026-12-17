@@ -6,6 +6,7 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 - Add the individual esports-commentary examination with six transcribed public statements, the investigator's public replies, dated engagement figures and original Riot source comparisons. Link from the homepage, influencer examinations, research directory and related chronology.
 - Preserve the existing October source-provenance route and 17-video sample. Record the screenshot filenames and distinguish displayed figures from unrecorded metrics.
+- Restore the October chronology homepage card; include DeicideAres in all eleven navigation labels, the shared footer, related creator lists and README. Add four verified reply-thread exhibits and protect the original quoted claim from search snippets.
 
 ## 2026-12-16 — Main investigation editorial accountability pass
 

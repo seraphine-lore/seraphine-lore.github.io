@@ -159,6 +159,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
             {videos.filter(video => video.creator === 'Craisze').map(video => (
               <a href={href(`${video.slug}/`)}>{video.creator} — Academic Retrospective · <time datetime={video.published}>{videoDate(video.published)}</time></a>
             ))}
+            <a href={href('seraphine-deicideares/')}>DeicideAres — esports commentary and correction visibility</a>
             <a href={href('seraphine-attention-farming/')}>Influencer attention farming</a>
             <a href={href('seraphine-bandwagon-effect/')}>Negative bandwagon effect</a>
             <details class="footer-video-details">

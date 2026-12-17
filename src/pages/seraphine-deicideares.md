@@ -16,7 +16,7 @@ This examination concerns the public lore claim, the subsequent source discussio
 
 ## 22 October 2026 — the original claim
 
-> Some people genuinely have no idea how much she clashed with the old lore it’s insane.
+> <span data-nosnippet="">Some people genuinely have no idea how much she clashed with the old lore it’s insane.</span>
 
 — DeicideAres, [original X post](https://x.com/deicideares/status/2113284073640845328), 22 October 2026, 21:59 as displayed.
 
@@ -53,6 +53,8 @@ My reply on 23 October:
 **467 views · 5 likes.**
 
 These statements establish a shared appreciation of Skarner as a champion and DeicideAres's gameplay preference. Neither establishes the accuracy of the earlier lore claim.
+
+![22–23 October public replies: Skarner support, 19.3K views and 1.4K likes; tank preference, 17K views and 741 likes; investigator reply, 467 views and 5 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)
 
 *Source: investigator-supplied public thread capture, 1000297230.webp. The [original October chronology](/october-2026-source-provenance/#recorded-visibility) preserves the corresponding engagement record.*
 
@@ -96,6 +98,10 @@ I also wrote:
 
 The five-source offer documents a direct opportunity to examine the surviving evidence. The individual five items are not enumerated in the captured reply; the primary-source comparison below supplies the documented narrative context.
 
+![29 October public thread: historical source-access explanation, investigator’s 46-view reply and five-source offer showing 31 views.](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp)
+
+![29 October historical-access post showing 50 views, three replies and one like; investigator’s SWE spike reply showing 23 views and one like.](/OSINT/seo/seraphine-deicideares-2026-10-29-historical-access.webp)
+
 *Sources for the 29 October exchange: 1000297225(1).webp, 1000297226.webp and 1000297228(1).webp; [October exchange chronology](/october-2026-source-provenance/#october-exchange). Original spelling and capitalisation retained.*
 
 ## 30 October 2026 — public correction visibility
@@ -114,7 +120,9 @@ DeicideAres:
 
 **39 views · 1 like · 1 reply.**
 
-*Source: 1000297226.webp, public thread capture.*
+![29–30 October public replies: 31-view source offer, 28-view conditional DM reply, 23-view repost request and 39-view deferred repost. Personal context redacted.](/OSINT/seo/seraphine-deicideares-2026-10-30-repost-response.webp)
+
+*Source: 1000297226.webp, public thread capture. Unrelated personal context redacted in the public exhibit.*
 
 The [main investigation](/seraphine-lore-misinformation-investigation/) records that he acknowledged a reference error during the subsequent exchange. It also records that he opposed misinformation and cited Worlds commitments. The investigator's original account records one like for the correction and acknowledgement. The exact wording of the acknowledged error is not reproduced in the available public captures, so it is not presented as a verbatim quotation.
 

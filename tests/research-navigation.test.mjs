@@ -60,7 +60,7 @@ test('primary navigation foregrounds real player abuse and evidence rather than 
   assert.ok(header.indexOf("seraphine-player-abuse/") < header.indexOf("seraphine-original-lore/"));
   assert.match(header, /influencerEvidenceLabel/);
   const footer = layout.split('<footer')[1];
-  for (const slug of ['seraphine-player-abuse','seraphine-misogyny','seraphine-child-safeguarding','seraphine-parasocial-hatred','seraphine-youtube','seraphine-attention-farming','seraphine-bandwagon-effect','seraphine-lore-misinformation-six-years-later','seraphine-guide','seraphine-wild-rift-guide']) {
+  for (const slug of ['seraphine-player-abuse','seraphine-misogyny','seraphine-child-safeguarding','seraphine-parasocial-hatred','seraphine-youtube','seraphine-attention-farming','seraphine-bandwagon-effect','seraphine-lore-misinformation-six-years-later','seraphine-deicideares','seraphine-guide','seraphine-wild-rift-guide']) {
     assert.ok(footer.includes("href('" + slug + "/')"), slug);
   }
   assert.ok(footer.indexOf('id="footer-human-impact"') < footer.indexOf('id="footer-influencer-evidence"'));
@@ -71,7 +71,7 @@ test('primary navigation foregrounds real player abuse and evidence rather than 
   assert.match(read('src/components/ResearchQuickLinks.astro'), /englishPrimarySlugs\.includes\(slug\)/);
 });
 test('all locales retain the comparison statistics and master evidence destination', () => {
-  const creators = ['Skooch','Necrit','TBSkyen','NickyBoi','ProGuides','Craisze'];
+  const creators = ['Skooch','Necrit','TBSkyen','NickyBoi','ProGuides','Craisze','DeicideAres'];
   for (const [locale, labels] of Object.entries(priorityLabels)) {
     const evidence = labels[prioritySlugs.indexOf('seraphine-youtube')];
     for (const creator of creators) assert.ok(evidence.includes(creator), locale + ': ' + creator);

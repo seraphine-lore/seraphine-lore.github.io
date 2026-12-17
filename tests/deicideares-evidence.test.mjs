@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { researchGroups } from '../src/lib/research-navigation.mjs';
+import { researchGroups, priorityLabels, prioritySlugs } from '../src/lib/research-navigation.mjs';
+import { createHash } from 'node:crypto';
 import { searchMetadata } from '../src/lib/search-metadata.mjs';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const route = '/seraphine-deicideares/';
@@ -24,4 +25,27 @@ test('DeicideAres is linked from homepage and shared influencer navigation', () 
   assert.ok(read('src/pages/october-2026-source-provenance.astro').includes(route));
   assert.ok(read('src/pages/seraphine-lore-misinformation-investigation.md').includes(route));
   assert.match(searchMetadata(route, 'Old title', 'Old description').title, /Seraphine Lore: DeicideAres/);
+});
+
+test('DeicideAres supplements existing creator and chronology links without replacing them', () => {
+  const home = read('src/pages/index.astro');
+  const cards = home.split('id="influencer-cross-examinations"')[1].split('</section>')[0];
+  for (const slug of ['seraphine-necrit','seraphine-tbskyen','seraphine-nickyboi','seraphine-skooch','seraphine-proguides','craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong','seraphine-spideraxe30','october-2026-source-provenance','seraphine-deicideares']) assert.ok(cards.includes("href('" + slug + "/')"), slug);
+  const footer = read('src/layouts/SiteLayout.astro').split('id="footer-influencer-evidence"')[1].split('id="footer-misinformation"')[0];
+  assert.ok(footer.includes("href('seraphine-deicideares/')"));
+  for (const [locale, labels] of Object.entries(priorityLabels)) assert.match(labels[prioritySlugs.indexOf('seraphine-youtube')], /Craisze\) · DeicideAres — /, locale);
+  const generator = read('scripts/generate-influencer-pages.mjs');
+  assert.ok(generator.split('\n').find(line => line.includes('const related=config.filter')).includes(route));
+  assert.ok(read('README.md').includes('https://seraphine-lore.github.io' + route));
+});
+test('public exhibits preserve verified screenshot bytes and the original claim is excluded from snippets', () => {
+  const page = read('src/pages/seraphine-deicideares.md');
+  assert.ok(page.includes('<span data-nosnippet="">Some people genuinely have no idea how much she clashed with the old lore it’s insane.</span>'));
+  const register = read('public/OSINT/seo/2026-12-17-deicideares-public-exchange.md');
+  for (const [name, sha] of [["seraphine-deicideares-2026-10-22-skarner-engagement.webp","8aafea32f72e13e5d34d7fbe72db43e495cb9e4cc0c8627f06385999f73c773c"],["seraphine-deicideares-2026-10-29-source-offer.webp","681c6ce49c3ac7e6208c888b313f6eb5c920ed4f616d37a58d094e84b588c2e6"],["seraphine-deicideares-2026-10-30-repost-response.webp","ce5656513f86a5ce2d885685b116965755ca82c6bc19c83de4433eeb080fc073"],["seraphine-deicideares-2026-10-29-historical-access.webp","c93d05a930e5876f828273985589baa5873c6b21852aa47f747a0d1dff13d76f"]]) {
+    const bytes = readFileSync(new URL('../public/OSINT/seo/' + name, import.meta.url));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), sha, name);
+    assert.ok(page.includes('/OSINT/seo/' + name), name);
+    assert.ok(register.includes(sha), name);
+  }
 });
