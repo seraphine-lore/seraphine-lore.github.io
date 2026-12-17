@@ -720,7 +720,7 @@ Individual video URLs use the creator name and descriptive video title in kebab-
 
 The site uses canonical URLs, XML sitemaps, Article and CollectionPage structured data, breadcrumb navigation, Open Graph metadata and individual social previews to improve discovery of the evidence and its primary-source context.
 
-## Release and engineering achievements — v1.4.0
+## Release and engineering achievements — v1.4.1
 
 **[PageSpeed Insights: 100/100 across all four categories — Performance, Accessibility, Best Practices and SEO](https://pagespeed.web.dev/analysis/https-seraphine-lore-github-io/wy7gw1w2935tgs6krhzje4?form_factor=desktop).**
 
@@ -733,11 +733,12 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 | v1.2.0 — Information Integrity, Search Discoverability & Engineering Excellence | 15 December 2026 |
 | v1.3.0 — Evidence & Accountability | 16 December 2026 |
 | v1.4.0 — Search Integrity & Influencer Evidence | 16 December 2026 |
+| v1.4.1 — Site-wide Seraphine Favicon | 18 December 2026 (UTC+8) |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |
-| Canonical URLs in validated production build | 231 |
-| JavaScript regression tests | 171 passed |
+| Canonical URLs in validated production build | 232 |
+| JavaScript regression tests | 176 passed |
 | Python regression tests | 12 passed |
 | Sitemap consistency | 0 missing canonical URLs; 0 duplicates |
 | Mobile Lighthouse — 15 December 2026 | 100 / 100 / 100 / 100 |
@@ -748,7 +749,7 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 | Champion portrait delivery asset | 27,763 → 2,146 bytes (92.3% smaller) |
 | Lighthouse — estimated cache savings | 6,753 KiB → 16 KiB (99.76% reduction) |
 
-[Engineering achievements](https://seraphine-lore.github.io/achievements/) · [Lighthouse screenshot archive](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/) · [Validated pre-v1.4.0 SEO production build](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49767356667).
+[Engineering achievements](https://seraphine-lore.github.io/achievements/) · [Lighthouse screenshot archive](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/) · [Validated pre-v1.4.0 SEO production build](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49767356667) · [Validated pre-v1.4.1 favicon production build](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/50095670796).
 
 **Early Google search visibility — 15 December 2026:** 913 impressions, 12 clicks and 1.31% CTR for the displayed 28-day reporting period, including BETA. The coverage export through 11 December records 11 indexed pages from 28 November. [SEO research and discovery](https://seraphine-lore.github.io/seraphine-seo/).
 

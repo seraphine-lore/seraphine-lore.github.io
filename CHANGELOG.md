@@ -2,6 +2,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.4.1 — Site-wide Seraphine Favicon (18 December 2026, UTC+8)
+
+- Consolidate the site-wide favicon correction, DeicideAres examination, main investigation editorial updates and CTO signature correction since v1.4.0.
+- Record the successful [pre-release favicon deployment](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/50095670796): 176 JavaScript and 12 Python tests passed; 232 canonical URLs; zero missing, extra or duplicate sitemap entries.
+- Synchronise package and lockfile versions to 1.4.1, update the README and add release notes. Retain the deployment-gated release workflow and all previous tags.
+
 ## 2026-12-17 — Site-wide Seraphine favicon
 
 - Replace the retired blackletter S at /favicon.svg with the self-contained official Riot Seraphine portrait. Keep the existing PNG favicon declaration across all eleven document layouts and every canonical URL.
