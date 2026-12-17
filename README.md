@@ -720,7 +720,7 @@ Individual video URLs use the creator name and descriptive video title in kebab-
 
 The site uses canonical URLs, XML sitemaps, Article and CollectionPage structured data, breadcrumb navigation, Open Graph metadata and individual social previews to improve discovery of the evidence and its primary-source context.
 
-## Release and engineering achievements — v1.4.1
+## Release and engineering achievements — v1.4.2
 
 **[PageSpeed Insights: 100/100 across all four categories — Performance, Accessibility, Best Practices and SEO](https://pagespeed.web.dev/analysis/https-seraphine-lore-github-io/wy7gw1w2935tgs6krhzje4?form_factor=desktop).**
 
@@ -734,6 +734,7 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 | v1.3.0 — Evidence & Accountability | 16 December 2026 |
 | v1.4.0 — Search Integrity & Influencer Evidence | 16 December 2026 |
 | v1.4.1 — Site-wide Seraphine Favicon | 18 December 2026 (UTC+8) |
+| v1.4.2 — SEO & PageSpeed Evidence | 18 December 2026 (UTC+8) |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |
@@ -742,6 +743,8 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 | Python regression tests | 12 passed |
 | Sitemap consistency | 0 missing canonical URLs; 0 duplicates |
 | Mobile Lighthouse — 15 December 2026 | 100 / 100 / 100 / 100 |
+| [Mobile Lighthouse retest — 18 December 2026](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/#2026-12-18-mobile-retest) | 100 / 100 / 100 / 100; 2/2 agentic browsing |
+| [Google search capture — 18 December 2026](https://seraphine-lore.github.io/search-rankings/) | #4 and #5 for Seraphine lore (CTO-recorded positions) |
 | Latest desktop PageSpeed Insights | 100 / 100 / 100 / 100 |
 | Mobile agentic browsing | 2/2 applicable audits passed |
 | Original desktop audit | FCP/LCP 0.3 s; TBT 0 ms; CLS 0 |

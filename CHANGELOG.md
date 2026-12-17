@@ -2,6 +2,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.4.2 — SEO & PageSpeed Evidence (18 December 2026, UTC+8)
+
+- Consolidate the two dated PNG evidence updates below: the CTO's #4 and #5 Google search observation for Seraphine lore and the 00:42:37 mobile PageSpeed Insights retest recording four perfect scores and 2/2 agentic browsing audits.
+- Preserve original filenames, source and PNG SHA-256 checksums, evidence registers and regression coverage. The Google positions are a single search observation, not Search Console averages.
+- Synchronise package and lockfile versions to 1.4.2, update the README and add release notes. Retain existing dependencies, canonical routes and deployment-gated release publication.
+
 ## 2026-12-18 (UTC+8) — PageSpeed Insights mobile retest
 
 - Record the 00:42:37 PageSpeed Insights mobile homepage retest: 100/100 in all four Lighthouse categories and 2/2 agentic browsing audits passed, five calendar days after the official v1.0.0 release.
