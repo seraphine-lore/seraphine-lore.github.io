@@ -39,12 +39,16 @@ function optimiseSoundtrack() {
 }
 
 async function optimiseChampionPortrait() {
-  // Retain the existing official CDN fallback if its pinned source is unavailable.
+  // Retain the existing official CDN fallback if local optimisation fails.
   const targets = [asset(CHAMPION_PORTRAIT), asset(CHAMPION_FAVICON)];
   try {
-    const response = await fetch(CHAMPION_SOURCE, { signal: AbortSignal.timeout(15000), redirect: 'error' });
-    if (!response.ok) throw new Error('Riot portrait HTTP ' + response.status);
-    const bytes = Buffer.from(await response.arrayBuffer());
+    // The legacy root SVG embeds the exact pinned Riot portrait, so every build
+    // produces the same favicon and portrait without depending on CDN availability.
+    const svg = readFileSync(asset('favicon.svg'), 'utf8');
+    const embedded = svg.match(/data:image\/png;base64,([A-Za-z0-9+/=]+)"/);
+    if (!embedded) throw new Error('Missing embedded Seraphine portrait');
+    const bytes = Buffer.from(embedded[1], 'base64');
+    if (sha256(bytes) !== '87bfe49f6595aa4b3b002f9768487d5d410badf25dfbb0f7bb54de11b0d50254') throw new Error('Pinned Riot portrait integrity check failed');
     if (bytes.length > 1_000_000) throw new Error('Unexpected portrait size');
     const metadata = await sharp(bytes).metadata();
     if (metadata.format !== 'png' || metadata.width !== 128 || metadata.height !== 128) throw new Error('Unexpected Riot portrait format or dimensions');

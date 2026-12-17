@@ -2,6 +2,11 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-17 — Site-wide Seraphine favicon
+
+- Replace the retired blackletter S at /favicon.svg with the self-contained official Riot Seraphine portrait. Keep the existing PNG favicon declaration across all eleven document layouts and every canonical URL.
+- Generate the optimised PNG favicon and WebP wordmark from the SHA-256-verified, pinned portrait embedded in the root SVG, preserving existing paths and CDN fallbacks without requiring a network fetch during normal builds. Add regression coverage for the root artwork and its source integrity.
+
 ## 2026-12-17 — DeicideAres public commentary
 
 - Add the individual esports-commentary examination with six transcribed public statements, the investigator's public replies, dated engagement figures and original Riot source comparisons. Link from the homepage, influencer examinations, research directory and related chronology.
