@@ -2,6 +2,11 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-18 (UTC+8) — PageSpeed Insights mobile retest
+
+- Record the 00:42:37 PageSpeed Insights mobile homepage retest: 100/100 in all four Lighthouse categories and 2/2 agentic browsing audits passed, five calendar days after the official v1.0.0 release.
+- Archive the dated PNG screenshot, original filename and source/PNG checksums under OSINT/achievements. Link the retest from the existing engineering achievements hub and Lighthouse milestone page without altering the 15 December historical evidence.
+
 ## 2026-12-18 (UTC+8) — Google first-page SEO milestone
 
 - Archive the CTO's 00:33 mobile Google search capture for `Seraphine lore`, recording two consecutive organic positions (#4 and #5 as counted by the CTO), five calendar days after the official v1.0.0 release.

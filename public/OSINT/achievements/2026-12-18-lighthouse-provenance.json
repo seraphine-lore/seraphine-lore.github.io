@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-18",
+  "source": "Google PageSpeed Insights",
+  "testedUrl": "https://seraphine-lore.github.io/",
+  "reportTimeDisplayed": "00:42:37",
+  "deviceTimeDisplayed": "00:45",
+  "formFactor": "mobile",
+  "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "agenticBrowsing": "2/2"
+  },
+  "fieldData": "No Data",
+  "conversion": "The conversation attachment was delivered in WebP format. The published PNG preserves the decoded RGBA pixels exactly, with no resizing, cropping or redaction.",
+  "captures": [
+    {
+      "filename": "2026-12-18-seraphine-lore-lighthouse-mobile-overview.png",
+      "originalFilename": "1000393485.png",
+      "width": 709,
+      "height": 1536,
+      "sourceBytes": 47248,
+      "sourceSha256": "00c59abd0f099cec06be1e72e666b0313718398a43dcfe8e32254ed0feed0a79",
+      "pngBytes": 334148,
+      "pngSha256": "7501bde4a3db4d2709a3a17b663d37eace616fe35956887ff20c18b370d0cdb5"
+    }
+  ]
+}

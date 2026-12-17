@@ -226,6 +226,13 @@
       "sha256": "6bd30dd66900d645664c01d4a6d6a79b8385f99270bfaefed255042f98358c54",
       "sourceSha256": "d94a0f4cca1bba83dabd8ba24af66e723308ecf6047ac731f9b5e8275f731d7c",
       "publicationStatus": "Published lossless PNG conversion of supplied attachment"
+    },
+    {
+      "path": "public/OSINT/achievements/2026-12-18-seraphine-lore-lighthouse-mobile-overview.png",
+      "originalFilename": "1000393485.png",
+      "sha256": "7501bde4a3db4d2709a3a17b663d37eace616fe35956887ff20c18b370d0cdb5",
+      "sourceSha256": "00c59abd0f099cec06be1e72e666b0313718398a43dcfe8e32254ed0feed0a79",
+      "publicationStatus": "Published lossless PNG conversion of supplied attachment"
     }
   ]
 }
