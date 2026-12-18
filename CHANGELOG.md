@@ -2,6 +2,17 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-18 (UTC+8) — MIT software licensing and v1.4.2 release refresh
+
+- Publish the original application software under the MIT Licence, with an explicit licensing scope excluding research material, personal testimony, OSINT exhibits and third-party intellectual property. Synchronise the package and lockfile licence metadata and add regression coverage.
+- Retain v1.4.2 and consolidate the Bing first-page milestone into its release notes. The authorised one-time release refresh is gated by the successful Pages deployment and the original v1.4.2 tag; create a full Git mirror ZIP with SHA-256 verification after refreshing the tag.
+- Preserve all existing evidence, canonical routes, dependencies and prior releases.
+
+## 2026-12-18 (UTC+8) — Bing first-page SEO milestone
+
+- Archive the 02:14 mobile Bing search capture for `seraphine lore`: #5 on page one as counted by the CTO, five calendar days after the official release. Record the correctly displayed Seraphine portrait favicon.
+- Publish a genuine PNG with source and PNG SHA-256 provenance; update the SEO, Search Rankings, Achievements and README milestones, the OSINT image register and regression coverage. Retain previous Google evidence and distinguish the Bing search-session observation from average ranking metrics.
+
 ## v1.4.2 — SEO & PageSpeed Evidence (18 December 2026, UTC+8)
 
 - Consolidate the two dated PNG evidence updates below: the CTO's #4 and #5 Google search observation for Seraphine lore and the 00:42:37 mobile PageSpeed Insights retest recording four perfect scores and 2/2 agentic browsing audits.

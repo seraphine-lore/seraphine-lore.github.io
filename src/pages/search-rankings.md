@@ -20,6 +20,18 @@ The 00:33 mobile screenshot shows both results above the League of Legends Wiki.
 
 [View the PNG screenshot](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.png) · [Dated evidence and SHA-256](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md) · [Dark Arts of SEO](/seraphine-seo/)
 
+## 18 DECEMBER 2026 — #5 ON BING FOR SERAPHINE LORE
+
+**FIVE DAYS after the official v1.0.0 release: page-one visibility on Bing, in addition to the recorded Google positions #4 and #5.**
+
+| Search engine | Query | Position recorded by the CTO |
+| --- | --- | --- |
+| Bing | seraphine lore | **#5 (page one)** |
+
+The 02:14 mobile capture shows the [full investigation](/seraphine-lore-misinformation-investigation/) result immediately below the League of Legends Wiki and Wikipedia, with the correct Seraphine portrait favicon. The fifth position and page number are the CTO's count of this search session, not a Bing Webmaster Tools average.
+
+[View the PNG screenshot](/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png) · [Dated evidence and SHA-256](/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.md) · [Dark Arts of SEO](/seraphine-seo/)
+
 ## 3 DECEMBER 2026 — THE SEO MILESTONE
 
 **+160% GOOGLE SEARCH IMPRESSIONS. +217% GENERATIVE AI IMPRESSIONS.**

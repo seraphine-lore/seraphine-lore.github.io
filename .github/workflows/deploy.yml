@@ -99,6 +99,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Publish the version transition
+        id: publish
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -111,6 +112,40 @@ jobs:
           if [[ ! "$version" =~ ^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]] || [[ "$version" != "$lock_version" || "$version" != "$root_version" ]]; then
             echo "::error::Expected matching stable package and lockfile versions."
             exit 1
+          fi
+          # One-time, explicitly authorised v1.4.2 refresh; normal release policy remains unchanged.
+          original_v142="056d3385afc68b52ae7725302ce64f94a310f54f"
+          revision="$(git rev-parse HEAD)"
+          if [[ "$version" == "1.4.2" && "$previous" == "$version" && "$(git rev-parse HEAD^)" == "$original_v142" && -f LICENSE && -f LICENSE-SCOPE.md ]]; then
+            tag="v1.4.2"
+            if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$revision" ]]; then
+              echo "::error::Main advanced; refusing to refresh a stale release."
+              exit 1
+            fi
+            tagged_revision="$(git ls-remote origin "refs/tags/$tag" | cut -f1)"
+            if [[ "$tagged_revision" != "$original_v142" && "$tagged_revision" != "$revision" ]]; then
+              echo "::error::Unexpected existing v1.4.2 tag; no release changed."
+              exit 1
+            fi
+            if [[ "$(gh api "repos/$GH_REPO/releases/tags/$tag" --jq '.immutable // false')" != "false" ]]; then
+              echo "::error::Release is immutable; no release changed."
+              exit 1
+            fi
+            if [[ "$tagged_revision" == "$original_v142" ]]; then
+              git merge-base --is-ancestor "$original_v142" "$revision"
+              gh auth setup-git
+              git push --force-with-lease="refs/tags/$tag:$original_v142" origin "$revision:refs/tags/$tag"
+            fi
+            if [[ "$(git ls-remote origin "refs/tags/$tag" | cut -f1)" != "$revision" ]]; then
+              echo "::error::Refreshed tag verification failed."
+              exit 1
+            fi
+            notes="RELEASE-$tag.md"
+            title="$(sed -n '1s/^# //p' "$notes")"
+            gh release edit "$tag" --repo "$GH_REPO" --title "$title" --notes-file "$notes" --target "$revision"
+            echo "refresh_backup=true" >> "$GITHUB_OUTPUT"
+            printf '### Refreshed release %s\n\n- Previous tag: %s\n- Validated commit: %s\n' "$tag" "$original_v142" "$revision" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
           fi
           if [[ "$version" == "$previous" ]]; then
             echo "No version transition; no release created."
@@ -136,3 +171,44 @@ jobs:
             gh release create "$tag" --target "$revision" --title "SERAPHINE-LORE $tag" --generate-notes
           fi
           printf '### Release %s\n\n- Validated commit: %s\n' "$tag" "$revision" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Back up refreshed v1.4.2 release
+        id: refresh_backup
+        if: steps.publish.outputs.refresh_backup == 'true'
+        shell: bash
+        env:
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          revision="$(git rev-parse HEAD)"
+          work="$(mktemp -d "$RUNNER_TEMP/v142-backup.XXXXXX")"
+          trap 'rm -rf "$work"' EXIT
+          output="$RUNNER_TEMP/v142-release-backup"
+          mkdir -p "$output"
+          git clone --mirror "https://github.com/$GITHUB_REPOSITORY.git" "$work/repository.git"
+          git --git-dir="$work/repository.git" fsck --full
+          test "$(git --git-dir="$work/repository.git" rev-parse refs/tags/v1.4.2^{commit})" = "$revision"
+          name="release-v1.4.2-$(git rev-parse --short=12 HEAD)-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          (
+            cd "$work"
+            zip -q -r "$output/$name.zip" repository.git
+          )
+          (
+            cd "$output"
+            unzip -tq "$name.zip"
+            sha256sum "$name.zip" > "$name.zip.sha256"
+            sha256sum --check "$name.zip.sha256"
+          )
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          printf '### Verified release mirror ZIP\n\n- Tag: v1.4.2\n- Commit: %s\n- Archive: %s.zip\n' "$revision" "$name" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload refreshed release ZIP and SHA-256
+        if: steps.publish.outputs.refresh_backup == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.refresh_backup.outputs.name }}
+          path: |
+            ${{ runner.temp }}/v142-release-backup/*.zip
+            ${{ runner.temp }}/v142-release-backup/*.sha256
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: error

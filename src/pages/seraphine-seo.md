@@ -36,6 +36,18 @@ At 00:33 (device time), the CTO recorded two consecutive Google organic results 
 
 The screenshot preserves the two consecutive results. The query and numerical positions are recorded by the CTO; the capture does not include the top of the search results. These are dated search-session positions, separate from Google Search Console averages.
 
+## 18 December 2026 — Bing first-page result for Seraphine lore
+
+**#5 ON BING — FIVE DAYS after the official v1.0.0 release.**
+
+At 02:14 (device time), the CTO recorded the [Seraphine Lore Misinformation Investigation](/seraphine-lore-misinformation-investigation/) as the fifth result on Bing's first page for the primary query `seraphine lore`. The capture shows our domain immediately below the League of Legends Wiki and Wikipedia results, with the Seraphine portrait favicon displayed correctly.
+
+![Mobile Bing search for seraphine lore showing the investigation result below League of Legends Wiki and Wikipedia, 18 December 2026](/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png)
+
+[PNG screenshot provenance and SHA-256](/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.md) · [Search Rankings register](/search-rankings/) · [Project achievements](/achievements/)
+
+The screenshot shows the query and consecutive result entries; the fifth position and first-page placement are recorded by the CTO because the complete results list is outside the capture. This is a Bing search-session observation, separate from the Google rankings and Search Console averages.
+
 ## 3–6 December 2026 — evidence chronology
 
 | Record date | Documented observation | Evidence record |

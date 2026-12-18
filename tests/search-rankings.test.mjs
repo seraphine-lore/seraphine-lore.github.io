@@ -48,3 +48,22 @@ test('18 December Google search capture preserves the PNG and links both SEO reg
   for(const term of ['/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.png','/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md','**#4**','**#5**','/seraphine-lore-misinformation-investigation/','/seraphine-league-of-legends/']) assert.ok(source.includes(term),page+': '+term);
  }
 });
+
+
+test('18 December Bing search capture retains the PNG, provenance and milestone links',()=>{
+ const path='public/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png';
+ const bytes=readFileSync(new URL('../'+path,import.meta.url));
+ assert.equal(bytes.length,585775);
+ assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
+ assert.equal(bytes.readUInt32BE(16),709);
+ assert.equal(bytes.readUInt32BE(20),1536);
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),'9923f13e84bb93a962f9646404fa61428f1f8f5620e5e144c696547c228dfc17');
+ const record=read('public/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.md');
+ for(const value of ['1000404602.png','9923f13e84bb93a962f9646404fa61428f1f8f5620e5e144c696547c228dfc17','80abbcaaa52e6c78d8e689e5eac47a9758b25bd37583f908ca81e3c59ba72794','02:14','seraphine lore','CTO']) assert.ok(record.includes(value),value);
+ assert.ok(JSON.parse(read('public/OSINT/image-register.json')).files.some(f=>f.path===path && f.originalFilename==='1000404602.png' && f.sha256==='9923f13e84bb93a962f9646404fa61428f1f8f5620e5e144c696547c228dfc17' && f.sourceSha256==='80abbcaaa52e6c78d8e689e5eac47a9758b25bd37583f908ca81e3c59ba72794'));
+ for(const page of ['src/pages/seraphine-seo.md','src/pages/search-rankings.md','src/pages/achievements.astro']) {
+  const source=read(page);
+  for(const value of ['Bing','#5','/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png','/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.md']) assert.ok(source.includes(value),page+': '+value);
+ }
+ assert.ok(read('README.md').includes('https://seraphine-lore.github.io/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png'));
+});

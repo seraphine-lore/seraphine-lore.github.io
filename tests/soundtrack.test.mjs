@@ -289,3 +289,14 @@ test('blocked returning playback remains retryable after real user interaction',
   assert.equal(second.mode, 'playing');
   assert.equal(first.audio.paused, true);
 });
+
+
+test('CTO statement ESCAPE choices and fallback use Metroid Prime 2 Escape', () => {
+  const source = readFileSync(new URL('../src/pages/cto-legal-statement.astro', import.meta.url), 'utf8');
+  assert.ok(source.includes("const videoUrl = 'https://www.youtube.com/watch?v=MiK02HiLtpE';"));
+  assert.ok(source.includes("const embedUrl = 'https://www.youtube-nocookie.com/embed/MiK02HiLtpE?autoplay=1&playsinline=1';"));
+  const section = source.split('<section class="escape" aria-labelledby="escape-heading">')[1].split('</section>')[0];
+  assert.equal((section.match(/aria-controls="escape-player"/g) || []).length, 2);
+  assert.ok(section.includes('data-embed-url={embedUrl}'));
+  assert.equal((section.match(/href=\{videoUrl\}/g) || []).length, 3);
+});

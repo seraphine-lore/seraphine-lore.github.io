@@ -4,6 +4,8 @@
 
 **[Visit the website](https://seraphine-lore.github.io/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Research directory](https://seraphine-lore.github.io/research/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [CHANGELOG](CHANGELOG.md)**
 
+**Software licence:** [MIT](LICENSE) · [Licensing scope and third-party rights](LICENSE-SCOPE.md)
+
 ## #WeAreZer0 — NPO Project Federation Mission Statement
 
 **INTEGRITY. EVIDENCE. ACCOUNTABILITY.**  
@@ -734,7 +736,7 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 | v1.3.0 — Evidence & Accountability | 16 December 2026 |
 | v1.4.0 — Search Integrity & Influencer Evidence | 16 December 2026 |
 | v1.4.1 — Site-wide Seraphine Favicon | 18 December 2026 (UTC+8) |
-| v1.4.2 — SEO & PageSpeed Evidence | 18 December 2026 (UTC+8) |
+| v1.4.2 — SEO, PageSpeed & Open Source | 18 December 2026 (UTC+8) |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |
@@ -745,6 +747,7 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 | Mobile Lighthouse — 15 December 2026 | 100 / 100 / 100 / 100 |
 | [Mobile Lighthouse retest — 18 December 2026](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/#2026-12-18-mobile-retest) | 100 / 100 / 100 / 100; 2/2 agentic browsing |
 | [Google search capture — 18 December 2026](https://seraphine-lore.github.io/search-rankings/) | #4 and #5 for Seraphine lore (CTO-recorded positions) |
+| [Bing search capture — 18 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png) | #5, page one, for Seraphine lore (CTO-recorded position) |
 | Latest desktop PageSpeed Insights | 100 / 100 / 100 / 100 |
 | Mobile agentic browsing | 2/2 applicable audits passed |
 | Original desktop audit | FCP/LCP 0.3 s; TBT 0 ms; CLS 0 |
@@ -755,6 +758,10 @@ The site uses canonical URLs, XML sitemaps, Article and CollectionPage structure
 [Engineering achievements](https://seraphine-lore.github.io/achievements/) · [Lighthouse screenshot archive](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/) · [Validated pre-v1.4.0 SEO production build](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49767356667) · [Validated pre-v1.4.1 favicon production build](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/50095670796).
 
 **Early Google search visibility — 15 December 2026:** 913 impressions, 12 clicks and 1.31% CTR for the displayed 28-day reporting period, including BETA. The coverage export through 11 December records 11 indexed pages from 28 November. [SEO research and discovery](https://seraphine-lore.github.io/seraphine-seo/).
+
+## Licensing
+
+The original application software and its associated technical documentation are open source under the [MIT Licence](LICENSE). Research prose, testimony, evidence datasets, OSINT exhibits, third-party artwork, music and Riot Games intellectual property are outside that grant. See [Licensing scope](LICENSE-SCOPE.md) for the full distinction.
 
 ## Development
 
@@ -783,7 +790,7 @@ python3 -m unittest discover -s tests -p test_sitemaps.py
 **Backlog — off-site backup:** Extend the existing two-hour verified Git mirror backup to Google Drive, retaining the ZIP and SHA-256 checksum in a private folder. Separate GitHub Actions OAuth configuration and encrypted credentials required; implementation deferred.
 
 - [Repository ZIP backup](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/workflows/backup.yml) runs every two hours at 17 minutes past the even UTC hours. It can also be run manually. Each successful run uploads a verified full Git mirror ZIP and its SHA-256 checksum as a workflow artifact, with a requested 90-day retention period (subject to repository and organisation policies).
-- Increment the matching stable version in `package.json` and `package-lock.json`, and provide `RELEASE-vX.Y.Z.md` for subsequent releases. The automatic release job runs only after the matching commit passes the build and Pages deployment. Existing release tags are never overwritten. [Download released source ZIPs](https://github.com/seraphine-lore/seraphine-lore.github.io/releases).
+- Increment the matching stable version in `package.json` and `package-lock.json`, and provide `RELEASE-vX.Y.Z.md` for subsequent releases. The automatic release job runs only after the matching commit passes the build and Pages deployment. Existing release tags are preserved for ordinary releases; the explicitly authorised v1.4.2 licensing refresh is a one-time exception, gated by successful deployment and the original release revision. [Download released source ZIPs](https://github.com/seraphine-lore/seraphine-lore.github.io/releases).
 - The two-hour backup workflow remains independent of Pages deployment. The manual tagged-release workflow checks successful deployment of the exact commit before publishing.
 
 ### Restore a backup
