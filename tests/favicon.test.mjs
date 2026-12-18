@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
-import { CHAMPION_SOURCE, CHAMPION_PORTRAIT, CHAMPION_FAVICON, championAssetUrls, soundtrackAssetPath, ORIGINAL_AUDIO, OPTIMISED_AUDIO } from '../src/lib/performance-assets.mjs';
+import { CHAMPION_SOURCE, CHAMPION_PORTRAIT, CHAMPION_FAVICON, LEGACY_CHAMPION_FAVICON, championAssetUrls, soundtrackAssetPath, ORIGINAL_AUDIO, OPTIMISED_AUDIO } from '../src/lib/performance-assets.mjs';
 const layouts = new URL('../src/layouts/', import.meta.url);
 
 test('all 11 document layouts use the official Seraphine champion portrait favicon resolver', () => {
@@ -42,4 +42,13 @@ test('legacy root SVG embeds the exact official Seraphine portrait, not the reti
   assert.equal(createHash('sha256').update(png).digest('hex'),'87bfe49f6595aa4b3b002f9768487d5d410badf25dfbb0f7bb54de11b0d50254');
   const generator = readFileSync(new URL('../scripts/prepare-performance-assets.mjs', import.meta.url),'utf8');
   assert.ok(generator.includes("asset('favicon.svg')"));
+});
+
+ test('favicon delivery retains native 128x128 portrait and the previous crawl URL', () => {
+  assert.equal(CHAMPION_FAVICON, 'images/seraphine-champion-15.13.1-128.png');
+  assert.equal(LEGACY_CHAMPION_FAVICON, 'images/seraphine-champion-15.13.1-48.png');
+  const generator = readFileSync(new URL('../scripts/prepare-performance-assets.mjs', import.meta.url), 'utf8');
+  assert.match(generator, /const favicon = bytes;/);
+  assert.match(generator, /writeFileSync\(targets\[1\], favicon\)/);
+  assert.match(generator, /writeFileSync\(targets\[2\], legacyFavicon\)/);
 });

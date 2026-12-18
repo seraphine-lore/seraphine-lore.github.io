@@ -3,6 +3,11 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-18 (UTC+8) — Seraphine favicon resolution
+
+- Serve the original, SHA-256-verified 128×128 Riot portrait PNG as the favicon across all eleven layouts, without resizing or re-encoding it. Google's recommended favicon dimensions exceed 48×48.
+- Preserve the previous 48×48 favicon URL, the root SVG, the optimised 80×80 header portrait and the existing CDN fallback. Add regression coverage. No dependency, research content or release-version changes.
+
 ## v1.6.0 — Influencer accountability and player safeguarding (18 December 2026, UTC+8)
 
 - Update search and social metadata across 24 English influencer evidence routes and ten translated TBSkyen pages.

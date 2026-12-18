@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import sharp from 'sharp';
-import { ORIGINAL_AUDIO, OPTIMISED_AUDIO, CHAMPION_SOURCE, CHAMPION_PORTRAIT, CHAMPION_FAVICON } from '../src/lib/performance-assets.mjs';
+import { ORIGINAL_AUDIO, OPTIMISED_AUDIO, CHAMPION_SOURCE, CHAMPION_PORTRAIT, CHAMPION_FAVICON, LEGACY_CHAMPION_FAVICON } from '../src/lib/performance-assets.mjs';
 
 const asset = path => resolve('public', path);
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -40,7 +40,7 @@ function optimiseSoundtrack() {
 
 async function optimiseChampionPortrait() {
   // Retain the existing official CDN fallback if local optimisation fails.
-  const targets = [asset(CHAMPION_PORTRAIT), asset(CHAMPION_FAVICON)];
+  const targets = [asset(CHAMPION_PORTRAIT), asset(CHAMPION_FAVICON), asset(LEGACY_CHAMPION_FAVICON)];
   try {
     // The legacy root SVG embeds the exact pinned Riot portrait, so every build
     // produces the same favicon and portrait without depending on CDN availability.
@@ -53,12 +53,15 @@ async function optimiseChampionPortrait() {
     const metadata = await sharp(bytes).metadata();
     if (metadata.format !== 'png' || metadata.width !== 128 || metadata.height !== 128) throw new Error('Unexpected Riot portrait format or dimensions');
     const portrait = await sharp(bytes).resize(80, 80).webp({ quality: 80 }).toBuffer();
-    const favicon = await sharp(bytes).resize(48, 48).png({ compressionLevel: 9, palette: true }).toBuffer();
-    if (portrait.length + favicon.length >= bytes.length) throw new Error('Optimised images did not reduce the original payload');
+    // Preserve the original 128×128 PNG byte-for-byte for search crawlers.
+    const favicon = bytes;
+    const legacyFavicon = await sharp(bytes).resize(48, 48).png({ compressionLevel: 9, palette: true }).toBuffer();
+    if (portrait.length + legacyFavicon.length >= bytes.length) throw new Error('Optimised delivery images did not reduce the original payload');
     mkdirSync(dirname(targets[0]), { recursive: true });
     writeFileSync(targets[0], portrait);
     writeFileSync(targets[1], favicon);
-    console.log('Riot champion portrait: ' + bytes.length + ' bytes -> WebP ' + portrait.length + ' bytes + PNG favicon ' + favicon.length + ' bytes.');
+    writeFileSync(targets[2], legacyFavicon);
+    console.log('Riot champion portrait: ' + bytes.length + ' bytes -> WebP ' + portrait.length + ' bytes; original 128x128 PNG favicon ' + favicon.length + ' bytes.');
     console.log('Official portrait source: ' + CHAMPION_SOURCE + '; SHA-256: ' + sha256(bytes));
   } catch (error) {
     for (const target of targets) rmSync(target, { force: true });
