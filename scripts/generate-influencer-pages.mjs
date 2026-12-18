@@ -202,6 +202,10 @@ for(const video of videos) {
   if(video.viewsRecorded) metadata.push('| Views recorded | '+dateLabel(video.viewsRecorded)+' |');
   if(video.likes !== undefined) metadata.push('| Likes | Approximately '+video.likes.toLocaleString('en-GB')+' |');
   const body=[
+    ...(video.slug === 'tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends' ? [
+      video.summary,
+      'TBSkyen questioned Riot’s plausible deniability whilst omitting revisions #3, #5 and #6. Compare his 12 October 2020 admission — “I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon” (07:53–07:58) — with his 18 June 2021 acknowledgement of deleting comments containing slurs or violent insults (00:35–00:39). [Consolidated cross-examination](/seraphine-tbskyen/).'
+    ] : []),
     '## Video evidence',
     metadata.join('\n'),
     'Engagement figures are recorded cumulative views.',

@@ -22,6 +22,28 @@ The scale of the investigation: **8,211,050 cumulative views across 17 examined 
 
 [Original narrative evidence](https://seraphine-lore.github.io/seraphine-original-lore/) · [Timestamped video examinations and evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [AI misinformation](https://seraphine-lore.github.io/seraphine-ai-misinformation/) · [Player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/)
 
+### Background context — League of Legends and the original lore
+
+*League of Legends* is a free-to-play game in which players choose playable characters called champions. Their fictional histories are known as lore. A custom skin is an unofficial modification of a champion's appearance.
+
+**The Brackern** were an ancient sentient species whose life crystals preserved the consciousness and memories of generations. **Skarner** is one of their surviving kin. In the original lore, stolen Brackern crystals powered Hextech technology whilst their souls remained trapped within them. **Clan Ferros**, Camille's family, amassed wealth through crystal harvesting generations before Seraphine's birth. **Seraphine** is the fictional teenage singer whom Riot's developers described as the first person able to hear the Brackern within these crystals.
+
+### The hypocrisy and tragic meta-irony of #JusticeForSkarner
+
+#JusticeForSkarner became a vehicle for parasocial hatred towards a fictional teenage girl under the guise of justice.
+
+If the campaign genuinely sought justice for the Brackern, the outrage should have been directed towards [Clan Ferros](https://seraphine-lore.github.io/clan-ferros-genocide/), whose wealth was built upon their exploitation generations before Seraphine's birth. The [original Skarner biography](https://seraphine-lore.github.io/skarner-biography/) identifies human crystal thieves as the attackers; [Camille's historical biography](https://www.surrenderat20.net/2016/11/piltover-story-page.html) documents the industry that enriched her family.
+
+Instead, the hatred was directed towards the very character who could HEAR their SONG and SING their ELEGY.
+
+**CTO conclusion:** The misinformed backlash contributed to the abandonment of the potential Seraphine–Skarner storyline. Riot replaced Skarner's original lore in April 2024 — a retcon, or retrospective replacement of established fictional history.
+
+Skarner lost his DreamSONG. The Brackern lost their potential advocate.
+
+**#JusticeForSkarner became its own NightmareSONG.**
+
+[Original narrative evidence](https://seraphine-lore.github.io/seraphine-skarner/) · [The Skarner retcon](https://seraphine-lore.github.io/seraphine-skarner-brackern-retcon/)
+
 ### Six years later — misinformation, parasocial hatred and MISOGYNY (2020–2026)
 
 **October 2020 — the original narrative evidence.** Riot Games published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October, explaining her empathy and ability to hear the Brackern's SONG before her playable release. Her original voice-over states: “The brackern fuel our city, our future. All I can do is **sing** their **elegy**.” The [2016 Skarner biography](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) identifies human crystal thieves as the attackers of Skarner's kin, not Seraphine. [Original sources and all six biography revisions](https://seraphine-lore.github.io/seraphine-lore-changes/).
@@ -56,9 +78,15 @@ The scale of the investigation: **8,211,050 cumulative views across 17 examined 
 
 **Misinformation: 188 likes. My primary-source factual correction: ZERO displayed likes.**
 
-<img src="public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-comment-misinformation.png" width="340" alt="Punitive misinformation comment and factual correction engagement comparison" />
+| Misinformation — 18:29 | Horror meme — 19:40 |
+| :---: | :---: |
+| [<img src="public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-comment-misinformation.png" width="340" alt="Punitive misinformation comment and factual correction engagement comparison" />](public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-comment-misinformation.png) | [<img src="public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-she-ate-them-meme.png" width="340" alt="She ate them horror meme with 1196 likes and reply linking original Seraphine Skarner lore" />](public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-she-ate-them-meme.png) |
+| **188 likes** | **1,196 likes** |
+| My factual correction: ZERO displayed likes | My reply linking the original lore: ZERO displayed likes |
 
-Human crystal thieves attacked Skarner's kin. Clan Ferros harvested Brackern crystals generations before Seraphine's birth. Yet the teenage girl who could HEAR their SONG and SING their ELEGY is portrayed as deserving punishment for their suffering. The comment rewards misinformation with 188 likes; my correction displays none. *Argumentum ad populum.*
+The second screenshot, captured at 19:40, shows a horror meme captioned “She ate them” beneath the same Divine Skins showcase. My reply links the [original Seraphine–Skarner narrative](https://seraphine-lore.github.io/seraphine-skarner/) and was three minutes old at capture.
+
+Human crystal thieves attacked Skarner's kin. Clan Ferros harvested Brackern crystals generations before Seraphine's birth. Yet the teenage girl who could HEAR their SONG and SING their ELEGY is portrayed as deserving punishment for their suffering. The two comments received 188 and 1,196 likes respectively, whilst my replies displayed none. *Argumentum ad populum.*
 
 [Original DreamSONG narrative](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/) · [Clan Ferros and the Brackern genocide](https://seraphine-lore.github.io/seraphine-double-standards/) · [Original Skarner biography](https://seraphine-lore.github.io/skarner-biography/).
 
@@ -397,7 +425,7 @@ The investigation distinguishes Riot's documented quality-assurance failure, inc
 | November 2026 | The investigation documents Google Search and AI source attribution and Wikipedia's six-year omission of Riot's original developer article. |
 | 12–25 November 2026 | The *It That Sings* custom skin revives the 2021 horror artwork; FirstRespawn fairly retells Riot's official biography. |
 | 15 December 2026 | A captured comment beneath FirstRespawn's video repeats the family-killing premise and displays 544 likes; the retelling itself credits Riot's original biography. [Six-year chronology](https://seraphine-lore.github.io/seraphine-lore-misinformation-six-years-later/) · [Original lore fact check](https://seraphine-lore.github.io/seraphine-killed-skarners-family/). |
-| 18 December 2026 | Divine Skins' Instagram showcase of *It That Sings*: 19.1K likes, 384 comments, 545 reposts and 29.5K shares. The comment justifying the imagery through historical misinformation received 188 likes; my primary-source correction displayed ZERO. See the dated screenshots in the Problem Statement. |
+| 18 December 2026 | Divine Skins' Instagram showcase of *It That Sings*: 19.1K likes, 384 comments, 545 reposts and 29.5K shares. The comment justifying the imagery through historical misinformation received 188 likes; the “She ate them” horror meme received 1,196 likes. My replies linking the original lore displayed ZERO likes. See the dated screenshots in the Problem Statement. |
 
 ### The 2026 resurgence
 
@@ -905,7 +933,7 @@ The bare mirror retains Git objects, branches, tags and advertised refs. For rec
 | v1.4.1 — Site-wide Seraphine Favicon | 18 December 2026 (UTC+8) |
 | v1.4.2 — SEO, PageSpeed & Open Source | 18 December 2026 (UTC+8) |
 | v1.5.0 — Data-driven product documentation & recommended background context | 18 December 2026 (UTC+8) |
-| v1.5.1 — Evidence-first Problem Statement | 18 December 2026 (UTC+8); deployment-gated release |
+| v1.5.2 — TBSkyen search rankings, original lore context and new Instagram evidence | 18 December 2026 (UTC+8) |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |
@@ -933,7 +961,10 @@ The bare mirror retains Git objects, branches, tags and advertised refs. For rec
 | [Google search capture — 18 December 2026](https://seraphine-lore.github.io/search-rankings/) | #4 and #5 for Seraphine lore |
 | [Bing search capture — 18 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png) | #5, page one, for Seraphine lore |
 
-**Google and Bing PAGE 1 within five calendar days of official release.** [Search rankings and evidence](https://seraphine-lore.github.io/search-rankings/).
+| [Google — seraphine tbskyen, 18 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-18-google-seraphine-tbskyen-ranking-1.png) | #1, above AI Overview |
+| [Google — tbskyen Seraphine, 18 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings-1-and-2.png) | #1 and #2 |
+
+**Google and Bing PAGE 1 within five calendar days of official release.** [Search rankings and evidence](https://seraphine-lore.github.io/search-rankings/). **TBSkyen cross-examinations: #1 and #2.** [Dedicated TBSkyen investigation](https://seraphine-lore.github.io/seraphine-tbskyen/) · [January review](https://seraphine-lore.github.io/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/).
 
 **Early Google search visibility — 15 December 2026:** 913 impressions, 12 clicks and 1.31% CTR for the displayed 28-day reporting period, including BETA. The coverage export through 11 December records 11 indexed pages from 28 November. [SEO research and discovery](https://seraphine-lore.github.io/seraphine-seo/).
 

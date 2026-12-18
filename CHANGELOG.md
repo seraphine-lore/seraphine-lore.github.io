@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.5.2 — Google #1 and #2, TBSkyen evidence and the NightmareSONG (18 December 2026, UTC+8)
+
+- Record both 20:25 Google screenshots in the achievements, search rankings and README; preserve original and PNG checksums.
+- Strengthen the January review metadata and opening finding using the three omitted revisions and TBSkyen's documented statements.
+- Add introductory lore context and the CTO's #JusticeForSkarner conclusion; archive the additional 1,196-like Instagram meme beside the earlier comment.
+- Synchronise package and lockfile versions to 1.5.2; preserve dependencies and existing release tags.
+
 ## v1.5.0 — Six years of misinformation: investigation and product documentation (18 December 2026, UTC+8)
 
 - Refactor README into 25 ordered product-investigation and engineering-delivery sections, leading with Problem Statement and NPO Objective. Retain original testimony, religious expressions, deliberate emphasis, CTO BREAKTHROUGH, CTO RECOMMENDATION, CPO REVIEW, COMPLICITY, Jira terminology, source quotations, evidence registers, financial disclosures and historical engagement figures.

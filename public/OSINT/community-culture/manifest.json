@@ -221,6 +221,31 @@
         "commentLikes": 188,
         "correctionDisplayedLikes": 0
       }
+    },
+    {
+      "originalFilename": "1000415049.png",
+      "filename": "2026-12-18-it-that-sings-divine-skins-instagram-she-ate-them-meme.png",
+      "path": "public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-she-ate-them-meme.png",
+      "type": "instagram-comment-meme",
+      "captureDate": "2026-12-18",
+      "deviceTime": "19:40",
+      "publisher": "divine.skins_",
+      "format": "PNG",
+      "width": 709,
+      "height": 1536,
+      "originalFormat": "WebP",
+      "originalSha256": "44762f3446d1cad7998d05c8a3afcb8319ec2ca1216118a2fc40a0bb3ca42cbc",
+      "sha256": "d9f1d46688aeb7ef7625bc5d7c91e4ce7f060dc7442798c28f4190039c1356dc",
+      "repositoryBlobSha": "14de7bbe5a9e7f58231eb618e6aa286cb95c5859",
+      "uploadStatus": "uploaded",
+      "sourceNote": "Decoded pixels preserved without cropping or resizing.",
+      "observedEngagement": {
+        "memeCaption": "She ate them",
+        "commentLikes": 1196,
+        "replyDisplayedLikes": 0,
+        "replyAge": "3m",
+        "replyText": "what's your GPA? https://seraphine-lore.github.io/seraphine-skarner/"
+      }
     }
   ]
 }

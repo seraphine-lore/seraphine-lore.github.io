@@ -7,6 +7,20 @@ description: "First-party Google Search Console data: top-ten average position t
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
+## 18 December 2026 — Google #1 and #2 for TBSkyen and Seraphine
+
+Five calendar days after v1.0.0, two mobile Google captures at 20:25 show the investigation occupying the leading search results for both word orders.
+
+| Query | Position | Result |
+| --- | --- | --- |
+| seraphine tbskyen | **#1**, above AI Overview | [January 2021 character review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) |
+| tbskyen Seraphine | **#1** | [January 2021 character review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) |
+| tbskyen Seraphine | **#2** | [The Seraphine hate is wildly disproportionate — Part 1](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) |
+
+The first result's snippet summarised Seraphine's empathy rather than the material omissions in TBSkyen's review. The second result already foregrounded the repeated misleading lore and his acknowledgement of slurs or violent insults. Both screenshots preserve the original Google presentation.
+
+[First screenshot](/OSINT/seo/2026-12-18-google-seraphine-tbskyen-ranking-1.png) · [Second screenshot](/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings-1-and-2.png) · [Capture provenance and SHA-256](/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings.md) · [Dedicated TBSkyen investigation](/seraphine-tbskyen/)
+
 ## 18 DECEMBER 2026 — #4 AND #5 FOR SERAPHINE LORE
 
 **FIVE DAYS after the official v1.0.0 release: two consecutive first-page Google results for the primary query `Seraphine lore`.**
