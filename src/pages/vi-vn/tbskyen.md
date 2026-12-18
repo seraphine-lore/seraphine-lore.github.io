@@ -1,7 +1,7 @@
 ---
 layout: '../../layouts/VietnameseLayout.astro'
-title: "TBSkyen — Điều tra cốt truyện Seraphine"
-description: "Bản tóm tắt điều tra tiếng Việt về bảy video, sáu thay đổi trong tiểu sử và sự lan truyền thông tin sai lệch."
+title: "TBSkyen — Seraphine và an toàn trẻ em"
+description: "TBSkyen lo ngại cho fan @seradotwav 13 tuổi, kiếm tiền từ khán giả qua Patreon rồi lan truyền tin sai lệch. Người chơi trẻ có nguy cơ bị quấy rối."
 original: "/seraphine-tbskyen/"
 ---
 Đây là bản tóm tắt tiếng Việt của nhiệm vụ điều tra. Các trích dẫn được dịch để hỗ trợ đọc hiểu; có thể kiểm tra cách diễn đạt chính xác trong [báo cáo đầy đủ tiếng Anh](/seraphine-tbskyen/) và [kho lưu trữ nguồn sơ cấp](/primary-source-archive/).

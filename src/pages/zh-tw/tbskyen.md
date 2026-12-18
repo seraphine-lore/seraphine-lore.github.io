@@ -1,7 +1,7 @@
 ---
 layout: '../../layouts/TraditionalChineseLayout.astro'
-title: "TBSkyen — 瑟菈紛背景故事調查"
-description: "七部影片、六處傳記修訂以及瑟菈紛相關錯誤資訊傳播的繁體中文調查任務摘要。"
+title: "TBSkyen — 瑟菈紛：仇恨與未成年人保護"
+description: "TBSkyen 曾擔憂13歲的 @seradotwav 粉絲，卻透過 Patreon 將觀眾關係變現，再以錯誤資訊加劇仇恨，使青少年玩家面臨騷擾風險。"
 original: "/seraphine-tbskyen/"
 ---
 本文為調查任務的繁體中文摘要。引文為輔助閱讀而翻譯，保留影片原標題、日期及時間戳記。確切措辭請查閱[TBSkyen 英文完整報告](/seraphine-tbskyen/)與[第一手資料檔案](/primary-source-archive/)。

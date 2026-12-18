@@ -1,7 +1,7 @@
 ---
 layout: '../../layouts/KoreanLayout.astro'
-title: "TBSkyen — 세라핀 배경 이야기 조사"
-description: "일곱 영상, 여섯 가지 배경 이야기 수정 사항과 잘못된 정보의 확산에 관한 한국어 조사 요약."
+title: "TBSkyen — 세라핀 혐오와 미성년자 보호"
+description: "TBSkyen은 13세 @seradotwav 팬을 걱정하면서 Patreon으로 시청자 관계를 수익화하고 잘못된 정보로 혐오를 키웠다. 청소년 플레이어의 괴롭힘 위험."
 original: "/seraphine-tbskyen/"
 ---
 이 글은 조사 임무의 한국어 요약입니다. 인용문은 이해를 돕기 위해 번역했으며 정확한 표현은 [영어 전체 보고서](/seraphine-tbskyen/)와 [1차 자료 보관소](/primary-source-archive/)에서 확인할 수 있습니다.

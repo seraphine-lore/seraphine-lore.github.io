@@ -1,7 +1,7 @@
 ---
 layout: '../../layouts/PolishLayout.astro'
-title: "TBSkyen — Analiza historii Seraphine"
-description: "Polskie podsumowanie analizy siedmiu filmów, sześciu zmian biografii i rozprzestrzeniania się dezinformacji."
+title: "TBSkyen — Seraphine: nienawiść i nieletni"
+description: "TBSkyen ostrzegał o 13-letnich fanach @seradotwav, zarabiał na widzach przez Patreon i podsycał nienawiść. Ryzyko nękania młodych graczy."
 original: "/seraphine-tbskyen/"
 ---
 Ta strona zawiera polskie podsumowanie analizy. Cytaty przetłumaczono dla ułatwienia lektury. Dokładne brzmienie można sprawdzić w [pełnym angielskim raporcie](/seraphine-tbskyen/) oraz [archiwum źródeł pierwotnych](/primary-source-archive/).

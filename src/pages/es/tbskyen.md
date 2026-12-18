@@ -1,7 +1,7 @@
 ---
 layout: '../../layouts/SpanishLayout.astro'
-title: "TBSkyen — investigación sobre la historia de Seraphine"
-description: "Texto de la misión en español: siete vídeos, seis revisiones de la biografía y la propagación de desinformación sobre Seraphine."
+title: "TBSkyen — Seraphine: odio y menores"
+description: "TBSkyen alertó sobre fans de @seradotwav de 13 años, monetizó su audiencia en Patreon y avivó el odio. Jugadores jóvenes en riesgo de acoso."
 original: "/seraphine-tbskyen/"
 ---
 Esta es la versión en español del texto de la misión de investigación, no una traducción íntegra de todas las páginas del informe en inglés. Las citas se han traducido para facilitar la lectura; se conservan los títulos de los vídeos, las fechas y las marcas de tiempo. Para comprobar la redacción original, consulta el [registro completo de TBSkyen en inglés](/seraphine-tbskyen/) y el [archivo de fuentes primarias](/primary-source-archive/). Los números de los anexos corresponden al texto de la misión, no a nuevos archivos publicados en esta página.

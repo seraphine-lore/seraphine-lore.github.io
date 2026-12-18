@@ -182,7 +182,7 @@ def protect(source):
 # with the corrective prefix, verdict and description intact. Body protection is unchanged.
 STAGE_FACT_CHECK_URL = 'https://seraphine-lore.github.io/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/'
 STAGE_FACT_CHECK_TITLE = "Seraphine Lore FACT CHECK: TBSkyen — “seraphine's stage is canonically powered by the souls of the innocent” — EMPATHY & RESCUE CONTEXT OMITTED"
-STAGE_FACT_CHECK_DESCRIPTION = 'Riot explained why Seraphine could not rescue the Brackern on 12 October 2020. TBSkyen recognises her empathy at 16:04. 209,062 sampled views.'
+STAGE_FACT_CHECK_DESCRIPTION = "TBSkyen omitted Riot's Brackern rescue explanation whilst acknowledging empathy, misleading his audience amid harassment of real Seraphine players."
 
 def metadata_issues(scan):
     issues = []

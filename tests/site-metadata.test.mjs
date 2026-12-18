@@ -32,17 +32,41 @@ test('homepage search metadata presents the original lore and safeguarding evide
   assert.doesNotMatch(meta.title + meta.description, /#operation-nightmareELEGY/);
 });
 
-test('all 17 registered videos retain their exact titles with an appended evidence judgement', () => {
+test('all 24 English influencer routes use concise findings about audience influence and player harm', () => {
   const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'));
   assert.equal(videos.length, 17);
-  for (const video of videos) {
-    const meta = searchMetadata('/' + video.slug + '/', 'Old title', 'Old description');
-    const quote = '“' + video.title + '” — ';
-    assert.ok(meta.title.startsWith('Seraphine Lore'), video.slug);
-    assert.ok(meta.title.includes(quote), video.slug);
-    assert.ok(meta.title.split(quote)[1].length > 0, video.slug);
-    assert.notEqual(meta.description, 'Old description', video.slug);
-    assert.doesNotMatch(meta.title, /#operation-nightmareELEGY/, video.slug);
+  const slugs = [...videos.map(video => video.slug), 'seraphine-necrit', 'seraphine-tbskyen', 'seraphine-skooch', 'seraphine-nickyboi', 'seraphine-proguides', 'seraphine-deicideares', 'seraphine-youtube'];
+  assert.equal(new Set(slugs).size, 24);
+  for (const slug of slugs) {
+    const meta = searchMetadata('/' + slug + '/', 'Old title', 'Old description');
+    assert.notEqual(meta.title, 'Old title', slug);
+    assert.ok(meta.description.length > 0 && meta.description.length <= 160, slug);
+    assert.match(meta.description, /audience|viewers|fans/i, slug);
+    assert.match(meta.description, /harass|harm|hostil|risk|abuse/i, slug);
+    assert.doesNotMatch(meta.title, /#operation-nightmareELEGY/, slug);
+    if (slug === 'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent') {
+      const original = videos.find(video => video.slug === slug).title;
+      assert.ok(meta.title.includes('“' + original + '” — '), slug);
+      assert.match(meta.title, /^Seraphine Lore FACT CHECK:/);
+    } else assert.ok(meta.title.length <= 60, slug);
+  }
+  const consolidated = searchMetadata('/seraphine-tbskyen/', '', '').description;
+  for (const phrase of ['13-year-old', '@seradotwav', 'Patreon', 'young players', 'harassment']) assert.ok(consolidated.includes(phrase), phrase);
+  const craisze = searchMetadata('/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/', '', '').description;
+  assert.ok(craisze.includes("master's coursework"));
+  const generator = readFileSync(new URL('../scripts/generate-influencer-pages.mjs', import.meta.url), 'utf8');
+  assert.ok(generator.includes("'| Original video title | '+tableText(video.title)+' |'"));
+});
+
+test('ten translated TBSkyen pages retain the 13-year-old safeguarding and Patreon context in concise metadata', () => {
+  for (const locale of ["de-de","es","fr-fr","ko-kr","pl-pl","pt-br","tr-tr","vi-vn","zh-cn","zh-tw"]) {
+    const source = readFileSync(new URL('../src/pages/' + locale + '/tbskyen.md', import.meta.url), 'utf8');
+    const title = JSON.parse(source.match(/^title: (.+)$/m)[1]);
+    const desc = JSON.parse(source.match(/^description: (.+)$/m)[1]);
+    assert.ok((title + ' | SERAPHINE-LORE').length <= 60, locale);
+    assert.ok(desc.length <= 160, locale);
+    for (const phrase of ['13', '@seradotwav', 'Patreon']) assert.ok(desc.includes(phrase), locale + ': ' + phrase);
+    assert.ok(source.includes('original: "/seraphine-tbskyen/"'), locale);
   }
 });
 
