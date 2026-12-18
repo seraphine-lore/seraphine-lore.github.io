@@ -3,6 +3,11 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.7.0 — Creator research profiles and favicon fidelity (18 December 2026, UTC+8)
+
+- Consolidate the two deployed updates below into a tagged release. Creator profiles, evidence tables and the original 128×128 favicon have passed their preceding deployment workflows.
+- Synchronise package and lockfile versions to 1.7.0 and add deployment-gated release notes. Preserve prior releases, existing metadata, README, research evidence and dependencies.
+
 ## 2026-12-18 (UTC+8) — Creator profiles and evidence tables
 
 - Add seven standalone creator profiles, with public career and channel sources, all 17 video examinations, their recorded views and dated source-coverage and audience-influence findings. DeicideAres is covered separately through the October X commentary and correction record.
