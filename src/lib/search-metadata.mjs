@@ -86,7 +86,14 @@ seraphine-youtube§Seraphine Lore — Audience Manipulation & Hate Wagon§17 vid
 skarner-biography§Skarner Biography — The Crystal Vanguard: Original Brackern Lore (2016–2020)
 skarner-dreamsong§Skarner Dreamsong: Original Brackern Lore, the Human Survivor and Seraphine
 skarnerphine§Skarnerphine: The Seraphine and Skarner Lore Controversy Explained
-sources§Seraphine Lore — Original Riot Sources & Brackern Evidence`;
+sources§Seraphine Lore — Original Riot Sources & Brackern Evidence
+necrit§Necrit — League of Legends lore and Seraphine fact-check§Necrit's Seraphine lore reviews: contradictory narration and four of six revisions omitted. Examine audience influence and player harassment.
+tbskyen§TBSkyen — Patreon, Seraphine lore and MINORS safeguarding§TBSkyen raised concerns about 13-year-old fans, monetised parasocial audience ties and omitted key lore evidence. Young-player harassment and safeguarding.
+skooch§Skooch — Gaming videos and Seraphine attention farming§Skooch admitted milking Seraphine for views. Four videos, selective lore evidence, audience influence and the harassment of real players.
+nickyboi§NickyBoi — Seraphine cherry-picking and hate cycle admission§NickyBoi omitted Riot's narrative context and acknowledged helping encourage hatred. Review his audience-facing claims and real-player harassment.
+proguides§ProGuides — League coaching and Seraphine source omissions§ProGuides cited Riot's article but omitted its Brackern rescue explanation. Examine incomplete audience coverage and player harassment.
+craisze§Craisze — Academic retrospective and Seraphine fact-check§Craisze's master's coursework recycled six-year-old lore misinformation for a new audience. Academic integrity, source omissions and player harassment.
+deicideares§DeicideAres — Esports commentary and Seraphine fact-check§DeicideAres's old-lore claim drew 263.3K views; the five-source correction offer drew 31. Examine evidence, audience influence and player harassment.`;
 const overrides = new Map(records.split('\n').map(line => {
   const [slug, title, description] = line.split('§');
   return [slug, { title, description }];

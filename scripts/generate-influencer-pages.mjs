@@ -241,6 +241,8 @@ const indexBody=[
     '| --- | --- | --- | --- | --- |',
     ...items.map(v=>'| '+dateLabel(v.published)+' | '+v.creator+' | '+videoLink(v)+' | '+(v.views===null?'Not recorded':'≈'+v.views.toLocaleString('en-GB'))+' | '+tableText(v.category)+' |'),
   ].join('\n')),
+  '## Creator profiles and public career information',
+  "- [Necrit](/necrit/)\n- [TBSkyen](/tbskyen/)\n- [Skooch](/skooch/)\n- [NickyBoi](/nickyboi/)\n- [ProGuides](/proguides/)\n- [Craisze](/craisze/)\n- [DeicideAres](/deicideares/)",
   '## Consolidated creator examinations',
   config.map(([slug,name])=>'- ['+name+'](/seraphine-'+slug+'/)').join('\n')+'\n- [Craisze — downstream retrospective](/'+videos.find(v=>v.creator==='Craisze').slug+'/)',
   '## Supplementary social-media examination',

@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-18 (UTC+8) — Creator profiles and evidence tables
+
+- Add seven standalone creator profiles, with public career and channel sources, all 17 video examinations, their recorded views and dated source-coverage and audience-influence findings. DeicideAres is covered separately through the October X commentary and correction record.
+- Link the profiles from the research directory and YouTube register; retain existing investigation routes, full evidence, README, version and dependencies. Add metadata and link regression coverage.
+- Keep the NickyBoi–Skooch collaboration in both relevant profiles without double-counting it in the master sample.
+
 ## 2026-12-18 (UTC+8) — Seraphine favicon resolution
 
 - Serve the original, SHA-256-verified 128×128 Riot portrait PNG as the favicon across all eleven layouts, without resizing or re-encoding it. Google's recommended favicon dimensions exceed 48×48.
