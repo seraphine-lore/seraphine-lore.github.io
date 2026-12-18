@@ -1,9 +1,9 @@
 ---
 layout: ../layouts/CharacterLayout.astro
-title: "Seraphine Build: Support, Mid and APC in Patch 26.24"
-h1: "Seraphine build — items and runes by role"
-description: "Compare Seraphine support, mid and bot APC builds, starting items, boots and rune choices with season 10 and early season 11 builds."
-intro: "Compare Seraphine support, mid and bot APC builds, starting items, boots and rune choices with season 10 and early season 11 builds."
+title: "Seraphine Build: Best Items, Runes & Skill Order (26.24)"
+h1: "Seraphine build — best items, runes and skill order"
+description: "Seraphine build for patch 26.24: Support, Mid and APC items, runes, spells and skill order, with ranked statistics and historical builds."
+intro: "Find the recommended Seraphine build for patch 26.24, with role-specific items, runes and skill order, ranked data and a historical build changelog."
 eyebrow: "LEAGUE OF LEGENDS · GAMEPLAY & HISTORICAL ARCHIVE"
 citations:
   - https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-24-notes/
@@ -13,6 +13,7 @@ citations:
   - https://metabot.gg/en/league/champion/Seraphine/build
   - https://developer.riotgames.com/docs/lol#data-dragon
   - https://metabot.gg/en/league/champion/Seraphine/build?role=UTILITY
+  - https://metabot.gg/en/league/champion/Seraphine/build?build=popular&role=UTILITY
   - https://metabot.gg/en/league/champion/Seraphine/build?role=MIDDLE
   - https://metabot.gg/en/league/champion/Seraphine/build?role=BOTTOM
   - https://invade.lol/champions/seraphine/statistics?role=bot
@@ -26,27 +27,39 @@ citations:
 
 **Mobile version:** [Seraphine Wild Rift build](/seraphine-wild-rift-build/).
 
-**PC League of Legends · Current snapshot: patch 26.24 (8 December 2026); reviewed 14 December 2026. Historical comparison: 29 October 2020–29 January 2021.**
+**PC League of Legends · Current snapshot: patch 26.24 (8 December 2026); reviewed 19 December 2026. Historical comparison: 29 October 2020–29 January 2021.**
 
 [Seraphine character guide](/seraphine/) · [Gameplay hub](/seraphine-guide/)
 
 ## Current gameplay — patch 26.24
 
-Patch 26.24 build examples by role:
+**Quick recommendation — Support:** Dream Maker, Echoes of Helia, Ionian Boots of Lucidity, then Moonstone Renewer and Rylai's Crystal Scepter. Take Summon Aery, Flash + Heal and max Q, then W, then E. Buy Rylai's before Moonstone when additional crowd control matters more than healing.
 
-| Role | Start | Item direction | Runes / spells |
+| Role | Start | Recommended items / core options | Summoner spells | Skill priority |
+| --- | --- | --- | --- | --- |
+| Support | Support quest item and potions | Dream Maker; Echoes of Helia; Ionian Boots of Lucidity; Moonstone Renewer and Rylai's | Flash + Heal; Exhaust as an alternative | Q → W → E |
+| Mid | Doran's Ring and potions | Blackfire Torch, Rylai's and Seraph's Embrace; Crimson Lucidity when available | Flash + Teleport | Q → E → W |
+| APC | Doran's Ring and potions | Blackfire Torch, Rylai's and Seraph's Embrace; Ionian Boots of Lucidity; situational Imperial Mandate | Flash + Teleport | Q → E → W |
+
+Rank Encore whenever available. Farming-role core options are popular completed items, not a claim that every match requires the same purchase order.
+
+### Recommended runes by role
+
+| Role | Keystone | Sorcery | Secondary |
 | --- | --- | --- | --- |
-| Support | Support quest item and potions | Echoes of Helia; Ionian Boots of Lucidity; Rylai's, Moonstone or Imperial Mandate | Summon Aery + Resolve; Flash/Heal or Exhaust |
-| Mid | Doran's Ring and potions | Consider Blackfire Torch, Archangel's and Rylai's; choose based on mana, safety and damage | Arcane Comet with Precision; Flash/Teleport |
-| APC | Doran's Ring and potions | Blackfire Torch, Rylai's Crystal Scepter and Imperial Mandate; consider Archangel's | Arcane Comet, Precision; Flash/Teleport or Barrier |
+| Support | Summon Aery | Manaflow Band, Transcendence, Gathering Storm | Resolve: Font of Life, Revitalize |
+| Mid | Arcane Comet | Manaflow Band, Transcendence, Gathering Storm | Precision: Presence of Mind, Legend: Haste |
+| APC | Arcane Comet | Manaflow Band, Transcendence, Gathering Storm | Precision: Legend: Haste, Cut Down |
+
+Example shards for all three roles: ability haste, adaptive force and health.
 
 ### Ranked results and purchase progression
 
 | Role | Patch 26.24 Emerald+ games | Win rate | Dataset update (UTC) |
 | --- | ---: | ---: | --- |
-| [Support](https://metabot.gg/en/league/champion/Seraphine/build) | 8,075 | 50.8% | 13 Dec 2026 |
-| [Mid](https://metabot.gg/en/league/champion/Seraphine/build?role=MIDDLE) | 119 | 53.8% | 12 Dec 2026 |
-| [APC](https://metabot.gg/en/league/champion/Seraphine/build?role=BOTTOM) | 844 | 48.5% | 13 Dec 2026 |
+| [Support](https://metabot.gg/en/league/champion/Seraphine/build?build=popular&role=UTILITY) | 20,235 | 50.3% | 16 Dec 2026 |
+| [Mid](https://metabot.gg/en/league/champion/Seraphine/build?role=MIDDLE) | 460 | 46.5% | 15 Dec 2026 |
+| [APC](https://metabot.gg/en/league/champion/Seraphine/build?role=BOTTOM) | 2,004 | 49.8% | 16 Dec 2026 |
 
 | Role | Example completed-item progression |
 | --- | --- |
@@ -54,9 +67,27 @@ Patch 26.24 build examples by role:
 | Mid | <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/2503.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Blackfire Torch → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3003.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Archangel's Staff → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3116.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Rylai's Crystal Scepter |
 | APC | <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/2503.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Blackfire Torch → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3116.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Rylai's Crystal Scepter → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/4005.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Imperial Mandate; <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3158.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Ionian Boots of Lucidity and the <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3003.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Archangel's Staff → <img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3040.png" width="32" height="32" alt="" loading="lazy" style="display:inline-block;vertical-align:middle" /> Seraph's Embrace mana route are alternatives according to game state. |
 
-The support progression follows MetaBot's published sequence; Helia was its first item in 59% of games. The mid example is the source's recent pro/Challenger three-item combination, not an optimum inferred from the 119 ranked games. Invade's bot snapshot identifies Blackfire, Rylai's and Mandate as a played core; MetaBot separately records Seraph's among popular later purchases. Buy Tear early if choosing its stacking route. Item artwork: [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon), asset version 16.24.1.
+The support path follows MetaBot's dated 16 December snapshot: Helia was the most frequently purchased first item (58%). The kpm.gg recommendation instead puts Rylai's before Moonstone. Both are viable directions. For Mid, the illustrated three-item sequence is a high-ranked example; the 460-game ranked sample is relatively small. For APC, the illustrated Mandate route is an example recorded by Invade, while the updated MetaBot sample shows Seraph's Embrace in 47% of bot games and Mandate in 43%. Buy Tear early if choosing the stacking route.
+
+These are observations from ranked games, not controlled comparisons. Completed-item win rates can be inflated by games in which players already had a gold lead. Choose the build according to your role, team composition and opponents. Item artwork: [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon), asset version 16.24.1.
 
 Buy mana components if spell costs are limiting your farm. On support, prioritise affordable protection or control when your carry is threatened.
+
+## Latest patch changes and build changelog
+
+[Riot's 26.24 patch notes](https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/) were published on 8 December 2026. MetaBot's build comparison records no direct Seraphine, recommended-item or rune changes from 26.23 to 26.24. The update below reflects newer ranked samples, not a new balance patch.
+
+<details>
+<summary><strong>Patch 26.24 — 19 December 2026: current build review</strong></summary>
+<p>Support: retained Helia and the Moonstone/Rylai's alternatives. Added the Dream Maker upgrade, complete rune recommendations and skill priorities for all three roles. Mid and APC now foreground the popular Seraph's Embrace mana route, with Mandate as a situational APC option. The ranked samples increased to 20,235 Support, 460 Mid and 2,004 APC games (15–16 December UTC).</p>
+</details>
+
+<details>
+<summary><strong>Patch 26.24 — 14 December 2026: original review</strong></summary>
+<p>Archived ranked snapshot: Support 8,075 games (50.8%); Mid 119 (53.8%); APC 844 (48.5%), from 12–13 December UTC. The initial build examples featured Helia/Moonstone/Rylai's for Support, Blackfire/Archangel's/Rylai's for Mid, and Blackfire/Rylai's/Mandate for APC, with a Tear route as an alternative.</p>
+</details>
+
+Future entries record the patch, review date, material changes to recommended items, runes or skill order, and the underlying source. Full champion balance history remains on the [Seraphine patch history](/seraphine-patch-history/) page.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
@@ -86,10 +117,11 @@ For the reasoning behind each item see [items](/seraphine-items/); for full rune
 - [Riot — Patch 26.24, 8 December 2026](https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/)
 - [Riot — Seraphine champion profile](https://www.leagueoflegends.com/en-us/champions/seraphine/)
 - [kpm.gg — support build, patch 26.24](https://kpm.gg/lol/champions/seraphine/build)
-- [MetaBot — updated support build, 13 December 2026](https://metabot.gg/en/league/champion/Seraphine/build)
+- [MetaBot — Support build, 16 December 2026 snapshot](https://metabot.gg/en/league/champion/Seraphine/build?build=popular&role=UTILITY)
+- [MetaBot — Support build, original 13 December 2026 source](https://metabot.gg/en/league/champion/Seraphine/build)
 - [MetaBot — earlier support build snapshot, 12 December 2026](https://metabot.gg/en/league/champion/Seraphine/build?role=UTILITY)
-- [MetaBot — mid build, patch 26.24](https://metabot.gg/en/league/champion/Seraphine/build?role=MIDDLE)
-- [MetaBot — bot carry build, patch 26.24](https://metabot.gg/en/league/champion/Seraphine/build?role=BOTTOM)
+- [MetaBot — Mid build, 15 December 2026 snapshot](https://metabot.gg/en/league/champion/Seraphine/build?role=MIDDLE)
+- [MetaBot — APC build, 16 December 2026 snapshot](https://metabot.gg/en/league/champion/Seraphine/build?role=BOTTOM)
 - [Invade — bot carry data, patch 26.24](https://invade.lol/champions/seraphine/statistics?role=bot)
 - [Riot — Patch 10.23, November 2020](https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-23-notes/)
 - [Riot — Patch 11.1, January 2021](https://www.leagueoflegends.com/en-us/news/game-updates/patch-11-1-notes/)
