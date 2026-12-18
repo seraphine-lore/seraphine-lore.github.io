@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.7.1 — NightmareELEGY: narrative context and build history (19 December 2026, UTC+8)
+
+- Reorder the README opening so readers unfamiliar with League of Legends first understand Runeterra, K/DA, @seradotwav, Skarner, the Brackern and Hextech. Establish the dated 2016 DreamSONG and Clan Ferros sources before Champion Insights (12 October 2020), original voice-over, the October biography revisions and developer clarifications.
+- Explicitly connect Rayla Heide's work on both champions, Seraphine's role in giving the Brackern a voice, and the warning about hatred left unchecked. Move the #JusticeForSkarner meta-satire after the supporting exhibits and introduce the CTO's DreamSONG → NightmareELEGY conclusion. Preserve testimony, evidence tables, screenshot paths, recorded engagement, source links and the distinction between original canon and project meta-satire.
+- Consolidate the successfully deployed PC patch 26.24 and Wild Rift patch 7.3h build updates: role-specific item and rune recommendations, dated ranked evidence and compact build changelogs. Preserve the original 2020–2021 build archives and canonical URLs.
+- Update the README ordering regression and retain the existing source, safeguarding, evidence and delivery checks. Synchronise package and lockfile versions to 1.7.1 without changing dependencies, routes, evidence files or earlier releases. Publish the tag only after the production deployment succeeds.
+
 ## v1.7.0 — Creator research profiles and favicon fidelity (18 December 2026, UTC+8)
 
 - Consolidate the two deployed updates below into a tagged release. Creator profiles, evidence tables and the original 128×128 favicon have passed their preceding deployment workflows.

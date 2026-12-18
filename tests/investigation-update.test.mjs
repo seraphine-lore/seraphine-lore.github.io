@@ -51,15 +51,45 @@ test('only optional MGS2 background context is active by default; original notic
   assert.doesNotMatch(visible, /<details[^>]*\sopen(?:\s|>)/);
 });
 
-test('README starts with the problem statement and preserves evidence-led CTO and CPO sections', () => {
+test('README establishes background before the problem statement and preserves evidence-led CTO and CPO sections', () => {
   const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
   const visible = source.replace(/<!--[\s\S]*?-->/g, '');
   const headings = [...visible.matchAll(/^## (.+)$/gm)].map(match => match[1]);
-  assert.equal(headings[0], 'Problem Statement');
-  assert.equal(headings.length, 25);
+  assert.deepEqual(headings.slice(0, 6), ['Background Context', 'Problem Statement', 'NPO Objective', 'Investigation Overview', 'Business Context and Impact', 'Research Scope and Methodology']);
+  assert.equal(headings.length, 26);
   for (const section of ['CTO Breakthroughs', 'CTO Recommendations', 'CPO Review and Reader Advisory', 'Acceptance Criteria', 'Factually Recorded Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
   for (const fact of ['8,211,050', '5,739,260', '136', '912,333', '181 JavaScript', '232 canonical', '£362.91', 'CTO BREAKTHROUGH', 'CTO RECOMMENDATION', 'CPO REVIEW', 'COMPLICITY SAFETY ACT']) assert.ok(visible.includes(fact), fact);
   assert.doesNotMatch(visible, /\*\*RED NOTICE — FAO: ASHA SHARMA|CTO STATUS: 1 HP|ENDGAME — X months|TE: 1 HR|!\[INVESTIGATION UPDATE/);
   assert.equal((visible.match(/m\.youtube\.com\/watch\?v=jIYBod0ge3Y/g) || []).length, 1);
   assert.match(visible, /Primary Acceptance Criterion \(UX\)/);
+});
+
+test('README establishes the original narrative and evidence before the NightmareELEGY meta-satire', () => {
+  const visible = readFileSync(new URL('../README.md', import.meta.url), 'utf8').replace(/<!--[\s\S]*?-->/g, '');
+  const sequence = [
+    '## Background Context',
+    '### League of Legends',
+    '### K/DA — music and alternative universes',
+    '### Seraphine and @seradotwav — 2020',
+    '### Skarner and the Brackern — DreamSONG (May 2016)',
+    '### Clan Ferros — November 2016',
+    '### Champion Insights: Seraphine — 12 October 2020',
+    'Rayla Heide, the narrative writer behind Skarner',
+    'She may not be able to save them, but that doesn’t mean she doesn’t care for them',
+    'The brackern fuel our city, our future. All I can do is sing their elegy.',
+    'Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.',
+    '## Problem Statement',
+    '### 18 December 2026 — Misinformation amplified, factual corrections ignored',
+    '### The hypocrisy, tragic meta-irony and meta-satire of #JusticeForSkarner',
+    '**DreamSONG evolves into NightmareELEGY.**',
+    'The cancelled lore now continues in the same universe as',
+    '## NPO Objective',
+  ];
+  let previous = -1;
+  for (const term of sequence) {
+    const position = visible.indexOf(term, previous + 1);
+    assert.ok(position > previous, term);
+    previous = position;
+  }
+  assert.doesNotMatch(visible, /NightmareSONG/);
 });

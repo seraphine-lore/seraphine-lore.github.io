@@ -6,47 +6,97 @@
 
 **Software licence:** [MIT](LICENSE) · [Licensing scope and third-party rights](LICENSE-SCOPE.md)
 
+## Background Context
+
+### League of Legends
+
+*League of Legends* is a free-to-play competitive multiplayer game developed by Riot Games and released in 2009. Players control playable characters known as champions, each with distinct abilities, personalities and fictional histories within a fantasy universe called Runeterra. These fictional histories are known as lore. A skin is an alternative appearance for a champion; a custom skin is an unofficial modification of that appearance.
+
+### K/DA — music and alternative universes
+
+In November 2018, Riot Games introduced [K/DA](https://www.leagueoflegends.com/en-us/event/kda-official-fan-club/), a virtual K-pop (Korean popular music) group comprising four League of Legends champions: Ahri, Akali, Evelynn and Kai'Sa.
+
+Unlike their original counterparts in Runeterra, these characters are portrayed as musicians in an alternative fictional universe modelled on our own world.
+
+The group debuted with [POP/STARS](https://www.youtube.com/watch?v=UOxkGD8qRB4), featuring real-world musical artists Madison Beer, Jaira Burns and members of the South Korean K-pop group (G)I-DLE.
+
+### Seraphine and @seradotwav — 2020
+
+In 2020, Riot introduced Seraphine, a fictional teenage singer, through the social media account [@seradotwav](https://x.com/seradotwav).
+
+Within the same universe as K/DA, she was portrayed as an aspiring independent musician who subsequently collaborated with the group on [MORE](https://www.youtube.com/watch?v=3VTkBuxU4yk), released on 28 October 2020.
+
+Seraphine became the 152nd playable League of Legends champion on 29 October 2020. Her original Runeterra characterisation establishes a magical ability to hear the emotions of others through music — an ability with particular significance to another champion, Skarner.
+
+### Skarner and the Brackern — DreamSONG (May 2016)
+
+**The Brackern** were an ancient, sentient species whose life crystals preserved the consciousness and memories of generations. **Skarner** is one of their surviving kin. His [original biography, archived in May 2016](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html), identifies human crystal hunters as the attackers of the sleeping Brackern. In the original lore, stolen Brackern crystals powered Hextech technology in Piltover whilst their souls remained trapped within them.
+
+In [DreamSONG (2016)](https://seraphine-lore.github.io/skarner-dreamsong/) ([Riot's original story](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/)), Skarner sings of his people's suffering, longing for humanity to HEAR him. Unable to communicate with humanity, his grief turns to rage.
+
+Narrative writer Rayla Heide (Jellbug), who wrote DreamSONG, explained the significance of the surviving human woman in her [May 2016 narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html):
+
+> She's the only one who can pass on Skarner's dreamsong to the other humans.
+
+### Clan Ferros — November 2016
+
+[Camille's original biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) ([2016 publication archive](https://www.surrenderat20.net/2016/11/piltover-story-page.html)) establishes that her family, [Clan Ferros](https://seraphine-lore.github.io/clan-ferros-genocide/), accumulated much of its wealth through harvesting Brackern crystals.
+
+This exploitation preceded Seraphine's birth by generations and had been publicly documented approximately four years before her playable release.
+
+### Champion Insights: Seraphine — 12 October 2020
+
+**Rayla Heide, the narrative writer behind Skarner's DreamSONG (2016), was also a narrative writer developing Seraphine's original characterisation in 2020.**
+
+In Riot Games' [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October 2020, Heide explains her intention to make Seraphine deeply empathetic. Fellow narrative writer Daniel Couts explicitly establishes that Seraphine is the first person able to hear the Brackern within Hextech crystals, including Skarner's family.
+
+Riot directly addressed the distinction between Seraphine's inability to rescue the Brackern and her concern for them:
+
+> She may not be able to save them, but that doesn’t mean she doesn’t care for them
+
+Her [original voice-over](https://seraphine-lore.github.io/seraphine-voice-lines/) reinforces this connection:
+
+> The brackern fuel our city, our future. All I can do is sing their elegy.
+
+An elegy is a song or poem of mourning.
+
+Skarner wanted humanity to HEAR his SONG.
+
+Seraphine could HEAR their SONG and SING their ELEGY.
+
+**Seraphine was helping the Brackern by hearing their suffering and singing their ELEGY, directly addressing Skarner's struggle to make humanity HEAR his SONG.** The original narrative establishes her empathy and concern; it does not depict a completed rescue of the Brackern.
+
+### The ELEGY — 13–29 October 2020
+
+Seraphine's [original biography of 13 October 2020](https://seraphine-lore.github.io/seraphine-champion-biography/) states:
+
+> The voice of her hextech crystal had spoken of what hatred left unchecked could accomplish.
+
+The [29 October 2020 biography revision](https://seraphine-lore.github.io/seraphine-lore-changes/) made the musical connection explicit:
+
+> Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.
+
+Riot co-founder [Marc Merrill's 28 October statement](https://x.com/MarcMerrill/status/1321595282878996482) acknowledged a narrative execution defect. Designer [Jeevun Sidhu's 29 October clarification](https://twitter.com/JeevunSidhu/status/1321936795597066241) further established that Seraphine would try to give the Brackern a voice if she understood their situation. [Standing Room Only](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/) depicts her continuing desire to hear the crystal. These primary sources establish the narrative connection between the two champions.
+
+[Original sources and all six biography revisions](https://seraphine-lore.github.io/seraphine-lore-changes/) · [Original Skarner biography](https://seraphine-lore.github.io/skarner-biography/) · [DreamSONG and Seraphine — narrative parallels](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/).
+
 ## Problem Statement
 
 **Six years of systemic information integrity failure — 2020–2026.**
 
 Influencer attention farming, selective primary-source coverage, parasocial MISOGYNY, misleading SEO and downstream AI data contamination continue to damage the original IP six years after Seraphine's release.
 
-The accusation that Seraphine knowingly exploited the Brackern for personal fame directly contradicts Riot Games' original narrative evidence, published before her playable release in October 2020.
+The accusation that Seraphine knowingly exploited the Brackern for personal fame directly contradicts Riot Games' original narrative evidence, published before her playable release in October 2020. Yet community narratives became so extremely twisted by parasocial hatred — hostility rooted in a one-sided emotional attachment to a fictional character — that the very character capable of helping Skarner and his people was portrayed as responsible for their suffering.
 
 Complicit false narratives have contributed to the harassment of real, sentient players. Following a bereavement, my wife turned to gaming for relaxation, only to encounter sexual harassment simply for BEING Seraphine.
 
 The scale of the investigation: **8,211,050 cumulative views across 17 examined YouTube videos, six creators, eight historical primary-source pillars and 136 video–source classifications.** The original release-period sample alone records 5,739,260 views.
 
-
-
 [Original narrative evidence](https://seraphine-lore.github.io/seraphine-original-lore/) · [Timestamped video examinations and evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [AI misinformation](https://seraphine-lore.github.io/seraphine-ai-misinformation/) · [Player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/)
-
-### Background context — League of Legends and the original lore
-
-*League of Legends* is a free-to-play game in which players choose playable characters called champions. Their fictional histories are known as lore. A custom skin is an unofficial modification of a champion's appearance.
-
-**The Brackern** were an ancient sentient species whose life crystals preserved the consciousness and memories of generations. **Skarner** is one of their surviving kin. In the original lore, stolen Brackern crystals powered Hextech technology whilst their souls remained trapped within them. **Clan Ferros**, Camille's family, amassed wealth through crystal harvesting generations before Seraphine's birth. **Seraphine** is the fictional teenage singer whom Riot's developers described as the first person able to hear the Brackern within these crystals.
-
-### The hypocrisy and tragic meta-irony of #JusticeForSkarner
-
-#JusticeForSkarner became a vehicle for parasocial hatred towards a fictional teenage girl under the guise of justice.
-
-If the campaign genuinely sought justice for the Brackern, the outrage should have been directed towards [Clan Ferros](https://seraphine-lore.github.io/clan-ferros-genocide/), whose wealth was built upon their exploitation generations before Seraphine's birth. The [original Skarner biography](https://seraphine-lore.github.io/skarner-biography/) identifies human crystal thieves as the attackers; [Camille's historical biography](https://www.surrenderat20.net/2016/11/piltover-story-page.html) documents the industry that enriched her family.
-
-Instead, the hatred was directed towards the very character who could HEAR their SONG and SING their ELEGY.
-
-**CTO conclusion:** The misinformed backlash contributed to the abandonment of the potential Seraphine–Skarner storyline. Riot replaced Skarner's original lore in April 2024 — a retcon, or retrospective replacement of established fictional history.
-
-Skarner lost his DreamSONG. The Brackern lost their potential advocate.
-
-**#JusticeForSkarner became its own NightmareSONG.**
-
-[Original narrative evidence](https://seraphine-lore.github.io/seraphine-skarner/) · [The Skarner retcon](https://seraphine-lore.github.io/seraphine-skarner-brackern-retcon/)
 
 ### Six years later — misinformation, parasocial hatred and MISOGYNY (2020–2026)
 
-**October 2020 — the original narrative evidence.** Riot Games published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October, explaining her empathy and ability to hear the Brackern's SONG before her playable release. Her original voice-over states: “The brackern fuel our city, our future. All I can do is **sing** their **elegy**.” The [2016 Skarner biography](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) identifies human crystal thieves as the attackers of Skarner's kin, not Seraphine. [Original sources and all six biography revisions](https://seraphine-lore.github.io/seraphine-lore-changes/).
+**Selective source coverage, attention farming and hypocrisy.** Necrit compared two of six biography revisions; TBSkyen three of six. Both omitted #3, #5 and #6: the crystal's warning about unchecked hatred, Seraphine's continuing desire to hear it and her inclusive motivation. Skooch acknowledged: “I know that I have milked her for every single view I can”. A fictional teenage girl was accused of exploiting suffering for personal fame whilst the controversy surrounding that accusation was itself exploited for views. The 12-video sample recorded 5,739,260 views versus 912,333 across 14 videos about 2XKO's end of active development — **6.29 times as many cumulative views** for controversy surrounding one optional champion. [Evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/).
 
 **Parasocial hatred towards a fictional teenage girl — June 2021 to 12 November 2026 (five years and five months later):** The original horror artwork depicts fictional dismemberment of Seraphine, a teenage girl. The later custom Skarner skin *It That Sings* explicitly draws on that artwork. On 16 November 2026 its creator stated: “That art was one of the main references for making this.”
 
@@ -57,6 +107,25 @@ Skarner lost his DreamSONG. The Brackern lost their potential advocate.
 | [Original Reddit post](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) | [Custom skin post and creator reference](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/) |
 
 **Further recorded engagement for the November 2026 custom skin:** X — **115,907 views, 1,453 likes, 113 reposts, 21 quotes and 15 replies** (third-party indexed snapshot); Instagram — **3,262 likes, 62 comments, 95 reposts, 4,710 shares and 340 saves**. Recorded on 2 December 2026. Five years and five months later, the fictional teenage girl capable of hearing the suffering of Skarner's kin became the subject of the same punitive horror imagery. [Parasocial hatred — full custom skin investigation](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/) · [Original evidence and provenance](public/OSINT/community-culture/manifest.json).
+
+**October–December 2026 — misinformation continues:**
+
+- **11 October — Academic integrity failure:** The [Craisze “Academic Retrospective”](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) narrates revised wording as original lore (15:14–15:21) and repeats the career-exploitation accusation (15:29–15:35). Six years after the original developer explanation, this is a failure of basic historical source verification, not academic rigour.
+- **21–22 October — Misinformation amplified, factual corrections silenced:** Renewed X discussion and subsequent commentary recorded **414,000 views** and **263,300 views** respectively. The 22 October commentary displayed **14,000 likes, 545 reposts, 87 replies and 866 bookmarks** at the 5 December capture. My primary-source correction received **133 views — BOOST PAUSED.** My evidence-based Reddit submissions were also removed. Compare the [October 2026 source chronology](https://seraphine-lore.github.io/october-2026-source-provenance/) and [DeicideAres examination](https://seraphine-lore.github.io/seraphine-deicideares/).
+- **25 November — False accusation, 544 likes:** FirstRespawn published *What If You Were Born as Seraphine?*, fairly retelling the official lore and explicitly crediting Riot Games' biography. Yet a comment beneath the video repeated the false accusation that Seraphine killed Skarner's family: **544 likes** at the 15 December capture.
+
+| FirstRespawn — Instagram Reel | False lore accusation in its comments |
+| :---: | :---: |
+| [<img src="public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png" alt="FirstRespawn Seraphine lore Reel with recorded engagement" width="300" />](public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png) | [<img src="public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.png" alt="False claim about Skarner's family with 544 Instagram likes" width="300" />](public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.png) |
+| **7,600 likes · 72 comments · 319 reposts · 1,830 shares** | **544 likes** |
+
+The captured comment reads: “What about the part wheb she k\*lled skarner's family”. Riot's [original Skarner biography (2016)](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) identifies human crystal thieves, not Seraphine. Riot's [Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) documents Clan Ferros's historical crystal harvesting generations before Seraphine's birth. [Clan Ferros and the Brackern genocide](https://seraphine-lore.github.io/seraphine-double-standards/) · [Original Skarner biography and raid](https://seraphine-lore.github.io/skarner-biography/). **Credit to FirstRespawn for citing the original lore.** Even beneath a fair retelling of Riot's official biography, the false accusation received 544 likes. [Official biography attribution screenshot](public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-official-biography.png) · [Full FirstRespawn case study](https://seraphine-lore.github.io/firstrespawn-what-if-you-were-born-as-seraphine/) · [Family-killing fact check](https://seraphine-lore.github.io/seraphine-killed-skarners-family/).
+
+**Late November 2026 — explicit MISOGYNY:** A SkarnerMains post titled “As a Sona main i have to stand with the Skarners main community to silence the e-thot” displayed a net score of +3 and an age of 19 hours in the 1 December 2026 capture (08:29, device time). This is not constructive gameplay feedback or narrative criticism. **It is a sexualised, misogynistic insult directed towards a fictional teenage girl.** My wife and other real, sentient players have experienced harassment simply for being Seraphine. Original capture: [OSINT misogyny manifest](public/OSINT/misogyny/manifest.json); later screenshot copy archived 18 December 2026. See the [misogyny and sexist abuse evidence register](https://seraphine-lore.github.io/seraphine-misogyny/).
+
+[<img src="public/OSINT/misogyny/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png" alt="Late November 2026 SkarnerMains post titled silence the e-thot, archived screenshot copy" width="340" />](public/OSINT/misogyny/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png)
+
+[Original post evidence and provenance](public/OSINT/misogyny/manifest.json).
 
 ### 18 December 2026 — Misinformation amplified, factual corrections ignored
 
@@ -90,31 +159,29 @@ Human crystal thieves attacked Skarner's kin. Clan Ferros harvested Brackern cry
 
 [Original DreamSONG narrative](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/) · [Clan Ferros and the Brackern genocide](https://seraphine-lore.github.io/seraphine-double-standards/) · [Original Skarner biography](https://seraphine-lore.github.io/skarner-biography/).
 
-**Late November 2026 — explicit MISOGYNY:** A SkarnerMains post titled “As a Sona main i have to stand with the Skarners main community to silence the e-thot” displayed a net score of +3 and an age of 19 hours in the 1 December 2026 capture (08:29, device time). This is not constructive gameplay feedback or narrative criticism. **It is a sexualised, misogynistic insult directed towards a fictional teenage girl.** My wife and other real, sentient players have experienced harassment simply for being Seraphine. Original capture: [OSINT misogyny manifest](public/OSINT/misogyny/manifest.json); later screenshot copy archived 18 December 2026. See the [misogyny and sexist abuse evidence register](https://seraphine-lore.github.io/seraphine-misogyny/).
-
-[<img src="public/OSINT/misogyny/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png" alt="Late November 2026 SkarnerMains post titled silence the e-thot, archived screenshot copy" width="340" />](public/OSINT/misogyny/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png)
-
-[Original post evidence and provenance](public/OSINT/misogyny/manifest.json).
-
-**October–December 2026 — misinformation continues:**
-
-- **11 October — Academic integrity failure:** The [Craisze “Academic Retrospective”](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) narrates revised wording as original lore (15:14–15:21) and repeats the career-exploitation accusation (15:29–15:35). Six years after the original developer explanation, this is a failure of basic historical source verification, not academic rigour.
-- **21–22 October — Misinformation amplified, factual corrections silenced:** Renewed X discussion and subsequent commentary recorded **414,000 views** and **263,300 views** respectively. The 22 October commentary displayed **14,000 likes, 545 reposts, 87 replies and 866 bookmarks** at the 5 December capture. My primary-source correction received **133 views — BOOST PAUSED.** My evidence-based Reddit submissions were also removed. Compare the [October 2026 source chronology](https://seraphine-lore.github.io/october-2026-source-provenance/) and [DeicideAres examination](https://seraphine-lore.github.io/seraphine-deicideares/).
-- **25 November — False accusation, 544 likes:** FirstRespawn published *What If You Were Born as Seraphine?*, fairly retelling the official lore and explicitly crediting Riot Games' biography. Yet a comment beneath the video repeated the false accusation that Seraphine killed Skarner's family: **544 likes** at the 15 December capture.
-
-| FirstRespawn — Instagram Reel | False lore accusation in its comments |
-| :---: | :---: |
-| [<img src="public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png" alt="FirstRespawn Seraphine lore Reel with recorded engagement" width="300" />](public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png) | [<img src="public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.png" alt="False claim about Skarner's family with 544 Instagram likes" width="300" />](public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.png) |
-| **7,600 likes · 72 comments · 319 reposts · 1,830 shares** | **544 likes** |
-
-The captured comment reads: “What about the part wheb she k\*lled skarner's family”. Riot's [original Skarner biography (2016)](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) identifies human crystal thieves, not Seraphine. Riot's [Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) documents Clan Ferros's historical crystal harvesting generations before Seraphine's birth. [Clan Ferros and the Brackern genocide](https://seraphine-lore.github.io/seraphine-double-standards/) · [Original Skarner biography and raid](https://seraphine-lore.github.io/skarner-biography/). **Credit to FirstRespawn for citing the original lore.** Even beneath a fair retelling of Riot's official biography, the false accusation received 544 likes. [Official biography attribution screenshot](public/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-official-biography.png) · [Full FirstRespawn case study](https://seraphine-lore.github.io/firstrespawn-what-if-you-were-born-as-seraphine/) · [Family-killing fact check](https://seraphine-lore.github.io/seraphine-killed-skarners-family/).
-
-**Selective source coverage, attention farming and hypocrisy.** Necrit compared two of six biography revisions; TBSkyen three of six. Both omitted #3, #5 and #6: the crystal's warning about unchecked hatred, Seraphine's continuing desire to hear it and her inclusive motivation. Skooch acknowledged: “I know that I have milked her for every single view I can”. A fictional teenage girl was accused of exploiting suffering for personal fame whilst the controversy surrounding that accusation was itself exploited for views. The 12-video sample recorded 5,739,260 views versus 912,333 across 14 videos about 2XKO's end of active development — **6.29 times as many cumulative views** for controversy surrounding one optional champion. [Evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/).
-
 **Downstream AI information integrity failure.** Claude, Gemini and ChatGPT reproduced inaccurate historical claims or source attributions despite the availability of Riot Games' original publications. [AI evidence](https://seraphine-lore.github.io/seraphine-ai-misinformation/).
 
 **Six years later, the hate train continues.** The [six-year evidence chronology](https://seraphine-lore.github.io/seraphine-lore-misinformation-six-years-later/) and [real player harassment evidence](https://seraphine-lore.github.io/seraphine-player-harassment/) document the consequences of misinformation and the safeguarding concerns for MINORS.
 
+### The hypocrisy, tragic meta-irony and meta-satire of #JusticeForSkarner
+
+If these fans genuinely wanted justice for Skarner and the Brackern, where was the equivalent outrage towards [Clan Ferros](https://seraphine-lore.github.io/clan-ferros-genocide/) between 2016 and 2020?
+
+Instead, Skarner's suffering became a tool to perpetuate parasocial hatred towards the very character who could HEAR their SONG and SING their ELEGY.
+
+**CTO conclusion:** The misinformed backlash contributed to the abandonment of the potential Seraphine–Skarner storyline. Riot replaced Skarner's original lore in April 2024 — a retcon, or retrospective replacement of established fictional history. The potential storyline never materialised.
+
+Skarner lost his DreamSONG. The Brackern lost their potential advocate.
+
+From the original horror artwork of June 2021 to its recreation as a custom Skarner skin in November 2026, the parasocial hatred persists. The very warning contained within Seraphine's ELEGY about hatred left unchecked became a tragic real-world parallel.
+
+**DreamSONG evolves into NightmareELEGY.**
+
+The ultimate meta-satire: this project exposes the League of Legends community's **UNCHECKED HATRED** towards a fictional teenage girl and its devastating consequences for **REAL, SENTIENT players.**
+
+The cancelled lore now continues in the same universe as **[@seradotwav](https://x.com/seradotwav).**
+
+[Original narrative evidence](https://seraphine-lore.github.io/seraphine-skarner/) · [The Skarner retcon](https://seraphine-lore.github.io/seraphine-skarner-brackern-retcon/)
 
 ## NPO Objective
 
@@ -160,8 +227,6 @@ An independent investigation into six years of misinformation surrounding Seraph
 **Investigation period:** October 2020 – December 2026. **Delivery:** An independent, CTO-led research web application, with product, engineering, design, QA and evidence-preservation work organised through the product delivery framework below.
 
 ## Business Context and Impact
-
-### Background context — League of Legends, Wild Rift and the mobile gaming market
 
 ### What is League of Legends?
 
