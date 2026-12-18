@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 
 const layouts = new URL('../src/layouts/', import.meta.url);
-test('all document layouts place the project notice first, before the always-visible header navigation', () => {
+test('all document layouts place the recommended background context first, before the always-visible header navigation', () => {
   const docs = readdirSync(layouts).filter(name => name.endsWith('.astro')).map(name => [name, readFileSync(new URL(name, layouts), 'utf8')]).filter(([, source]) => source.includes('<title>'));
   assert.ok(docs.length >= 11);
   for (const [name, source] of docs) {
@@ -20,7 +20,7 @@ test('update links to an existing evidence anchor and uses a timestamp', () => {
   assert.ok(banner.includes('2026-12-03T07:40:00+07:00'));
 });
 
-test('red notice addresses Asha Sharma and records the dated development handover', () => {
+test('archived red notice preserves its original recipient and dated development handover', () => {
   const banner = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8');
   const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
   for (const source of [banner, readme]) {
@@ -31,4 +31,35 @@ test('red notice addresses Asha Sharma and records the dated development handove
   }
   assert.match(banner, /datetime="2026-12-13"/);
   assert.match(banner, /datetime="2026-12-14"/);
+});
+
+test('only optional MGS2 background context is active by default; original notice is build-time gated', () => {
+  const banner = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8');
+  assert.match(banner, /const SHOW_LEGACY_RED_NOTICE = false;/);
+  const legacy = banner.indexOf('{SHOW_LEGACY_RED_NOTICE && (');
+  const current = banner.indexOf('{!SHOW_LEGACY_RED_NOTICE && (');
+  assert.ok(legacy > 0 && current > legacy);
+  const archived = banner.slice(legacy, current);
+  const visible = banner.slice(current, banner.indexOf('<style>', current));
+  assert.match(archived, /PROJECT RED NOTICE/);
+  assert.match(archived, /ChildhoodDreams/);
+  assert.match(archived, /culture-exhibits/);
+  assert.match(visible, /RECOMMENDED BACKGROUND CONTEXT — MGS2/);
+  assert.match(visible, /AI-fuelled misinformation/);
+  assert.match(visible, /youtube-nocookie\.com\/embed\/jIYBod0ge3Y/);
+  assert.doesNotMatch(visible, /PROJECT RED NOTICE|ChildhoodDreams|culture-exhibits|POST-HOSPITALISATION/);
+  assert.doesNotMatch(visible, /<details[^>]*\sopen(?:\s|>)/);
+});
+
+test('README starts with the problem statement and preserves evidence-led CTO and CPO sections', () => {
+  const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  const visible = source.replace(/<!--[\s\S]*?-->/g, '');
+  const headings = [...visible.matchAll(/^## (.+)$/gm)].map(match => match[1]);
+  assert.equal(headings[0], 'Problem Statement');
+  assert.equal(headings.length, 25);
+  for (const section of ['CTO Breakthroughs', 'CTO Recommendations', 'CPO Review and Reader Advisory', 'Acceptance Criteria', 'Factually Recorded Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
+  for (const fact of ['8,211,050', '5,739,260', '136', '912,333', '181 JavaScript', '232 canonical', '£362.91', 'CTO BREAKTHROUGH', 'CTO RECOMMENDATION', 'CPO REVIEW', 'COMPLICITY SAFETY ACT']) assert.ok(visible.includes(fact), fact);
+  assert.doesNotMatch(visible, /\*\*RED NOTICE — FAO: ASHA SHARMA|CTO STATUS: 1 HP|ENDGAME — X months|TE: 1 HR|!\[INVESTIGATION UPDATE/);
+  assert.equal((visible.match(/m\.youtube\.com\/watch\?v=jIYBod0ge3Y/g) || []).length, 1);
+  assert.match(visible, /Primary Acceptance Criterion \(UX\)/);
 });

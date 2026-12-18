@@ -1,6 +1,19 @@
 # Changelog
 
+
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
+
+## v1.5.0 — Six years of misinformation: investigation and product documentation (18 December 2026, UTC+8)
+
+- Refactor README into 25 ordered product-investigation and engineering-delivery sections, leading with Problem Statement and NPO Objective. Retain original testimony, religious expressions, deliberate emphasis, CTO BREAKTHROUGH, CTO RECOMMENDATION, CPO REVIEW, COMPLICITY, Jira terminology, source quotations, evidence registers, financial disclosures and historical engagement figures.
+- Relocate dated red-notice evidence, CTO AI downstream correction, leadership recommendations, public correspondence, safeguarding and moderation records into their relevant sections. Preserve the complete historical notice, graphic link, original recovery wording, duplicated prerequisite and historical time-estimate wording in a non-rendered README source comment. Withdraw the recovery-status and ENDGAME labels from the rendered README; use Public Correspondence and recommended MGS2 background context instead of mandatory viewing.
+- Add the primary reader UX acceptance criterion, evidence-led root cause table, acceptance-criteria matrix, release metrics and dedicated factually recorded search rankings. Correct the June 2021–November 2026 interval heading to five years and five months and reconcile dated production metrics to 232 canonical URLs, 181 JavaScript and 12 Python tests passed, with zero sitemap discrepancies in the validated 18 December build. Preserve historical counts and distinguish captured rankings from aggregate Search Console metrics.
+- Repurpose the shared InvestigationUpdate component across eleven layouts into optional, collapsed MGS2 background context on AI-fuelled misinformation, selective filtering and information propagation. Use the normal site theme, retain the embedded video and link, preserve the original red-notice markup and styles intact behind a disabled build-time switch, and exclude its content from the user-facing HTML.
+- Update regression tests for the active MGS2 component, archived content, README structure and metrics. Synchronise package and lockfile versions to 1.5.0, preserve MIT licensing and dependency versions, and add deployment-gated release notes. No evidence files, investigation articles, layout files or canonical routes are removed or modified.
+
+- Restore the CTO's testimony: sexual harassment simply for BEING Seraphine. Preserve the corrected README, original citations and historical evidence.
+- Archive both 18 December Divine Skins exhibits: 19.1K likes, 29.5K shares, 188 likes on misinformation versus zero displayed correction likes. Retain the 2 December baseline, the FirstRespawn exhibits and misogyny screenshot provenance.
+- Consolidate the two documentation commits under Zer0-786. Retire v1.5.1; replace v1.5.0 after deployment. Preserve the previous Bing milestone commit.
 
 ## 2026-12-18 (UTC+8) — MIT software licensing and v1.4.2 release refresh
 

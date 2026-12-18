@@ -1,11 +1,14 @@
 ---
 import ChildhoodDreams from './ChildhoodDreams.astro';
 import { publicImageDimensions } from '../lib/image-dimensions.mjs';
+// Temporary user-facing refactor; set true and rebuild to restore the complete original notice.
+const SHOW_LEGACY_RED_NOTICE = false;
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const url = root + 'operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03';
 const redditDimensions = await publicImageDimensions('OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png');
 const instagramDimensions = await publicImageDimensions('OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg');
 ---
+{SHOW_LEGACY_RED_NOTICE && (
 <details class="notice-toggle">
   <summary><span>PROJECT RED NOTICE</span><span class="notice-show">Show notice</span><span class="notice-hide">Hide notice</span></summary>
 <aside class="red-notice" lang="en-GB" aria-label="Project red notice">
@@ -69,7 +72,33 @@ const instagramDimensions = await publicImageDimensions('OSINT/community-culture
   </a>
 </aside>
 </details>
+)}
+{!SHOW_LEGACY_RED_NOTICE && (
+<details class="recommended-context" lang="en-GB">
+  <summary><span>RECOMMENDED BACKGROUND CONTEXT — MGS2</span><span class="context-show">Show context</span><span class="context-hide">Hide context</span></summary>
+  <div class="context-content">
+    <p><em>Metal Gear Solid 2: Sons of Liberty</em> (2001) explores information control, selective filtering, digital misinformation and the manipulation of public perception through AI.</p>
+    <p>Recommended viewing for understanding this investigation’s examination of circular reporting, misleading SEO, downstream data contamination and AI-fuelled misinformation.</p>
+    <p><a href="https://m.youtube.com/watch?v=jIYBod0ge3Y&amp;pp=ygUGTWdzIDIg" target="_blank" rel="noopener noreferrer">The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat</a></p>
+    <div id="background-context-player">
+      <iframe src="https://www.youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1" loading="lazy" title="The Most Profound Moment in Gaming History — Max Derrat" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </div>
+</details>
+)}
 <style>
+  .recommended-context > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 48px; padding: .65rem 1rem; color: var(--gold-pale); cursor: pointer; font-size: .85rem; font-weight: 700; border-bottom: 1px solid var(--line); list-style: none; }
+  .recommended-context > summary::-webkit-details-marker { display: none; }
+  .recommended-context > summary:focus-visible { outline: 2px solid var(--gold-pale); outline-offset: -4px; }
+  .recommended-context .context-hide, .recommended-context[open] .context-show { display: none; }
+  .recommended-context[open] .context-hide { display: inline; }
+  .context-content { padding: .8rem 1rem; text-align: center; line-height: 1.5; border-bottom: 1px solid var(--line); }
+  .context-content p { max-width: 75rem; margin: .4rem auto; font-size: .88rem; }
+  .context-content a { text-decoration: underline; text-underline-offset: .18em; }
+  .context-content a:focus-visible { outline: 2px solid var(--gold-pale); outline-offset: 3px; }
+  #background-context-player { max-width: 640px; margin: .6rem auto; }
+  #background-context-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 0; }
+  @media print { .recommended-context { display: none; } }
   .notice-toggle > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 48px; padding: .65rem 1rem; background: #43090e; color: #fff; cursor: pointer; font-size: .85rem; font-weight: 700; border-bottom: 1px solid #e06b76; list-style: none; }
   .notice-toggle > summary::-webkit-details-marker { display: none; }
   .notice-toggle > summary:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }

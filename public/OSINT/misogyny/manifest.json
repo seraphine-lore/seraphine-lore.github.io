@@ -1,5 +1,5 @@
 {
-  "description": "Dated public community evidence of misogynistic language and player reports; PNG exhibit pending upload. Original WebP attachment and converted PNG hashes recorded.",
+  "description": "Dated public community evidence of misogynistic language and player reports; original capture hashes retained alongside the uploaded later screenshot copy.",
   "captures": [
     {
       "original": "1000294567.png",
@@ -14,10 +14,21 @@
       "title": "As a Sona main i have to stand with the Skarners main community to silence the e-thot",
       "sha256": "85bbd054d6e8560df2ed1adac1490a6846c17a103014a62f90222e520981c71a",
       "classification": "Direct screenshot evidence of sexualised gendered insult toward a fictional champion; not a direct player harassment record.",
-      "uploadStatus": "pending",
+      "uploadStatus": "original capture bytes pending; later screenshot copy uploaded separately below",
       "liveRetrieval": "Share URL could not be retrieved; evidence based on supplied screenshot.",
       "originalFormat": "WebP",
       "originalSha256": "abe9deb18bebd85307e4af8a6f8847e74521cbc9d0ee2377e59391b5aef3e1b3"
+    },
+    {
+      "original": "1000415014.webp",
+      "filename": "as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png",
+      "path": "public/OSINT/misogyny/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png",
+      "actualFormat": "PNG",
+      "suppliedDate": "2026-12-18",
+      "classification": "Later screenshot copy of the previously recorded Reddit post; not a new post or new engagement observation.",
+      "sha256": "c0c50c258ea82f5a7e1e05d012cfa34b21a9c5a15a4d889290902fb5eb7c8050",
+      "repositoryBlobSha": "7fd53f4ad67c4200ae0c0a276e9aa9997869fbdc",
+      "uploadStatus": "uploaded"
     }
   ],
   "references": [

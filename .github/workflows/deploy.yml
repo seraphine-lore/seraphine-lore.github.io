@@ -147,6 +147,52 @@ jobs:
             printf '### Refreshed release %s\n\n- Previous tag: %s\n- Validated commit: %s\n' "$tag" "$original_v142" "$revision" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
+          # One-time authorised consolidation of the previous two releases.
+          original_v150="60b6cd2e9401f4ca1d3180b873e586f37a570441"
+          original_v151="f6c7821dc194509ceed99706ad5508e36b83eba9"
+          base_v150="4f7295e9b01fbcdecfec1d7a56a21b0dbd1da623"
+          if [[ "$version" == "1.5.0" && "$previous" == "1.4.2" && "$(git rev-parse HEAD^)" == "$base_v150" ]]; then
+            tag="v1.5.0"
+            revision="$(git rev-parse HEAD)"
+            test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$revision"
+            tagged150="$(git ls-remote origin refs/tags/v1.5.0 | cut -f1)"
+            tagged151="$(git ls-remote origin refs/tags/v1.5.1 | cut -f1)"
+            if [[ "$tagged150:$tagged151" != "$original_v150:$original_v151" && "$tagged150:$tagged151" != "$revision:" ]]; then
+              echo "::error::Unexpected release tag revisions."
+              exit 1
+            fi
+            for id in 487630824 487767594; do
+              release="$(gh api "repos/$GH_REPO/releases/$id" 2>/dev/null)" || release=""
+              if [[ -n "$release" ]]; then
+                test "$(jq -r '.immutable // false' <<< "$release")" = "false"
+                test "$(jq -r '.assets | length' <<< "$release")" = "0"
+                case "$id:$(jq -r '.tag_name + ":" + .target_commitish' <<< "$release")" in
+                  "487630824:v1.5.0:$original_v150"|"487767594:v1.5.1:$original_v151") ;;
+                  *) echo "::error::Unexpected release target"; exit 1 ;;
+                esac
+              fi
+            done
+            if [[ "$tagged150" == "$original_v150" ]]; then
+              gh auth setup-git
+              git push --atomic --force-with-lease="refs/tags/v1.5.0:$original_v150" --force-with-lease="refs/tags/v1.5.1:$original_v151" origin "$revision:refs/tags/v1.5.0" ":refs/tags/v1.5.1"
+            fi
+            test "$(git ls-remote origin refs/tags/v1.5.0 | cut -f1)" = "$revision"
+            test -z "$(git ls-remote origin refs/tags/v1.5.1)"
+            for id in 487630824 487767594; do
+              if gh api "repos/$GH_REPO/releases/$id" >/dev/null 2>&1; then
+                gh api --method DELETE "repos/$GH_REPO/releases/$id"
+              fi
+            done
+            if ! gh release view "$tag" --repo "$GH_REPO" >/dev/null 2>&1; then
+              notes="RELEASE-$tag.md"
+              title="$(sed -n '1s/^# //p' "$notes")"
+              gh release create "$tag" --repo "$GH_REPO" --verify-tag --target "$revision" --title "$title" --notes-file "$notes"
+            fi
+            test "$(gh api "repos/$GH_REPO/releases/tags/v1.5.0" --jq '.target_commitish')" = "$revision"
+            test "$(gh api --paginate "repos/$GH_REPO/releases?per_page=100" --jq '.[] | select(.tag_name == "v1.5.1") | .id')" = ""
+            echo "refresh_v150_backup=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [[ "$version" == "$previous" ]]; then
             echo "No version transition; no release created."
             exit 0
@@ -209,6 +255,34 @@ jobs:
           path: |
             ${{ runner.temp }}/v142-release-backup/*.zip
             ${{ runner.temp }}/v142-release-backup/*.sha256
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: error
+
+      - name: Back up replacement v1.5.0 release
+        if: steps.publish.outputs.refresh_v150_backup == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          revision="$(git rev-parse HEAD)"
+          work="$(mktemp -d "$RUNNER_TEMP/v150-backup.XXXXXX")"
+          trap 'rm -rf "$work"' EXIT
+          output="$RUNNER_TEMP/v150-release-backup"
+          mkdir -p "$output"
+          git clone --mirror "https://github.com/$GITHUB_REPOSITORY.git" "$work/repository.git"
+          git --git-dir="$work/repository.git" fsck --full
+          test "$(git --git-dir="$work/repository.git" rev-parse refs/tags/v1.5.0^{commit})" = "$revision"
+          name="release-v1.5.0-$(git rev-parse --short=12 HEAD)-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          (cd "$work" && zip -q -r "$output/$name.zip" repository.git)
+          (cd "$output" && unzip -tq "$name.zip" && sha256sum "$name.zip" > "$name.zip.sha256" && sha256sum --check "$name.zip.sha256")
+      - name: Upload replacement release ZIP and SHA-256
+        if: steps.publish.outputs.refresh_v150_backup == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: replacement-v1.5.0-release-mirror
+          path: |
+            ${{ runner.temp }}/v150-release-backup/*.zip
+            ${{ runner.temp }}/v150-release-backup/*.sha256
           retention-days: 90
           compression-level: 0
           if-no-files-found: error
