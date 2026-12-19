@@ -3,6 +3,18 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.8.0 — SEXUAL HARASSMENT, creator navigation and DreamSONG (19 December 2026, UTC+8)
+
+- Integrate seven creator profiles and their corresponding investigations into shared header and footer navigation across eleven locales. Prioritise Seraphine-specific investigations.
+- Include all 17 individual video examinations, including Craisze, in the English footer.
+- Add shared navigation regression coverage.
+- Apply 18 targeted editorial corrections across four original narrative pages, including VO/QA context and DreamSONG emphasis.
+- Apply 21 editorial corrections across three harassment pages, foregrounding SEXUAL HARASSMENT testimony and removing redundant commentary.
+- Preserve the FirstRespawn original Instagram Reel permalink and the CTO’s README testimony.
+- Retain existing evidence, canonical routes and dependencies. The five additional Reddit discussions remain pending source verification and are not included in the evidence count.
+
+- Synchronise package and lockfile versions to 1.8.0; publish after successful Pages deployment.
+
 ## v1.7.1 — NightmareELEGY: narrative context and build history (19 December 2026, UTC+8)
 
 - Reorder the README opening so readers unfamiliar with League of Legends first understand Runeterra, K/DA, @seradotwav, Skarner, the Brackern and Hextech. Establish the dated 2016 DreamSONG and Clan Ferros sources before Champion Insights (12 October 2020), original voice-over, the October biography revisions and developer clarifications.
