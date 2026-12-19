@@ -2,7 +2,7 @@ import { researchHeroSubtitle, researchHeroSubtitles } from '../src/lib/research
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { prioritySlugs, priorityLabels, researchGroups, englishPrimarySlugs, footerGroupOrder, comparisonLabel, influencerEvidenceLabel } from '../src/lib/research-navigation.mjs';
+import { prioritySlugs, priorityLabels, researchGroups, englishPrimarySlugs, footerGroupOrder, comparisonLabel, influencerEvidenceLabel, creatorNavigation } from '../src/lib/research-navigation.mjs';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const files = readdirSync(new URL('../src/pages/', import.meta.url));
 const routes = new Set([...files.map(x => x.replace(/\.(md|astro|mdx)$/, '')), ...Array.from(read('src/data/research.ts').matchAll(/(?:"slug"|\bslug)\s*:\s*["']([^"']+)["']/g), x => x[1]), 'seraphine-youtube']);
@@ -60,7 +60,7 @@ test('primary navigation foregrounds real player abuse and evidence rather than 
   assert.ok(header.indexOf("seraphine-player-abuse/") < header.indexOf("seraphine-original-lore/"));
   assert.match(header, /influencerEvidenceLabel/);
   const footer = layout.split('<footer')[1];
-  for (const slug of ['seraphine-player-abuse','seraphine-misogyny','seraphine-child-safeguarding','seraphine-parasocial-hatred','seraphine-youtube','seraphine-attention-farming','seraphine-bandwagon-effect','seraphine-lore-misinformation-six-years-later','seraphine-deicideares','seraphine-guide','seraphine-wild-rift-guide']) {
+  for (const slug of ['seraphine-player-abuse','seraphine-misogyny','seraphine-child-safeguarding','seraphine-parasocial-hatred','seraphine-youtube','seraphine-attention-farming','seraphine-bandwagon-effect','seraphine-lore-misinformation-six-years-later','seraphine-guide','seraphine-wild-rift-guide']) {
     assert.ok(footer.includes("href('" + slug + "/')"), slug);
   }
   assert.ok(footer.indexOf('id="footer-human-impact"') < footer.indexOf('id="footer-influencer-evidence"'));
@@ -180,4 +180,25 @@ test('every primary and featured research destination has a dedicated evidence-l
     'seraphine-it-that-sings-skarner-custom-skin': ['29.2K','915','115,907','4,710'],
     'seraphine-youtube': ['17 VIDEOS','SIX CREATORS','8,211,050','136 VIDEO–SOURCE CLASSIFICATIONS','EIGHT EVIDENCE PILLARS'],
   })) for (const phrase of phrases) assert.ok(researchHeroSubtitles[slug].includes(phrase), slug + ': ' + phrase);
+});
+
+test('shared creator navigation exposes all seven investigation/profile pairs and all 17 videos', () => {
+  assert.equal(creatorNavigation.length, 7);
+  assert.equal(new Set(creatorNavigation.map(row => row[2])).size, 7);
+  for (const [name, investigation, profile] of creatorNavigation) {
+    assert.ok(routes.has(profile), name);
+    assert.ok(routes.has(investigation) || generatedEvidenceSlugs.has(investigation), name);
+  }
+  const component = read('src/components/CreatorNavigation.astro');
+  assert.match(component, /creatorNavigation\.map/);
+  assert.ok(component.indexOf("root + investigation") < component.indexOf("root + profile"));
+  const quick = read('src/components/ResearchQuickLinks.astro');
+  assert.ok(quick.includes('<CreatorNavigation placement="header" />'));
+  assert.ok(quick.includes('<CreatorNavigation placement="footer" />'));
+  const layout = read('src/layouts/SiteLayout.astro');
+  assert.ok(layout.includes('<CreatorNavigation placement="footer" />'));
+  assert.ok(layout.includes('Individual video examinations ({videos.length})'));
+  assert.ok(layout.includes('{videos.map(video => ('));
+  assert.doesNotMatch(layout, /videos\.filter\(video => video\.creator !== 'Craisze'\)/);
+  assert.equal(videos.length, 17);
 });

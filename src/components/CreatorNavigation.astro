@@ -1,0 +1,13 @@
+---
+import { creatorNavigation } from '../lib/research-navigation.mjs';
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+const { placement = 'header' } = Astro.props;
+---
+<details class="creator-navigation" lang="en-GB" open={placement === 'footer'}>
+  <summary>Creator investigations &amp; profiles (7)</summary>
+  <ul>
+    {creatorNavigation.map(([name, investigation, profile, label]) => (
+      <li><a href={root + investigation + '/'} target="_self" hreflang="en-GB">{name} — {label}</a> · <a href={root + profile + '/'} target="_self" hreflang="en-GB">{name} — Creator profile</a></li>
+    ))}
+  </ul>
+</details>

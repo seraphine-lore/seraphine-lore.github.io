@@ -9,6 +9,7 @@ import { socialCard } from '../lib/social-cards.mjs';
 import { buildStructuredData, serializeStructuredData } from '../lib/structured-data.mjs';
 import AllLinksNewTab from '../components/AllLinksNewTab.astro';
 import HomeSoundtrack from '../components/HomeSoundtrack.astro';
+import CreatorNavigation from '../components/CreatorNavigation.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
 import BrackernHistoricalContext from '../components/BrackernHistoricalContext.astro';
 import { comparisonLabel, influencerEvidenceLabel } from '../lib/research-navigation.mjs';
@@ -151,21 +152,13 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
             <strong>Influencer manipulation &amp; COMPLICITY — evidence</strong>
             <a class="footer-priority" href={href('seraphine-youtube/')}><strong>Master evidence index — 17 video examinations · 8.21M cumulative views · eight evidence pillars</strong></a>
             <a href={href('seraphine-youtube/#influencer-evidence-matrix')}>Interactive evidence matrix — 136 classifications</a>
-            <a href={href('seraphine-necrit/')}>Necrit — Seraphine lore investigation</a>
-            <a href={href('seraphine-tbskyen/')}>TBSkyen — Seraphine lore investigation</a>
-            <a href={href('seraphine-nickyboi/')}>NickyBoi — Seraphine lore investigation</a>
-            <a href={href('seraphine-skooch/')}>Skooch — Seraphine lore investigation</a>
-            <a href={href('seraphine-proguides/')}>ProGuides — Seraphine lore investigation</a>
-            {videos.filter(video => video.creator === 'Craisze').map(video => (
-              <a href={href(`${video.slug}/`)}>{video.creator} — Academic Retrospective · <time datetime={video.published}>{videoDate(video.published)}</time></a>
-            ))}
-            <a href={href('seraphine-deicideares/')}>DeicideAres — esports commentary and correction visibility</a>
+            <CreatorNavigation placement="footer" />
             <a href={href('seraphine-attention-farming/')}>Influencer attention farming</a>
             <a href={href('seraphine-bandwagon-effect/')}>Negative bandwagon effect</a>
             <details class="footer-video-details">
-              <summary>Individual video examinations ({videos.filter(video => video.creator !== 'Craisze').length})</summary>
+              <summary>Individual video examinations ({videos.length})</summary>
               <div class="footer-video-list">
-                {videos.filter(video => video.creator !== 'Craisze').map(video => (
+                {videos.map(video => (
                   <a href={href(`${video.slug}/`)}>{video.creator} — {video.title} · <time datetime={video.published}>{videoDate(video.published)}</time></a>
                 ))}
               </div>

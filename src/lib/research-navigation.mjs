@@ -242,3 +242,14 @@ export const englishPrimarySlugs = ['seraphine-player-abuse', 'seraphine-youtube
 export const footerGroupOrder = ['human-impact', 'misinformation', 'corrections', 'lore', 'evidence', 'music', 'gameplay', 'wild-rift'];
 export const comparisonLabel = priorityLabels['en-GB'][prioritySlugs.indexOf('seraphine-vs-2xko')];
 export const influencerEvidenceLabel = priorityLabels['en-GB'][prioritySlugs.indexOf('seraphine-youtube')];
+
+// Keep investigation destinations first; creator profiles are secondary references.
+export const creatorNavigation = [
+  ['TBSkyen', 'seraphine-tbskyen', 'tbskyen', 'Seraphine lore investigation'],
+  ['Necrit', 'seraphine-necrit', 'necrit', 'Seraphine lore investigation'],
+  ['NickyBoi', 'seraphine-nickyboi', 'nickyboi', 'Seraphine lore investigation'],
+  ['Skooch', 'seraphine-skooch', 'skooch', 'Seraphine lore investigation'],
+  ['ProGuides', 'seraphine-proguides', 'proguides', 'Seraphine lore investigation'],
+  ['Craisze', 'craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong', 'craisze', 'Academic retrospective'],
+  ['DeicideAres', 'seraphine-deicideares', 'deicideares', 'Esports commentary and correction visibility']
+];

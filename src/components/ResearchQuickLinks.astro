@@ -1,4 +1,5 @@
 ---
+import CreatorNavigation from './CreatorNavigation.astro';
 import { prioritySlugs, priorityLabels, researchGroups, englishPrimarySlugs, footerGroupOrder } from '../lib/research-navigation.mjs';
 interface Props {
   locale?: string;
@@ -77,6 +78,7 @@ const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => gro
         <li class:list={[wideSlugs.includes(slug) && 'research-wide-link']}><a class:list={[slug === 'seraphine-it-that-sings-skarner-custom-skin' && 'research-horror-link']} href={root + slug + '/'} hreflang="en-GB" lang={locale} target="_self" aria-current={activePath === root + slug + '/' ? 'page' : undefined}><span class="research-priority-label">{linkLabels[index]}{locale !== 'en-GB' ? ' (EN)' : ''}</span></a></li>
       ))}
     </ul>
+    <CreatorNavigation placement="header" />
   </nav>
 ) : (
   <nav class="research-quick-links research-quick-links--footer" aria-label={heading + ' — EN'}>
@@ -84,10 +86,11 @@ const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => gro
       {footerGroups.map(group => (
         <div class="research-footer-group">
           <a class="research-group-title" href={root + 'research/#' + group.id} hreflang="en-GB" target="_self">{group.title}</a>
-          {group.entries.slice(0, group.id === 'human-impact' || group.id === 'misinformation' ? 4 : 2).map(([slug, label]) => <a href={root + slug + '/'} hreflang="en-GB" target="_self">{label}</a>)}
+          {group.entries.slice(0, group.id === 'human-impact' ? 4 : 2).map(([slug, label]) => <a href={root + slug + '/'} hreflang="en-GB" target="_self">{label}</a>)}
         </div>
       ))}
     </div>
+    {locale !== 'en-GB' && <CreatorNavigation placement="footer" />}
     <a href={root + 'research/'} hreflang="en-GB" target="_self">{linkLabels[prioritySlugs.indexOf('research')]}{locale !== 'en-GB' ? ' (EN)' : ''}</a>
     <a href="https://github.com/seraphine-lore/seraphine-lore.github.io" target="_blank" rel="noopener noreferrer">{github} <span aria-hidden="true">↗</span></a>
     {locale !== 'en-GB' && <a class="research-impact-link" href={root + 'seraphine-vs-2xko/'} hreflang="en-GB" target="_self">{comparison} (EN)</a>}
