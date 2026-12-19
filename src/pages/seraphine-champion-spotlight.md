@@ -29,10 +29,18 @@ The [VietnamNet comparison](https://vietnamnet.vn/lmht-seraphine-nhan-danh-hieu-
 
 Taiwanese sources document both enthusiasm for Seraphine and translations of English-language Reddit criticism. [Thai Online Station](https://www.online-station.net/pc-console-game/328922) documented positive reception and fan requests for additional regional dialect Spotlights. [Indonesian Esports ID](https://www.esports.id/amp/seraphine-champion-sensasional-terbaru-league-of-legends-5230) documented pre-release interest in her music and social-media persona. Neither article supplies a national approval percentage.
 
+## Positive European coverage before release
+
+| Country | Contemporary source | Documented finding |
+| --- | --- | --- |
+| [Spain](/seraphine-spain/) | [Isla de Monos, 13 October 2020](https://islademonos.com/articulos/seraphine-y-el-polemico-marketing-de-league-of-legends/) | People adore Seraphine; praise for music and the virtual-idol campaign |
+| [Poland](/seraphine-poland/) | [GRYOnline, 5 September 2020](https://www.gry-online.pl/newsroom/riot-games-promuje-league-of-legends-z-pomoca-wirtualnej-influenc/z61e6d6) | Rapid growth in popularity, fan art and music |
+| [Germany](/seraphine-germany/) | [SPORT1, 28 August](https://www.sport1.de/news/esports/league-of-legends/2020/08/seraphine-ist-dieser-twitter-user-der-naechste-lol-champion) and [Crexpro, 2 October 2020](https://www.crexpro.de/post/heromarketing-in-der-gameindustrie-riots-influencer-seraphine) | Innovative promotion and substantial international social-media fandom |
+
 ## Polarisation, not universal rejection
 
 The absolute number of likes matters alongside the dislike ratio. Search and AI summaries that focus exclusively on negative engagement risk omitting substantial positive reception. See the [AI misinformation investigation](/seraphine-ai-misinformation/) and [influencer evidence](/seraphine-youtube/).
 
 ## International reception research
 
-[Champion Spotlight](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/).
+[China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/) · [Spain](/seraphine-spain/) · [Poland](/seraphine-poland/) · [Germany](/seraphine-germany/).
