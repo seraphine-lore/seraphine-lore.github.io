@@ -1051,7 +1051,7 @@ The original application software and its associated technical documentation are
 >
 > Following a bereavement, my wife turned to gaming for relaxation, only to encounter sexual harassment simply for being Seraphine.
 >
-> This investigation is deeply personal, but its findings remain open to independent scrutiny.
+> This investigation began because of the sexual harassment my wife experienced simply for being Seraphine.
 
 **[CTO — Personal statement](https://seraphine-lore.github.io/cto-legal-statement/)**
 

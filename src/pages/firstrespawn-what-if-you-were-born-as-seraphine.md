@@ -9,6 +9,8 @@ description: "A fair Instagram fan retelling of Seraphine's official League of L
 
 [FirstRespawn](https://www.instagram.com/firstrespawn/) published a fan video introducing Seraphine's story with the question “What if you were born as Seraphine?” The caption explicitly credits the official League of Legends Universe biography, *The Starry-Eyed Songstress*. It describes her childhood sensitivity to noise, the workshop in Piltover, songs others cannot hear, the Hextech crystal with its own voice, the journey to Zaun and the stage on the Entresol.
 
+[Watch the original Instagram Reel — What If You Were Born as Seraphine?](https://www.instagram.com/reel/DgJ2H4xoDPR/).
+
 **Credit to FirstRespawn for citing the original lore.** The captured caption is a fair summary of these elements of her story.
 
 <figure>
@@ -22,6 +24,7 @@ description: "A fair Instagram fan retelling of Seraphine's official League of L
 | --- | --- |
 | Platform | Instagram |
 | Creator | FirstRespawn |
+| Original Reel | [Instagram](https://www.instagram.com/reel/DgJ2H4xoDPR/) |
 | Displayed publication date | 25 November |
 | Capture | 15 December 2026, 14:55–14:56 |
 | Likes | 7,600 |
@@ -30,7 +33,7 @@ description: "A fair Instagram fan retelling of Seraphine's official League of L
 | Shares | 1,830 |
 | Likes on the family-killing comment | 544 |
 
-The publication year follows the December 2026 capture and the displayed relative comment age. The exact publication time and Reel permalink were not supplied.
+The publication year follows the December 2026 capture and the displayed relative comment age. The exact publication time was not supplied. The Reel permalink was supplied on 19 December 2026.
 
 <figure>
   <a href="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png"><img src="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png" alt="FirstRespawn (@firstrespawn) Instagram Reel What If You Were Born as Seraphine? — Seraphine lore engagement: 7,600 likes, 72 comments, 319 reposts and 1,830 shares" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></a>
