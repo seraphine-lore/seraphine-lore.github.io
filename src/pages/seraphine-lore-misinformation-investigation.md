@@ -1,6 +1,6 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Seraphine Lore Misinformation: Influencer Bias, Google AI and Wikipedia | SERAPHINE-LORE"
+title: "Seraphine Lore Misinformation: Influencer Bias, Google AI and Wikipedia | SERAPHINE LORE"
 h1: "Seraphine Lore Misinformation: A Cross-Functional Product Team Investigates Six Years of Influencer Narratives"
 heroSubtitle: "17 VIDEOS. SIX CREATORS. 8,211,050 CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. 136 VIDEO–SOURCE CLASSIFICATIONS. Six years of misinformation and real-player harassment."
 description: "Riot published Seraphine’s empathy and Brackern lore on League’s official website before the backlash. Cross-examination of YouTube omissions, Google AI citations and Wikipedia’s six-year gap."
@@ -184,7 +184,7 @@ Compare the eighth column in the [interactive influencer evidence matrix](/serap
 
 ### OG Skarner's Dreamsong: healing, reciprocal song and the human intermediary
 
-Rayla Heide's [official archived Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) (2016) establishes that Skarner shares emotions with other living beings, experiences profound isolation away from his kin, hears their distant suffering and answers their songs. A distant cry receives his response, and hope returns. His initial appeal to humans is an attempt at healing: **“I SING TO HEAL THIS TEARING WOUND.”**
+Rayla Heide's [official archived Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) (2016) establishes that Skarner shares emotions with other living beings, experiences profound isolation away from his kin, hears their distant suffering and answers their songs. A distant cry receives his response, and hope returns. His initial appeal to humans is an attempt at healing: **“I SING to HEAL this tearing wound.”**
 
 When the humans do not hear him, he descends into rage and recognises what he has become: “I am crude like them. I am violence. I am death.” Compare the warning about unchecked hatred in Seraphine's October 2020 biography. The tragedy of Dreamsong illustrates the consequences of failed communication and escalating hatred, while Seraphine's story depicts an attempt to address division through song.
 
@@ -353,7 +353,7 @@ Related primary-source examinations: [Champion Insights](/seraphine-champion-ins
 
 #### Significance of revision #3 — the elegy
 
-The change from the crystal having spoken of what hatred left unchecked could accomplish to having sung an elegy is particularly significant when cross-examined against Seraphine's original long-movement voice line, [removed in patch 10.24](https://wiki.leagueoflegends.com/en-us/Seraphine/History):
+The change from the crystal having spoken of what HATRED LEFT UNCHECKED could accomplish to having sung an elegy is particularly significant when cross-examined against Seraphine's original long-movement voice line, [removed in patch 10.24](https://wiki.leagueoflegends.com/en-us/Seraphine/History):
 
 > “The brackern fuel our city, our future. All I can do is SING their ELEGY.”
 

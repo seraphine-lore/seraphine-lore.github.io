@@ -10,6 +10,7 @@ test('homepage and not-found variants reference a generated home card', () => {
     const card = socialCard({path,site,headline:'Page not found'});
     assert.equal(card.url,`${site}/og/home.png`);
     assert.match(card.alt,/Seraphine Lore Misinformation Investigation/);
+    assert.match(card.alt,/^SERAPHINE LORE — /);
     assert.deepEqual([card.width,card.height,card.type],[1200,630,'image/png']);
   }
 });
@@ -54,6 +55,8 @@ test('long and unbroken titles fit within the title region and XML escapes are s
   }
   const svg=renderCardSvg({title:'Research & evidence <example>',category:'RESEARCH & SOURCES'});
   assert.match(svg,/width="1200" height="630"/);
+  assert.match(svg,/>SERAPHINE LORE<\/text>/);
+  assert.doesNotMatch(svg,/>SERAPHINE-LORE<\/text>/);
   assert.match(svg,/Research &amp; evidence/);
   assert.match(svg,/&lt;example&gt;/);
   assert.match(svg,/RESEARCH &amp; SOURCES/);

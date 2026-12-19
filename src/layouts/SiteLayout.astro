@@ -36,7 +36,7 @@ const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 const videoDate = (date: string) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(date + 'T00:00:00Z'));
 const isNotFound = /^\/404(?:\/|\.html)?$/.test(Astro.url.pathname);
 const canonical = new URL(isNotFound ? href('404.html') : Astro.url.pathname, Astro.site).toString();
-const siteName = 'SERAPHINE-LORE';
+const siteName = 'SERAPHINE LORE';
 const { title: siteTitle, description } = searchMetadata(Astro.url.pathname, title, sourceDescription);
 const homeUrl = new URL(root, Astro.site).href;
 const card = socialCard({ path: Astro.url.pathname, site: Astro.site, headline });
@@ -91,7 +91,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
       <InvestigationUpdate />
       <div class="topbar-inner">
         <a class="wordmark" href={href('')} aria-label={`${siteName} homepage`}>
-          <img class="wordmark-icon" src={seraphinePortraitUrl} alt="Seraphine — League of Legends champion icon" width="40" height="40" decoding="async" /> SERAPHINE-LORE
+          <img class="wordmark-icon" src={seraphinePortraitUrl} alt="Seraphine — League of Legends champion icon" width="40" height="40" decoding="async" /> SERAPHINE LORE
         </a>
         <nav aria-label="Primary navigation" class="topnav">
           <a class="priority-nav-link" href={href('seraphine-player-abuse/')}><strong>SEXUAL HARASSMENT &amp; REAL PLAYER ABUSE</strong></a>

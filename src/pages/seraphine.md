@@ -202,9 +202,9 @@ For more direct answers, visit the [Seraphine FAQ](/seraphine-faq/) and [Seraphi
 - [League of Legends Wiki — champion information](https://wiki.leagueoflegends.com/en-us/Seraphine)
 - [League Wiki — historical biography changelog](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log)
 - [Wikipedia — Seraphine](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends))
-- [SERAPHINE-LORE source register](/sources/)
+- [SERAPHINE LORE source register](/sources/)
 - [All research articles](/research/)
 
-Seraphine, League of Legends, K/DA, artwork, recordings and related game materials belong to Riot Games or their respective rights holders. SERAPHINE-LORE is an independent research and fan resource, not an official Riot Games publication. The historical source record is distinguished from later game and narrative updates.
+Seraphine, League of Legends, K/DA, artwork, recordings and related game materials belong to Riot Games or their respective rights holders. SERAPHINE LORE is an independent research and fan resource, not an official Riot Games publication. The historical source record is distinguished from later game and narrative updates.
 
 **INTEGRITY ABOVE ALL.**

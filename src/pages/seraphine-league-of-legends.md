@@ -142,4 +142,4 @@ Visit the [Seraphine LoL franchise guide](/seraphine-lol/), [SONG catalogue](/se
 - [Source register](/sources/)
 - [All research](/research/)
 
-SERAPHINE-LORE is an independent research and fan resource. League of Legends, Seraphine and related materials belong to their respective rights holders.
+SERAPHINE LORE is an independent research and fan resource. League of Legends, Seraphine and related materials belong to their respective rights holders.

@@ -21,7 +21,7 @@ export function cardSlug(path = '/') {
 export function socialCard({ path, site, headline, translated = false }) {
   const slug = cardSlug(path);
   const standalone = standaloneCards.find(card => card.slug === slug);
-  const alt = standalone ? `SERAPHINE-LORE — ${standalone.title}` : translated ? 'SERAPHINE-LORE — English-language research title card' : `SERAPHINE-LORE — ${headline}`;
+  const alt = standalone ? `SERAPHINE LORE — ${standalone.title}` : translated ? 'SERAPHINE LORE — English-language research title card' : `SERAPHINE LORE — ${headline}`;
   return { url: new URL(`/og/${slug}.png`, site).href, alt, width: cardWidth, height: cardHeight, type: 'image/png' };
 }
 
@@ -70,7 +70,7 @@ export function renderCardSvg({ title, category }) {
     <rect width="1200" height="630" fill="#080e19"/>
     <rect x="26" y="26" width="1148" height="578" rx="8" fill="none" stroke="#806d49" stroke-width="2"/>
     <path d="M74 125H1126 M74 523H1126" stroke="#806d49"/>
-    <text x="78" y="93" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#d4b678">SERAPHINE-LORE</text>
+    <text x="78" y="93" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#d4b678">SERAPHINE LORE</text>
     <text x="78" y="168" font-family="DejaVu Sans, sans-serif" font-size="${categorySize}" fill="#d4b678">${escapeXml(category)}</text>
     ${lines.map((line, i) => `<text x="78" y="${top+i*leading}" font-family="DejaVu Sans, sans-serif" font-size="${size}" font-weight="bold" fill="#f5f2ec">${escapeXml(line)}</text>`).join('')}
     <text x="78" y="568" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#d4b678">seraphine-lore.github.io</text>

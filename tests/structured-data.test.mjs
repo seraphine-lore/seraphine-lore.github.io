@@ -54,6 +54,8 @@ test('all 11 site languages have correct page language and a common website iden
     assert.equal(type(graph,'WebPage').inLanguage,code);
     assert.equal(type(graph,'WebPage').url,url);
     assert.equal(type(graph,'WebSite')['@id'],`${homeUrl}#website`);
+    assert.equal(type(graph,'WebSite').name,'SERAPHINE LORE');
+    assert.equal(type(graph,'Organization').name,'SERAPHINE LORE');
     assert.ok(type(graph,'WebSite').inLanguage.includes(code));
   }
 });

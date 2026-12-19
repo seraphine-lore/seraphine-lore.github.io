@@ -14,7 +14,7 @@ interface Meta { title: string; description: string; original: string }
 interface Props extends Partial<Meta> { frontmatter?: Meta }
 const { frontmatter, ...props } = Astro.props;
 const { title = 'Điều tra cốt truyện Seraphine', description = '', original = '/' } = frontmatter ?? props;
-const siteTitle = `${title} | SERAPHINE-LORE`;
+const siteTitle = `${title} | SERAPHINE LORE`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=vi';
 const sourceUrl = new URL(original, Astro.site).href;
@@ -37,7 +37,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
     {hreflangAlternates(original).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
     <link rel="icon" type="image/png" href={seraphineFaviconUrl} />
     <meta property="og:title" content={siteTitle} />
-    <meta property="og:site_name" content="SERAPHINE-LORE" />
+    <meta property="og:site_name" content="SERAPHINE LORE" />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content={original === '/' ? 'website' : 'article'} />
@@ -58,7 +58,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
     <header class="topbar">
       <InvestigationUpdate />
       <div class="topbar-inner">
-        <a class="wordmark" href="/vi-vn/">✧ SERAPHINE-LORE</a>
+        <a class="wordmark" href="/vi-vn/">✧ SERAPHINE LORE</a>
         <nav class="topnav" aria-label="Điều hướng chính">
           <a href="/vi-vn/">Trang chủ</a>
           <a href="/vi-vn/tbskyen/">TBSkyen</a>

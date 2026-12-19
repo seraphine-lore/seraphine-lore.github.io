@@ -9,7 +9,7 @@ const entries = uniqueCards([
   ...pages.map(page => ({ slug: page.slug, title: page.title, category: page.eyebrow })),
   ...Object.entries(reports).map(([path, { frontmatter }]) => ({
     slug: path.split('/').pop()!.replace(/\.md$/, ''),
-    title: frontmatter.h1 ?? frontmatter.title.replace(/\s*\|\s*(?:HUNTtheTRUTH|SERAPHINE-LORE)$/, ''),
+    title: frontmatter.h1 ?? frontmatter.title.replace(/\s*\|\s*(?:HUNTtheTRUTH|SERAPHINE[- ]LORE)$/, ''),
     category: frontmatter.evidenceKind === 'video-index' ? 'YOUTUBE EVIDENCE REGISTER' : frontmatter.evidenceKind === 'video' ? 'VIDEO EVIDENCE' : frontmatter.name ? 'INFLUENCER CROSS-EXAMINATION' : path.endsWith('/seraphine-lore-misinformation-investigation.md') ? 'FULL INVESTIGATION' : 'RESEARCH ARTICLE',
   })),
 ]);

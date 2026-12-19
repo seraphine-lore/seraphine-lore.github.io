@@ -2,7 +2,7 @@
 
 ## Original software — MIT
 
-The [MIT Licence](LICENSE) applies to original software code and associated technical documentation contributed to SERAPHINE-LORE by its copyright holders. This includes original Astro application code, components, layouts, styles, executable scripts, tests, build configuration and CI/CD workflows. Where code and editorial material appear in the same file, the MIT grant covers the original software portions and their associated technical documentation, not the editorial material.
+The [MIT Licence](LICENSE) applies to original software code and associated technical documentation contributed to SERAPHINE LORE by its copyright holders. This includes original Astro application code, components, layouts, styles, executable scripts, tests, build configuration and CI/CD workflows. Where code and editorial material appear in the same file, the MIT grant covers the original software portions and their associated technical documentation, not the editorial material.
 
 The software may be used, copied, modified and redistributed, including commercially, subject to the MIT Licence's notice requirement. No additional restrictions are imposed on the software licensed under MIT.
 

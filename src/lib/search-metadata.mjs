@@ -102,7 +102,7 @@ const overrides = new Map(records.split('\n').map(line => {
 export function searchMetadata(pathname, title, description) {
   const slug = pathname.replace(/^\/+|\/+$/g, '');
   const override = overrides.get(slug);
-  const core = title.replace(/\s*(?:\||–|—)\s*(?:HUNTtheTRUTH|SERAPHINE-LORE)\s*$/i, '').trim();
+  const core = title.replace(/\s*(?:\||–|—)\s*(?:HUNTtheTRUTH|SERAPHINE[- ]LORE)\s*$/i, '').trim();
   let searchTitle = core;
   if (override) searchTitle = override.title;
   else if (!/^404(?:\.html)?$/.test(slug) && !slug.startsWith('seraphine-wild-rift') && !topicFirst.has(slug.replace(/^seraphine-/, '')) && !core.startsWith('Seraphine Lore')) {

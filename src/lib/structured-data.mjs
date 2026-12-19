@@ -8,8 +8,8 @@ export function buildStructuredData({ homeUrl, canonical, title, description, la
   const pageId = `${canonical}#webpage`;
   const breadcrumbId = `${canonical}#breadcrumb`;
   const articleId = `${canonical}#article`;
-  const publisher = { '@type': 'Organization', '@id': publisherId, name: 'SERAPHINE-LORE', url: homeUrl, sameAs: ['https://github.com/seraphine-lore'] };
-  const website = { '@type': 'WebSite', '@id': websiteId, name: 'SERAPHINE-LORE', alternateName: ['Seraphine Lore', 'seraphine-lore.github.io'], url: homeUrl, inLanguage: languages.map(({ code }) => code), publisher: { '@id': publisherId } };
+  const publisher = { '@type': 'Organization', '@id': publisherId, name: 'SERAPHINE LORE', url: homeUrl, sameAs: ['https://github.com/seraphine-lore'] };
+  const website = { '@type': 'WebSite', '@id': websiteId, name: 'SERAPHINE LORE', alternateName: ['Seraphine Lore', 'seraphine-lore.github.io'], url: homeUrl, inLanguage: languages.map(({ code }) => code), publisher: { '@id': publisherId } };
   const page = { '@type': pageType === 'collection' ? 'CollectionPage' : 'WebPage', '@id': pageId, name: title, description, url: canonical, inLanguage: language, isPartOf: { '@id': websiteId }, publisher: { '@id': publisherId } };
   const graph = [publisher, website, page];
   if (breadcrumbs.length >= 2) {
