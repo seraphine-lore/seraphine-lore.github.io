@@ -25,3 +25,8 @@ A [November 2020 comparison](https://clutchpoints.com/gaming/seraphine-has-the-m
 Chinese music fandom, cosplay and Bilibili engagement belong in any account of Seraphine's international reception. English-language hostility alone cannot establish a worldwide consensus. The project examines how selective source coverage can influence search and AI answers in its [AI misinformation investigation](/seraphine-ai-misinformation/).
 
 Read also: [Vietnam — approximately 90% Spotlight approval](/seraphine-vietnam/) · [K/DA](/seraphine-kda/) · [Fanbase](/seraphine-fanbase/) · [Controversy](/seraphine-controversy/) · [Influencer evidence](/seraphine-youtube/).
+
+
+## International reception research
+
+[Champion Spotlight — international comparison](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/).

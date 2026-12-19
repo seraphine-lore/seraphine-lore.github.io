@@ -32,3 +32,8 @@ The [official English Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) di
 Vietnam's positive engagement and [China's 23.37 million Bilibili views](/seraphine-china/) challenge the narrative of universal rejection. The English-language controversy was real, but it did not define every audience.
 
 Read also: [Fanbase](/seraphine-fanbase/) · [K/DA](/seraphine-kda/) · [Controversy](/seraphine-controversy/) · [Influencer evidence](/seraphine-youtube/) · [AI misinformation](/seraphine-ai-misinformation/).
+
+
+## International reception research
+
+[Champion Spotlight — international comparison](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/).
