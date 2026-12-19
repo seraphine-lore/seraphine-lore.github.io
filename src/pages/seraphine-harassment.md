@@ -29,11 +29,15 @@ The chronology includes later first-hand accounts from 2022, 2023, 2024, 2025 an
 
 **Six years of recurring accounts deserve examination. Calling it a joke does not answer the experiences described by the people on the receiving end.**
 
+## SEXUAL HARASSMENT — REAL, SENTIENT players
+
+The CTO’s wife experienced sexual harassment simply for playing Seraphine whilst grieving a bereavement. This experience began the investigation. Read the [public disclosure and project showcase](/seraphine-reddit-project-showcase/) and the [expanded player abuse investigation](/seraphine-player-abuse/), including the July and December 2025 accounts of sexist and sexuality-based abuse.
+
 ## Influencer discourse and its consequences
 
-The existing archive documents TBSkyen's June 2021 description of toxic discourse, including his estimate that approximately 80% of the Seraphine comments he personally received required deletion because of slurs or violent insults. NickyBoi's January 2022 public statement describes his concern about contributing to a hate cycle and asks people to leave Seraphine players alone. Both condemnations matter.
+The existing archive documents TBSkyen's June 2021 description of toxic discourse, including his estimate that approximately 80% of the Seraphine comments he personally received required deletion because of slurs or violent insults. NickyBoi's January 2022 public statement describes his concern about contributing to a hate cycle and asks people to leave Seraphine players alone. 
 
-The [five-commentator Champion Insights matrix](/seraphine-sociopath/) examines the omissions from the underlying lore coverage separately. The public acknowledgements and the player accounts show why the quality of commentary and its community consequences deserve scrutiny. They do not identify who was responsible for each individual instance of player abuse.
+The [five-commentator Champion Insights matrix](/seraphine-sociopath/) examines the omissions from the underlying lore coverage separately. The creators’ own acknowledgements document the hostility surrounding their coverage. The player accounts document its human context. 
 
 ## Criticism is not harassment
 
@@ -45,7 +49,7 @@ Selecting a feminine champion is not an invitation for sexist or sexuality-based
 
 Younger players and disabled or neurodivergent players should be able to participate in gaming communities without being singled out for the characters they enjoy. The age of a fictional character is distinct from the age of a real player. The archived examples do not establish the ages of individual participants.
 
-Graphic imagery should have appropriate content warnings, and reports of harassment should be handled through accessible, proportionate processes. See [Seraphine accessibility](/seraphine-accessibility/) for the project's communication and accessibility objectives.
+Graphic imagery requires appropriate content warnings. Riot must provide accessible harassment-reporting processes. See [Seraphine accessibility](/seraphine-accessibility/) for the project's communication and accessibility objectives.
 
 ## Evidence and related research
 
@@ -54,7 +58,7 @@ Graphic imagery should have appropriate content warnings, and reports of harassm
 - [Seraphine polarised commentary](/seraphine-polarised-commentary/) — case studies in public discourse.
 - [Seraphine's original narrative and DreamSONG](/seraphine-helped-brackern-skarner/) — the original thematic contrast with unchecked hatred.
 
-The objective is accountability for conduct, not retaliation against other players or communities. The standard applies regardless of which champion someone plays.
+
 
 For the expanded 12 December 2026 investigation, including eight additional public discussions, Riot’s allied-hover ban reforms and independent research, read [Seraphine Player Abuse](/seraphine-player-abuse/). The [updated player harassment register](/seraphine-player-harassment/) preserves the dated accounts and supplemental source classifications.
 

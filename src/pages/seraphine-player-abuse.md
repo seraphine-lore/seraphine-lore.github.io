@@ -31,6 +31,10 @@ The investigation expands the [Seraphine player harassment register](/seraphine-
 
 Fifteen distinct Reddit threads are now listed across the original and supplemental player registers. They are not fifteen independently adjudicated cases, fifteen necessarily distinct people, or a representative sample. No new match-chat logs were retrieved. Dates are dates of publication or replies unless specified; the date of a historical event described retrospectively may be earlier.
 
+## SEXUAL HARASSMENT — REAL, SENTIENT players
+
+The CTO began this investigation because his wife experienced sexual harassment simply for playing Seraphine whilst grieving a bereavement. The [project showcase evidence](/seraphine-reddit-project-showcase/) preserves his public disclosure. The [21 July 2025 player discussion](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/) and [26 December 2025 player discussion](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) document further accounts of sexist and sexuality-based abuse. Choosing a feminine champion does not give anyone permission to sexually harass a REAL, SENTIENT person.
+
 ## 1. Release day: abuse before the player has even played the match
 
 The newly retrieved [29 October 2020 launch-day discussion](https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/) is particularly important. Its author describes three normal matches, with hostility appearing in champion select, disruptive interactions during play, repeated pings and an insulting post-match message. The player explicitly considers giving up Seraphine despite enjoying her.
@@ -49,7 +53,7 @@ On [19 January 2021](https://www.reddit.com/r/SeraphineMains/comments/l0na80/), 
 
 A [4 September 2021 reply](https://www.reddit.com/r/SeraphineMains/comments/phhjzo/) describes a ranked-game dispute in which a teammate insisted on a tank support and banned Seraphine. The writer considered dodging, chose another champion, muted the teammate and eventually won. This is evidence that an adverse interaction can occur even in a match ending in victory.
 
-These accounts also caution against reducing every incident to the original Brackern accusation. Role stereotypes, disputes about champion design and general toxicity can combine with a pre-existing reputation. Different sources describe different interactions; they need not share one cause to be relevant to player welfare.
+The accounts document champion-specific hostility, role stereotypes, personal insults and gameplay disruption.
 
 ## 3. Six years of public player experiences
 
@@ -112,7 +116,7 @@ The remaining questions are empirical: how consistently are interventions applie
 
 ## 7. Sexism, role policing and the fictional-character proxy
 
-The July and December 2025 testimony already present in the register illustrates that a feminine champion can become a proxy for assumptions about a real player. Insults can invoke gender or sexuality regardless of the actual identity of the person playing. A player is not required to disclose their identity to establish that personal abuse is unacceptable.
+The July and December 2025 testimony already present in the register illustrates that a feminine champion can become a proxy for assumptions about a real player. Insults can invoke gender or sexuality regardless of the actual identity of the person playing. Players do not need to disclose their identity to establish that personal abuse is unacceptable.
 
 The 19 June 2025 account adds a complication: the writer describes ridicule from other Seraphine players as well as opponents and teammates, and says the experience discouraged them from continuing mid. This matters because the standard must apply inside a fan community as well as outside it. It would be contradictory to condemn hostility towards Seraphine players while excusing harassment of a fellow fan for playing an unpopular build or role.
 
@@ -126,23 +130,23 @@ A [2026 conference abstract from Masaryk University](https://www.muni.cz/en/rese
 
 In broader gaming research, [Zhou and Peterson's study](https://pubmed.ncbi.nlm.nih.gov/38712842/), first published online in 2024, surveyed 182 North American women who play online games. Of this sample, 56.6% reported at least one type of sexual harassment and 45.6% reported witnessing it. These percentages apply to the sample, not all women gamers and certainly not all Seraphine players.
 
-The convergence of concepts is worth examining: role stereotypes, discriminatory comments, reduced willingness to participate and the pressure to conceal identity. Independent research supports the seriousness of these mechanisms, whilst the specific Seraphine discussions provide examples of how players describe their own experiences. Neither source type substitutes for the other.
+The studies document gender stereotypes, discriminatory comments, reduced belonging and pressure to conceal identity. The Seraphine player accounts describe these same forms of discrimination.
 
 ## 8. Influencers, misinformation and the responsibility to correct
 
 The [Champion Insights omission matrix](/seraphine-sociopath/) and [character assassination analysis](/seraphine-character-assassination/) document the difference between Riot's original material and selected influential interpretations. The core issue here is not that all viewers imitate commentators. It is that large-audience commentary can frame how people interpret a character, and its authors should take reasonable care over both accuracy and the treatment of real people.
 
-The archive preserves two particularly important acknowledgements: [TBSkyen's June 2021 discussion](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) describes frequent slurs and violent insults in comments he received; [NickyBoi's January 2022 thread](https://x.com/NickyBoiYT/status/1478992366577012736) acknowledges his concern that he had contributed to the hate cycle and calls for players to be left alone. The October 2026 Craisze retrospective also condemns fandom hostility. These are important public statements against abuse, and should be represented fairly even when the investigation disputes their lore analysis.
+The archive preserves two particularly important acknowledgements: [TBSkyen's June 2021 discussion](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) describes frequent slurs and violent insults in comments he received; [NickyBoi's January 2022 thread](https://x.com/NickyBoiYT/status/1478992366577012736) acknowledges his concern that he had contributed to the hate cycle and calls for players to be left alone. The October 2026 Craisze retrospective also condemns fandom hostility. Despite their public condemnations of abuse, the examined coverage contains inaccurate or incomplete lore interpretations.
 
-The 6 September 2024 player's attribution of hostility to prominent YouTubers is a first-hand account of their own experience combined with their explanation of its cause. It is not a causal experiment. The project can criticise omissions and document amplification without assigning particular anonymous teammates' behaviour to a specific creator.
+The 6 September 2024 player's attribution of hostility to prominent YouTubers is a first-hand account of their own experience combined with their explanation of its cause. The project can criticise omissions and document amplification without assigning particular anonymous teammates' behaviour to a specific creator.
 
-The appropriate response to misleading lore is correction through primary sources. The appropriate response to player abuse is proportionate reporting and community protection. Turning criticism of harassment into harassment of commentators or their viewers would contradict the purpose of this work.
+ 
 
 ## 9. The participation costs that a scoreboard cannot measure
 
 A win rate does not tell us whether a player dreaded entering champion select. Nor does a mastery score capture how many times someone was mocked for their choice, changed a role to avoid abuse or switched off chat to escape personal attacks.
 
-The launch-day writer considers abandoning a champion they enjoy. The September 2024 writer describes lost motivation for League. The June 2025 writer describes dropping mid after ridicule. Those are three different accounts of participation costs, not a prevalence calculation. They illustrate that abusive conduct can affect choices beyond the immediate match.
+The launch-day writer considers abandoning a champion they enjoy. The September 2024 writer describes lost motivation for League. The June 2025 writer describes dropping mid after ridicule. Harassment drove these players to reconsider their champion, abandon a preferred role or lose motivation to play.
 
 Muting is a useful protection, but muting every match may remove constructive teamwork as well as insults. Playing only with trusted friends may improve the experience, but it also changes who can participate comfortably in a public matchmaking system. A platform should aim to make ordinary participation workable without expecting targeted players to absorb all the cost of prevention.
 
@@ -164,7 +168,7 @@ For evidence preservation, retain your own original chat captures where possible
 
 An evidence-led engineering programme could study reports by game phase and champion-selection context, with appropriate privacy safeguards. It should track repeat exposure, outcomes before and after feature changes, the false-positive rate of disruption detection and player satisfaction. Comparisons should account for role, mode, region, patch, player experience and selection effects. A sample consisting solely of people motivated to post in a champion-specific forum cannot answer those population-level questions.
 
-The present register preserves specific accounts. A voluntary, anonymous survey could examine how often harassment occurs, whether players change roles or stop playing, and which controls they find helpful. Participation should never require identifying a suspected offender. The purpose is improved product design and player welfare, not a public list of people to punish.
+The present register preserves specific accounts. A voluntary, anonymous survey could examine how often harassment occurs, whether players change roles or stop playing, and which controls they find helpful. Participation should never require identifying a suspected offender. 
 
 ## 14 December 2026 — project showcase and player harassment
 
@@ -174,6 +178,6 @@ The [Reddit project showcase case study](/seraphine-reddit-project-showcase/) re
 
 In the original [Champion Insights](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/), Riot described a design intended to encourage cooperation between players. Seraphine's team-oriented abilities were part of that design. The contrast between the intended cooperative experience and the documented hostility deserves criticism in its own right.
 
-**You are entitled to dislike Seraphine. You are not entitled to make another human being pay for that preference.** A game should be judged by how it treats its players, including the ones whose choice of champion is unpopular. Correct the misinformation, enforce the same rules for everyone and leave players free to enjoy the game.
+**You are entitled to dislike Seraphine. You are not entitled to make another human being pay for that preference.** Judge Riot’s product by how it treats its players, including those who choose unpopular champions. Correct the misinformation, enforce the same rules for everyone and leave players free to enjoy the game.
 
 Related research: [Full player harassment register](/seraphine-player-harassment/) · [Seraphine misogyny](/seraphine-misogyny/) · [Seraphine harassment](/seraphine-harassment/) · [Primary-source archive](/primary-source-archive/).
