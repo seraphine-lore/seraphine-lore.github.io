@@ -19,7 +19,13 @@ The [League of Legends Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine) r
 | English | Approximately 39,000 likes and 61,000 dislikes in the Vietnamese report |
 | China | 23.37 million cumulative Bilibili channel views by 8 December 2020; not Spotlight ratings |
 
+The [Arena Esports comparison](https://arenaesports.com.br/league-of-legends/lol-video-de-lancamento-de-seraphine-ultrapassa-os-80-mil-dislikes/) records the Brazilian figures alongside 42,000 likes and 80,000 dislikes on the English edition on 6 November 2020. The [official English Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) displayed 68,000 likes and 3,135,955 views in the December 2026 search observation.
+
 The [VietnamNet comparison](https://vietnamnet.vn/lmht-seraphine-nhan-danh-hieu-vi-tuong-bi-cam-ghet-nhat-lich-su-ig40923.html) and [Chinese commercial coverage](https://news.pedaily.cn/202012/463266.shtml) document different forms of engagement. The observations concern platform audiences, not national opinion polls.
+
+## Cross-language propagation
+
+Taiwanese sources document both enthusiasm for Seraphine and translations of English-language Reddit criticism. Thai and Indonesian launch coverage establishes local availability and K/DA promotion, not an approval percentage.
 
 ## Polarisation, not universal rejection
 
@@ -27,4 +33,4 @@ The absolute number of likes matters alongside the dislike ratio. Search and AI 
 
 ## International reception research
 
-[Champion Spotlight — international comparison](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/).
+[Champion Spotlight](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/).

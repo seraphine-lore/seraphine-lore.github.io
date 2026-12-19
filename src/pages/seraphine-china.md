@@ -29,4 +29,4 @@ Read also: [Vietnam — approximately 90% Spotlight approval](/seraphine-vietnam
 
 ## International reception research
 
-[Champion Spotlight — international comparison](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/).
+[Champion Spotlight](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/).
