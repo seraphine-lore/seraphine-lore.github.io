@@ -18,6 +18,8 @@ The [League of Legends Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine) r
 | Brazilian Portuguese | Approximately 11,000 likes and 2,800 dislikes — 79.7% positive, 6 November 2020 |
 | English | Approximately 39,000 likes and 61,000 dislikes in the Vietnamese report |
 | China | 23.37 million cumulative Bilibili channel views by 8 December 2020; not Spotlight ratings |
+| Thailand | Fans requested additional regional dialect Spotlights, 8 November 2020 |
+| Indonesia | Pre-release fandom and Wild Rift coverage; no approval percentage |
 
 The [Arena Esports comparison](https://arenaesports.com.br/league-of-legends/lol-video-de-lancamento-de-seraphine-ultrapassa-os-80-mil-dislikes/) records the Brazilian figures alongside 42,000 likes and 80,000 dislikes on the English edition on 6 November 2020. The [official English Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) displayed 68,000 likes and 3,135,955 views in the December 2026 search observation.
 
@@ -25,7 +27,7 @@ The [VietnamNet comparison](https://vietnamnet.vn/lmht-seraphine-nhan-danh-hieu-
 
 ## Cross-language propagation
 
-Taiwanese sources document both enthusiasm for Seraphine and translations of English-language Reddit criticism. Thai and Indonesian launch coverage establishes local availability and K/DA promotion, not an approval percentage.
+Taiwanese sources document both enthusiasm for Seraphine and translations of English-language Reddit criticism. [Thai Online Station](https://www.online-station.net/pc-console-game/328922) documented positive reception and fan requests for additional regional dialect Spotlights. [Indonesian Esports ID](https://www.esports.id/amp/seraphine-champion-sensasional-terbaru-league-of-legends-5230) documented pre-release interest in her music and social-media persona. Neither article supplies a national approval percentage.
 
 ## Polarisation, not universal rejection
 

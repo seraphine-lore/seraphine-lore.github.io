@@ -1,10 +1,14 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Seraphine Thailand — Wild Rift Launch and K/DA"
+title: "Seraphine Thailand — Thai Champion Spotlight and Wild Rift"
 h1: "Seraphine in Thailand"
-heroSubtitle: "Thai-language launch coverage and official Wild Rift character information."
-description: "Thai Seraphine launch coverage, K/DA event and official Wild Rift resources."
+heroSubtitle: "Thai fans requested MORE Seraphine Spotlights — Garena delivered regional dialect versions."
+description: "Thai Seraphine reception in November 2020: regional dialect Spotlights requested by fans, Wild Rift launch and K/DA."
 ---
+
+## 8 November 2020 — fans requested MORE Seraphine content
+
+Thai gaming publication [Online Station](https://www.online-station.net/pc-console-game/328922) documented fans enjoying Seraphine's cheerful voice in the Thai Champion Spotlight and asking Garena Thailand for additional dialect versions. Garena responded with Isan (northeastern Thai), southern Thai and northern Thai Spotlights. The publication explicitly contrasted favourable Thai reception with the international controversy.
 
 ## 30 October 2020 — Thai launch coverage
 
@@ -12,7 +16,7 @@ Thai gaming publication [Mustplay](https://www.mustplay.in.th/content/page/5f9bb
 
 Riot maintains an [official Thai-language Seraphine page](https://wildrift.leagueoflegends.com/th-th/champions/seraphine/) covering her abilities and skins.
 
-Historical Thai Spotlight ratings and direct reception testimony remain research gaps. The available sources establish local launch coverage, not an approval percentage.
+The November report documents positive local engagement; historical Thai Spotlight rating counts remain outstanding.
 
 See [Wild Rift](/seraphine-wild-rift/) and [K/DA](/seraphine-kda/).
 
