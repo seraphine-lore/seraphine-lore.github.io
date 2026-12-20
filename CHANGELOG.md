@@ -3,6 +3,11 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Explicit Wikipedia factual errors in the notice
+
+- Name the claimant's employment misattribution, the in-game voice-over credit error, missing Champion Insights and DreamSONG context, and the overlap with the influencer source-omission findings.
+- Retain the original toggle label, rollback date, MGS2 section, existing URLs and metadata. Link the original 2020 reporting and voice actor's own biography.
+
 ## 2026-12-20 (UTC+8) — Nuclear Judgement: Wikipedia rollback and SEO
 
 - Foreground the 1 December 2026 wholesale rollback of 34,637 bytes, including the factual corrections, in the existing article and site-wide top toggle.
