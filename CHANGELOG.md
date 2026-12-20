@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Reddit Stage Two evidence backup
+
+- Preserve all nine original screenshots of the revised r/SeraphineMains Wiki correction PSA, including correction 10 on the Brackern genocide narrative in `public/OSINT/reddit/stage-2/`, with byte lengths, SHA-256 and Git blob IDs.
+- Record the exact original Stage One Reddit share URL, Wikipedia Talk page and displayed engagement at 23:56–23:57 UTC+8 (89 views, score 1, no comments); Stage Two permalink remains outstanding.
+- Archive only; no article or notice changes.
+
 ## 2026-12-20 (UTC+8) — Second Wikipedia article rollback
 
 - Record the reversal of revision 1392502911, 3,339 bytes, 3 hours and 11 minutes after the corrective edit. Preserve the exact edit summary and original screenshot checksum.

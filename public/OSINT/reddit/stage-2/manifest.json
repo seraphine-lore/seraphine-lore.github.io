@@ -1,0 +1,108 @@
+{
+  "captureDate": "2026-12-20",
+  "deviceTime": "23:56–23:57",
+  "timezone": "UTC+8 (user conversation timestamp)",
+  "subreddit": "r/SeraphineMains",
+  "stage": 2,
+  "stageOneUrl": "https://www.reddit.com/r/SeraphineMains/s/majo4FPxVC",
+  "stageTwoUrl": null,
+  "stageTwoUrlStatus": "Original Stage Two permalink not yet supplied",
+  "linkedTalkPage": "https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)",
+  "displayedPostAge": "10m",
+  "displayedScore": 1,
+  "displayedComments": 0,
+  "displayedViews": 89,
+  "classification": "Investigator-supplied screenshots of the revised published Stage Two post; preservation before any possible visibility change. No removal established by these captures.",
+  "captures": [
+    {
+      "original": "1000438759.png",
+      "filename": "01-post-title-and-stage-one.webp",
+      "format": "WebP",
+      "bytes": 95180,
+      "sha256": "7ccc103ace2500f20d742420140988a96df96277a5dd67995ab57cebe0f1b40f",
+      "gitBlobSha": "5718681d880e16e3d454c73964eb9f6e38c3b630",
+      "deviceTime": "23:56",
+      "description": "Post title, original Stage One Reddit link and Stage Two introduction"
+    },
+    {
+      "original": "1000438760.png",
+      "filename": "02-official-wiki-historical-lore-correction.webp",
+      "format": "WebP",
+      "bytes": 89962,
+      "sha256": "7a5f7c0fe7ae316d9640d33f0b4f0896aa5ecc93207b7b72df2f179fd7c3bb94",
+      "gitBlobSha": "f616b0e9b565329b718139b80512be7d5c4ae0a9",
+      "deviceTime": "23:56",
+      "description": "Official League Wiki historical changelog: zero to ten sources"
+    },
+    {
+      "original": "1000438761.png",
+      "filename": "03-official-wiki-audio-corrections.webp",
+      "format": "WebP",
+      "bytes": 96750,
+      "sha256": "c2b8fc0b5e18df4b04ef4b0458588aafdc1e800c998449606e5322b976354772",
+      "gitBlobSha": "52a557a704b452f2ad8e2790d91b89a8f45c0e53",
+      "deviceTime": "23:56",
+      "description": "Audio corrections and start of Wikipedia correction list"
+    },
+    {
+      "original": "1000438762.png",
+      "filename": "04-wikipedia-original-lore-and-voice-credit.webp",
+      "format": "WebP",
+      "bytes": 92098,
+      "sha256": "64ac5defaddc959df928e838d5b9cbf78958eba0db997ae243a3da4980a5e3aa",
+      "gitBlobSha": "7559459a4a11cbeca093a1d5c5f0826e9de4dce6",
+      "deviceTime": "23:56",
+      "description": "DreamSONG, biography revisions, voice actor and employment"
+    },
+    {
+      "original": "1000438763.png",
+      "filename": "05-wikipedia-employment-and-international-reception.webp",
+      "format": "WebP",
+      "bytes": 68890,
+      "sha256": "9a2be74f642069c2d3662941d88fc306d2de926a415eee993c384a6537c22eea",
+      "gitBlobSha": "481e63366143a28ce173612243c779a645f39157",
+      "deviceTime": "23:56",
+      "description": "Employment, illustration chronology and positive regional ratings"
+    },
+    {
+      "original": "1000438764.png",
+      "filename": "06-wikipedia-two-rollbacks.webp",
+      "format": "WebP",
+      "bytes": 89534,
+      "sha256": "403819ab258a6004aa51a161b2dbd676984368f1cd62a0c8d5731d092ad9774e",
+      "gitBlobSha": "6195f18ce0dc760b9f0e71209fb9f14a2fabd66e",
+      "deviceTime": "23:56",
+      "description": "Continuing misinformation, references, both rollbacks and stated reasons"
+    },
+    {
+      "original": "1000438765.png",
+      "filename": "07-wikipedia-genocide-narrative-correction.webp",
+      "format": "WebP",
+      "bytes": 108412,
+      "sha256": "a7d5fb633a85b5459b15774c96d5bd4376d8949ff6a7d6f3e59edab31404d57e",
+      "gitBlobSha": "d647fc274588342b81a14760ea8b59c15c9354be",
+      "deviceTime": "23:56",
+      "description": "Added correction 10: PC Gamer and Vice coverage, Clan Ferros historical context, Seraphine and the Brackern ELEGY"
+    },
+    {
+      "original": "1000438766.png",
+      "filename": "08-seo-ai-genocide-narrative.webp",
+      "format": "WebP",
+      "bytes": 114458,
+      "sha256": "95a52af4a13e439f6b4f5f72235743654e028824d4d3c449b41d465b8a112ecf",
+      "gitBlobSha": "43fbade082e9660cba039d18165edae705123e93",
+      "deviceTime": "23:56",
+      "description": "Talk page link, SEO and AI propagation, e-thot and genocide narrative"
+    },
+    {
+      "original": "1000438767.png",
+      "filename": "09-conclusion-and-engagement.webp",
+      "format": "WebP",
+      "bytes": 69726,
+      "sha256": "55ff7eabc8b1b6c033a2fe2568d84235712c8f2e20e4aa75781673849fc6c586",
+      "gitBlobSha": "83607710966e80f86bd970369c9a02b13c455f65",
+      "deviceTime": "23:57",
+      "description": "Conclusion, dedication and displayed engagement"
+    }
+  ]
+}
