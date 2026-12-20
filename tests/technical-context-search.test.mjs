@@ -32,3 +32,14 @@ test('active notice names the factual errors and missing primary sources without
  assert.match(active, /<summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES<\/span>/);
  for(const marker of ['SIX YEARS AFTER RELEASE — BASIC FACTUAL ERRORS STILL PRESENT','12 November 2020','13 November 2020','Michele Panu','Jasmine Clarke','Lexie Liu','REMOVED — OFFICIAL RIOT SOURCES: CHAMPION INSIGHTS (12 OCTOBER 2020) AND DREAMSONG (2016)','18 influencer cross-examinations','Kung Fu Man','Rayla Heide','red-post-collection-taliyah-shurima.html','seraphine-wikipedia-rollback/']) assert.ok(active.includes(marker),marker);
 });
+
+test('source-filter investigation preserves capture provenance and distinguishes a warning from a final rejection', () => {
+ const page=read('src/pages/seraphine-wikipedia-source-filter.md');
+ const log=read('public/OSINT/Wikipedia/2026-12-20-source-filter-warning.md');
+ for(const marker of ['Error, edit not published','9 October 2020','12 October 2020','15 October 2020','Clan Ferros','did not identify which URL','repository']) { if(marker==='repository') assert.ok(log.includes(marker)); else assert.ok(page.includes(marker),marker); }
+ assert.ok(log.includes('a0554097e03dfe1375d6439871d64a5c2f846905d12430f94ca90a20b2f39005'));
+ assert.ok(read('src/pages/seraphine-wikipedia-rollback.md').includes('/seraphine-wikipedia-source-filter/'));
+ const active=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
+ assert.ok(active.includes('seraphine-wikipedia-source-filter/'));
+ assert.match(active, /<summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES<\/span>/);
+});

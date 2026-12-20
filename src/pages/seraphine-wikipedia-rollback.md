@@ -55,6 +55,10 @@ This is a lost opportunity for the corrected information to propagate, not a mea
 
 **FACTUAL ACCURACY ABOVE EDITORIAL CONVENIENCE. TRUTH >>>>>> ENGAGEMENT.**
 
+## 20 December 2026 — corrective submission interrupted by source filter
+
+The subsequent Wikipedia edit containing corrective context and international positive reception encountered an automated source-platform warning. [Read the source-filter investigation](/seraphine-wikipedia-source-filter/), comparing Inven Global's positive reception evidence, Vice's genocide commentary and the original Riot sources.
+
 ## Separate talk-page reversion
 
 On 3 December at 16:53, the same editor undid revision 1389420663, removing 1,534 bytes with the summary “Not a forum”. This was a separate follow-up reply, not the 34,637-byte article rollback.

@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Wikipedia source-filter warning and editorial bias
+
+- Document the 20 December corrective edit's source-platform warning with the original attachment SHA-256, timestamp and evidence limitations.
+- Cross-examine Inven Global's 9 October 2020 international fanart feature, Riot's 12 October developer explanation, Vice's 15 October genocide commentary and Camille's original biography.
+- Add a dedicated article, source register, directory and notice links, search metadata and regression coverage. Preserve the existing toggle title. Screenshot binary upload pending.
+
 ## 2026-12-20 (UTC+8) — Explicit rollback attribution and narrative writer context
 
 - Name the editor responsible for the 1 December rollback, the removed official Riot references and Rayla Heide's 2016 narrative Q&A. Preserve the toggle title and existing evidence.
