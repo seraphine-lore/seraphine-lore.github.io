@@ -193,6 +193,41 @@ jobs:
             echo "refresh_v150_backup=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          # One-time authorised correction of the incorrectly numbered v1.8.5 release.
+          original_v185="775f34d6e0a1e7f686a61323686b0cfb8ad9f92c"
+          if [[ "$version" == "1.9.5" && "$previous" == "1.8.5" && "$(git rev-parse HEAD^)" == "$original_v185" ]]; then
+            tag="v1.9.5"
+            release_id=489904815
+            test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$revision"
+            release="$(gh api "repos/$GH_REPO/releases/$release_id")"
+            test "$(jq -r '.immutable // false' <<< "$release")" = "false"
+            test "$(jq -r '.assets | length' <<< "$release")" = "0"
+            test "$(gh api "repos/$GH_REPO/releases/latest" --jq '.id')" = "$release_id"
+            old_tag="$(git ls-remote origin refs/tags/v1.8.5 | cut -f1)"
+            new_tag="$(git ls-remote origin refs/tags/v1.9.5 | cut -f1)"
+            case "$(jq -r '.tag_name + ":" + .target_commitish' <<< "$release")" in
+              "v1.8.5:$original_v185") test "$old_tag" = "$original_v185" ;;
+              "v1.9.5:$revision") test -z "$old_tag" || test "$old_tag" = "$original_v185" ;;
+              *) echo "::error::Unexpected release identity or target; no release changed."; exit 1 ;;
+            esac
+            if [[ -z "$new_tag" ]]; then
+              gh api --method POST "repos/$GH_REPO/git/refs" -f ref="refs/tags/$tag" -f sha="$revision" >/dev/null
+            else
+              test "$new_tag" = "$revision"
+            fi
+            notes="RELEASE-$tag.md"
+            title="$(sed -n '1s/^# //p' "$notes")"
+            gh api --method PATCH "repos/$GH_REPO/releases/$release_id" -f tag_name="$tag" -f target_commitish="$revision" -f name="$title" -F "body=@$notes" -f make_latest=true >/dev/null
+            test "$(gh api "repos/$GH_REPO/releases/latest" --jq '.tag_name + ":" + .target_commitish')" = "$tag:$revision"
+            test "$(git ls-remote origin "refs/tags/$tag" | cut -f1)" = "$revision"
+            if [[ -n "$old_tag" ]]; then
+              gh auth setup-git
+              git push --force-with-lease="refs/tags/v1.8.5:$original_v185" origin ":refs/tags/v1.8.5"
+            fi
+            test -z "$(git ls-remote origin refs/tags/v1.8.5)"
+            printf '### Replaced incorrect v1.8.5 release with %s\n\n- Validated commit: %s\n' "$tag" "$revision" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           if [[ "$version" == "$previous" ]]; then
             # Recover the authorised v1.9.1 transition whose first build failed.
             # All other unchanged versions retain the original no-release policy.
