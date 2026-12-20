@@ -1,9 +1,9 @@
 ---
 layout: ../layouts/CharacterLayout.astro
-title: "Seraphine Guide: How to Play Mid, APC and Support"
+title: "Seraphine Guide: How to Play, Builds, Runes & Combos"
 h1: "How to play Seraphine — complete guide"
-description: "Learn Seraphine in League of Legends: role selection, laning, teamfights and builds in patch 26.24, compared with her first three months."
-intro: "Learn Seraphine in League of Legends: role selection, laning, teamfights and builds in patch 26.24, compared with her first three months."
+description: "How to play Seraphine in patch 26.24: best roles, builds, runes, Echo management, combos, laning, counters and teamfight positioning."
+intro: "Learn Seraphine's Echo choices, build by role and use Encore through allies. Support and APC are the stronger starting recommendations in patch 26.24."
 eyebrow: "LEAGUE OF LEGENDS · GAMEPLAY & HISTORICAL ARCHIVE"
 citations:
   - https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/
@@ -24,23 +24,91 @@ citations:
 
 **Mobile version:** [Seraphine Wild Rift guide](/seraphine-wild-rift-guide/).
 
-**PC League of Legends · Current snapshot: patch 26.24 (8 December 2026); reviewed 14 December 2026. Historical comparison: 29 October 2020–29 January 2021.**
+**PC League of Legends · Current snapshot: patch 26.24 (8 December 2026); reviewed 20 December 2026. Historical comparison: 29 October 2020–29 January 2021.**
 
 [Seraphine character guide](/seraphine/)
 
 ## Current gameplay — patch 26.24
 
-Seraphine is a ranged mage-enchanter whose biggest decisions are which basic ability to Echo, how to preserve mana and where to stand for Encore. Start with one role rather than switching every match. Farm on mid or bot carry; protect the farming partner and generate vision on support.
+**Start with Support if you want to learn her core protective playstyle. Choose APC if you want a farming mage. Mid is the more demanding farming option in the current ranked sample.**
 
-| Role | Main job | Starting build direction | Skill priority to try |
-| --- | --- | --- | --- |
-| Support | Poke, protection, vision and crowd control | Echoes of Helia, Lucidity boots; Rylai's or Moonstone according to need | Q → W → E |
-| Mid | Manage waves, survive dives, rotate with priority | Doran's Ring; mana/AP items and appropriate boots | Q first; choose E or W by game state |
-| Bot APC | Farm, provide magic damage and set up allies | Blackfire Torch, Rylai's and situational utility | Q → E → W |
+Seraphine is a ranged mage-enchanter. Her defining decisions are which ability to Echo, when to spend mana and how to use allies to extend Encore. She is strongest when her team can follow her control and weakest when isolated against a mobile opponent.
 
-The support and APC builds draw on the linked datasets; the mid sample is small. Start with [kit](/seraphine-kit/), then use the [build guide](/seraphine-build/) and your role page.
+### Best role, build and skill order
 
-In lane, look for safe trades when the opponent spends a key ability. As the map opens, move with allies rather than walking alone into fog. In fights, keep a teammate between you and the enemy front line without standing on top of them. Use Encore when the team can follow up, and keep W ready for real incoming damage.
+| Role | Build core | Keystone | Spells | Max order |
+| --- | --- | --- | --- | --- |
+| Support | Dream Maker, Echoes of Helia, Lucidity boots, Moonstone or Rylai's | Summon Aery | Flash + Heal | Q → W → E |
+| APC | Blackfire Torch, Rylai's, Seraph's Embrace | Arcane Comet | Flash + Teleport | Q → E → W |
+| Mid | Blackfire Torch, Seraph's Embrace, Rylai's | Arcane Comet | Flash + Teleport | Q → E → W |
+| ARAM — AP | Luden's Echo, Rylai's, Liandry's | Arcane Comet or Dark Harvest | Flash + Exhaust | Q → E → W |
+
+Take R at levels 6, 11 and 16. For exact rune pages and situational purchases, use the [build guide](/seraphine-build/) and [complete rune guide](/seraphine-runes/).
+
+### Which Seraphine role is strongest?
+
+[MetaBot](https://metabot.gg/en/league/champion/Seraphine/build?build=popular&role=UTILITY) records the following Emerald+ results on 20 December 2026, patch 26.24.
+
+| Role | Ranked games | Average win rate |
+| --- | ---: | ---: |
+| [APC](/seraphine-apc/) | 3,347 | 50.8% |
+| [Support](/seraphine-support/) | 33,523 | 50.2% |
+| [Mid](/seraphine-mid/) | 931 | 47.3% |
+
+Support has by far the largest recorded sample; APC has the highest observed win rate of the three. Mid is her original designed role, but it currently trails both alternatives. Choose according to your actual role proficiency and the team's damage composition.
+
+### Learn Echo before learning elaborate combos
+
+| Next Echo | Use it for |
+| --- | --- |
+| Q | Damage on a controlled or injured target; farming when safe. |
+| W | Group shielding and the conditional delayed heal. |
+| E | Control and stopping an opponent from reaching your carry. |
+
+Every third basic cast repeats. R does not consume that Echo. Watch the passive indicator before committing the next spell.
+
+A single E normally slows; a target already slowed can be rooted, and an immobilised target can be stunned. Rylai's adds a slow before the E control check, allowing a single E to root. W heals when Seraphine has an existing shield at the relevant cast; double W is a common way to meet that condition.
+
+[Complete abilities and numbers](/seraphine-abilities/) · [Kit](/seraphine-kit/) · [Combos](/seraphine-combos/)
+
+### How to play the first ten minutes
+
+| Game stage | Support | Mid / APC |
+| --- | --- | --- |
+| Levels 1–2 | Poke and respect opposing level-two engage; do not take your carry's farm. | Last-hit, preserve mana and track the enemy's main trade spell. |
+| Levels 3–5 | Hold E when enemy engage is available; use W for genuine damage. | Use controlled waveclear, not automatic spell spam. |
+| Level 6 | Set up a partner's engage or counter-engage with Encore. | Clear the wave before joining a worthwhile fight; use R through allies. |
+| First recall | Buy affordable utility components and boots as needed. | Prioritise mana, damage and Tear if using Seraph's. |
+
+A lost lane does not require desperate trades. Seraphine can still contribute crowd control, protection and area damage when the first few minutes are difficult. Give up a dangerous minion rather than dying and losing the entire wave.
+
+### Common mistakes and how to fix them
+
+| Mistake | Correction |
+| --- | --- |
+| Throwing E whenever it is ready | Reserve control against a hook, dash or dive that would threaten you or your carry. |
+| Using W after the ally has already died | Shield before the damage arrives. Time the heal for surviving the fight. |
+| Spending every Echo on Q | Choose the Echo by the next fight's needs, not damage alone. |
+| Forcing a flashy ultimate from the front | Use an allied champion to extend your cast from a safer position. |
+| Clearing the carry's minions as Support | Aim poke away from healthy minions when the partner wants to control the wave. |
+| Building pure utility in a magic-damage-starved APC draft | Maintain an appropriate farming mage core. |
+| Walking into unlit river alone | Move with teammates before contested objectives. |
+
+### Objective and teamfight execution
+
+Arrive with enough mana and the important cooldowns available. Your front line creates the angle for Encore, and your E can extend the control after the charm. Use W early enough to absorb incoming damage. If an opponent dives the carry, controlling that threat often matters more than hitting an additional target with Q.
+
+At Dragon or Baron, Q deals bonus damage to injured monsters. Do not exhaust all spells before the enemy team arrives. In an organised teamfight, Seraphine's value comes from repeated casting; surviving to use a second W or E is often more valuable than forcing one more empowered auto attack.
+
+### Practice routine: from mechanics to ranked
+
+1. Prepare Echo and spend it on Q, W and E in separate Practice Tool trials.
+2. Test E against an unaffected target, then against a slowed target.
+3. Practise a full wave using attacks and only the spells you need.
+4. Review an ultimate cast through an ally and note where Seraphine was standing.
+5. In your next replay, identify your first avoidable death and whether the missing resource was mana, positioning, E or W.
+
+Use the [mastery guide](/seraphine-mastery/) for replay review and the [counter guide](/seraphine-counters/) before difficult matchups.
 
 ## First three months — 29 October 2020 to 29 January 2021
 
@@ -74,7 +142,7 @@ Watch [original and modern instructional gameplay](/seraphine-gameplay-videos/) 
 
 ## Which role should I learn first?
 
-Choose support if you enjoy allied utility and vision. Choose mid if you want solo-lane farming and wave management, or APC if you want to farm with a partner. Be transparent with your team about damage composition.
+Choose Support for protection and vision, APC for farming with a partner, and Mid if you specifically want to develop solo-lane wave management. The current Emerald+ sample favours APC over Mid. Check the team damage composition before locking in a farming mage.
 
 ## Sources and further reading
 

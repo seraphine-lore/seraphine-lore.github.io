@@ -1,8 +1,8 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Seraphine Songs — All Riot Music Releases, K/DA MORE, Covers and Champion Theme"
-h1: "Seraphine Songs"
-description: "Explore Seraphine's six core 2020 recordings: Childhood Dreams, POP/STARS, All the Things She Said, Made Me This Way, K/DA MORE and the official League of Legends champion theme, with song meanings and listening links."
+title: "Seraphine Music & Songs: K/DA, Covers & Champion Theme"
+h1: "Seraphine Music & Songs"
+description: "All six core Seraphine music releases: Childhood Dreams, POP/STARS, Made Me This Way, MORE, other covers, champion theme, artists and listening links."
 ---
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
@@ -23,6 +23,60 @@ Seraphine's music is part of her identity, both as the Piltovan musician in Rune
 | Seraphine, the Starry-Eyed Songstress | 29 October 2020 | Official Runeterra champion theme | [Official music video](https://www.youtube.com/watch?v=O11UcwRctAE) · [Champion theme and canon](/seraphine-champion-theme-song/) |
 
 The first three dates are the distributed single release dates, not necessarily the first social-media or SoundCloud appearances. The champion theme date is Riot's own website publication date, 29 October at 20:00 UTC; some digital catalogues date its single release to 30 October. See [Riot's publication chronology](https://www.leagueoflegends.com/en-us/news/tags/seraphine/) and the [virtual artist's MusicBrainz discography](https://musicbrainz.org/artist/180a77c9-eb90-4a37-b73a-23ee8b592600). This is a catalogue of the identified Riot-associated recordings, not every remix, live performance or piece of in-game music. Unrelated artists with the same name are excluded.
+
+## Seraphine music — what to listen to first
+
+**Start with Childhood Dreams, Made Me This Way and the official champion theme.** Those three tracks establish the independent musician, her emotional attachment and her original Runeterra character. MORE is the culmination of the K/DA collaboration rather than the beginning of her musical identity.
+
+| Listening mood | Recording | Musical focus |
+| --- | --- | --- |
+| Quiet and reflective | Childhood Dreams | Youthful aspiration and an intimate performance. |
+| Familiar melody in a new setting | POP/STARS | An independent musician reinterpreting the K/DA group she admires. |
+| Emotional intensity | All the Things She Said | Romantic tension and the expressive reinterpretation of an existing song. |
+| Personal attachment | Made Me This Way | An original single about identity and emotional connection. |
+| Concert confidence | MORE | Ensemble pop production, multilingual vocals and a shared performance. |
+| Original character and empathy | The Starry-Eyed Songstress | An orchestral song that treats vulnerability as compatible with strength. |
+
+The six recordings have distinct purposes. In particular, judging Seraphine's original character exclusively through MORE misses the contrast with her quieter solo music and the champion theme.
+
+## Who sings Seraphine's songs?
+
+| Performer or contributor | Credit |
+| --- | --- |
+| Jasmine Clarke | Vocal performer credited on the solo releases and featured singer of the official champion theme. |
+| Lexie Liu | Vocal performer for Seraphine's part in MORE. |
+| Riot Music Team | Champion theme music and lyrics; writing and production on MORE. |
+| Cameron Stone | Cello on the official champion theme. |
+| Paul Cartwright | Violin on the official champion theme. |
+| Kole Hicks | Composer and lyricist on the distributed champion-theme recording. |
+| Absofacto and Kosuke Kasza | Production credits on Childhood Dreams. |
+
+The character is a fictional musician; the singers are real recording artists. Jasmine Clarke and Lexie Liu therefore belong to different parts of the catalogue, not competing explanations of one vocal credit.
+
+Riot's [official MORE video](https://www.youtube.com/watch?v=3VTkBuxU4yk) also credits Lexie Liu and Yixuan Pang for the Mandarin translation. Lydia Paek and Minji Kim are credited for the Korean translation. The multilingual production is central to Seraphine's appearance as a guest in the K/DA group.
+
+The [official champion theme video](https://www.youtube.com/watch?v=O11UcwRctAE) credits Clarke, Stone and Cartwright. The separately distributed [champion theme recording](https://www.youtube.com/watch?v=b6XxAf2-NyQ) identifies Hicks and dates its release to 30 October 2020, one day after Riot's official video publication.
+
+## Listen on official or licensed music platforms
+
+| Recording | YouTube or Apple Music |
+| --- | --- |
+| Childhood Dreams | [Label-distributed recording](https://www.youtube.com/watch?v=2y9nE6E1cow) · [Apple Music](https://music.apple.com/us/album/childhood-dreams-single/1832855872) |
+| POP/STARS | [Apple Music](https://music.apple.com/us/album/pop-stars-single/1834081034) |
+| All the Things She Said | [Apple Music](https://music.apple.com/us/album/all-the-things-she-said-single/1832856919) |
+| Made Me This Way | [Label-distributed recording](https://www.youtube.com/watch?v=F91ojw4de5U) |
+| MORE | [Official K/DA music video](https://www.youtube.com/watch?v=3VTkBuxU4yk) |
+| Champion theme | [Official League video](https://www.youtube.com/watch?v=O11UcwRctAE) · [Apple Music](https://music.apple.com/us/album/seraphine-the-starry-eyed-songstress-feat-jasmine/1833436131) |
+
+The 2025 upload dates of some label-distributed YouTube recordings are re-publication dates. Their release metadata preserves the original 2020 dates. Follow the official recordings rather than uncredited re-uploads.
+
+## Why the champion theme matters
+
+The champion theme is the clearest musical expression of the original Seraphine: it confronts insecurity, accepts imperfection and argues for perseverance without demanding constant strength. The cello and violin credits reflect a different instrumental setting from the electronic pop collaboration in MORE.
+
+Riot released that theme alongside the champion's original story and gameplay material on 29 October 2020. It deserves examination as part of her launch characterisation, just as the original biography and Champion Insights do. The [champion theme research](/seraphine-champion-theme-song/) compares the contemporary sources with the later influencer coverage.
+
+The strongest contrast is between the humility of the theme and the accusation that Seraphine is defined entirely by personal fame. That accusation fails to account for the emotional substance of the original music. The theme is not proof of every proposed story event, but ignoring it leaves a major part of the character unexplained.
 
 ## Childhood musical origins versus horror imagery
 
@@ -102,6 +156,6 @@ Use the official music video descriptions and licensed music listings for lyrics
 
 Seraphine, K/DA, the original songs, recordings, artwork and related materials belong to Riot Games or their respective rights holders. This independent research project claims no ownership of those works and is not endorsed by Riot. No music files or complete lyrics are redistributed here.
 
-**Source review: 12 December 2026.** The distributed release listings, official music video credits, Riot's publication index and existing research were checked. Earlier individual SoundCloud posting timestamps and a comprehensive inventory of live or alternate recordings have not been independently established in this guide.
+**Source review: 12 and 20 December 2026.** The distributed release listings, official music video credits, Riot's publication index and existing research were checked. Earlier individual SoundCloud posting timestamps and a comprehensive inventory of live or alternate recordings have not been independently established in this guide.
 
 [Explore @seradotwav — the original musical campaign, representation and community reception](/seraphine-seradotwav/).

@@ -1,15 +1,120 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Seraphine Abilities — Healing, Shields, Gameplay and Brackern Lore"
+title: "Seraphine Abilities: Passive, Q, W, E, R & Combos"
 h1: "Seraphine Abilities"
-description: "Explore Seraphine's passive, Q, W, E and R, the narrative meaning of Surround Sound, and the CTO's Brackern healing theory compared with Garen and Demacian petricite."
+description: "Seraphine abilities explained for LoL patch 26.24: Echo, Notes, Q damage, W healing, E roots and stuns, R extension, combos and original Brackern lore."
 ---
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
 New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
-For practical mechanics rather than characterisation analysis, see [Seraphine kit](/seraphine-kit/), [combos](/seraphine-combos/), [gameplay guide](/seraphine-guide/) and [Seraphine vs Sona](/seraphine-vs-sona/).
+For builds and detailed practice, see [Seraphine kit](/seraphine-kit/), [combos](/seraphine-combos/), [gameplay guide](/seraphine-guide/) and [Seraphine vs Sona](/seraphine-vs-sona/).
+
+## Seraphine abilities explained — passive, Q, W, E and R
+
+**Patch 26.24 (8 December 2026).** Seraphine's greatest strength is selecting the right Echo for the fight. Double Q deals damage, double W protects and heals, and double E controls movement. Encore is a separate ultimate and does not consume the prepared basic-spell Echo.
+
+| Ability | Name | Main function |
+| --- | --- | --- |
+| Passive | Stage Presence | Every third basic cast repeats; nearby allies and ability casts generate Notes. |
+| Q | High Note | Area magic damage; increased damage to injured champions and monsters. |
+| W | Surround Sound | Group shield, movement speed and conditional delayed healing. |
+| E | Beat Drop | Slow, root or stun according to existing crowd control. |
+| R | Encore | Charm; projectile reach extends on champion hits. |
+
+### Passive — Stage Presence
+
+Echo has two preparation stacks. At two stacks, the next Q, W or E repeats without paying the basic spell cost a second time. The Echo can be spent on different abilities; it is not tied to the spell that generated the stacks.
+
+Casting near allies also generates Notes, which increase the reach and damage of Seraphine's next basic attack. Notes last for a limited period, so use the enhanced attack when it is safe. Do not step into melee range to consume a small amount of additional damage.
+
+At the start of the game and after respawning, Seraphine has her Echo ready. Plan the first spell accordingly.
+
+[Stage Presence — full passive guide](/seraphine-passive/)
+
+### Q — High Note
+
+Q travels to a selected area and deals magic damage. Its damage increases against injured champions and monsters, making it more effective after your team has already landed control or damage.
+
+| Rank | Base damage before the health multiplier | Base cooldown |
+| --- | ---: | ---: |
+| 1 | 60 | 8s |
+| 2 | 85 | 7.5s |
+| 3 | 110 | 7s |
+| 4 | 135 | 6.5s |
+| 5 | 160 | 6s |
+
+Riot reduced the base AP ratio to 40% in [patch 26.14](https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-14-notes/). The current missing-health multiplier can increase Q damage by up to 75% against champions and monsters. It does not apply to lane minions. At rank five, 200 AP gives 240 pre-mitigation base-plus-scaling damage; the maximum health multiplier raises that to 420 before mitigation.
+
+Land E or R first against mobile opponents. Double Q is a poor use of Echo if the target can escape both hits or the enemy is about to dive your carry.
+
+### W — Surround Sound
+
+W grants protection and movement speed to Seraphine and nearby allied champions. The delayed heal activates if Seraphine already has a shield when W is cast. Echo W can create this condition itself; an existing shield from an ally can also enable it.
+
+Riot's [patch 25.19 notes](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-25-19-notes/) removed the original ally-count healing multiplier.
+
+| W rank | Heal per affected target, as a share of missing health |
+| --- | ---: |
+| 1 | 8% |
+| 2 | 10% |
+| 3 | 12% |
+| 4 | 14% |
+| 5 | 16% |
+
+A rank-five W therefore restores 160 health to an eligible ally missing 1,000 health, before healing modifiers. Five allies do not multiply each individual's heal by five under the current PC rules.
+
+The shield is best used before incoming damage; the delayed healing is most valuable when allies survive the initial hit. Position so they remain within reach when the heal resolves.
+
+[Detailed W healing guide](/seraphine-healing/)
+
+### E — Beat Drop
+
+| Target state when E hits | Result |
+| --- | --- |
+| No existing relevant control | Slow |
+| Already slowed by Seraphine or an ally | Root |
+| Already immobilised or grounded by Seraphine or an ally | Stun |
+| Uncontrolled target hit by both casts of Echo E | Slow followed by root |
+| Target slowed by Rylai's as E lands | A single E can root |
+
+Echo E is the dependable self-contained control option before Rylai's. With Rylai's, the first E roots and the second can stun if the target remains rooted. Encore's charm also enables E's stronger control.
+
+[Patch 26.18](https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-18-notes/) set Beat Drop's base cooldown to 11 seconds at every rank. Earlier builds that assume a nine-second rank-five base cooldown are obsolete.
+
+[Seraphine Rylai's interaction](/seraphine-rylais/) · [Counters](/seraphine-counters/)
+
+### R — Encore
+
+Encore charms enemy champions in a line. Hitting another champion, friendly or hostile, extends the remaining range. An allied front line can turn an otherwise short-range cast into a back-line catch.
+
+The documented base cooldown is 160 / 140 / 120 seconds by rank. Use R where teammates can follow. A five-champion charm is wasted when your damage dealers are too far away or the decisive projectile is intercepted by an enemy blocker.
+
+[Encore guide](/seraphine-ultimate/)
+
+## Best Seraphine ability order and combos
+
+| Role | Max order | Reason |
+| --- | --- | --- |
+| Support | Q → W → E | Lane pressure followed by protection. |
+| Mid / APC | Q → E → W | Farming and damage first; control duration next. |
+| AP ARAM | Q → E → W | Frequent damage and crowd control. |
+| Protection-focused alternative | Earlier W ranks | When survival and repeated group shielding are the deciding factors. |
+
+Rank R at levels 6, 11 and 16 on PC.
+
+| Combo | Purpose |
+| --- | --- |
+| Echo E → Q | Set up your own control and follow-up damage. |
+| Ally slow → E → Q | Root without spending an Echo on E. |
+| R → E → Q | Charm, stronger follow-up control and damage. |
+| Echo W → retreat or reposition | Shield the group and activate delayed healing. |
+| R through ally → E on the charmed targets | Extend the catch through your front line. |
+
+The strongest combo is the one the team can actually follow. Full damage is not automatically the correct choice when a carry needs peel.
+
+Source: [official Seraphine abilities rundown](https://www.leagueoflegends.com/en-us/event/seraphine-abilities-rundown/), [current League Wiki mechanics](https://wiki.leagueoflegends.com/en-us/Seraphine), [patch history](https://wiki.leagueoflegends.com/en-us/Seraphine/Patch_history) and Riot's dated patch notes above. [PC kit and historical comparison](/seraphine-kit/) · [Wild Rift kit](/seraphine-wild-rift-kit/).
 
 ## What do Seraphine's abilities tell us about her character?
 

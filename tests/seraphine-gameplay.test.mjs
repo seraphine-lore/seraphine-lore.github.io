@@ -6,6 +6,9 @@ const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8'
 const slugs = ['guide','build','kit','items','runes','tips','combos','skill-order','mid','apc','support','counters','matchups','passive','ultimate','healing','rylais','synergies','early-game','teamfights','aram','beginner-guide','mastery','patch-history','streamers','vs-sona'].map(s=>'seraphine-'+s);
 const pages = new Map(slugs.map(slug => [slug,read(`src/pages/${slug}.md`)]));
 const expandedHeadings = new Map([
+  ['seraphine-mid', '## Current gameplay — patch 26.24'],
+  ['seraphine-apc', '## Current gameplay — patch 26.24'],
+  ['seraphine-guide', '## Current gameplay — patch 26.24'],
   ['seraphine-runes', '## Current gameplay — patch 26.24'],
   ['seraphine-aram', '## Best Seraphine ARAM build — patch 26.24'],
   ['seraphine-counters', '## Who counters Seraphine? — patch 26.24'],

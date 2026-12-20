@@ -3,6 +3,14 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Priority Mid, APC, abilities, music and gameplay guides
+
+- Expand the existing Mid and APC guides with complete builds, rune pages, matchup plans, role-specific lane decisions and dated 20 December Emerald+ observations: 931 Mid games (47.3%) and 3,347 APC games (50.8%).
+- Expand the gameplay hub with role selection, 33,523-game Support comparison, Echo decisions, first-ten-minute plans, practical mistakes and teamfight execution.
+- Add a patch-aware abilities reference with Q scaling, W healing, E control and current cooldowns, retaining the original Brackern narrative analysis and CTO deduction.
+- Expand the music catalogue with verified performer and instrumental credits, official listening links and the distinction between original releases and later uploads; preserve original commentary and personal testimony.
+- Preserve the five canonical URLs and historical archives, update topic-first metadata and add focused regression coverage. No dependency or version changes.
+
 ## 2026-12-20 (UTC+8) — Priority rune, skin and K/DA guides
 
 - Expand PC and Wild Rift rune guides with complete role-specific pages, recommended keystones, matchup decisions and dated ranked or ARAM statistics; distinguish mobile and PC rune systems, item results and rune results.
