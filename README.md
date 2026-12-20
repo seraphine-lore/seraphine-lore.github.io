@@ -1018,6 +1018,7 @@ The bare mirror retains Git objects, branches, tags and advertised refs. For rec
 | v1.9.1 — Technical SEO context and mobile search polish | 20 December 2026 (UTC+8) |
 | v1.9.5 — Website analytics and evidence updates | 20 December 2026 (UTC+8) |
 | v1.9.6 — Mixpanel EU Research Engagement | 20 December 2026 (UTC+8) |
+| v1.9.7 — Mixpanel Session Replay & Heatmaps | 20 December 2026 (UTC+8) |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |

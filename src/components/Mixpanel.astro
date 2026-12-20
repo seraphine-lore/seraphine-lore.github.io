@@ -26,7 +26,39 @@
       mp.__SV = 1.2;
     }
 
-    // Anonymous audience measurement only; no user identification or replay.
+    // Bind the optional footer control after both the SDK and markup are ready.
+    function bindReplayControl(instance) {
+      const bind = () => {
+        const control = document.querySelector('[data-mp-replay-control]');
+        if (!control || typeof instance.has_opted_in_tracking !== 'function' ||
+            typeof instance.opt_in_tracking !== 'function' || typeof instance.opt_out_tracking !== 'function') return;
+        const enable = control.querySelector('[data-mp-replay-enable]');
+        const disable = control.querySelector('[data-mp-replay-disable]');
+        if (!enable || !disable) return;
+        function refresh() {
+          const enabled = instance.has_opted_in_tracking();
+          enable.hidden = enabled;
+          disable.hidden = !enabled;
+        }
+        enable.addEventListener('click', event => {
+          if (!event.isTrusted || navigator.globalPrivacyControl === true ||
+              navigator.doNotTrack === '1' || navigator.doNotTrack === 'yes') return;
+          instance.opt_in_tracking();
+          refresh();
+        });
+        disable.addEventListener('click', event => {
+          if (!event.isTrusted) return;
+          instance.opt_out_tracking();
+          refresh();
+        });
+        refresh();
+        control.hidden = false;
+      };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bind, {once: true});
+      else bind();
+    }
+
+    // Exempt audience measurement remains available before optional replay consent.
     mp.init('3a1be5732147a8fe89f39dac0cf7d45a', {
       api_host: 'https://api-eu.mixpanel.com',
       app_host: 'https://eu.mixpanel.com',
@@ -40,8 +72,15 @@
       disable_persistence: true,
       ip: false,
       batch_requests: false,
-      record_sessions_percent: 0,
-      record_heatmap_data: false,
+      record_sessions_percent: 100,
+      record_heatmap_data: true,
+      record_mask_all_text: true,
+      record_mask_all_inputs: true,
+      record_block_selector: 'img, video, iframe, form, input, textarea, select, [contenteditable], [role="search"], .research-search, .search-results, [data-mp-replay-control]',
+      record_console: false,
+      record_network: false,
+      record_canvas: false,
+      loaded: bindReplayControl,
       flags: false,
       remote_settings_mode: 'disabled',
       disable_notifications: true,

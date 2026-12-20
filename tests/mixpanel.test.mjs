@@ -9,7 +9,13 @@ const script = read('src/components/Mixpanel.astro').match(/<script is:inline>([
 function simulate({url = 'https://seraphine-lore.github.io/seraphine/?q=private#private', gpc = false, dnt = '0'} = {}) {
   const appended = [], listeners = {};
   const window = {location: new URL(url)};
+  const controls = Object.fromEntries(['enable', 'disable'].map(name => [name, {
+    hidden: true, addEventListener: (event, fn) => { listeners[name] = fn; }
+  }]));
+  const control = {hidden: true, querySelector: selector => controls[selector.includes('enable') ? 'enable' : 'disable']};
   const document = {
+    readyState: 'complete',
+    querySelector: selector => selector === '[data-mp-replay-control]' ? control : null,
     baseURI: url,
     createElement: () => ({}),
     head: {appendChild: tag => appended.push(tag)},
@@ -21,7 +27,7 @@ function simulate({url = 'https://seraphine-lore.github.io/seraphine/?q=private#
     const event = {type: 'click', button: 0, isTrusted: true, target: {closest: () => ({getAttribute: () => href})}, ...overrides};
     listeners[event.type](event);
   };
-  return {window, appended, listeners, click, run: () => runInNewContext(script, context)};
+  return {window, appended, listeners, click, controls, control, run: () => runInNewContext(script, context)};
 }
 
 test('all eleven document layouts initialise Mixpanel once alongside GA4 and Clarity', () => {
@@ -53,8 +59,16 @@ test('Mixpanel uses EU ingestion, automatic pageviews and anonymous storage-free
   assert.equal(config.disable_persistence, true);
   assert.equal(config.ip, false);
   assert.equal(config.autocapture, false);
-  assert.equal(config.record_sessions_percent, 0);
-  assert.equal(config.record_heatmap_data, false);
+  assert.equal(config.record_sessions_percent, 100);
+  assert.equal(config.record_heatmap_data, true);
+  assert.equal(config.record_mask_all_text, true);
+  assert.equal(config.record_mask_all_inputs, true);
+  assert.equal(config.record_console, false);
+  assert.equal(config.record_network, false);
+  assert.equal(config.record_canvas, false);
+  assert.ok(config.record_block_selector.includes('form'));
+  assert.ok(config.record_block_selector.includes('[data-mp-replay-control]'));
+  assert.equal(typeof config.loaded, 'function');
   assert.equal(config.remote_settings_mode, 'disabled');
   assert.equal(config.batch_requests, false);
   assert.equal(config.consent_exempt_allowlist.events[0], 'Internal Link Clicked');
@@ -95,4 +109,37 @@ test('release metadata remains synchronised', () => {
   const pkg = JSON.parse(read('package.json')), lock = JSON.parse(read('package-lock.json'));
   assert.equal(lock.version, pkg.version);
   assert.equal(lock.packages[''].version, pkg.version);
+});
+
+test('replay remains opt-in; the footer enables and withdraws consent explicitly', () => {
+  const s = simulate();
+  s.run();
+  const [, config] = s.window.mixpanel._i[0];
+  let allowed = false;
+  let changes = 0;
+  config.loaded({
+    has_opted_in_tracking: () => allowed,
+    opt_in_tracking: () => { allowed = true; changes++; },
+    opt_out_tracking: () => { allowed = false; changes++; }
+  });
+  assert.equal(changes, 0);
+  assert.equal(s.control.hidden, false);
+  assert.equal(s.controls.enable.hidden, false);
+  assert.equal(s.controls.disable.hidden, true);
+  s.listeners.enable({isTrusted: false});
+  assert.equal(changes, 0);
+  s.listeners.enable({isTrusted: true});
+  assert.equal(changes, 1);
+  assert.equal(allowed, true);
+  assert.equal(s.controls.enable.hidden, true);
+  assert.equal(s.controls.disable.hidden, false);
+  s.listeners.disable({isTrusted: true});
+  assert.equal(changes, 2);
+  assert.equal(allowed, false);
+  assert.equal(s.controls.enable.hidden, false);
+  assert.equal(s.controls.disable.hidden, true);
+  const footer = read('src/components/ResearchQuickLinks.astro');
+  assert.ok(footer.includes('data-mp-replay-control'));
+  assert.ok(footer.includes('Allow session replay'));
+  assert.ok(footer.includes('Turn off session replay'));
 });

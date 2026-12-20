@@ -102,12 +102,21 @@ const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => gro
     <strong>About</strong>
     {locale !== 'en-GB' && <a href={root + 'achievements/'} hreflang="en-GB" target="_self">Project achievements (EN)</a>}
     <a href={root + 'cto-legal-statement/'} hreflang="en-GB" target="_self">CTO — Freedom of Expression{locale !== 'en-GB' ? ' (EN)' : ''}</a>
+    <span data-mp-replay-control class="mp-block replay-preference" lang="en-GB" hidden>
+      <span>Optional Mixpanel EU session replay and click heatmaps (text and inputs masked).</span>
+      <button type="button" data-mp-replay-enable>Allow session replay</button>
+      <button type="button" data-mp-replay-disable hidden>Turn off session replay</button>
+    </span>
   </nav>
 )}
 <style>
   .about-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem 1rem; padding: 1rem; border-top: 1px solid var(--line); text-align: center; font-size: .85rem; }
   .about-footer a { color: var(--gold-pale); text-decoration: underline; text-underline-offset: .2em; }
   .about-footer a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  .replay-preference { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem .65rem; }
+  .replay-preference[hidden], .replay-preference button[hidden] { display: none; }
+  .replay-preference button { color: inherit; background: transparent; border: 1px solid var(--line); border-radius: .25rem; padding: .35rem .55rem; cursor: pointer; font: inherit; }
+  .replay-preference button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
   .research-quick-links {
     display: flex;
     flex-wrap: wrap;

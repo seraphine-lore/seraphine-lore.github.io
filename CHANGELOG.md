@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — v1.9.7: Mixpanel session replay and heatmaps
+
+- Enable session replay at 100% sampling for opted-in visitors, click heatmaps, rage clicks, dead clicks and page-leave events.
+- Mask all text and input values, block search and media elements, and disable network, console and canvas recording.
+- Add an optional footer consent control without a pop-up; preserve exempt page views, internal-link measurement, EU routing and browser privacy signals.
+- Synchronise package and lockfile versions and extend regression tests; retain all other analytics and research content.
+
 ## 2026-12-20 (UTC+8) — v1.9.6: Mixpanel EU research engagement
 
 - Integrate Mixpanel's asynchronous JavaScript SDK across all eleven document layouts, using the EU ingestion endpoint and automatic page views.
