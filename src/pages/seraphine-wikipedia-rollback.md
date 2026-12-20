@@ -57,7 +57,21 @@ This is a lost opportunity for the corrected information to propagate, not a mea
 
 ## 20 December 2026 — corrective submission interrupted by source filter
 
-The subsequent Wikipedia edit containing corrective context and international positive reception encountered an automated source-platform warning. [Read the source-filter investigation](/seraphine-wikipedia-source-filter/), comparing Inven Global's positive reception evidence, Vice's genocide commentary and the original Riot sources.
+An earlier attempt to publish corrective context and international positive reception encountered an automated source-platform warning. The subsequent revision 1392502911 appears in the later history screenshot; distinguish this warning from the second rollback. [Read the source-filter investigation](/seraphine-wikipedia-source-filter/), comparing Inven Global's positive reception evidence, Vice's genocide commentary and the original Riot sources.
+
+## 20 December 2026 — second article rollback
+
+**NUCLEAR JUDGEMENT — FACTUAL CORRECTIONS UNDONE AGAIN.** On 20 December at 09:03 the investigator published revision **1392502911**, adding **3,339 bytes**. At 12:14, Kung Fu Man undid that revision, removing **3,339 bytes**. Elapsed time: **3 hours and 11 minutes**.
+
+> Undid revision 1392502911 by RundasRework (talk) rv unreliable sources
+
+[Corrective revision](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&diff=prev&oldid=1392502911) · [Following revision comparison](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&diff=next&oldid=1392502911) · [OSINT record and SHA-256](/OSINT/Wikipedia/2026-12-20-second-wikipedia-rollback.md).
+
+The screenshot's visible edit summary identifies corrections concerning the claimant's employment, in-game voice actor and illustration. The CTO also identifies the original Riot publications and international positive reception as part of the corrective material. The complete diff is not yet available for inspection. The reversion summary does not identify a particular source or statement.
+
+**READ THE SOURCES.** [PC Gamer's contemporary report](https://www.pcgamer.com/woman-says-league-of-legends-character-seraphine-is-based-on-her-riot-denies-it/) identifies the claimant as having dated a Riot employee. [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) and [DreamSONG](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) are original Riot publications. [Arena Esports, 6 November 2020](https://arenaesports.com.br/league-of-legends/lol-video-de-lancamento-de-seraphine-ultrapassa-os-80-mil-dislikes/) records 11,000 likes and 2,800 dislikes for the Brazilian Portuguese Spotlight, approximately **79.7% positive recorded ratings**, compared with 42,000 likes and 80,000 dislikes on the English edition. Positive reception was real, alongside substantial negative reception. See [Brazil](/seraphine-brazil/) and [international reception](/seraphine-champion-spotlight/).
+
+**CTO judgement:** A blanket objection to the sources does not address the merits of these individual corrections. The second rollback is a further source-integrity failure in the investigator's assessment. Wikipedia's [primary-source policy](https://en.wikipedia.org/wiki/Wikipedia:No_original_research#Primary,_secondary_and_tertiary_sources) allows appropriate descriptive use of primary sources, while requiring care with interpretation and synthesis.
 
 ## Separate talk-page reversion
 

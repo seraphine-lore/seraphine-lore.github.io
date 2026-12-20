@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Second Wikipedia article rollback
+
+- Record the reversal of revision 1392502911, 3,339 bytes, 3 hours and 11 minutes after the corrective edit. Preserve the exact edit summary and original screenshot checksum.
+- Foreground the second rollback in the existing site-wide SEO notice. Cross-reference original Riot publications, PC Gamer and independent Brazilian reception reporting. Distinguish screenshot-confirmed findings from the outstanding complete diff comparison.
+- Update the rollback investigation, OSINT manifest and regression coverage. Original screenshot binary upload pending. Preserve the existing collapsed notice title and earlier evidence.
+
 ## 2026-12-20 (UTC+8) — Complete Polish investigation
 
 - Publish the complete consolidated investigation in Polish (pl-PL), translated from English commit e99db52. Preserve all 542 Markdown link destinations, 76 headings, 243 table rows, original block quotations, timestamps, explicit anchors and screenshot references.

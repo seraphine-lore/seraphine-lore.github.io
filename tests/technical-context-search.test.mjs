@@ -43,3 +43,12 @@ test('source-filter investigation preserves capture provenance and distinguishes
  assert.ok(active.includes('seraphine-wikipedia-source-filter/'));
  assert.match(active, /<summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES<\/span>/);
 });
+
+test('second rollback leads the existing notice with exact history and positive reception evidence', () => {
+ const active=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
+ for(const marker of ['20 DECEMBER 2026 — SECOND WIKIPEDIA ROLLBACK: 3,339 BYTES UNDONE','1392502911','3 HOURS AND 11 MINUTES LATER','rv unreliable sources','79.7% POSITIVE','11,000 likes vs 2,800 dislikes','2026-12-20-second-wikipedia-rollback.md']) assert.ok(active.includes(marker),marker);
+ assert.ok(active.indexOf('20 DECEMBER 2026 — SECOND WIKIPEDIA ROLLBACK') < active.indexOf('1 DECEMBER 2026 — WIKIPEDIA ROLLED BACK'));
+ const record=read('public/OSINT/Wikipedia/2026-12-20-second-wikipedia-rollback.md');
+ assert.ok(record.includes('1d6aad4a31739bccb8e5f9ccabbb4a2b3977d3721a12f733a4d1821ea73be5ed'));
+ assert.ok(record.includes('3 hours and 11 minutes'));
+});

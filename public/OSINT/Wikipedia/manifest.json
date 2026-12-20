@@ -45,6 +45,25 @@
         "verification": "Investigator-supplied count; live comparisons inaccessible during this review"
       },
       "record": "league-wiki-2026-historical-lore-corrections.md"
+    },
+    {
+      "type": "wikipedia_second_article_rollback",
+      "captureDate": "2026-12-20",
+      "deviceTime": "21:53",
+      "original": "1000438695.png",
+      "filename": "2026-12-20-wikipedia-seraphine-second-rollback-revision-1392502911.webp",
+      "format": "WebP",
+      "bytes": 54304,
+      "sha256": "1d6aad4a31739bccb8e5f9ccabbb4a2b3977d3721a12f733a4d1821ea73be5ed",
+      "uploadStatus": "pending",
+      "correctiveRevision": 1392502911,
+      "correctiveTime": "09:03",
+      "rollbackTime": "12:14",
+      "rollbackEditor": "Kung Fu Man",
+      "netBytes": -3339,
+      "editSummary": "Undid revision 1392502911 by RundasRework (talk) rv unreliable sources",
+      "record": "2026-12-20-second-wikipedia-rollback.md",
+      "verification": "Screenshot history; full diff inaccessible"
     }
   ]
 }
