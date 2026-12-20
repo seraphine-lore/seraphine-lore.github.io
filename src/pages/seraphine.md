@@ -92,7 +92,7 @@ The 2020 music campaign introduced Seraphine as an independent artist before her
 | MORE | 28 October 2020 — K/DA collaboration | [Official music video](https://www.youtube.com/watch?v=3VTkBuxU4yk) | [MORE](/seraphine-more/) |
 | Seraphine, the Starry-Eyed Songstress | 29 October 2020 — Riot's champion theme publication | [Official theme video](https://www.youtube.com/watch?v=O11UcwRctAE) · [Distributed recording](https://www.youtube.com/watch?v=b6XxAf2-NyQ) | [Champion theme SONG](/seraphine-champion-theme-song/) |
 
-The September dates refer to the distributed singles; earlier social-media appearances are documented in the individual articles. Jasmine Clarke is associated with Seraphine's solo recordings and champion theme. Lexie Liu performs Seraphine's contribution to MORE. In-game spoken voice-over has separate credits.
+The September dates refer to the distributed singles; earlier social-media appearances are documented in the individual articles. Jasmine Clarke is associated with Seraphine's solo recordings and champion theme. Lexie Liu performs Seraphine's contribution to MORE. In-game spoken voice-over has separate credits. [Seraphine voice actors and singers](/seraphine-voice-actor/).
 
 **HEAR the SONG:** [Complete Seraphine songs catalogue](/seraphine-songs/) · [In-game audio](/seraphine-audio/) · [League Wiki audio recordings](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio) · [MusicBrainz discography](https://musicbrainz.org/artist/180a77c9-eb90-4a37-b73a-23ee8b592600).
 
@@ -138,11 +138,13 @@ For dates, skin prices, the PC and Wild Rift catalogues and individual character
 
 ## Seraphine in Wild Rift, Legends of Runeterra and Riftbound
 
+**Arcane:** Seraphine has no confirmed appearance in either season. Her Piltover and Zaun origins and the later shared-canon announcement are examined in [Is Seraphine in Arcane?](/seraphine-arcane/).
+
 **Teamfight Tactics:** Set 19: Prismatic Tour gives Seraphine a unique Indie trait that progresses to Rising Star and Superstar as you three-star champions. Read the [TFT Set 19 unlock, items and reroll guide](/seraphine-tft/).
 
 **Wild Rift:** Riot included Seraphine in its October 2020 mobile launch campaign. The mobile champion shares her musical gameplay identity, but balance values and cosmetics have their own catalogue. See [Seraphine in Wild Rift](/seraphine-wild-rift/) and the [official Wild Rift champion profile](https://wildrift.leagueoflegends.com/en-us/champions/seraphine/).
 
-**Legends of Runeterra:** Her card-game version introduces musical creativity, spell interactions and dialogue with other characters. See the [League Wiki LoR champion reference](https://wiki.leagueoflegends.com/en-us/LoR%3ASeraphine) and [audio and character interactions](/seraphine-audio/).
+**Legends of Runeterra:** Her card-game version introduces musical creativity, spell interactions and dialogue with other characters. See the [Seraphine Legends of Runeterra — cards, decks and lore](/seraphine-legends-of-runeterra/) and [audio and character interactions](/seraphine-audio/).
 
 **Riftbound:** Seraphine's Radiance cards use Mind and Order, with abilities built around cooperation and performance. Her Showdown Deck pairs her with Evelynn as the opposing deck. Explore [Riftbound Seraphine](/seraphine-riftbound/), the [Seraphine Riftbound deck guide](/seraphine-riftbound-deck/) and [Riot's card gallery](https://playriftbound.com/en-us/card-gallery/).
 

@@ -41,6 +41,8 @@ The six recordings have distinct purposes. In particular, judging Seraphine's or
 
 ## Who sings Seraphine's songs?
 
+[Seraphine voice actor — Michele Panu, Jasmine Clarke and Lexie Liu](/seraphine-voice-actor/).
+
 | Performer or contributor | Credit |
 | --- | --- |
 | Jasmine Clarke | Vocal performer credited on the solo releases and featured singer of the official champion theme. |

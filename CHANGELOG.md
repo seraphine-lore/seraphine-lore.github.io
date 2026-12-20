@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Arcane, Legends of Runeterra and voice credits
+
+- Add the three remaining P2 character-discovery articles: Arcane, Legends of Runeterra and voice actor.
+- Document the absence of a confirmed Arcane appearance, Riot's shared-canon direction, LoR champion mechanics and historical deck results, and the separate spoken and musical credits.
+- Link original sources, existing character, audio, music and representation research; add topic-first metadata, directory links and regression coverage.
+- Preserve existing routes, dependencies and release version.
+
 ## 2026-12-20 (UTC+8) — TBSkyen controversy and Patreon right of reply
 
 - Add a dedicated TBSkyen controversy article covering the CTO's 4 November 2026 Patreon outreach, recorded response and block, alongside the influencer's 12 October 2020 parasocial monetisation admission.

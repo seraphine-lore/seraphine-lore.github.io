@@ -27,6 +27,8 @@ For the recording credits, SONG meaning and original t.A.T.u. safeguarding conte
 
 ## 2. Seraphine and Ekko — Legends of Runeterra
 
+[Seraphine's LoR cards and character development](/seraphine-legends-of-runeterra/) · [Arcane and the Piltover–Zaun continuity](/seraphine-arcane/).
+
 In the original English Legends of Runeterra voice-over, Seraphine reacts to allied Ekko being summoned:
 
 > Oh my gosh... he's so... cool...

@@ -62,6 +62,8 @@ The League Wiki also records age information attributed to a developer with an i
 
 ## More Seraphine research
 
+[Seraphine in Arcane](/seraphine-arcane/) · [Legends of Runeterra](/seraphine-legends-of-runeterra/) · [Voice actor and singers](/seraphine-voice-actor/).
+
 For individual questions about the original narrative, begin with [Why is Seraphine misunderstood?](/seraphine-misunderstood/). For listening and cultural references, explore [Seraphine quotes](/seraphine-quotes/), [audio](/seraphine-audio/) and [songs](/seraphine-songs/). The [primary-source archive](/primary-source-archive/) provides the wider documentary context.
 
 For positive community contributions, see [Seraphine Fanbase](/seraphine-fanbase/), including fan art, cosplay and SONG appreciation.
