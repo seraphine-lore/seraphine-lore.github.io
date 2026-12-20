@@ -55,7 +55,7 @@ seraphine-innocent§Seraphine Lore: Innocent of the Brackern Attack — Fact Che
 seraphine-is-so-pretty§Seraphine Lore: “Seraphine is so pretty” — Graphic Hostility & Engagement
 seraphine-it-that-sings-skarner-custom-skin§Seraphine Lore: It That Sings — Horror Imagery & PARASOCIAL HATRED§2021 horror artwork: 29.2K Reddit score. Its 2026 custom-skin revival: 115,907 X views and 4,710 Instagram shares. Evidence and safeguarding concerns.
 seraphine-it-that-sings-skarner-skin§Seraphine — It That Sings: Skarner Skin
-seraphine-kda§K/DA Seraphine — Original Runeterra Lore, ALL OUT Skin and Wild Rift Launch
+seraphine-kda§K/DA Seraphine — ALL OUT Skin, Forms, Songs & Lore
 seraphine-killed-skarners-family§Seraphine Lore: She Did NOT Kill Skarner’s Family§Seraphine did not kill Skarner’s family. The original 2016 biography identifies human crystal thieves; Clan Ferros harvested Brackern crystals before her birth.
 seraphine-league-of-legends§Seraphine League of Legends — Original Lore, Controversy & Misinformation
 seraphine-lgbt§Seraphine — LGBT Representation, SONGS, Ekko & Legends of Runeterra

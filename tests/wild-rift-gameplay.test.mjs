@@ -18,7 +18,7 @@ test('seventeen distinct mobile pages use accurate titles, sources and historica
     assert.ok(title.includes('Wild Rift')&&desc.length<=160,slug);
     assert.ok(!titles.has(title)&&!descriptions.has(desc),slug);
     titles.add(title);descriptions.add(desc);
-    assert.match(page,/14 December 2026/);
+    assert.match(page,slug === base+'-runes' ? /20 December 2026/ : /14 December 2026/);
     assert.match(page,/29 October 2020–29 January 2021/);
     assert.match(page,/wild-rift-patch-notes-7-3h/);
     assert.ok(page.includes('](/seraphine-wild-rift/)'));

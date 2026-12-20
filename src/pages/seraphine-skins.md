@@ -1,8 +1,8 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "All Seraphine Skins — League of Legends, Wild Rift, Release Dates and Skin Lore"
+title: "Seraphine Skins: All 14 Looks, Prices & Best Skins"
 h1: "Seraphine Skins"
-description: "Explore every listed Seraphine skin, K/DA Ultimate forms, Legendary Battle Dove and Heartsong, release dates, RP pricing, Wild Rift cosmetics and alternate-universe characterisation."
+description: "All Seraphine skins: 14 PC appearances, 11 skin products, release dates, RP prices, best-value picks, K/DA forms, Heartsong, T1 and Wild Rift."
 ---
 
 **Mobile version:** [Seraphine Wild Rift skins](/seraphine-wild-rift-skins/).
@@ -15,9 +15,9 @@ New to the character? Start with our [Seraphine character guide](/seraphine/) fo
 
 [Seraphine cosplay — costume reference sheets and construction guide](/seraphine-cosplay/) · [Seraphine wallpaper — all 14 official splash arts](/seraphine-wallpaper/) · [Seraphine fanart](/seraphine-fanart/).
 
-Seraphine's skins offer different visual and musical interpretations of the same champion, from her original Runeterra design to a modern pop musician, a magical heroine and a science-fiction rescue specialist. This guide separates the catalogue facts from the interpretation of each design, and distinguishes official cosmetics from community-made modifications.
+Seraphine has one Ultimate skin with three appearances, two Legendary skins, seven Epic skins and one Mythic skin in the reviewed PC catalogue. Classic is the original champion. Each paid design uses a different musical or visual setting, from K/DA's contemporary pop career to Anima Squad's futuristic rescue team.
 
-As checked on 12 December 2026, [Riot's UK champion catalogue](https://www.leagueoflegends.com/en-gb/champions/seraphine/) lists the original appearance and 13 additional appearances. Three of the latter belong to one Ultimate skin, so this is **11 distinct non-default skin products, or 13 non-default appearances when the K/DA forms are counted separately**.
+As checked on 20 December 2026, [Riot's UK champion catalogue](https://www.leagueoflegends.com/en-gb/champions/seraphine/) lists the original appearance and 13 additional appearances. Three of the latter belong to one Ultimate skin, so this is **11 distinct non-default skin products, or 13 non-default appearances when the K/DA forms are counted separately**.
 
 ## Release dates, prices and themes
 
@@ -39,6 +39,57 @@ As checked on 12 December 2026, [Riot's UK champion catalogue](https://www.leagu
 | Heartsong | 26 August 2026 | Legendary — 1,820 RP | Hearts' Chorus |
 
 Dates and tier information are cross-checked against the [League Wiki cosmetics catalogue](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics), [League Wiki skin list](https://wiki.leagueoflegends.com/en-us/List_of_champion_skins) and [MOBAFire skin catalogue](https://www.mobafire.com/league-of-legends/skins/seraphine). Prices describe catalogue or release pricing, not a guarantee of current store availability, discounts or Mythic Shop rotations. The base champion is not an additional skin purchase.
+
+## Best Seraphine skins — which one should you buy?
+
+**Best value: Star Guardian. Best overall for a fan of the original music campaign: K/DA ALL OUT. Best choice for a premium standalone performance: Heartsong or Battle Dove.** The 1,350 RP Epic tier is the strongest starting point if you want a single recognisable theme without paying for an Ultimate package.
+
+| Recommendation | Skin | Why |
+| --- | --- | --- |
+| Best value | Star Guardian | Its magical-girl aesthetic, microphone and familiars create a distinctive identity at the Epic price. |
+| Best concert fantasy | K/DA ALL OUT | Three linked looks, each representing a different stage of the singer's career. |
+| Best sci-fi theme | Battle Dove | Anima Squad's futuristic technology and communications/rescue premise. |
+| Best newer musical fantasy | Heartsong | The latest reviewed PC release and a Legendary design centred on music and hope. |
+| Best festival look | Ocean Song | Bright festival aesthetic and a strong connection to the performer. |
+| Best for collectors | Prestige Ocean Song | Mythic cosmetic; acquisition depends on the relevant shop rotation or event rules. |
+| Best esports commemorative design | T1 | The 2025 World Championship connection matters more than its price tier. |
+
+These are our recommendations based on theme, price and character design, not gameplay power. Cosmetic purchases do not improve Seraphine's spell damage, shield values or cooldowns.
+
+### Prices and tiers
+
+| Tier | Products | Listed price |
+| --- | ---: | --- |
+| Epic | 7 | 1,350 RP each |
+| Legendary | 2 | 1,820 RP each |
+| Ultimate | 1 | 3,250 RP |
+| Mythic | 1 | Special acquisition |
+
+The combined listed RP prices for the ten non-Mythic paid products total 16,340 RP (7 × 1,350 + 2 × 1,820 + 3,250). Prestige Ocean Song is excluded because its acquisition uses separate rules. Actual discounts and availability vary; purchase only the designs you genuinely want.
+
+## Skin comparison and official artwork
+
+[View every full-resolution official illustration in the wallpaper gallery](/seraphine-wallpaper/). The four examples below show the strongest contrast between the original performer, fantasy, futuristic and newer musical designs.
+
+<figure class="character-art">
+  <a href="/seraphine-wallpaper/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_34.jpg" width="1215" height="717" alt="Star Guardian Seraphine official splash artwork" loading="lazy" decoding="async" /></a>
+  <figcaption>Star Guardian — magical-girl performance. Riot Games artwork.</figcaption>
+</figure>
+
+<figure class="character-art">
+  <a href="/seraphine-wallpaper/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_43.jpg" width="1215" height="717" alt="Battle Dove Seraphine official splash artwork" loading="lazy" decoding="async" /></a>
+  <figcaption>Battle Dove — Anima Squad. Riot Games artwork.</figcaption>
+</figure>
+
+<figure class="character-art">
+  <a href="/seraphine-wallpaper/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_69.jpg" width="1215" height="717" alt="Heartsong Seraphine official splash artwork" loading="lazy" decoding="async" /></a>
+  <figcaption>Heartsong — the newest PC appearance in the reviewed catalogue. Riot Games artwork.</figcaption>
+</figure>
+
+<figure class="character-art">
+  <a href="/seraphine-kda/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_3.jpg" width="1215" height="717" alt="K/DA ALL OUT Superstar Seraphine official splash artwork" loading="lazy" decoding="async" /></a>
+  <figcaption>K/DA ALL OUT Superstar — the culmination of the singer's career progression. Riot Games artwork.</figcaption>
+</figure>
 
 ## K/DA ALL OUT — one Ultimate skin, three chapters
 
@@ -89,7 +140,7 @@ Community-made skins are a different category. The [It That Sings case study](/s
 
 ### How many Seraphine skins are there?
 
-As of 12 December 2026, Riot lists 13 non-default appearances on PC. Counting the three K/DA forms as one purchase, there are 11 distinct non-default skin products, excluding the original champion appearance.
+As of 20 December 2026, Riot lists 13 non-default appearances on PC. Counting the three K/DA forms as one purchase, there are 11 distinct non-default skin products, excluding the original champion appearance.
 
 ### What is the newest Seraphine skin?
 
@@ -107,6 +158,18 @@ The official champion profile provides the skin gallery, while the League Wiki c
 
 Not all mobile designs appear in the PC catalogue. Check the relevant game's official catalogue before assuming a skin is available.
 
+### Do any Seraphine skins grant a gameplay advantage?
+
+No skin changes the champion's underlying damage, shielding, cooldown or crowd-control values. Visual clarity is a matter of recognising the effects and animations; test your preferred cosmetic in Practice Tool. Select the design because you enjoy it, not because it supposedly changes the champion's stats.
+
+### How many K/DA forms do I need to buy?
+
+One purchase covers all three forms. The original mission chain unlocks the later appearances permanently. See the [K/DA unlock guide](/seraphine-kda/).
+
+### Where can I see the newest chromas?
+
+The [patch 26.17 cosmetics record](https://wiki.leagueoflegends.com/en-us/V26.17) lists six Heartsong chromas: Catseye, Obsidian, Pearl, Ruby, Sapphire and Tanzanite. Availability and acquisition can change; inspect the in-client collection before purchasing.
+
 ## Ownership and attribution
 
-Seraphine, her official skins, splash art, game audio and associated intellectual property belong to Riot Games or their respective rights holders. This independent article provides catalogue information, criticism and original character analysis. No splash art or audio files were copied for this guide.
+Seraphine, her official skins, splash art, game audio and associated intellectual property belong to Riot Games or their respective rights holders. This independent article provides catalogue information, criticism and original character analysis. Official splash images displayed above link to Riot's original assets. The site does not claim ownership of those images or audio.

@@ -4189,12 +4189,17 @@ export const pages: ResearchPage[] = [
   },
   {
     "slug": "seraphine-kda",
-    "title": "K/DA Seraphine — Original Runeterra Lore, ALL OUT Skin and Wild Rift Launch",
-    "description": "The distinction between K/DA Seraphine and Runeterra Seraphine, the 2020 ALL OUT Ultimate skin, music campaign and Wild Rift release chronology.",
+    "title": "K/DA Seraphine — ALL OUT Skin, Forms, Songs & Lore",
+    "description": "K/DA Seraphine: the 3,250 RP Ultimate skin, Indie, Rising Star and Superstar unlock missions, MORE, Lexie Liu and the original music campaign.",
     "eyebrow": "PRODUCT AND MARKETING · OCTOBER 2020",
-    "lead": "K/DA Seraphine is Riot’s alternative fictional music persona. Champion Insights, published on 12 October 2020, explicitly distinguishes that persona from the original Runeterra character. The K/DA campaign coincided with Riot’s PC champion release and Wild Rift regional launch.",
+    "lead": "K/DA Seraphine is the guest artist who joins Ahri, Akali, Evelynn and Kai'Sa on MORE. Her 3,250 RP ALL OUT Ultimate skin follows her career through Indie, Rising Star and Superstar, with the later two forms unlocked through missions. This music persona is separate from the original Runeterra champion.",
     "sections": [
-      {"heading": "SONG, childhood and safeguarding", "paragraphs": ["The <a href=\"/seraphine-childhood-dreams/\">Childhood Dreams cover</a> portrays Seraphine as a child with a guitar. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia\">League Wiki attributes her historical Runeterra age of 17 in 996 AN to Riot Reav3</a>. The <a href=\"/seraphine-songs/\">SONG catalogue</a> contrasts her musical identity with the <a href=\"/seraphine-is-so-pretty/\">2021 artwork depicting fictional dismemberment</a> and its acknowledged reference relationship to the <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">2026 custom skin</a>. See the distinct evidence of <a href=\"/seraphine-player-harassment/\">player harassment and sexual harassment research</a>, <a href=\"/seraphine-misogyny/\">community MISOGYNY</a>, <a href=\"/seraphine-parasocial-hatred/\">parasocial hatred</a> and <a href=\"/seraphine-child-safeguarding/\">MINORS safeguarding</a>."]},
+      {
+        "heading": "SONG, childhood and safeguarding",
+        "paragraphs": [
+          "The <a href=\"/seraphine-childhood-dreams/\">Childhood Dreams cover</a> portrays Seraphine as a child with a guitar. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia\">League Wiki attributes her historical Runeterra age of 17 in 996 AN to Riot Reav3</a>. The <a href=\"/seraphine-songs/\">SONG catalogue</a> contrasts her musical identity with the <a href=\"/seraphine-is-so-pretty/\">2021 artwork depicting fictional dismemberment</a> and its acknowledged reference relationship to the <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">2026 custom skin</a>. See the distinct evidence of <a href=\"/seraphine-player-harassment/\">player harassment and sexual harassment research</a>, <a href=\"/seraphine-misogyny/\">community MISOGYNY</a>, <a href=\"/seraphine-parasocial-hatred/\">parasocial hatred</a> and <a href=\"/seraphine-child-safeguarding/\">MINORS safeguarding</a>."
+        ]
+      },
       {
         "heading": "K/DA Seraphine versus Runeterra Seraphine",
         "paragraphs": [
@@ -4262,6 +4267,146 @@ export const pages: ResearchPage[] = [
           "The investigation documents criticism of the social media campaign and launch skin separately from the accusation of knowing Brackern exploitation, which is unsupported by Riot Games’ primary-source evidence and contradicts her documented characterisation. Skooch’s 16 October comparison omits Riot’s original developer article, which was published four days earlier.",
           "<a href=\"/skooch-how-seraphine-got-worse/\">Read Skooch’s 16 October cross-examination</a> · <a href=\"/seraphine-marketing-controversy/\">Marketing controversy evidence</a>."
         ]
+      },
+      {
+        "heading": "K/DA Seraphine forms — price and what you get",
+        "paragraphs": [
+          "<strong>One purchase, three forms, 3,250 RP.</strong> K/DA ALL OUT is the most complete Seraphine cosmetic for fans of the 2020 music campaign. Indie is the intimate bedroom-musician look, Rising Star is the emerging performer, and Superstar is the finished concert identity. They are three chapters of one product, not separate purchases.",
+          "<a href=\"https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_1.jpg\">Indie splash art</a> · <a href=\"https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_2.jpg\">Rising Star splash art</a> · <a href=\"https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_3.jpg\">Superstar splash art</a> · <a href=\"/seraphine-wallpaper/\">Complete wallpaper gallery</a>."
+        ],
+        "table": {
+          "headers": [
+            "Form",
+            "Unlock",
+            "Best reason to use it"
+          ],
+          "rows": [
+            [
+              "Indie",
+              "Available after purchase",
+              "The original independent musician, before the fame."
+            ],
+            [
+              "Rising Star",
+              "Complete the first three missions",
+              "The transition from home studio to larger performances."
+            ],
+            [
+              "Superstar",
+              "Complete two further missions",
+              "The full K/DA concert fantasy."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How to unlock Rising Star and Superstar",
+        "paragraphs": [
+          "Riot's 12 October 2020 announcement established the three-form mission structure. The <a href=\"https://wiki.leagueoflegends.com/en-us/Missions\">League Wiki mission archive</a> preserves the individual objectives and rewards. Each mission follows the previous one; the original point-based objectives award double progress for playing Seraphine.",
+          "World Tour follows the form unlocks and awards the remaining icon and border. The original mission records list a maximum of 20 points per match as Seraphine and 10 as another champion for the earlier points-based missions. World Tour uses its own win-based rules. Check the live client mission panel for progress and any later changes."
+        ],
+        "table": {
+          "headers": [
+            "Mission",
+            "Original objective",
+            "Reward"
+          ],
+          "rows": [
+            [
+              "Introduction",
+              "Play one game as Seraphine",
+              "250 Blue Essence"
+            ],
+            [
+              "Write Your Lyrics",
+              "45 points from gold earned",
+              "Indie icon"
+            ],
+            [
+              "Record Your Song",
+              "45 points from takedowns",
+              "Rising Star form"
+            ],
+            [
+              "Excite Your Fans",
+              "45 points from magic damage to champions",
+              "Crazy A-Bao You emote"
+            ],
+            [
+              "Perform Live",
+              "45 points from destroying turrets",
+              "Superstar form"
+            ],
+            [
+              "World Tour",
+              "45 points from wins; 6 per Seraphine win, 3 with other champions",
+              "Superstar icon and border"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "K/DA Seraphine songs and the MORE collaboration",
+        "paragraphs": [
+          "The <a href=\"https://www.leagueoflegends.com/en-us/event/kda-official-fan-club/\">official K/DA fan club</a> identifies Seraphine as a guest collaborator rather than one of the four founding performers. Riot released MORE on 28 October 2020 and the ALL OUT EP on 6 November. Lexie Liu performs Seraphine's contribution to MORE; Jasmine Clarke is credited in the separate solo recordings and champion theme.",
+          "The campaign's artistic progression works because the bedroom recordings establish an individual musician before the ensemble performance. MORE is the culmination of that progression, not a replacement for her original Runeterra theme. <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">Official MORE music video</a> · <a href=\"/seraphine-songs/\">All Seraphine songs</a>."
+        ],
+        "table": {
+          "headers": [
+            "Release",
+            "Date or context",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Childhood Dreams",
+              "25 September 2020 distributed single",
+              "ARY cover; earlier social-media performance."
+            ],
+            [
+              "POP/STARS",
+              "25 September 2020",
+              "Cover of K/DA's debut song."
+            ],
+            [
+              "All the Things She Said",
+              "25 September 2020",
+              "Cover of t.A.T.u."
+            ],
+            [
+              "Made Me This Way",
+              "16 October 2020",
+              "Original solo single."
+            ],
+            [
+              "MORE",
+              "28 October 2020",
+              "K/DA collaboration."
+            ],
+            [
+              "The Starry-Eyed Songstress",
+              "29 October 2020",
+              "Official Runeterra champion theme; separate from K/DA."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "K/DA Seraphine in Wild Rift, cosplay and fanart",
+        "paragraphs": [
+          "Wild Rift's K/DA ALL OUT version belongs to the mobile cosmetic catalogue. The PC mission structure and RP price are not automatically the mobile unlock requirements or price. See <a href=\"https://wildrift.leagueoflegends.com/en-us/champions/seraphine/\">Riot's mobile champion profile</a> and <a href=\"/seraphine-wild-rift-skins/\">Wild Rift skins</a>.",
+          "Indie is our strongest starting point for a beginner cosplay. Superstar suits a full K/DA group performance. <a href=\"/seraphine-cosplay/\">Costume construction guide</a> · <a href=\"/seraphine-fanart/\">Original fan artists</a> · <a href=\"/seraphine-age/\">Age and fictional chronology</a>."
+        ]
+      },
+      {
+        "heading": "K/DA Seraphine frequently asked questions",
+        "points": [
+          "<strong>Is Seraphine a member of K/DA?</strong> Riot identifies her as a guest artist on the ALL OUT collaboration.",
+          "<strong>Can you switch between all three forms in a match?</strong> Riot's original explainer places form selection in champion select once unlocked, not a mid-match transformation.",
+          "<strong>Who sings as Seraphine in MORE?</strong> Lexie Liu. The virtual character is distinct from the recording artist.",
+          "<strong>Is K/DA Seraphine's story the original League of Legends lore?</strong> No. Champion Insights distinguishes the contemporary music persona from the original Piltovan musician.",
+          "<strong>Is the Ultimate skin worth 3,250 RP?</strong> Choose it for the full musical career and all three forms. Star Guardian is the better lower-cost purchase if you only want a single fantasy appearance. <a href=\"/seraphine-skins/\">Compare skin prices and themes</a>."
+        ]
       }
     ],
     "references": [
@@ -4292,6 +4437,22 @@ export const pages: ResearchPage[] = [
       {
         "label": "Riot — Seraphine publication chronology",
         "url": "https://www.leagueoflegends.com/en-us/news/tags/seraphine/"
+      },
+      {
+        "label": "Riot — K/DA Official Fan Club",
+        "url": "https://www.leagueoflegends.com/en-us/event/kda-official-fan-club/"
+      },
+      {
+        "label": "League Wiki — archived K/DA mission progression",
+        "url": "https://wiki.leagueoflegends.com/en-us/Missions"
+      },
+      {
+        "label": "Riot — MORE official video",
+        "url": "https://www.youtube.com/watch?v=3VTkBuxU4yk"
+      },
+      {
+        "label": "Riot — Wild Rift Seraphine catalogue",
+        "url": "https://wildrift.leagueoflegends.com/en-us/champions/seraphine/"
       }
     ],
     "related": [
@@ -4300,7 +4461,9 @@ export const pages: ResearchPage[] = [
       "seraphine-wild-rift",
       "seraphine-marketing-controversy",
       "league-of-legends-business-model",
-      "seraphine-release-controversy", "seraphine-champion-theme-song"]
+      "seraphine-release-controversy",
+      "seraphine-champion-theme-song"
+    ]
   },
   {
     "slug": "seraphine-champion-biography",

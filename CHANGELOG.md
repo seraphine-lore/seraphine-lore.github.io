@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Priority rune, skin and K/DA guides
+
+- Expand PC and Wild Rift rune guides with complete role-specific pages, recommended keystones, matchup decisions and dated ranked or ARAM statistics; distinguish mobile and PC rune systems, item results and rune results.
+- Refresh the existing skins guide against Riot's 14-appearance catalogue; add price-tier totals, purchasing recommendations and official credited artwork.
+- Expand the existing K/DA research route with the six original missions, unlock rewards, the 3,250 RP package, artist credits, song chronology and PC/mobile distinctions. Preserve the original narrative, safeguarding, market and marketing sections and their finding anchors.
+- Refine search titles, preserve canonical routes, add regression tests and retain historical gameplay comparisons. No dependency or release version changes.
+
 ## 2026-12-20 (UTC+8) — Seraphine fanart and wallpaper
 
 - Add dedicated fanart and wallpaper pages with credited launch-era illustrations, the December 2020 Star Guardian fan concept, all 14 official PC splash art links and desktop/mobile composition guidance.
