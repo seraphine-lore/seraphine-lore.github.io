@@ -224,7 +224,7 @@ const groups=[
   ['October–November 2020 — original release coverage', videos.filter(v=>v.published.startsWith('2020'))],
   ['January–June 2021 — subsequent reviews and Shorts', videos.filter(v=>v.published.startsWith('2021'))],
   ['December 2022 — Legends of Runeterra expansion', videos.filter(v=>v.published.startsWith('2022'))],
-  ['October 2026 — downstream misinformation propagation', videos.filter(v=>v.published.startsWith('2026'))],
+  ['October 2026 — SIX YEARS LATER: THE MISINFORMATION CONTINUES', videos.filter(v=>v.published.startsWith('2026'))],
 ];
 const sampled=videos.filter(v=>v.sample);
 const sampleTotal=sampled.reduce((sum,v)=>sum+v.views,0);
@@ -234,10 +234,10 @@ const indexTitle = 'Seraphine YouTube — Six Years of Misinformation, Influence
 const indexDescription = videos.length+' videos. ~'+sampleTotal.toLocaleString('en-GB')+' views. Six years of Seraphine lore misinformation, omitted Riot evidence, attention farming and documented player harassment.';
 const indexBody=[
   '**'+videos.length+' VIDEOS. SIX INFLUENCERS. ~'+sampleTotal.toLocaleString('en-GB')+' CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. '+videos.length*8+' VIDEO–SOURCE CLASSIFICATIONS.**',
-  "Timestamped cross-examinations documenting omitted primary sources, contradictory lore claims, selective presentation, influencer amplification and commercial incentives. The influencers' own public statements expose the irony: acknowledgements of hatred, slurs and violent insults whilst misinformation surrounding a fictional teenage girl continued to spread.",
+  "Necrit compared only TWO of SIX biography revisions; TBSkyen compared only THREE. Both omitted revisions #3, #5 and #6. NickyBoi and TBSkyen displayed Riot's official concept artwork without presenting the associated developer explanation of Seraphine's empathy and inability to rescue the Brackern. The timestamped evidence also records public acknowledgements of hatred, slurs, violent insults and Patreon incentives.",
   '**[REAL PLAYERS. SEXUAL HARASSMENT.](/seraphine-player-abuse/) [MISOGYNY.](/seraphine-misogyny/) [PARASOCIAL HATRED.](/seraphine-parasocial-hatred/) [MINORS.](/seraphine-child-safeguarding/)**',
-  'Each video title links to our timestamped cross-examination, with the original upload and primary sources. The evidence separates commercial criticism, lore claims, revision reviews and downstream propagation.',
-  '**'+videos.length+' examined videos · '+sampled.length+' in the quantified audience sample · ~'+sampleTotal.toLocaleString('en-GB')+' cumulative views.** The original '+initial.length+'-video 2020 sample accounts for ~'+initialTotal.toLocaleString('en-GB')+' views.',
+  'Each video links to its timestamped cross-examination, original upload and primary sources.',
+  '**CTO JUDGEMENT — COMPLICITY IN THE PROPAGATION OF MISINFORMATION AND ATTENTION FARMING.** The '+sampled.length+'-video audience sample includes ~'+initialTotal.toLocaleString('en-GB')+' views across the original '+initial.length+' videos from 2020.',
   ...groups.map(([heading,items])=>'## '+heading+'\n\n'+[
     '| Published | Influencer | Video and examination | Recorded views | Evidence focus |',
     '| --- | --- | --- | --- | --- |',

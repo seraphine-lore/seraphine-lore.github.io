@@ -20,7 +20,7 @@ The [27 January 2021 TBSkyen review](/tbskyen-whats-the-deal-with-seraphine-char
 
 ## 11 October 2026 — the “Academic Retrospective”
 
-The [Craisze retrospective cross-examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) documents historical influencer clips, Reddit commentary and a version error: revised biography material is narrated as original lore. Compare the exact timestamps and the six-revision record. Academic branding is not a substitute for primary-source verification.
+The [Craisze retrospective cross-examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) documents historical influencer clips, Reddit commentary and a version error: revised biography material is narrated as original lore. At 15:03–15:21, the retrospective presents the revised ELEGY as original lore. At 15:29–15:35, it repeats the personal-fame accusation despite Riot's original explanation of Seraphine's empathy. **SIX YEARS LATER — THE SAME FALSE NARRATIVE, NOW UNDER THE LABEL “ACADEMIC RETROSPECTIVE”.**
 
 ## 21–30 October 2026 — esports commentary and correction visibility
 
@@ -28,7 +28,7 @@ The [Ares (@deicideares) examination](/seraphine-deicideares/) quotes the 22 Oct
 
 ## 12 November 2026 — It That Sings
 
-The [custom skin case study](/seraphine-it-that-sings-skarner-custom-skin/) documents the reference relationship between the November 2026 horror skin and the June 2021 artwork depicting fictional dismemberment. This is a separate cultural-propagation exhibit, not proof that a particular video caused the artwork. Compare the [player harassment evidence](/seraphine-player-harassment/) and [community misogyny research](/seraphine-misogyny/).
+The November 2026 horror skin explicitly cites the June 2021 artwork depicting Seraphine's dismemberment as a main reference. [Five years and five months later, the horror imagery returns.](/seraphine-it-that-sings-skarner-custom-skin/) The documented connection is between the two artworks. [Real-player harassment](/seraphine-player-harassment/) and [community MISOGYNY](/seraphine-misogyny/) are also documented in this investigation.
 
 ## 25 November 2026 — credit to FirstRespawn
 
@@ -40,6 +40,8 @@ A comment repeating the false accusation that Seraphine killed Skarner's family 
 
 ## ARGUMENTUM AD POPULUM — confirmation bias and bandwagon farming
 
-The four 2026 case studies document distinct forms of recurrence: historical lore errors in video commentary, renewed social-media commentary and unequal correction visibility, reuse of horror imagery and engagement with a false accusation beneath a fair retelling. Popularity does not verify a claim, and repeated secondary accounts are not independent corroboration. Confirmation bias and bandwagon effects are relevant mechanisms to examine, not a diagnosis of individual commenters.
+**SIX YEARS LATER.** Riot's original sources identify the human crystal thieves and Clan Ferros's historical exploitation of the Brackern. Yet an accusation that Seraphine killed Skarner's family received 544 likes beneath a fair retelling of her lore. The October retrospective repeated the personal-gain narrative; the Ares lore claim reached 263,300 views against 31 views for the investigator's offer of five original sources.
+
+**CTO JUDGEMENT — CONFIRMATION BIAS, BANDWAGON FARMING AND PARASOCIAL HATRED.** The continued circulation of these false claims, alongside the return of horror imagery and documented player harassment, is the problem this investigation confronts. **TRUTH >>>>>> ENGAGEMENT.**
 
 [Full investigation](/seraphine-lore-misinformation-investigation/) · [Misinformation analysis](/seraphine-misinformation/) · [AI source provenance](/seraphine-ai-misinformation/) · [Primary-source archive](/primary-source-archive/) · [Investigation timeline](/seraphine-investigation-timeline/).

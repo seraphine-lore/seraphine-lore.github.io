@@ -6,11 +6,11 @@ const labels = { omitted: 'Omitted', selective: 'Selective coverage', discounted
 type Status = keyof typeof labels;
 type Cell = [Status, string];
 const cell = (status: Status, detail: string): Cell => [status, detail];
-const unknown = cell('unknown', 'Source coverage awaits review.');
-const uncited = cell('uncited', 'No explicit citation of this particular source is documented in the existing audit. For Dreamsong, compare the expanded historical analysis of healing, reciprocity and the human intermediary.');
+const unknown = cell('unknown', 'Not yet established.');
+const uncited = cell('uncited', 'No citation documented in the examination.');
 const scope = cell('scope', 'This video is principally commercial or marketing context, not a dedicated Runeterra lore audit.');
 const late = cell('unavailable', 'Published after this video; not an omission.');
-const developer = cell('omitted', 'The investigation identifies the relevant late-October developer clarification as absent from the coverage.');
+const developer = cell('omitted', 'The examination identifies the omission of Marc Merrill’s 28 October and Jeevun Sidhu’s 29 October 2020 clarifications of Seraphine’s intended characterisation and Brackern role.');
 const records: Record<string, Cell[]> = {
   'necrit-how-riot-fixed-seraphine': [uncited, uncited, cell('omitted', '00:24–00:51: repeats the Brackern criticism without the 12 October developer explanation.'), cell('omitted', '00:24–00:34: no discussion of the original ELEGY or Skarner interaction.'), developer, cell('omitted', 'The supplied transcript does not compare the six revisions.'), cell('omitted', '07:57–09:15: praises the LoR concert without comparing Standing Room Only, which Necrit narrated in 2020.')],
   'skooch-the-most-cringe-thing-riot-has-done': [scope, scope, scope, scope, late, late, late],
@@ -43,7 +43,7 @@ const creators = [...new Set(videos.map((video) => video.creator))];
 ---
 <section id="influencer-evidence-matrix" class="research-section">
   <h2>Interactive influencer evidence matrix — eight primary-source pillars</h2>
-  <p>Compare all 18 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. Uncited sources and verified omissions have separate classifications. Unknown cells remain open for review; source availability is assessed by publication date. Nine videos predate the champion theme. Four later videos omit it from their saved spoken transcripts; five later examinations contain no documented citation.</p>
+  <p>18 VIDEOS. Necrit compared 2/6 biography revisions; TBSkyen compared 3/6. Both omitted #3, #5 and #6. Nine videos predate the champion theme; four later spoken transcripts omit it and five later examinations contain no documented citation. Select each video for the timestamped evidence. Sources published after a video are not counted as omissions.</p>
   <div class="matrix-controls">
     <label>Influencer
       <select data-matrix-creator><option value="">All influencers</option>{creators.map((creator) => <option value={creator}>{creator}</option>)}</select>
