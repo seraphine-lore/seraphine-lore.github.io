@@ -2,7 +2,7 @@
   "source": "src/pages/seraphine-lore-misinformation-investigation.md",
   "sourceCommit": "e99db52d19638b42fe69852060833979c2c2a42f",
   "sourceLines": 1576,
-  "completedThrough": 1198,
+  "completedThrough": 1383,
   "chunks": [
     {
       "range": "0009-0107",
@@ -59,8 +59,16 @@
     {
       "range": "1117-1198",
       "sha": "4ed2129e4184f620e56dfda6fdab5185c1bae63f"
+    },
+    {
+      "range": "1199-1316",
+      "sha": "ce54112cb6ef71d27412c8ced8574aaf1fb1202c"
+    },
+    {
+      "range": "1317-1383",
+      "sha": "5f2f614123103bb9c7f80bf45bf058898089d2b4"
     }
   ],
-  "nextLine": 1199,
+  "nextLine": 1384,
   "status": "draft; not published"
 }
