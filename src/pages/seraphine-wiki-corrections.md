@@ -9,6 +9,10 @@ description: "Documented League of Legends Wiki contributions correcting Seraphi
 
 This page documents our contributions to the League of Legends Wiki concerning Seraphine's original characterisation and the Brackern-related dialogue. It provides a dedicated reference for the Wiki evidence within the [master corrections register](/seraphine-corrections/). The original screenshots, displayed timestamps and source references are retained so readers can examine the evidence themselves.
 
+## Wikipedia.org — December rollback
+
+[Main article rollback — 34,637 bytes removed](/seraphine-wikipedia-rollback/). This is separate from the League of Legends Wiki corrections documented below.
+
 ## Audio trivia — before and after
 
 The [Wiki revision history](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio?action=history) records two edits by Master SI. These edits address three substantive points: Riot's confirmation concerning the recorded dialogue, the original narrative context, and the contrast between the meaning of the Skarner interaction and its vocal delivery.

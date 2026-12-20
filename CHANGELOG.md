@@ -3,6 +3,10 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Wikipedia main article rollback evidence
+
+- Document the 34,637-byte rollback separately from the talk-page reversion, with permanent links, source comparisons and original screenshot checksums. Binary upload pending.
+
 ## 2026-12-20 (UTC+8) — Arcane, Legends of Runeterra and voice credits
 
 - Add the three remaining P2 character-discovery articles: Arcane, Legends of Runeterra and voice actor.
