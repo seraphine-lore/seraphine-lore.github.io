@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21 (UTC+8) — Seraphine root favicon
+
+- Publish Riot’s original 128 × 128 Seraphine champion portrait as `/favicon.ico` and declare it across all eleven document layouts. Preserve existing PNG and SVG URLs for compatibility.
+
 ## 2026-12-21 (UTC+8) — Descriptive Wikipedia article URLs
 
 - Rename the rollback and source-filter articles to descriptive canonical routes; preserve redirects from both previous URLs and update internal navigation, search metadata and regression references.

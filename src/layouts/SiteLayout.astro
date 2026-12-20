@@ -85,7 +85,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={card.url} />
     <meta name="twitter:image:alt" content={card.alt} />
-    <link rel="icon" type="image/png" href={seraphineFaviconUrl} />
+    <link rel="icon" type="image/x-icon" href={seraphineFaviconUrl} />
     <link rel="canonical" href={canonical} />
     {hreflangAlternates(Astro.url.pathname).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
     <link rel="sitemap" href={href('sitemap-index.xml')} />

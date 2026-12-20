@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
-import { CHAMPION_SOURCE, CHAMPION_PORTRAIT, CHAMPION_FAVICON, LEGACY_CHAMPION_FAVICON, championAssetUrls, soundtrackAssetPath, ORIGINAL_AUDIO, OPTIMISED_AUDIO } from '../src/lib/performance-assets.mjs';
+import { CHAMPION_SOURCE, CHAMPION_PORTRAIT, ROOT_CHAMPION_FAVICON, CHAMPION_FAVICON, LEGACY_CHAMPION_FAVICON, championAssetUrls, soundtrackAssetPath, ORIGINAL_AUDIO, OPTIMISED_AUDIO } from '../src/lib/performance-assets.mjs';
 const layouts = new URL('../src/layouts/', import.meta.url);
 
 test('all 11 document layouts use the official Seraphine champion portrait favicon resolver', () => {
@@ -10,7 +10,7 @@ test('all 11 document layouts use the official Seraphine champion portrait favic
   assert.equal(documents.length,11);
   for (const [name,source] of documents) {
     assert.equal((source.match(/<link rel="icon" /g)||[]).length,1,name);
-    assert.ok(source.includes('<link rel="icon" type="image/png" href={seraphineFaviconUrl} />'),name);
+    assert.ok(source.includes('<link rel="icon" type="image/x-icon" href={seraphineFaviconUrl} />'),name);
     assert.match(source,/championAssetUrls\(\)/,name);
     assert.ok(!source.includes(CHAMPION_SOURCE),name);
   }
@@ -22,8 +22,8 @@ test('all 11 document layouts use the official Seraphine champion portrait favic
 });
 
 test('generated assets are preferred, and missing assets use the established original sources', () => {
-  assert.deepEqual(championAssetUrls(() => true), { favicon: '/' + CHAMPION_FAVICON, portrait: '/' + CHAMPION_PORTRAIT });
-  assert.deepEqual(championAssetUrls(() => false), { favicon: CHAMPION_SOURCE, portrait: CHAMPION_SOURCE });
+  assert.deepEqual(championAssetUrls(() => true), { favicon: '/favicon.ico', portrait: '/' + CHAMPION_PORTRAIT });
+  assert.deepEqual(championAssetUrls(() => false), { favicon: '/favicon.ico', portrait: CHAMPION_SOURCE });
   assert.equal(soundtrackAssetPath(() => true), OPTIMISED_AUDIO);
   assert.equal(soundtrackAssetPath(() => false), ORIGINAL_AUDIO);
   assert.ok(existsSync(new URL('../public/' + ORIGINAL_AUDIO, import.meta.url)));
@@ -51,4 +51,20 @@ test('legacy root SVG embeds the exact official Seraphine portrait, not the reti
   assert.match(generator, /const favicon = bytes;/);
   assert.match(generator, /writeFileSync\(targets\[1\], favicon\)/);
   assert.match(generator, /writeFileSync\(targets\[2\], legacyFavicon\)/);
+});
+
+test('root favicon.ico contains the original 128px Riot portrait', () => {
+  assert.equal(ROOT_CHAMPION_FAVICON, 'favicon.ico');
+  const ico = readFileSync(new URL('../public/favicon.ico', import.meta.url));
+  assert.equal(ico.readUInt16LE(0), 0);
+  assert.equal(ico.readUInt16LE(2), 1);
+  assert.equal(ico.readUInt16LE(4), 1);
+  assert.equal(ico[6], 128);
+  assert.equal(ico[7], 128);
+  assert.equal(ico.readUInt16LE(12), 32);
+  const offset = ico.readUInt32LE(18);
+  const length = ico.readUInt32LE(14);
+  assert.equal(offset, 22);
+  assert.equal(offset + length, ico.length);
+  assert.equal(createHash('sha256').update(ico.subarray(offset)).digest('hex'), '87bfe49f6595aa4b3b002f9768487d5d410badf25dfbb0f7bb54de11b0d50254');
 });
