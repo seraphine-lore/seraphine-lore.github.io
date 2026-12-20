@@ -50,4 +50,4 @@ Read the [original lore investigation](/seraphine-original-lore/), [Champion Ins
 
 ## International reception research
 
-[Champion Spotlight](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/) · [Spain](/seraphine-spain/) · [Poland](/seraphine-poland/) · [Germany](/seraphine-germany/).
+[Champion Spotlight](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/) · [Spain](/seraphine-spain/) · [Poland](/seraphine-poland/) · [Germany](/seraphine-germany/) · [France](/seraphine-france/).

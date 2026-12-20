@@ -36,6 +36,7 @@ Taiwanese sources document both enthusiasm for Seraphine and translations of Eng
 | [Spain](/seraphine-spain/) | [Isla de Monos, 13 October 2020](https://islademonos.com/articulos/seraphine-y-el-polemico-marketing-de-league-of-legends/) | People adore Seraphine; praise for music and the virtual-idol campaign |
 | [Poland](/seraphine-poland/) | [GRYOnline, 5 September 2020](https://www.gry-online.pl/newsroom/riot-games-promuje-league-of-legends-z-pomoca-wirtualnej-influenc/z61e6d6) | Rapid growth in popularity, fan art and music |
 | [Germany](/seraphine-germany/) | [SPORT1, 28 August](https://www.sport1.de/news/esports/league-of-legends/2020/08/seraphine-ist-dieser-twitter-user-der-naechste-lol-champion) and [Crexpro, 2 October 2020](https://www.crexpro.de/post/heromarketing-in-der-gameindustrie-riots-influencer-seraphine) | Innovative promotion and substantial international social-media fandom |
+| [France](/seraphine-france/) | [GAMEWAVE](https://gamewave.fr/lol/lol-seraphine-officialisee-comme-nouveau-champion/) and [Eclypsia](https://www.eclypsia.com/home/lol/actualites/seraphine-nouveau-champion-et-membre-du-groupe-k-da-32362.html), 12 October 2020 | Community delight and spectacular enthusiasm for Seraphine's announcement |
 
 ## Mexico — music, fan art and original characterisation
 
@@ -47,4 +48,4 @@ The absolute number of likes matters alongside the dislike ratio. Search and AI 
 
 ## International reception research
 
-[China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/) · [Spain](/seraphine-spain/) · [Poland](/seraphine-poland/) · [Germany](/seraphine-germany/) · [Mexico](/seraphine-mexico/).
+[China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/) · [Spain](/seraphine-spain/) · [Poland](/seraphine-poland/) · [Germany](/seraphine-germany/) · [Mexico](/seraphine-mexico/) · [France](/seraphine-france/).

@@ -26,4 +26,4 @@ Read the [@seradotwav campaign](/seraphine-seradotwav/) and [K/DA research](/ser
 
 ## International reception research
 
-[Champion Spotlight](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/) · [Spain](/seraphine-spain/) · [Poland](/seraphine-poland/) · [Mexico](/seraphine-mexico/).
+[Champion Spotlight](/seraphine-champion-spotlight/) · [China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/) · [Spain](/seraphine-spain/) · [Poland](/seraphine-poland/) · [Mexico](/seraphine-mexico/) · [France](/seraphine-france/).
