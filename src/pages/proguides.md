@@ -1,14 +1,14 @@
 ---
 layout: "../layouts/CreatorProfileLayout.astro"
-title: "ProGuides — League coaching and Seraphine source omissions"
-h1: "ProGuides — public career and Seraphine investigation"
-description: "ProGuides cited Riot's article but omitted its Brackern rescue explanation. Examine incomplete audience coverage and player harassment."
+title: "ProGuides — Influencer Coverage & Seraphine Lore Omissions"
+h1: "ProGuides — influencer profile and Seraphine investigation"
+description: "League coaching and influencer coverage: ProGuides cited Riot's article but omitted its Brackern rescue explanation. Audience influence and player harassment."
 creator: "ProGuides"
 ---
 
 ## Public career and channel background
 
-ProGuides is a gaming education and coaching service rather than one individual creator. It publishes gameplay tutorials, patch guides, ranked advice and premium training material. The official service offers courses and coaching across multiple competitive games. Its League of Legends channel was shown with approximately 840,000 subscribers in a snapshot consulted 18 December 2026.
+ProGuides is a gaming education and coaching service rather than one individual influencer. It publishes gameplay tutorials, patch guides, ranked advice and premium training material. The official service offers courses and coaching across multiple competitive games. Its League of Legends channel was shown with approximately 840,000 subscribers in a snapshot consulted 18 December 2026.
 
 [Official League YouTube channel](https://www.youtube.com/@proguidesleague) · [ProGuides website](https://www.proguides.com/).
 
@@ -26,6 +26,6 @@ ProGuides is a gaming education and coaching service rather than one individual 
 
 ## Real-player consequences and evidence
 
-The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the creator or their audience.
+The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.
 
 **[Full ProGuides cross-examination](/seraphine-proguides/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)

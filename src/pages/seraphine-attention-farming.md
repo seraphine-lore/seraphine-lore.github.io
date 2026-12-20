@@ -38,7 +38,7 @@ See also [Autism, ADHD and Neurodiversity](/seraphine-neurodiversity/).
 
 ## Attention is not evidence
 
-The attention economy rewards the ability to attract and retain an audience. Controversy can provide a recurring subject for videos, reactions and discussion. That is an incentive structure, not proof that any particular creator was paid for a particular claim. The CTO's attention-farming hypothesis asks whether repeated controversy can become more rewarding than the work of checking and correcting it.
+The attention economy rewards the ability to attract and retain an audience. Controversy can provide a recurring subject for videos, reactions and discussion. That is an incentive structure, not proof that any particular influencer was paid for a particular claim. The CTO's attention-farming hypothesis asks whether repeated controversy can become more rewarding than the work of checking and correcting it.
 
 **A million views cannot turn an omitted passage into a passage that never existed.**
 
@@ -62,7 +62,7 @@ See the [comparative audience analysis](/seraphine-vs-2xko/) and [main investiga
 | 5 December 2026 | [22 October commentary](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) | 263.3K views, 14K likes, 545 reposts, 87 replies, 866 bookmarks |
 | 4 December 2026 | [Correction post](/OSINT/seo/2026-12-04-x-correction-boost-paused.md) | 133 views, two replies, one repost, one like; boost paused |
 
-The [dedicated Ares (@deicideares) examination](/seraphine-deicideares/) records each recovered public statement and the five-source offer (31 views), compared with 263,300 views and 14,000 likes on the original commentary. The captures show a striking disparity in recorded visibility. They are different posts with different exposure periods; they do not establish an algorithmic penalty, the reason for the paused boost or a creator's private motivation. The original source records preserve the context and provenance.
+The [dedicated Ares (@deicideares) examination](/seraphine-deicideares/) records each recovered public statement and the five-source offer (31 views), compared with 263,300 views and 14,000 likes on the original commentary. The captures show a striking disparity in recorded visibility. They are different posts with different exposure periods; they do not establish an algorithmic penalty, the reason for the paused boost or an influencer's private motivation. The original source records preserve the context and provenance.
 
 The relevant editorial question is whether corrections receive attention proportionate to the original claims. Acknowledging a mistake and distributing a correction are different actions. A correction should identify the claim, link the primary source and make the revised conclusion easy to find.
 

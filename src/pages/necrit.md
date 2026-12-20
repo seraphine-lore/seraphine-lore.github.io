@@ -1,14 +1,14 @@
 ---
 layout: "../layouts/CreatorProfileLayout.astro"
-title: "Necrit — League of Legends lore and Seraphine fact-check"
-h1: "Necrit — public career and Seraphine investigation"
-description: "Necrit's Seraphine lore reviews: contradictory narration and four of six revisions omitted. Examine audience influence and player harassment."
+title: "Necrit — Influencer Profile & Seraphine Lore Fact Check"
+h1: "Necrit — influencer profile and Seraphine investigation"
+description: "League of Legends lore influencer Necrit: contradictory narration and four of six Seraphine revisions omitted. Audience influence and player harassment."
 creator: "Necrit"
 ---
 
 ## Public career and channel background
 
-Necrit is a gaming creator whose public channel specialises in League of Legends lore, theory-crafting and explanations of Riot's fictional universe. His channel also covers game updates, cinematics and other Riot projects. The channel's public description identifies him as the League lore commentator; its catalogue includes long-form accounts of champion history and Runeterra.
+Necrit is a gaming influencer whose public channel specialises in League of Legends lore, theory-crafting and explanations of Riot's fictional universe. His channel also covers game updates, cinematics and other Riot projects. The channel's public description identifies him as the League lore commentator; its catalogue includes long-form accounts of champion history and Runeterra.
 
 [Official Necrit YouTube channel](https://www.youtube.com/@Necrit) — approximately 939,000 subscribers in the channel snapshot consulted 18 December 2026.
 
@@ -29,6 +29,6 @@ The central contradiction is simple: a lore commentator narrates Seraphine's str
 
 ## Real-player consequences and evidence
 
-The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the creator or their audience.
+The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.
 
 **[Full Necrit cross-examination](/seraphine-necrit/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)

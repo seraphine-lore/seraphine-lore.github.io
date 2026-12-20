@@ -1,14 +1,14 @@
 ---
 layout: "../layouts/CreatorProfileLayout.astro"
-title: "NickyBoi — Seraphine cherry-picking and hate cycle admission"
-h1: "NickyBoi — public career and Seraphine investigation"
-description: "NickyBoi omitted Riot's narrative context and acknowledged helping encourage hatred. Review his audience-facing claims and real-player harassment."
+title: "NickyBoi — Influencer Profile & Seraphine Hate Cycle"
+h1: "NickyBoi — influencer profile and Seraphine investigation"
+description: "Influencer NickyBoi omitted Riot's narrative context and acknowledged helping encourage hatred. Audience-facing claims and real-player harassment."
 creator: "NickyBoi"
 ---
 
 ## Public career and channel background
 
-NickyBoi produces gaming commentary, character-design discussions, livestreams and video essays, including League of Legends and other competitive games. His channel publicly links to Patreon and other creator platforms. The channel snapshot consulted on 18 December 2026 displayed approximately 242,000 subscribers and 438 videos.
+NickyBoi produces gaming commentary, character-design discussions, livestreams and video essays, including League of Legends and other competitive games. His channel publicly links to Patreon and other platforms for influencers. The channel snapshot consulted on 18 December 2026 displayed approximately 242,000 subscribers and 438 videos.
 
 [Official YouTube channel](https://www.youtube.com/@NickyBoi).
 
@@ -18,7 +18,7 @@ NickyBoi produces gaming commentary, character-design discussions, livestreams a
 
 | Video — linked cross-examination | Published | Views | Cherry-picking / source finding | Audience influence and implications |
 | --- | --- | ---: | --- | --- |
-| [Why Seraphine is Everything Wrong with Modern League of Legends](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) | 24 Oct 2020 | 2,000,000 | 10:07: Riot's concept artwork shown without its accompanying narrative explanation; 10:47–11:32: hostile characterisation. | Cherry-picked evidence misleads the audience; the creator later acknowledges helping encourage the cycle of hatred and calls for attacks on players to stop. |
+| [Why Seraphine is Everything Wrong with Modern League of Legends](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) | 24 Oct 2020 | 2,000,000 | 10:07: Riot's concept artwork shown without its accompanying narrative explanation; 10:47–11:32: hostile characterisation. | Cherry-picked evidence misleads the audience; the influencer later acknowledges helping encourage the cycle of hatred and calls for attacks on players to stop. |
 | [Can we talk about this? Seraphine](/skooch-can-we-talk-about-this-seraphine/) | 14 Nov 2020 | 920,000 | 09:58–10:13: Skooch admits milking the subject for views. NickyBoi dismisses the Brackern aspect whilst presenting the ELEGY. | Documented negative attention farming and reciprocal influencer amplification. |
 
 ## Findings and accountability
@@ -31,6 +31,6 @@ He also asked people to stop attacking Seraphine players. The original video's t
 
 ## Real-player consequences and evidence
 
-The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the creator or their audience.
+The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.
 
 **[Full NickyBoi cross-examination](/seraphine-nickyboi/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)

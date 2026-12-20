@@ -27,7 +27,7 @@ The Seraphine investigation examines how false lore narratives, selective use of
 | MINORS AND SAFEGUARDING | The investigation examines the standard of care owed to young audiences and players, including the role of moderation and responsible commentary. [Child safeguarding](/seraphine-child-safeguarding/) |
 | WIKI AND AI CORRECTIONS | The archive documents two League Wiki audio edits totalling +3,831 bytes, a separate historical-lore contribution acknowledgement, Google indexing validation and dated Claude and Gemini corrections. [Corrections](/seraphine-corrections/) · [Wiki corrections](/seraphine-wiki-corrections/) · [Claude](/seraphine-claude/) · [Gemini](/seraphine-gemini/) |
 
-These figures describe selected evidence, not a representative survey, unique viewers, verified creator income or a causal estimate of harassment. The testimony records experiences described by players; the source comparisons independently address lore accuracy. Individual AI corrections are not proof of a model-wide change.
+These figures describe selected evidence, not a representative survey, unique viewers, verified influencer income or a causal estimate of harassment. The testimony records experiences described by players; the source comparisons independently address lore accuracy. Individual AI corrections are not proof of a model-wide change.
 
 ## Editorial angles
 

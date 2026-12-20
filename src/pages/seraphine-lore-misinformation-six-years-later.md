@@ -36,7 +36,7 @@ The [custom skin case study](/seraphine-it-that-sings-skarner-custom-skin/) docu
 
 A comment repeating the false accusation that Seraphine killed Skarner's family displayed **544 likes**. The [original Skarner biography](/skarner-biography/) identifies human crystal thieves as the attackers. [Read the family-killing fact check](/seraphine-killed-skarners-family/).
 
-**Credit where credit is due: FirstRespawn cites the official lore. The false comment is not the creator's claim.**
+**Credit where credit is due: FirstRespawn cites the official lore. The false comment is not the influencer's claim.**
 
 ## ARGUMENTUM AD POPULUM — confirmation bias and bandwagon farming
 

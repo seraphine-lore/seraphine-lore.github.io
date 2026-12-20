@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Influencer terminology and search metadata consistency
+
+- Use influencer investigations and profiles across the shared header/footer navigation, all seven profiles, research directory, homepage, evidence matrix, investigation leads and generated video index.
+- Add explicit influencer terminology to the 32 English profile and evidence search descriptions while retaining concise name-based titles and case-specific findings. Add influencer profile labels to local search.
+- Keep canonical routes, original video titles, source quotations, artistic creator credits, evidence figures and prior release tags unchanged. Retain legacy generated heading anchors and the existing stage-claim snippet safeguard.
+- Update regression checks for the new terminology and all affected search metadata. No indexing requests or dependency changes.
+
 ## v1.9.1 — Technical SEO context and mobile search polish (20 December 2026, UTC+8)
 
 - Replace the visible MGS2 summary label with SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES.

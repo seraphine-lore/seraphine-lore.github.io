@@ -1,14 +1,14 @@
 ---
 layout: "../layouts/CreatorProfileLayout.astro"
-title: "TBSkyen — Patreon, Seraphine lore and MINORS safeguarding"
-h1: "TBSkyen — public career and Seraphine investigation"
-description: "TBSkyen raised concerns about 13-year-old fans, monetised parasocial audience ties and omitted key lore evidence. Young-player harassment and safeguarding."
+title: "TBSkyen — Influencer, Seraphine, Patreon & MINORS"
+h1: "TBSkyen — influencer profile and Seraphine investigation"
+description: "Influencer TBSkyen cited 13-year-old fans, monetised parasocial audience ties via Patreon and omitted key Seraphine lore. Young-player harassment and MINORS."
 creator: "TBSkyen"
 ---
 
 ## Public career and channel background
 
-TBSkyen is a creator of video essays on character design, art, animation, writing and games. His public channels separate long-form analysis, Shorts, reactions and gameplay. His official Patreon describes a transition from supporting art and comics to supporting video production; the published support options also include merchandise and Ko-fi.
+TBSkyen is an influencer producing video essays on character design, art, animation, writing and games. His public channels separate long-form analysis, Shorts, reactions and gameplay. His official Patreon describes a transition from supporting art and comics to supporting video production; the published support options also include merchandise and Ko-fi.
 
 [Main YouTube channel](https://www.youtube.com/@TBSkyen) — approximately 349,000 subscribers; [Shorts channel](https://www.youtube.com/@TBSkyenShorts) — approximately 737,000 subscribers (snapshots consulted 18 December 2026, taken at different times). [Official website](https://www.tbskyen.com/) · [Patreon about page](https://www.patreon.com/tbskyen/about).
 
@@ -36,6 +36,6 @@ He explicitly raised the vulnerability of a hypothetical 13-year-old following S
 
 ## Real-player consequences and evidence
 
-The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the creator or their audience.
+The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.
 
 **[Full TBSkyen cross-examination](/seraphine-tbskyen/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)

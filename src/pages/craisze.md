@@ -1,8 +1,8 @@
 ---
 layout: "../layouts/CreatorProfileLayout.astro"
-title: "Craisze — Academic retrospective and Seraphine fact-check"
-h1: "Craisze — public career and Seraphine investigation"
-description: "Craisze's master's coursework recycled six-year-old lore misinformation for a new audience. Academic integrity, source omissions and player harassment."
+title: "Craisze — Influencer Profile & Seraphine Retrospective"
+h1: "Craisze — influencer profile and Seraphine investigation"
+description: "Influencer Craisze's master's coursework recycled six-year-old lore misinformation for a new audience. Academic integrity, omissions and player harassment."
 creator: "Craisze"
 ---
 
@@ -26,6 +26,6 @@ Craisze published the 22-minute video essay Seraphine Six Years Later: An academ
 
 ## Real-player consequences and evidence
 
-The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the creator or their audience.
+The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.
 
 **[Full Craisze cross-examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)

@@ -1,14 +1,14 @@
 ---
 layout: "../layouts/CreatorProfileLayout.astro"
-title: "Skooch — Gaming videos and Seraphine attention farming"
-h1: "Skooch — public career and Seraphine investigation"
-description: "Skooch admitted milking Seraphine for views. Four videos, selective lore evidence, audience influence and the harassment of real players."
+title: "Skooch — Influencer Profile & Seraphine Attention Farming"
+h1: "Skooch — influencer profile and Seraphine investigation"
+description: "Gaming influencer Skooch admitted milking Seraphine for views. Four videos, selective lore evidence, audience influence and real-player harassment."
 creator: "Skooch"
 ---
 
 ## Public career and channel background
 
-Skooch is a gaming video creator whose catalogue includes League of Legends champion commentary, the Can We Talk About This? series and later videos about other games. His public channel was established in August 2014. Channel statistics for 12 December 2026 record approximately 455,000 subscribers and 814 videos.
+Skooch is a gaming video influencer whose catalogue includes League of Legends champion commentary, the Can We Talk About This? series and later videos about other games. His public channel was established in August 2014. Channel statistics for 12 December 2026 record approximately 455,000 subscribers and 814 videos.
 
 [Official YouTube channel](https://www.youtube.com/@skooch) · [Dated channel statistics, 12 December 2026](https://vidiq.com/youtube-stats/channel/%40skooch/).
 
@@ -33,6 +33,6 @@ That admission establishes a direct incentive to prolong the controversy. Compar
 
 ## Real-player consequences and evidence
 
-The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the creator or their audience.
+The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.
 
 **[Full Skooch cross-examination](/seraphine-skooch/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)

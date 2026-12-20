@@ -12,7 +12,7 @@ description: "~8,526,925 sampled YouTube views, six years of Seraphine parasocia
 
 **SIX YEARS OF PARASOCIAL HATRED TOWARDS A FICTIONAL FEMININE TEENAGE GIRL.**
 
-**18 VIDEOS. SIX CREATORS. ~8,526,925 CUMULATIVE YOUTUBE VIEWS.** Riot published her original developer explanation on 12 October 2020: EMPATHY, SONG and HEALING. The evidence was there before the hate train. The irony? Influencers criticised Riot's exploitation of parasocial relationships whilst generating millions of views from controversy surrounding the same fictional character.
+**18 VIDEOS. SIX INFLUENCERS. ~8,526,925 CUMULATIVE YOUTUBE VIEWS.** Riot published her original developer explanation on 12 October 2020: EMPATHY, SONG and HEALING. The evidence was there before the hate train. The irony? Influencers criticised Riot's exploitation of parasocial relationships whilst generating millions of views from controversy surrounding the same fictional character.
 
 - **ATTENTION FARMING:** [Seraphine vs 2XKO](/seraphine-vs-2xko/). ONE optional, feminine champion, 1 of 152 — 0.658% of the launch-era roster. 5,739,260 views across 12 videos about her 2020 controversy versus 912,333 views across 14 videos about an ENTIRE standalone Riot Games product reaching the end of active development: **6.29× as many sampled views** (29 November 2026; the original Seraphine sample has had longer to accumulate views).
 - **OCTOBER 2026 CONTROVERSY REVIVAL:** [X discussion evidence](/october-2026-source-provenance/) — the 21 October discussion criticising misinformation and endorsing T B Skyen's analysis displayed 414,000 views and 1,200 likes on 4 December. The 22 October esports commentary displayed 263,300 views, 14,000 likes, 545 reposts, 87 replies and 866 bookmarks on 5 December. The [11 October academic retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) reused historical influencer clips and Reddit interpretations and displayed approximately 61,000 views and 1,300 likes on 29 November.
@@ -44,7 +44,7 @@ A 2023 study by Rebecca Mardon, Hayley Cocker and Kate Daunt, [When parasocial r
 | --- | --- | --- |
 | Recurrent character-focused controversy | Does negative engagement sustain interest in a character? | Repetition does not establish an individual psychological attachment. |
 | Punitive jokes and horror imagery | Can ironic disparagement become a recurring form of entertainment? | Horror art alone does not establish misogyny, intent or real-world abuse. |
-| Large engagement counts | Do attention incentives reward controversial content? | Counts measure recorded engagement, not the motives of viewers or creators. |
+| Large engagement counts | Do attention incentives reward controversial content? | Counts measure recorded engagement, not the motives of viewers or influencers. |
 | Insults aimed at players | Does character-directed hostility extend to people associated with the character? | Each account must be assessed on its own evidence; a shared cause cannot be presumed. |
 | Repeated lore claims | Does a familiar community narrative displace primary-source context? | Source comparisons can demonstrate omissions without inferring private thoughts. |
 
@@ -68,7 +68,7 @@ Younger participants should be able to access gaming communities without exposur
 
 Tukachinsky, Walter and Saucier's [2020 meta-analysis of 120 studies](https://doi.org/10.1093/joc/jqaa034) found no significant relationship between social deficiencies and parasocial relationships. Enjoyment of fictional characters should not automatically be interpreted as a replacement for human relationships. Equally, a strong dislike of a character does not establish a disorder.
 
-A [2024 review of 281 studies published between 2016 and 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11464444/) identified a marked emphasis on positive parasocial experiences, with only five studies examining negative forms. Negative parasocial engagement remains a comparatively under-researched subject. The literature is a useful starting point, not grounds for assigning a psychological label to a particular commentator, creator or player.
+A [2024 review of 281 studies published between 2016 and 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11464444/) identified a marked emphasis on positive parasocial experiences, with only five studies examining negative forms. Negative parasocial engagement remains a comparatively under-researched subject. The literature is a useful starting point, not grounds for assigning a psychological label to a particular commentator, influencer or player.
 
 ## A consistent standard for community conduct
 
@@ -90,7 +90,7 @@ The standard applies to supporters and critics alike. A player should be able to
 - [Seraphine character assassination](/seraphine-character-assassination/)
 - [Seraphine double standards](/seraphine-double-standards/)
 
-**Research scope:** Academic references above were checked against publisher or repository abstracts on 12 December 2026. Historical examples are drawn from the existing project archive. This is an evidence-led cultural analysis, not a clinical assessment, population survey or attribution of individual incidents to particular creators.
+**Research scope:** Academic references above were checked against publisher or repository abstracts on 12 December 2026. Historical examples are drawn from the existing project archive. This is an evidence-led cultural analysis, not a clinical assessment, population survey or attribution of individual incidents to particular influencers.
 
 For a chronological synthesis of amplification, social proof and the distinction between criticism and abuse, see [Seraphine Hate Train](/seraphine-hate-train/).
 

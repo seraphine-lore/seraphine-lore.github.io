@@ -4,7 +4,7 @@ import '../styles/report.css';
 const { frontmatter, headings = [] } = Astro.props;
 ---
 <SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1} breadcrumbLabel={frontmatter.creator} pageType="article">
-  <header class="simple-hero report-hero"><div class="container narrow"><p class="eyebrow">CREATOR PROFILE · PUBLIC WORK AND EVIDENCE</p><h1>{frontmatter.h1}</h1><p>{frontmatter.description}</p></div></header>
+  <header class="simple-hero report-hero"><div class="container narrow"><p class="eyebrow">INFLUENCER PROFILE · PUBLIC WORK AND EVIDENCE</p><h1>{frontmatter.h1}</h1><p>{frontmatter.description}</p></div></header>
   <div class="container report-shell">
     <nav class="report-related" aria-label="Research navigation"><a href="/research/">Research directory</a><a href="/seraphine-youtube/">YouTube evidence</a><a href="/seraphine-player-harassment/">Player harassment evidence</a></nav>
     <nav class="report-toc" aria-label="On this page"><h2>Article contents</h2><ul>{headings.filter((heading: {depth:number}) => heading.depth === 2).map((heading: {slug:string;text:string}) => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul></nav>

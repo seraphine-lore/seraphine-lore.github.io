@@ -42,6 +42,7 @@ test('all 25 English influencer routes use concise findings about audience influ
     assert.notEqual(meta.title, 'Old title', slug);
     assert.ok(meta.description.length > 0 && meta.description.length <= 160, slug);
     assert.match(meta.description, /audience|viewers|fans/i, slug);
+    assert.match(meta.description, /\binfluencers?\b/i, slug);
     assert.match(meta.description, /harass|harm|hostil|risk|abuse/i, slug);
     assert.doesNotMatch(meta.title, /#operation-nightmareELEGY/, slug);
     if (slug === 'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent') {

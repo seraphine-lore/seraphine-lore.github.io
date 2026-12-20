@@ -172,11 +172,11 @@ test('every primary and featured research destination has a dedicated evidence-l
     'seraphine-attention-farming': ['MILKED HER FOR EVERY SINGLE VIEW','14 November 2020'],
     'seraphine-parasocial-hatred': ['SIX YEARS OF PARASOCIAL HATRED'],
     'seraphine-vs-2xko': ['0.658%'],
-    'seraphine-youtube': ['18 VIDEOS','SIX CREATORS','144 VIDEO–SOURCE CLASSIFICATIONS','EIGHT EVIDENCE PILLARS'],
+    'seraphine-youtube': ['18 VIDEOS','SIX INFLUENCERS','144 VIDEO–SOURCE CLASSIFICATIONS','EIGHT EVIDENCE PILLARS'],
   })) for (const phrase of phrases) assert.ok(researchHeroSubtitles[slug].includes(phrase), slug + ': ' + phrase);
 });
 
-test('shared creator navigation exposes all seven investigation/profile pairs and all 18 videos', () => {
+test('shared influencer navigation exposes all seven investigation/profile pairs and all 18 videos', () => {
   assert.equal(creatorNavigation.length, 7);
   assert.equal(new Set(creatorNavigation.map(row => row[2])).size, 7);
   for (const [name, investigation, profile] of creatorNavigation) {
@@ -185,6 +185,8 @@ test('shared creator navigation exposes all seven investigation/profile pairs an
   }
   const component = read('src/components/CreatorNavigation.astro');
   assert.match(component, /creatorNavigation\.map/);
+  assert.match(component, /Influencer investigations &amp; profiles \(7\)/);
+  assert.match(component, /— Influencer profile/);
   assert.ok(component.indexOf("root + investigation") < component.indexOf("root + profile"));
   const quick = read('src/components/ResearchQuickLinks.astro');
   assert.ok(quick.includes('<CreatorNavigation placement="header" />'));

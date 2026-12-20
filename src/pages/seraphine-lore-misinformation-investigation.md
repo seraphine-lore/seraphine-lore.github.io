@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Lore Misinformation: Influencer Bias, Google AI and Wikipedia | SERAPHINE LORE"
 h1: "Seraphine Lore Misinformation: A Cross-Functional Product Team Investigates Six Years of Influencer Narratives"
-heroSubtitle: "18 VIDEOS. SIX CREATORS. ~8,526,925 CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. 144 VIDEO–SOURCE CLASSIFICATIONS. Six years of misinformation and real-player harassment."
+heroSubtitle: "18 VIDEOS. SIX INFLUENCERS. ~8,526,925 CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. 144 VIDEO–SOURCE CLASSIFICATIONS. Six years of misinformation and real-player harassment."
 description: "Riot published Seraphine’s empathy and Brackern lore on League’s official website before the backlash. Cross-examination of YouTube omissions, Google AI citations and Wikipedia’s six-year gap."
 ---
 
@@ -750,7 +750,7 @@ Two overlapping screenshots supplied on 15 December 2026 record an r/SeraphineMa
 
 The investigator's comment challenges the video's framing, cites the original Riot developer explanation and links directly to [Champion Insights: Seraphine — 12 October 2020](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) and [Riot's original announcement](https://x.com/LeagueOfLegends/status/1316423524597153792). **“Timestamps don't lie.”**
 
-The matching title documents the recurrence of the same wording in community discussion. The deleted account cannot be attributed to the video creator or any particular fan from these captures.
+The matching title documents the recurrence of the same wording in community discussion. The deleted account cannot be attributed to the influencer or any particular fan from these captures.
 
 [Individual video cross-examination](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/).
 
@@ -1106,7 +1106,7 @@ By [18 June 2021](https://www.youtube.com/watch?v=htpGH8LQ6tg&t=35s), TBSkyen wa
 
 **MINORS. REAL, SENTIENT TEENAGERS. COMPLICITY.** TBSkyen himself raised concerns about a “13-year-old kid” following Seraphine's marketing in October 2020. By June 2021, he acknowledged slurs and violent insults whilst repeating misleading lore. My judgement is straightforward: recognising younger audiences' vulnerability whilst amplifying the controversy that exposes them to hostility is incompatible with the safeguarding principles invoked against Riot. A teenage girl who enjoyed @seradotwav, K/DA’s music or playing Seraphine was entitled to enjoy those things without bullying, sexist abuse or pressure to accept an inaccurate account of the character. See [MINORS safeguarding](/seraphine-child-safeguarding/) and [PARASOCIAL HATRED](/seraphine-parasocial-hatred/).
 
-The selected videos’ cumulative views establish reach, not the number or ages of distinct viewers. The investigation documents public harassment reports and creator acknowledgements; it does not establish the number of affected MINORS or attribute every individual incident to a particular video.
+The selected videos’ cumulative views establish reach, not the number or ages of distinct viewers. The investigation documents public harassment reports and influencer acknowledgements; it does not establish the number of affected MINORS or attribute every individual incident to a particular video.
 
 [Full player harassment evidence register](/seraphine-player-harassment/) · [Misogyny and sexist abuse](/seraphine-misogyny/) · [Timestamped examination of TBSkyen’s 12 October video](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/).
 
@@ -1282,7 +1282,7 @@ The Skooch–NickyBoi relationship provides a concrete example: reciprocal recom
 
 ### Downstream misinformation propagation — Craisze, 11 October 2026
 
-**Video:** [*Seraphine Six Years Later: An academic retrospective on how everything went wrong*](https://www.youtube.com/watch?v=mFYmIWNxx6w), Craisze, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes at the 29 November 2026 evidence capture. The description states that the essay was originally written for an aesthetics and storytelling class as part of the creator's master's degree in global cross-media cultures.
+**Video:** [*Seraphine Six Years Later: An academic retrospective on how everything went wrong*](https://www.youtube.com/watch?v=mFYmIWNxx6w), Craisze, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes at the 29 November 2026 evidence capture. The description states that the essay was originally written for an aesthetics and storytelling class as part of the influencer's master's degree in global cross-media cultures.
 
 **Hatred left unchecked — six years later.** The original biography of 13 October 2020 states: “The voice of her hextech crystal had spoken of what HATRED LEFT UNCHECKED could accomplish.” The revised biography of 29 October 2020 states: “Her hextech crystal had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish.”
 
@@ -1301,7 +1301,7 @@ SIX YEARS LATER. Craisze presents revised biography wording as original lore, re
 | 12:32–12:40 | Historical clip calls Seraphine a “money-hungry demon”. |
 | 12:42–12:50 | Historical clip questions the source of her money. |
 | 12:52–13:13 | Historical clip presents “well, but how can this benefit me?” as her first reaction. |
-| 14:58–15:02 | Craisze explicitly refers to the earlier creators before presenting the lore explanation. |
+| 14:58–15:02 | Craisze explicitly refers to the earlier influencers before presenting the lore explanation. |
 | 15:29–15:35 | The essay itself adopts the fame-and-success accusation contradicted by Riot’s primary-source evidence. |
 | 15:52–16:02 | A Reddit comment is quoted to explain the lore revisions. |
 | 16:08–16:12 | Attributes the rewriting entirely to audience reception. |
@@ -1314,9 +1314,9 @@ SIX YEARS LATER. Craisze presents revised biography wording as original lore, re
 
 The retrospective's historical lore claims derive from earlier YouTube and Reddit commentary, while its academic literature concerns marketing and parasocial relationships. The transcript does not explicitly discuss Riot's contrary narrative explanations. The original 2020 source was available before the influencer interpretations on which the 2026 retrospective draws.
 
-**Six-year propagation — direct evidence.** The historical clips and the explicit reference to their creators establish a concrete dependency on earlier commentary; the Reddit quotation further documents secondary-source reuse. Alongside the contemporary November 2026 social-media discourse, Google and AI source-attribution captures and [Wikipedia source-omission analysis](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>), this establishes the persistence of the framing over six years.
+**Six-year propagation — direct evidence.** The historical clips and the explicit reference to those influencers establish a concrete dependency on earlier commentary; the Reddit quotation further documents secondary-source reuse. Alongside the contemporary November 2026 social-media discourse, Google and AI source-attribution captures and [Wikipedia source-omission analysis](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>), this establishes the persistence of the framing over six years.
 
-This is downstream evidence, analytically separate from the original release-period influencer sample. The creator's explicit condemnation of hostility is preserved. The [original video](https://www.youtube.com/watch?v=mFYmIWNxx6w) and transcript through 22:37 form the evidence record. Historical clip attribution and bibliography remain research tasks.
+This is downstream evidence, analytically separate from the original release-period influencer sample. The influencer's explicit condemnation of hostility is preserved. The [original video](https://www.youtube.com/watch?v=mFYmIWNxx6w) and transcript through 22:37 form the evidence record. Historical clip attribution and bibliography remain research tasks.
 
 #### 30 November 2026 — correction dissemination in the video comments
 
@@ -1522,4 +1522,4 @@ After all… knowingly exploiting sentient beings for personal gain is precisely
 
 ## Six years later — October–December 2026
 
-The [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) brings together three distinct exhibits: the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/), and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn credits Riot's official biography; a false family-killing accusation in its comments displayed 544 likes on 15 December. The creator's fair retelling is distinct from the comment. **ARGUMENTUM AD POPULUM — engagement is not evidence of factual accuracy.**
+The [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) brings together three distinct exhibits: the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/), and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn credits Riot's official biography; a false family-killing accusation in its comments displayed 544 likes on 15 December. The influencer's fair retelling is distinct from the comment. **ARGUMENTUM AD POPULUM — engagement is not evidence of factual accuracy.**

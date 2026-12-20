@@ -90,7 +90,7 @@ The accusation that Seraphine knowingly exploited the Brackern for personal fame
 
 Complicit false narratives have contributed to the harassment of real, sentient players. Following a bereavement, my wife turned to gaming for relaxation, only to encounter sexual harassment simply for being Seraphine.
 
-The scale of the investigation: **~8,526,925 cumulative views across 18 examined YouTube videos, six creators, eight historical primary-source pillars and 144 video–source classifications.** The original release-period sample alone records ~5,739,260 views. [Necrit’s December 2022 follow-up — How Riot Fixed Seraphine](https://seraphine-lore.github.io/necrit-how-riot-fixed-seraphine/) adds ~315,875 views.
+The scale of the investigation: **~8,526,925 cumulative views across 18 examined YouTube videos, six influencers, eight historical primary-source pillars and 144 video–source classifications.** The original release-period sample alone records ~5,739,260 views. [Necrit’s December 2022 follow-up — How Riot Fixed Seraphine](https://seraphine-lore.github.io/necrit-how-riot-fixed-seraphine/) adds ~315,875 views.
 
 [Original narrative evidence](https://seraphine-lore.github.io/seraphine-original-lore/) · [Timestamped video examinations and evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [AI misinformation](https://seraphine-lore.github.io/seraphine-ai-misinformation/) · [Player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/)
 
@@ -215,7 +215,7 @@ An independent investigation into six years of misinformation surrounding Seraph
 | Measure | Recorded evidence |
 | --- | --- |
 | Original release-period sample | 12 videos; approximately 5,739,260 cumulative views |
-| Expanded investigation | 18 videos across six creators; ~8,526,925 cumulative views |
+| Expanded investigation | 18 videos across six influencers; ~8,526,925 cumulative views |
 | Historical evidence framework | Eight primary-source pillars, including all six October 2020 biography changes |
 | Interactive coverage matrix | 18 videos × eight pillars = 144 classified cells, including unknown and not-yet-published classifications |
 | Comparative 2XKO sample | 14 videos; approximately 912,333 cumulative views |
@@ -327,7 +327,7 @@ The investigation applies historical source comparison, OSINT, timestamped video
 - Influencer source selection, incomplete comparisons, contradictory claims and cross-references.
 - Circular reporting and information propagation through community discussions, wikis, search engines and AI answers.
 - Product QA, remediation and the consequences of inaccurate feedback.
-- Harassment of real, sentient players and creator acknowledgements.
+- Harassment of real, sentient players and influencer acknowledgements.
 
 Evidence is organised by source, publication date, relevant timestamp, quotation and historical version. Repeated dependent sources are not independent corroboration. Engagement figures are dated cumulative counts, not unique viewers; the 2020 Seraphine and 2XKO samples have different accumulation periods. Instagram's 19.1K and 29.5K counts are rounded displays from a separate showcase of the same skin; the comparison is between accounts. Audience ages and individual harassment incidents cannot be derived from view counts. AI exhibits document model outputs, acknowledgements and corrections; possible causes include training data, retrieval, ranking and embedding-index bias. Internal training corpora, retrieval pipelines and vector databases were not audited. Chat responses are not official provider statements. Search positions are dated search-session observations, distinct from Search Console averages.
 
@@ -342,7 +342,7 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 7. [Standing Room Only (29 October 2020)](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/).
 8. [Seraphine’s official champion theme (29 October 2020)](https://seraphine-lore.github.io/seraphine-champion-theme-song/) — original music and lyrics; Riot’s composition documentation. Nine earlier videos predate the theme; four supplied spoken transcripts omit it (~1,210,761 recorded views), and five later examinations contain no documented citation.
 
-The shared evidence component exposes these pillars across five consolidated creator pages, 18 individual video pages and the YouTube index. Sources are evaluated against the date of each video; subsequent material is not counted as an earlier omission.
+The shared evidence component exposes these pillars across five consolidated influencer pages, 18 individual video pages and the YouTube index. Sources are evaluated against the date of each video; subsequent material is not counted as an earlier omission.
 
 ## Established Findings
 
@@ -431,7 +431,7 @@ Historical responsibility for the exploitation lies with [Clan Ferros](https://w
 | Historical source archive | [Versioned primary-source records and JSON download](https://seraphine-lore.github.io/primary-source-archive/) |
 | Documentary record | [Source register](https://seraphine-lore.github.io/sources/) |
 
-Consolidated creator examinations and the Craisze retrospective: [Skooch](https://seraphine-lore.github.io/seraphine-skooch/), [Necrit](https://seraphine-lore.github.io/seraphine-necrit/), [TBSkyen](https://seraphine-lore.github.io/seraphine-tbskyen/), [NickyBoi](https://seraphine-lore.github.io/seraphine-nickyboi/), [ProGuides](https://seraphine-lore.github.io/seraphine-proguides/) and [Craisze](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
+Consolidated influencer examinations and the Craisze retrospective: [Skooch](https://seraphine-lore.github.io/seraphine-skooch/), [Necrit](https://seraphine-lore.github.io/seraphine-necrit/), [TBSkyen](https://seraphine-lore.github.io/seraphine-tbskyen/), [NickyBoi](https://seraphine-lore.github.io/seraphine-nickyboi/), [ProGuides](https://seraphine-lore.github.io/seraphine-proguides/) and [Craisze](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
 [Ares (@deicideares) — October 2026 esports commentary and correction visibility](https://seraphine-lore.github.io/seraphine-deicideares/).
 
@@ -470,7 +470,7 @@ The investigation distinguishes Riot's documented quality-assurance failure, inc
 | --- | --- | --- |
 | Narrative QA defect | Published dialogue did not consistently reflect the original characterisation; Marc Merrill acknowledged an execution defect on 28 October 2020. | [Original voice lines and QA failure](https://seraphine-lore.github.io/seraphine-voice-lines/) · [Six biography revisions](https://seraphine-lore.github.io/seraphine-lore-changes/) |
 | Selective source coverage | Necrit compared two of six changes and TBSkyen three of six; both omitted changes #3, #5 and #6. | [Interactive revision comparison](https://seraphine-lore.github.io/seraphine-lore-changes/) |
-| Attention farming and circular reporting | Public creator admissions and repeated secondary narratives are documented in the timestamped examinations. | [Video evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) |
+| Attention farming and circular reporting | Public influencer admissions and repeated secondary narratives are documented in the timestamped examinations. | [Video evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) |
 | Search and AI information propagation | Search and AI captures document repeated factual and source-attribution failures followed by corrections. | [AI misinformation](https://seraphine-lore.github.io/seraphine-ai-misinformation/) · [AI comparison](https://seraphine-lore.github.io/seraphine-ai-comparison/) |
 | CTO conclusion — product feedback failure | Hostile and misinformed product feedback contributed to the abandonment of potential Seraphine–Skarner storyline development. | [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) |
 
@@ -496,12 +496,12 @@ The investigation distinguishes Riot's documented quality-assurance failure, inc
 
 The [21 October 2026 X discussion](https://x.com/goldendoggyxx/status/2112944215269265494) and [22 October response](https://x.com/deicideares/status/2113284073640845328), which attracted more than 10,000 likes, prompted the investigation. The subsequent primary-source correction was acknowledged; my boosted post recorded 133 views before promotion was paused.
 
-Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIWNxx6w), described by its creator as master's-level coursework, recycles historical misinformation. Timestamped cross-examination:
+Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIWNxx6w), described by the influencer as master's-level coursework, recycles historical misinformation. Timestamped cross-examination:
 
 | Timestamp | Finding |
 | --- | --- |
 | 12:32–13:25 | Historical influencer accusations |
-| 14:58–15:02 | Reference back to the creators before explaining the lore |
+| 14:58–15:02 | Reference back to the influencers before explaining the lore |
 | 15:14–15:21 | Revised Brackern ELEGY presented as original lore |
 | 15:29–15:35 | Claim that Seraphine uses their anguish to build her own fame and success |
 | 15:52–16:02 | Reddit interpretation used to explain the revisions |
@@ -574,7 +574,7 @@ The <a href="https://www.instagram.com/legacyforgeskins/">Legacy Forge Skins Ins
 
 ### Misogyny and player harassment — the human consequences
 
-Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 statement — “The sheer amount of hatred festered from that video keeps me up at night sometimes” — document the creators' own acknowledgement of the hostility.
+Six years of community accounts document bullying, sexist abuse, targeted champion bans and gameplay disruption directed at people for liking or playing Seraphine. TBSkyen’s 2021 statement about abusive comments and NickyBoi’s 2022 statement — “The sheer amount of hatred festered from that video keeps me up at night sometimes” — document the influencers' own acknowledgement of the hostility.
 
 **Misogyny and gendered abuse:** October 2020 community objections, subsequent first-hand reports of sexist abuse and a late November 2026 SkarnerMains screenshot document recurring gendered hostility. [Dedicated misogyny evidence register](https://seraphine-lore.github.io/seraphine-misogyny/) · [Screenshot provenance](https://seraphine-lore.github.io/OSINT/misogyny/manifest.json).
 
@@ -644,9 +644,9 @@ At **26:03–26:23**, he expressly acknowledges that Seraphine never directly as
 
 **18 June 2021 — the documented abuse, not a hypothetical:** In [*The Seraphine hate is wildly disproportionate* (Part 1)](https://seraphine-lore.github.io/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/), at **00:28–00:34**, TBSkyen repeats the interpretation that Seraphine abuses a Brackern soul “to power her career”. At **00:35–00:39**, he estimates that there is an 80% chance that he has to delete Seraphine-related comments because they contain slurs or violent insults. He explicitly condemns the hostility. The Short has approximately 936,000 recorded views.
 
-**Other creators and the attention economy:** In his [12 October marketing criticism](https://seraphine-lore.github.io/skooch-the-most-cringe-thing-riot-has-done/), Skooch criticises the monetisation of parasocial attachment, while acknowledging that the creative team might genuinely care about the character and discouraging hostility between viewers. On [14 November 2020 (09:58–10:13)](https://seraphine-lore.github.io/skooch-can-we-talk-about-this-seraphine/), he acknowledges: “I know that I have milked her for every single view I can”, describing the topic as “the freest content”. On [6 January 2022](https://x.com/NickyBoiYT/status/1478992366577012736), NickyBoi acknowledges: “The sheer amount of hatred festered from that video keeps me up at night sometimes”, and calls for attacks on Seraphine players to stop.
+**Other influencers and the attention economy:** In his [12 October marketing criticism](https://seraphine-lore.github.io/skooch-the-most-cringe-thing-riot-has-done/), Skooch criticises the monetisation of parasocial attachment, while acknowledging that the creative team might genuinely care about the character and discouraging hostility between viewers. On [14 November 2020 (09:58–10:13)](https://seraphine-lore.github.io/skooch-can-we-talk-about-this-seraphine/), he acknowledges: “I know that I have milked her for every single view I can”, describing the topic as “the freest content”. On [6 January 2022](https://x.com/NickyBoiYT/status/1478992366577012736), NickyBoi acknowledges: “The sheer amount of hatred festered from that video keeps me up at night sometimes”, and calls for attacks on Seraphine players to stop.
 
-**The central irony:** If the vulnerability of a hypothetical 13-year-old was sufficient reason to scrutinise Riot's commercial storytelling, the same concern for young audiences should also apply to influential creators' own emotionally charged commentary. A teenager who enjoyed [@seradotwav](https://x.com/seradotwav), [K/DA's music](https://www.youtube.com/watch?v=3VTkBuxU4yk) or playing [Seraphine](https://www.leagueoflegends.com/en-us/champions/seraphine/) was entitled to enjoy those things without facing [bullying](https://seraphine-lore.github.io/seraphine-player-harassment/), [sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/) or pressure to accept [an inaccurate account of the character](https://seraphine-lore.github.io/seraphine-original-lore/). TBSkyen acknowledged his own parasocial monetisation and subsequently described deleting comments containing slurs or violent insults. The same safeguarding standard must apply to the influencers as to Riot Games.
+**The central irony:** If the vulnerability of a hypothetical 13-year-old was sufficient reason to scrutinise Riot's commercial storytelling, the same concern for young audiences should also apply to influencers' own emotionally charged commentary. A teenager who enjoyed [@seradotwav](https://x.com/seradotwav), [K/DA's music](https://www.youtube.com/watch?v=3VTkBuxU4yk) or playing [Seraphine](https://www.leagueoflegends.com/en-us/champions/seraphine/) was entitled to enjoy those things without facing [bullying](https://seraphine-lore.github.io/seraphine-player-harassment/), [sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/) or pressure to accept [an inaccurate account of the character](https://seraphine-lore.github.io/seraphine-original-lore/). TBSkyen acknowledged his own parasocial monetisation and subsequently described deleting comments containing slurs or violent insults. The same safeguarding standard must apply to the influencers as to Riot Games.
 
 The [original 12-video sample](https://seraphine-lore.github.io/seraphine-youtube/) recorded 5,739,260 cumulative views. Teenagers who enjoyed the character were entitled to do so without bullying, sexual harassment or misogyny. Criticism of a marketing campaign does not justify harassment of its audience. **Child safeguarding concerns — MINORS.**
 
@@ -805,7 +805,7 @@ The investigation is managed as a research and software delivery initiative. The
 | Initiative | An overarching outcome spanning several workstreams | HUNTtheTRUTH: investigate and publish the historical source record and its propagation |
 | Epic | A coherent, sizeable body of work delivering a capability or research outcome | Influencer cross-examination; technical SEO; information provenance |
 | Spike | A time-bounded research or technical investigation intended to reduce uncertainty and produce findings or a decision | Historical source chronology; search/AI retrieval behaviour; sitemap-processing diagnosis |
-| Story | A user-facing outcome with testable acceptance criteria | As a reader, I can filter the evidence matrix by creator and finding and reach the individual audit |
+| Story | A user-facing outcome with testable acceptance criteria | As a reader, I can filter the evidence matrix by influencer and finding and reach the individual audit |
 | Task | A defined unit of research, documentation or engineering work | Add a primary-source pillar, register a video, or implement a research route |
 | Subtask | A smaller implementation step belonging to a parent work item | Add the page data, internal links, and corresponding navigation |
 | Bug / defect | A reproducible deviation from intended behaviour or accepted requirements | Broken evidence anchor, incorrect canonical URL, misleading version attribution |
@@ -878,7 +878,7 @@ The investigation is managed as a research and software delivery initiative. The
 | Workstream | Delivered | Remaining work |
 | --- | --- | --- |
 | Historical evidence | Eight shared pillars, six-revision viewer, 14 provenance cards and versioned source archive | — |
-| Influencer audit | 18 video routes, five consolidated creator routes, evidence index, filterable matrix and shareable findings | — |
+| Influencer audit | 18 video routes, five consolidated influencer routes, evidence index, filterable matrix and shareable findings | — |
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; Google AI, Claude, Gemini and ChatGPT evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
 | Website engineering | 264 canonical URLs and 205 JavaScript tests in the validated 20 December build; 15 further skin routes in v1.9.0; shared layouts, social previews, local search and optimised media | Representative rendered accessibility and performance checks |
@@ -912,12 +912,12 @@ The website uses Astro, TypeScript and Markdown, with GitHub Actions publishing 
 | `src/pages/seraphine-lore-misinformation-investigation.md` | Central investigation and timestamped evidence sections |
 | `src/data/research.ts` | Dedicated research articles and structured source comparisons |
 | `src/data/videos.json` | Centralised video titles, dates, routes, engagement figures and source-section references |
-| `scripts/generate-influencer-pages.mjs` | Generates individual video articles, the YouTube evidence index and consolidated creator articles |
+| `scripts/generate-influencer-pages.mjs` | Generates individual video articles, the YouTube evidence index and consolidated influencer articles |
 | `src/components/DreamsongEvidence.astro` | Shared eight-pillar historical evidence, using the existing research data |
-| `src/components/BiographyRevisionViewer.astro` | Interactive six-change word-level comparison and creator coverage |
+| `src/components/BiographyRevisionViewer.astro` | Interactive six-change word-level comparison and influencer coverage |
 | `src/components/SourceProvenance.astro` | Reusable primary-source cards and stable source anchors |
 | `src/data/provenance.ts` | Central source provenance registry |
-| `src/components/InfluencerEvidenceMatrix.astro` | Interactive video-by-evidence comparison with creator and finding filters |
+| `src/components/InfluencerEvidenceMatrix.astro` | Interactive video-by-evidence comparison with influencer and finding filters |
 | `src/pages/[slug].astro` | Static generation of structured research articles, including existing video pages |
 | `public/robots.txt` | Crawler access and canonical sitemap discovery |
 | `src/layouts/` | Shared research layouts, navigation, breadcrumbs and structured data |
@@ -930,7 +930,7 @@ The website uses Astro, TypeScript and Markdown, with GitHub Actions publishing 
 | `src/pages/achievements.astro` | Dated engineering and research milestone index |
 | `astro.config.mjs` | Site configuration, external reusable stylesheets, sitemap integration and legacy redirects |
 
-Individual video URLs use the creator name and descriptive video title in kebab-case. The YouTube evidence index serves as the logical parent of every video examination. Existing dedicated research pages retain their established routes.
+Individual video URLs use the influencer name and descriptive video title in kebab-case. The YouTube evidence index serves as the logical parent of every video examination. Existing dedicated research pages retain their established routes.
 
 The site uses canonical URLs, XML sitemaps, Article and CollectionPage structured data, breadcrumb navigation, Open Graph metadata and individual social previews to improve discovery of the evidence and its primary-source context.
 

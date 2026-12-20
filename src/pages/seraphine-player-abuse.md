@@ -47,7 +47,7 @@ What makes these accounts significant is the mechanism: the dispute begins with 
 
 ## 2. The missing year: 2021
 
-The original register contained a prominent creator acknowledgement from June 2021, but no separate dated Reddit account in its player table for that year. Two newly retrieved discussions fill this chronological gap.
+The original register contained a prominent influencer acknowledgement from June 2021, but no separate dated Reddit account in its player table for that year. Two newly retrieved discussions fill this chronological gap.
 
 On [19 January 2021](https://www.reddit.com/r/SeraphineMains/comments/l0na80/), a normal-draft player describes preselecting Seraphine as support, an allied ban and a series of personal insults, including disability-related language. Whatever disagreement existed about the pick, its merits could not justify the personal abuse described.
 
@@ -138,7 +138,7 @@ The [Champion Insights omission matrix](/seraphine-sociopath/) and [character as
 
 The archive preserves two particularly important acknowledgements: [TBSkyen's June 2021 discussion](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) describes frequent slurs and violent insults in comments he received; [NickyBoi's January 2022 thread](https://x.com/NickyBoiYT/status/1478992366577012736) acknowledges his concern that he had contributed to the hate cycle and calls for players to be left alone. The October 2026 Craisze retrospective also condemns fandom hostility. Despite their public condemnations of abuse, the examined coverage contains inaccurate or incomplete lore interpretations.
 
-The 6 September 2024 player's attribution of hostility to prominent YouTubers is a first-hand account of their own experience combined with their explanation of its cause. The project can criticise omissions and document amplification without assigning particular anonymous teammates' behaviour to a specific creator.
+The 6 September 2024 player's attribution of hostility to prominent YouTubers is a first-hand account of their own experience combined with their explanation of its cause. The project can criticise omissions and document amplification without assigning particular anonymous teammates' behaviour to a specific influencer.
 
  
 

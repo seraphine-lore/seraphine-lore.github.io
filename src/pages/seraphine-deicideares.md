@@ -169,7 +169,7 @@ The counts are captured at different times for different posts; the rounded tota
 
 **ARGUMENTUM AD POPULUM.** Popularity does not establish factual accuracy. My editorial criticism is that the same standard of primary-source verification should apply to commentary regardless of the champion involved or the size of its audience.
 
-This case concerns @deicideares's public statements and correction chronology. It does not attribute the 18-video sample, documented player abuse or other creators' admissions to him.
+This case concerns @deicideares's public statements and correction chronology. It does not attribute the 18-video sample, documented player abuse or other influencers' admissions to him.
 
 ## Source records and related examinations
 

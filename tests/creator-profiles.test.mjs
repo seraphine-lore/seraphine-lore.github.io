@@ -8,7 +8,7 @@ const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8'
 const videos = JSON.parse(read('src/data/videos.json'));
 const creators = ["necrit","tbskyen","skooch","nickyboi","proguides","craisze","deicideares"];
 
-test('seven creator profiles retain discoverable evidence links and specific metadata', () => {
+test('seven influencer profiles retain discoverable evidence links and specific metadata', () => {
   const entries = researchGroups.flatMap(group => group.entries.map(entry => entry[0]));
   for (const slug of creators) {
     const page = read('src/pages/' + slug + '.md');
@@ -20,6 +20,9 @@ test('seven creator profiles retain discoverable evidence links and specific met
     const desc = JSON.parse(page.match(/^description: (.+)$/m)[1]);
     assert.deepEqual(searchMetadata('/' + slug + '/', title, desc), { title, description: desc });
     assert.ok(desc.length <= 160, slug);
+    assert.match(title, /\binfluencer\b/i, slug);
+    assert.match(desc, /\binfluencer\b/i, slug);
+    assert.match(page, /^h1: .*influencer profile/m, slug);
     const rows = videos.filter(v => v.creatorSlugs.includes(slug) || (slug === 'craisze' && v.creator === 'Craisze'));
     for (const v of rows) {
       assert.ok(page.includes('(/' + v.slug + '/)'), v.slug);

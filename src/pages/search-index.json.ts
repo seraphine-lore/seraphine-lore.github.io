@@ -13,6 +13,7 @@ const markdown = import.meta.glob<string>('./*.md', { query: '?raw', import: 'de
 const markdownModules = import.meta.glob<MarkdownInstance<Record<string, unknown>>>('./*.md', { eager: true });
 const registry = registeredAnchors as Record<string, { heading: string; occurrence: number; id: string; legacy: number }[]>;
 const videoSlugs = new Set(videos.map(v => v.slug));
+const influencerProfiles = new Set(['necrit','tbskyen','skooch','nickyboi','proguides','craisze','deicideares']);
 
 function plain(value: string) {
   return value.replace(/<[^>]+>/g, ' ')
@@ -49,7 +50,7 @@ export async function GET() {
     const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
     const frontmatter = match?.[1] ?? '';
     const title = field(frontmatter, 'h1') || field(frontmatter, 'title') || slug.replace(/-/g, ' ');
-    const kind = videoSlugs.has(slug) ? 'Video audit' : slug === 'seraphine-youtube' ? 'Video index' : 'Research article';
+    const kind = videoSlugs.has(slug) ? 'Video audit' : slug === 'seraphine-youtube' ? 'Video index' : influencerProfiles.has(slug) ? 'Influencer profile' : 'Research article';
     const body = match ? raw.slice(match[0].length) : raw;
     add(title, '', kind, '/' + slug + '/', field(frontmatter, 'description') + ' ' + body);
     const module = markdownModules[path];

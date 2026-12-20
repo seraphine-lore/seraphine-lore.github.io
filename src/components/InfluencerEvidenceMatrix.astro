@@ -45,8 +45,8 @@ const creators = [...new Set(videos.map((video) => video.creator))];
   <h2>Interactive influencer evidence matrix — eight primary-source pillars</h2>
   <p>Compare all 18 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. Uncited sources and verified omissions have separate classifications. Unknown cells remain open for review; source availability is assessed by publication date. Nine videos predate the champion theme. Four later videos omit it from their saved spoken transcripts; five later examinations contain no documented citation.</p>
   <div class="matrix-controls">
-    <label>Creator
-      <select data-matrix-creator><option value="">All creators</option>{creators.map((creator) => <option value={creator}>{creator}</option>)}</select>
+    <label>Influencer
+      <select data-matrix-creator><option value="">All influencers</option>{creators.map((creator) => <option value={creator}>{creator}</option>)}</select>
     </label>
     <label>Finding
       <select data-matrix-finding><option value="">All findings</option>{Object.entries(labels).map(([key, label]) => <option value={key}>{label}</option>)}</select>
