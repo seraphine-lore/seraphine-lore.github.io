@@ -75,7 +75,7 @@ const instagramDimensions = await publicImageDimensions('OSINT/community-culture
 )}
 {!SHOW_LEGACY_RED_NOTICE && (
 <details class="recommended-context" lang="en-GB">
-  <summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES</span><span class="context-show">Show context</span><span class="context-hide">Hide context</span></summary>
+  <summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<small class="context-topics">(SEO, AI, SEXUAL HARASSMENT, MISOGYNY &amp; CHILD SAFETY)</small></span><span class="context-show">Show context</span><span class="context-hide">Hide context</span></summary>
   <div class="context-content">
     <section class="technical-context" aria-label="Nuclear judgement — Wikipedia rollback and six years of SEO damage">
       <h2>20 DECEMBER 2026 — FACTUAL FIXES UNDONE AGAIN</h2>
@@ -119,6 +119,7 @@ const instagramDimensions = await publicImageDimensions('OSINT/community-culture
   .recommended-context > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 48px; padding: .65rem 1rem; background: #8b202c; color: #fff; cursor: pointer; font-size: .85rem; font-weight: 700; border-bottom: 1px solid var(--gold); list-style: none; }
   .recommended-context > summary::-webkit-details-marker { display: none; }
   .recommended-context > summary > span:first-child { flex: 1; min-width: 0; line-height: 1.4; }
+  .recommended-context .context-topics { display: block; margin-top: .2rem; font-size: .8em; line-height: 1.35; font-weight: 600; }
   .recommended-context :is(.context-show,.context-hide) { flex: 0 0 auto; white-space: nowrap; font-size: .8rem; }
   @media (max-width: 480px) {
     .recommended-context > summary { padding-inline: .8rem; gap: .5rem; font-size: .8rem; }

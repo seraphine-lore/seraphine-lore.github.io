@@ -45,6 +45,7 @@ test('technical SEO context and original MGS2 viewing share a collapsed toggle; 
   assert.match(archived, /ChildhoodDreams/);
   assert.match(archived, /culture-exhibits/);
   assert.match(visible, /SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES/);
+  assert.match(visible, /\(SEO, AI, SEXUAL HARASSMENT, MISOGYNY &amp; CHILD SAFETY\)/);
   assert.match(visible, /1 DECEMBER 2026 — FACTUAL FIXES UNDONE/);
   assert.match(visible, /seraphine-wikipedia-lore-corrections-rollback\//);
   assert.match(visible, /oldid=1388979310/);

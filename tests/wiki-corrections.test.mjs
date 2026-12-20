@@ -35,5 +35,5 @@ test('official League Wiki historical lore corrections have both permanent diff 
  assert.match(article,/10 sources/);
  assert.ok(article.includes('3146159'));
  assert.ok(article.includes('exact audio revision IDs'));
- assert.match(read('src/components/InvestigationUpdate.astro').toString(),/<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<\/span>/);
+ assert.match(read('src/components/InvestigationUpdate.astro').toString(),/<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<small class="context-topics">\(SEO, AI, SEXUAL HARASSMENT, MISOGYNY &amp; CHILD SAFETY\)<\/small><\/span>/);
 });

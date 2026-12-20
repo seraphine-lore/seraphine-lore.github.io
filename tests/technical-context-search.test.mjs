@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 const read = p => readFileSync(new URL('../'+p, import.meta.url), 'utf8');
 test('technical context leads the existing toggle without losing MGS2 viewing', () => {
  const active = read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
- assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<\/span>/);
+ assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<small class="context-topics">\(SEO, AI, SEXUAL HARASSMENT, MISOGYNY &amp; CHILD SAFETY\)<\/small><\/span>/);
  assert.doesNotMatch(active, /RECOMMENDED BACKGROUND CONTEXT — MGS2/);
  for(const marker of ['1 DECEMBER 2026 — FACTUAL FIXES UNDONE','seraphine-wikipedia-lore-corrections-rollback/','1388979310','15 hours and 56 minutes','1329750868','h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500','Universe:The_Starry-Eyed_Songstress#Change_log','Seraphine/Audio#Trivia','seraphine-wiki-corrections/','3,831 bytes','seraphine-ai-misinformation/','seraphine-seo/','Metal Gear Solid 2: Sons of Liberty','seraphine-wikipedia-kung-fu-man/','AI-fuelled misinformation','youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1']) assert.ok(active.includes(marker),marker);
  assert.ok(active.indexOf('1 DECEMBER 2026 — FACTUAL FIXES UNDONE') < active.indexOf('Metal Gear Solid 2: Sons of Liberty'));
@@ -29,7 +29,7 @@ test('Wikipedia rollback distinguishes factual corrections, dated rollback and s
 
 test('active notice names the factual errors and missing primary sources without changing the toggle label', () => {
  const active=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
- assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<\/span>/);
+ assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<small class="context-topics">\(SEO, AI, SEXUAL HARASSMENT, MISOGYNY &amp; CHILD SAFETY\)<\/small><\/span>/);
  for(const marker of ['SIX YEARS AFTER RELEASE — BASIC FACTUAL ERRORS STILL PRESENT','12 November 2020','13 November 2020','Michele Panu','Jasmine Clarke','Lexie Liu','REMOVED — OFFICIAL RIOT SOURCES: CHAMPION INSIGHTS (12 OCTOBER 2020) AND DREAMSONG (2016)','18 influencer cross-examinations','Kung Fu Man','Rayla Heide','red-post-collection-taliyah-shurima.html','seraphine-wikipedia-lore-corrections-rollback/']) assert.ok(active.includes(marker),marker);
 });
 
@@ -41,7 +41,7 @@ test('source-filter investigation preserves capture provenance and distinguishes
  assert.ok(read('src/pages/seraphine-wikipedia-lore-corrections-rollback.md').includes('/seraphine-wikipedia-source-filtering-and-editorial-bias/'));
  const active=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
  assert.ok(active.includes('seraphine-wikipedia-source-filtering-and-editorial-bias/'));
- assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<\/span>/);
+ assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<small class="context-topics">\(SEO, AI, SEXUAL HARASSMENT, MISOGYNY &amp; CHILD SAFETY\)<\/small><\/span>/);
 });
 
 test('second rollback leads the existing notice with exact history and positive reception evidence', () => {
