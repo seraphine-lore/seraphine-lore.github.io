@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — ARAM Mayhem, TFT, Arena and URF guides
+
+- Add four dedicated mode/game guides: ARAM Mayhem patch 26.24, Arena patch 26.24, TFT Set 19 patch 19.2 and the archived ARURF 26.4 build.
+- Document Mayhem augment results and balance, Arena placement and duo choices, TFT unlock and Superstar progression with current mid-patch balance changes, and URF's historical rules and inactive queue status.
+- Integrate topic-first metadata, the research directory, character profile, gameplay hub and English footer. Preserve standard ARAM and Summoner's Rift guides, and distinguish provider samples and game systems.
+- Add route, metadata, cross-link, patch and historical status regression tests. No dependency or release version changes.
+
 ## 2026-12-20 (UTC+8) — Priority Mid, APC, abilities, music and gameplay guides
 
 - Expand the existing Mid and APC guides with complete builds, rune pages, matchup plans, role-specific lane decisions and dated 20 December Emerald+ observations: 931 Mid games (47.3%) and 3,347 APC games (50.8%).

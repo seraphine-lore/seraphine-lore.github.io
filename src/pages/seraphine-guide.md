@@ -130,6 +130,8 @@ Watch [original and modern instructional gameplay](/seraphine-gameplay-videos/) 
 
 ## Explore every gameplay guide
 
+**Other modes and games:** [ARAM Mayhem builds and augments](/seraphine-aram-mayhem/) · [Arena builds and duo partners](/seraphine-arena/) · [URF and ARURF archive](/seraphine-urf/) · [TFT Set 19 unlock and reroll comps](/seraphine-tft/).
+
 **Learn the champion:** [Beginner guide](/seraphine-beginner-guide/) · [Kit and mechanics](/seraphine-kit/) · [Stage Presence — passive](/seraphine-passive/) · [Encore — ultimate](/seraphine-ultimate/) · [Surround Sound — healing](/seraphine-healing/) · [Ability combos](/seraphine-combos/) · [Practical tips](/seraphine-tips/).
 
 **Prepare your build:** [Builds by role](/seraphine-build/) · [Items and situational purchases](/seraphine-items/) · [Runes](/seraphine-runes/) · [Skill order](/seraphine-skill-order/) · [Rylai’s Crystal Scepter](/seraphine-rylais/).

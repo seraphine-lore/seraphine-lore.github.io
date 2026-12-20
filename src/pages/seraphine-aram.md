@@ -96,6 +96,8 @@ Stage Presence casts every third basic ability twice. Plan the next Echo before 
 
 ### Standard ARAM versus ARAM: Mayhem
 
+[Seraphine ARAM Mayhem — dedicated patch 26.24 build and augment guide](/seraphine-aram-mayhem/).
+
 Standard ARAM and ARAM: Mayhem are separate modes. The rune, item and match statistics above refer to standard Howling Abyss games. In Mayhem, choose augments according to the build you can actually complete; do not interpret the standard ARAM sample as a Mayhem win rate.
 
 [PC support build](/seraphine-support/) · [Full ranked build](/seraphine-build/) · [Counters](/seraphine-counters/) · [Rune guide](/seraphine-runes/)

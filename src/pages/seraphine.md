@@ -43,7 +43,7 @@ Her design combines musical magic, emotional sensitivity and the desire to conne
 | Official difficulty | Low |
 | Historical age | 17 in 996 AN, as attributed to Riot Reav3 by [League Wiki](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia) |
 | Associated music | Solo recordings, K/DA MORE and the official champion theme |
-| Other games | Wild Rift, Legends of Runeterra, Riftbound |
+| Other games | Wild Rift, Legends of Runeterra, Riftbound, Teamfight Tactics |
 
 The age reference belongs to the historical Runeterra chronology; Riot's public champion profile does not specify a numerical age. The K/DA persona and the real singers behind the recordings are distinct. [Seraphine age, birth year and chronology](/seraphine-age/).
 
@@ -108,6 +108,8 @@ Read [K/DA Seraphine](/seraphine-kda/), [@seradotwav's original campaign](/serap
 
 ## Seraphine abilities and gameplay
 
+**Alternative PC modes:** [ARAM Mayhem](/seraphine-aram-mayhem/) · [Arena](/seraphine-arena/) · [URF and ARURF archive](/seraphine-urf/).
+
 **Playing on mobile?** Explore [Seraphine Wild Rift](/seraphine-wild-rift/), [mobile builds](/seraphine-wild-rift-build/), [items](/seraphine-wild-rift-items/), [runes](/seraphine-wild-rift-runes/) and the [Wild Rift gameplay guide](/seraphine-wild-rift-guide/).
 
 **Want to play Seraphine?** Start with our [complete gameplay guide](/seraphine-guide/), [kit](/seraphine-kit/), [builds by role](/seraphine-build/), [items](/seraphine-items/), [runes](/seraphine-runes/), [tips](/seraphine-tips/) and [combos](/seraphine-combos/). Explore [mid](/seraphine-mid/), [APC](/seraphine-apc/), [support](/seraphine-support/) and [Seraphine vs Sona](/seraphine-vs-sona/). Every gameplay guide compares patch 26.24 with the first three months (29 October 2020–29 January 2021). See [gameplay patch history](/seraphine-patch-history/).
@@ -135,6 +137,8 @@ K/DA ALL OUT's three forms belong to one Ultimate skin product. Legendary design
 For dates, skin prices, the PC and Wild Rift catalogues and individual characterisation, see [all Seraphine skins](/seraphine-skins/). The [official champion profile](https://www.leagueoflegends.com/en-us/champions/seraphine/) and [League Wiki cosmetics catalogue](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics) provide visual and catalogue references. Prices and availability can change.
 
 ## Seraphine in Wild Rift, Legends of Runeterra and Riftbound
+
+**Teamfight Tactics:** Set 19: Prismatic Tour gives Seraphine a unique Indie trait that progresses to Rising Star and Superstar as you three-star champions. Read the [TFT Set 19 unlock, items and reroll guide](/seraphine-tft/).
 
 **Wild Rift:** Riot included Seraphine in its October 2020 mobile launch campaign. The mobile champion shares her musical gameplay identity, but balance values and cosmetics have their own catalogue. See [Seraphine in Wild Rift](/seraphine-wild-rift/) and the [official Wild Rift champion profile](https://wildrift.leagueoflegends.com/en-us/champions/seraphine/).
 

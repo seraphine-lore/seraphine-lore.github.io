@@ -210,6 +210,12 @@ export const researchGroups = [
     ["seraphine-gameplay-videos", "Gameplay videos and screenshots"],
     ["seraphine-gameplay-statistics", "Historical gameplay statistics"]
   ] },
+  { title: 'Alternative game modes and Teamfight Tactics', id: 'game-modes', entries: [
+    ['seraphine-aram-mayhem', 'Seraphine ARAM Mayhem — builds and augments'],
+    ['seraphine-tft', 'Seraphine TFT — Set 19 unlock, items and comps'],
+    ['seraphine-arena', 'Seraphine Arena — builds, augments and duos'],
+    ['seraphine-urf', 'Seraphine URF & ARURF — historical build archive']
+  ] },
   { title: 'Wild Rift — mobile gameplay and historical archive', id: 'wild-rift', entries: [
     ['seraphine-wild-rift','Wild Rift character and launch guide'],
     ["seraphine-wild-rift-guide","Wild Rift gameplay guide"],
@@ -239,7 +245,7 @@ export const researchGroups = [
 ];
 
 export const englishPrimarySlugs = ['seraphine-player-abuse', 'seraphine-youtube', 'seraphine-lore-misinformation-six-years-later', 'seraphine-lore-misinformation-investigation'];
-export const footerGroupOrder = ['human-impact', 'misinformation', 'corrections', 'lore', 'evidence', 'music', 'gameplay', 'wild-rift'];
+export const footerGroupOrder = ['human-impact', 'misinformation', 'corrections', 'lore', 'evidence', 'music', 'gameplay', 'game-modes', 'wild-rift'];
 export const comparisonLabel = priorityLabels['en-GB'][prioritySlugs.indexOf('seraphine-vs-2xko')];
 export const influencerEvidenceLabel = priorityLabels['en-GB'][prioritySlugs.indexOf('seraphine-youtube')];
 
