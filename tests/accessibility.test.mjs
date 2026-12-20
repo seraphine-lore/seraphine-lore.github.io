@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
+import { investigationLinkTarget } from '../src/lib/investigation-link-target.mjs';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 const layouts = readdirSync(new URL('../src/layouts/', import.meta.url)).filter(n => n.endsWith('.astro')).map(n => [n,read('src/layouts/'+n)]).filter(([,s])=>s.includes('<title>'));
 test('all document layouts expose a native same-page skip link before the notice and a focusable main landmark',()=>{
@@ -11,8 +12,16 @@ test('all document layouts expose a native same-page skip link before the notice
   assert.doesNotMatch(s,/data-skip-to|class="skip-link"[^>]*target=/,name);
  }
 });
-test('link normalisation keeps same-origin navigation in the same tab',()=>{
- assert.match(read('src/components/AllLinksNewTab.astro'),/destination\.origin === window\.location\.origin \? '_self' : '_blank'/);
+test('investigation evidence links open separately while normal internal navigation stays in the same tab',()=>{
+ const origin='https://seraphine-lore.github.io';
+ const source='/seraphine-lore-misinformation-investigation/';
+ const target=(href,path=source,inside=true)=>investigationLinkTarget(new URL(href,origin+source),origin,path,inside);
+ for(const href of ['/seraphine-necrit/','/seraphine-spideraxe30/','/seraphine-wiki-corrections/','/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/','/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/'])assert.equal(target(href),'_blank',href);
+ for(const href of ['#main','#report-contents','/','/seraphine-original-lore/'])assert.equal(target(href),'_self',href);
+ assert.equal(target('/seraphine-necrit/','/',true),'_self');
+ assert.equal(target('/seraphine-necrit/',source,false),'_self');
+ assert.equal(target('https://www.youtube.com/watch?v=example'),'_blank');
+ assert.match(read('src/components/AllLinksNewTab.astro'),/investigationLinkTarget\(destination, window\.location\.origin, window\.location\.pathname/);
 });
 test('primary navigation, language selector, search and soundtrack controls have 44px targets',()=>{
  assert.match(read('src/styles/global.css'),/\.topnav a \{[^}]*min-height:44px/);

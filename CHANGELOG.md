@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Main investigation editorial findings and evidence navigation
+
+- Front-load the documented source omissions and the investigator's judgement of audience manipulation; sharpen the NickyBoi, TBSkyen, Necrit, AI and wiki findings with the existing evidence and timestamps.
+- Foreground Spideraxe30's historical revision record, the unsupported “ignorant rather than complicit” wording and the CTO's zero-to-ten historical lore source corrections. Retain the historical attribution limitation and both permanent correction revisions.
+- Link creator names to their investigations or relevant video examinations. Open these evidence cross-references in new tabs from the main investigation while preserving ordinary internal navigation and existing section anchors.
+- Preserve original block quotations, exhibits, article headings, routes and metadata. Add targeted link-behaviour regression coverage.
+
 ## 2026-12-20 (UTC+8) — v1.9.8: Mixpanel click autocapture
 
 - Enable anonymous click autocapture and allow page coordinates and viewport dimensions for aggregate heatmap data.

@@ -1,5 +1,6 @@
-<!-- Internal navigation uses the current tab; external HTTP(S) links retain new tabs. -->
+<!-- Internal navigation uses the current tab, except investigation evidence cross-references; external HTTP(S) links retain new tabs. -->
 <script>
+  import { investigationLinkTarget } from '../lib/investigation-link-target.mjs';
   const linkSelector = 'a[href], area[href]';
 
   const prepareLink = (link: Element) => {
@@ -9,7 +10,7 @@
     let destination: URL;
     try { destination = new URL(raw, document.baseURI); } catch { return; }
     if (!['http:', 'https:'].includes(destination.protocol)) return;
-    const target = destination.origin === window.location.origin ? '_self' : '_blank';
+    const target = investigationLinkTarget(destination, window.location.origin, window.location.pathname, Boolean(link.closest('.report-body')));
     if (link.getAttribute('target') !== target) link.setAttribute('target', target);
     if (target === '_self') return;
     const rel = new Set((link.getAttribute('rel') ?? '').split(/\s+/).filter(Boolean));
