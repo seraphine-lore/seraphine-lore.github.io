@@ -4,10 +4,10 @@ import { readFileSync } from 'node:fs';
 const read = p => readFileSync(new URL('../'+p, import.meta.url), 'utf8');
 test('technical context leads the existing toggle without losing MGS2 viewing', () => {
  const active = read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
- assert.match(active, /<summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES<\/span>/);
+ assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<\/span>/);
  assert.doesNotMatch(active, /RECOMMENDED BACKGROUND CONTEXT — MGS2/);
- for(const marker of ['1 DECEMBER 2026 — WIKIPEDIA ROLLED BACK 34,637 BYTES','seraphine-wikipedia-rollback/','1388979310','15 hours and 56 minutes','1329750868','h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500','Universe:The_Starry-Eyed_Songstress#Change_log','Seraphine/Audio#Trivia','seraphine-wiki-corrections/','3,831 bytes','seraphine-ai-misinformation/','seraphine-seo/','Metal Gear Solid 2: Sons of Liberty','Recommended viewing for understanding this investigation’s examination','youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1']) assert.ok(active.includes(marker),marker);
- assert.ok(active.indexOf('1 DECEMBER 2026 — WIKIPEDIA ROLLED BACK 34,637 BYTES') < active.indexOf('Metal Gear Solid 2: Sons of Liberty'));
+ for(const marker of ['1 DECEMBER 2026 — FACTUAL FIXES UNDONE','seraphine-wikipedia-lore-corrections-rollback/','1388979310','15 hours and 56 minutes','1329750868','h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500','Universe:The_Starry-Eyed_Songstress#Change_log','Seraphine/Audio#Trivia','seraphine-wiki-corrections/','3,831 bytes','seraphine-ai-misinformation/','seraphine-seo/','Metal Gear Solid 2: Sons of Liberty','seraphine-wikipedia-kung-fu-man/','AI-fuelled misinformation','youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1']) assert.ok(active.includes(marker),marker);
+ assert.ok(active.indexOf('1 DECEMBER 2026 — FACTUAL FIXES UNDONE') < active.indexOf('Metal Gear Solid 2: Sons of Liberty'));
 });
 test('search label remains accessible but does not occupy visual layout', () => {
  const search=read('src/components/SiteSearch.astro');
@@ -20,7 +20,7 @@ test('search label remains accessible but does not occupy visual layout', () => 
 });
 
 test('Wikipedia rollback distinguishes factual corrections, dated rollback and separate talk-page action', () => {
- const page=read('src/pages/seraphine-wikipedia-rollback.md');
+ const page=read('src/pages/seraphine-wikipedia-lore-corrections-rollback.md');
  for(const marker of ['34,637 bytes','1 December 2026','15 hours and 56 minutes','1388979310','1386546861','1389420663','Michele Panu','Inven Global','claimant','lost opportunity','META-SATIRE']) assert.ok(page.toLowerCase().includes(marker.toLowerCase()),marker);
  const banner=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
  assert.doesNotMatch(banner,/Correcting a reference does not automatically/);
@@ -29,25 +29,25 @@ test('Wikipedia rollback distinguishes factual corrections, dated rollback and s
 
 test('active notice names the factual errors and missing primary sources without changing the toggle label', () => {
  const active=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
- assert.match(active, /<summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES<\/span>/);
- for(const marker of ['SIX YEARS AFTER RELEASE — BASIC FACTUAL ERRORS STILL PRESENT','12 November 2020','13 November 2020','Michele Panu','Jasmine Clarke','Lexie Liu','REMOVED — OFFICIAL RIOT SOURCES: CHAMPION INSIGHTS (12 OCTOBER 2020) AND DREAMSONG (2016)','18 influencer cross-examinations','Kung Fu Man','Rayla Heide','red-post-collection-taliyah-shurima.html','seraphine-wikipedia-rollback/']) assert.ok(active.includes(marker),marker);
+ assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<\/span>/);
+ for(const marker of ['SIX YEARS AFTER RELEASE — BASIC FACTUAL ERRORS STILL PRESENT','12 November 2020','13 November 2020','Michele Panu','Jasmine Clarke','Lexie Liu','REMOVED — OFFICIAL RIOT SOURCES: CHAMPION INSIGHTS (12 OCTOBER 2020) AND DREAMSONG (2016)','18 influencer cross-examinations','Kung Fu Man','Rayla Heide','red-post-collection-taliyah-shurima.html','seraphine-wikipedia-lore-corrections-rollback/']) assert.ok(active.includes(marker),marker);
 });
 
 test('source-filter investigation preserves capture provenance and distinguishes a warning from a final rejection', () => {
- const page=read('src/pages/seraphine-wikipedia-source-filter.md');
+ const page=read('src/pages/seraphine-wikipedia-source-filtering-and-editorial-bias.md');
  const log=read('public/OSINT/Wikipedia/2026-12-20-source-filter-warning.md');
  for(const marker of ['Error, edit not published','9 October 2020','12 October 2020','15 October 2020','Clan Ferros','did not identify which URL','repository']) { if(marker==='repository') assert.ok(log.includes(marker)); else assert.ok(page.includes(marker),marker); }
  assert.ok(log.includes('a0554097e03dfe1375d6439871d64a5c2f846905d12430f94ca90a20b2f39005'));
- assert.ok(read('src/pages/seraphine-wikipedia-rollback.md').includes('/seraphine-wikipedia-source-filter/'));
+ assert.ok(read('src/pages/seraphine-wikipedia-lore-corrections-rollback.md').includes('/seraphine-wikipedia-source-filtering-and-editorial-bias/'));
  const active=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
- assert.ok(active.includes('seraphine-wikipedia-source-filter/'));
- assert.match(active, /<summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES<\/span>/);
+ assert.ok(active.includes('seraphine-wikipedia-source-filtering-and-editorial-bias/'));
+ assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<\/span>/);
 });
 
 test('second rollback leads the existing notice with exact history and positive reception evidence', () => {
  const active=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
- for(const marker of ['20 DECEMBER 2026 — SECOND WIKIPEDIA ROLLBACK: 3,339 BYTES UNDONE','1392502911','3 HOURS AND 11 MINUTES LATER','rv unreliable sources','79.7% POSITIVE','11,000 likes vs 2,800 dislikes','2026-12-20-second-wikipedia-rollback.md']) assert.ok(active.includes(marker),marker);
- assert.ok(active.indexOf('20 DECEMBER 2026 — SECOND WIKIPEDIA ROLLBACK') < active.indexOf('1 DECEMBER 2026 — WIKIPEDIA ROLLED BACK'));
+ for(const marker of ['20 DECEMBER 2026 — FACTUAL FIXES UNDONE AGAIN','1392502911','3 HOURS AND 11 MINUTES LATER','rv unreliable sources','79.7% POSITIVE','11,000 likes vs 2,800 dislikes','2026-12-20-second-wikipedia-rollback.md']) assert.ok(active.includes(marker),marker);
+ assert.ok(active.indexOf('20 DECEMBER 2026 — FACTUAL FIXES UNDONE AGAIN') < active.indexOf('1 DECEMBER 2026 — FACTUAL FIXES UNDONE'));
  const record=read('public/OSINT/Wikipedia/2026-12-20-second-wikipedia-rollback.md');
  assert.ok(record.includes('1d6aad4a31739bccb8e5f9ccabbb4a2b3977d3721a12f733a4d1821ea73be5ed'));
  assert.ok(record.includes('3 hours and 11 minutes'));

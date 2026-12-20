@@ -14,7 +14,7 @@ This case study concerns the public edits to Wikipedia's *Seraphine (League of L
 
 **WHICH SOURCES, SPECIFICALLY? WHICH STATEMENTS DO THEY FAIL TO SUPPORT?**
 
-[Article revision history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history) · [Original Talk-page topic](https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500) · [Main rollback investigation](/seraphine-wikipedia-rollback/).
+[Article revision history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history) · [Original Talk-page topic](https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500) · [Main rollback investigation](/seraphine-wikipedia-lore-corrections-rollback/).
 
 ## Chronology — November to December 2026
 
@@ -78,7 +78,7 @@ The elapsed interval was **33 minutes**. This was a Talk-page discussion removal
 
 A separate edit-preview capture displays “Error, edit not published.” Wikipedia's automated filter identified a blogging or web-hosting reference and provided a further publication option. The warning does not identify the specific URL. There is no basis in that capture for attributing the filter to the editor responsible for the rollbacks.
 
-[Source-filter investigation](/seraphine-wikipedia-source-filter/) · [Original warning record and checksum](/OSINT/Wikipedia/2026-12-20-source-filter-warning.md).
+[Source-filter investigation](/seraphine-wikipedia-source-filtering-and-editorial-bias/) · [Original warning record and checksum](/OSINT/Wikipedia/2026-12-20-source-filter-warning.md).
 
 ## 20 December — 3,339 bytes removed AGAIN
 
@@ -127,7 +127,7 @@ Both figures are from the same Arena Esports article dated 6 November 2020. Its 
 
 The source dispute also concerns the difference between attributed media criticism and fictional canon. [Vice's 15 October 2020 commentary](https://www.vice.com/en/article/league-of-legends-fake-anime-pop-star-is-sad-tweeting-about-genocide/) discussed Seraphine as benefiting from genocide. The original [Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) places historical crystal harvesting and the resulting wealth with Clan Ferros. Riot's original developer article describes Seraphine's concern for the Brackern; her original voice-over refers to their ELEGY.
 
-A source's reputation does not transform its moral interpretation into an established event in the fictional canon. Criticism of her participation in Piltover's hextech economy is different from asserting that she killed the Brackern. [Full source-filter comparison](/seraphine-wikipedia-source-filter/) · [Clan Ferros historical evidence](/clan-ferros-genocide/).
+A source's reputation does not transform its moral interpretation into an established event in the fictional canon. Criticism of her participation in Piltover's hextech economy is different from asserting that she killed the Brackern. [Full source-filter comparison](/seraphine-wikipedia-source-filtering-and-editorial-bias/) · [Clan Ferros historical evidence](/clan-ferros-genocide/).
 
 ## 20–21 December — the published request for an explanation
 

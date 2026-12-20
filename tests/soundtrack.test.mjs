@@ -300,3 +300,10 @@ test('CTO statement ESCAPE choices and fallback use Metroid Prime 2 Escape', () 
   assert.ok(section.includes('data-embed-url={embedUrl}'));
   assert.equal((section.match(/href=\{videoUrl\}/g) || []).length, 3);
 });
+
+test('opening the technical context starts ESCAPE music through the existing activation handler', () => {
+  const source = readFileSync(new URL('../src/components/HomeSoundtrack.astro', import.meta.url), 'utf8');
+  assert.match(source, /document\.querySelectorAll<HTMLDetailsElement>\('details\.recommended-context'\)/);
+  assert.match(source, /details\.querySelector\('summary'\)\?\.addEventListener\('click', \(\) => \{\s*if \(!details\.open\) playSoundtrack\(\);/);
+  assert.match(source, /const playSoundtrack = \(\) => \{ void controller\.activate\(\); \}/);
+});

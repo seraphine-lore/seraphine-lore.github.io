@@ -53,6 +53,11 @@ const audioUrl = `${root}${soundtrackAssetPath()}`;
     });
     const playSoundtrack = () => { void controller.activate(); };
     choices.forEach(choice => choice.addEventListener('click', playSoundtrack));
+    document.querySelectorAll<HTMLDetailsElement>('details.recommended-context').forEach(details => {
+      details.querySelector('summary')?.addEventListener('click', () => {
+        if (!details.open) playSoundtrack();
+      });
+    });
     const openChannel = () => {
       if (!('BroadcastChannel' in window)) return;
       try {

@@ -11,7 +11,7 @@ This page documents our contributions to the League of Legends Wiki concerning S
 
 ## Wikipedia.org — December rollback
 
-[Main article rollback — 34,637 bytes removed](/seraphine-wikipedia-rollback/). This is separate from the League of Legends Wiki corrections documented below.
+[Main article rollback — 34,637 bytes removed](/seraphine-wikipedia-lore-corrections-rollback/). This is separate from the League of Legends Wiki corrections documented below.
 
 ## Audio trivia — before and after
 

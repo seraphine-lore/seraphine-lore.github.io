@@ -11,6 +11,8 @@ export default defineConfig({
   build: { inlineStylesheets: 'never' },
   integrations: [sitemap()],
   redirects: {
+    '/seraphine-wikipedia-rollback': '/seraphine-wikipedia-lore-corrections-rollback/',
+    '/seraphine-wikipedia-source-filter': '/seraphine-wikipedia-source-filtering-and-editorial-bias/',
     '/investigation': '/seraphine-lore-misinformation-investigation/',
     '/tbskyen-seraphine-hate-is-wildly-disproportionate': '/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/',
     '/tbskyen-seraphine-lore-makes-her-toothless': '/tbskyen-seraphines-lore-makes-her-toothless-part-2/',

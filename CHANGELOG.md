@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-21 (UTC+8) — Descriptive Wikipedia article URLs
+
+- Rename the rollback and source-filter articles to descriptive canonical routes; preserve redirects from both previous URLs and update internal navigation, search metadata and regression references.
+- Remove repetition and generic prose from the active notice; retain factual corrections, dated evidence, CTO judgement and MGS2 viewing, and link the December editorial case.
+
+
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 

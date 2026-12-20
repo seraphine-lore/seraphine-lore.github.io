@@ -57,7 +57,7 @@ This is a lost opportunity for the corrected information to propagate, not a mea
 
 ## 20 December 2026 — corrective submission interrupted by source filter
 
-An earlier attempt to publish corrective context and international positive reception encountered an automated source-platform warning. The subsequent revision 1392502911 appears in the later history screenshot; distinguish this warning from the second rollback. [Read the source-filter investigation](/seraphine-wikipedia-source-filter/), comparing Inven Global's positive reception evidence, Vice's genocide commentary and the original Riot sources.
+An earlier attempt to publish corrective context and international positive reception encountered an automated source-platform warning. The subsequent revision 1392502911 appears in the later history screenshot; distinguish this warning from the second rollback. [Read the source-filter investigation](/seraphine-wikipedia-source-filtering-and-editorial-bias/), comparing Inven Global's positive reception evidence, Vice's genocide commentary and the original Riot sources.
 
 ## 20 December 2026 — second article rollback
 

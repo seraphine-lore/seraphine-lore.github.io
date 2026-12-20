@@ -10,7 +10,7 @@ heroSubtitle: "20 DECEMBER 2026 — CORRECTIVE EDIT NOT PUBLISHED. International
 
 ## 20 December 2026 — corrective edit interrupted
 
-Following the [1 December 2026 rollback of 34,637 bytes](/seraphine-wikipedia-rollback/), the CTO attempted to correct Wikipedia's Seraphine article, including its factual errors and one-sided reception coverage. The proposed changes included contemporary positive international reception and original narrative context.
+Following the [1 December 2026 rollback of 34,637 bytes](/seraphine-wikipedia-lore-corrections-rollback/), the CTO attempted to correct Wikipedia's Seraphine article, including its factual errors and one-sided reception coverage. The proposed changes included contemporary positive international reception and original narrative context.
 
 At approximately 17:02 on the device clock (UTC+8), the Wikipedia preview displayed **“Error, edit not published.”** The automated filter identified a reference to a blogging or web-hosting platform and warned about self-published sources. It also offered the option to publish again after checking the source.
 
@@ -56,6 +56,6 @@ The documented sequence is particularly ironic: international fanart coverage on
 
 A source-platform warning is not proof of intentional suppression of positive reception. The specific failure documented here is that the combined edit containing corrective material did not publish on the captured attempt, whilst the existing article retained the earlier critical framing. This is relevant to the [SEO and downstream AI misinformation investigation](/seraphine-seo/).
 
-[Wikipedia rollback investigation](/seraphine-wikipedia-rollback/) · [Wiki corrections register](/seraphine-wiki-corrections/) · [Original source archive](/primary-source-archive/) · [Influencer evidence](/seraphine-youtube/).
+[Wikipedia rollback investigation](/seraphine-wikipedia-lore-corrections-rollback/) · [Wiki corrections register](/seraphine-wiki-corrections/) · [Original source archive](/primary-source-archive/) · [Influencer evidence](/seraphine-youtube/).
 
 **INTEGRITY ABOVE ALL.**
