@@ -26,6 +26,10 @@ TBSkyen is an influencer producing video essays on character design, art, animat
 | [Seraphine's lore makes her toothless (Part 2) \|\| design hot take #shorts](/tbskyen-seraphines-lore-makes-her-toothless-part-2/) | 18 Jun 2021 | 331,000 | 00:26–00:31: acknowledges that she performs to heal the city she loves. | His own same-day narration contradicts the selfish career-exploitation framing presented in Part 1. |
 | [Seraphine looks out of place in Piltover and Zaun (Part 3) \|\| #shorts](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) | 18 Jun 2021 | 825,000 | 00:27: official concept artwork from Champion Insights is shown; her love of her cities is recognised; the article's Brackern explanation is omitted. | Selective presentation of primary-source material gives viewers artwork without its relevant narrative context. |
 
+## Patreon outreach and right of reply
+
+[4 November 2026 — TBSkyen controversy, the CTO's Patreon experience and the immediate block](/tbskyen-controversy/). Compare the recorded response with his public admission of leveraging parasocial relationships for Patreon subscriptions.
+
 ## Findings and accountability
 
 **Hypocrisy and safeguarding failure.** On 12 October 2020 (07:53–07:58), TBSkyen said:

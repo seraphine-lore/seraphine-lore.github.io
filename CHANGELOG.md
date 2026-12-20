@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — TBSkyen controversy and Patreon right of reply
+
+- Add a dedicated TBSkyen controversy article covering the CTO's 4 November 2026 Patreon outreach, recorded response and block, alongside the influencer's 12 October 2020 parasocial monetisation admission.
+- Preserve the original correspondence record and seven-video cross-examination; identify the CTO's judgement separately from the documented response. Link the new route from the influencer profile, original investigation and research directory.
+- Add topic-specific search metadata and regression coverage. No changes to existing canonical URLs, release version or dependencies.
+
 ## 2026-12-20 (UTC+8) — Influencer terminology and search metadata consistency
 
 - Use influencer investigations and profiles across the shared header/footer navigation, all seven profiles, research directory, homepage, evidence matrix, investigation leads and generated video index.

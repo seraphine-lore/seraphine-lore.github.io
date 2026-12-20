@@ -1,0 +1,28 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { searchMetadata } from '../src/lib/search-metadata.mjs';
+import { researchGroups } from '../src/lib/research-navigation.mjs';
+const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
+test('TBSkyen controversy preserves the original Patreon correspondence and public admission', () => {
+  const page = read('src/pages/tbskyen-controversy.md');
+  const original = read('src/pages/seraphine-lore-misinformation-investigation.md');
+  const profile = read('src/pages/tbskyen.md');
+  const quote = "You seem like a parasocial weirdo, so I'm going to refund your pledge and block you.";
+  assert.ok(original.includes(quote));
+  assert.ok(page.includes(quote));
+  assert.ok(page.includes('This account has blocked you.'));
+  assert.ok(page.includes('I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.'));
+  assert.ok(page.includes('4 November 2026'));
+  assert.ok(page.includes('My judgement as CTO'));
+  assert.ok(page.includes('share his side of the story'));
+  assert.ok(original.includes('id="tbskyen-patreon-outreach"'));
+  assert.ok(original.includes('](/tbskyen-controversy/)'));
+  assert.ok(profile.includes('](/tbskyen-controversy/)'));
+  const title = JSON.parse(page.match(/^title: (.+)$/m)[1]);
+  const description = JSON.parse(page.match(/^description: (.+)$/m)[1]);
+  assert.deepEqual(searchMetadata('/tbskyen-controversy/',title,description), {title, description});
+  assert.ok(title.length <= 60 && description.length <= 160);
+  assert.match(description, /influencer/);
+  assert.equal(researchGroups.flatMap(g => g.entries).filter(e => e[0] === 'tbskyen-controversy').length,1);
+});

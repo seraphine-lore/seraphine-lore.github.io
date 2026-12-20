@@ -977,6 +977,8 @@ The figures are rounded display counts captured on 29 November 2026.
 
 [Part 3 — dedicated cross-examination and visual evidence](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) · [Part 2](/tbskyen-seraphines-lore-makes-her-toothless-part-2/) · [Part 1](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/).
 
+<span id="tbskyen-patreon-outreach"></span>
+
 #### TBSkyen — 4 November 2026: Patreon outreach and response
 
 The investigator contacted TBSkyen through Patreon, sharing a music recommendation and a [Reddit discussion](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) introduced as a “Prequel to our (hopeful) discussion”.
@@ -990,6 +992,8 @@ The Patreon conversation subsequently displayed “This account has blocked you.
 **THE IRONY.** On 12 October 2020, TBSkyen openly acknowledged leveraging PARASOCIAL RELATIONSHIPS to attract Patreon subscribers. On 4 November 2026, when I approached him through that very platform with research material, he called me a “parasocial weirdo” and blocked me instead of addressing the material I shared.
 
 **Source:** Investigator's Patreon correspondence, screenshot dated 4 November (2026 outreach). The screenshot records the stated intention to refund the pledge and confirms the block.
+
+[Dedicated TBSkyen controversy page — my experience, right of reply and CTO judgement](/tbskyen-controversy/).
 
 ### Cross-examination synthesis — recurring framing, primary-source omissions and counterexamples
 

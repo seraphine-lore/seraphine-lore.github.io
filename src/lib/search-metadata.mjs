@@ -89,6 +89,7 @@ skarner-dreamsong§Skarner Dreamsong: Original Brackern Lore, the Human Survivor
 skarnerphine§Skarnerphine: The Seraphine and Skarner Lore Controversy Explained
 sources§Seraphine Lore — Original Riot Sources & Brackern Evidence
 necrit§Necrit — Influencer Profile & Seraphine Lore Fact Check§League of Legends lore influencer Necrit: contradictory narration and four of six Seraphine revisions omitted. Audience influence and player harassment.
+tbskyen-controversy§TBSkyen Controversy — Patreon Block & Seraphine Evidence§TBSkyen controversy: the CTO's 4 November 2026 Patreon outreach, rude response and block, alongside the influencer's parasocial monetisation admission.
 tbskyen§TBSkyen — Influencer, Seraphine, Patreon & MINORS§Influencer TBSkyen cited 13-year-old fans, monetised parasocial audience ties via Patreon and omitted key Seraphine lore. Young-player harassment and MINORS.
 skooch§Skooch — Influencer Profile & Seraphine Attention Farming§Gaming influencer Skooch admitted milking Seraphine for views. Four videos, selective lore evidence, audience influence and real-player harassment.
 nickyboi§NickyBoi — Influencer Profile & Seraphine Hate Cycle§Influencer NickyBoi omitted Riot's narrative context and acknowledged helping encourage hatred. Audience-facing claims and real-player harassment.
