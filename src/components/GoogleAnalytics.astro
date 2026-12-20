@@ -1,0 +1,37 @@
+<script is:inline>
+  (() => {
+    if (window.location.hostname !== 'seraphine-lore.github.io' ||
+        window.__seraphineAnalyticsLoaded || navigator.globalPrivacyControl === true) return;
+    window.__seraphineAnalyticsLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+    gtag('set', 'ads_data_redaction', true);
+    gtag('set', 'url_passthrough', false);
+    gtag('js', new Date());
+    let referrer = '';
+    if (document.referrer) {
+      try {
+        const source = new URL(document.referrer);
+        referrer = source.origin === window.location.origin
+          ? source.origin + source.pathname : source.origin;
+      } catch { /* Ignore malformed referrers. */ }
+    }
+    gtag('config', 'G-YV1HZW885M', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: window.location.origin + window.location.pathname,
+      page_referrer: referrer
+    });
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-YV1HZW885M';
+    document.head.appendChild(tag);
+  })();
+</script>

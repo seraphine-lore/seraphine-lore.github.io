@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Google Analytics 4
+
+- Add the Seraphine Lore measurement ID G-YV1HZW885M through one shared asynchronous Google tag component in all eleven document layouts.
+- No pop-up, cookie banner or additional visible interface. Keep analytics and advertising storage denied; disable advertising signals and URL passthrough, exclude query strings from the configured page location, and respect Global Privacy Control.
+- No GTM container, new dependencies, route or release-version changes. Add regression checks.
+
 ## 2026-12-20 (UTC+8) — Official League Wiki: both permanent historical lore correction revisions
 
 - Record 4091925 and 4098382 throughout the official League Wiki correction register, primary-source provenance library, investigation, timeline, README, top notice and relevant accountability pages.

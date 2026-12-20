@@ -1,4 +1,5 @@
 ---
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import { championAssetUrls } from '../lib/performance-assets.mjs';
 import '../styles/global.css';
 import { socialCard } from '../lib/social-cards.mjs';
@@ -26,6 +27,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
 <html lang="vi-VN">
   <head>
     <meta charset="utf-8" />
+    <GoogleAnalytics />
     <AllLinksNewTab />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
