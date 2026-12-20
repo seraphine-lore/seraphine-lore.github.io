@@ -1,0 +1,93 @@
+<script is:inline>
+  (() => {
+    if (window.location.hostname !== 'seraphine-lore.github.io' ||
+        window.__seraphineMixpanelLoaded ||
+        navigator.globalPrivacyControl === true ||
+        navigator.doNotTrack === '1' || navigator.doNotTrack === 'yes') return;
+
+    window.__seraphineMixpanelLoaded = true;
+    // Mixpanel's asynchronous snippet queue (mixpanel-js, Apache-2.0).
+    const mp = window.mixpanel = window.mixpanel || [];
+    if (!mp.__SV) {
+      mp._i = [];
+      mp.init = function (token, config, name) {
+        const instance = typeof name === 'undefined' ? mp : (mp[name] = []);
+        name = name || 'mixpanel';
+        instance.people = instance.people || [];
+        instance.toString = function (noStub) {
+          return 'mixpanel' + (name === 'mixpanel' ? '' : '.' + name) + (noStub ? '' : ' (stub)');
+        };
+        instance.people.toString = function () { return instance.toString(1) + '.people (stub)'; };
+        for (const method of ['track', 'track_pageview', 'register', 'register_once', 'set_config', 'opt_in_tracking', 'opt_out_tracking']) {
+          instance[method] = function (...args) { instance.push([method, ...args]); };
+        }
+        mp._i.push([token, config, name]);
+      };
+      mp.__SV = 1.2;
+    }
+
+    // Anonymous audience measurement only; no user identification or replay.
+    mp.init('3a1be5732147a8fe89f39dac0cf7d45a', {
+      api_host: 'https://api-eu.mixpanel.com',
+      app_host: 'https://eu.mixpanel.com',
+      track_pageview: true,
+      autocapture: false,
+      consent_mode: 'exempt',
+      consent_exempt_allowlist: {
+        events: ['Internal Link Clicked'],
+        properties: ['source_path', 'destination_path', 'link_type', 'destination_anchor']
+      },
+      disable_persistence: true,
+      ip: false,
+      batch_requests: false,
+      record_sessions_percent: 0,
+      record_heatmap_data: false,
+      flags: false,
+      remote_settings_mode: 'disabled',
+      disable_notifications: true,
+      save_referrer: false,
+      stop_utm_persistence: true,
+      skip_first_touch_marketing: true,
+      store_google: false,
+      property_blacklist: ['$current_url', '$referrer', '$initial_referrer', 'current_url_search']
+    });
+
+    // Delegation also covers links inserted by the research search.
+    function trackInternalLink(event) {
+      if (!event.isTrusted || (event.type === 'auxclick' && event.button !== 1) ||
+          (event.type === 'click' && event.button !== 0)) return;
+      const link = event.target?.closest?.('a[href]');
+      if (!link) return;
+      let destination;
+      try { destination = new URL(link.getAttribute('href'), document.baseURI); }
+      catch { return; }
+      if (destination.origin !== window.location.origin ||
+          destination.protocol !== 'https:') return;
+      const samePageAnchor = destination.pathname === window.location.pathname && Boolean(destination.hash);
+      const properties = {
+        source_path: window.location.pathname,
+        destination_path: destination.pathname,
+        link_type: samePageAnchor ? 'anchor' : 'page'
+      };
+      if (samePageAnchor) {
+        // Only emit existing, site-authored anchor IDs; never arbitrary URL fragments.
+        let anchor;
+        try { anchor = decodeURIComponent(destination.hash.slice(1)); } catch { anchor = ''; }
+        if (/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,100}$/.test(anchor) && document.getElementById(anchor)) {
+          properties.destination_anchor = anchor;
+        }
+      }
+      window.mixpanel.track('Internal Link Clicked', properties, {
+        transport: 'sendBeacon', send_immediately: true
+      });
+    }
+    document.addEventListener('click', trackInternalLink, {capture: true, passive: true});
+    document.addEventListener('auxclick', trackInternalLink, {capture: true, passive: true});
+
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.referrerPolicy = 'no-referrer';
+    tag.src = 'https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js';
+    document.head.appendChild(tag);
+  })();
+</script>

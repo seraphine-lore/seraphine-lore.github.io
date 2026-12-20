@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — v1.9.6: Mixpanel EU research engagement
+
+- Integrate Mixpanel's asynchronous JavaScript SDK across all eleven document layouts, using the EU ingestion endpoint and automatic page views.
+- Capture internal-link clicks, source and destination paths, navigation type and existing same-page anchor IDs; cover dynamic research links and middle clicks without delaying navigation.
+- Use anonymous measurement without persistent visitor identifiers, IP geolocation, broad autocapture, session replay or heatmaps. Respect GPC and DNT; exclude raw queries and arbitrary fragments.
+- Retain GA4, Clarity, existing research and routes, dependencies and prior releases; synchronise version metadata and add regression coverage.
+
 ## 2026-12-20 (UTC+8) — v1.9.5: Microsoft Clarity and analytics release
 
 - Integrate Microsoft Clarity project zvyuf1ciy3 alongside GA4 using a shared asynchronous component across all eleven document layouts.
