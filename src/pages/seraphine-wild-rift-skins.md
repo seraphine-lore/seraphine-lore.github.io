@@ -26,17 +26,33 @@ The official mobile champion profile lists these appearances:
 | Appearance | Theme |
 | --- | --- |
 | Classic Seraphine | Runeterra performer |
-| K/DA ALL OUT Seraphine | Music collaboration |
-| Star Guardian Seraphine | Star Guardian universe |
-| Mythmaker Seraphine | Mythmaker celebration |
-| Ocean Song Seraphine | Music festival |
-| Crystal Rose Seraphine | Crystal Rose universe |
-| Garden Party Seraphine | Garden Party |
-| Summer Party Seraphine | Summer Party |
-| Petals of Spring Seraphine | Petals of Spring |
-| Prestige Petals of Spring Seraphine | Prestige variant |
+| [K/DA ALL OUT Seraphine](/seraphine-kda/) | Music collaboration |
+| [Star Guardian Seraphine](/seraphine-star-guardian/) | Star Guardian universe |
+| [Mythmaker Seraphine](/seraphine-mythmaker/) | Mythmaker celebration |
+| [Ocean Song Seraphine](/seraphine-ocean-song/) | Music festival |
+| [Crystal Rose Seraphine](/seraphine-crystal-rose/) | Crystal Rose universe |
+| [Garden Party Seraphine](/seraphine-garden-party/) | Garden Party |
+| [Summer Party Seraphine](/seraphine-summer-party/) | Summer Party |
+| [Petals of Spring Seraphine](/seraphine-petals-of-spring/) | Petals of Spring |
+| [Prestige Petals of Spring Seraphine](/seraphine-prestige-petals-of-spring/) | Prestige variant |
 
 Use the official champion profile for the artwork, and the live shop for pricing, rarity, regional availability and event acquisition rules. Mobile prices and acquisition rules differ from PC, including K/DA ALL OUT. Cosmetics change audio and visuals, not the standard champion kit.
+
+## Mobile skin release and acquisition guide
+
+| Skin | Original release | Listed Wild Cores / acquisition |
+| --- | --- | --- |
+| [K/DA ALL OUT](/seraphine-kda/) | 30 October 2020 | 1,325 Wild Cores |
+| [Star Guardian](/seraphine-star-guardian/) | 15 July 2022 | 990 Wild Cores |
+| [Mythmaker](/seraphine-mythmaker/) | 12 January 2023 | 990 Wild Cores; Legacy Vault |
+| [Ocean Song](/seraphine-ocean-song/) | 28 April 2023 | 990 Wild Cores |
+| [Crystal Rose](/seraphine-crystal-rose/) | 3 December 2023 | Special; rare and limited |
+| [Garden Party](/seraphine-garden-party/) | 18 July 2024 | 990 Wild Cores |
+| [Summer Party](/seraphine-summer-party/) | 12 September 2025 | 1,325 Wild Cores; rare and limited |
+| [Petals of Spring](/seraphine-petals-of-spring/) | 4 February 2026 | 990 Wild Cores; Legacy Vault |
+| [Prestige Petals of Spring](/seraphine-prestige-petals-of-spring/) | 4 February 2026 | Special; rare and limited |
+
+Source: [Wild Rift cosmetic archive](https://wiki.leagueoflegends.com/en-us/WR%3ASeraphine/Cosmetics), reviewed 20 December 2026. These are historical catalogue prices and classifications, not live purchase offers.
 
 ## First three months — October 2020 to January 2021
 

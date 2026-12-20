@@ -881,15 +881,22 @@ The investigation is managed as a research and software delivery initiative. The
 | Influencer audit | 18 video routes, five consolidated creator routes, evidence index, filterable matrix and shareable findings | — |
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; Google AI, Claude, Gemini and ChatGPT evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
-| Website engineering | 232 canonical URLs, shared layouts, social previews, local search, optimised media, responsive intrinsic image dimensions, external CSS and 40 evidence-led research subtitles; 181 JavaScript tests passed in the 18 December validated build | Representative rendered accessibility and performance checks |
-| Technical SEO | Canonicals, four sitemap endpoints, robots.txt, structured data, dedicated lore landing pages, local Seraphine portrait/favicon, deployment-integrated IndexNow and historical 231-page metadata review; 232 canonical production URLs; 12 Python regression tests passed | Google sitemap processing, manual indexing, keyword and search visibility monitoring |
+| Website engineering | 264 canonical URLs and 205 JavaScript tests in the validated 20 December build; 15 further skin routes in v1.9.0; shared layouts, social previews, local search and optimised media | Representative rendered accessibility and performance checks |
+| Technical SEO | Canonicals, four sitemap endpoints, robots.txt, structured data, dedicated lore landing pages, local Seraphine portrait/favicon, deployment-integrated IndexNow and historical 231-page metadata review; 264 canonical URLs in the pre-v1.9.0 production baseline; 12 Python regression tests passed | Google sitemap processing, manual indexing, keyword and search visibility monitoring |
 | Wiki corrections | League Wiki corrections applied; Wikipedia corrections submitted and visible in search index; historical Wikipedia baseline recorded | Individual correction revision IDs (history endpoints inaccessible) |
 | Evidence publication | Evidence registers, image placements and manifests; FirstRespawn, both Divine Skins exhibits and all seven Lighthouse PNGs uploaded | Ongoing evidence preservation, verification and editorial maintenance |
+
+### v1.9.0 — discovery and gameplay expansion
+
+- **23 new dedicated articles** in the 20 December SEO expansion: age, cosplay, fanart, wallpaper, ARAM Mayhem, TFT, Arena, URF and 15 individual skins. All 59 original audited keywords map to topic routes.
+- Expand the existing builds, standard ARAM, counters, Support, PC and mobile runes, skins, K/DA, Mid, APC, abilities, music and gameplay guide. Retain launch-era evidence and dated patch-specific statistics.
+- Complete individual product coverage of the reviewed PC and Wild Rift cosmetic catalogues: [PC skins](https://seraphine-lore.github.io/seraphine-skins/) · [Wild Rift skins](https://seraphine-lore.github.io/seraphine-wild-rift-skins/).
+- [Pre-release validation, 20 December](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/50588568012): 264 canonical URLs, 205 JavaScript and 12 Python tests, zero missing or duplicate sitemap entries. CI publishes the new tag only after its exact commit passes deployment.
 
 ### Remaining delivery sequence
 
 1. Search Console indexing requests and monitoring. The [canonical sitemap](https://seraphine-lore.github.io/sitemap-index.xml) supports URL discovery. The deployment also generates a [standalone XML sitemap](https://seraphine-lore.github.io/sitemap.xml) and a [plain-text sitemap](https://seraphine-lore.github.io/sitemap.txt) from the indexable canonical page inventory. These provide alternative Search Console submission formats; Astro's original sitemap and Bing configuration remain unchanged. IndexNow compares published canonical content fingerprints and notifies participating search engines of changed, added or removed pages after publication. See [IndexNow documentation](https://www.indexnow.org/documentation) and [Google's recrawl guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl).
-2. English lore discovery remains the priority. On 15 December, Bing had accepted its sitemap, the outstanding priority Brave submissions were completed, and the homepage was submitted to Wiby and Marginalia. Google reported sitemap fetch failures despite validated build outputs. Leave its four sitemap submissions in place and monitor processing; resume manual priority indexing at [HEARTSONG](https://seraphine-lore.github.io/seraphine-heartsong/) when quota permits (16 priority URLs remaining in the recorded queue).
+2. English lore discovery remains the priority. On 15 December, Bing had accepted its sitemap, the outstanding priority Brave submissions were completed, and the homepage was submitted to Wiby and Marginalia. Google reported sitemap fetch failures despite validated build outputs. Leave its four sitemap submissions in place and monitor processing; the 20 December Search Console audit recorded 62 indexed and 28 unknown among 90 inspected priority URLs. Reinspect the saved baseline and newly deployed discovery pages when quota permits; no manual submission is inferred from index status.
 3. Refresh Search Console and OpenSEO metrics, review keyword overlap, validate representative rendered pages and maintain evidence links. Further international registration, localisation expansion and TypeScript strict-checking are deferred. Wiki correction revision IDs remain optional evidence housekeeping pending accessible history records.
 
 **Verified delivery baseline:** [18 December production workflow](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/50216681533) — 181 JavaScript and 12 Python tests passed; 232 canonical URLs; zero missing, extra or duplicate sitemap entries. This is the dated baseline for the v1.5.0 refactor.
@@ -999,11 +1006,16 @@ The bare mirror retains Git objects, branches, tags and advertised refs. For rec
 | v1.4.2 — SEO, PageSpeed & Open Source | 18 December 2026 (UTC+8) |
 | v1.5.0 — Data-driven product documentation & recommended background context | 18 December 2026 (UTC+8) |
 | v1.5.2 — TBSkyen search rankings, original lore context and new Instagram evidence | 18 December 2026 (UTC+8) |
+| v1.6.0 — Influencer accountability and player safeguarding | 18 December 2026 (UTC+8) |
+| v1.7.0 — Creator research profiles and favicon fidelity | 18 December 2026 (UTC+8) |
+| v1.7.1 — NightmareELEGY and build history | 19 December 2026 (UTC+8) |
+| v1.8.0 — Source-version milestone: SEXUAL HARASSMENT, creator navigation and DreamSONG | 19 December 2026 (UTC+8) |
+| v1.9.0 — Seraphine Discovery, Gameplay & Skin Collection | 20 December 2026 (UTC+8) |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |
-| Canonical URLs in validated production build | 232 |
-| JavaScript regression tests — validated 18 December build | 181 passed |
+| Canonical URLs in validated 20 December pre-v1.9.0 build | 264; 15 further skin routes authored for v1.9.0 |
+| JavaScript regression tests — validated 20 December pre-v1.9.0 build | 205 passed |
 | Python regression tests | 12 passed |
 | Sitemap consistency | 0 missing canonical URLs; 0 duplicates |
 | Mobile Lighthouse — 15 December 2026 | 100 / 100 / 100 / 100 |

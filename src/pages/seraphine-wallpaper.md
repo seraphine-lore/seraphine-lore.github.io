@@ -55,12 +55,16 @@ Every image below links to the original Riot Data Dragon splash asset. Select th
 
 ### Graceful Phoenix Seraphine
 
+[Graceful Phoenix Seraphine skin guide](/seraphine-graceful-phoenix/).
+
 <figure class="character-art">
   <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_4.jpg"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_4.jpg" alt="Seraphine holding a gold microphone amid sweeping orange and brown hair and petals" width="1215" height="717" loading="lazy" decoding="async" /></a>
   <figcaption>Graceful Phoenix (2021) — Amber light and feather-inspired shapes. Official artwork by Riot Games. <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_4.jpg">Open original image</a>.</figcaption>
 </figure>
 
 ### Ocean Song Seraphine
+
+[Ocean Song Seraphine skin guide](/seraphine-ocean-song/).
 
 <figure class="character-art">
   <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_14.jpg"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_14.jpg" alt="Seraphine and fellow performers at a colourful summer music festival" width="1215" height="717" loading="lazy" decoding="async" /></a>
@@ -69,6 +73,8 @@ Every image below links to the original Riot Data Dragon splash asset. Select th
 
 ### Prestige Ocean Song Seraphine
 
+[Prestige Ocean Song Seraphine skin guide](/seraphine-prestige-ocean-song/).
+
 <figure class="character-art">
   <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_15.jpg"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_15.jpg" alt="Seraphine floating beneath turquoise water in pale blue and gold clothing" width="1215" height="717" loading="lazy" decoding="async" /></a>
   <figcaption>Prestige Ocean Song (2022) — Underwater lighting and a flowing silhouette. Official artwork by Riot Games. <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_15.jpg">Open original image</a>.</figcaption>
@@ -76,12 +82,16 @@ Every image below links to the original Riot Data Dragon splash asset. Select th
 
 ### Faerie Court Seraphine
 
+[Faerie Court Seraphine skin guide](/seraphine-faerie-court/).
+
 <figure class="character-art">
   <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_24.jpg"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_24.jpg" alt="Seraphine with green hair and pink floral wings in a sunlit faerie setting" width="1215" height="717" loading="lazy" decoding="async" /></a>
   <figcaption>Faerie Court (2023) — Botanical motifs and luminous wings. Official artwork by Riot Games. <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_24.jpg">Open original image</a>.</figcaption>
 </figure>
 
 ### Star Guardian Seraphine
+
+[Star Guardian Seraphine skin guide](/seraphine-star-guardian/).
 
 <figure class="character-art">
   <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_34.jpg"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_34.jpg" alt="Seraphine singing amid stars, gold and orange light and magical familiars" width="1215" height="717" loading="lazy" decoding="async" /></a>
@@ -92,12 +102,16 @@ Every image below links to the original Riot Data Dragon splash asset. Select th
 
 ### Battle Dove Seraphine
 
+[Battle Dove Seraphine skin guide](/seraphine-battle-dove/).
+
 <figure class="character-art">
   <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_43.jpg"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_43.jpg" alt="Seraphine with violet hair and futuristic mechanical wings over a city" width="1215" height="717" loading="lazy" decoding="async" /></a>
   <figcaption>Battle Dove (2024) — A dynamic futuristic composition. Official artwork by Riot Games. <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_43.jpg">Open original image</a>.</figcaption>
 </figure>
 
 ### Dumpling Darlings Seraphine
+
+[Dumpling Darlings Seraphine skin guide](/seraphine-dumpling-darlings/).
 
 <figure class="character-art">
   <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_50.jpg"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_50.jpg" alt="Seraphine in a fantasy kitchen with sweets and dumplings" width="1215" height="717" loading="lazy" decoding="async" /></a>
@@ -106,12 +120,16 @@ Every image below links to the original Riot Data Dragon splash asset. Select th
 
 ### Firecracker Seraphine
 
+[Firecracker Seraphine skin guide](/seraphine-firecracker/).
+
 <figure class="character-art">
   <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_59.jpg"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_59.jpg" alt="Blue-haired Seraphine in festive red and gold clothing surrounded by fireworks" width="1215" height="717" loading="lazy" decoding="async" /></a>
   <figcaption>Firecracker (2026) — Lunar Revel colours and celebration. Official artwork by Riot Games. <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_59.jpg">Open original image</a>.</figcaption>
 </figure>
 
 ### T1 Seraphine
+
+[T1 Seraphine skin guide](/seraphine-t1/).
 
 <figure class="character-art">
   <a href="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_68.jpg"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Seraphine_68.jpg" alt="Seraphine among other champions in a red and gold championship illustration" width="1215" height="717" loading="lazy" decoding="async" /></a>

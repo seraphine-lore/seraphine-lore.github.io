@@ -27,18 +27,43 @@ As checked on 20 December 2026, [Riot's UK champion catalogue](https://www.leagu
 | K/DA ALL OUT — Indie | 29 October 2020 | Ultimate — 3,250 RP for the package | Music universe |
 | K/DA ALL OUT — Rising Star | 29 October 2020 | Included form | Music universe |
 | K/DA ALL OUT — Superstar | 29 October 2020 | Included form | Music universe |
-| Graceful Phoenix | 2 September 2021 | Epic — 1,350 RP | Phoenixmancers |
-| Ocean Song | 9 June 2022 | Epic — 1,350 RP | Music festival |
-| Prestige Ocean Song | 9 June 2022 | Mythic — special acquisition | Music festival |
-| Faerie Court | 23 March 2023 | Epic — 1,350 RP | Seasonal faerie courts |
-| Star Guardian | 28 June 2023 | Epic — 1,350 RP | Magical heroes |
-| Battle Dove | 17 July 2024 | Legendary — 1,820 RP | Anima Squad |
-| Dumpling Darlings | 5 March 2025 | Epic — 1,350 RP | Food-inspired fantasy |
-| Firecracker | 4 February 2026 | Epic — 1,350 RP | Lunar Revel |
-| T1 | 15 July 2026 | Epic — 1,350 RP | 2025 World Champions |
+| [Graceful Phoenix](/seraphine-graceful-phoenix/) | 2 September 2021 | Epic — 1,350 RP | Phoenixmancers |
+| [Ocean Song](/seraphine-ocean-song/) | 9 June 2022 | Epic — 1,350 RP | Music festival |
+| [Prestige Ocean Song](/seraphine-prestige-ocean-song/) | 9 June 2022 | Mythic — special acquisition | Music festival |
+| [Faerie Court](/seraphine-faerie-court/) | 23 March 2023 | Epic — 1,350 RP | Seasonal faerie courts |
+| [Star Guardian](/seraphine-star-guardian/) | 28 June 2023 | Epic — 1,350 RP | Magical heroes |
+| [Battle Dove](/seraphine-battle-dove/) | 17 July 2024 | Legendary — 1,820 RP | Anima Squad |
+| [Dumpling Darlings](/seraphine-dumpling-darlings/) | 5 March 2025 | Epic — 1,350 RP | Food-inspired fantasy |
+| [Firecracker](/seraphine-firecracker/) | 4 February 2026 | Epic — 1,350 RP | Lunar Revel |
+| [T1](/seraphine-t1/) | 15 July 2026 | Epic — 1,350 RP | 2025 World Champions |
 | Heartsong | 26 August 2026 | Legendary — 1,820 RP | Hearts' Chorus |
 
 Dates and tier information are cross-checked against the [League Wiki cosmetics catalogue](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics), [League Wiki skin list](https://wiki.leagueoflegends.com/en-us/List_of_champion_skins) and [MOBAFire skin catalogue](https://www.mobafire.com/league-of-legends/skins/seraphine). Prices describe catalogue or release pricing, not a guarantee of current store availability, discounts or Mythic Shop rotations. The base champion is not an additional skin purchase.
+
+## Individual Seraphine skin guides
+
+- [T1 Seraphine](/seraphine-t1/)
+- [Battle Dove Seraphine](/seraphine-battle-dove/)
+- [Ocean Song Seraphine](/seraphine-ocean-song/)
+- [Prestige Ocean Song Seraphine](/seraphine-prestige-ocean-song/)
+- [Star Guardian Seraphine](/seraphine-star-guardian/)
+- [Faerie Court Seraphine](/seraphine-faerie-court/)
+- [Dumpling Darlings Seraphine](/seraphine-dumpling-darlings/)
+- [Firecracker Seraphine](/seraphine-firecracker/)
+- [Graceful Phoenix Seraphine](/seraphine-graceful-phoenix/)
+- [K/DA ALL OUT Seraphine — all three forms and missions](/seraphine-kda/)
+- [Heartsong Seraphine — Legendary skin and musical lore](/seraphine-heartsong/)
+
+### Wild Rift designs and exclusives
+
+- [Ocean Song Seraphine](/seraphine-ocean-song/)
+- [Star Guardian Seraphine](/seraphine-star-guardian/)
+- [Crystal Rose Seraphine](/seraphine-crystal-rose/)
+- [Mythmaker Seraphine](/seraphine-mythmaker/)
+- [Garden Party Seraphine](/seraphine-garden-party/)
+- [Summer Party Seraphine](/seraphine-summer-party/)
+- [Petals of Spring Seraphine](/seraphine-petals-of-spring/)
+- [Prestige Petals of Spring Seraphine](/seraphine-prestige-petals-of-spring/)
 
 ## Best Seraphine skins — which one should you buy?
 
@@ -120,7 +145,7 @@ Heartsong is the newest appearance in the official PC catalogue reviewed for thi
 
 ## T1 Seraphine — a competitive milestone
 
-The [Patch 26.14 cosmetics record](https://wiki.leagueoflegends.com/en-us/V26.14) dates T1 Seraphine to 15 July 2026. The cosmetics archive identifies the skin with Keria and T1's 2025 World Championship victory. This commemorates a competitive player's champion choice, rather than adding events to Seraphine's Runeterra biography.
+The [Patch 26.14 cosmetics record](https://wiki.leagueoflegends.com/en-us/V26.14) dates T1 Seraphine to 15 July 2026. The cosmetics archive identifies the skin with Keria and T1's 2025 World Championship victory. This commemorates a competitive player's champion choice, rather than adding events to Seraphine's Runeterra biography. [Riot's patch 26.14 notes](https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-14-notes/) scheduled the end of the direct-sale window at patch 26.23 and entry into the loot pool in the first patch of 2027. See [T1 Seraphine — price, chromas and availability](/seraphine-t1/).
 
 ## Wild Rift skins — a separate catalogue
 

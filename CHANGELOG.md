@@ -3,6 +3,21 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.9.0 — Seraphine Discovery, Gameplay & Skin Collection (20 December 2026, UTC+8)
+
+- Consolidate the 20 December SEO and gameplay expansion: 23 dedicated articles, all 59 original keyword topics covered, four alternative mode guides and 15 individual skin guides.
+- Complete paid-product coverage across the reviewed PC and Wild Rift cosmetic catalogues with original release and price records, chromas, acquisition restrictions, official PC splash art and mobile references. Preserve K/DA and Heartsong. Distinguish T1's expired direct-sale window and scheduled 2027 loot-pool entry.
+- Expand standard ARAM, counters, Support, PC/mobile runes, skins, K/DA, Mid, APC, abilities, music and gameplay hub. Preserve historical research and patch-specific observations.
+- Incorporate the v1.8.0 source milestone, international Champion Spotlight coverage across 15 countries and Necrit's December 2022 examination (18 videos; 144 source classifications).
+- Synchronise package and lockfile versions to 1.9.0 and add dedicated release notes and regression coverage. Publish the new tag only after the exact release commit passes the existing deployment gate.
+- Preserve investigation content, testimony, dependencies, licence scope, prior tags and backup automation. Record the validated pre-release baseline separately from the pending release build.
+
+## 2026-12-20 (UTC+8) — Individual PC and Wild Rift skin guides
+
+- Add 15 dedicated skin routes: T1 Seraphine, Battle Dove Seraphine, Ocean Song Seraphine, Prestige Ocean Song Seraphine, Star Guardian Seraphine, Faerie Court Seraphine, Dumpling Darlings Seraphine, Firecracker Seraphine, Graceful Phoenix Seraphine, Crystal Rose Seraphine, Mythmaker Seraphine, Garden Party Seraphine, Summer Party Seraphine, Petals of Spring Seraphine, Prestige Petals of Spring Seraphine.
+- Link the articles from the relevant skin catalogues, wallpaper gallery and research navigation; add topic-first search metadata and route tests.
+- Record release dates, original price and acquisition restrictions, narrative themes and cosmetic comparisons. Keep RP and Wild Cores separate.
+
 ## 2026-12-20 (UTC+8) — ARAM Mayhem, TFT, Arena and URF guides
 
 - Add four dedicated mode/game guides: ARAM Mayhem patch 26.24, Arena patch 26.24, TFT Set 19 patch 19.2 and the archived ARURF 26.4 build.
