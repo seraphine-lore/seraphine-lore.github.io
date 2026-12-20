@@ -75,13 +75,28 @@ const instagramDimensions = await publicImageDimensions('OSINT/community-culture
 )}
 {!SHOW_LEGACY_RED_NOTICE && (
 <details class="recommended-context" lang="en-GB">
-  <summary><span>RECOMMENDED BACKGROUND CONTEXT — MGS2</span><span class="context-show">Show context</span><span class="context-hide">Hide context</span></summary>
+  <summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES</span><span class="context-show">Show context</span><span class="context-hide">Hide context</span></summary>
   <div class="context-content">
+    <section class="technical-context" aria-label="Six years of SEO damage and technical consequences">
+      <h2>THE NUCLEAR PROBLEM — WIKIPEDIA &amp; THE LEAGUE OF LEGENDS WIKI</h2>
+      <p><strong>2020–2026: SIX YEARS OF SEO DAMAGE.</strong> Riot published <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">Champion Insights: Seraphine on 12 October 2020</a>, before the champion's playable release. It explains her empathy, her ability to HEAR the Brackern SONG and her inability to rescue them. Yet the original developer explanation was absent from Wikipedia's historical reference list, and the League of Legends Wiki's historical changelog presented an unsupported interpretation of the biography revision.</p>
+      <p><strong>Wikipedia — source omission:</strong> a major reference website omitted the primary developer source whilst documenting the controversy. Our correction submission restores the original narrative, DreamSONG, ELEGY, all six biography revisions, developer clarifications and historical context.</p>
+      <p class="context-links"><a href="https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&amp;oldid=1329750868">Pre-correction Wikipedia revision — 27 December 2025</a> · <a href="https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500">CTO's Wikipedia correction submission — 20 November 2026</a> · <a href="https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies">Current Wikipedia article</a></p>
+      <p><strong>League of Legends Wiki — historical lore and audio corrections:</strong> the unsupported “ignorant rather than complicit” framing substituted editorial interpretation for Riot's contemporary developer explanation. The CTO restored the primary-source context. Two documented audio edits on 22 October and 2 November 2026 added 3,831 bytes across three substantive corrections; the historical lore edit received a community thank-you notification on 30 November.</p>
+      <p class="context-links"><a href="https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log">Corrected historical biography changelog</a> · <a href="https://wiki.leagueoflegends.com/en-us/Seraphine/Audio#Trivia">Corrected audio trivia</a> · <a href={root + 'seraphine-wiki-corrections/'}>Before-and-after evidence and dated revisions</a> · <a href={root + 'OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png'}>Community acknowledgement</a></p>
+      <h3>TECHNICAL CONSEQUENCES — CIRCULAR REPORTING &amp; DOWNSTREAM AI CONTAMINATION</h3>
+      <p>Search engines index secondary reporting and reference websites alongside primary sources. When those sources repeat the same incomplete account, prominence and repetition create the appearance of corroboration. Search ranking rewards discoverability, not historical truth. Retrieval-augmented generation can retrieve that framing and reproduce it in AI answers with citations, whilst omitting the original developer explanation. Recycled secondary sources may also enter future training datasets; the internal training corpora were not audited.</p>
+      <p><strong>Real consequences:</strong> the investigation records recurring lore misinformation from 2020 to 2026, AI answers repeating inaccurate claims, and real-player harassment, including SEXUAL HARASSMENT, community MISOGYNY and safeguarding concerns for MINORS. Correcting a reference does not automatically correct every indexed copy, derivative article or generated answer.</p>
+      <p class="context-links"><a href={root + 'seraphine-seo/'}>Dark Arts of SEO — technical evidence</a> · <a href={root + 'seraphine-ai-misinformation/'}>AI misinformation</a> · <a href={root + 'seraphine-corrections/'}>Corrections register</a> · <a href={root + 'seraphine-player-abuse/'}>Real player abuse</a></p>
+    </section>
+    <div class="context-viewing">
+      <h3>Recommended viewing — information control and AI</h3>
     <p><em>Metal Gear Solid 2: Sons of Liberty</em> (2001) explores information control, selective filtering, digital misinformation and the manipulation of public perception through AI.</p>
     <p>Recommended viewing for understanding this investigation’s examination of circular reporting, misleading SEO, downstream data contamination and AI-fuelled misinformation.</p>
     <p><a href="https://m.youtube.com/watch?v=jIYBod0ge3Y&amp;pp=ygUGTWdzIDIg" target="_blank" rel="noopener noreferrer">The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat</a></p>
     <div id="background-context-player">
       <iframe src="https://www.youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1" loading="lazy" title="The Most Profound Moment in Gaming History — Max Derrat" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
     </div>
   </div>
 </details>
@@ -89,6 +104,16 @@ const instagramDimensions = await publicImageDimensions('OSINT/community-culture
 <style>
   .recommended-context > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 48px; padding: .65rem 1rem; color: var(--gold-pale); cursor: pointer; font-size: .85rem; font-weight: 700; border-bottom: 1px solid var(--line); list-style: none; }
   .recommended-context > summary::-webkit-details-marker { display: none; }
+  .recommended-context > summary > span:first-child { flex: 1; min-width: 0; line-height: 1.4; }
+  .recommended-context :is(.context-show,.context-hide) { flex: 0 0 auto; white-space: nowrap; font-size: .8rem; }
+  @media (max-width: 480px) {
+    .recommended-context > summary { padding-inline: .8rem; gap: .5rem; font-size: .8rem; }
+  }
+  .technical-context, .context-viewing { max-width: 75rem; margin-inline: auto; text-align: left; }
+  .technical-context h2 { margin: .35rem 0 .7rem; font-size: 1rem; color: var(--gold-pale); line-height: 1.45; }
+  .technical-context h3, .context-viewing h3 { margin: 1rem 0 .5rem; font-size: .9rem; color: var(--gold-pale); line-height: 1.45; }
+  .context-links { overflow-wrap: anywhere; }
+  .context-viewing { margin-top: 1rem; padding-top: .6rem; border-top: 1px solid var(--line); }
   .recommended-context > summary:focus-visible { outline: 2px solid var(--gold-pale); outline-offset: -4px; }
   .recommended-context .context-hide, .recommended-context[open] .context-show { display: none; }
   .recommended-context[open] .context-hide { display: inline; }

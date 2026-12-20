@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+const read = p => readFileSync(new URL('../'+p, import.meta.url), 'utf8');
+test('technical context leads the existing toggle without losing MGS2 viewing', () => {
+ const active = read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
+ assert.match(active, /<summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES<\/span>/);
+ assert.doesNotMatch(active, /RECOMMENDED BACKGROUND CONTEXT — MGS2/);
+ for(const marker of ['THE NUCLEAR PROBLEM','1329750868','h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500','Universe:The_Starry-Eyed_Songstress#Change_log','Seraphine/Audio#Trivia','seraphine-wiki-corrections/','3,831 bytes','seraphine-ai-misinformation/','seraphine-seo/','Metal Gear Solid 2: Sons of Liberty','Recommended viewing for understanding this investigation’s examination','youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1']) assert.ok(active.includes(marker),marker);
+ assert.ok(active.indexOf('THE NUCLEAR PROBLEM') < active.indexOf('Metal Gear Solid 2: Sons of Liberty'));
+});
+test('search label remains accessible but does not occupy visual layout', () => {
+ const search=read('src/components/SiteSearch.astro');
+ assert.match(search, /<label for="research-search" class="search-label">Search research<\/label>/);
+ assert.match(search, /<input id="research-search" type="search"/);
+ assert.match(search, /\.search-label \{ position:absolute;[^}]*clip-path:inset\(50%\)/);
+ assert.doesNotMatch(search, /\.search-label \{[^}]*(?:display:none|visibility:hidden)/);
+ assert.match(search, /form.addEventListener\('submit'/);
+ assert.match(search, /event.key === 'ArrowDown'/);
+});

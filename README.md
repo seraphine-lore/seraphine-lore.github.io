@@ -1011,6 +1011,7 @@ The bare mirror retains Git objects, branches, tags and advertised refs. For rec
 | v1.7.1 — NightmareELEGY and build history | 19 December 2026 (UTC+8) |
 | v1.8.0 — Source-version milestone: SEXUAL HARASSMENT, creator navigation and DreamSONG | 19 December 2026 (UTC+8) |
 | v1.9.0 — Seraphine Discovery, Gameplay & Skin Collection | 20 December 2026 (UTC+8) |
+| v1.9.1 — Technical SEO context and mobile search polish | 20 December 2026 (UTC+8) |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |

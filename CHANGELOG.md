@@ -3,6 +3,14 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## v1.9.1 — Technical SEO context and mobile search polish (20 December 2026, UTC+8)
+
+- Replace the visible MGS2 summary label with SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES.
+- Foreground the Wikipedia source omission, League of Legends Wiki historical and audio corrections, direct correction links and downstream search/AI consequences inside the existing toggle.
+- Preserve the original Metal Gear Solid 2 description, recommended viewing text, video link and embedded player.
+- Remove the redundant visible Search research label above the input whilst retaining its accessible label, search functionality and keyboard navigation.
+- Synchronise package and lockfile versions to 1.9.1 and add regression coverage. No route, dependency or evidence removal.
+
 ## v1.9.0 — Seraphine Discovery, Gameplay & Skin Collection (20 December 2026, UTC+8)
 
 - Consolidate the 20 December SEO and gameplay expansion: 23 dedicated articles, all 59 original keyword topics covered, four alternative mode guides and 15 individual skin guides.
