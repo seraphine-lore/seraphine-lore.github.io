@@ -55,7 +55,7 @@
       "format": "WebP",
       "bytes": 54304,
       "sha256": "1d6aad4a31739bccb8e5f9ccabbb4a2b3977d3721a12f733a4d1821ea73be5ed",
-      "uploadStatus": "pending",
+      "uploadStatus": "verified",
       "correctiveRevision": 1392502911,
       "correctiveTime": "09:03",
       "rollbackTime": "12:14",
@@ -63,7 +63,8 @@
       "netBytes": -3339,
       "editSummary": "Undid revision 1392502911 by RundasRework (talk) rv unreliable sources",
       "record": "2026-12-20-second-wikipedia-rollback.md",
-      "verification": "Screenshot history; full diff inaccessible"
+      "verification": "Screenshot history; full diff inaccessible",
+      "gitBlobSha": "cf70be4362a9ed21150cd658dc16baf419711198"
     },
     {
       "type": "wikipedia_talk_page_formatted_reply",
@@ -76,6 +77,14 @@
       "record": "2026-12-21-talk-page-formatted-reply/README.md",
       "manifest": "2026-12-21-talk-page-formatted-reply/manifest.json",
       "verification": "Published formatting and confirmation visible in original captures; Git blob IDs match original bytes; new Talk revision ID outstanding."
+    },
+    {
+      "type": "wikipedia_editorial_case",
+      "captureDate": "2026-12-21",
+      "manifest": "2026-12-21-wikipedia-editorial-case.json",
+      "article": "/seraphine-wikipedia-kung-fu-man/",
+      "publishedCaptures": 9,
+      "unpublishedEarlierCaptures": 4
     }
   ]
 }

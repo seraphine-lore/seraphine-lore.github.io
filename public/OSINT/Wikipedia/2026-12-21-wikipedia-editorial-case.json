@@ -1,0 +1,104 @@
+{
+  "page": "Seraphine (League of Legends)",
+  "scope": "Public article and Talk-page editing events, not personal biographical research",
+  "captureDate": "2026-12-21",
+  "topicUrl": "https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500",
+  "articleRollbacks": [
+    {
+      "date": "2026-12-01",
+      "displayedTime": "05:07",
+      "editor": "Kung Fu Man",
+      "netBytes": -34637,
+      "restoredRevision": 1386546861,
+      "comparisonRevision": 1388979310,
+      "summary": "...this is wikipedia, not a wikia..."
+    },
+    {
+      "date": "2026-12-20",
+      "displayedTime": "12:14",
+      "editor": "Kung Fu Man",
+      "netBytes": -3339,
+      "undoneRevision": 1392502911,
+      "summary": "Undid revision 1392502911 by RundasRework (talk) rv unreliable sources"
+    }
+  ],
+  "talkReversion": {
+    "date": "2026-12-03",
+    "displayedOriginalTime": "16:20",
+    "displayedReversionTime": "16:53",
+    "undoneRevision": 1389420663,
+    "netBytes": -1534,
+    "summary": "Not a forum",
+    "editor": "Kung Fu Man"
+  },
+  "earlierCaptures": [
+    {
+      "original": "1000437748.png",
+      "filename": "1000437748.webp",
+      "bytes": 62742,
+      "sha256": "bf30cbe548d016efb6d744d7b07ad0f0b934781832e2a056dfb24832e632400b",
+      "gitBlobSha": "9fb88aa5bba96424b04b7bb197437c8d7787485a",
+      "deviceTime": "16:09",
+      "description": "First article rollback history, preceding November contributions",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "uploadStatus": "original recovered and hashed; binary not published"
+    },
+    {
+      "original": "1000437749.png",
+      "filename": "1000437749.webp",
+      "bytes": 60822,
+      "sha256": "56cb4e53c6539cc624f51c0bdc52e2848b7c0b40f5feef4ce26b42a57c7ebd6b",
+      "gitBlobSha": "d78e1f18d7d40664abf82a4cfdc19380db1c1647",
+      "deviceTime": "16:09",
+      "description": "First rollback and additional preceding contribution",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "uploadStatus": "original recovered and hashed; binary not published"
+    },
+    {
+      "original": "1000437736.png",
+      "filename": "1000437736.webp",
+      "bytes": 54302,
+      "sha256": "ed72d6f8066f418064e5acbbc8a06ef26bff34677102836eb9208c6047df926c",
+      "gitBlobSha": "06ce158e9d3b26a48c6830ae8bf09722960cff46",
+      "deviceTime": "16:03",
+      "description": "3 December Talk-page revision history; 16:20 addition, 16:53 reversion, revision 1389420663, Not a forum",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "uploadStatus": "original recovered and hashed; binary not published"
+    },
+    {
+      "original": "1000437781.png",
+      "filename": "1000437781.webp",
+      "bytes": 93176,
+      "sha256": "a0554097e03dfe1375d6439871d64a5c2f846905d12430f94ca90a20b2f39005",
+      "gitBlobSha": "401df25c921fd7928f940e1f57d7d25bfc173e8b",
+      "deviceTime": "17:02",
+      "description": "Automated source-platform warning",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "uploadStatus": "original recovered and hashed; binary not published"
+    }
+  ],
+  "secondRollbackCapture": {
+    "original": "1000438695.png",
+    "filename": "2026-12-20-wikipedia-seraphine-second-rollback-revision-1392502911.webp",
+    "bytes": 54304,
+    "sha256": "1d6aad4a31739bccb8e5f9ccabbb4a2b3977d3721a12f733a4d1821ea73be5ed",
+    "gitBlobSha": "cf70be4362a9ed21150cd658dc16baf419711198",
+    "uploadStatus": "verified",
+    "format": "WebP",
+    "width": 709,
+    "height": 1536
+  },
+  "talkPageArchive": {
+    "manifest": "2026-12-21-talk-page-formatted-reply/manifest.json",
+    "count": 8
+  },
+  "verification": "Original captures inspected; live article and Talk-page diffs inaccessible. New formatting revision ID not shown."
+}

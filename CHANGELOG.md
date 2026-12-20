@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-21 (UTC+8) — Wikipedia December editorial case
+
+- Add the dedicated Seraphine Wikipedia rollback chronology, source-specific comparisons and published Talk-page reply evidence; link from the existing rollback investigation.
+- Upload the original second-rollback screenshot byte-for-byte and correct its archive status. Embed and link the eight existing Talk-page captures; preserve the hashes of four recovered earlier captures whose binaries remain unpublished.
+- Preserve the existing site-wide notice, routes and other investigation articles.
+
 ## 2026-12-21 (UTC+8) — Wikipedia Talk page publication and formatting evidence
 
 - Archive eight original screenshots in `public/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/`, including publication confirmation, prior discussion, linked revision and Wikipedia policies, and the original signed reply.

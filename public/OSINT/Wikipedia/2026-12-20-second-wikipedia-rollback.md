@@ -6,7 +6,7 @@
 - Device clock displayed: 21:53. Date shown in revision history: 20 December 2026. Device timezone not independently established.
 - Original bytes: 54,304.
 - SHA-256: `1d6aad4a31739bccb8e5f9ccabbb4a2b3977d3721a12f733a4d1821ea73be5ed`.
-- Intended archive filename: `2026-12-20-wikipedia-seraphine-second-rollback-revision-1392502911.webp`. Original binary retained in the supplied conversation; repository binary upload pending.
+- Intended archive filename: `2026-12-20-wikipedia-seraphine-second-rollback-revision-1392502911.webp`. [Original binary uploaded and hash-verified](2026-12-20-wikipedia-seraphine-second-rollback-revision-1392502911.webp). Git blob SHA-1: `cf70be4362a9ed21150cd658dc16baf419711198`.
 
 ## Transcription of visible history
 
