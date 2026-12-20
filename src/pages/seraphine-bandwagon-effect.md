@@ -57,7 +57,7 @@ These mechanisms explain how an inaccurate account can acquire the appearance of
 | Recorded sample or post | Views |
 | --- | ---: |
 | Original 12-video Seraphine sample | 5,739,260 |
-| Expanded 17-video Seraphine sample | 8,211,050 |
+| Expanded 18-video Seraphine sample | ~8,526,925 |
 | Expanded 14-video 2XKO comparison sample | 912,333 |
 | 21 October 2026 discussion, captured 4 December | 414,000 |
 | 22 October 2026 commentary, captured 5 December | 263,300 |

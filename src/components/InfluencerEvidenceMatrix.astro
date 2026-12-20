@@ -12,6 +12,7 @@ const scope = cell('scope', 'This video is principally commercial or marketing c
 const late = cell('unavailable', 'Published after this video; not an omission.');
 const developer = cell('omitted', 'The investigation identifies the relevant late-October developer clarification as absent from the coverage.');
 const records: Record<string, Cell[]> = {
+  'necrit-how-riot-fixed-seraphine': [uncited, uncited, cell('omitted', '00:24–00:51: repeats the Brackern criticism without the 12 October developer explanation.'), cell('omitted', '00:24–00:34: no discussion of the original ELEGY or Skarner interaction.'), developer, cell('omitted', 'The supplied transcript does not compare the six revisions.'), cell('omitted', '07:57–09:15: praises the LoR concert without comparing Standing Room Only, which Necrit narrated in 2020.')],
   'skooch-the-most-cringe-thing-riot-has-done': [scope, scope, scope, scope, late, late, late],
   'tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes': [scope, scope, scope, scope, late, late, late],
   'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent': [uncited, uncited, cell('omitted', '11:45–12:55: the distinction between inability to rescue and indifference is not incorporated.'), cell('discounted', 'Acknowledges intended empathy and altruism while presenting the exploitation interpretation.'), late, late, late],
@@ -42,7 +43,7 @@ const creators = [...new Set(videos.map((video) => video.creator))];
 ---
 <section id="influencer-evidence-matrix" class="research-section">
   <h2>Interactive influencer evidence matrix — eight primary-source pillars</h2>
-  <p>Compare all 17 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. Uncited sources and verified omissions have separate classifications. Unknown cells remain open for review; source availability is assessed by publication date. Nine videos predate the champion theme. Three later videos omit it from their saved spoken transcripts; five later examinations contain no documented citation.</p>
+  <p>Compare all 18 registered videos against the historical evidence. Each row links to its detailed audit. Selective coverage, acknowledged evidence, material omission and version errors are distinct findings. Uncited sources and verified omissions have separate classifications. Unknown cells remain open for review; source availability is assessed by publication date. Nine videos predate the champion theme. Four later videos omit it from their saved spoken transcripts; five later examinations contain no documented citation.</p>
   <div class="matrix-controls">
     <label>Creator
       <select data-matrix-creator><option value="">All creators</option>{creators.map((creator) => <option value={creator}>{creator}</option>)}</select>

@@ -12,7 +12,7 @@ breadcrumbLabel: "Ares (@deicideares)"
 
 Six years after Seraphine's release, esports commentator Ares (@deicideares) claimed that Seraphine clashed with the original lore. The [5 December 2026 engagement capture](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) records the figures above. Compare them with my public offer of FIVE surviving sources: **31 views, one reply and no displayed like count**.
 
-This examination concerns the public lore claim, the subsequent source discussion and the disparity in visibility. It is supplementary to the [17-video influencer investigation](/seraphine-youtube/), not an additional video in that sample.
+This examination concerns the public lore claim, the subsequent source discussion and the disparity in visibility. It is supplementary to the [18-video influencer investigation](/seraphine-youtube/), not an additional video in that sample.
 
 ## 22 October 2026 — the original claim
 
@@ -169,7 +169,7 @@ The counts are captured at different times for different posts; the rounded tota
 
 **ARGUMENTUM AD POPULUM.** Popularity does not establish factual accuracy. My editorial criticism is that the same standard of primary-source verification should apply to commentary regardless of the champion involved or the size of its audience.
 
-This case concerns @deicideares's public statements and correction chronology. It does not attribute the 17-video sample, documented player abuse or other creators' admissions to him.
+This case concerns @deicideares's public statements and correction chronology. It does not attribute the 18-video sample, documented player abuse or other creators' admissions to him.
 
 ## Source records and related examinations
 

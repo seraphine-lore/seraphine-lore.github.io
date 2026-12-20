@@ -18,12 +18,13 @@ tbskyen-seraphines-lore-makes-her-toothless-part-2§TBSkyen: Seraphine's Lore �
 tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent§Seraphine Lore FACT CHECK: TBSkyen — “seraphine's stage is canonically powered by the souls of the innocent” — EMPATHY & RESCUE CONTEXT OMITTED§TBSkyen omitted Riot's Brackern rescue explanation whilst acknowledging empathy, misleading his audience amid harassment of real Seraphine players.
 tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1§TBSkyen: Seraphine Hate — Misinformation & COMPLICITY§TBSkyen fed his audience misinformation, citing an 80% chance of deleting comments for slurs or violent insults. Player harassment. COMPLICITY.
 tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends§TBSkyen: What's the Deal with Seraphine? — Omissions§TBSkyen questioned Riot's plausible deniability whilst omitting HALF the revisions from his audience, reinforcing a hate wagon that harmed real players.
+necrit-how-riot-fixed-seraphine§Necrit — How Riot Fixed Seraphine: Lore Fact Check§Necrit repeats the Brackern criticism without the original developer context. Examine selective coverage, audience influence and player harassment.
 seraphine-necrit§Seraphine Lore: Necrit — Audience Manipulation§Necrit misled his lore audience through contradictions and omitted four of six revisions, reinforcing a hate wagon that harmed real Seraphine players.
 seraphine-nickyboi§Seraphine Lore: NickyBoi — Audience Manipulation§NickyBoi showed selective Riot evidence to his audience, then acknowledged helping encourage a hate cycle that harmed real Seraphine players. 2M views.
 seraphine-proguides§Seraphine Lore: ProGuides — Selective Evidence§ProGuides omitted Riot's Brackern rescue explanation from its audience's lore coverage, amid a hate wagon that harmed real Seraphine players.
 seraphine-skooch§Seraphine Lore: Skooch — Hate Wagon Farming§Skooch used his audience to farm the Seraphine hate wagon: “I know that I have milked her for every single view I can”. Real players faced harassment.
 seraphine-tbskyen§Seraphine Lore: TBSkyen — MINORS, Hate Wagon & COMPLICITY§TBSkyen cited 13-year-old @seradotwav fans, monetised his audience via Patreon and fed the hate wagon, putting young players at risk of harassment.
-§Seraphine Lore — Original Story, Misinformation & Player Harassment§17 video examinations and 8,211,050 sampled views. Original Seraphine and Skarner lore, sexual harassment, MISOGYNY, PARASOCIAL HATRED and corrections.
+§Seraphine Lore — Original Story, Misinformation & Player Harassment§18 video examinations and ~8,526,925 sampled views. Original Seraphine and Skarner lore, sexual harassment, MISOGYNY, PARASOCIAL HATRED and corrections.
 clan-ferros-genocide§Seraphine Lore: Clan Ferros & the Original Brackern Genocide
 cto-legal-statement§Seraphine Lore — CTO: Freedom of Expression
 firstrespawn-what-if-you-were-born-as-seraphine§Seraphine Lore: FirstRespawn — “What if you were born as Seraphine?” — FAIR RETELLING§FirstRespawn credits Riot’s official biography. A separate false family-killing comment received 544 likes on 15 December 2026; the creator’s retelling is fair.
@@ -43,7 +44,7 @@ seraphine-brackern-souls§Seraphine Lore: Brackern Souls, Hextech & Her ELEGY
 seraphine-champion-insights§Seraphine Lore: Champion Insights — Riot’s Original Developer Explanation (2020)
 seraphine-child-safeguarding§Seraphine Lore: MINORS Safeguarding & Influencer Accountability§TBSkyen discussed a 13-year-old fan in October 2020. Compare his Patreon admission, later acknowledgement of slurs and the real-player harassment evidence.
 seraphine-controversy§Seraphine Lore: Why Is Seraphine Controversial? — Fact Check§The 2020 controversy combined marketing and design criticism with false lore claims. Compare Riot’s original evidence and the subsequent influencer admissions.
-seraphine-deicideares§Seraphine Lore: Ares (@deicideares) — Misinformation Amplified§@deicideares amplified lore misinformation: 263.3K views, 14K likes. Player harassment continues. My correction: 133 views, boost paused.
+seraphine-deicideares§Seraphine Lore: Ares (@deicideares) — Evidence§@deicideares amplified lore misinformation to an audience: ~263.3K views. Player harassment continues. Correction: ~133 views, boost paused.
 seraphine-evil§Seraphine Lore: Not Evil — Riot’s Original Characterisation
 seraphine-fact-check§Seraphine Lore Fact Check: Original Brackern Lore & False Claims§Riot’s 12 October 2020 developer explanation establishes empathy. Compare original sources, six biography revisions, influencer omissions and real-player abuse.
 seraphine-genocide§Seraphine Lore: She Did NOT Commit Brackern Genocide
@@ -60,7 +61,7 @@ seraphine-league-of-legends§Seraphine League of Legends — Original Lore, Cont
 seraphine-lgbt§Seraphine — LGBT Representation, SONGS, Ekko & Legends of Runeterra
 seraphine-likeness-allegation§Seraphine Lore: 2020 Likeness Allegation, Riot’s Denial & Corrections
 seraphine-lol§Seraphine LoL — Lore, Champion History, Songs & K/DA
-seraphine-lore-misinformation-investigation§Seraphine Lore Misinformation: Influencer Bias, Google AI & Wikipedia§17 videos, six creators, 8,211,050 sampled views and eight evidence pillars. Riot’s original sources, influencer admissions and real-player harassment.
+seraphine-lore-misinformation-investigation§Seraphine Lore Misinformation: Influencer Bias, Google AI & Wikipedia§18 videos, six creators, ~8,526,925 sampled views and eight evidence pillars. Riot’s original sources, influencer admissions and real-player harassment.
 seraphine-lore-misinformation-six-years-later§Seraphine Lore: Six Years of Misinformation (2020–2026)§Six years of misinformation: October 2026 X discussions, recurring horror imagery and a false comment with 544 likes beneath FirstRespawn’s fair retelling.
 seraphine-marketing-controversy§Seraphine Lore: Marketing Controversy — K/DA, Ultimate Skins and Riot’s Commercial Strategy
 seraphine-misinformation§Seraphine Lore Misinformation — Influencer Cherry-Picking, Google AI & Wikipedia
@@ -82,7 +83,7 @@ seraphine-spideraxe30§Seraphine Lore: Spideraxe30, League Wiki & Editorial Acco
 seraphine-standing-room-only§Seraphine Lore: Standing Room Only — Original Short Story, Motivation and Dreamsong Parallels
 seraphine-villain§Seraphine Lore: Not a Villain — Riot’s Original Characterisation
 seraphine-vs-2xko§Seraphine Lore: 2XKO vs Seraphine — 6.29× Sampled Views
-seraphine-youtube§Seraphine Lore — Audience Manipulation & Hate Wagon§17 videos. 8.21M views. Audience manipulation, hate wagon farming and parasocial MISOGYNY. Real, sentient players subjected to harassment.
+seraphine-youtube§Seraphine Lore — Audience Manipulation & Hate Wagon§18 videos. ~8.53M views. Audience manipulation, hate wagon farming and parasocial MISOGYNY. Real, sentient players subjected to harassment.
 skarner-biography§Skarner Biography — The Crystal Vanguard: Original Brackern Lore (2016–2020)
 skarner-dreamsong§Skarner Dreamsong: Original Brackern Lore, the Human Survivor and Seraphine
 skarnerphine§Skarnerphine: The Seraphine and Skarner Lore Controversy Explained

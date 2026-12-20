@@ -89,7 +89,7 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 | Original narrative foundation | May 2016, before Seraphine's introduction |
 | Historical biography | Six compared changes, 13–29 October 2020 |
 | Selected original commentary sample | 12 videos; 5,739,260 recorded views |
-| Expanded commentary sample | 17 videos; 8,211,050 recorded views |
+| Expanded commentary sample | 18 videos; ~8,526,925 recorded views |
 | Public player evidence | 15 Reddit discussions and one archived YouTube account |
 | Wiki audio contributions | Two edits; three substantive correction points; +3,831 bytes |
 | AI evidence | Dated Claude and Gemini outputs, corrections and source records |

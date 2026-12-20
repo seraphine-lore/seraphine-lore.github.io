@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Lore Misinformation: Influencer Bias, Google AI and Wikipedia | SERAPHINE LORE"
 h1: "Seraphine Lore Misinformation: A Cross-Functional Product Team Investigates Six Years of Influencer Narratives"
-heroSubtitle: "17 VIDEOS. SIX CREATORS. 8,211,050 CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. 136 VIDEO–SOURCE CLASSIFICATIONS. Six years of misinformation and real-player harassment."
+heroSubtitle: "18 VIDEOS. SIX CREATORS. ~8,526,925 CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. 144 VIDEO–SOURCE CLASSIFICATIONS. Six years of misinformation and real-player harassment."
 description: "Riot published Seraphine’s empathy and Brackern lore on League’s official website before the backlash. Cross-examination of YouTube omissions, Google AI citations and Wikipedia’s six-year gap."
 ---
 
@@ -172,15 +172,16 @@ The [official champion theme video](https://www.youtube.com/watch?v=O11UcwRctAE)
 
 [League Wiki, references 5 and 6](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#References), attributes two further statements to narrative writer Daniel “Istogaiden” Couts: the performance in Standing Room Only is implied to be her champion theme, and nearby champions’ themes represent what she hears, with her own renditions differing from the official compositions. The underlying originals have not been independently retrieved.
 
-**Influencer source coverage:** Nine of the 17 examined videos predate the theme. Three later saved spoken transcripts omit it, accounting for 894,886 recorded cumulative views. Five other later examinations contain no documented citation. The eight post-publication videos account for 3,967,886 recorded cumulative views.
+**Influencer source coverage:** Nine of the 18 examined videos predate the theme. Four later supplied spoken transcripts omit it, accounting for ~1,210,761 recorded cumulative views. Five other later examinations contain no documented citation. The nine post-publication videos account for ~4,283,761 recorded cumulative views.
 
 | Video | Saved transcript examined | Finding |
 | --- | --- | --- |
 | [Necrit — 4 November 2020](/necrit-they-changed-seraphines-lore-is-it-better/) | 249 lines, 00:00–14:44 | Theme omitted; narrates Standing Room Only at 05:01–13:16 and questions characterisation at 13:17–14:44. |
 | [Skooch — 6 November 2020](/skooch-my-final-thoughts-on-seraphine/) | 323 lines, 00:00–24:15 | Theme omitted; discusses covers and MORE at 17:54–20:13. |
 | [TBSkyen — 27 January 2021](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) | 1,009 lines, 00:00–1:15:52 | Theme omitted; discusses the protest-singer direction at 25:32–29:10 and K/DA music, lyrics and vocal performance at 40:23–44:00. |
+| [Necrit — 22 December 2022](/necrit-how-riot-fixed-seraphine/) | Supplied spoken transcript, 00:00–12:10 | Theme omitted; praises LoR musical characterisation without comparing the original theme. |
 
-Compare the eighth column in the [interactive influencer evidence matrix](/seraphine-youtube/#influencer-evidence-matrix). The three omission findings concern the saved spoken transcripts.
+Compare the eighth column in the [interactive influencer evidence matrix](/seraphine-youtube/#influencer-evidence-matrix). The four omission findings concern the saved spoken transcripts.
 
 ### OG Skarner's Dreamsong: healing, reciprocal song and the human intermediary
 
@@ -276,7 +277,7 @@ Approximate cumulative views recorded November 2026. Every title links to its in
 
 **Additional revision review — 27 January 2021:** TBSkyen, *What's the deal with Seraphine? || character review (League of Legends)*. [Dedicated examination](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/). Approximately 318,790 views, recorded on 21 November 2026; included in the expanded audience sample.
 
-**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). **Part 3 — 18 June 2021:** TBSkyen Shorts, *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*, approximately 825,000 views and 41,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/). **Downstream evidence — 11 October 2026:** Craisze, *Seraphine Six Years Later: An academic retrospective on how everything went wrong*, approximately 61,000 views and 1,300 likes (captured 29 November 2026). [Dedicated examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/). The expanded 17-video sample totals approximately **8,211,050 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable.
+**Supplementary evidence — 18 June 2021:** TBSkyen Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Part 2 — 18 June 2021:** TBSkyen Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). **Part 3 — 18 June 2021:** TBSkyen Shorts, *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*, approximately 825,000 views and 41,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/). **Downstream evidence — 11 October 2026:** Craisze, *Seraphine Six Years Later: An academic retrospective on how everything went wrong*, approximately 61,000 views and 1,300 likes (captured 29 November 2026). [Dedicated examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/). **December 2022 follow-up:** [Necrit — How Riot Fixed Seraphine](/necrit-how-riot-fixed-seraphine/) adds ~315,875 views. The expanded 18-video sample totals **~8,526,925 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable.
 
 *Editorial note: Capitalisation within quotations highlights the words under examination; the original source wording is retained.*
 
@@ -284,7 +285,7 @@ Approximate cumulative views recorded November 2026. Every title links to its in
 
 #### Ares (@deicideares) — October 2026 esports commentary
 
-The [October 2026 supplementary source-provenance examination](/october-2026-source-provenance/) applies the same cross-examination dimensions to social-media research and correction visibility. It distinguishes discoverability from availability, a source offer from demonstrated access, and engagement from proof of factual accuracy. It is separate from the 17-video sample.
+The [October 2026 supplementary source-provenance examination](/october-2026-source-provenance/) applies the same cross-examination dimensions to social-media research and correction visibility. It distinguishes discoverability from availability, a source offer from demonstrated access, and engagement from proof of factual accuracy. It is separate from the 18-video sample.
 
 The 21 October discussion is also relevant to this examination. Both sides of the renewed debate must be tested against the same primary sources, regardless of which champion or commentator they favour.
 
@@ -307,9 +308,9 @@ The 21 October discussion is also relevant to this examination. Both sides of th
 5. [Marc Merrill's statement (28 October)](https://x.com/MarcMerrill/status/1321595282878996482) and [Jeevun Sidhu's clarification (29 October)](https://twitter.com/JeevunSidhu/status/1321936795597066241), also [shared on Reddit](https://www.reddit.com/r/SeraphineMains/comments/jkk42b).
 6. [All six biography revisions (29 October 2020)](/seraphine-lore-changes/), especially #3, #5 and #6 considered together.
 7. [Standing Room Only (29 October 2020)](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/).
-8. [Seraphine’s official champion theme (29 October 2020)](/seraphine-champion-theme-song/) — original music and lyrics; Riot’s composition documentation. Nine earlier videos predate the theme; three saved spoken transcripts omit it (894,886 recorded views), and five later examinations contain no documented citation.
+8. [Seraphine’s official champion theme (29 October 2020)](/seraphine-champion-theme-song/) — original music and lyrics; Riot’s composition documentation. Nine earlier videos predate the theme; four supplied spoken transcripts omit it (~1,210,761 recorded views), and five later examinations contain no documented citation.
 
-The [complete influencer evidence matrix](/seraphine-youtube/#influencer-evidence-matrix) evaluates 17 videos against these eight pillars: 136 individual source-coverage classifications. It distinguishes omissions, selective coverage, acknowledged but discounted evidence, acknowledgement, historical version errors, sources not yet published, material outside scope, coverage not established and cases with no documented citation. The classifications concern source coverage, not 136 independently established factual errors. The detailed cross-examinations separately identify claims that contradict Riot Games’ primary-source evidence. Sources published after a video cannot constitute omissions from that video.
+The [complete influencer evidence matrix](/seraphine-youtube/#influencer-evidence-matrix) evaluates 18 videos against these eight pillars: 144 individual source-coverage classifications. It distinguishes omissions, selective coverage, acknowledged but discounted evidence, acknowledgement, historical version errors, sources not yet published, material outside scope, coverage not established and cases with no documented citation. The classifications concern source coverage, not 144 independently established factual errors. The detailed cross-examinations separately identify claims that contradict Riot Games’ primary-source evidence. Sources published after a video cannot constitute omissions from that video.
 
 The [historical primary-source archive](/primary-source-archive/) preserves dated extracts and all six biography changes in a versioned record. The [source provenance register](/sources/#primary-source-provenance) identifies authors, publication dates, source types and historical context. Original publications, archived versions and secondary accounts are distinguished so that repeated interpretations are not mistaken for independent corroboration.
 
@@ -687,7 +688,27 @@ Despite explicitly examining the revised biography, Necrit compares only two of 
 
 **Separate criticisms:** A limited depiction of her path to fame (3:25–3:49) and dissatisfaction with her costume (3:50–4:46; 14:25 onward) concern narrative execution and aesthetics. Neither proves a lack of empathy or motivation. His claim that she cares only about her voice, not appearance (4:31–4:46), is not established by the material he cites.
 
-**Finding:** This is a demonstrable pattern of selective comparison (two of six changes), omission of an available primary developer explanation, and a final conclusion that fails to account for material he personally narrated. The strongest evidential finding is not concealed footage but **acknowledged evidence discounted at the point of judgement**. THREE VIDEOS. 924,035 cumulative sampled views. Necrit repeatedly narrates Seraphine's struggle and motivation before dismissing them. His November revision comparison examines just TWO of SIX changes. The contradictions and omissions are documented across his 14 October, 18 October and 4 November publications.
+**Finding:** This is a demonstrable pattern of selective comparison (two of six changes), omission of an available primary developer explanation, and a final conclusion that fails to account for material he personally narrated. The strongest evidential finding is not concealed footage but **acknowledged evidence discounted at the point of judgement**. FOUR VIDEOS. ~1,239,910 cumulative sampled views. Necrit repeatedly narrates Seraphine's struggle and motivation before dismissing them. His November revision comparison examines just TWO of SIX changes. His 2020 publications establish the pattern; his December 2022 video repeats the Brackern criticism.
+
+#### Necrit — 22 December 2022: How Riot Fixed Seraphine
+
+[Original video](https://www.youtube.com/watch?v=LQdOs0pjMHY) · [Individual examination](/necrit-how-riot-fixed-seraphine/) · [Necrit profile](/necrit/).
+
+**~315,875 views · ~18,000 likes · 12:36 duration.** The supplied mobile screenshot displays 22 December 2022, ~316K views and ~18K likes. The YouTube search record displays 21 December 2022 and ~315,875 views (consulted 20 December 2026). The examination uses the supplied spoken transcript, not an independent review of every visual frame.
+
+**00:24–00:34 — Brackern existence.** Necrit says that Seraphine could talk to the Brackern but “she never told anyone that the Brackern even exists”. Compare her original 2020 VO: “The brackern fuel our city, our future. All I can do is SING their ELEGY.” She explicitly names the Brackern and their exploitation in dialogue. The line communicates their existence to players; it does not depict a public announcement to Piltover. Necrit does not address that line, the original Skarner interaction or Riot's October developer clarifications. The CTO identifies the original VO/QA delivery failure as a defect in communicating Riot's narrative intention. [Original VO](/seraphine-voice-lines/) · [Developer clarifications](/seraphine-lore-changes/).
+
+**00:46–00:51 — “managed to fix seraphine”.** Riot's [Champion Insights, 12 October 2020](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) already establishes empathy, the struggle to control her abilities and the distinction between inability to rescue the trapped souls and indifference. Necrit's supplied transcript does not discuss this article.
+
+| 2022 video | Original 2020 evidence |
+| --- | --- |
+| 01:11–01:23: praises work on instruments rather than effortless talent | Original biography and Champion Insights document her struggle to understand and control overwhelming empathic abilities. LoR adds visible technical work. |
+| 04:28–05:18: praises her father's sacrifices | Her original biography already establishes parental sacrifice and support. |
+| 07:57–09:15: praises the concert and costume | [Standing Room Only](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/) already depicts a concert, stage fright and temporary reconciliation between Piltover and Zaun. LoR adds new characters and artwork. |
+
+**Standing Room Only — 29 October 2020.** Daniel Couts closes the original short story with “But I won't ever stop trying to listen.” Necrit narrated that story in his own November 2020 video. His December 2022 transcript does not compare it with the LoR concert. Riot's [official Legends of Runeterra champion reveal, 8 October 2022](https://www.youtube.com/watch?v=HVSToi85dq0), explicitly links the original champion theme, champion biography and *Standing Room Only* in its description. Riot connected the new expansion to its original narrative sources.
+
+**Finding:** Legends of Runeterra expands Seraphine's original characterisation. The 2022 video repeats the Brackern criticism without addressing the original ELEGY, developer explanation, six revisions or short story. Praise for additional character design and story details does not resolve those omissions. Compare [DreamSONG](/skarner-dreamsong/), [Champion Insights](/seraphine-champion-insights/), [all six revisions](/seraphine-lore-changes/) and [Standing Room Only](/seraphine-standing-room-only/).
 
 #### T B Skyen — 12 October 2020: Let's think out loud about Seraphine and what she's selling for 28 minutes
 
@@ -1181,7 +1202,7 @@ Now compare the influencers' own statements about their real-world audience ince
 
 He describes the subject as “the FREEST CONTENT”.
 
-The expanded seventeen-video evidence sample accumulated approximately 8,211,050 cumulative views, including the January 2021 review (318,790 views recorded on 21 November 2026), all three June 2021 Shorts and the October 2026 downstream retrospective. The retrospective is examined as subsequent source propagation rather than original release-period coverage. The original twelve-video 2020 publication sample remains separately identifiable.
+The expanded eighteen-video evidence sample accumulated ~8,526,925 cumulative views, including the January 2021 review (318,790 views recorded on 21 November 2026), all three June 2021 Shorts, the December 2022 Necrit examination and the October 2026 downstream retrospective. The retrospective is examined as subsequent source propagation rather than original release-period coverage. The original twelve-video 2020 publication sample remains separately identifiable.
 
 **The satire writes itself: the fictional character's supposed career-driven motivation is unsupported by Riot Games’ primary-source evidence and contradicts her documented motivations, while the real influencers' audience and monetisation incentives are documented in their own statements.**
 
@@ -1241,7 +1262,7 @@ Riot's 20 August 2026 announcement identified December as the end of active deve
 | 2XKO — additional Dopey Short | 1 | 287,000 |
 | 2XKO — expanded | 14 | 912,333 |
 | Seraphine — original 2020 sample | 12 | 5,739,260 |
-| Seraphine — expanded 2020–2026 sample | 17 | 8,211,050 |
+| Seraphine — expanded 2020–2026 sample | 18 | ~8,526,925 |
 
 The original Seraphine sample accumulated approximately **6.29 times** the views of the expanded 2XKO sample. These selected samples have different accumulation periods; the comparison demonstrates their recorded audience scale, not total topic-wide coverage or unique viewers. The 2XKO aggregate comes from the 29 November 2026 comparison record; the complete individual video evidence register remains outstanding.
 

@@ -29,15 +29,15 @@ test('all document layouts use concise browser and social titles without the ope
 test('homepage search metadata presents the original lore and safeguarding evidence', () => {
   const meta = searchMetadata('/', 'Seraphine Lore Misinformation Investigation | SERAPHINE LORE', 'Old description');
   assert.equal(meta.title, 'Seraphine Lore — Original Story, Misinformation & Player Harassment');
-  assert.match(meta.description, /17 video examinations and 8,211,050 sampled views/);
+  assert.match(meta.description, /18 video examinations and ~8,526,925 sampled views/);
   assert.doesNotMatch(meta.title + meta.description, /#operation-nightmareELEGY/);
 });
 
-test('all 24 English influencer routes use concise findings about audience influence and player harm', () => {
+test('all 25 English influencer routes use concise findings about audience influence and player harm', () => {
   const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'));
-  assert.equal(videos.length, 17);
+  assert.equal(videos.length, 18);
   const slugs = [...videos.map(video => video.slug), 'seraphine-necrit', 'seraphine-tbskyen', 'seraphine-skooch', 'seraphine-nickyboi', 'seraphine-proguides', 'seraphine-deicideares', 'seraphine-youtube'];
-  assert.equal(new Set(slugs).size, 24);
+  assert.equal(new Set(slugs).size, 25);
   for (const slug of slugs) {
     const meta = searchMetadata('/' + slug + '/', 'Old title', 'Old description');
     assert.notEqual(meta.title, 'Old title', slug);

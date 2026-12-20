@@ -42,7 +42,7 @@ On 6 January 2022, [NickyBoi publicly acknowledged](https://x.com/NickyBoiYT/sta
 
 **COMPLICITY & ACCOUNTABILITY.** The investigation's criticism is that continuing to amplify misleading lore and attention-farming narratives, whilst recognising both younger-audience vulnerability and the hostility surrounding the character, is incompatible with the safeguarding standard invoked against Riot. A fictional character cannot experience harassment. Real teenagers who follow her music, enjoy her character and play the game can.
 
-The [full influencer evidence register](/seraphine-youtube/) documents 17 videos, six creators, 8,211,050 cumulative views, eight historical evidence pillars and 136 video–source classifications. The [player abuse investigation](/seraphine-player-abuse/) and [community misogyny research](/seraphine-misogyny/) document the treatment of real, sentient players.
+The [full influencer evidence register](/seraphine-youtube/) documents 18 videos, six creators, ~8,526,925 cumulative views, eight historical evidence pillars and 144 video–source classifications. The [player abuse investigation](/seraphine-player-abuse/) and [community misogyny research](/seraphine-misogyny/) document the treatment of real, sentient players.
 
 ### Six years later — the safeguarding concern continues
 

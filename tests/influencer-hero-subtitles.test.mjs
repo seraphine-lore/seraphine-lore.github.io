@@ -12,9 +12,9 @@ const consolidated = creators.map(creator => 'seraphine-' + creator);
 const expected = [...individual, ...consolidated].sort();
 
 test('every registered influencer video and consolidated creator has exactly one dedicated hero subtitle', () => {
-  assert.equal(individual.length, 17);
+  assert.equal(individual.length, 18);
   assert.equal(consolidated.length, 5);
-  assert.equal(new Set(expected).size, 22);
+  assert.equal(new Set(expected).size, 23);
   assert.deepEqual(Object.keys(influencerHeroSubtitles).sort(), expected);
   assert.equal(Object.keys(researchHeroSubtitles).length, 18);
   for (const slug of expected) {
@@ -29,9 +29,10 @@ test('every registered influencer video and consolidated creator has exactly one
 });
 
 test('individual subtitles match the dated video evidence register, without counting a collaboration twice', () => {
-  assert.equal(videos.filter(video => video.sample).reduce((sum, video) => sum + video.views, 0), 8_211_050);
+  assert.equal(videos.filter(video => video.sample).reduce((sum, video) => sum + video.views, 0), 8_526_925);
   for (const video of videos) {
     const copy = influencerHeroSubtitles[video.slug];
+    assert.ok(copy.includes('~' + video.views.toLocaleString('en-GB')), video.slug + ': approximate views');
     assert.ok(copy.includes(video.views.toLocaleString('en-GB')), video.slug + ': views');
     if (video.likes !== undefined) assert.ok(copy.includes(video.likes.toLocaleString('en-GB')), video.slug + ': likes');
   }

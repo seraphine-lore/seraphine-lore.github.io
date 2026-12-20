@@ -47,7 +47,7 @@ The attention economy rewards the ability to attract and retain an audience. Con
 | Selected sample | Videos | Approximate cumulative views |
 | --- | ---: | ---: |
 | Original 2020 Seraphine sample | 12 | 5,739,260 |
-| Expanded Seraphine sample, 2020–2026 | 17 | 8,211,050 |
+| Expanded Seraphine sample, 2020–2026 | 18 | ~8,526,925 |
 | Expanded 2XKO sample | 14 | 912,333 |
 
 The original Seraphine sample accumulated roughly 6.29 times the views of the expanded 2XKO sample. The comparison concerns selected videos about one champion and a standalone game, not a census of either audience. The accumulation periods differ, viewers can overlap, and the complete individual 2XKO register remains outstanding. No revenue estimate follows from these counts.

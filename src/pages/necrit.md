@@ -14,13 +14,14 @@ Necrit is a gaming creator whose public channel specialises in League of Legends
 
 ## Seraphine investigation
 
-**3 examined videos · 924,035 recorded cumulative views.** The shared Skooch–NickyBoi collaboration appears in both relevant profiles and is counted once in the master video register.
+**4 examined videos · ~1,239,910 recorded cumulative views.**
 
 | Video — linked cross-examination | Published | Views | Cherry-picking / source finding | Audience influence and implications |
 | --- | --- | ---: | --- | --- |
-| [Rift News: Seraphine Backlash, Ranked Rewards & New Skins](/necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins/) | 14 Oct 2020 | 215,095 | 14:07–14:36: narrates her desire to alleviate suffering, then says she has no real motivation. | Contradictory narration gives the audience a negative conclusion at odds with the evidence presented. |
-| [Was Seraphine Forced Into Runeterra?](/necrit-was-seraphine-forced-into-runeterra/) | 18 Oct 2020 | 378,859 | 11:32 and 14:26–15:24: denies struggle and motivation after narrating both; 15:44–16:34: endorses fellow commentators. | Influencer amplification reinforces an incomplete account of the character. |
-| [They Changed Seraphine's Lore - Is it Better?](/necrit-they-changed-seraphines-lore-is-it-better/) | 4 Nov 2020 | 330,081 | Examines revisions #1 and #2; four of six omitted, including #3, #5 and #6. | A 33% comparison gives the audience a misleadingly incomplete basis for judging Riot's revisions. |
+| [Rift News: Seraphine Backlash, Ranked Rewards & New Skins](/necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins/) | 14 Oct 2020 | ~215,095 | 14:07–14:36: narrates her desire to alleviate suffering, then says she has no real motivation. | Contradictory narration gives the audience a negative conclusion at odds with the evidence presented. |
+| [Was Seraphine Forced Into Runeterra?](/necrit-was-seraphine-forced-into-runeterra/) | 18 Oct 2020 | ~378,859 | 11:32 and 14:26–15:24: denies struggle and motivation after narrating both; 15:44–16:34: endorses fellow commentators. | Influencer amplification reinforces an incomplete account of the character. |
+| [They Changed Seraphine's Lore - Is it Better?](/necrit-they-changed-seraphines-lore-is-it-better/) | 4 Nov 2020 | ~330,081 | Examines revisions #1 and #2; four of six omitted, including #3, #5 and #6. | A 33% comparison gives the audience a misleadingly incomplete basis for judging Riot's revisions. |
+| [How Riot Fixed Seraphine](/necrit-how-riot-fixed-seraphine/) | 22 Dec 2022 | ~315,875 | 00:24–00:51: repeats Brackern criticism without the original ELEGY or developer clarification; praises the LoR expansion. | Original narrative evidence remains absent two years after release. |
 
 ## Findings and accountability
 

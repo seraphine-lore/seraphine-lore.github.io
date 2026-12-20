@@ -9,7 +9,7 @@ const config = [
     "Necrit’s Seraphine Lore Misinformation",
     "Necrit’s Seraphine Lore Misinformation: A Primary-Source Cross-Examination",
     "Examine Necrit’s Seraphine lore claims, Skarner controversy and retcon analysis against Riot’s original developer evidence, including omitted biography revisions.",
-    "Necrit compared two of six October biography changes in his November review. The evidence below traces his earlier criticism, acknowledged narrative context and subsequent comparison.",
+    "Necrit compared two of six October biography changes in his November review. The evidence below traces his earlier criticism, acknowledged narrative context and subsequent comparison. His December 2022 video repeats the Brackern criticism without examining the original ELEGY or developer explanation.",
     [
       [
         "Necrit — 14 October",
@@ -22,7 +22,8 @@ const config = [
       [
         "Necrit — 4 November",
         "They Changed Seraphine's Lore - Is it Better?"
-      ]
+      ],
+      ["Necrit — 22 December 2022", "How Riot Fixed Seraphine"]
     ]
   ],
   [
@@ -159,7 +160,7 @@ for(const [slug,name,title,h1,description,lead,sections] of config){
 
 const indexSlug = 'seraphine-youtube';
 const dateLabel = value => new Intl.DateTimeFormat('en-GB', { day:'numeric', month:'long', year:'numeric', timeZone:'UTC' }).format(new Date(value+'T00:00:00Z'));
-const viewsLabel = video => video.views === null ? 'Not recorded in the audience sample' : 'Approximately '+video.views.toLocaleString('en-GB');
+const viewsLabel = video => video.views === null ? 'Not recorded in the audience sample' : '~'+video.views.toLocaleString('en-GB');
 const tableText = value => String(value).replaceAll('|', '\\|');
 const videoLink = video => '['+tableText(video.title)+'](/'+video.slug+'/)';
 const writeMarkdown = (slug, frontmatter, body) => {
@@ -222,6 +223,7 @@ for(const video of videos) {
 const groups=[
   ['October–November 2020 — original release coverage', videos.filter(v=>v.published.startsWith('2020'))],
   ['January–June 2021 — subsequent reviews and Shorts', videos.filter(v=>v.published.startsWith('2021'))],
+  ['December 2022 — Legends of Runeterra expansion', videos.filter(v=>v.published.startsWith('2022'))],
   ['October 2026 — downstream misinformation propagation', videos.filter(v=>v.published.startsWith('2026'))],
 ];
 const sampled=videos.filter(v=>v.sample);
@@ -229,24 +231,24 @@ const sampleTotal=sampled.reduce((sum,v)=>sum+v.views,0);
 const initial=sampled.filter(v=>v.published.startsWith('2020'));
 const initialTotal=initial.reduce((sum,v)=>sum+v.views,0);
 const indexTitle = 'Seraphine YouTube — Six Years of Misinformation, Influencer Complicity & Attention Farming';
-const indexDescription = videos.length+' videos. '+sampleTotal.toLocaleString('en-GB')+' views. Six years of Seraphine lore misinformation, omitted Riot evidence, attention farming and documented player harassment.';
+const indexDescription = videos.length+' videos. ~'+sampleTotal.toLocaleString('en-GB')+' views. Six years of Seraphine lore misinformation, omitted Riot evidence, attention farming and documented player harassment.';
 const indexBody=[
-  '**'+videos.length+' VIDEOS. SIX CREATORS. '+sampleTotal.toLocaleString('en-GB')+' CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. '+videos.length*8+' VIDEO–SOURCE CLASSIFICATIONS.**',
+  '**'+videos.length+' VIDEOS. SIX CREATORS. ~'+sampleTotal.toLocaleString('en-GB')+' CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. '+videos.length*8+' VIDEO–SOURCE CLASSIFICATIONS.**',
   "Timestamped cross-examinations documenting omitted primary sources, contradictory lore claims, selective presentation, influencer amplification and commercial incentives. The influencers' own public statements expose the irony: acknowledgements of hatred, slurs and violent insults whilst misinformation surrounding a fictional teenage girl continued to spread.",
   '**[REAL PLAYERS. SEXUAL HARASSMENT.](/seraphine-player-abuse/) [MISOGYNY.](/seraphine-misogyny/) [PARASOCIAL HATRED.](/seraphine-parasocial-hatred/) [MINORS.](/seraphine-child-safeguarding/)**',
   'Each video title links to our timestamped cross-examination, with the original upload and primary sources. The evidence separates commercial criticism, lore claims, revision reviews and downstream propagation.',
-  '**'+videos.length+' examined videos · '+sampled.length+' in the quantified audience sample · approximately '+sampleTotal.toLocaleString('en-GB')+' cumulative views.** The original '+initial.length+'-video 2020 sample accounts for approximately '+initialTotal.toLocaleString('en-GB')+' views.',
+  '**'+videos.length+' examined videos · '+sampled.length+' in the quantified audience sample · ~'+sampleTotal.toLocaleString('en-GB')+' cumulative views.** The original '+initial.length+'-video 2020 sample accounts for ~'+initialTotal.toLocaleString('en-GB')+' views.',
   ...groups.map(([heading,items])=>'## '+heading+'\n\n'+[
     '| Published | Creator | Video and examination | Recorded views | Evidence focus |',
     '| --- | --- | --- | --- | --- |',
-    ...items.map(v=>'| '+dateLabel(v.published)+' | '+v.creator+' | '+videoLink(v)+' | '+(v.views===null?'Not recorded':'≈'+v.views.toLocaleString('en-GB'))+' | '+tableText(v.category)+' |'),
+    ...items.map(v=>'| '+dateLabel(v.published)+' | '+v.creator+' | '+videoLink(v)+' | '+(v.views===null?'Not recorded':'~'+v.views.toLocaleString('en-GB'))+' | '+tableText(v.category)+' |'),
   ].join('\n')),
   '## Creator profiles and public career information',
   "- [Necrit](/necrit/)\n- [TBSkyen](/tbskyen/)\n- [Skooch](/skooch/)\n- [NickyBoi](/nickyboi/)\n- [ProGuides](/proguides/)\n- [Craisze](/craisze/)\n- [Ares (@deicideares)](/deicideares/)",
   '## Consolidated creator examinations',
   config.map(([slug,name])=>'- ['+name+'](/seraphine-'+slug+'/)').join('\n')+'\n- [Craisze — downstream retrospective](/'+videos.find(v=>v.creator==='Craisze').slug+'/)',
   '## Supplementary social-media examination',
-  '[Ares (@deicideares) — October 2026 esports commentary](/seraphine-deicideares/): 263,300 recorded views and 14,000 likes on the lore claim; 31 views on the five-source offer. Separate from the 17-video sample.',
+  '[Ares (@deicideares) — October 2026 esports commentary](/seraphine-deicideares/): ~263,300 recorded views and 14,000 likes on the lore claim; ~31 views on the five-source offer. Separate from the 18-video sample.',
   '## Original sources and historical context',
   '[Champion Insights: Seraphine — Riot, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Original lore](/seraphine-original-lore/) · [All six biography revisions](/seraphine-lore-changes/) · [Brackern evidence](/seraphine-helped-brackern-skarner/) · [Champion theme](/seraphine-champion-theme-song/) · [Original Skarner biography](/skarner-biography/) · [Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)',
 ].join('\n\n');

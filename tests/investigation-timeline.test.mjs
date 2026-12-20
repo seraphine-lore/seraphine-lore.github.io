@@ -19,7 +19,7 @@ test('Timeline is cross-linked from the evidence hubs and retains correction pro
   for (const page of ['seraphine-fact-check', 'seraphine-corrections', 'seraphine-faq', 'seraphine-hate-train']) {
     assert.ok(read('src/pages/' + page + '.md').includes('/seraphine-investigation-timeline/'));
   }
-  for (const marker of ['+3,831 bytes', '8,211,050', 'community misogyny', 'feedback receipt', 'HEAR the SONG. LISTEN to the ELEGY.']) {
+  for (const marker of ['+3,831 bytes', '8,526,925', 'community misogyny', 'feedback receipt', 'HEAR the SONG. LISTEN to the ELEGY.']) {
     assert.ok(article.includes(marker), marker);
   }
 });

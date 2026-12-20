@@ -38,7 +38,7 @@ The central editorial question is whether material context was omitted, particul
 
 ## 4. ATTENTION FARMING and bandwagon amplification
 
-Record the sample, dates and displayed engagement figures; distinguish repeated exposure from independent corroboration. The [attention-farming analysis](/seraphine-attention-farming/) and [bandwagon effect](/seraphine-bandwagon-effect/) examine the selected commentary sample, reciprocal promotion and an archived acknowledgement of views incentives. The timeline records 8,211,050 views across 17 selected videos. These are cumulative displayed counts, not unique viewers, verified income or proof of audience agreement.
+Record the sample, dates and displayed engagement figures; distinguish repeated exposure from independent corroboration. The [attention-farming analysis](/seraphine-attention-farming/) and [bandwagon effect](/seraphine-bandwagon-effect/) examine the selected commentary sample, reciprocal promotion and an archived acknowledgement of views incentives. The timeline records ~8,526,925 views across 18 selected videos. These are cumulative displayed counts, not unique viewers, verified income or proof of audience agreement.
 
 A declared incentive is evidence of that declaration. Reach is evidence of reach. Source omissions are evaluated separately. Neither popularity nor low visibility determines factual accuracy. Comparisons between posts with different publication dates, audiences or promotion conditions must retain that context.
 

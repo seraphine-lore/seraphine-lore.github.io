@@ -90,7 +90,7 @@ The accusation that Seraphine knowingly exploited the Brackern for personal fame
 
 Complicit false narratives have contributed to the harassment of real, sentient players. Following a bereavement, my wife turned to gaming for relaxation, only to encounter sexual harassment simply for being Seraphine.
 
-The scale of the investigation: **8,211,050 cumulative views across 17 examined YouTube videos, six creators, eight historical primary-source pillars and 136 video–source classifications.** The original release-period sample alone records 5,739,260 views.
+The scale of the investigation: **~8,526,925 cumulative views across 18 examined YouTube videos, six creators, eight historical primary-source pillars and 144 video–source classifications.** The original release-period sample alone records ~5,739,260 views. [Necrit’s December 2022 follow-up — How Riot Fixed Seraphine](https://seraphine-lore.github.io/necrit-how-riot-fixed-seraphine/) adds ~315,875 views.
 
 [Original narrative evidence](https://seraphine-lore.github.io/seraphine-original-lore/) · [Timestamped video examinations and evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [AI misinformation](https://seraphine-lore.github.io/seraphine-ai-misinformation/) · [Player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/)
 
@@ -215,9 +215,9 @@ An independent investigation into six years of misinformation surrounding Seraph
 | Measure | Recorded evidence |
 | --- | --- |
 | Original release-period sample | 12 videos; approximately 5,739,260 cumulative views |
-| Expanded investigation | 17 videos across six creators; approximately 8,211,050 cumulative views |
+| Expanded investigation | 18 videos across six creators; ~8,526,925 cumulative views |
 | Historical evidence framework | Eight primary-source pillars, including all six October 2020 biography changes |
-| Interactive coverage matrix | 17 videos × eight pillars = 136 classified cells, including unknown and not-yet-published classifications |
+| Interactive coverage matrix | 18 videos × eight pillars = 144 classified cells, including unknown and not-yet-published classifications |
 | Comparative 2XKO sample | 14 videos; approximately 912,333 cumulative views |
 | Audience comparison | Original Seraphine sample: approximately 6.29× the expanded 2XKO sample |
 | Technical delivery | Astro static research website, generated evidence pages, shared evidence components, GitHub Actions and GitHub Pages |
@@ -340,9 +340,9 @@ Evidence is organised by source, publication date, relevant timestamp, quotation
 5. [Marc Merrill's statement (28 October)](https://x.com/MarcMerrill/status/1321595282878996482) and [Jeevun Sidhu's clarification (29 October)](https://twitter.com/JeevunSidhu/status/1321936795597066241), also [shared on Reddit](https://www.reddit.com/r/SeraphineMains/comments/jkk42b).
 6. [All six biography revisions (29 October 2020)](https://seraphine-lore.github.io/seraphine-lore-changes/), especially #3, #5 and #6 considered together.
 7. [Standing Room Only (29 October 2020)](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/).
-8. [Seraphine’s official champion theme (29 October 2020)](https://seraphine-lore.github.io/seraphine-champion-theme-song/) — original music and lyrics; Riot’s composition documentation. Nine earlier videos predate the theme; three saved spoken transcripts omit it (894,886 recorded views), and five later examinations contain no documented citation.
+8. [Seraphine’s official champion theme (29 October 2020)](https://seraphine-lore.github.io/seraphine-champion-theme-song/) — original music and lyrics; Riot’s composition documentation. Nine earlier videos predate the theme; four supplied spoken transcripts omit it (~1,210,761 recorded views), and five later examinations contain no documented citation.
 
-The shared evidence component exposes these pillars across five consolidated creator pages, 17 individual video pages and the YouTube index. Sources are evaluated against the date of each video; subsequent material is not counted as an earlier omission.
+The shared evidence component exposes these pillars across five consolidated creator pages, 18 individual video pages and the YouTube index. Sources are evaluated against the date of each video; subsequent material is not counted as an earlier omission.
 
 ## Established Findings
 
@@ -364,7 +364,7 @@ The shared evidence component exposes these pillars across five consolidated cre
 
 Riot’s [official Seraphine publication record](https://www.leagueoflegends.com/en-us/news/tags/seraphine/) dates [Seraphine, The Starry-Eyed Songstress — Champion Theme](https://www.youtube.com/watch?v=O11UcwRctAE) to 29 October 2020, 20:00 UTC, alongside Standing Room Only. Jasmine Clarke performs the SONG, with music and lyrics by Riot Music Team. The lyrics address isolation, emotional vulnerability, perseverance and acceptance of imperfection. Riot’s [2021 Caitlyn composition article](https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/) explicitly references Seraphine’s theme as part of Piltover’s musical identity, and its [2023 champion-theme development article](https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music) documents the narrative, lore, gameplay and art inputs to champion themes.
 
-The [official Champion Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) was published simultaneously and its description lists the theme. The three transcript-confirmed omissions are Necrit (4 November 2020), Skooch (6 November 2020) and TBSkyen (27 January 2021). The eight post-publication videos account for 3,967,886 recorded cumulative views.
+The [official Champion Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) was published simultaneously and its description lists the theme. The four transcript-confirmed omissions are Necrit (4 November 2020 and 22 December 2022), Skooch (6 November 2020) and TBSkyen (27 January 2021). The nine post-publication videos account for ~4,283,761 recorded cumulative views.
 
 The [official champion theme video](https://www.youtube.com/watch?v=O11UcwRctAE) reciprocally links to Champion Spotlight, Champion Insights, the champion biography and the short story in its description, explicitly connecting the theme with Riot’s original characterisation publications.
 
@@ -809,7 +809,7 @@ The investigation is managed as a research and software delivery initiative. The
 | Task | A defined unit of research, documentation or engineering work | Add a primary-source pillar, register a video, or implement a research route |
 | Subtask | A smaller implementation step belonging to a parent work item | Add the page data, internal links, and corresponding navigation |
 | Bug / defect | A reproducible deviation from intended behaviour or accepted requirements | Broken evidence anchor, incorrect canonical URL, misleading version attribution |
-| Acceptance criteria | Observable conditions that determine whether a specific item satisfies its requirements | Each of the 17 video routes has eight classifications and a direct evidence link |
+| Acceptance criteria | Observable conditions that determine whether a specific item satisfies its requirements | Each of the 18 video routes has eight classifications and a direct evidence link |
 | Definition of Done (DoD) | Shared completion criteria applying to all delivered work | Evidence reviewed, implementation checked, navigation consistent, documentation updated |
 | Technical debt | Deferred engineering work that increases future maintenance cost or risk | Repeated evidence markup or manual metadata duplication |
 | Regression | A previously working capability or established behaviour that breaks following a change | Existing video routes or report navigation failing after a shared layout update |
@@ -857,7 +857,7 @@ The investigation is managed as a research and software delivery initiative. The
 | Acceptance criterion | Verification |
 | --- | --- |
 | P0 — problem statement and evidence discoverability | Reader can explain the problem and reach the primary sources without prior League knowledge; qualitative feedback outstanding. |
-| Evidence coverage | 17 video examinations × eight historical pillars = 136 classifications, with source dates, timecodes and individual evidence links. |
+| Evidence coverage | 18 video examinations × eight historical pillars = 144 classifications, with source dates, timecodes and individual evidence links. |
 | Source integrity | Historical versions, citations, original evidence files and SHA-256 provenance remain accessible. |
 | Navigation and accessibility | Shared navigation remains directly accessible across all eleven layouts; optional MGS2 context is keyboard-accessible and requires no interaction to reach research. |
 | Engineering quality | Locked dependencies, regression tests, production build and sitemap validation pass before release publication. |
@@ -878,7 +878,7 @@ The investigation is managed as a research and software delivery initiative. The
 | Workstream | Delivered | Remaining work |
 | --- | --- | --- |
 | Historical evidence | Eight shared pillars, six-revision viewer, 14 provenance cards and versioned source archive | — |
-| Influencer audit | 17 video routes, five consolidated creator routes, evidence index, filterable matrix and shareable findings | — |
+| Influencer audit | 18 video routes, five consolidated creator routes, evidence index, filterable matrix and shareable findings | — |
 | Information integrity | Craisze, Wikipedia, Reddit and YouTube visibility evidence; Google AI, Claude, Gemini and ChatGPT evidence index | — |
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
 | Website engineering | 232 canonical URLs, shared layouts, social previews, local search, optimised media, responsive intrinsic image dimensions, external CSS and 40 evidence-led research subtitles; 181 JavaScript tests passed in the 18 December validated build | Representative rendered accessibility and performance checks |

@@ -11,7 +11,7 @@ test('Press briefing cross-links the core evidence and methodology', () => {
 });
 test('Press briefing retains source scope and editorial convention', () => {
   const article = read('press');
-  for (const text of ['8,211,050 cumulative displayed views', 'Fifteen distinct Reddit discussions', '+3,831 bytes', 'not a representative survey', 'A dedicated media enquiry address is not yet listed.', 'HEAR the SONG. LISTEN to the ELEGY.']) {
+  for (const text of ['8,526,925 cumulative displayed views', 'Fifteen distinct Reddit discussions', '+3,831 bytes', 'not a representative survey', 'A dedicated media enquiry address is not yet listed.', 'HEAR the SONG. LISTEN to the ELEGY.']) {
     assert.ok(article.includes(text), text);
   }
 });

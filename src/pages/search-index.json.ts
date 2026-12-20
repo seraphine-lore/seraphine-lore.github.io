@@ -80,7 +80,7 @@ export async function GET() {
 
   add('SERAPHINE LORE — Seraphine lore misinformation investigation', '', 'Homepage', '/',
     'Riot Games Skarner Brackern player harassment YouTube influencers original lore biography changes AI misinformation Dreamsong');
-  add('Interactive influencer evidence matrix', '17 videos and seven evidence pillars', 'Evidence tool',
+  add('Interactive influencer evidence matrix', '18 videos and eight evidence pillars', 'Evidence tool',
     '/seraphine-youtube/#influencer-evidence-matrix', 'Necrit TBSkyen NickyBoi Skooch ProGuides Craisze omissions selective presentation evidence comparison');
   if (new Set(entries.map(entry => entry.url)).size !== entries.length) throw new Error('Duplicate search entry URLs');
   return new Response(JSON.stringify(entries), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });

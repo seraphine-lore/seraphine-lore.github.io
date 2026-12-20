@@ -28,8 +28,8 @@ test('seven creator profiles retain discoverable evidence links, accurate view t
     if (rows.length) assert.ok(page.includes(rows.reduce((n,v) => n + v.views, 0).toLocaleString('en-GB')), slug);
     else assert.match(page, /263,300 views; 14,000 likes/);
   }
-  assert.equal(videos.length, 17);
-  assert.equal(videos.filter(v => v.sample).reduce((n,v) => n + v.views, 0), 8_211_050);
+  assert.equal(videos.length, 18);
+  assert.equal(videos.filter(v => v.sample).reduce((n,v) => n + v.views, 0), 8_526_925);
   const tb = read('src/pages/tbskyen.md');
   for (const phrase of ['13-year-old','Patreon','MINORS','#3, #5 and #6','Champion Insights','80%']) assert.ok(tb.includes(phrase), phrase);
 });

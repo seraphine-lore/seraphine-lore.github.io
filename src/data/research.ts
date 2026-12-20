@@ -186,9 +186,9 @@ export const pages: ResearchPage[] = [
   {
   "slug": "seraphine-misogyny",
   "title": "Seraphine Misogyny: Sexism, Gendered Abuse and Player Harassment (2020–2026)",
-  "description": "Six years of Seraphine misogyny, sexual harassment of real players, 8.21M sampled YouTube views and recurring 2026 horror imagery and lore misinformation.",
+  "description": "Six years of Seraphine misogyny, sexual harassment of real players, ~8.53M sampled YouTube views and recurring 2026 horror imagery and lore misinformation.",
   "eyebrow": "COMMUNITY CONSEQUENCES · MISOGYNY · 2020–2026",
-  "lead": "<strong>SIX YEARS OF MISOGYNY. REAL, SENTIENT FEMALE PLAYERS. REAL CONSEQUENCES.</strong> Seraphine represents ONE optional, feminine champion — just <strong>0.658% of the launch-era roster (1 of 152)</strong>. Yet her 2020 controversy generated <strong>5,739,260 sampled YouTube views (12 videos)</strong>, compared with <strong>912,333 views (14 videos)</strong> for an ENTIRE standalone Riot Games product, 2XKO, reaching the end of active development: <strong>6.29× as many views</strong>. The expanded <a href=\"/seraphine-youtube/\">17-video investigation</a> records 8,211,050 cumulative views across six creators. In October 2026, renewed X discussions displayed 414,000 and 263,300 views. The 2021 horror artwork (29.2K Reddit score; 915 comments) became a principal reference for the November 2026 custom skin, whose promotion received 115,907 X views and 4,710 Instagram shares. Beneath FirstRespawn's fair retelling of Riot's official biography, a false accusation about Skarner's family received 544 likes in December 2026. The <a href=\"/seraphine-player-abuse/\">player abuse register</a> documents sexual harassment, misogyny, bullying and gameplay disruption. <strong>WHAT DOES A WOMAN PLAYING SERAPHINE HAVE TO DO WITH RIOT'S NARRATIVE QA FAILURE?</strong>",
+  "lead": "<strong>SIX YEARS OF MISOGYNY. REAL, SENTIENT FEMALE PLAYERS. REAL CONSEQUENCES.</strong> Seraphine represents ONE optional, feminine champion — just <strong>0.658% of the launch-era roster (1 of 152)</strong>. Yet her 2020 controversy generated <strong>5,739,260 sampled YouTube views (12 videos)</strong>, compared with <strong>912,333 views (14 videos)</strong> for an ENTIRE standalone Riot Games product, 2XKO, reaching the end of active development: <strong>6.29× as many views</strong>. The expanded <a href=\"/seraphine-youtube/\">18-video investigation</a> records ~8,526,925 cumulative views across six creators. In October 2026, renewed X discussions displayed 414,000 and 263,300 views. The 2021 horror artwork (29.2K Reddit score; 915 comments) became a principal reference for the November 2026 custom skin, whose promotion received 115,907 X views and 4,710 Instagram shares. Beneath FirstRespawn's fair retelling of Riot's official biography, a false accusation about Skarner's family received 544 likes in December 2026. The <a href=\"/seraphine-player-abuse/\">player abuse register</a> documents sexual harassment, misogyny, bullying and gameplay disruption. <strong>WHAT DOES A WOMAN PLAYING SERAPHINE HAVE TO DO WITH RIOT'S NARRATIVE QA FAILURE?</strong>",
   "sections": [
     {
       "heading": "Six years later — attention farming, horror imagery and recurring misinformation",
@@ -1439,7 +1439,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Evidence, reach and remaining research",
         "paragraphs": [
-          "The 17 examined videos account for approximately 8.21 million recorded cumulative views.",
+          "The 18 examined videos account for ~8.53 million recorded cumulative views.",
           "The dated player accounts document recurring reports of harassment from release through November 2026.",
           "The evidence records the human consequences of champion-specific hostility."
         ]
@@ -1566,7 +1566,7 @@ export const pages: ResearchPage[] = [
             [
               "Seraphine — expanded 2020–2026 investigation",
               "17",
-              "8,211,050"
+              "~8,526,925"
             ]
           ]
         },
@@ -1955,7 +1955,7 @@ export const pages: ResearchPage[] = [
         ]
       },
       {
-        "heading": "Audience evidence — expanded 17-video sample",
+        "heading": "Audience evidence — expanded 18-video sample",
         "table": {
           "headers": [
             "Sample",
@@ -1975,7 +1975,7 @@ export const pages: ResearchPage[] = [
               "61,000"
             ],
             ["TBSkyen January 2021 review (recorded 21 November 2026)", "318,790"],
-            ["Expanded 17-video sample", "8,211,050"]
+            ["Expanded 18-video sample", "~8,526,925"]
           ]
         },
         "paragraphs": [
@@ -2392,7 +2392,7 @@ export const pages: ResearchPage[] = [
               "61,000"
             ],
             ["TBSkyen January 2021 review (recorded 21 November 2026)", "318,790"],
-            ["Expanded 17-video sample", "8,211,050"]
+            ["Expanded 18-video sample", "~8,526,925"]
           ]
         }
       },
@@ -2601,7 +2601,7 @@ export const pages: ResearchPage[] = [
               "61,000"
             ],
             ["TBSkyen January 2021 review (recorded 21 November 2026)", "318,790"],
-            ["Expanded 17-video sample", "8,211,050"]
+            ["Expanded 18-video sample", "~8,526,925"]
           ]
         }
       },
@@ -3698,7 +3698,7 @@ export const pages: ResearchPage[] = [
     title: 'Why Is Seraphine Controversial? The Facts Behind the Misinformation',
     description: 'Why is Seraphine controversial? Explore the 2020 Skarner and Brackern lore backlash, Sona and K/DA criticism, influencer misinformation and the original Riot evidence.',
     eyebrow: 'RELEASE CONTROVERSY · 2020–2026 · FALSE NARRATIVES',
-    lead: '<strong>17 VIDEOS. SIX CREATORS. 8,211,050 CUMULATIVE VIEWS. SIX YEARS.</strong> Read the original Riot evidence, the documented omissions and the <a href="/seraphine-player-abuse/">real-player harassment record</a>. Seraphine is controversial because her 2020 release combined criticism of K/DA marketing and her social-media campaign, the Sona-copy allegation and the accusation that she knowingly exploited Skarner’s people, the Brackern. That accusation is unsupported by Riot Games’ primary-source evidence and contradicts her documented characterisation. However, the lore accusations omitted crucial evidence Riot had already published on its <strong>official League of Legends website on 12 October 2020</strong>. Repeated influencer claims, cross-references and later search and AI source attribution helped sustain the misinformation beyond the original controversy.',
+    lead: '<strong>18 VIDEOS. SIX CREATORS. ~8,526,925 CUMULATIVE VIEWS. SIX YEARS.</strong> Read the original Riot evidence, the documented omissions and the <a href="/seraphine-player-abuse/">real-player harassment record</a>. Seraphine is controversial because her 2020 release combined criticism of K/DA marketing and her social-media campaign, the Sona-copy allegation and the accusation that she knowingly exploited Skarner’s people, the Brackern. That accusation is unsupported by Riot Games’ primary-source evidence and contradicts her documented characterisation. However, the lore accusations omitted crucial evidence Riot had already published on its <strong>official League of Legends website on 12 October 2020</strong>. Repeated influencer claims, cross-references and later search and AI source attribution helped sustain the misinformation beyond the original controversy.',
     sections: [
       {"heading":"Six years later — October–December 2026","paragraphs":["<a href=\"/seraphine-lore-misinformation-six-years-later/\">Six-year lore misinformation chronology</a>: the October retrospective, November custom skin and FirstRespawn’s fair lore retelling with a false family-killing comment displaying 544 likes on 15 December 2026. Distinguish the creator’s account from the comments and compare each exhibit with the original Riot sources."]},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-nickyboi/\">NickyBoi</a>, <a href=\"/seraphine-skooch/\">Skooch</a>, <a href=\"/seraphine-proguides/\">ProGuides</a>."]},
@@ -3798,7 +3798,7 @@ export const pages: ResearchPage[] = [
     title: 'Seraphine Original Lore Sources: Riot Games, Skarner & Brackern Evidence',
     description: 'Explore original Riot Games Seraphine and Skarner lore, Dreamsong, Brackern evidence, developer statements, historical biography revisions and source provenance.',
     eyebrow: 'PRIMARY SOURCES · 2016–2020',
-    lead: '<strong>PRIMARY SOURCES, NOT POPULARITY.</strong> Original Riot publications, dated statements, six historical biography revisions and the source archive underpin the 17-video investigation. On <strong>12 October 2020</strong>, the <strong>official League of Legends website</strong> published <em>Champion Insights: Seraphine</em>, establishing empathy and her connection to the Brackern. Influential videos failed to present its crucial explanations; <strong><a href="https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500" target="_blank" rel="noopener noreferrer">Wikipedia.org did not cite the article for six years</a></strong>. This source register provides the contemporaneous Riot documents and revision history used to check those claims.',
+    lead: '<strong>PRIMARY SOURCES, NOT POPULARITY.</strong> Original Riot publications, dated statements, six historical biography revisions and the source archive underpin the 18-video investigation. On <strong>12 October 2020</strong>, the <strong>official League of Legends website</strong> published <em>Champion Insights: Seraphine</em>, establishing empathy and her connection to the Brackern. Influential videos failed to present its crucial explanations; <strong><a href="https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500" target="_blank" rel="noopener noreferrer">Wikipedia.org did not cite the article for six years</a></strong>. This source register provides the contemporaneous Riot documents and revision history used to check those claims.',
     sections: [
       {"heading":"Seraphine misogyny — six years of gendered abuse","paragraphs":["Dated community discussions identify misogynistic language before Seraphine’s October 2020 release, including an objection from within SkarnerMains itself. Later player accounts describe sexist harassment; a late November 2026 screenshot records a recurring sexualised insult. <a href=\"/seraphine-misogyny/\">Read the dedicated evidence register</a>."]},
       {"heading":"Horror imagery of a fictional feminine teenage girl — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 horror illustration of Seraphine, a fictional, feminine late-teen character. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +517 and 38 comments on 2 December 2026. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, including concerns for teenage girl fans, distinct from evidence of direct player harassment."]},
@@ -3811,7 +3811,7 @@ export const pages: ResearchPage[] = [
         ['28–29 Oct 2020', 'Developer clarifications', 'Responses concerning material removed from the story and dialogue.'],
         ['29 Oct 2020', 'Standing Room Only', 'Official colour story showing Seraphine, audience experiences and limits of her ambitions.']
       ] } },
-      {"heading":"Complete YouTube video evidence register","paragraphs":["The <a href=\"/seraphine-youtube/\">YouTube evidence index</a> links to all 17 examined videos, all included in the quantified audience sample. Each individual page records the title, publication date, available engagement figures and the corresponding cross-examination. The January 2021 review contributes 318,790 views, recorded on 21 November 2026."]},
+      {"heading":"Complete YouTube video evidence register","paragraphs":["The <a href=\"/seraphine-youtube/\">YouTube evidence index</a> links to all 18 examined videos, all included in the quantified audience sample. Each individual page records the title, publication date, available engagement figures and the corresponding cross-examination. The January 2021 review contributes ~318,790 views (21 November 2026 capture); the December 2022 Necrit examination contributes ~315,875 views (search observation consulted 20 December 2026)."]},
       { heading: 'Historical comparison rules', paragraphs: [
         'Use publication dates, original wording and archived versions wherever possible. A current biography is not a historical snapshot of its October 2020 predecessor. Nor should a later retcon be treated as if it were available to a commentator writing before the revision.',
         'When evaluating disputed interpretations, distinguish an original developer statement, an in-universe biography, recorded voice-over, contemporary criticism and a later retelling. These are different categories of evidence.'
@@ -3938,7 +3938,7 @@ export const pages: ResearchPage[] = [
           ]
         },
         "paragraphs": [
-          "<a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Compare all 17 videos in the eight-pillar evidence matrix</a>."
+          "<a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Compare all 18 videos in the eight-pillar evidence matrix</a>."
         ]
       },
       {
@@ -4580,7 +4580,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "The theme belongs to the official release-period source record from 29 October 2020 onwards. Its publication date is preserved separately from the earlier developer article and biography. Riot’s 2021 and 2023 composer articles document the relationship between music and characterisation.",
           "<a href=\"/seraphine-champion-insights/\">Champion Insights evidence</a> · <a href=\"/seraphine-misinformation/\">Six-year misinformation investigation</a> · <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Existing eight-pillar influencer evidence matrix</a>.",
-          "Nine of the 17 examined videos were published before the theme. The saved spoken transcripts of Necrit (4 November 2020), Skooch (6 November 2020) and TBSkyen (27 January 2021) omit the theme; their combined recorded views are 894,886. The remaining five later examinations contain no documented citation. The eight post-publication videos have 3,967,886 combined recorded views. <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Compare the eighth evidence pillar</a>.",
+          "Nine of the 18 examined videos predate the theme. Four supplied spoken transcripts omit it: Necrit (4 November 2020 and 22 December 2022), Skooch (6 November 2020) and TBSkyen (27 January 2021), with ~1,210,761 combined views. Five later examinations contain no documented citation. The nine post-publication videos have ~4,283,761 combined views. <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">Compare the eighth evidence pillar</a>.",
           "<a href=\"/necrit-they-changed-seraphines-lore-is-it-better/\">Necrit — They Changed Seraphine's Lore - Is it Better?</a>: The saved transcript (249 lines, 00:00–14:44) contains no reference to the official champion theme. At 05:01–13:16 Necrit narrates Standing Room Only, published at the same time as the theme; at 13:17–14:44 he questions the additional characterisation and motivation.",
           "<a href=\"/skooch-my-final-thoughts-on-seraphine/\">Skooch — My Final Thoughts On Seraphine</a>: The saved transcript (323 lines, 00:00–24:15) contains no reference to the official Runeterra champion theme. It discusses K/DA and Runeterra characterisation at approximately 04:31–04:49, recommends NickyBoi at 13:38–14:00 and discusses covers and MORE at 17:54–20:13.",
           "<a href=\"/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/\">TBSkyen — What's the deal with Seraphine? || character review (League of Legends)</a>: The saved transcript (1,009 lines, 00:00–1:15:52) contains no explicit discussion of the official champion theme, its lyrics or Jasmine Clarke's performance. The review examines Brackern song and personality at 03:44–05:07, the proposed protest-singer direction at 25:32–29:10 and K/DA's MORE, including lyrics and vocal performance, at 40:23–44:00. <strong>75 minutes reviewing a musical champion — without an explicit examination of her own official champion SONG in the saved spoken transcript.</strong>"

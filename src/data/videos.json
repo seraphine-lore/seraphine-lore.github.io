@@ -376,6 +376,27 @@
     }
   },
   {
+    "slug": "necrit-how-riot-fixed-seraphine",
+    "creator": "Necrit",
+    "creatorSlugs": [
+      "necrit"
+    ],
+    "title": "How Riot Fixed Seraphine",
+    "published": "2022-12-22",
+    "views": 315875,
+    "likes": 18000,
+    "viewsRecorded": "2026-12-20",
+    "section": "Necrit — 22 December 2022",
+    "summary": "Necrit's 2022 Brackern criticism omits Riot's original narrative evidence; compare his audience-facing claims with the 2020 sources and player harassment context.",
+    "category": "Legends of Runeterra expansion and original lore",
+    "existing": false,
+    "sample": true,
+    "championThemeCoverage": {
+      "status": "omitted",
+      "detail": "The supplied spoken transcript (00:00–12:10; video duration 12:36) does not discuss Riot's 29 October 2020 champion theme. The video praises the Legends of Runeterra expansion without comparing the original musical characterisation."
+    }
+  },
+  {
     "slug": "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
     "creator": "Craisze",
     "creatorSlugs": [],

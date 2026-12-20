@@ -3,7 +3,7 @@ layout: ../layouts/ReportLayout.astro
 title: "Seraphine Parasocial Hatred — Six Years of Obsession with a Fictional Teenage Girl"
 h1: "Seraphine Parasocial Hatred — Six Years of Obsession with a Fictional Teenage Girl"
 heroSubtitle: "SIX YEARS. MILLIONS OF VIEWS. REAL VICTIMS."
-description: "8,211,050 sampled YouTube views, six years of Seraphine parasocial hatred, horror imagery, attention farming, recurring misinformation and real player harassment."
+description: "~8,526,925 sampled YouTube views, six years of Seraphine parasocial hatred, horror imagery, attention farming, recurring misinformation and real player harassment."
 ---
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
@@ -12,7 +12,7 @@ description: "8,211,050 sampled YouTube views, six years of Seraphine parasocial
 
 **SIX YEARS OF PARASOCIAL HATRED TOWARDS A FICTIONAL FEMININE TEENAGE GIRL.**
 
-**17 VIDEOS. SIX CREATORS. 8,211,050 CUMULATIVE YOUTUBE VIEWS.** Riot published her original developer explanation on 12 October 2020: EMPATHY, SONG and HEALING. The evidence was there before the hate train. The irony? Influencers criticised Riot's exploitation of parasocial relationships whilst generating millions of views from controversy surrounding the same fictional character.
+**18 VIDEOS. SIX CREATORS. ~8,526,925 CUMULATIVE YOUTUBE VIEWS.** Riot published her original developer explanation on 12 October 2020: EMPATHY, SONG and HEALING. The evidence was there before the hate train. The irony? Influencers criticised Riot's exploitation of parasocial relationships whilst generating millions of views from controversy surrounding the same fictional character.
 
 - **ATTENTION FARMING:** [Seraphine vs 2XKO](/seraphine-vs-2xko/). ONE optional, feminine champion, 1 of 152 — 0.658% of the launch-era roster. 5,739,260 views across 12 videos about her 2020 controversy versus 912,333 views across 14 videos about an ENTIRE standalone Riot Games product reaching the end of active development: **6.29× as many sampled views** (29 November 2026; the original Seraphine sample has had longer to accumulate views).
 - **OCTOBER 2026 CONTROVERSY REVIVAL:** [X discussion evidence](/october-2026-source-provenance/) — the 21 October discussion criticising misinformation and endorsing T B Skyen's analysis displayed 414,000 views and 1,200 likes on 4 December. The 22 October esports commentary displayed 263,300 views, 14,000 likes, 545 reposts, 87 replies and 866 bookmarks on 5 December. The [11 October academic retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) reused historical influencer clips and Reddit interpretations and displayed approximately 61,000 views and 1,300 likes on 29 November.
