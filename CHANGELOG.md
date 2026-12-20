@@ -10,6 +10,7 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 - Preserve the original Metal Gear Solid 2 description, recommended viewing text, video link and embedded player.
 - Remove the redundant visible Search research label above the input whilst retaining its accessible label, search functionality and keyboard navigation.
 - Synchronise package and lockfile versions to 1.9.1 and add regression coverage. No route, dependency or evidence removal.
+- Repair the two existing regression assertions that still expected the previous header and visible search label. Preserve accessible naming, keyboard controls, the collapsed context, original video and legacy notice checks. Recover the interrupted version transition only after successful deployment; existing releases and tags remain protected.
 
 ## v1.9.0 — Seraphine Discovery, Gameplay & Skin Collection (20 December 2026, UTC+8)
 

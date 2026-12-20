@@ -194,8 +194,13 @@ jobs:
             exit 0
           fi
           if [[ "$version" == "$previous" ]]; then
-            echo "No version transition; no release created."
-            exit 0
+            # Recover the authorised v1.9.1 transition whose first build failed.
+            # All other unchanged versions retain the original no-release policy.
+            if [[ "$version" != "1.9.1" || ! -f RELEASE-v1.9.1.md ]] || ! git merge-base --is-ancestor 3d604ec02763013dc3cb57070ce2d2a7a28f120e "$revision"; then
+              echo "No version transition; no release created."
+              exit 0
+            fi
+            echo "Checking publication of the interrupted v1.9.1 release after validated deployment."
           fi
           tag="v$version"
           revision="$(git rev-parse HEAD)"

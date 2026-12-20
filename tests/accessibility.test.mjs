@@ -25,10 +25,12 @@ test('keyboard focus is visible and skip link is revealed on focus',()=>{
  assert.match(s,/\.table-scroll:focus-visible \{[^}]*outline:2px/);
  assert.match(s,/#main:focus-visible \{[^}]*outline:2px/);
 });
-test('search has persistent visible label, short-query feedback and no-script research access',()=>{
+test('search retains an accessible visually hidden label, visible placeholder, short-query feedback and no-script access',()=>{
  const s=read('src/components/SiteSearch.astro');
  assert.match(s,/<label for="research-search" class="search-label">Search research/);
- assert.match(s,/\.search-label \{ display:block/);
+ assert.match(s,/<input id="research-search" type="search"[^>]*placeholder="Search articles, videos, sources…"/);
+ assert.match(s,/\.search-label \{ position:absolute;[^}]*clip-path:inset\(50%\)/);
+ assert.doesNotMatch(s,/\.search-label \{[^}]*(?:display:\s*none|visibility:\s*hidden)/);
  assert.match(s,/Enter at least two characters to search/);
  assert.match(s,/<noscript>[\s\S]*Browse all research/);
  assert.match(s,/role="status" aria-live="polite"/);

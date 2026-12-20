@@ -33,7 +33,7 @@ test('archived red notice preserves its original recipient and dated development
   assert.match(banner, /datetime="2026-12-14"/);
 });
 
-test('only optional MGS2 background context is active by default; original notice is build-time gated', () => {
+test('technical SEO context and original MGS2 viewing share a collapsed toggle; legacy notice is build-time gated', () => {
   const banner = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8');
   assert.match(banner, /const SHOW_LEGACY_RED_NOTICE = false;/);
   const legacy = banner.indexOf('{SHOW_LEGACY_RED_NOTICE && (');
@@ -44,7 +44,10 @@ test('only optional MGS2 background context is active by default; original notic
   assert.match(archived, /PROJECT RED NOTICE/);
   assert.match(archived, /ChildhoodDreams/);
   assert.match(archived, /culture-exhibits/);
-  assert.match(visible, /RECOMMENDED BACKGROUND CONTEXT — MGS2/);
+  assert.match(visible, /SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES/);
+  assert.match(visible, /THE NUCLEAR PROBLEM — WIKIPEDIA &amp; THE LEAGUE OF LEGENDS WIKI/);
+  assert.doesNotMatch(visible, /RECOMMENDED BACKGROUND CONTEXT — MGS2/);
+  assert.match(visible, /Metal Gear Solid 2: Sons of Liberty/);
   assert.match(visible, /AI-fuelled misinformation/);
   assert.match(visible, /youtube-nocookie\.com\/embed\/jIYBod0ge3Y/);
   assert.doesNotMatch(visible, /PROJECT RED NOTICE|ChildhoodDreams|culture-exhibits|POST-HOSPITALISATION/);
