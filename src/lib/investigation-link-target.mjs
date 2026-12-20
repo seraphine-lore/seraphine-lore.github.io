@@ -5,5 +5,5 @@ export function investigationLinkTarget(destination, origin, sourcePath, insideR
   if (destination.origin !== origin) return '_blank';
   const path = sourcePath.replace(/\/+$/, '');
   const target = destination.pathname.replace(/\/+$/, '');
-  return path === investigation && insideReport && creatorRoute.test(target) ? '_blank' : '_self';
+  return (path === investigation || path === '/pl-pl' + investigation) && insideReport && creatorRoute.test(target) ? '_blank' : '_self';
 }

@@ -62,3 +62,9 @@ test('new Simplified Chinese lore pages have only genuine reciprocal alternates'
   }
   assert.equal(simplifiedChineseDestination('/seraphine-gemini/'), null);
 });
+
+test('complete Polish investigation has a genuine reciprocal alternate', () => {
+  const original = '/seraphine-lore-misinformation-investigation/';
+  assert.equal(languageDestinations(original).find(x=>x.code==='pl-PL').href, '/pl-pl/seraphine-lore-misinformation-investigation/');
+  assert.deepEqual(hreflangAlternates(original).map(x=>[x.code,x.href]), [['en-GB',original],['pl-PL','/pl-pl/seraphine-lore-misinformation-investigation/'],['x-default',original]]);
+});

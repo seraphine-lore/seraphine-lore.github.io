@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Complete Polish investigation
+
+- Publish the complete consolidated investigation in Polish (pl-PL), translated from English commit e99db52. Preserve all 542 Markdown link destinations, 76 headings, 243 table rows, original block quotations, timestamps, explicit anchors and screenshot references.
+- Retain the CTO's editorial judgement, capitalised findings, historical source distinctions and complete influencer examinations, including the 0 → 10 Wiki source audit.
+- Integrate Polish homepage and navigation links, reciprocal English–Polish hreflang, a Polish contents list and targeted new-tab evidence navigation.
+- Add locale and accessibility regression coverage. No changes to the English master or analytics.
+
 ## 2026-12-20 (UTC+8) — Main investigation editorial findings and evidence navigation
 
 - Front-load the documented source omissions and the investigator's judgement of audience manipulation; sharpen the NickyBoi, TBSkyen, Necrit, AI and wiki findings with the existing evidence and timestamps.

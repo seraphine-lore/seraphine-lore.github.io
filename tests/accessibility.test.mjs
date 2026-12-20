@@ -19,6 +19,8 @@ test('investigation evidence links open separately while normal internal navigat
  for(const href of ['/seraphine-necrit/','/seraphine-spideraxe30/','/seraphine-wiki-corrections/','/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/','/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/'])assert.equal(target(href),'_blank',href);
  for(const href of ['#main','#report-contents','/','/seraphine-original-lore/'])assert.equal(target(href),'_self',href);
  assert.equal(target('/seraphine-necrit/','/',true),'_self');
+ assert.equal(target('/seraphine-necrit/','/pl-pl/seraphine-lore-misinformation-investigation/',true),'_blank');
+ assert.equal(target('#main','/pl-pl/seraphine-lore-misinformation-investigation/',true),'_self');
  assert.equal(target('/seraphine-necrit/',source,false),'_self');
  assert.equal(target('https://www.youtube.com/watch?v=example'),'_blank');
  assert.match(read('src/components/AllLinksNewTab.astro'),/investigationLinkTarget\(destination, window\.location\.origin, window\.location\.pathname/);

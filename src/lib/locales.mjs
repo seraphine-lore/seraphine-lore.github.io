@@ -78,7 +78,7 @@ export function languageDestinations(originalPath = '/') {
     { ...languages[6], href: '/tr-tr/' + suffix },
     { ...languages[7], href: '/fr-fr/' + suffix },
     { ...languages[8], href: '/de-de/' + suffix },
-    { ...languages[9], href: '/pl-pl/' + suffix },
+    { ...languages[9], href: original === '/seraphine-lore-misinformation-investigation/' ? '/pl-pl/seraphine-lore-misinformation-investigation/' : '/pl-pl/' + suffix },
     { ...languages[10], href: '/zh-tw/' + suffix },
   ];
 }
@@ -88,6 +88,7 @@ export function translatedAlternates(originalPath) {
   const supported = ['/', '/seraphine-tbskyen/', '/seraphine-lore-changes/'];
   const destinations = languageDestinations(path);
   if (supported.includes(path)) return destinations.filter(item => item.code !== 'en-GB');
+  if (path === '/seraphine-lore-misinformation-investigation/') return destinations.filter(item => item.code === 'pl-PL');
   return chineseArticleSet.has(path) ? destinations.filter(item => item.code === 'zh-CN') : [];
 }
 

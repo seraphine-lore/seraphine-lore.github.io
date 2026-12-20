@@ -4,6 +4,8 @@ import MicrosoftClarity from '../components/MicrosoftClarity.astro';
 import Mixpanel from '../components/Mixpanel.astro';
 import { championAssetUrls } from '../lib/performance-assets.mjs';
 import '../styles/global.css';
+import '../styles/report.css';
+import MarkdownFindingLinks from '../components/MarkdownFindingLinks.astro';
 import { socialCard } from '../lib/social-cards.mjs';
 import { buildStructuredData, serializeStructuredData } from '../lib/structured-data.mjs';
 import AllLinksNewTab from '../components/AllLinksNewTab.astro';
@@ -14,9 +16,10 @@ import InvestigationUpdate from '../components/InvestigationUpdate.astro';
 import LanguageSelector from '../components/LanguageSelector.astro';
 import { hreflangAlternates } from '../lib/locales.mjs';
 interface Meta { title: string; description: string; original: string }
-interface Props extends Partial<Meta> { frontmatter?: Meta }
-const { frontmatter, ...props } = Astro.props;
+interface Props extends Partial<Meta> { frontmatter?: Meta; headings?: { depth: number; slug: string; text: string }[] }
+const { frontmatter, headings = [], ...props } = Astro.props;
 const { title = 'Analiza historii Seraphine', description = '', original = '/' } = frontmatter ?? props;
+const fullInvestigation = original === '/seraphine-lore-misinformation-investigation/';
 const siteTitle = `${title} | SERAPHINE LORE`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=pl';
@@ -67,6 +70,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
         <a class="wordmark" href="/pl-pl/">✧ SERAPHINE LORE</a>
         <nav class="topnav" aria-label="Nawigacja główna">
           <a href="/pl-pl/">Strona główna</a>
+          <a href="/pl-pl/seraphine-lore-misinformation-investigation/">Pełna analiza</a>
           <a href="/pl-pl/tbskyen/">TBSkyen</a>
           <a href="/pl-pl/seraphine-lore-changes/">Sześć zmian</a>
           <a href="/sources/" lang="en-GB">Źródła (angielski)</a>
@@ -83,15 +87,17 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
           <p>{description}</p>
         </div>
       </header>
-      <article class="container narrow article-body pt-content">
+      <article class:list={['container narrow article-body pt-content', { 'report-body': fullInvestigation }]}>
+        {fullInvestigation && headings.length > 0 && <nav aria-label="Spis treści" class="pl-investigation-toc"><details open><summary>Spis treści</summary><ul>{headings.filter(h => h.depth <= 3).map(h => <li><a href={'#' + h.slug}>{h.text}</a></li>)}</ul></details></nav>}
         <slot />
       </article>
+      {fullInvestigation && <MarkdownFindingLinks />}
       <BrackernHistoricalContext locale="pl-PL" />
     </main>
     <footer class="footer">
       <div class="container narrow">
         <h2>Źródła i tłumaczenia</h2>
-        <p>Polskie tłumaczenie ułatwia lekturę, ale nie zastępuje oryginału. Pozostałe dokumenty są dostępne po angielsku. Można skorzystać z funkcji tłumaczenia w przeglądarce lub wpisać adres strony w narzędziu <a href={translateHelp} target="_blank" rel="noopener noreferrer">Tłumacz Google (strony internetowe)</a>.</p>
+        <p>Polskie tłumaczenie ułatwia lekturę, ale nie zastępuje oryginału. Nieprzetłumaczone dokumenty są dostępne po angielsku. Można skorzystać z funkcji tłumaczenia w przeglądarce lub wpisać adres strony w narzędziu <a href={translateHelp} target="_blank" rel="noopener noreferrer">Tłumacz Google (strony internetowe)</a>.</p>
         <p>Angielski tekst źródłowy: <a href={original} lang="en-GB">{sourceUrl}</a></p>
         <p><a href="/pl-pl/">Wróć do polskiego przewodnika</a> · <a href="/">Strona główna po angielsku</a></p>
         <ResearchQuickLinks locale="pl-PL" placement="footer" />
@@ -107,6 +113,8 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
   .pt-content :global(h4) { color: var(--gold-pale); font-size: 1.13rem; }
   .pt-content :global(li) { margin-block: .45rem; }
   .pt-content :global(a) { text-decoration: underline; text-underline-offset: .2em; }
+  .pl-investigation-toc { border:1px solid var(--line); border-radius:10px; padding:1rem 1.2rem; margin-bottom:2rem; }
+  .pl-investigation-toc summary { cursor:pointer; color:var(--gold-pale); font-weight:700; }
   .footer p { overflow-wrap: anywhere; }
 </style>
 
