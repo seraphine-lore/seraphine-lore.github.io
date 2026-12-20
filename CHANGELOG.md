@@ -3,6 +3,10 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Explicit rollback attribution and narrative writer context
+
+- Name the editor responsible for the 1 December rollback, the removed official Riot references and Rayla Heide's 2016 narrative Q&A. Preserve the toggle title and existing evidence.
+
 ## 2026-12-20 (UTC+8) — Explicit Wikipedia factual errors in the notice
 
 - Name the claimant's employment misattribution, the in-game voice-over credit error, missing Champion Insights and DreamSONG context, and the overlap with the influencer source-omission findings.

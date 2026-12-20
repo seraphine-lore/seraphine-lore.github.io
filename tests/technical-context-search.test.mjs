@@ -30,5 +30,5 @@ test('Wikipedia rollback distinguishes factual corrections, dated rollback and s
 test('active notice names the factual errors and missing primary sources without changing the toggle label', () => {
  const active=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
  assert.match(active, /<summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES<\/span>/);
- for(const marker of ['SIX YEARS AFTER RELEASE — BASIC FACTUAL ERRORS STILL PRESENT','12 November 2020','13 November 2020','Michele Panu','Jasmine Clarke','Lexie Liu','CHAMPION INSIGHTS (12 OCTOBER 2020) AND DREAMSONG (2016)','18 influencer cross-examinations','seraphine-wikipedia-rollback/']) assert.ok(active.includes(marker),marker);
+ for(const marker of ['SIX YEARS AFTER RELEASE — BASIC FACTUAL ERRORS STILL PRESENT','12 November 2020','13 November 2020','Michele Panu','Jasmine Clarke','Lexie Liu','REMOVED — OFFICIAL RIOT SOURCES: CHAMPION INSIGHTS (12 OCTOBER 2020) AND DREAMSONG (2016)','18 influencer cross-examinations','Kung Fu Man','Rayla Heide','red-post-collection-taliyah-shurima.html','seraphine-wikipedia-rollback/']) assert.ok(active.includes(marker),marker);
 });
