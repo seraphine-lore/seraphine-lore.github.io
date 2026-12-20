@@ -42,10 +42,18 @@ Taiwanese sources document both enthusiasm for Seraphine and translations of Eng
 
 [The Hive Gaming, 7 September 2020](https://thehivegaming.rocks/revista/noticias/video-juegos/seraphine-la-influencer-virtual-hara-colaboracion-con-kda-de-riot-games) welcomed the K/DA collaboration. [Inven Global, 9 October 2020](https://www.invenglobal.com/articles/12446/fanartfriday-league-of-legends-rising-star-seraphine) celebrated international fan art including Mexico City. [Bonus Stage MX, 12 October 2020](https://bonusstage.mx/seraphine-la-nueva-campeona-de-league-of-legends-comparte-su-historia-y-habilidades/) published Riot's explanation of her concern for the Brackern. See [Seraphine Mexico](/seraphine-mexico/).
 
+## Malaysia and Argentina — K/DA musical reception in 2020
+
+[Malaysia](/seraphine-malaysia/): Kakuchopurei welcomed the ALL/OUT collaborations on [16 October 2020](https://www.kakuchopurei.com/2020/10/k-das-all-out-ep-features-collab-with-twice-madison-beer-more/) and documented critical acclaim, over 27 MILLION worldwide views and international chart success on [6 November 2020](https://www.kakuchopurei.com/2020/11/k-da-ep-all-out-is-now-streaming-on-spotify-more/).
+
+[Argentina](/seraphine-argentina/): [Cultura Geek, 29 October 2020](https://culturageek.com.ar/kda-more/) welcomed MORE as a new hit; [Infobae, 30 October 2020](https://www.infobae.com/gaming/2020/10/30/kda-sobre-su-presentacion-en-la-final-de-worlds-2020-queremos-estar-seguras-de-que-este-show-sea-perfecto/) recorded 10 MILLION worldwide views within 24 hours.
+
+These articles document positive local media coverage of the musical collaboration and its international success.
+
 ## Polarisation, not universal rejection
 
 The absolute number of likes matters alongside the dislike ratio. Search and AI summaries that focus exclusively on negative engagement risk omitting substantial positive reception. See the [AI misinformation investigation](/seraphine-ai-misinformation/) and [influencer evidence](/seraphine-youtube/).
 
 ## International reception research
 
-[China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/) · [Spain](/seraphine-spain/) · [Poland](/seraphine-poland/) · [Germany](/seraphine-germany/) · [Mexico](/seraphine-mexico/) · [France](/seraphine-france/).
+[China](/seraphine-china/) · [Vietnam](/seraphine-vietnam/) · [Brazil](/seraphine-brazil/) · [Philippines](/seraphine-philippines/) · [Japan](/seraphine-japan/) · [Taiwan](/seraphine-taiwan/) · [Thailand](/seraphine-thailand/) · [Indonesia](/seraphine-indonesia/) · [Spain](/seraphine-spain/) · [Poland](/seraphine-poland/) · [Germany](/seraphine-germany/) · [Mexico](/seraphine-mexico/) · [France](/seraphine-france/) · [Malaysia](/seraphine-malaysia/) · [Argentina](/seraphine-argentina/).
