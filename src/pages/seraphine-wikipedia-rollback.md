@@ -65,6 +65,10 @@ On 3 December at 16:53, the same editor undid revision 1389420663, removing 1,53
 
 [Talk-page contribution diff](https://en.wikipedia.org/w/index.php?title=Talk:Seraphine_(League_of_Legends)&diff=prev&oldid=1389420663) · [Original November discussion](https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500).
 
+## Contrast — official League of Legends Wiki corrections
+
+The official League Wiki is a separate reference resource from Wikipedia.org. The CTO's source audit records zero supporting sources for its original “ignorant rather than complicit” changelog explanation and ten sources following his two historical lore corrections, six years later. [First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
+
 ## OSINT record
 
 [Capture log and original-file checksums](/OSINT/Wikipedia/2026-12-20-main-article-rollback.md) · [27 December 2025 historical baseline](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&oldid=1329750868) · [Wiki corrections](/seraphine-wiki-corrections/) · [SEO investigation](/seraphine-seo/).

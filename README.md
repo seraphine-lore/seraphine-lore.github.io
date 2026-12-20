@@ -656,7 +656,7 @@ The [original 12-video sample](https://seraphine-lore.github.io/seraphine-youtub
 
 ### Reference remediation
 
-**Status:** Wikipedia corrections submitted; corrected content was visible in the search index on 30 November 2026. I applied the League of Legends Wiki historical biography corrections and received independent community acknowledgement. Individual correction revision IDs could not be retrieved from the public history endpoints. The pre-correction Wikipedia revision below preserves the comparison baseline.
+**Status:** Wikipedia corrections submitted; corrected content was visible in the search index on 30 November 2026. I applied the League of Legends Wiki historical biography corrections and received independent community acknowledgement. Both official League Wiki historical lore correction IDs (4091925 and 4098382) are now recorded; the separate audio correction revision IDs remain outstanding. The pre-correction Wikipedia revision below preserves the comparison baseline.
 
 - [Wikipedia — Seraphine, Controversies](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies) · [Wikipedia revision history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history) · [Pre-correction revision — 27 December 2025, 20:28 UTC (1329750868)](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&oldid=1329750868)
 - [League of Legends Wiki — The Starry-Eyed Songstress, change log](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log) · [League Wiki revision history](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history)
@@ -683,6 +683,10 @@ The [original 12-video sample](https://seraphine-lore.github.io/seraphine-youtub
 | Renewed 2026 controversy | Continued reuse of the historical interpretation | Submit an attributed retrospective covering the 21–22 October X discussion, [Craisze's original 11 October video](https://www.youtube.com/watch?v=mFYmIWNxx6w), the [timestamped audit](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the investigation, public repository and evidence matrix. |
 
 ### League of Legends Wiki — historical biography remediation
+
+**ZERO TO TEN SOURCES — SIX YEARS LATER.** My before-and-after source audit records zero supporting sources for the original “ignorant rather than complicit” changelog explanation and ten sources after my two historical lore corrections.
+
+[First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [OSINT revision provenance](public/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
 
 **Community acknowledgement:** On 30 November 2026 at 17:26 (UTC+7), contributor `1Dawn2Dusk3` thanked me for the historical changelog edit via an unsolicited League of Legends Wiki notification. The edit summary identifies DreamSONG (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only. **SOCIAL PROOF — independent community acknowledgement.**
 
@@ -883,7 +887,7 @@ The investigation is managed as a research and software delivery initiative. The
 | Community and commercial context | Harassment evidence, Wild Rift, marketing, release and 2XKO comparison | — |
 | Website engineering | 264 canonical URLs and 205 JavaScript tests in the validated 20 December build; 15 further skin routes in v1.9.0; shared layouts, social previews, local search and optimised media | Representative rendered accessibility and performance checks |
 | Technical SEO | Canonicals, four sitemap endpoints, robots.txt, structured data, dedicated lore landing pages, local Seraphine portrait/favicon, deployment-integrated IndexNow and historical 231-page metadata review; 264 canonical URLs in the pre-v1.9.0 production baseline; 12 Python regression tests passed | Google sitemap processing, manual indexing, keyword and search visibility monitoring |
-| Wiki corrections | League Wiki corrections applied; Wikipedia corrections submitted and visible in search index; historical Wikipedia baseline recorded | Individual correction revision IDs (history endpoints inaccessible) |
+| Wiki corrections | League Wiki corrections applied; Wikipedia corrections submitted and visible in search index; historical Wikipedia baseline recorded | Separate audio revision IDs and historical lore edit timestamps (both historical lore correction IDs now recorded) |
 | Evidence publication | Evidence registers, image placements and manifests; FirstRespawn, both Divine Skins exhibits and all seven Lighthouse PNGs uploaded | Ongoing evidence preservation, verification and editorial maintenance |
 
 ### v1.9.0 — discovery and gameplay expansion

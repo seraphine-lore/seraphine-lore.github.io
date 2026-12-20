@@ -25,6 +25,26 @@
       "manifest": "fixes/audio/manifest.json",
       "captureDate": "2026-12-12",
       "count": 8
+    },
+    {
+      "type": "official_league_wiki_historical_lore_corrections",
+      "supplied_date": "2026-12-20",
+      "page": "Universe:The_Starry-Eyed_Songstress",
+      "revision_ids": [
+        4091925,
+        4098382
+      ],
+      "revision_urls": [
+        "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925",
+        "https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382"
+      ],
+      "source_count": {
+        "before": 0,
+        "after": 10,
+        "scope": "Historical changelog explanation; CTO's before-and-after source audit",
+        "verification": "Investigator-supplied count; live comparisons inaccessible during this review"
+      },
+      "record": "league-wiki-2026-historical-lore-corrections.md"
     }
   ]
 }

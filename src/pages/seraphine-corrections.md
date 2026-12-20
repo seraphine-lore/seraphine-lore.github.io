@@ -33,9 +33,13 @@ A separate [League Wiki notification screenshot](/OSINT/Wikipedia/league-wiki-hi
 
 | Subject | Before | After — documented scope of the contribution |
 | --- | --- | --- |
-| Historical chronology | Complete pre-edit text not recovered. | DreamSONG (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only included in the edit summary. |
+| Historical chronology | Zero supporting sources for the “ignorant rather than complicit” explanation (CTO's source audit). | Ten sources after the two 2026 corrections (same audit). DreamSONG (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only included in the edit summary. |
 
-This acknowledgement documents the edit summary and the thank-you notification, not independent endorsement of every historical conclusion. The actual edit timestamp and permanent revision ID remain to be recovered. The separate [historical revision provenance record](/OSINT/Wikipedia/league-wiki-october-2020-revision-provenance.md) records an October 2020 history entry and a supplied comparison URL using oldid 3146159. It is not the verified revision ID of the November 2026 contribution.
+The CTO's before-and-after source audit records **0 supporting sources** for the earlier “ignorant rather than complicit” changelog explanation and **10 sources** after his two historical lore corrections in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
+
+[First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
+
+The acknowledgement records the thank-you notification; the two permanent historical lore correction IDs were supplied on 20 December 2026. Exact edit timestamps are not established. The separate [historical revision provenance record](/OSINT/Wikipedia/league-wiki-october-2020-revision-provenance.md) records an October 2020 history entry and a supplied comparison URL using oldid 3146159. It is distinct from the 2026 correction revisions 4091925 and 4098382.
 
 [Wiki provenance manifest](/OSINT/Wikipedia/manifest.json) · [Six biography revisions](/seraphine-lore-changes/) · [Primary-source archive](/primary-source-archive/).
 
@@ -53,7 +57,7 @@ The 6 December shared Google conversation is separately indexed in the [Gemini h
 
 ## Remaining verification
 
-- Recover the two audio revision IDs and the actual November lore edit ID and timestamp.
+- Recover the two separate audio revision IDs and exact historical lore edit timestamps. Both historical lore correction IDs are recorded above.
 - Obtain the complete October audio diff and historical before-and-after versions.
 - Preserve dated search captures and exact queries when evaluating changes in visibility.
 - Distinguish generated acknowledgements from independently documented changes to training or retrieval systems.

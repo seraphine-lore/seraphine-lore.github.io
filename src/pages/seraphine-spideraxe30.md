@@ -43,6 +43,14 @@ Where was the source demonstrating that Seraphine knowingly exploited the Bracke
 
 Why was Riot's directly relevant original developer explanation absent from that account?
 
+## SIX YEARS LATER — TWO CORRECTIONS, ZERO TO TEN SOURCES
+
+The CTO's before-and-after source audit records **0 supporting sources** for the earlier “ignorant rather than complicit” changelog explanation and **10 sources** after his two historical lore corrections in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
+
+[First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Corrected changelog](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
+
+The investigator supplied the two correction revisions on 20 December 2026. These are distinct from the historical comparison, oldid 3146159, and do not establish who originally introduced each disputed phrase without examining that earlier diff.
+
 ## 12 October 2020 — Riot had ALREADY explained her characterisation
 
 Riot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on the OFFICIAL League of Legends website, before the original champion biography.

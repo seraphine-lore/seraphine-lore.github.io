@@ -81,6 +81,7 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 | 5 December | October commentary captured at 263.3K views and 14K likes. | [Engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md). |
 | 6 December, 12:41 | Google AI Overview explicitly states that Seraphine did not kill Skarner or his species. | [Search correction](/OSINT/seo/2026-12-06-google-search-correction.md) · [Gemini hub](/seraphine-gemini/). |
 | 12 December | New Gemini conversation acknowledges conflating memes and canon, revisits empathy and the Brackern SONG, and displays a feedback receipt. | [Ten original screenshots and provenance](/OSINT/gemini/2026-12-12/record.md). |
+| 20 December | Investigator supplies both permanent official League Wiki historical lore correction links; CTO's audit records 0 → 10 supporting sources after two corrections. | [First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md). This is the date the links were supplied, not the edit timestamps. |
 
 ## Evidence at a glance
 
@@ -91,12 +92,13 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 | Selected original commentary sample | 12 videos; 5,739,260 recorded views |
 | Expanded commentary sample | 18 videos; ~8,526,925 recorded views |
 | Public player evidence | 15 Reddit discussions and one archived YouTube account |
+| Official League Wiki historical lore contributions | Two edits, 4091925 and 4098382; zero to ten sources in the CTO's source audit |
 | Wiki audio contributions | Two edits; three substantive correction points; +3,831 bytes |
 | AI evidence | Dated Claude and Gemini outputs, corrections and source records |
 
-These counts come from the existing [attention farming](/seraphine-attention-farming/), [player abuse](/seraphine-player-abuse/) and [corrections](/seraphine-corrections/) registers. Views are cumulative recorded counts across selected publications, not unique viewers, income or proof of agreement. A corrected AI answer is not proof of a model-wide fix. Wiki timestamps retain their recorded timezone status; exact audio revision IDs and the historical-lore edit timestamp remain outstanding.
+These counts come from the existing [attention farming](/seraphine-attention-farming/), [player abuse](/seraphine-player-abuse/) and [corrections](/seraphine-corrections/) registers. Views are cumulative recorded counts across selected publications, not unique viewers, income or proof of agreement. A corrected AI answer is not proof of a model-wide fix. Wiki timestamps retain their recorded timezone status; exact audio revision IDs and historical lore edit timestamps remain outstanding. The two historical lore correction IDs are recorded above.
 
-This chronology draws on selected evidence in the archive as of 12 December 2026. The linked records distinguish original publications, public testimony, captures and investigator analysis.
+This chronology draws on selected evidence in the archive as of 20 December 2026. The linked records distinguish original publications, public testimony, captures and investigator analysis.
 
 **Read next:** [Fact Check](/seraphine-fact-check/) · [FAQ](/seraphine-faq/) · [Primary-source archive](/primary-source-archive/) · [Corrections](/seraphine-corrections/) · [Wiki corrections](/seraphine-wiki-corrections/).
 

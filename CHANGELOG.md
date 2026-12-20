@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Official League Wiki: both permanent historical lore correction revisions
+
+- Record 4091925 and 4098382 throughout the official League Wiki correction register, primary-source provenance library, investigation, timeline, README, top notice and relevant accountability pages.
+- Preserve the CTO's zero-to-ten source audit six years after the original controversy. Distinguish both edits from historical revision 3146159, Wikipedia.org and the two separate audio-trivia edits.
+- Remove stale missing historical lore revision ID statements. Preserve archived v1 evidence, existing routes, screenshots, metadata and toggle title. Live diff endpoints inaccessible during review; exact edit timestamps not established.
+
 ## 2026-12-20 (UTC+8) — Wikipedia source-filter warning and editorial bias
 
 - Document the 20 December corrective edit's source-platform warning with the original attachment SHA-256, timestamp and evidence limitations.

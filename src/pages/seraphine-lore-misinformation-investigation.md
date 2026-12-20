@@ -1488,6 +1488,10 @@ The previous complicity framing presented a possible interpretation as an establ
 
 **League Wiki — community acknowledgement of historical lore corrections.** On 30 November 2026 at 17:26 (UTC+7), the League of Legends Wiki sent an unsolicited notification that contributor `1Dawn2Dusk3` thanked the investigator for the edit to [Universe:The Starry-Eyed Songstress](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history). The edit summary identifies Dreamsong (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.
 
+**OFFICIAL LEAGUE WIKI — 0 → 10 SOURCES.** The CTO's before-and-after source audit records **0 supporting sources** for the earlier “ignorant rather than complicit” changelog explanation and **10 sources** after his two historical lore corrections in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
+
+[First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
+
 **SOCIAL PROOF — independent community acknowledgement.**
 
 ![League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png)
