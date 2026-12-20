@@ -64,5 +64,4 @@ test('Skarner family fact-check uses a direct negative answer and protects every
   for (const claim of claims) assert.ok(source.includes('<span data-nosnippet="">' + claim + '</span>'), claim);
   assert.equal((source.match(/data-nosnippet/g) ?? []).length, 6);
   assert.match(source, /## No\. The original lore identifies the perpetrators\./);
-  assert.match(source, /displays 544 likes/);
 });

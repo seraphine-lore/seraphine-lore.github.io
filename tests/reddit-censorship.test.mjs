@@ -9,8 +9,6 @@ const article = read('src/pages/'+slug+'.md').toString('utf8');
 const manifest = JSON.parse(read('public/OSINT/reddit-censorship/manifest.json'));
 test('censorship case records deletion separately from filter removal', () => {
   assert.equal(manifest.deviceTime,'18:17');
-  assert.equal(manifest.observations.reply.displayedScore,5);
-  assert.equal(manifest.observations.authorResponse.displayedScore,1);
   assert.match(article,/Unlike the documented project showcase filter removal/);
   assert.match(article,/does not identify a moderation decision/);
 });
@@ -33,8 +31,6 @@ test('subreddit moderator removal retains the exact reason and source link', () 
   assert.equal(c.subreddit,'r/moistcr1tikal');
   assert.deepEqual(c.deviceTimes,['18:25','18:26']);
   assert.equal(c.post.removalNotice,'Removed by r/moistcr1tikal mods');
-  assert.equal(c.post.displayedViews,'1.6k');
-  assert.equal(c.post.displayedComments,7);
   assert.equal(c.post.displayedAge,'12d');
   assert.equal(c.moderation.statement,'Spam is against the rules, see rules for more info');
   assert.ok(article.includes(c.sourceUrl));

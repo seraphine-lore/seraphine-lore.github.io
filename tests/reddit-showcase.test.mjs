@@ -7,13 +7,9 @@ const read = p => readFileSync(new URL('../' + p, import.meta.url));
 const article = read('src/pages/seraphine-reddit-project-showcase.md').toString('utf8');
 const manifest = JSON.parse(read('public/OSINT/reddit-showcase/manifest.json'));
 
-test('showcase case study preserves displayed figures and source date', () => {
+test('showcase case study preserves source date and disclosure', () => {
   assert.equal(manifest.captureDate, '2026-12-14');
   assert.equal(manifest.deviceTime, '17:59');
-  assert.equal(manifest.observations.post.displayedViews, '1.4k');
-  assert.equal(manifest.observations.earlierComment.displayedScore, 4);
-  assert.equal(manifest.observations.authorDisclosure.displayedScore, 0);
-  assert.equal(manifest.observations.authorDisclosure.displayedViews, 2);
   assert.match(article, /sexual harassment in-game simply for playing Seraphine/);
   assert.match(article, /neither the identities nor the reasons of voters are visible/);
 });

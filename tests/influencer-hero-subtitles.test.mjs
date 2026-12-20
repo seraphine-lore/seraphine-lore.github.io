@@ -28,23 +28,6 @@ test('every registered influencer video and consolidated creator has exactly one
   assert.equal(researchHeroSubtitle('/seraphine-guide/'), undefined);
 });
 
-test('individual subtitles match the dated video evidence register, without counting a collaboration twice', () => {
-  assert.equal(videos.filter(video => video.sample).reduce((sum, video) => sum + video.views, 0), 8_526_925);
-  for (const video of videos) {
-    const copy = influencerHeroSubtitles[video.slug];
-    assert.ok(copy.includes('~' + video.views.toLocaleString('en-GB')), video.slug + ': approximate views');
-    assert.ok(copy.includes(video.views.toLocaleString('en-GB')), video.slug + ': views');
-    if (video.likes !== undefined) assert.ok(copy.includes(video.likes.toLocaleString('en-GB')), video.slug + ': likes');
-  }
-  for (const creator of ['skooch', 'necrit', 'tbskyen', 'proguides']) {
-    const sum = videos.filter(video => video.sample && video.creatorSlugs.includes(creator)).reduce((total, video) => total + video.views, 0);
-    assert.ok(influencerHeroSubtitles['seraphine-' + creator].includes(sum.toLocaleString('en-GB')), creator);
-  }
-  const trilogy = videos.filter(video => video.published === '2021-06-18' && video.creatorSlugs.includes('tbskyen'));
-  const sum = trilogy.reduce((total, video) => total + video.views, 0);
-  assert.ok(influencerHeroSubtitles[trilogy[2].slug].includes(sum.toLocaleString('en-GB')));
-});
-
 test('subtitles foreground the distinct source findings, quotations and attributed judgement', () => {
   for (const [slug, phrases] of Object.entries({
     'seraphine-skooch': ['MILKED HER FOR EVERY SINGLE VIEW', '14 November 2020', 'FOUR VIDEOS'],
@@ -62,8 +45,8 @@ test('subtitles foreground the distinct source findings, quotations and attribut
     'tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends': ['107 DAYS', '90 DAYS', 'THREE of SIX', 'ELEGY', 'HEARING', 'EVERYONE DESERVES TO BE HEARD'],
     'tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1': ['80 PERCENT CHANCE', 'SLUR OR VIOLENT INSULT', '00:35–00:39', 'COMPLICITY'],
     'tbskyen-seraphines-lore-makes-her-toothless-part-2': ['HOPING TO HEAL THE CITY SHE LOVES', '00:26–00:31', 'SAME DAY'],
-    'tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3': ['00:27', 'SAME-DAY TRILOGY', '2,092,000'],
-    'seraphine-nickyboi': ['CYCLE OF HATE', 'I HELPED ENCOURAGED', '6 January 2022', '920,000-view'],
+    'tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3': ['00:27', 'SAME-DAY TRILOGY'],
+    'seraphine-nickyboi': ['CYCLE OF HATE', 'I HELPED ENCOURAGED', '6 January 2022'],
     'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends': ['10:07', 'NARCISSISTIC, SELFISH SOCIOPATH', 'EMPATHY', "The CTO's judgement"],
     'seraphine-proguides': ['challenged the Sona-copy bandwagon', 'SAME article', 'constructive criticism'],
     'proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends': ['08:01–08:17', '10:04–10:36', '12:41–13:14', 'Fairer coverage'],

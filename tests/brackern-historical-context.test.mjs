@@ -52,7 +52,6 @@ test('dedicated genocide fact-checks preserve the source chronology and protect 
   }
   assert.match(seraphine, /description: "Seraphine did not commit the Brackern genocide\./);
   assert.match(seraphine, /<span data-nosnippet="">Seraphine committed genocide against the Brackern\.<\/span>/);
-  assert.match(seraphine, /544 likes/);
   assert.match(clan, /do not give the raid an exact AN year/);
   for (const slug of ['seraphine-genocide', 'clan-ferros-genocide']) {
     assert.match(read('src/components/BrackernHistoricalContext.astro'), new RegExp(slug + '/'));

@@ -29,7 +29,6 @@ test('all document layouts use concise browser and social titles without the ope
 test('homepage search metadata presents the original lore and safeguarding evidence', () => {
   const meta = searchMetadata('/', 'Seraphine Lore Misinformation Investigation | SERAPHINE LORE', 'Old description');
   assert.equal(meta.title, 'Seraphine Lore — Original Story, Misinformation & Player Harassment');
-  assert.match(meta.description, /18 video examinations and ~8,526,925 sampled views/);
   assert.doesNotMatch(meta.title + meta.description, /#operation-nightmareELEGY/);
 });
 

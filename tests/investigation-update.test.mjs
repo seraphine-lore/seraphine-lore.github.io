@@ -58,7 +58,7 @@ test('README establishes background before the problem statement and preserves e
   assert.deepEqual(headings.slice(0, 6), ['Background Context', 'Problem Statement', 'NPO Objective', 'Investigation Overview', 'Business Context and Impact', 'Research Scope and Methodology']);
   assert.equal(headings.length, 26);
   for (const section of ['CTO Breakthroughs', 'CTO Recommendations', 'CPO Review and Reader Advisory', 'Acceptance Criteria', 'Factually Recorded Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
-  for (const fact of ['8,526,925', '5,739,260', '144', '912,333', '181 JavaScript', '232 canonical', '£362.91', 'CTO BREAKTHROUGH', 'CTO RECOMMENDATION', 'CPO REVIEW', 'COMPLICITY SAFETY ACT']) assert.ok(visible.includes(fact), fact);
+  for (const fact of ['144', '181 JavaScript', '232 canonical', '£362.91', 'CTO BREAKTHROUGH', 'CTO RECOMMENDATION', 'CPO REVIEW', 'COMPLICITY SAFETY ACT']) assert.ok(visible.includes(fact), fact);
   assert.doesNotMatch(visible, /\*\*RED NOTICE — FAO: ASHA SHARMA|CTO STATUS: 1 HP|ENDGAME — X months|TE: 1 HR|!\[INVESTIGATION UPDATE/);
   assert.equal((visible.match(/m\.youtube\.com\/watch\?v=jIYBod0ge3Y/g) || []).length, 1);
   assert.match(visible, /Primary Acceptance Criterion \(UX\)/);

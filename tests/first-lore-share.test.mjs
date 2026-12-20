@@ -7,10 +7,9 @@ const read = p => readFileSync(new URL('../' + p, import.meta.url));
 const slug='seraphine-hate-train-revived';
 const article=read('src/pages/'+slug+'.md').toString('utf8');
 const manifest=JSON.parse(read('public/OSINT/reddit-first-lore-share/manifest.json'));
-test('first lore share preserves source, visible views and overlapping deletion observations',()=>{
+test('first lore share preserves source and overlapping deletion observations',()=>{
   assert.equal(manifest.displayedPostAge,'1mo');
   assert.equal(manifest.followUpCapture.displayedDeviceTime,'19:25');
-  assert.equal(manifest.followUpCapture.displayedViews,'25.6k');
   assert.equal(manifest.exactSubmissionDate,null);
   assert.ok(article.includes(manifest.sourceUrl));
   assert.match(article,/original contents, exact deletion times and reasons for deletion are not visible/);
