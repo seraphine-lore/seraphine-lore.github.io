@@ -1,11 +1,13 @@
 ---
 layout: ../layouts/CharacterLayout.astro
-title: "Seraphine Support Guide: Laning, Vision and Enchanter Builds"
-h1: "Seraphine support guide"
-description: "Learn Seraphine support: Aery, Echoes of Helia, crowd control, shielding, vision and her documented early support gameplay in 2020–21."
-intro: "Learn Seraphine support: Aery, Echoes of Helia, crowd control, shielding, vision and her documented early support gameplay in 2020–21."
+title: "Seraphine Support Build: Best Runes & Items (26.24)"
+h1: "Seraphine support build — best runes, items and skill order"
+description: "Seraphine support build for patch 26.24: Summon Aery, Echoes of Helia, Dream Maker, Moonstone, Rylai's, skill order, counters and lane strategy."
+intro: "Build Seraphine support around repeatable shields, healing and crowd control. Rush Echoes of Helia, use Summon Aery and choose Moonstone or Rylai's according to what your carry needs."
 eyebrow: "LEAGUE OF LEGENDS · GAMEPLAY & HISTORICAL ARCHIVE"
 citations:
+  - https://metabot.gg/en/league/champion/Seraphine/build?build=popular&role=UTILITY
+  - https://www.mobatrainer.com/lol/champions/seraphine/support
   - https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-24-notes/
   - https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/
   - https://www.leagueoflegends.com/en-us/champions/seraphine/
@@ -23,24 +25,120 @@ citations:
 
 **Mobile version:** [Seraphine Wild Rift support](/seraphine-wild-rift-support/).
 
-**PC League of Legends · Current snapshot: patch 26.24 (8 December 2026); reviewed 14 December 2026. Historical comparison: 29 October 2020–29 January 2021.**
+**PC League of Legends · Current snapshot: patch 26.24 (8 December 2026); reviewed 20 December 2026. Historical comparison: 29 October 2020–29 January 2021.**
 
 [Seraphine character guide](/seraphine/) · [Gameplay hub](/seraphine-guide/)
 
-## Current gameplay — patch 26.24
+## Best Seraphine support build — patch 26.24
 
-Support Seraphine trades with spells, protects allies, sets up control and prepares vision. Buy the current support quest item, not Doran's Ring as a default; use your quest/ward systems properly. Current 26.24 datasets commonly show Summon Aery plus Resolve, Echoes of Helia and Lucidity boots, with Rylai's, Moonstone or Mandate depending on the match. Q → W → E is a common skill order. Flash with Heal or Exhaust can be appropriate; coordinate spells with your partner.
+**Default build:** support quest item → Dream Maker upgrade; Echoes of Helia → Ionian Boots of Lucidity → Moonstone Renewer → Rylai's Crystal Scepter. Take Summon Aery with Resolve, Flash + Heal, and max Q → W → E.
 
-| Moment | What to do |
+Seraphine support wins fights by protecting allies, controlling space and setting up damage. Do not spend support income on an expensive mage build by default. Your ADC needs you alive and able to cast a second rotation.
+
+### Recommended runes
+
+| Slot | Rune |
 | --- | --- |
-| Your partner wants a freeze | Aim champion poke without clearing healthy minions. |
-| Enemy engage cooldown is available | Hold E and a protective response; position outside their reach. |
-| Partner takes a trade | Use W just before damage and plan the delayed heal if enabled. |
-| Objective is approaching | Set up safe vision with teammates; return before the fight. |
+| Sorcery keystone | Summon Aery |
+| Sorcery | Manaflow Band |
+| Sorcery | Transcendence |
+| Sorcery | Gathering Storm (Scorch for early pressure) |
+| Resolve | Font of Life |
+| Resolve | Revitalize |
+| Shards | Ability haste, adaptive force, health |
 
-Protect the ally able to carry the fight, and cast R or E when teammates can follow up.
+Aery is the default because Seraphine can use it on opponents and allies. Arcane Comet is an alternative in a lane where reliable damage is your main contribution. Guardian is a defensive alternative against high-pressure engage lanes; choose compatible Resolve and secondary runes rather than combining two keystones.
 
-**Patch 26.24 support snapshot:** [MetaBot](https://metabot.gg/en/league/champion/Seraphine/build) records 8,075 Emerald+ games with 50.8% wins on 13 December. Helia was the first completed item in 59% of games; the published progression follows with Lucidity boots, Moonstone and Rylai's. Against Alistar or Rakan, keep control available for their engage rather than spending it on low-value poke. Against Braum, wait for his projectile shield to expire before committing Encore.
+### Starting items and purchase order
+
+| Stage | Purchase | Purpose |
+| --- | --- | --- |
+| Start | Support quest item, health potions, Stealth Ward | Income, sustain and early vision. |
+| First completed item | Echoes of Helia | Rewards damaging opponents and then supporting allies. |
+| Boots | Ionian Boots of Lucidity | More frequent spell rotations and improved mobility. |
+| Quest completion | Dream Maker | Protects and empowers your allies; other quest upgrades are situational. |
+| Second completed item | Moonstone Renewer or Rylai's Crystal Scepter | Choose sustained protection or dependable control. |
+| Later purchases | Remaining core item, then situational utility | Address the deciding threat instead of copying a fixed six-item inventory. |
+
+Buy basic boots earlier if movement speed is necessary to avoid hooks or skillshots. Do not delay an affordable item that solves the current fight just to complete a more expensive theoretical build.
+
+### Moonstone or Rylai's?
+
+| Match condition | Priority |
+| --- | --- |
+| Carry threatened by sustained damage and multiple allies need protection | Moonstone Renewer |
+| Enemy divers repeatedly reach your back line | Rylai's, defensive positioning and E peel |
+| Team lacks reliable initiation or catch | Rylai's |
+| Enemy has a dangerous removable crowd-control spell | Mikael's Blessing when the cleanse can protect the decisive ally |
+| Grouped fights require an additional area heal | Redemption |
+| Allied attack-speed carries can use the buff | Ardent Censer |
+| Strong allied magic damage benefits from additional utility | Staff of Flowing Water, according to its current effects |
+| Enemies sustain heavily through fights | Coordinate Oblivion Orb or Morellonomicon with your team |
+
+Rylai's is a particularly effective control item on Seraphine: its slow allows a single Beat Drop to root. Against a target already rooted, the control can become a stun. See [Rylai's interactions](/seraphine-rylais/) for the mechanics.
+
+### Skill order
+
+| Levels | Ability |
+| --- | --- |
+| 1–3 | Q, E, W; adapt the opening order for the lane or invade. |
+| 4–9 | Max Q first, ranking R at 6. |
+| 10–13 | Finish W, ranking R at 11. |
+| 14–18 | Finish E, ranking R at 16. |
+
+Q → W → E is the default support priority. Q provides early lane pressure; W becomes the principal protection spell. E's crowd control depends on the target's current movement state and your Echo, so landing the ability matters more than blindly spending it on poke.
+
+**Summoner spells:** Flash + Heal by default. Exhaust is an alternative against a threatening assassin or diver, especially if your ADC has Heal. Coordinate with your partner.
+
+### Ranked evidence — patch 26.24
+
+[MetaBot](https://metabot.gg/en/league/champion/Seraphine/build?build=popular&role=UTILITY) recorded 33,523 Emerald+ ranked support games and a 50.2% average win rate in the snapshot reviewed on 20 December 2026.
+
+| Choice | Recorded pick share |
+| --- | ---: |
+| Echoes of Helia as first item | 57.1% |
+| Summon Aery | 73.2% |
+| Ionian Boots of Lucidity | 87.4% |
+| Flash + Heal | 88.1% |
+| Q → W → E | 56% |
+
+The earlier 13 December snapshot contained 8,075 Emerald+ games and a 50.8% win rate, with Helia first in 59% of games. The 16 December snapshot in our [build history](/seraphine-build/) recorded 20,235 games and a 50.3% win rate. These are dated observations, not win-rate promises.
+
+### Laning: levels one to six
+
+**Level 1:** Use your range to trade without automatically damaging every minion. If your ADC wants to freeze, aim Q away from healthy minions. Respect an opposing support controlling a brush.
+
+**Level 2:** Track which duo will level first. If the opposing duo wins the race, retreat before they reach level two. Use E to follow allied slows or protect the retreat.
+
+**Levels 3–5:** Decide which Echo you need before committing. Double Q punishes an exposed target; double E can stop an approach; double W protects against a trade. Preserve mana rather than throwing a complete combo at every opponent who appears.
+
+**Level 6:** Aim Encore through your own front line or lane partner when it creates a longer line towards the enemy. Follow with E and let your ADC commit damage during the control window.
+
+### Support combos and carry protection
+
+| Combo | Use |
+| --- | --- |
+| Allied slow → E → Q | Root the target and follow with damage. |
+| Echo E → Q | Establish control when an ally cannot provide the initial slow. |
+| R → E → Q | Catch or counter-engage when teammates can follow. |
+| W before damage → E on the diver | Protect your carry and stop the follow-up. |
+| Echo W | Group shielding and delayed healing during meaningful incoming damage. |
+
+W can activate its delayed healing if Seraphine is already shielded. Do not waste Echo W when the fight requires a root, and do not throw Echo E away just before the enemy engages.
+
+### Vision, recalls and objectives
+
+Recall with your lane partner when possible. Once the support quest provides wards, use Oracle Lens as appropriate and establish safe vision before major objectives. Enter unlit river or jungle paths with a teammate rather than alone.
+
+Your job is to make the next fight playable. A ward is not worth a death immediately before a dragon or Baron. Preserve your ultimate if the next objective requires it and the current opponent cannot be caught safely.
+
+### Best allies and difficult opponents
+
+Ashe's slows make Beat Drop easier to upgrade into a root. Miss Fortune benefits from immobilised opponents and Encore's teamfight setup. A reliable allied front line gives Seraphine room to cast without exposing her.
+
+Blitzcrank is the default ban when hooks repeatedly decide your lane; Braum can intercept important projectiles, and Nami can erase low-value poke. Read the [full counter guide](/seraphine-counters/) for ranked matchup evidence and champion-specific responses.
+
+[Full Seraphine build](/seraphine-build/) · [Runes](/seraphine-runes/) · [ARAM build](/seraphine-aram/) · [Counters](/seraphine-counters/) · [Duo synergies](/seraphine-synergies/)
 
 ## First three months — 29 October 2020 to 29 January 2021
 
@@ -58,6 +156,8 @@ Review your vision deaths: were you alone, was the path unlit, and could you hav
 
 ## Sources and further reading
 
+- [MetaBot — updated ranked support build, reviewed 20 December 2026](https://metabot.gg/en/league/champion/Seraphine/build?build=popular&role=UTILITY)
+- [MOBA Trainer — support build, 16 December 2026](https://www.mobatrainer.com/lol/champions/seraphine/support)
 - [Riot — Patch 10.24, 23 November 2020](https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-24-notes/)
 - [Riot — Patch 26.24, 8 December 2026](https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/)
 - [Riot — Seraphine champion profile](https://www.leagueoflegends.com/en-us/champions/seraphine/)

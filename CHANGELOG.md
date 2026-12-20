@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Seraphine ARAM, counters and support build
+
+- Expand the three existing canonical gameplay articles with patch 26.24 build paths, complete rune recommendations, skill priorities, situational item decisions, champion-specific counterplay and practical teamfight guidance.
+- Record dated ARAM and ranked support samples, distinguish standard ARAM from Mayhem, and preserve the historical 2020–2021 sections and earlier source records.
+- Align titles, H1s and descriptions with the three gameplay search intents; cross-link the guides without adding duplicate routes or changing dependencies, release version or investigation content.
+- Add targeted gameplay content and metadata regression coverage.
+
 ## v1.8.0 — SEXUAL HARASSMENT, creator navigation and DreamSONG (19 December 2026, UTC+8)
 
 - Integrate seven creator profiles and their corresponding investigations into shared header and footer navigation across eleven locales. Prioritise Seraphine-specific investigations.
