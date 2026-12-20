@@ -44,6 +44,8 @@ The original narrative's emphasis on [empathy](/seraphine-empathy/), [DreamSONG]
 
 ## Femininity, creativity and gameplay
 
+[Seraphine cosplay — costumes, wigs and official Riot reference sheets](/seraphine-cosplay/).
+
 The artwork and cosplay examples show that fans engage with the character beyond the competitive match. A costume may involve sewing, makeup, props, photography and collaboration. Fan art can explore an established skin universe or offer a new interpretation. Neither activity is evidence of a player's skill, gender or moral character.
 
 A preference for a feminine design does not make someone's enjoyment of a game less legitimate. Equally, a player who prefers a different champion or artistic style is entitled to that preference. The [sexism article](/seraphine-sexism/) and [criticism versus hatred](/seraphine-criticism-vs-hatred/) examine why aesthetic disagreement should not become discriminatory treatment.

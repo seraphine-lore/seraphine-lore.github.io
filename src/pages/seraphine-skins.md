@@ -13,6 +13,8 @@ New to the character? Start with our [Seraphine character guide](/seraphine/) fo
 
 ## All Seraphine skins in League of Legends
 
+[Seraphine cosplay — costume reference sheets and construction guide](/seraphine-cosplay/).
+
 Seraphine's skins offer different visual and musical interpretations of the same champion, from her original Runeterra design to a modern pop musician, a magical heroine and a science-fiction rescue specialist. This guide separates the catalogue facts from the interpretation of each design, and distinguishes official cosmetics from community-made modifications.
 
 As checked on 12 December 2026, [Riot's UK champion catalogue](https://www.leagueoflegends.com/en-gb/champions/seraphine/) lists the original appearance and 13 additional appearances. Three of the latter belong to one Ultimate skin, so this is **11 distinct non-default skin products, or 13 non-default appearances when the K/DA forms are counted separately**.

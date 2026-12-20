@@ -5,6 +5,11 @@ import { researchGroups } from '../src/lib/research-navigation.mjs';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const slugs = ['guide','build','kit','items','runes','tips','combos','skill-order','mid','apc','support','counters','matchups','passive','ultimate','healing','rylais','synergies','early-game','teamfights','aram','beginner-guide','mastery','patch-history','streamers','vs-sona'].map(s=>'seraphine-'+s);
 const pages = new Map(slugs.map(slug => [slug,read(`src/pages/${slug}.md`)]));
+const expandedHeadings = new Map([
+  ['seraphine-aram', '## Best Seraphine ARAM build — patch 26.24'],
+  ['seraphine-counters', '## Who counters Seraphine? — patch 26.24'],
+  ['seraphine-support', '## Best Seraphine support build — patch 26.24']
+]);
 const allRoutes = new Set(readdirSync(new URL('../src/pages/',import.meta.url)).filter(s=>!s.startsWith('[')).map(s=>s.replace(/\.(md|astro)$/,'')));
 for (const m of read('src/data/research.ts').matchAll(/["']?slug["']?\s*:\s*["']([^"']+)["']/g)) allRoutes.add(m[1]);
 test('unique routes, titles and descriptions; meaningful headings, sources and internal links',()=>{
@@ -15,9 +20,9 @@ test('unique routes, titles and descriptions; meaningful headings, sources and i
     assert.ok(!titles.has(title)&&!descriptions.has(description),slug);titles.add(title);descriptions.add(description);
     assert.match(body,/^layout: \.\.\/layouts\/CharacterLayout\.astro$/m);
     assert.ok((body.match(/^## /gm)||[]).length>=4,slug);
-    assert.match(body,/^## Current gameplay — patch 26\.24$/m,slug);
+    assert.ok(body.split('\n').includes(expandedHeadings.get(slug) ?? '## Current gameplay — patch 26.24'),slug);
     assert.match(body,/^## First three months — 29 October 2020 to 29 January 2021$/m,slug);
-    assert.match(body,/14 December 2026/,slug);
+    assert.match(body,expandedHeadings.has(slug) ? /reviewed 20 December 2026/ : /14 December 2026/,slug);
     assert.match(body,/league-of-legends-patch-26-24-notes/,slug);
     assert.match(body,/patch-10-22-notes/,slug);
     assert.match(body,/^intro: ".+"$/m,slug);
@@ -38,6 +43,6 @@ test('every route is reachable from gameplay directory and hub',()=>{
 });
 test('patch-sensitive pages identify the reviewed patch and link to Riot notes',()=>{
   for(const s of ['build','items','runes','skill-order','support','mid','apc','aram','healing','rylais','counters']){
-    const body=pages.get('seraphine-'+s);assert.match(body,/14 December 2026/);assert.match(body,/league-of-legends-patch-26-24-notes/);
+    const body=pages.get('seraphine-'+s);assert.match(body,expandedHeadings.has('seraphine-'+s) ? /reviewed 20 December 2026/ : /14 December 2026/);assert.match(body,/league-of-legends-patch-26-24-notes/);
   }
 });

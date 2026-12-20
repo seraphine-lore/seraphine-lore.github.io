@@ -45,7 +45,7 @@ Her design combines musical magic, emotional sensitivity and the desire to conne
 | Associated music | Solo recordings, K/DA MORE and the official champion theme |
 | Other games | Wild Rift, Legends of Runeterra, Riftbound |
 
-The age reference belongs to the historical Runeterra chronology; Riot's public champion profile does not specify a numerical age. The K/DA persona and the real singers behind the recordings are distinct.
+The age reference belongs to the historical Runeterra chronology; Riot's public champion profile does not specify a numerical age. The K/DA persona and the real singers behind the recordings are distinct. [Seraphine age, birth year and chronology](/seraphine-age/).
 
 ## Seraphine's original lore and biography
 
@@ -63,7 +63,7 @@ Empathy was an explicit creative objective. Her unusual hearing can be a burden,
 
 This is why the playable kit and official theme matter to the character's identity: the musical power grows through cooperation, while her songs explore isolation, confidence and being heard. The different versions of Seraphine offer related themes without sharing a single biography.
 
-Explore [Seraphine's personality](/seraphine-personality/), [empathy](/seraphine-empathy/), [quotes](/seraphine-quotes/), [voice lines](/seraphine-voice-lines/) and [audio trivia](/seraphine-audio-trivia/). Her [fanbase](/seraphine-fanbase/) includes music appreciation, artwork and cosplay; our [representation](/seraphine-lgbt/) and [accessibility](/seraphine-accessibility/) articles examine additional aspects of the character and the player experience.
+Explore [Seraphine's personality](/seraphine-personality/), [empathy](/seraphine-empathy/), [quotes](/seraphine-quotes/), [voice lines](/seraphine-voice-lines/) and [audio trivia](/seraphine-audio-trivia/). Her [fanbase](/seraphine-fanbase/) includes music appreciation, artwork and [cosplay](/seraphine-cosplay/); our [representation](/seraphine-lgbt/) and [accessibility](/seraphine-accessibility/) articles examine additional aspects of the character and the player experience.
 
 ## Seraphine and Skarner — the Brackern, DreamSONG and ELEGY
 

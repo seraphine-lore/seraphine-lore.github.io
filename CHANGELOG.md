@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Seraphine age and cosplay
+
+- Add dedicated character-age and cosplay articles: historical 17-in-996-AN reference, later Wiki age listing, separate K/DA chronology, official Star Guardian costume sheets, construction guidance and dated fan examples.
+- Link both articles from the shared research directory and character profile; connect cosplay from the fanbase and skin catalogue. Preserve the existing automatic local search index, canonical metadata and sitemap generation.
+- Add content, metadata and internal-link tests for both routes. Repair the previous gameplay CI failure by updating the exact heading and review-date assertions for the three expanded guides while retaining historical, route and patch checks.
+- Preserve earlier content, routes, dependencies and release version.
+
 ## 2026-12-20 (UTC+8) — Seraphine ARAM, counters and support build
 
 - Expand the three existing canonical gameplay articles with patch 26.24 build paths, complete rune recommendations, skill priorities, situational item decisions, champion-specific counterplay and practical teamfight guidance.
