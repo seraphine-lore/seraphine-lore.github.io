@@ -1,5 +1,6 @@
 ---
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import MicrosoftClarity from '../components/MicrosoftClarity.astro';
 import { championAssetUrls } from '../lib/performance-assets.mjs';
 import '../styles/global.css';
 import { socialCard } from '../lib/social-cards.mjs';
@@ -27,6 +28,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
   <head>
     <meta charset="utf-8" />
     <GoogleAnalytics />
+    <MicrosoftClarity />
     <AllLinksNewTab />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />

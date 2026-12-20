@@ -1,5 +1,6 @@
 ---
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import MicrosoftClarity from '../components/MicrosoftClarity.astro';
 import { championAssetUrls } from '../lib/performance-assets.mjs';
 import { searchMetadata } from '../lib/search-metadata.mjs';
 import '../styles/global.css';
@@ -58,6 +59,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
   <head>
     <meta charset="utf-8" />
     <GoogleAnalytics />
+    <MicrosoftClarity />
     <AllLinksNewTab />
     <meta name="google-site-verification" content="wWVCume-RNEhGinhEvXypxC6M4Kfn9ky4JR29AG4WqQ" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — v1.8.5: Microsoft Clarity and analytics release
+
+- Integrate Microsoft Clarity project zvyuf1ciy3 alongside GA4 using a shared asynchronous component across all eleven document layouts.
+- Deny analytics and advertising storage, mask document content, respect browser privacy signals, and skip query-string and fragment URLs. No new visible UI, cookie pop-up, dependencies or navigation changes.
+- Set the package and root lockfile versions to the explicitly requested 1.8.5, retaining the previously published v1.9.0 and v1.9.1 tags and all current content. This is a version-number transition, not a source rollback.
+- Publish the release through the existing validated Pages deployment workflow; add regression coverage.
+
 ## 2026-12-20 (UTC+8) — Google Analytics 4
 
 - Add the Seraphine Lore measurement ID G-YV1HZW885M through one shared asynchronous Google tag component in all eleven document layouts.
