@@ -13,7 +13,7 @@ New to the character? Start with our [Seraphine character guide](/seraphine/) fo
 
 ## All Seraphine skins in League of Legends
 
-[Seraphine cosplay — costume reference sheets and construction guide](/seraphine-cosplay/).
+[Seraphine cosplay — costume reference sheets and construction guide](/seraphine-cosplay/) · [Seraphine wallpaper — all 14 official splash arts](/seraphine-wallpaper/) · [Seraphine fanart](/seraphine-fanart/).
 
 Seraphine's skins offer different visual and musical interpretations of the same champion, from her original Runeterra design to a modern pop musician, a magical heroine and a science-fiction rescue specialist. This guide separates the catalogue facts from the interpretation of each design, and distinguishes official cosmetics from community-made modifications.
 

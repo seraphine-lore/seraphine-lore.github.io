@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Seraphine fanart and wallpaper
+
+- Add dedicated fanart and wallpaper pages with credited launch-era illustrations, the December 2020 Star Guardian fan concept, all 14 official PC splash art links and desktop/mobile composition guidance.
+- Verify each splash URL against Riot's official champion catalogue. Lazy-load credited official artwork with intrinsic dimensions; retain links to fan artists rather than republishing their images.
+- Integrate topic-first metadata, research navigation, existing local search and related links from character, fanbase, skins and cosplay pages. Add route, metadata, artwork and attribution regression tests.
+- Complete dedicated topic coverage for the 59-keyword audit. Preserve existing investigation content, routes, dependencies and release version.
+
 ## 2026-12-20 (UTC+8) — Seraphine age and cosplay
 
 - Add dedicated character-age and cosplay articles: historical 17-in-996-AN reference, later Wiki age listing, separate K/DA chronology, official Star Guardian costume sheets, construction guidance and dated fan examples.

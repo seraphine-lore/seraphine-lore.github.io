@@ -59,11 +59,13 @@ The original biography followed on 13 October. The short story *Standing Room On
 
 ## Personality, empathy and musical identity
 
+[Seraphine wallpapers — all 14 official PC splash arts](/seraphine-wallpaper/).
+
 Empathy was an explicit creative objective. Her unusual hearing can be a burden, but she learns to use that sensitivity constructively. She is persistent, supportive and vulnerable to self-doubt. Her goal is to create a connection between people who might otherwise struggle to understand one another.
 
 This is why the playable kit and official theme matter to the character's identity: the musical power grows through cooperation, while her songs explore isolation, confidence and being heard. The different versions of Seraphine offer related themes without sharing a single biography.
 
-Explore [Seraphine's personality](/seraphine-personality/), [empathy](/seraphine-empathy/), [quotes](/seraphine-quotes/), [voice lines](/seraphine-voice-lines/) and [audio trivia](/seraphine-audio-trivia/). Her [fanbase](/seraphine-fanbase/) includes music appreciation, artwork and [cosplay](/seraphine-cosplay/); our [representation](/seraphine-lgbt/) and [accessibility](/seraphine-accessibility/) articles examine additional aspects of the character and the player experience.
+Explore [Seraphine's personality](/seraphine-personality/), [empathy](/seraphine-empathy/), [quotes](/seraphine-quotes/), [voice lines](/seraphine-voice-lines/) and [audio trivia](/seraphine-audio-trivia/). Her [fanbase](/seraphine-fanbase/) includes music appreciation, [fanart](/seraphine-fanart/) and [cosplay](/seraphine-cosplay/); our [representation](/seraphine-lgbt/) and [accessibility](/seraphine-accessibility/) articles examine additional aspects of the character and the player experience.
 
 ## Seraphine and Skarner — the Brackern, DreamSONG and ELEGY
 

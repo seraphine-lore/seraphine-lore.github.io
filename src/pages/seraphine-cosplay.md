@@ -169,4 +169,4 @@ Yes. The design debuted in Wild Rift and arrived on PC in patch 13.13.
 - [Riot Games — Patch 13.13 notes](https://www.leagueoflegends.com/en-us/news/game-updates/patch-13-13-notes/)
 - [ONE Esports — SeeU cosplay feature](https://www.oneesports.gg/cosplay/star-guardian-seraphine-cosplay-seeu/)
 
-[All Seraphine skins](/seraphine-skins/) · [Seraphine fanbase](/seraphine-fanbase/) · [Character profile](/seraphine/) · [Seraphine age](/seraphine-age/) · [Wild Rift skins](/seraphine-wild-rift-skins/)
+[All Seraphine skins](/seraphine-skins/) · [Seraphine fanart](/seraphine-fanart/) · [Official splash art and wallpapers](/seraphine-wallpaper/) · [Seraphine fanbase](/seraphine-fanbase/) · [Character profile](/seraphine/) · [Seraphine age](/seraphine-age/) · [Wild Rift skins](/seraphine-wild-rift-skins/)

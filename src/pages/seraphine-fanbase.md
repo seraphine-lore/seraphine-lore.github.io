@@ -17,6 +17,8 @@ This article records examples of creative participation and appreciation. It com
 
 ## October 2020 — fan creativity before the playable release
 
+[Seraphine fanart — original artists and pre-release illustrations](/seraphine-fanart/) · [Official splash art and wallpapers](/seraphine-wallpaper/).
+
 On 9 October 2020, Inven Global published a [FanArtFriday feature devoted to Seraphine](https://www.invenglobal.com/articles/12446/fanartfriday-league-of-legends-rising-star-seraphine). The feature brought together illustrations from artists in different parts of the world, including Taiwan and Mexico City. It appeared before her 29 October playable release and before the publication of the original Champion Insights article on 12 October.
 
 That chronology matters. Artistic engagement was already part of Seraphine's public reception before players could select her in a match. Her audience was responding to the virtual musician, the K/DA campaign and the visual language of the character. The subsequent controversy is not the entirety of her cultural history.
