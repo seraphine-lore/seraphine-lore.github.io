@@ -1,0 +1,127 @@
+{
+  "captureDate": "2026-12-21",
+  "deviceTime": "00:40–00:41",
+  "dateBasis": "Local date inferred from the supplied conversation sequence crossing midnight; screenshot clocks show time only.",
+  "timezone": "UTC+8 (conversation local time; device timezone not independently established)",
+  "page": "Talk:Seraphine (League of Legends)",
+  "topicTitle": "Significant problems contaminating SEO over 6+ years.",
+  "topicUrl": "https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500",
+  "author": "RundasRework",
+  "originalTopicTimestampUTC": "2026-11-20T03:25:00Z",
+  "earlierReplyTimestampsUTC": [
+    "2026-11-30T07:32:00Z",
+    "2026-11-30T13:16:00Z"
+  ],
+  "formattedReplyOriginalTimestampUTC": "2026-12-20T14:09:00Z",
+  "correctiveArticleRevision": 1392502911,
+  "enteredEditSummary": "Directly format Kung Fu Man blocking factual corrections and quoting WP:PRIMARY",
+  "publicationConfirmation": "Your edit was published.",
+  "footer": "Last edited 1 minute ago by RundasRework",
+  "formattingEditRevisionId": null,
+  "formattingEditRevisionStatus": "Not shown in supplied captures",
+  "policyLinks": [
+    "WP:PRIMARY",
+    "WP:NPOV",
+    "WP:DUE",
+    "WP:NONENG"
+  ],
+  "classification": "Investigator-supplied screenshots documenting the formatting and publication of the existing Talk-page reply. Not a new article correction, editorial ruling, or evidence of a further rollback.",
+  "captures": [
+    {
+      "original": "1000438784.png",
+      "filename": "01-formatting-edit-preview.webp",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "bytes": 72436,
+      "sha256": "76b62c019f3278f7d97742482d465a822544f4356fdb06ea13b4a1d11e4f6965",
+      "gitBlobSha": "1b67070eead447b4da07ae2c4b739295574dbe25",
+      "deviceTime": "00:40",
+      "description": "Edit preview and entered edit summary"
+    },
+    {
+      "original": "1000438785.png",
+      "filename": "02-publication-confirmation-and-original-topic.webp",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "bytes": 99462,
+      "sha256": "4e2546aff7321e489c99926d41199255c4ac30bbe4dbbb88547177c9fc9515a2",
+      "gitBlobSha": "57b4df2e4f11e2a52f3559d8255f05b399ae5c0b",
+      "deviceTime": "00:40",
+      "description": "Publication confirmation and original 20 November discussion"
+    },
+    {
+      "original": "1000438786.png",
+      "filename": "03-november-corrections-part-one.webp",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "bytes": 107028,
+      "sha256": "cf32bee28ddd87e3ba37ce3295749ead4f3add63a742e56b4e1f84792b94ad02",
+      "gitBlobSha": "822ba7169260ad534e98ecdf314afc17cb1206a8",
+      "deviceTime": "00:40",
+      "description": "Original topic signature and 30 November corrections, part one"
+    },
+    {
+      "original": "1000438787.png",
+      "filename": "04-november-corrections-part-two.webp",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "bytes": 114482,
+      "sha256": "3aa262993c2372c74887b114dd0802fb4f79497d6eaf5997e819eacf2e20265e",
+      "gitBlobSha": "2b69c6b555d37af520d37c640cf477512206e898",
+      "deviceTime": "00:40",
+      "description": "30 November corrections, part two, and original signature"
+    },
+    {
+      "original": "1000438788.png",
+      "filename": "05-repository-reference-and-formatted-reply.webp",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "bytes": 98986,
+      "sha256": "0131bd63ab615c701df48a6f9294a6b168cd2b34bacbbf89bd5d361df11a85e2",
+      "gitBlobSha": "6284fdff169dae5e7440d46d977cb5565e080d6f",
+      "deviceTime": "00:41",
+      "description": "30 November GitHub evidence reference and start of formatted reply"
+    },
+    {
+      "original": "1000438789.png",
+      "filename": "06-formatted-reply-primary-sources.webp",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "bytes": 104170,
+      "sha256": "8da4715cfeac0b27c7a0cbc822e74e380042b0d2f7c70841d6c42752d9156e1e",
+      "gitBlobSha": "8f628e487d8aa56ff602d1b2441b03f6c42de345",
+      "deviceTime": "00:41",
+      "description": "Linked revision and editor, official Riot sources and WP:PRIMARY"
+    },
+    {
+      "original": "1000438790.png",
+      "filename": "07-formatted-reply-credits-and-reception.webp",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "bytes": 108424,
+      "sha256": "08ec0605c4a0d45f15f001ef4ef5bd70a80128eb71b76fab46b7945baaf38b4f",
+      "gitBlobSha": "7214029dc0c86be55cdf87bffc41250e971ea499",
+      "deviceTime": "00:41",
+      "description": "Employment and illustration chronology, voice actor and international reception; linked WP:NPOV, WP:DUE and WP:NONENG"
+    },
+    {
+      "original": "1000438791.png",
+      "filename": "08-formatted-reply-review-request.webp",
+      "format": "WebP",
+      "width": 709,
+      "height": 1536,
+      "bytes": 89858,
+      "sha256": "232a1b14f46b9945ac0c9db7d36f185cb3e4f3c919d54cdb87a4aa8289391551",
+      "gitBlobSha": "69fdf72f84b0041ea6d5f1a345b9e513e85aaac3",
+      "deviceTime": "00:41",
+      "description": "Specific sourcing question, original signed timestamp and recent edit footer"
+    }
+  ]
+}

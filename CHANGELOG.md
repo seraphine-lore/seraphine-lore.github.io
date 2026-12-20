@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-21 (UTC+8) — Wikipedia Talk page publication and formatting evidence
+
+- Archive eight original screenshots in `public/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/`, including publication confirmation, prior discussion, linked revision and Wikipedia policies, and the original signed reply.
+- Record the entered edit summary, original timestamps, byte counts, SHA-256 and Git blob IDs; index the archive in the Wikipedia OSINT manifest. New Talk revision ID not shown.
+- Archive only; no article, notice or application changes.
+
 ## 2026-12-20 (UTC+8) — Reddit Stage Two evidence backup
 
 - Preserve all nine original screenshots of the revised r/SeraphineMains Wiki correction PSA, including correction 10 on the Brackern genocide narrative in `public/OSINT/reddit/stage-2/`, with byte lengths, SHA-256 and Git blob IDs.

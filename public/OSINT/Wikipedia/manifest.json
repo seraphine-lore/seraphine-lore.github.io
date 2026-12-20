@@ -64,6 +64,18 @@
       "editSummary": "Undid revision 1392502911 by RundasRework (talk) rv unreliable sources",
       "record": "2026-12-20-second-wikipedia-rollback.md",
       "verification": "Screenshot history; full diff inaccessible"
+    },
+    {
+      "type": "wikipedia_talk_page_formatted_reply",
+      "captureDate": "2026-12-21",
+      "deviceTime": "00:40–00:41",
+      "page": "Talk:Seraphine (League of Legends)",
+      "originalReplyTimestampUTC": "2026-12-20T14:09:00Z",
+      "correctiveArticleRevision": 1392502911,
+      "count": 8,
+      "record": "2026-12-21-talk-page-formatted-reply/README.md",
+      "manifest": "2026-12-21-talk-page-formatted-reply/manifest.json",
+      "verification": "Published formatting and confirmation visible in original captures; Git blob IDs match original bytes; new Talk revision ID outstanding."
     }
   ]
 }
