@@ -39,11 +39,11 @@ What prompted me to investigate Seraphine's original lore controversy was a rene
 
 **You cannot condemn selective research and then give your preferred commentator a free pass for the very same problem.** Our [timestamped T B Skyen cross-examination](/seraphine-tbskyen/) identifies the missing context in his treatment of Seraphine's original biography and Brackern narrative. Riot's [Champion Insights](/seraphine-champion-insights/) was published on 12 October 2020, the same date as his first marketing video and before his subsequent Runeterra lore examinations. A defence of Seraphine that disregards that evidence is not a satisfactory rebuttal of misinformation either.
 
-The following day, [esports player DeicideAres (@deicideares)](https://x.com/deicideares/status/2113284073640845328) quoted the discussion and claimed that Seraphine clashed with the old lore. The irony is that the original evidence concerning Skarner's DreamSONG and Seraphine's ability to hear the Brackern is precisely what should have been examined before making such a claim to a large audience.
+The following day, [esports player Ares (@deicideares)](https://x.com/deicideares/status/2113284073640845328) quoted the discussion and claimed that Seraphine clashed with the old lore. The irony is that the original evidence concerning Skarner's DreamSONG and Seraphine's ability to hear the Brackern is precisely what should have been examined before making such a claim to a large audience.
 
 I challenged his interpretation using Riot's original primary sources, and he acknowledged that he had got a key reference wrong. In our subsequent correspondence, he expressed opposition to misinformation and indicated a willingness to discuss the evidence. I offered five surviving sources; he initially explained that historical material had been removed and that he had not been on Twitter at the time. A request to repost the correction was deferred. In our private discussion he cited Worlds commitments, and no collaboration to publicly amplify my findings was recorded in this investigation. He was happy for me to share the context of our exchange. My original assessment gave him considerable credit; I am revisiting that assessment because an acknowledgement and a public correction with meaningful visibility are two different things.
 
-**If opposing misinformation is the principle, it should apply just as readily when the correction challenges your own popular statement.** I offered five surviving sources; DeicideAres acknowledged a reference error. His original commentary displayed 263,300 views and 14,000 likes in the archived capture. The correspondence records a deferred repost, not a subsequent public retraction of the original claim. Difficulty finding old tweets does not answer the surviving evidence. Nobody is obliged to collaborate with me, but the research error and disparity in correction visibility remain.
+**If opposing misinformation is the principle, it should apply just as readily when the correction challenges your own popular statement.** I offered five surviving sources; Ares (@deicideares) acknowledged a reference error. His original commentary displayed 263,300 views and 14,000 likes in the archived capture. The correspondence records a deferred repost, not a subsequent public retraction of the original claim. Difficulty finding old tweets does not answer the surviving evidence. Nobody is obliged to collaborate with me, but the research error and disparity in correction visibility remain.
 
 The [archived engagement records](/october-2026-source-provenance/#recorded-visibility) show the scale of the imbalance. The 21 October discussion displayed 414K views and 1.2K likes on 4 December. The 22 October esports commentary displayed 263.3K views and 14K likes on 5 December. The subsequent conditional response and decision not to repost each displayed one like. These are distinct posts and exposure periods, not a controlled comparison.
 
@@ -51,7 +51,7 @@ The original account also records that my correction and his acknowledgement rec
 
 This is the **ATTENTION-FARMING problem** that I want to examine: the controversy repeatedly attracts substantial engagement, whereas scrutiny of the historical evidence attracts comparatively little. Whether a post defends or criticises Seraphine is irrelevant to the standard of research it should meet.
 
-[DeicideAres — individual examination, public statements and engagement](/seraphine-deicideares/) · [October 2026 esports commentary — source provenance, correction chronology and December promotion evidence](/october-2026-source-provenance/) · [Polarised commentary](/seraphine-polarised-commentary/) · [Attention farming](/seraphine-attention-farming/).
+[Ares (@deicideares) — individual examination, public statements and engagement](/seraphine-deicideares/) · [October 2026 esports commentary — source provenance, correction chronology and December promotion evidence](/october-2026-source-provenance/) · [Polarised commentary](/seraphine-polarised-commentary/) · [Attention farming](/seraphine-attention-farming/).
 
 This investigation applies SDLC principles to misinformation and its consequences.
 
@@ -282,7 +282,7 @@ Approximate cumulative views recorded November 2026. Every title links to its in
 
 ### Evidence baseline for influencer cross-examinations — original developer intent and subsequent biography revisions
 
-#### DeicideAres (@deicideares) — October 2026 esports commentary
+#### Ares (@deicideares) — October 2026 esports commentary
 
 The [October 2026 supplementary source-provenance examination](/october-2026-source-provenance/) applies the same cross-examination dimensions to social-media research and correction visibility. It distinguishes discoverability from availability, a source offer from demonstrated access, and engagement from proof of factual accuracy. It is separate from the 17-video sample.
 

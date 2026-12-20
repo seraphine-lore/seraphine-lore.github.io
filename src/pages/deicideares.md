@@ -1,14 +1,14 @@
 ---
 layout: "../layouts/CreatorProfileLayout.astro"
-title: "DeicideAres — Esports commentary and Seraphine fact-check"
-h1: "DeicideAres — public career and Seraphine investigation"
-description: "DeicideAres's old-lore claim drew 263.3K views; the five-source correction offer drew 31. Examine evidence, audience influence and player harassment."
-creator: "DeicideAres"
+title: "Ares (@deicideares) — Esports commentary and Seraphine fact-check"
+h1: "Ares (@deicideares) — public career and Seraphine investigation"
+description: "@deicideares’s old-lore claim drew 263.3K views; the five-source correction offer drew 31. Examine evidence, audience influence and player harassment."
+creator: "Ares (@deicideares)"
 ---
 
 ## Public career and channel background
 
-DeicideAres publishes public League of Legends esports and gameplay commentary under the handle @deicideares. This case concerns the October 2026 Seraphine and Skarner discussion, not a YouTube video sample. The public exchange records appreciation for Skarner, a historical lore claim and a subsequent discussion of access to the original evidence.
+Ares (@deicideares) publishes public League of Legends esports and gameplay commentary. This case concerns the October 2026 Seraphine and Skarner discussion, not a YouTube video sample. The public exchange records appreciation for Skarner, a historical lore claim and a subsequent discussion of access to the original evidence.
 
 [Original 22 October 2026 public post](https://x.com/deicideares/status/2113284073640845328) · [Dated reporting and engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md).
 
@@ -29,4 +29,4 @@ DeicideAres publishes public League of Legends esports and gameplay commentary u
 
 The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the creator or their audience.
 
-**[Full DeicideAres cross-examination](/seraphine-deicideares/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)
+**[Full Ares (@deicideares) cross-examination](/seraphine-deicideares/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)

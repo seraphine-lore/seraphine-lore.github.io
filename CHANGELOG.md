@@ -29,7 +29,7 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## 2026-12-18 (UTC+8) — Creator profiles and evidence tables
 
-- Add seven standalone creator profiles, with public career and channel sources, all 17 video examinations, their recorded views and dated source-coverage and audience-influence findings. DeicideAres is covered separately through the October X commentary and correction record.
+- Add seven standalone creator profiles, with public career and channel sources, all 17 video examinations, their recorded views and dated source-coverage and audience-influence findings. Ares (@deicideares) is covered separately through the October X commentary and correction record.
 - Link the profiles from the research directory and YouTube register; retain existing investigation routes, full evidence, README, version and dependencies. Add metadata and link regression coverage.
 - Keep the NickyBoi–Skooch collaboration in both relevant profiles without double-counting it in the master sample.
 
@@ -95,7 +95,7 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 ## v1.4.1 — Site-wide Seraphine Favicon (18 December 2026, UTC+8)
 
-- Consolidate the site-wide favicon correction, DeicideAres examination, main investigation editorial updates and CTO signature correction since v1.4.0.
+- Consolidate the site-wide favicon correction, Ares (@deicideares) examination, main investigation editorial updates and CTO signature correction since v1.4.0.
 - Record the successful [pre-release favicon deployment](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/50095670796): 176 JavaScript and 12 Python tests passed; 232 canonical URLs; zero missing, extra or duplicate sitemap entries.
 - Synchronise package and lockfile versions to 1.4.1, update the README and add release notes. Retain the deployment-gated release workflow and all previous tags.
 
@@ -104,11 +104,11 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 - Replace the retired blackletter S at /favicon.svg with the self-contained official Riot Seraphine portrait. Keep the existing PNG favicon declaration across all eleven document layouts and every canonical URL.
 - Generate the optimised PNG favicon and WebP wordmark from the SHA-256-verified, pinned portrait embedded in the root SVG, preserving existing paths and CDN fallbacks without requiring a network fetch during normal builds. Add regression coverage for the root artwork and its source integrity.
 
-## 2026-12-17 — DeicideAres public commentary
+## 2026-12-17 — Ares (@deicideares) public commentary
 
 - Add the individual esports-commentary examination with six transcribed public statements, the investigator's public replies, dated engagement figures and original Riot source comparisons. Link from the homepage, influencer examinations, research directory and related chronology.
 - Preserve the existing October source-provenance route and 17-video sample. Record the screenshot filenames and distinguish displayed figures from unrecorded metrics.
-- Restore the October chronology homepage card; include DeicideAres in all eleven navigation labels, the shared footer, related creator lists and README. Add four verified reply-thread exhibits and protect the original quoted claim from search snippets.
+- Restore the October chronology homepage card; include Ares (@deicideares) in all eleven navigation labels, the shared footer, related creator lists and README. Add four verified reply-thread exhibits and protect the original quoted claim from search snippets.
 
 ## 2026-12-16 — Main investigation editorial accountability pass
 

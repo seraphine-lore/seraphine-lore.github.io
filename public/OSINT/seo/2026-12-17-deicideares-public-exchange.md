@@ -1,23 +1,23 @@
-# DeicideAres — public exchange transcription and capture register
+# Ares (@deicideares) — public exchange transcription and capture register
 
 Transcribed from the investigator-supplied screenshots reviewed on 17 December 2026. This record identifies the underlying capture files; original screenshots of the October reply thread remain with the investigator. No private messages or unrelated accounts are reproduced. The original 22 October claim is linked to its existing public screenshot exhibit. Four public reply-thread crops are supplied below; original files remain unchanged.
 
 | Post date | Speaker | Capture filename / public exhibit | Displayed metrics |
 | --- | --- | --- | --- |
-| 22 October | DeicideAres | 1000299802.webp; [public evidence crop](2026-12-05-x-commentary-engagement.webp) | 263.3K views, 14K likes, 545 reposts, 87 replies, 866 bookmarks |
-| 22 October | DeicideAres | 1000297230.webp | 19.3K views, 1.4K likes, 10 reposts, 4 replies, 4 bookmarks |
-| 22 October | DeicideAres | 1000297230.webp | 17K views, 741 likes, 3 reposts, 3 replies |
+| 22 October | Ares (@deicideares) | 1000299802.webp; [public evidence crop](2026-12-05-x-commentary-engagement.webp) | 263.3K views, 14K likes, 545 reposts, 87 replies, 866 bookmarks |
+| 22 October | Ares (@deicideares) | 1000297230.webp | 19.3K views, 1.4K likes, 10 reposts, 4 replies, 4 bookmarks |
+| 22 October | Ares (@deicideares) | 1000297230.webp | 17K views, 741 likes, 3 reposts, 3 replies |
 | 23 October | Investigator | 1000297230.webp | 467 views, 5 likes |
 | 29 October | Investigator | 1000297225(1).webp | 46 views, 1 reply, like count not displayed |
-| 29 October | DeicideAres | 1000297225(1).webp; 1000297228(1).webp | 50 views, 3 replies, 1 like in detail view |
+| 29 October | Ares (@deicideares) | 1000297225(1).webp; 1000297228(1).webp | 50 views, 3 replies, 1 like in detail view |
 | 29 October | Investigator | 1000297225(1).webp; 1000297226.webp | 31 views, 1 reply, like count not displayed |
-| 29 October | DeicideAres | 1000297226.webp | 28 views, 1 like, 2 replies |
+| 29 October | Ares (@deicideares) | 1000297226.webp | 28 views, 1 like, 2 replies |
 | 29 October | Investigator | 1000297228(1).webp | 23 views, 1 like |
 | 30 October | Investigator | 1000297226.webp | 23 views, 1 reply, like count not displayed |
-| 30 October | DeicideAres | 1000297226.webp | 39 views, 1 like, 1 reply |
+| 30 October | Ares (@deicideares) | 1000297226.webp | 39 views, 1 like, 1 reply |
 | 4 December | Investigator | [existing public correction crop](2026-12-04-x-correction-boost-paused.webp) | 133 views, 1 like, 1 repost, 2 replies; boost paused |
 
-## Transcription — DeicideAres
+## Transcription — Ares (@deicideares)
 
 1. Some people genuinely have no idea how much she clashed with the old lore it’s insane.
 2. I CARE ABOUT SKARNER I LOVE SKARNER

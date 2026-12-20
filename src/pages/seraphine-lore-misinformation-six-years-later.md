@@ -24,7 +24,7 @@ The [Craisze retrospective cross-examination](/craisze-seraphine-six-years-later
 
 ## 21–30 October 2026 — esports commentary and correction visibility
 
-The [DeicideAres examination](/seraphine-deicideares/) quotes the 22 October old-lore claim (263,300 displayed views and 14,000 likes at the 5 December capture), the subsequent historical-access explanation, and the investigator's public offer of five surviving sources (31 views). Compare the [October chronology](/october-2026-source-provenance/) and the original Riot publications.
+The [Ares (@deicideares) examination](/seraphine-deicideares/) quotes the 22 October old-lore claim (263,300 displayed views and 14,000 likes at the 5 December capture), the subsequent historical-access explanation, and the investigator's public offer of five surviving sources (31 views). Compare the [October chronology](/october-2026-source-provenance/) and the original Riot publications.
 
 ## 12 November 2026 — It That Sings
 

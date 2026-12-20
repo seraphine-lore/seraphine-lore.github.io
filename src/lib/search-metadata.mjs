@@ -43,7 +43,7 @@ seraphine-brackern-souls§Seraphine Lore: Brackern Souls, Hextech & Her ELEGY
 seraphine-champion-insights§Seraphine Lore: Champion Insights — Riot’s Original Developer Explanation (2020)
 seraphine-child-safeguarding§Seraphine Lore: MINORS Safeguarding & Influencer Accountability§TBSkyen discussed a 13-year-old fan in October 2020. Compare his Patreon admission, later acknowledgement of slurs and the real-player harassment evidence.
 seraphine-controversy§Seraphine Lore: Why Is Seraphine Controversial? — Fact Check§The 2020 controversy combined marketing and design criticism with false lore claims. Compare Riot’s original evidence and the subsequent influencer admissions.
-seraphine-deicideares§Seraphine Lore: DeicideAres — Misinformation Amplified§DeicideAres amplified lore misinformation to an esports audience: 263.3K views, 14K likes. Player harassment continues. My correction: 133 views, boost paused.
+seraphine-deicideares§Seraphine Lore: Ares (@deicideares) — Misinformation Amplified§@deicideares amplified lore misinformation: 263.3K views, 14K likes. Player harassment continues. My correction: 133 views, boost paused.
 seraphine-evil§Seraphine Lore: Not Evil — Riot’s Original Characterisation
 seraphine-fact-check§Seraphine Lore Fact Check: Original Brackern Lore & False Claims§Riot’s 12 October 2020 developer explanation establishes empathy. Compare original sources, six biography revisions, influencer omissions and real-player abuse.
 seraphine-genocide§Seraphine Lore: She Did NOT Commit Brackern Genocide
@@ -93,7 +93,7 @@ skooch§Skooch — Gaming videos and Seraphine attention farming§Skooch admitte
 nickyboi§NickyBoi — Seraphine cherry-picking and hate cycle admission§NickyBoi omitted Riot's narrative context and acknowledged helping encourage hatred. Review his audience-facing claims and real-player harassment.
 proguides§ProGuides — League coaching and Seraphine source omissions§ProGuides cited Riot's article but omitted its Brackern rescue explanation. Examine incomplete audience coverage and player harassment.
 craisze§Craisze — Academic retrospective and Seraphine fact-check§Craisze's master's coursework recycled six-year-old lore misinformation for a new audience. Academic integrity, source omissions and player harassment.
-deicideares§DeicideAres — Esports commentary and Seraphine fact-check§DeicideAres's old-lore claim drew 263.3K views; the five-source correction offer drew 31. Examine evidence, audience influence and player harassment.`;
+deicideares§Ares (@deicideares) — Esports commentary and Seraphine fact-check§@deicideares’s old-lore claim drew 263.3K views; the five-source correction offer drew 31. Examine evidence, audience influence and player harassment.`;
 const overrides = new Map(records.split('\n').map(line => {
   const [slug, title, description] = line.split('§');
   return [slug, { title, description }];

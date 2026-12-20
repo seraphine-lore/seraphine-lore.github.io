@@ -111,7 +111,7 @@ The scale of the investigation: **8,211,050 cumulative views across 17 examined 
 **October–December 2026 — misinformation continues:**
 
 - **11 October — Academic integrity failure:** The [Craisze “Academic Retrospective”](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) narrates revised wording as original lore (15:14–15:21) and repeats the career-exploitation accusation (15:29–15:35). Six years after the original developer explanation, this is a failure of basic historical source verification, not academic rigour.
-- **21–22 October — Misinformation amplified, factual corrections silenced:** Renewed X discussion and subsequent commentary recorded **414,000 views** and **263,300 views** respectively. The 22 October commentary displayed **14,000 likes, 545 reposts, 87 replies and 866 bookmarks** at the 5 December capture. My primary-source correction received **133 views — BOOST PAUSED.** My evidence-based Reddit submissions were also removed. Compare the [October 2026 source chronology](https://seraphine-lore.github.io/october-2026-source-provenance/) and [DeicideAres examination](https://seraphine-lore.github.io/seraphine-deicideares/).
+- **21–22 October — Misinformation amplified, factual corrections silenced:** Renewed X discussion and subsequent commentary recorded **414,000 views** and **263,300 views** respectively. The 22 October commentary displayed **14,000 likes, 545 reposts, 87 replies and 866 bookmarks** at the 5 December capture. My primary-source correction received **133 views — BOOST PAUSED.** My evidence-based Reddit submissions were also removed. Compare the [October 2026 source chronology](https://seraphine-lore.github.io/october-2026-source-provenance/) and [Ares (@deicideares) examination](https://seraphine-lore.github.io/seraphine-deicideares/).
 - **25 November — False accusation, 544 likes:** FirstRespawn published *What If You Were Born as Seraphine?*, fairly retelling the official lore and explicitly crediting Riot Games' biography. Yet a comment beneath the video repeated the false accusation that Seraphine killed Skarner's family: **544 likes** at the 15 December capture.
 
 | FirstRespawn — Instagram Reel | False lore accusation in its comments |
@@ -433,7 +433,7 @@ Historical responsibility for the exploitation lies with [Clan Ferros](https://w
 
 Consolidated creator examinations and the Craisze retrospective: [Skooch](https://seraphine-lore.github.io/seraphine-skooch/), [Necrit](https://seraphine-lore.github.io/seraphine-necrit/), [TBSkyen](https://seraphine-lore.github.io/seraphine-tbskyen/), [NickyBoi](https://seraphine-lore.github.io/seraphine-nickyboi/), [ProGuides](https://seraphine-lore.github.io/seraphine-proguides/) and [Craisze](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
-[DeicideAres — October 2026 esports commentary and correction visibility](https://seraphine-lore.github.io/seraphine-deicideares/).
+[Ares (@deicideares) — October 2026 esports commentary and correction visibility](https://seraphine-lore.github.io/seraphine-deicideares/).
 
 ### Historical lore comparison and primary-source provenance
 
@@ -530,7 +530,7 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 
 **5 December — X reporting timeline:** 07:53–07:54, additional-context report form captured. At 07:54, six notifications displayed “We received your report” (55 seconds, 6 minutes, 11 hours × 2, 16 hours × 2). My repeated complaints have not resulted in a satisfactory resolution. [Further case-email evidence captured at 08:21](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-case-email-evidence.webp). [Report receipts](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-report-receipts.webp) · [Dated evidence record](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-reporting-and-engagement.md).
 
-[DeicideAres — individual examination](https://seraphine-lore.github.io/seraphine-deicideares/) · [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
+[Ares (@deicideares) — individual examination](https://seraphine-lore.github.io/seraphine-deicideares/) · [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
 
 **5. Reddit — investigation disclosure and moderation record.** The project post was titled “Worldwide League of Legends Influencers and Community Exposed | GitHub Project Seraphine Lore | Led by CTO/Product Engineer/Detective x Cross Functional Team | Misogyny Investigation”.
 
@@ -1104,7 +1104,7 @@ Historical README source retained for future reactivation; intentionally exclude
 >
 > **5 December — X reporting timeline:** 07:53–07:54, additional-context report form captured. At 07:54, six notifications displayed “We received your report” (55 seconds, 6 minutes, 11 hours × 2, 16 hours × 2). The investigator reports that repeated complaints have not resulted in a satisfactory resolution. [Further case-email evidence captured at 08:21](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-case-email-evidence.webp). [Report receipts](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-report-receipts.webp) · [Dated evidence record](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/seo/2026-12-05-x-reporting-and-engagement.md).
 >
-> [DeicideAres — individual examination](https://seraphine-lore.github.io/seraphine-deicideares/) · [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
+> [Ares (@deicideares) — individual examination](https://seraphine-lore.github.io/seraphine-deicideares/) · [Examine the original sources and chronological comparison](https://seraphine-lore.github.io/october-2026-source-provenance/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/).
 >
 > **5. Reddit — investigation disclosure and moderation record.** The project post was titled “Worldwide League of Legends Influencers and Community Exposed | GitHub Project Seraphine Lore | Led by CTO/Product Engineer/Detective x Cross Functional Team | Misogyny Investigation”.
 >

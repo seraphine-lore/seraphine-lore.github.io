@@ -1,16 +1,16 @@
 ---
 layout: ../layouts/InfluencerLayout.astro
-title: "Seraphine Lore: DeicideAres — October 2026 Esports Commentary and Correction Visibility"
-h1: "DeicideAres (@deicideares) — Seraphine Lore Cross-Examination"
-description: "263,300 VIEWS. 14,000 LIKES. Compare DeicideAres’s 22 October 2026 lore claim with the investigator’s five-source offer (31 views), the original Riot evidence and the subsequent correction."
-name: "DeicideAres"
+title: "Seraphine Lore: Ares (@deicideares) — October 2026 Esports Commentary and Correction Visibility"
+h1: "Ares (@deicideares) — Seraphine Lore Cross-Examination"
+description: "263,300 VIEWS. 14,000 LIKES. Compare @deicideares’s 22 October 2026 lore claim with the investigator’s five-source offer (31 views), the original Riot evidence and the subsequent correction."
+name: "Ares (@deicideares)"
 evidenceKind: "social-commentary"
-breadcrumbLabel: "DeicideAres"
+breadcrumbLabel: "Ares (@deicideares)"
 ---
 
 **263,300 VIEWS. 14,000 LIKES. 545 REPOSTS. 87 REPLIES. 866 BOOKMARKS.**
 
-Six years after Seraphine's release, esports commentator DeicideAres (@deicideares) claimed that Seraphine clashed with the original lore. The [5 December 2026 engagement capture](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) records the figures above. Compare them with my public offer of FIVE surviving sources: **31 views, one reply and no displayed like count**.
+Six years after Seraphine's release, esports commentator Ares (@deicideares) claimed that Seraphine clashed with the original lore. The [5 December 2026 engagement capture](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) records the figures above. Compare them with my public offer of FIVE surviving sources: **31 views, one reply and no displayed like count**.
 
 This examination concerns the public lore claim, the subsequent source discussion and the disparity in visibility. It is supplementary to the [17-video influencer investigation](/seraphine-youtube/), not an additional video in that sample.
 
@@ -18,7 +18,7 @@ This examination concerns the public lore claim, the subsequent source discussio
 
 > <span data-nosnippet="">Some people genuinely have no idea how much she clashed with the old lore it’s insane.</span>
 
-— DeicideAres, [original X post](https://x.com/deicideares/status/2113284073640845328), 22 October 2026, 21:59 as displayed.
+— Ares (@deicideares), [original X post](https://x.com/deicideares/status/2113284073640845328), 22 October 2026, 21:59 as displayed.
 
 | Views | Likes | Reposts | Replies | Bookmarks |
 | ---: | ---: | ---: | ---: | ---: |
@@ -26,7 +26,7 @@ This examination concerns the public lore claim, the subsequent source discussio
 
 *Captured on 5 December 2026 at 07:48 WIB; the displayed 263.3K and 14K are rounded figures.*
 
-![DeicideAres's original October 2026 lore commentary and displayed engagement](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)
+![@deicideares's original October 2026 lore commentary and displayed engagement](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)
 
 The post quotes the [21 October 2026 discussion](https://x.com/goldendoggyxx/status/2112944215269265494), which criticised League YouTubers for enabling the hate train and ignoring developer blogs. That discussion displayed 414K views, 1.2K likes, 239 reposts and 117 replies in the [4 December capture](/OSINT/seo/2026-12-04-october-discussion-engagement.md). It also endorsed TBSkyen's analysis; see the [timestamped TBSkyen cross-examination](/seraphine-tbskyen/) and [polarised commentary case study](/seraphine-polarised-commentary/).
 
@@ -52,7 +52,7 @@ My reply on 23 October:
 
 **467 views · 5 likes.**
 
-These statements establish a shared appreciation of Skarner as a champion and DeicideAres's gameplay preference. Neither establishes the accuracy of the earlier lore claim.
+These statements establish a shared appreciation of Skarner as a champion and @deicideares's gameplay preference. Neither establishes the accuracy of the earlier lore claim.
 
 ![22–23 October public replies: Skarner support, 19.3K views and 1.4K likes; tank preference, 17K views and 741 likes; investigator reply, 467 views and 5 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)
 
@@ -66,7 +66,7 @@ I wrote:
 
 **46 views · 1 reply · no displayed like count.**
 
-DeicideAres responded:
+Ares (@deicideares) responded:
 
 > Unfortunately as lovely as it would be a lot of the Og seraphine stuff got taken down and I wasn’t on Twitter back then so I can’t even peruse old tweets like I usually do on topics like this.
 
@@ -84,7 +84,7 @@ My public response:
 
 **31 views · 1 reply · no displayed like count.**
 
-DeicideAres:
+Ares (@deicideares):
 
 > If I remember this conversation at the end of my day ill definitely dm you
 
@@ -114,7 +114,7 @@ I asked:
 
 **23 views · 1 reply · no displayed like count** for the post. The screenshot truncates the remainder, so the quotation above reproduces only the visible request.
 
-DeicideAres:
+Ares (@deicideares):
 
 > I won’t for now and I’ll explain why when we talk later tn
 
@@ -142,17 +142,17 @@ The [main investigation](/seraphine-lore-misinformation-investigation/) records 
 
 | Date / post | Author | Views | Likes |
 | --- | --- | ---: | ---: |
-| 22 Oct — old-lore claim | DeicideAres | 263,300 | 14,000 |
-| 22 Oct — Skarner support | DeicideAres | 19,300 | 1,400 |
-| 22 Oct — preferred tank | DeicideAres | 17,000 | 741 |
+| 22 Oct — old-lore claim | Ares (@deicideares) | 263,300 | 14,000 |
+| 22 Oct — Skarner support | Ares (@deicideares) | 19,300 | 1,400 |
+| 22 Oct — preferred tank | Ares (@deicideares) | 17,000 | 741 |
 | 23 Oct — Skarner reply | Investigator | 467 | 5 |
 | 29 Oct — informed opinion / evidence request | Investigator | 46 | Not displayed |
-| 29 Oct — historical access | DeicideAres | 50 | 1 in detail capture |
+| 29 Oct — historical access | Ares (@deicideares) | 50 | 1 in detail capture |
 | 29 Oct — FIVE-source offer | Investigator | 31 | Not displayed |
-| 29 Oct — conditional DM response | DeicideAres | 28 | 1 |
+| 29 Oct — conditional DM response | Ares (@deicideares) | 28 | 1 |
 | 29 Oct — constructive analysis / SWE spike | Investigator | 23 | 1 |
 | 30 Oct — repost request | Investigator | 23 | Not displayed |
-| 30 Oct — deferred repost | DeicideAres | 39 | 1 |
+| 30 Oct — deferred repost | Ares (@deicideares) | 39 | 1 |
 | 4 Dec — investigation link / correction dissemination | Investigator | 133 | 1 |
 
 **Approximately 8,494× as many recorded views for the original lore claim as for the FIVE-source offer. Approximately 1,980× as many as the December investigation-link post. 14,000 likes versus one on that December post.**
@@ -169,7 +169,7 @@ The counts are captured at different times for different posts; the rounded tota
 
 **ARGUMENTUM AD POPULUM.** Popularity does not establish factual accuracy. My editorial criticism is that the same standard of primary-source verification should apply to commentary regardless of the champion involved or the size of its audience.
 
-This case concerns DeicideAres's public statements and correction chronology. It does not attribute the 17-video sample, documented player abuse or other creators' admissions to him.
+This case concerns @deicideares's public statements and correction chronology. It does not attribute the 17-video sample, documented player abuse or other creators' admissions to him.
 
 ## Source records and related examinations
 

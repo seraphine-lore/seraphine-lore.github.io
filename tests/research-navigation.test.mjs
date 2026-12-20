@@ -71,7 +71,7 @@ test('primary navigation foregrounds real player abuse and evidence rather than 
   assert.match(read('src/components/ResearchQuickLinks.astro'), /englishPrimarySlugs\.includes\(slug\)/);
 });
 test('all locales retain the comparison statistics and master evidence destination', () => {
-  const creators = ['Skooch','Necrit','TBSkyen','NickyBoi','ProGuides','Craisze','DeicideAres'];
+  const creators = ['Skooch','Necrit','TBSkyen','NickyBoi','ProGuides','Craisze','Ares (@deicideares)'];
   for (const [locale, labels] of Object.entries(priorityLabels)) {
     const evidence = labels[prioritySlugs.indexOf('seraphine-youtube')];
     for (const creator of creators) assert.ok(evidence.includes(creator), locale + ': ' + creator);

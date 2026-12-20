@@ -11,7 +11,7 @@
 
 ## Research updates since v1.4.0
 
-- Publish the DeicideAres public commentary examination, with six transcribed statements, four screenshot exhibits and original Riot source comparisons. Retain the original October source-provenance route and existing 17-video sample.
+- Publish the Ares (@deicideares) public commentary examination, with six transcribed statements, four screenshot exhibits and original Riot source comparisons. Retain the original October source-provenance route and existing 17-video sample.
 - Consolidate the main investigation's targeted editorial improvements and the CTO signature correction to RundasRework#117.
 
 ## Verified pre-release baseline
