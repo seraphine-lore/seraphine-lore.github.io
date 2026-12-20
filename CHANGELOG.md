@@ -3,6 +3,13 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — Nuclear Judgement: Wikipedia rollback and SEO
+
+- Foreground the 1 December 2026 wholesale rollback of 34,637 bytes, including the factual corrections, in the existing article and site-wide top toggle.
+- Record the 15-hour 56-minute interval from the final visible November contribution to the rollback; connect the interrupted opportunity for search recrawling to six years of SEO damage without estimating unmeasured rankings or traffic.
+- Cross-reference the original developer explanation, spoken and musical credits, claimant's account and contemporaneous international fanart coverage. Retain the CTO's meta-satire and judgement.
+- Preserve all existing routes, MGS2 video and League Wiki correction links. Update the toggle and evidence regression tests.
+
 ## 2026-12-20 (UTC+8) — Wikipedia main article rollback evidence
 
 - Document the 34,637-byte rollback separately from the talk-page reversion, with permanent links, source comparisons and original screenshot checksums. Binary upload pending.

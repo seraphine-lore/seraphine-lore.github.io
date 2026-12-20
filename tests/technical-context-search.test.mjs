@@ -6,8 +6,8 @@ test('technical context leads the existing toggle without losing MGS2 viewing', 
  const active = read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
  assert.match(active, /<summary><span>SIX YEARS OF SEO DAMAGE — TECHNICAL CONSEQUENCES<\/span>/);
  assert.doesNotMatch(active, /RECOMMENDED BACKGROUND CONTEXT — MGS2/);
- for(const marker of ['THE NUCLEAR PROBLEM','1329750868','h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500','Universe:The_Starry-Eyed_Songstress#Change_log','Seraphine/Audio#Trivia','seraphine-wiki-corrections/','3,831 bytes','seraphine-ai-misinformation/','seraphine-seo/','Metal Gear Solid 2: Sons of Liberty','Recommended viewing for understanding this investigation’s examination','youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1']) assert.ok(active.includes(marker),marker);
- assert.ok(active.indexOf('THE NUCLEAR PROBLEM') < active.indexOf('Metal Gear Solid 2: Sons of Liberty'));
+ for(const marker of ['1 DECEMBER 2026 — WIKIPEDIA ROLLED BACK 34,637 BYTES','seraphine-wikipedia-rollback/','1388979310','15 hours and 56 minutes','1329750868','h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500','Universe:The_Starry-Eyed_Songstress#Change_log','Seraphine/Audio#Trivia','seraphine-wiki-corrections/','3,831 bytes','seraphine-ai-misinformation/','seraphine-seo/','Metal Gear Solid 2: Sons of Liberty','Recommended viewing for understanding this investigation’s examination','youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1']) assert.ok(active.includes(marker),marker);
+ assert.ok(active.indexOf('1 DECEMBER 2026 — WIKIPEDIA ROLLED BACK 34,637 BYTES') < active.indexOf('Metal Gear Solid 2: Sons of Liberty'));
 });
 test('search label remains accessible but does not occupy visual layout', () => {
  const search=read('src/components/SiteSearch.astro');
@@ -17,4 +17,12 @@ test('search label remains accessible but does not occupy visual layout', () => 
  assert.doesNotMatch(search, /\.search-label \{[^}]*(?:display:none|visibility:hidden)/);
  assert.match(search, /form.addEventListener\('submit'/);
  assert.match(search, /event.key === 'ArrowDown'/);
+});
+
+test('Wikipedia rollback distinguishes factual corrections, dated rollback and separate talk-page action', () => {
+ const page=read('src/pages/seraphine-wikipedia-rollback.md');
+ for(const marker of ['34,637 bytes','1 December 2026','15 hours and 56 minutes','1388979310','1386546861','1389420663','Michele Panu','Inven Global','claimant','lost opportunity','META-SATIRE']) assert.ok(page.toLowerCase().includes(marker.toLowerCase()),marker);
+ const banner=read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
+ assert.doesNotMatch(banner,/Correcting a reference does not automatically/);
+ assert.match(banner,/WIKIPEDIA ROLLBACK — SIX YEARS OF SEO DAMAGE &amp; AI MISINFORMATION/);
 });

@@ -3,7 +3,7 @@ layout: ../layouts/ReportLayout.astro
 title: "Seraphine Wikipedia Rollback — 34,637 Bytes Removed"
 h1: "Seraphine Wikipedia — the 34,637-byte rollback"
 description: "Wikipedia restored an earlier Seraphine article on 1 December 2026, removing 34,637 bytes. Examine the rollback, source omissions and correction evidence."
-heroSubtitle: "1 DECEMBER 2026. 34,637 BYTES REMOVED. Examine the restoration of an earlier Wikipedia article, the original Riot evidence and the consequences for historical source coverage."
+heroSubtitle: "NUCLEAR JUDGEMENT — 1 DECEMBER 2026. 34,637 BYTES REMOVED, INCLUDING FACTUAL CORRECTIONS. Six years of SEO damage, original Riot sources omitted and the opportunity for corrected information to propagate interrupted."
 ---
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine**
@@ -24,20 +24,30 @@ The investigator supplied two screenshots of this history on 20 December 2026. T
 | 07:30 | +11,976 | Controversies: document the renewed 2026 controversy, historical misinformation propagation… |
 | 13:11 | +1,983 | External links: expanded external links to include Riot's original narrative and development sources… |
 
-The summaries are truncated in the screenshots. The rollback is documented; the complete removed text has not been retrieved in this review. A net byte reduction is not a count of factual corrections.
+The wholesale rollback returned the article to an earlier revision, removing the investigator's November additions, including the factual corrections. The last visible contribution at 13:11 on 30 November was followed by the rollback at 05:07 on 1 December — just **15 hours and 56 minutes later**, using the displayed Wiki times. The screenshots preserve the revision history and truncated edit summaries; the complete removed text is available through the permanent comparison above.
 
-## Specific factual issues requiring examination
+## FACTUAL CORRECTIONS UNDONE — evidence against the restored article
 
 | Issue | Evidence and correction |
 | --- | --- |
-| Original narrative source | Riot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020. It is essential context for the original Brackern controversy. Compare the [historical source audit](/seraphine-champion-insights/). |
-| Spoken voice versus singing | A screenshot of the article on 20 December lists Jasmine Clarke under “Voiced by”. The [voice actor research](/seraphine-voice-actor/) distinguishes Michele Panu's spoken role from Clarke's musical performances and Lexie Liu's contribution to MORE. |
-| Reception | The article screenshot describes generally negative reception. The [international Champion Spotlight research](/seraphine-champion-spotlight/) documents regional variation; a broad reception summary should be tested against the sources and their scope. |
-| Likeness allegation | The screenshot describes the accuser as a Riot employee. The [likeness allegation research](/seraphine-likeness-allegation/) examines the original account and Riot's denial. The employment description requires source-specific verification. |
+| Original narrative source | Riot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on **12 October 2020**, before her biography and release. Riot's developers explained her empathy, the Brackern SONG and her inability to rescue the trapped souls. The six-year historical source omission is central to the [original lore investigation](/seraphine-original-lore/) and the November corrections. |
+| Spoken voice versus singing | The 20 December article screenshot still lists Jasmine Clarke under “Voiced by”. [Michele Panu's professional biography](https://www.weheartyourlife.com/michele) identifies her as Seraphine's English voice actor. Jasmine Clarke and Lexie Liu have separate musical credits. See the [voice actor evidence](/seraphine-voice-actor/). |
+| Reception | The restored article describes “generally negative reception”. The [international Champion Spotlight research](/seraphine-champion-spotlight/) documents contemporary positive and negative reception across multiple regions. [Inven Global's 9 October 2020 Fanart Friday](https://www.invenglobal.com/articles/12446/fanartfriday-league-of-legends-rising-star-seraphine) covered international fan artwork, including Taiwan and Mexico City, BEFORE Seraphine's playable release. This is evidence of positive engagement with @seradotwav, not a worldwide approval poll. See the [fanart research](/seraphine-fanart/). |
+| Likeness allegation | The restored article says Seraphine was accused by an employee of Riot. The [claimant's own 12 November 2020 account](https://step-nie.medium.com/the-problem-with-seraphine-58dc16c07e79) describes dating a Riot employee in 2019. [PC Gamer's contemporary report](https://www.pcgamer.com/woman-says-league-of-legends-character-seraphine-is-based-on-her-riot-denies-it/) records the allegation and Riot's denial. Being the person who dated an employee and being the employee are distinct claims. See the [historical source comparison](/seraphine-likeness-allegation/). |
 
-## Editorial scope versus factual accuracy
+## NUCLEAR JUDGEMENT — the meta-satire of six years of misinformation
 
-Wikipedia's editorial scope is distinct from a specialist game wiki. The stated objection to scope does not itself resolve whether the restored wording is accurate. The CTO's criticism is that a wholesale rollback can discard factual corrections alongside material considered excessive. Each disputed statement should be examined against its cited source rather than assuming that every removed addition was correct or every restored statement was false.
+**CTO's judgement: MASS COMMUNITY INCOMPETENCE IN READING OFFICIAL SOURCES.** Riot's original explanation was published on its official website on 12 October 2020. [DreamSONG (2016)](/skarner-dreamsong/) and [Champion Insights (2020)](/seraphine-champion-insights/) provide the historical connection between Skarner and Seraphine: SING, HEAR, SONG and ELEGY. The investigation documents how that connection was obscured by selective influencer coverage and incomplete reference articles.
+
+The meta-satire is that after SIX YEARS of misinformation, the investigator finally supplied corrections and original-source links to Wikipedia — only for the entire set of article changes to be rolled back on **1 DECEMBER 2026**, restoring the earlier account, including factual inaccuracies. The stated objection, “…this is wikipedia, not a wikia…”, concerns editorial scope. It is not an answer to the underlying factual errors. An encyclopaedia can be concise without misattributing a voice actor, confusing the claimant with the employee she dated, or omitting essential primary-source context.
+
+## 1 DECEMBER 2026 — lost opportunity for SEO correction
+
+The rollback interrupted the opportunity for search engines to recrawl and index the expanded, source-corrected article. Nineteen calendar days later, the 20 December capture still displays the old voice attribution and employment wording. The restored article can therefore continue to supply inaccurate or incomplete information to search results, derivative articles and AI retrieval systems. This is precisely the [circular reporting and downstream AI misinformation problem](/seraphine-ai-misinformation/) documented by the investigation.
+
+This is a lost opportunity for the corrected information to propagate, not a measured estimate of lost rankings or traffic. The [Dark Arts of SEO](/seraphine-seo/) investigation explains the source-provenance mechanism. For the CTO, the rollback itself has become part of the ongoing meta-satire: SIX YEARS of errors, followed by the restoration of factual errors when corrective sources were finally supplied.
+
+**FACTUAL ACCURACY ABOVE EDITORIAL CONVENIENCE. TRUTH >>>>>> ENGAGEMENT.**
 
 ## Separate talk-page reversion
 
