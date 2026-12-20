@@ -3,6 +3,12 @@
 
 Consolidated website and research change history, grouped by UTC commit date. Related commits with identical descriptions are combined. Git history remains the detailed implementation record.
 
+## 2026-12-20 (UTC+8) — v1.9.8: Mixpanel click autocapture
+
+- Enable anonymous click autocapture and allow page coordinates and viewport dimensions for aggregate heatmap data.
+- Retain EU ingestion, page views, internal-link events, disabled persistence, GPC and DNT. Exclude forms, search interactions, text and sensitive attributes; keep replay disabled.
+- No interface or dependency changes. Synchronise release metadata and update regression coverage.
+
 ## 2026-12-20 (UTC+8) — v1.9.6: Mixpanel EU research engagement
 
 - Integrate Mixpanel's asynchronous JavaScript SDK across all eleven document layouts, using the EU ingestion endpoint and automatic page views.

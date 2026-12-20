@@ -31,11 +31,26 @@
       api_host: 'https://api-eu.mixpanel.com',
       app_host: 'https://eu.mixpanel.com',
       track_pageview: true,
-      autocapture: false,
+      autocapture: {
+        pageview: 'url-with-path',
+        click: true,
+        dead_click: false,
+        rage_click: false,
+        input: false,
+        scroll: false,
+        submit: false,
+        page_leave: false,
+        capture_text_content: false,
+        block_selectors: ['form', 'input', 'textarea', 'select', '[contenteditable]', '[role="search"]', '.research-search', '.search-results', '.mp-no-track', '.mp-sensitive'],
+        block_attrs: ['href', 'name', 'title', 'aria-label', 'aria-labelledby', 'aria-describedby']
+      },
       consent_mode: 'exempt',
       consent_exempt_allowlist: {
         events: ['Internal Link Clicked'],
-        properties: ['source_path', 'destination_path', 'link_type', 'destination_anchor']
+        properties: [
+          'source_path', 'destination_path', 'link_type', 'destination_anchor',
+          '$pageX', '$pageY', '$viewportWidth', '$viewportHeight'
+        ]
       },
       disable_persistence: true,
       ip: false,

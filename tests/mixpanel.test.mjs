@@ -52,7 +52,20 @@ test('Mixpanel uses EU ingestion, automatic pageviews and anonymous storage-free
   assert.equal(config.consent_mode, 'exempt');
   assert.equal(config.disable_persistence, true);
   assert.equal(config.ip, false);
-  assert.equal(config.autocapture, false);
+  assert.equal(config.autocapture.pageview, 'url-with-path');
+  assert.equal(config.autocapture.click, true);
+  for (const key of ['dead_click', 'rage_click', 'input', 'scroll', 'submit', 'page_leave', 'capture_text_content']) {
+    assert.equal(config.autocapture[key], false);
+  }
+  assert.ok(config.autocapture.block_selectors.includes('form'));
+  assert.ok(config.autocapture.block_selectors.includes('[role="search"]'));
+  assert.ok(config.autocapture.block_attrs.includes('href'));
+  for (const key of ['$pageX', '$pageY', '$viewportWidth', '$viewportHeight']) {
+    assert.ok(config.consent_exempt_allowlist.properties.includes(key));
+  }
+  for (const key of ['distinct_id', '$device_id', '$elements', '$el_text', '$screenX', '$screenY']) {
+    assert.ok(!config.consent_exempt_allowlist.properties.includes(key));
+  }
   assert.equal(config.record_sessions_percent, 0);
   assert.equal(config.record_heatmap_data, false);
   assert.equal(config.remote_settings_mode, 'disabled');
