@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { researchGroups, priorityLabels, prioritySlugs } from '../src/lib/research-navigation.mjs';
+import { researchGroups, priorityLabels, prioritySlugs, creatorNavigation } from '../src/lib/research-navigation.mjs';
 import { createHash } from 'node:crypto';
 import { searchMetadata } from '../src/lib/search-metadata.mjs';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
@@ -32,7 +32,12 @@ test('DeicideAres supplements existing creator and chronology links without repl
   const cards = home.split('id="influencer-cross-examinations"')[1].split('</section>')[0];
   for (const slug of ['seraphine-necrit','seraphine-tbskyen','seraphine-nickyboi','seraphine-skooch','seraphine-proguides','craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong','seraphine-spideraxe30','october-2026-source-provenance','seraphine-deicideares']) assert.ok(cards.includes("href('" + slug + "/')"), slug);
   const footer = read('src/layouts/SiteLayout.astro').split('id="footer-influencer-evidence"')[1].split('id="footer-misinformation"')[0];
-  assert.ok(footer.includes("href('seraphine-deicideares/')"));
+  assert.ok(footer.includes('<CreatorNavigation placement="footer" />'));
+  assert.ok(creatorNavigation.some(([, investigation, profile]) => investigation === 'seraphine-deicideares' && profile === 'deicideares'));
+  const creatorComponent = read('src/components/CreatorNavigation.astro');
+  assert.ok(creatorComponent.includes('creatorNavigation.map'));
+  assert.ok(creatorComponent.includes("root + investigation + '/'"));
+  assert.ok(creatorComponent.includes("root + profile + '/'"));
   for (const [locale, labels] of Object.entries(priorityLabels)) assert.match(labels[prioritySlugs.indexOf('seraphine-youtube')], /Craisze\) · DeicideAres — /, locale);
   const generator = read('scripts/generate-influencer-pages.mjs');
   assert.ok(generator.split('\n').find(line => line.includes('const related=config.filter')).includes(route));
