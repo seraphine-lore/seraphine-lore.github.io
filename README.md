@@ -1,16 +1,358 @@
 # SERAPHINE LORE
 
-**The Truth Is Never What It Seems.**
+**“The Truth Is Never What It Seems.” — “Hunt The Truth.”**
 
-**An independent, engineering-led investigation into six years (2020–2026) of Seraphine lore misinformation, influencer attention farming, parasocial MISOGYNY and SEXUAL HARASSMENT of real players.**
+## SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES
 
-Riot's original lore contradicts the accusation that Seraphine exploited the Brackern for personal fame. Necrit compared only TWO of SIX biography revisions; TBSkyen only THREE. Both omitted revisions #3, #5 and #6.
+An independent, engineering-led investigation into six years (2020–2026) of misinformation surrounding Seraphine's original *League of Legends* characterisation, influencer attention farming, community MISOGYNY, search engine optimisation (SEO) contamination and the subsequent propagation of false narratives through artificial intelligence.
 
-**18 VIDEOS · SIX INFLUENCERS · ~8.53 MILLION CUMULATIVE VIEWS · EIGHT PRIMARY-SOURCE EVIDENCE PILLARS · 144 VIDEO–SOURCE CLASSIFICATIONS.**
+This investigation began after my wife experienced SEXUAL HARASSMENT simply for playing Seraphine following a bereavement.
 
-**[Visit the website](https://seraphine-lore.github.io/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [REAL PLAYER ABUSE](https://seraphine-lore.github.io/seraphine-player-abuse/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Research directory](https://seraphine-lore.github.io/research/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [CHANGELOG](CHANGELOG.md)**
+## UNDERSTANDING THE CONTROVERSY
 
-**Software licence:** [MIT](LICENSE) · [Licensing scope and third-party rights](LICENSE-SCOPE.md)
+*League of Legends* is a competitive multiplayer video game developed by Riot Games. Its playable characters are known as champions, each with their own fictional history (lore).
+
+**Seraphine**, introduced on 29 October 2020 as the 152nd playable champion, is a fictional teenage singer with the magical ability to HEAR the emotions of others. Players were not required to purchase or play her.
+
+**Skarner** is another champion and a surviving member of the **Brackern**, an ancient, sentient species whose stolen life crystals were used to power magical technology known as Hextech. Human crystal hunters attacked the sleeping Brackern; the wealthy family known as Clan Ferros harvested their crystals generations before Seraphine's birth.
+
+The misinformation examined in this investigation centres on two accusations: that Seraphine killed Skarner's family and that she knowingly exploited the suffering of the Brackern for personal fame. Riot's original 2016 and 2020 publications establish her connection to Skarner's struggle, her EMPATHY and her ability to HEAR the Brackern. She SINGS their ELEGY — a song of mourning — despite being unable to rescue them.
+
+Riot acknowledged a narrative execution defect in her original dialogue. The original developer explanation and the subsequent corrections are examined alongside the published lore.
+
+[Original narrative evidence](https://seraphine-lore.github.io/seraphine-original-lore/) · [Skarner's DreamSONG](https://seraphine-lore.github.io/skarner-dreamsong/) · [Riot's Champion Insights — 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Original voice-over and narrative QA](https://seraphine-lore.github.io/seraphine-voice-lines/)
+
+**18 VIDEOS · SIX YOUTUBE INFLUENCERS · ~8.53 MILLION CUMULATIVE VIEWS · EIGHT PRIMARY-SOURCE EVIDENCE PILLARS · 144 VIDEO–SOURCE CLASSIFICATIONS.**
+
+**[Visit the website](https://seraphine-lore.github.io/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [REAL PLAYER ABUSE](https://seraphine-lore.github.io/seraphine-player-abuse/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Research directory](https://seraphine-lore.github.io/research/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [CHANGELOG](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/CHANGELOG.md)**
+
+## Contents
+
+[Understanding the controversy](#understanding-the-controversy) · [Misogyny and 2XKO comparison](#misogyny--the-disproportionate-hostility) · [Community propaganda](#community-propaganda-and-misinformation--october-2020) · [Real player abuse](#real-player-abuse--first-hand-accounts) · [Influencer examinations](#influencer-cross-examination--their-own-words) · [Wikipedia, SEO and AI](#wikipedia-seo-and-artificial-intelligence) · [Original primary sources](#the-original-primary-sources--2016-and-2020)
+
+[Background context](#background-context) · [Problem statement](#problem-statement) · [Research methodology](#research-scope-and-methodology) · [Established findings](#established-findings) · [Evidence register](#evidence-register) · [Propagation timeline](#information-propagation-timeline) · [Safeguarding and community impact](#safeguarding-and-community-impact) · [Corrective actions](#corrective-actions-and-remediation) · [Technical architecture](#technical-architecture) · [Personal statement](#personal-statement-and-acknowledgements)
+
+## MISOGYNY — THE DISPROPORTIONATE HOSTILITY
+
+2XKO is Riot Games' standalone fighting game for PC and consoles. The comparison examines Seraphine's release controversy in 2020 and coverage of the end of 2XKO's active development in 2026.
+
+| Comparative measure | Seraphine | 2XKO |
+|---|---:|---:|
+| Subject of coverage | ONE optional, feminine champion | ENTIRE standalone game |
+| Scale | 1 of 152 champions (0.658%) | Entire game |
+| Sampled YouTube videos | 12 | 14 |
+| Cumulative views | ~5,739,260 | ~912,333 |
+| Average views per video | ~478,272 | ~65,167 |
+
+**6.29 TIMES AS MANY TOTAL VIEWS. 7.34 TIMES AS MANY VIEWS PER VIDEO.**
+
+| Seraphine coverage | Subscribers |
+|---|---:|
+| Necrit | ~939,000 |
+| ProGuides | ~840,000 |
+| TBSkyen Shorts | ~737,000 |
+| Skooch | ~455,000 |
+| TBSkyen main channel | ~349,000 |
+| NickyBoi | ~242,000 |
+
+| 2XKO coverage | Subscribers |
+|---|---:|
+| [penguinz0 (MoistCr1TiKaL)](https://www.youtube.com/@penguinz0) | [~18,300,000](https://vidiq.com/youtube-stats/channel/%40penguinz0/) |
+| [Maximilian Dood](https://www.youtube.com/@Maximilian_Dood) | [~1,910,000](https://vidiq.com/youtube-stats/channel/%40maximilian_dood/) |
+
+**Twelve videos published between 12 October and 14 November 2020 ALONE.** Established gaming influencers repeatedly dedicated their coverage to ONE optional champion.
+
+TBSkyen subsequently published THREE additional Shorts on the SAME DAY, 18 June 2021, accumulating ~2.09 MILLION views between them.
+
+Compare this with 2XKO: an ENTIRE standalone Riot Games product involving nearly a decade of development history, ~160 development team members before restructuring and ~80 employees affected by redundancies.
+
+Despite 2XKO receiving coverage from substantially larger YouTube channels, including penguinz0 (~18.3 MILLION subscribers) and Maximilian Dood (~1.91 MILLION subscribers), the sampled Seraphine coverage accumulated over SIX TIMES as many views.
+
+**ONE OPTIONAL FICTIONAL TEENAGE GIRL versus AN ENTIRE GAME AND ~80 REAL EMPLOYEES AFFECTED BY REDUNDANCIES.**
+
+*Subscriber figures: December 2026. Cumulative video views recorded on 29 November 2026.*
+
+[Full Seraphine vs 2XKO comparative investigation](https://seraphine-lore.github.io/seraphine-vs-2xko/)
+
+## COMMUNITY PROPAGANDA AND MISINFORMATION — OCTOBER 2020
+
+On 12 October 2020, the SAME DAY Riot published its official developer article, [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), a Reddit submission entitled [Seraphine and The Brakern Massacre](https://www.reddit.com/r/leagueoflegends/comments/j9yhuy/seraphine_and_the_brakern_massacre/) circulated satirical imagery depicting Seraphine hunting the Brackern for her musical equipment. The comments show the distinction between satire and participants treating the underlying accusation as factual.
+
+The discussion included explicit enthusiasm for further propaganda:
+
+> I'm down for more anti-Seraphine/pro-Skarner propaganda
+
+Other participants defended the underlying accusations as factual:
+
+> Not propaganda if its true
+
+> what are you talking about this isn't propaganda she literally can hear the brackern's screams it's in her lore. she knows.
+
+Another participant described the propaganda's circulation beyond Reddit:
+
+> Ty Latam for this. (btw this anti-Seraphine propaganda was first published on a Facebook Page and they had to take it down because people were believing it)
+
+The discussion also contained genocide accusations, cancellation rhetoric and sexualised insults directed towards prospective Seraphine players.
+
+**BEFORE SERAPHINE WAS EVEN PLAYABLE.**
+
+| Reddit submission | Date | Previously recorded Reddit score |
+|---|---|---:|
+| [Seraphine and The Brakern Massacre](https://www.reddit.com/r/leagueoflegends/comments/j9yhuy/) | 12 October 2020 | +1,292 |
+| [Stand together](https://www.reddit.com/r/LeagueOfMemes/comments/jdb590/) | 18 October 2020 | +7,972 |
+| Combined score | | **+9,264** |
+
+The second discussion contained a comment with a recorded Reddit score of +807:
+
+> She has the ability to hear what the crystals say, so their cries and screams are apparently ignored by her.
+
+### CROSS-EXAMINATION — RIOT'S ORIGINAL NARRATIVE
+
+The accusation contradicts the original narrative foundations established by Riot Games:
+
+| Original source | Narrative evidence |
+|---|---|
+| [Skarner's original biography — May 2016](https://seraphine-lore.github.io/skarner-biography/) | Human crystal hunters attacked the sleeping Brackern. |
+| [DreamSONG — May 2016](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) | Skarner wanted humanity to HEAR his people's SONG. |
+| [Rayla Heide's narrative Q&A — May 2016](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html) | Established the importance of communicating Skarner's DreamSONG to humanity. |
+| [Camille's original biography — November 2016](https://www.surrenderat20.net/2016/11/piltover-story-page.html) | Clan Ferros exploited Brackern crystals generations before Seraphine's birth. |
+| [Champion Insights — 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) | Seraphine's EMPATHY, ability to HEAR the Brackern and inability to rescue them. |
+| [Original biography and six revisions — October 2020](https://seraphine-lore.github.io/seraphine-lore-changes/) | Her motivation, the crystal's warning about unchecked hatred and its ELEGY. |
+| [Original voice-over — October 2020](https://seraphine-lore.github.io/seraphine-voice-lines/) | Seraphine SINGS the Brackern's ELEGY. |
+| [Marc Merrill — 28 October 2020](https://x.com/MarcMerrill/status/1321595282878996482) | Acknowledgement of a narrative execution defect. |
+| [Jeevun Sidhu — 29 October 2020](https://twitter.com/JeevunSidhu/status/1321936795597066241) | Seraphine would try to GIVE THE BRACKERN A VOICE. |
+| [Standing Room Only — 29 October 2020](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/) | Her continuing desire to HEAR the crystal. |
+| [Official champion theme — 29 October 2020](https://seraphine-lore.github.io/seraphine-champion-theme-song/) | Riot's original music and lyrics reinforce her characterisation and musical narrative. |
+
+The four 2016 sources predate the Reddit submission. Champion Insights was published on the same day, 12 October 2020. The subsequent October publications further reinforced the narrative connection.
+
+**Rayla Heide (Jellbug), the SAME narrative writer who wrote Skarner's DreamSONG in 2016, contributed to Seraphine's original characterisation in 2020.**
+
+## COMMUNITY MISOGYNY — DOCUMENTED EVIDENCE
+
+An archived submission from r/SkarnerMains, a Reddit community for Skarner players, explicitly states (Sona is another musical champion):
+
+> As a Sona main i have to stand with the Skarners main community to silence the e-thot
+
+[Original open-source intelligence (OSINT) screenshot](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/misogyny-player-abuse/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png).
+
+The submission combines a sexualised, derogatory description of a fictional teenage girl with imagery depicting an attack against her.
+
+[Horror artwork published in June 2021](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) depicts Seraphine's fictional dismemberment. The 2 December 2026 capture records a Reddit score of 29.2K, 915 comments and five crossposts (shares into other Reddit communities).
+
+Five years and five months later, the November 2026 custom Skarner skin *It That Sings* — an unofficial modification of Skarner's appearance in the game — explicitly drew upon that artwork. Its creator acknowledged on 16 November 2026:
+
+> That art was one of the main references for making this.
+
+The custom skin's recorded engagement:
+
+| Platform and capture | Engagement |
+|---|---|
+| [Reddit — 2 December 2026](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/) | +517 score, 38 comments |
+| [X — 2 December 2026](https://x.com/legacyforgeskin/status/2124956148340007073) | ~115,907 views, 1,453 likes, 113 reposts, 21 quotes, 15 replies (third-party indexed snapshot) |
+| [Instagram — 2 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg) | 3,262 likes, 62 comments, 95 reposts, 4,710 shares, 340 saves |
+| [Instagram — 18 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-engagement.png) | 19.1K likes, 384 comments, 545 reposts, 29.5K shares |
+
+[Full custom skin investigation](https://seraphine-lore.github.io/seraphine-it-that-sings-skarner-custom-skin/)
+
+[Community MISOGYNY](https://seraphine-lore.github.io/seraphine-misogyny/)
+
+## REAL PLAYER ABUSE — FIRST-HAND ACCOUNTS
+
+The hostility extended beyond a fictional character.
+
+**[21 July 2025 — The way you get treated playing Sera is crazy](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/):** A player describes sexist insults concerning menstruation, women's ability to play video games and women's mental capacity, despite identifying himself as male.
+
+**[26 December 2025 — Seraphine player harassment](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/):** A player describes being told women should not play video games or should be confined to support (a gameplay role focused on helping teammates), alongside sexuality-based insults and gameplay disruption.
+
+The investigation's consolidated OSINT register documents 18 Reddit discussions concerning misogyny and player abuse.
+
+**SEXUAL HARASSMENT. SEXIST ABUSE. BULLYING. GAMEPLAY DISRUPTION.**
+
+The disproportionate influencer coverage, explicit gendered insults, recurring horror imagery depicting her dismemberment and documented abuse of real, sentient players underpin my judgement that MISOGYNY is central to this controversy.
+
+**[REAL PLAYER ABUSE](https://seraphine-lore.github.io/seraphine-player-abuse/) · [Consolidated misogyny and player abuse OSINT archive](https://github.com/seraphine-lore/seraphine-lore.github.io/tree/main/public/OSINT/misogyny-player-abuse)**
+
+## INFLUENCER CROSS-EXAMINATION — THEIR OWN WORDS
+
+The following six YouTube influencers comprise the 18-video investigation. The subsequent Ares examination concerns separate social-media commentary.
+
+### NickyBoi — ~2 MILLION views
+
+On 24 October 2020, [NickyBoi](https://seraphine-lore.github.io/nickyboi/) displayed artwork from Riot's official developer article at 10:07. Approximately forty seconds later, he characterised Seraphine as a:
+
+> NARCISSISTIC, SELFISH SOCIOPATH
+
+The very article containing that artwork establishes EMPATHY as fundamental to her characterisation. Its narrative explanation was OMITTED.
+
+On [6 January 2022, NickyBoi publicly acknowledged](https://x.com/NickyBoiYT/status/1478992366577012736):
+
+> It’s been nothing but a viscous CYCLE OF HATE for well over a year now, something I can’t help but feel I HELPED ENCOURAGED
+
+> THE SHEER AMOUNT OF HATRED festered from that video KEEPS ME UP AT NIGHT sometimes
+
+> I still hate Seraphine and everything she stands for, but ffs LEAVE HER PLAYERS ALONE, accept that there are people who like her
+
+**PUBLIC ACKNOWLEDGEMENT OF CONTRIBUTING TO THE HATE TRAIN AND AWARENESS OF HOSTILITY TOWARDS REAL, SENTIENT PLAYERS.**
+
+### TBSkyen — ~2.92 MILLION sampled views
+
+On 12 October 2020, [TBSkyen](https://seraphine-lore.github.io/tbskyen/) acknowledged:
+
+> I leverage a PARASOCIAL RELATIONSHIP with my audience to get people to SUBSCRIBE TO MY PATREON.
+
+Patreon is a paid creator-membership platform; a parasocial relationship is a one-sided emotional attachment to a media figure. In the same video, he raised concerns about a “13-year-old kid” following Seraphine's social-media marketing campaign, which portrayed her as an aspiring musician in the alternative universe of Riot's virtual K-pop group K/DA.
+
+His January 2021 review compared only THREE of SIX biography revisions. On 18 June 2021, whilst repeating the career-exploitation narrative, he acknowledged:
+
+> when i get comments about seraphine there's like an 80 PERCENT CHANCE that i HAVE TO DELETE THEM because they contain some kind of SLUR OR VIOLENT INSULT
+
+**Awareness of younger audiences. Awareness of hatred. Continued propagation of misleading lore.**
+
+My judgement: COMPLICITY.
+
+### Skooch — ~1.95 MILLION sampled views
+
+On 14 November 2020, [Skooch](https://seraphine-lore.github.io/skooch/) acknowledged:
+
+> I know that I have MILKED HER FOR EVERY SINGLE VIEW I can
+
+He described the controversy as “the FREEST CONTENT”.
+
+A fictional teenage girl was accused of exploiting suffering for personal fame whilst the controversy surrounding that accusation was itself exploited for views.
+
+### Necrit — four examined videos
+
+On 14 October 2020, [Necrit](https://seraphine-lore.github.io/necrit/) narrated Seraphine's desire to alleviate suffering before declaring:
+
+> NO REAL MOTIVATION, NO PERSONAL DRAMA, nothing.
+
+On 4 November 2020, he compared only TWO of SIX biography revisions, omitting the ELEGY, her continuing desire to HEAR the crystal and her inclusive motivation.
+
+In December 2022, he repeated the Brackern criticism without addressing Riot's original developer explanation.
+
+### ProGuides — ~352,390 views
+
+On 24 October 2020, [ProGuides](https://seraphine-lore.github.io/proguides/) stated:
+
+> No, the issue is not her character
+
+ProGuides challenged the Sona-copy bandwagon and explicitly consulted Riot's Champion Insights. Yet its Brackern criticism omitted the SAME article's explanation of Seraphine's inability to rescue the trapped souls.
+
+### Craisze — ~61,000 views
+
+On 11 October 2026, [Craisze](https://seraphine-lore.github.io/craisze/) published a self-described academic retrospective, repeating the personal-fame accusation and presenting revised biography material as original lore.
+
+He subsequently declared:
+
+> I DESPISE THE HATRED that this fandom has ingrained in them.
+
+Riot's contradictory primary-source explanation had been publicly available for SIX YEARS.
+
+### Supplementary social-media examination: Ares (@deicideares) — ~263,300 views and ~14,000 likes
+
+On 22 October 2026, [Ares (@deicideares)](https://seraphine-lore.github.io/deicideares/) stated:
+
+> Some people genuinely have no idea how much she clashed with the old lore it’s insane.
+
+**THE META-IRONY: IT WAS HIS ACCOUNT THAT CLASHED WITH THE ORIGINAL LORE.**
+
+The original narrative connection between Skarner and Seraphine was established through Riot's publications and their shared narrative writer, Rayla Heide.
+
+**~14,000 likes for a factually false claim. Only ~31 views for the 29 October 2026 reply offering FIVE primary sources.**
+
+**ARGUMENTUM AD POPULUM — treating popularity as proof of truth. SIX YEARS LATER.**
+
+[Full cross-examination](https://seraphine-lore.github.io/seraphine-deicideares/) · [Original narrative connection](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/)
+
+## WIKIPEDIA, SEO AND ARTIFICIAL INTELLIGENCE
+
+The misinformation extends far beyond YouTube.
+
+| Platform | Investigation finding |
+|---|---|
+| Wikipedia.org | Omission of Riot's fundamental 12 October 2020 developer article whilst documenting the controversy. My factual corrections and original source references, including Skarner's DreamSONG, were subsequently rolled back. |
+| League of Legends Wiki | ZERO supporting sources for the historical “ignorant rather than complicit” explanation. My corrections restored TEN sources, six years later. |
+| Google AI Overviews | Captured search results cited influencer commentary from Necrit and TBSkyen whilst failing to visibly identify Riot's original developer explanation. |
+| Claude, Google Gemini and ChatGPT | Documented instances of AI systems reproducing misleading secondary narratives and subsequently acknowledging errors when confronted with primary-source evidence. |
+
+**A FALSE NARRATIVE PRESENTED AS FACT, REPEATED ACROSS INFLUENCER VIDEOS, COMMUNITY DISCUSSIONS, WIKIS, SEARCH RESULTS AND AI-GENERATED ANSWERS.**
+
+[Dark Arts of SEO](https://seraphine-lore.github.io/seraphine-seo/) · [Wikipedia evidence](https://seraphine-lore.github.io/seraphine-wikipedia-lore-corrections-rollback/) · [Wiki corrections](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md) · [AI misinformation evidence](https://seraphine-lore.github.io/seraphine-ai-misinformation/)
+
+## THE ORIGINAL PRIMARY SOURCES — 2016 AND 2020
+
+### DreamSONG — May 2016
+
+Narrative writer **Rayla Heide (Jellbug)** wrote Skarner's original [DreamSONG](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/).
+
+Skarner SINGS to communicate and heal his people's suffering:
+
+> I SING to HEAL this tearing wound.
+
+In her [May 2016 narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html), Rayla Heide explained the significance of the surviving human woman:
+
+> She's the only one who can PASS ON Skarner's DreamSONG to the other humans.
+
+### Champion Insights: Seraphine — 12 October 2020
+
+FOUR YEARS LATER, the SAME narrative writer, Rayla Heide, contributed to Seraphine's original characterisation.
+
+Riot Games published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, BEFORE her original biography and playable release.
+
+Rayla Heide established Seraphine's deep EMPATHY. Fellow narrative writer Daniel Couts explained her ability to HEAR the Brackern within their crystals.
+
+Riot explicitly stated:
+
+> She may not be able to save them, but that doesn’t mean she doesn’t care for them
+
+Seraphine's original voice-over:
+
+> The brackern fuel our city, our future. All I can do is SING their ELEGY.
+
+**SING. HEAR. SONG. ELEGY.**
+
+Clan Ferros harvested Brackern crystals generations before Seraphine's birth.
+
+Skarner wanted humanity to HEAR his SONG.
+
+Seraphine could HEAR their suffering and SING their ELEGY.
+
+The fictional teenage girl capable of addressing Skarner's fundamental struggle was accused of exploiting suffering for personal fame, whilst real influencers openly acknowledged their own audience and engagement incentives.
+
+[DreamSONG and Rayla Heide's narrative Q&A](https://seraphine-lore.github.io/skarner-dreamsong/) · [Champion Insights evidence](https://seraphine-lore.github.io/seraphine-champion-insights/) · [Clan Ferros](https://seraphine-lore.github.io/clan-ferros-genocide/)
+
+## A QUESTION FOR THE READER — INFORMATION INTEGRITY
+
+**WHY DID WIKIPEDIA.ORG ITSELF OMIT THE MOST IMPORTANT PRIMARY SOURCE EXPLAINING THE CONTROVERSY IT DOCUMENTS?**
+
+Why were Riot's original Champion Insights and Skarner's DreamSONG absent from the historical account, despite the direct narrative connection through Rayla Heide?
+
+Both publications were available by 12 October 2020, before the subsequent biography revisions and Seraphine's playable release.
+
+Now consider the potential technical consequences of repeated misinformation and primary-source omissions:
+
+| Technical mechanism | Potential consequence |
+|---|---|
+| SEO and search indexing | High-ranking secondary sources receive greater visibility than contradictory primary sources. |
+| Training data ingestion | Web-derived datasets can incorporate repeated misleading narratives. |
+| Retrieval-Augmented Generation (RAG) | Retrieval systems can prioritise Wikipedia, Reddit, influencer transcripts and secondary reporting over original publications. |
+| Embedding similarity | Numerous semantically similar documents repeating the same accusation can dominate retrieval results. |
+| Retrieval ranking | Relevance and authority signals can favour popular secondary material over less visible primary sources. |
+| Context-window contamination | An LLM receives multiple documents repeating the same accusation without receiving the original contradictory evidence. |
+| AI-generated answers | Repeated misinformation can be presented with citations, giving the appearance of independent corroboration. |
+
+**How is a large language model (LLM) supposed to distinguish factual corroboration from repeated misinformation when its retrieved context omits the original sources?**
+
+If millions of people encounter the same misleading narrative, high-ranking reference websites reproduce it, and AI systems subsequently repeat it, how many opportunities does the average reader have to discover the original truth?
+
+The investigation documents this information integrity failure through dated search captures, source omissions, Wikipedia revisions and AI-generated answers. The internal training and retrieval pipelines of the examined AI systems were not audited.
+
+**“HATRED LEFT UNCHECKED.”**
+
+[Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/)
+
+**Software licence:** [MIT](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/LICENSE) · [Licensing scope and third-party rights](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/LICENSE-SCOPE.md)
 
 ## Background Context
 
@@ -108,7 +450,7 @@ The scale of the investigation: **~8,526,925 cumulative views across 18 examined
 
 | June 2021 — original artwork (content warning: fictional body horror) | November 2026 — *It That Sings* custom skin (content warning: fictional body horror) |
 | :---: | :---: |
-| [<img src="public/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png" alt="June 2021 Reddit artwork and recorded engagement" width="300" />](public/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png) | [<img src="public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg" alt="November 2026 It That Sings custom skin Instagram showcase and recorded engagement" width="300" />](public/OSINT/community-culture/2026-it-that-SINGS-instagram-engagement.jpeg) |
+| [<img src="public/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png" alt="June 2021 Reddit artwork and recorded engagement" width="300" />](public/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png) | [<img src="public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg" alt="November 2026 It That Sings custom skin Instagram showcase and recorded engagement" width="300" />](public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg) |
 | **29.2K Reddit score · 915 comments · 5 crossposts** | **+517 Reddit score · 38 comments** |
 | [Original Reddit post](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) | [Custom skin post and creator reference](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/) |
 
@@ -339,6 +681,8 @@ The investigation applies historical source comparison, OSINT, timestamped video
 
 Evidence is organised by source, publication date, relevant timestamp, quotation and historical version. Repeated dependent sources are not independent corroboration. Engagement figures are dated cumulative counts, not unique viewers; the 2020 Seraphine and 2XKO samples have different accumulation periods. Instagram's 19.1K and 29.5K counts are rounded displays from a separate showcase of the same skin; the comparison is between accounts. Audience ages and individual harassment incidents cannot be derived from view counts. AI exhibits document model outputs, acknowledgements and corrections; possible causes include training data, retrieval, ranking and embedding-index bias. Internal training corpora, retrieval pipelines and vector databases were not audited. Chat responses are not official provider statements. Search positions are dated search-session observations, distinct from Search Console averages.
 
+**October 2020 Reddit evidence preservation:** the scores +1,292, +7,972 and +807 are retained from the previous research record. The first discussion and its quoted comments were retrieved again on 22 December 2026; its scores were not exposed in the retrieved page. Original score captures and capture dates remain outstanding. The combined score is a sum of two net Reddit scores, not a count of unique readers or endorsements.
+
 ### Eight historical evidence pillars
 
 1. Skarner's [DreamSONG (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/): SING, HEAR, SONG, ELEGY.
@@ -489,6 +833,7 @@ The investigation distinguishes Riot's documented quality-assurance failure, inc
 | Date | Documented development |
 | --- | --- |
 | 12–29 October 2020 | Riot's original developer explanation, biography, disputed dialogue, six biography revisions and developer clarifications establish the historical source record. |
+| 12 and 18 October 2020 | [Seraphine and The Brakern Massacre](https://www.reddit.com/r/leagueoflegends/comments/j9yhuy/) and [Stand together](https://www.reddit.com/r/LeagueOfMemes/comments/jdb590/) circulate before playable release; the first discussion contains explicit enthusiasm for anti-Seraphine propaganda and comments defending the accusation as factual. Previously recorded combined Reddit score: +9,264. See the introductory cross-examination. |
 | October–November 2020 | Influential YouTube coverage presents selective source comparisons and reinforces shared interpretations through recommendations and collaboration. |
 | 27 January 2021 | TBSkyen's character review compares three of six biography revisions, omitting the interconnected ELEGY, continuing concern for the crystal and closing motivation changes. |
 | 18 June 2021 | TBSkyen's first Short repeats the career-exploitation accusation, which contradicts Riot’s primary-source evidence, whilst the other two acknowledge Seraphine's altruistic motivation. Part 1 also acknowledges disproportionate hostility. |
@@ -532,7 +877,7 @@ Craisze's [11 October 2026 retrospective](https://www.youtube.com/watch?v=mFYmIW
 - [DreamSONG — May 2016](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) — Skarner SINGS for his dead kin and wishes humans could HEAR him.
 - [Champion Insights: Seraphine — 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) — Riot's developers explain that Seraphine can HEAR the Brackern's SONG.
 
-**4. My boosted X post linking the research:** **133 views. BOOST PAUSED.** Screenshot captured at 06:45.
+**4. My boosted X post linking the research:** **133 views. BOOST PAUSED.** Screenshot captured at 06:45. This is a separate post from my 29 October five-source reply, which recorded ~31 views.
 
 **263,300 views versus 133 — misinformation amplified, factual correction promotion paused.** Correction captured on 4 December; commentary metrics captured on 5 December.
 

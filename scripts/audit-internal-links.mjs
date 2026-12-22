@@ -71,7 +71,17 @@ export function auditInternalLinks() {
     const missingImages=[];
     for(const m of research.matchAll(/(?:["']?src["']?\s*:\s*["'])(\/[^"'<>\n]+)/g))if(!targetExists(m[1]))missingImages.push(m[1]);
     const unavailableCaptures=[];
-    for(const dir of ['reddit-moderation','misogyny'])for(const item of JSON.parse(read(join(publicDir,'OSINT',dir,'manifest.json'))).captures??[]){if(!item.filename)continue;const path='/OSINT/'+dir+'/'+item.filename;if(!targetExists(path))unavailableCaptures.push({path,recordedStatus:item.uploadStatus});}
+    const captureManifests = [
+      ['reddit-moderation', 'manifest.json'],
+      ['misogyny-player-abuse', 'misogyny-manifest.json'],
+    ];
+    for (const [dir, manifest] of captureManifests) {
+      for (const item of JSON.parse(read(join(publicDir, 'OSINT', dir, manifest))).captures ?? []) {
+        if (!item.filename) continue;
+        const path = '/OSINT/' + dir + '/' + item.filename;
+        if (!targetExists(path)) unavailableCaptures.push({ path, recordedStatus: item.uploadStatus });
+      }
+    }
     return {contentRoutes:pages.size,reachable:distance.size,orphans:[...pages.keys()].filter(p=>!distance.has(p)).sort(),maxSourceLinkDepth:Math.max(...distance.values()),literalReferencesChecked:checked,computedReferencesChecked:computed.length,unresolved,missingImages:[...new Set(missingImages)].sort(),unavailableCaptures,redirects:redirects.size};
   } finally { rmSync(temp,{recursive:true,force:true}); }
 }

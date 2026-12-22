@@ -16,6 +16,6 @@ test('original software MIT licence is explicit and package metadata matches', (
   assert.equal(pkg.version, lock.packages[''].version);
   const scope = read('LICENSE-SCOPE.md');
   for (const text of ['research prose', 'personal testimony', 'OSINT exhibits', 'Riot Games intellectual property', 'third-party software retain their own licences']) assert.ok(scope.includes(text), text);
-  assert.ok(read('README.md').includes('[MIT](LICENSE)'));
+  assert.match(read('README.md'), /\[MIT\]\((?:\.\/)?LICENSE\)|\[MIT\]\(https:\/\/github\.com\/seraphine-lore\/seraphine-lore\.github\.io\/blob\/main\/LICENSE\)/);
   assert.ok(read('README.md').includes('LICENSE-SCOPE.md'));
 });

@@ -61,8 +61,11 @@ test('README establishes background before the problem statement and preserves e
   const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
   const visible = source.replace(/<!--[\s\S]*?-->/g, '');
   const headings = [...visible.matchAll(/^## (.+)$/gm)].map(match => match[1]);
-  assert.deepEqual(headings.slice(0, 6), ['Background Context', 'Problem Statement', 'NPO Objective', 'Investigation Overview', 'Business Context and Impact', 'Research Scope and Methodology']);
-  assert.equal(headings.length, 26);
+  const background = headings.indexOf('Background Context');
+  const context = headings.indexOf('UNDERSTANDING THE CONTROVERSY');
+  const comparison = headings.indexOf('MISOGYNY — THE DISPROPORTIONATE HOSTILITY');
+  assert.ok(context >= 0 && comparison > context && background > comparison, 'Explain the controversy before the comparison and detailed background');
+  assert.deepEqual(headings.slice(background, background + 6), ['Background Context', 'Problem Statement', 'NPO Objective', 'Investigation Overview', 'Business Context and Impact', 'Research Scope and Methodology']);
   for (const section of ['CTO Breakthroughs', 'CTO Recommendations', 'CPO Review and Reader Advisory', 'Acceptance Criteria', 'Factually Recorded Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
   for (const fact of ['144', '181 JavaScript', '232 canonical', '£362.91', 'CTO BREAKTHROUGH', 'CTO RECOMMENDATION', 'CPO REVIEW', 'COMPLICITY SAFETY ACT']) assert.ok(visible.includes(fact), fact);
   assert.doesNotMatch(visible, /\*\*RED NOTICE — FAO: ASHA SHARMA|CTO STATUS: 1 HP|ENDGAME — X months|TE: 1 HR|!\[INVESTIGATION UPDATE/);

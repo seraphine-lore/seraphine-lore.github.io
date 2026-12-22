@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-22 (UTC) — README investigation highlights
+
+- Repair CI regression checks after the README accessibility review and OSINT consolidation: validate the renamed misogyny manifest, preserve meaningful section ordering without a fixed heading count, and accept both repository-relative and canonical repository licence links.
+
+- Complete the approved non-League reader accessibility review: introduce the original narrative and central accusations before the evidence, add a contents index, clarify terminology, complete the historical source and propagation records, and correct the case-sensitive evidence hyperlink.
+- Add `/favicon.png` using the original pinned 128×128 Seraphine champion portrait embedded in `public/favicon.svg`. Preserve the existing ICO and SVG files, build-generated image paths and favicon declarations.
+
+- Expand the first-reader introduction with comparative audience and channel figures, dated misogyny and player-abuse evidence, direct influencer quotations, Wikipedia and AI findings, the two original Riot narrative sources and Rayla Heide's authorial connection. Preserve the existing README sections and link both July and December 2025 player accounts without tracking parameters. Include 2XKO creator subscriber comparisons, the October 2020 Reddit propaganda discussions and their indexed scores, the chronological Riot primary-source cross-examination, and the approved editorial refinements.
+
 ## 2026-12-22 (UTC) — Consolidated player abuse and misogyny OSINT
 
 - Consolidate both evidence folders under `public/OSINT/misogyny-player-abuse/`, preserving the uploaded screenshot and capture provenance, register the ten previously documented original Reddit discussions alongside the eight supplemental discussions, and index existing cross-collection exhibits. Update evidence paths and add the July 2025 first-hand player account to the README.
