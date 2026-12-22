@@ -85,7 +85,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={card.url} />
     <meta name="twitter:image:alt" content={card.alt} />
-    <link rel="icon" type="image/x-icon" href={seraphineFaviconUrl} />
+    <link rel="icon" type="image/png" sizes="128x128" href={seraphineFaviconUrl} />
     <link rel="canonical" href={canonical} />
     {hreflangAlternates(Astro.url.pathname).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
     <link rel="sitemap" href={href('sitemap-index.xml')} />
@@ -178,6 +178,8 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
             <a href={href('seraphine-ai-misinformation/')}>AI misinformation evidence index</a>
             <a href={href('seraphine-reddit-shadowban/')}>Reddit shadowban — correction visibility case study</a>
             <a href={href('seraphine-controversy/')}>Why is Seraphine controversial?</a>
+            <a href={href('seraphine-hate/')}>Why is Seraphine hated? — Fact-finding matrix</a>
+            <a href={href('seraphine-hate-train/')}>Seraphine hate train — 2020–2026 chronology</a>
             <a href={href('seraphine-polarised-commentary/')}>Polarised commentary and selective source use — October–December 2026</a>
             <a href={href('october-2026-source-provenance/')}>October 2026 esports commentary and correction visibility</a>
             <a href={href('operation-dreamsong/')}>Operation DreamSONG — December 2026 Reddit evidence</a>

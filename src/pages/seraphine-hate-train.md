@@ -1,19 +1,21 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Seraphine Hate Train — Why Is Seraphine Hated? The 2020–2026 Evidence"
+title: "Seraphine Hate Train — 2020–2026 Timeline & Player Abuse"
 h1: "Seraphine Hate Train"
-description: "Why is Seraphine hated in League of Legends? Trace the 2020–2026 controversy, influencer amplification, bandwagon effects, player harassment and AI misinformation against the original sources."
+description: "Trace the Seraphine hate train from 2020 to 2026: influencer amplification, bandwagon effects, player harassment and AI misinformation."
 ---
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
-## Why is Seraphine hated?
+## How did the Seraphine hate train begin?
 
 Seraphine's October 2020 introduction to League of Legends brought together several distinct controversies: Riot's marketing and monetisation, the design and gameplay of a new champion, and the implications of the original Hextech narrative. Those are legitimate subjects for criticism. The Seraphine hate train describes a different phenomenon: the repeated circulation of hostile interpretations, the persistence of punitive imagery and the extension of hostility towards real players.
 
 There is no single explanation for why every critic dislikes Seraphine. The evidence does, however, allow us to examine how particular claims were amplified and how the original source context could be lost in the process. This article traces those mechanisms rather than treating everyone who dislikes a champion as part of one organised group.
 
 **An accusation does not become canon because it has become a familiar joke.**
+
+For individual reasons for hatred and their primary-source verdicts, read [Why Is Seraphine Hated? — Seraphine Hate Fact Check](/seraphine-hate/). For the original release, marketing and gameplay disputes, see [Seraphine controversy and drama](/seraphine-controversy/).
 
 ## 2020–2026: the documented chronology
 
@@ -110,6 +112,8 @@ No. The original Skarner biography attributes the historical raid to crystal thi
 The archive documents renewed controversy and recurring imagery in 2026. It cannot determine the current prevalence of hostility across the entire player population. Nor does it imply that every modern criticism belongs to the original controversy.
 
 ## Related research
+
+[Seraphine hate — fact-finding matrix](/seraphine-hate/) · [Seraphine controversy — the 2020 release](/seraphine-controversy/).
 
 [Seraphine hate train and lore controversy revived six years later](/seraphine-hate-train-revived/) records my first lore-related Reddit share, the captured discussion and its 25.6k displayed views.
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22 (UTC) — Seraphine hate fact-finding and search intent
+
+- Add `/seraphine-hate/` with the approved claim-by-claim fact-finding matrix, original-source verdicts, K/DA guest-artist clarification and real-player evidence. Exclude reproduced false accusations from search snippets without hiding corrective evidence.
+- Preserve `/seraphine-hate-train/` as the historical chronology and `/seraphine-controversy/` as release controversy and drama coverage. Cross-link all three articles, distinguish their search metadata and add the new route to the research directory and shared footer. No URL migration or version bump.
+- Declare `/favicon.png` as the primary 128×128 PNG favicon across all eleven document layouts through the shared asset resolver. Retain ICO, SVG and historical image URLs; verify the original PNG bytes and dimensions in regression coverage.
+
 ## 2026-12-22 (UTC) — README investigation highlights
 
 - Repair CI regression checks after the README accessibility review and OSINT consolidation: validate the renamed misogyny manifest, preserve meaningful section ordering without a fixed heading count, and accept both repository-relative and canonical repository licence links.

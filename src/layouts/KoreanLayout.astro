@@ -41,7 +41,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {hreflangAlternates(original).map(item => <link rel="alternate" hreflang={item.code} href={new URL(item.href, Astro.site).href} />)}
-    <link rel="icon" type="image/x-icon" href={seraphineFaviconUrl} />
+    <link rel="icon" type="image/png" sizes="128x128" href={seraphineFaviconUrl} />
     <meta property="og:title" content={siteTitle} />
     <meta property="og:site_name" content="SERAPHINE LORE" />
     <meta property="og:description" content={description} />

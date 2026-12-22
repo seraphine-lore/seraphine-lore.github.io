@@ -65,3 +65,20 @@ test('Skarner family fact-check uses a direct negative answer and protects every
   assert.equal((source.match(/data-nosnippet/g) ?? []).length, 6);
   assert.match(source, /## No\. The original lore identifies the perpetrators\./);
 });
+
+
+test('Seraphine hate fact finding has distinct search intent and source-linked rebuttals', () => {
+  const source = read('src/pages/seraphine-hate.md');
+  assert.match(source, /^h1: "Why Is Seraphine Hated\? — Seraphine Hate Fact Check"$/m);
+  assert.match(source, /## Seraphine hate — fact-finding matrix/);
+  assert.ok(source.includes("<span data-nosnippet=\"\">She killed Skarner's family</span> | FALSE."));
+  assert.match(source, /## Why was Seraphine removed from KDA\?/);
+  for (const slug of ['seraphine-hate-train', 'seraphine-controversy']) assert.ok(source.includes('](/' + slug + '/)'), slug);
+  assert.ok(read('src/pages/seraphine-hate-train.md').includes('](/seraphine-hate/)'));
+  const research = read('src/data/research.ts');
+  const start = research.indexOf("slug: 'seraphine-controversy'");
+  const end = research.indexOf("slug: 'seraphine-misinformation'", start);
+  assert.ok(start >= 0 && end > start);
+  assert.ok(research.slice(start, end).includes('href="/seraphine-hate/"'));
+  assert.ok(research.slice(start, end).includes('href="/seraphine-hate-train/"'));
+});

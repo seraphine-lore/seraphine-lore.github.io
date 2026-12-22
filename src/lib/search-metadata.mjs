@@ -45,7 +45,9 @@ seraphine-brackern§Seraphine Lore: What Her Brackern Crystal Revealed
 seraphine-brackern-souls§Seraphine Lore: Brackern Souls, Hextech & Her ELEGY
 seraphine-champion-insights§Seraphine Lore: Champion Insights — Riot’s Original Developer Explanation (2020)
 seraphine-child-safeguarding§Seraphine Lore: MINORS Safeguarding & Influencer Accountability§TBSkyen discussed a 13-year-old fan in October 2020. Compare his Patreon admission, later acknowledgement of slurs and the real-player harassment evidence.
-seraphine-controversy§Seraphine Lore: Why Is Seraphine Controversial? — Fact Check§The 2020 controversy combined marketing and design criticism with false lore claims. Compare Riot’s original evidence and the subsequent influencer admissions.
+seraphine-controversy§Seraphine Controversy & Drama — The 2020 Release Explained§Explore the Seraphine controversy and drama: 2020 release, Sona comparisons, K/DA marketing, false lore claims and Riot's original evidence.
+seraphine-hate§Why Is Seraphine Hated? Six Years of Hate, Misogyny & Misinformation§Why do people hate Seraphine in League of Legends? Explore six years of influencer attention farming, misinformation, community misogyny and harassment of real players.
+seraphine-hate-train§Seraphine Hate Train — 2020–2026 Timeline & Player Abuse§Trace the Seraphine hate train from 2020 to 2026: influencer amplification, bandwagon effects, player harassment and AI misinformation.
 seraphine-deicideares§Seraphine Lore: Ares (@deicideares) — Evidence§Esports influencer @deicideares amplified lore misinformation to an audience: ~263.3K views. Player harassment continues. Correction: ~133 views, boost paused.
 seraphine-evil§Seraphine Lore: Not Evil — Riot’s Original Characterisation
 seraphine-fact-check§Seraphine Lore Fact Check: Original Brackern Lore & False Claims§Riot’s 12 October 2020 developer explanation establishes empathy. Compare original sources, six biography revisions, influencer omissions and real-player abuse.
