@@ -50,7 +50,7 @@ The strongest evidence of the wider concern comes from accounts concerning real 
 | 8 March 2024 | [Surviving replies](https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/) describe sexist language; the original post is deleted. | Gendered insults discussed in a player community. |
 | 21 July 2025 | [A male player describes sexist remarks](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/) invoking women's competence and menstruation. | Gendered assumptions applied to someone because of a champion choice. |
 | 26 December 2025 | [A player describes exclusionary comments](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) about women playing games or being confined to support, alongside sexuality-related abuse. | Policing gender, role and participation. |
-| Approx. 30 November 2026 | An archived post uses a sexualised insult in the context of a meme about Seraphine. [Exhibit register](/OSINT/misogyny/manifest.json). | Recurrence of gendered character-directed hostility; distinct from an in-game incident. |
+| Approx. 30 November 2026 | An archived post uses a sexualised insult in the context of a meme about Seraphine. [Exhibit register](/OSINT/misogyny-player-abuse/misogyny-manifest.json). | Recurrence of gendered character-directed hostility; distinct from an in-game incident. |
 
 The July 2025 account is particularly instructive. The writer identifies himself as male. Sexist stereotypes can be used to degrade anyone associated with a feminine character, regardless of the person's actual gender. That is not evidence that all players experience the same treatment; it is evidence that the stereotype is being applied independently of the person's demonstrated skill or stated identity.
 

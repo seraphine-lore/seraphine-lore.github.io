@@ -54,7 +54,7 @@ The [main investigation](/seraphine-lore-misinformation-investigation/) identifi
 
 ## 4. Where criticism becomes a problem for real players
 
-The [player harassment register](/seraphine-player-harassment/) and [supplemental source register](/OSINT/player-abuse/2026-12-12-source-register.json) preserve public accounts of insults, disruptive behaviour and exclusion. The [player abuse article](/seraphine-player-abuse/) distinguishes these accounts from official Riot findings about the broader game.
+The [player harassment register](/seraphine-player-harassment/) and [supplemental source register](/OSINT/misogyny-player-abuse/2026-12-12-source-register.json) preserve public accounts of insults, disruptive behaviour and exclusion. The [player abuse article](/seraphine-player-abuse/) distinguishes these accounts from official Riot findings about the broader game.
 
 | Example of conduct | Distinction |
 | --- | --- |

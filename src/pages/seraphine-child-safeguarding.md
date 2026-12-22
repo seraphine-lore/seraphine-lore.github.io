@@ -56,7 +56,7 @@ The archived player accounts do not identify their authors’ ages; the engageme
 
 ## 1. What the existing evidence tells us
 
-The [player harassment register](/seraphine-player-harassment/) and [supplemental source register](/OSINT/player-abuse/2026-12-12-source-register.json) document accounts of hostility towards players, including personal insults, exclusion and disruptive behaviour. These are relevant to safeguarding because the same communication channels may be available to younger users.
+The [player harassment register](/seraphine-player-harassment/) and [supplemental source register](/OSINT/misogyny-player-abuse/2026-12-12-source-register.json) document accounts of hostility towards players, including personal insults, exclusion and disruptive behaviour. These are relevant to safeguarding because the same communication channels may be available to younger users.
 
 | Archived evidence | Safeguarding relevance |
 | --- | --- |

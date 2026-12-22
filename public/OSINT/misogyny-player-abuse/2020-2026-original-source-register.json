@@ -1,0 +1,124 @@
+{
+  "description": "Original dated Reddit player harassment and misogyny source records consolidated from the existing investigation. These are source summaries, not newly captured original posts.",
+  "consolidated": "2026-12-22",
+  "sourcePages": [
+    "/seraphine-player-harassment/",
+    "/seraphine-misogyny/"
+  ],
+  "discussions": [
+    {
+      "date": "2020-10-13",
+      "thread_id": "ja3el8",
+      "title": "Community objection to sexist descriptions before playable release",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/ja3el8/",
+      "summary": "SeraphineMains discussion objects to the use of gendered insults directed at Seraphine.",
+      "classification": "Community discussion",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    },
+    {
+      "date": "2020-10-23",
+      "thread_id": "jgw7q8",
+      "title": "Objection to misogynistic language in support posts",
+      "url": "https://www.reddit.com/r/SkarnerMains/comments/jgw7q8/",
+      "summary": "SkarnerMains discussion objects to misogynistic language used in posts supporting Skarner.",
+      "classification": "Community discussion",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    },
+    {
+      "date": "2020-10-30",
+      "thread_id": "jl4et7",
+      "title": "Launch-period harassment",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jl4et7/",
+      "summary": "Player reports champion-select bans, verbal harassment and criticism for buying the skin.",
+      "classification": "First-hand account",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    },
+    {
+      "date": "2022-05-06",
+      "thread_id": "ujo0k0",
+      "title": "Recurring champion-specific toxicity",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/",
+      "summary": "Player reports toxicity; replies describe allied bans after hovering Seraphine.",
+      "classification": "Public player discussion",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    },
+    {
+      "date": "2022-11-28",
+      "thread_id": "z6lvuy",
+      "title": "Seraphine hate has misogynistic undertones",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/z6lvuy/",
+      "summary": "Discussion identifies misogynistic undertones in hostility towards Seraphine and her players.",
+      "classification": "Community interpretation",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    },
+    {
+      "date": "2023-03-19",
+      "thread_id": "11vff99",
+      "title": "Bans, trolling and discriminatory insults",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/11vff99/",
+      "summary": "Player reports bans and trolling in normal games; replies describe sexist, homophobic and transphobic remarks.",
+      "classification": "Public player discussion",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    },
+    {
+      "date": "2024-03-08",
+      "thread_id": "1b9tpnk",
+      "title": "Sexist remarks in surviving replies",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/",
+      "summary": "Surviving replies describe sexist insults; original post was deleted.",
+      "classification": "Surviving discussion",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    },
+    {
+      "date": "2025-07-21",
+      "thread_id": "1m5ro9v",
+      "title": "The way you get treated playing Sera is crazy",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/",
+      "summary": "A player identifying himself as male describes sexist comments invoking menstruation, women's gaming ability and women's supposed mental capacity.",
+      "classification": "First-hand account",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    },
+    {
+      "date": "2025-12-26",
+      "thread_id": "1pvy3d7",
+      "title": "Harassment of Seraphine players",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/",
+      "summary": "Player describes sexist remarks, sexuality-based insults and gameplay disruption when choosing mid/APC.",
+      "classification": "First-hand account",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    },
+    {
+      "date": "2026-03-30",
+      "thread_id": "1s7zd7s",
+      "title": "Scapegoating for playing Seraphine",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/",
+      "summary": "Player reports being singled out as a scapegoat for champion choice.",
+      "classification": "Public player discussion",
+      "archiveStatus": "Previously recorded source link and project summary; original screenshot or match log not held in this archive."
+    }
+  ],
+  "supplementalRegister": "2026-12-12-source-register.json",
+  "screenshotManifest": "misogyny-manifest.json",
+  "additionalExhibits": [
+    {
+      "type": "YouTube player testimony screenshot",
+      "path": "../YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png",
+      "captureDate": "2026-11-30",
+      "description": "Player describes being bullied for liking Seraphine."
+    },
+    {
+      "type": "Reddit project disclosure",
+      "path": "../reddit-showcase/2026-12-14-showcase-disclosure.png",
+      "captureDate": "2026-12-14",
+      "description": "Investigator's public disclosure of his wife's sexual harassment."
+    },
+    {
+      "type": "Reddit project disclosure provenance",
+      "path": "../reddit-showcase/manifest.json"
+    },
+    {
+      "type": "Community culture provenance",
+      "path": "../community-culture/manifest.json"
+    }
+  ]
+}

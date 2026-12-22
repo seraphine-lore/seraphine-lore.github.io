@@ -31,7 +31,7 @@ These are distinctions between types of conduct, not a finding that every exampl
 
 ## 2. Documented participation costs
 
-The following examples are drawn from the existing [supplemental source register](/OSINT/player-abuse/2026-12-12-source-register.json). They are public player accounts; the project has not obtained the underlying match logs. No new incidents are being added to the register here.
+The following examples are drawn from the existing [supplemental source register](/OSINT/misogyny-player-abuse/2026-12-12-source-register.json). They are public player accounts; the project has not obtained the underlying match logs. No new incidents are being added to the register here.
 
 | Publication date | Experience described | Participation cost |
 | --- | --- | --- |

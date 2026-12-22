@@ -80,7 +80,7 @@ The combined chronology below consolidates the prior register with the new resea
 | 30 Mar 2026 | Scapegoating and repeated pings; replies describe mixed experiences | [Player discussion](https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/) |
 | Approx. Oct 2026; captured 30 Nov | Bullying for liking Seraphine | [Archived YouTube evidence](/seraphine-player-harassment/) |
 
-Read the [supplemental machine-readable source register](/OSINT/player-abuse/2026-12-12-source-register.json) for classifications and research provenance. The chronology covers seven calendar years, 2020–2026, and just over six elapsed years. It does not imply that abuse was continuous for every player throughout that period.
+Read the [supplemental machine-readable source register](/OSINT/misogyny-player-abuse/2026-12-12-source-register.json) for classifications and research provenance. The chronology covers seven calendar years, 2020–2026, and just over six elapsed years. It does not imply that abuse was continuous for every player throughout that period.
 
 ## 4. The anatomy of player abuse
 

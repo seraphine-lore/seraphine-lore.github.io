@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22 (UTC) — Consolidated player abuse and misogyny OSINT
+
+- Consolidate both evidence folders under `public/OSINT/misogyny-player-abuse/`, preserving the uploaded screenshot and capture provenance, register the ten previously documented original Reddit discussions alongside the eight supplemental discussions, and index existing cross-collection exhibits. Update evidence paths and add the July 2025 first-hand player account to the README.
+
 ## 2026-12-22 (UTC) — README first-reader introduction
 
 - Present the project purpose, original-lore finding, investigation scale and direct influencer and player-abuse evidence links before Background Context, in response to external reader feedback. Preserve the complete existing narrative and evidence.

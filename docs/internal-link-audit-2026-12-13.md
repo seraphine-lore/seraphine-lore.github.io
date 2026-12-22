@@ -39,7 +39,7 @@ The following named captures are recorded in the existing manifests but are not 
 - `/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-06-artwork-and-initial-response.png` — manifest status: `pending`.
 - `/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-07-artwork-clarification-and-apology.png` — manifest status: `pending`.
 - `/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-08-satire-and-shadowban-discussion.png` — manifest status: `pending`.
-- `/OSINT/misogyny/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png` — manifest status: `pending`.
+- `/OSINT/misogyny-player-abuse/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png` — manifest status: `pending`.
 
 ## Scope
 
