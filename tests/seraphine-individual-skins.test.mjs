@@ -152,6 +152,6 @@ test('package and lockfile agree and the v1.9.0 release has dedicated notes',()=
  const p=JSON.parse(read('package.json')),l=JSON.parse(read('package-lock.json'));
  assert.equal(p.version,l.version);
  assert.equal(p.version,l.packages[''].version);
- assert.match(read('RELEASE-v1.9.0.md'),/^# SERAPHINE-LORE v1\.9\.0/);
+ assert.match(read('docs/releases/RELEASE-v1.9.0.md'),/^# SERAPHINE-LORE v1\.9\.0/);
  assert.match(read('CHANGELOG.md'),/^## v1\.9\.0/m);
 });

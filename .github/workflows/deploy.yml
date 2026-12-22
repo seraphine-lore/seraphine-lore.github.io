@@ -140,7 +140,7 @@ jobs:
               echo "::error::Refreshed tag verification failed."
               exit 1
             fi
-            notes="RELEASE-$tag.md"
+            notes="docs/releases/RELEASE-$tag.md"
             title="$(sed -n '1s/^# //p' "$notes")"
             gh release edit "$tag" --repo "$GH_REPO" --title "$title" --notes-file "$notes" --target "$revision"
             echo "refresh_backup=true" >> "$GITHUB_OUTPUT"
@@ -184,7 +184,7 @@ jobs:
               fi
             done
             if ! gh release view "$tag" --repo "$GH_REPO" >/dev/null 2>&1; then
-              notes="RELEASE-$tag.md"
+              notes="docs/releases/RELEASE-$tag.md"
               title="$(sed -n '1s/^# //p' "$notes")"
               gh release create "$tag" --repo "$GH_REPO" --verify-tag --target "$revision" --title "$title" --notes-file "$notes"
             fi
@@ -215,7 +215,7 @@ jobs:
             else
               test "$new_tag" = "$revision"
             fi
-            notes="RELEASE-$tag.md"
+            notes="docs/releases/RELEASE-$tag.md"
             title="$(sed -n '1s/^# //p' "$notes")"
             gh api --method PATCH "repos/$GH_REPO/releases/$release_id" -f tag_name="$tag" -f target_commitish="$revision" -f name="$title" -F "body=@$notes" -f make_latest=true >/dev/null
             test "$(gh api "repos/$GH_REPO/releases/latest" --jq '.tag_name + ":" + .target_commitish')" = "$tag:$revision"
@@ -231,7 +231,7 @@ jobs:
           if [[ "$version" == "$previous" ]]; then
             # Recover the authorised v1.9.1 transition whose first build failed.
             # All other unchanged versions retain the original no-release policy.
-            if [[ "$version" != "1.9.1" || ! -f RELEASE-v1.9.1.md ]] || ! git merge-base --is-ancestor 3d604ec02763013dc3cb57070ce2d2a7a28f120e "$revision"; then
+            if [[ "$version" != "1.9.1" || ! -f docs/releases/RELEASE-v1.9.1.md ]] || ! git merge-base --is-ancestor 3d604ec02763013dc3cb57070ce2d2a7a28f120e "$revision"; then
               echo "No version transition; no release created."
               exit 0
             fi
@@ -249,7 +249,7 @@ jobs:
               exit 1
             fi
           fi
-          notes="RELEASE-$tag.md"
+          notes="docs/releases/RELEASE-$tag.md"
           if [[ -f "$notes" ]]; then
             title="$(sed -n '1s/^# //p' "$notes")"
             gh release create "$tag" --target "$revision" --title "${title:-SERAPHINE-LORE $tag}" --notes-file "$notes"

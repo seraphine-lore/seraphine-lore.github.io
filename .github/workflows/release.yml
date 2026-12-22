@@ -64,7 +64,7 @@ jobs:
             fi
           fi
 
-          notes="RELEASE-$tag.md"
+          notes="docs/releases/RELEASE-$tag.md"
           if [[ -f "$notes" ]]; then
             title="$(sed -n '1s/^# //p' "$notes")"
             gh release create "$tag" \

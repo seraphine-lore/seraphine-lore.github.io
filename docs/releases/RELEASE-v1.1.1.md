@@ -2,7 +2,7 @@
 
 14 December 2026 · Scentaraphine
 
-This patch release consolidates the work completed after v1.1.0. The CTO's wife's personal note and the full development changelog are preserved in [CHANGELOG.md](CHANGELOG.md).
+This patch release consolidates the work completed after v1.1.0. The CTO's wife's personal note and the full development changelog are preserved in [CHANGELOG.md](../../CHANGELOG.md).
 
 ## Gameplay
 
