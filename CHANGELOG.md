@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22 (UTC) — README first-reader introduction
+
+- Present the project purpose, original-lore finding, investigation scale and direct influencer and player-abuse evidence links before Background Context, in response to external reader feedback. Preserve the complete existing narrative and evidence.
+
 ## 2026-12-21 (UTC+8) — Reddit original-lore cross-examination
 
 - Add the Skarner revenge-meme case with its exact title, factual lore comparison, displayed scores and player-targeting evidence; register eight original screenshot checksums. Binary upload pending. No outbound link to the Reddit thread.

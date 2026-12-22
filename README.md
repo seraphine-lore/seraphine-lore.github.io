@@ -2,7 +2,13 @@
 
 **The Truth Is Never What It Seems.**
 
-**[Visit the website](https://seraphine-lore.github.io/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Research directory](https://seraphine-lore.github.io/research/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [CHANGELOG](CHANGELOG.md)**
+**An independent, engineering-led investigation into six years (2020–2026) of Seraphine lore misinformation, influencer attention farming, parasocial MISOGYNY and SEXUAL HARASSMENT of real players.**
+
+Riot's original lore contradicts the accusation that Seraphine exploited the Brackern for personal fame. Necrit compared only TWO of SIX biography revisions; TBSkyen only THREE. Both omitted revisions #3, #5 and #6.
+
+**18 VIDEOS · SIX INFLUENCERS · ~8.53 MILLION CUMULATIVE VIEWS · EIGHT PRIMARY-SOURCE EVIDENCE PILLARS · 144 VIDEO–SOURCE CLASSIFICATIONS.**
+
+**[Visit the website](https://seraphine-lore.github.io/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [REAL PLAYER ABUSE](https://seraphine-lore.github.io/seraphine-player-abuse/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Research directory](https://seraphine-lore.github.io/research/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [CHANGELOG](CHANGELOG.md)**
 
 **Software licence:** [MIT](LICENSE) · [Licensing scope and third-party rights](LICENSE-SCOPE.md)
 
