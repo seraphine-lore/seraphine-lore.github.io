@@ -51,7 +51,7 @@ test('technical SEO context and original MGS2 viewing share a collapsed toggle; 
   assert.match(visible, /oldid=1388979310/);
   assert.doesNotMatch(visible, /RECOMMENDED BACKGROUND CONTEXT — MGS2/);
   assert.match(visible, /Metal Gear Solid 2: Sons of Liberty/);
-  assert.match(visible, /AI-fuelled misinformation/);
+  assert.match(visible, /the manipulation of public perception through AI/);
   assert.match(visible, /youtube-nocookie\.com\/embed\/jIYBod0ge3Y/);
   assert.doesNotMatch(visible, /PROJECT RED NOTICE|ChildhoodDreams|culture-exhibits|POST-HOSPITALISATION/);
   assert.doesNotMatch(visible, /<details[^>]*\sopen(?:\s|>)/);

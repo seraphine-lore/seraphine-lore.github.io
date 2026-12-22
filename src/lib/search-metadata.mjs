@@ -73,6 +73,7 @@ seraphine-parasocial-hatred§Seraphine Lore: PARASOCIAL HATRED Towards a Fiction
 seraphine-player-abuse§Seraphine Lore: Sexual Harassment & Real Player Abuse§Real players describe harassment, misogyny, bullying and gameplay sabotage. NickyBoi acknowledged his contribution to the wider hate cycle in January 2022.
 seraphine-player-harassment§Seraphine Lore: Player Harassment — Six Years of Bullying, Abuse and Influencer Acknowledgements
 seraphine-psychopath§Seraphine Lore: Empathy, Not Psychopathy — Fact Check
+reddit-against-all-evil-seraphine-can-conjure-all-the-wickedness-her-hextech-platform-can-produce-we-will-send-unto-her-only-you-rip-and-tear-skarner-until-its-done§Reddit: Against all evil Seraphine can conjure, all the wickedness her hextech platform can produce, we will send unto her only you. Rip and tear, Skarner, until it's done.§Skarner revenge meme, 321 score and 31 comments. Original Seraphine lore, Brackern evidence and explicit player targeting.
 seraphine-reddit-censorship§Seraphine Lore: Reddit Censorship — Research & Personal Remarks
 seraphine-reddit-project-showcase§Seraphine Lore: Reddit Project Showcase & Player Harassment
 seraphine-reddit-shadowban§Seraphine Lore: Reddit Shadowban Case Study (2026)

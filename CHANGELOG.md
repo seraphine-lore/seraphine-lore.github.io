@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21 (UTC+8) — Reddit original-lore cross-examination
+
+- Add the Skarner revenge-meme case with its exact title, factual lore comparison, displayed scores and player-targeting evidence; register eight original screenshot checksums. Binary upload pending. No outbound link to the Reddit thread.
+- Correct the active top notice: remove editorial instruction labels and duplicated wording, foreground influencer evidence and real-player harassment, and preserve the original evidence links and MGS2 video.
+
 ## 2026-12-21 (UTC+8) — Seraphine root favicon
 
 - Publish Riot’s original 128 × 128 Seraphine champion portrait as `/favicon.ico` and declare it across all eleven document layouts. Preserve existing PNG and SVG URLs for compatibility.

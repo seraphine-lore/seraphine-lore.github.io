@@ -6,7 +6,7 @@ test('technical context leads the existing toggle without losing MGS2 viewing', 
  const active = read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1];
  assert.match(active, /<summary><span>SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES<small class="context-topics">\(SEO, AI, SEXUAL HARASSMENT, MISOGYNY &amp; CHILD SAFETY\)<\/small><\/span>/);
  assert.doesNotMatch(active, /RECOMMENDED BACKGROUND CONTEXT — MGS2/);
- for(const marker of ['1 DECEMBER 2026 — FACTUAL FIXES UNDONE','seraphine-wikipedia-lore-corrections-rollback/','1388979310','15 hours and 56 minutes','1329750868','h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500','Universe:The_Starry-Eyed_Songstress#Change_log','Seraphine/Audio#Trivia','seraphine-wiki-corrections/','3,831 bytes','seraphine-ai-misinformation/','seraphine-seo/','Metal Gear Solid 2: Sons of Liberty','seraphine-wikipedia-kung-fu-man/','AI-fuelled misinformation','youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1']) assert.ok(active.includes(marker),marker);
+ for(const marker of ['1 DECEMBER 2026 — FACTUAL FIXES UNDONE','seraphine-wikipedia-lore-corrections-rollback/','1388979310','15 hours and 56 minutes','1329750868','h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500','Universe:The_Starry-Eyed_Songstress#Change_log','Seraphine/Audio#Trivia','seraphine-wiki-corrections/','3,831 bytes','seraphine-ai-misinformation/','seraphine-seo/','Metal Gear Solid 2: Sons of Liberty','seraphine-wikipedia-kung-fu-man/','the manipulation of public perception through AI','youtube-nocookie.com/embed/jIYBod0ge3Y?playsinline=1']) assert.ok(active.includes(marker),marker);
  assert.ok(active.indexOf('1 DECEMBER 2026 — FACTUAL FIXES UNDONE') < active.indexOf('Metal Gear Solid 2: Sons of Liberty'));
 });
 test('search label remains accessible but does not occupy visual layout', () => {
@@ -51,4 +51,11 @@ test('second rollback leads the existing notice with exact history and positive 
  const record=read('public/OSINT/Wikipedia/2026-12-20-second-wikipedia-rollback.md');
  assert.ok(record.includes('1d6aad4a31739bccb8e5f9ccabbb4a2b3977d3721a12f733a4d1821ea73be5ed'));
  assert.ok(record.includes('3 hours and 11 minutes'));
+});
+
+test('active notice excludes editorial instructions and foregrounds project findings before Wikipedia evidence', () => {
+ const active = read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1].split('<style>')[0];
+ assert.doesNotMatch(active, /nuclear judgement/i);
+ assert.ok(active.indexOf('INFLUENCER MISINFORMATION AND REAL PLAYER ABUSE') < active.indexOf('20 DECEMBER 2026 — FACTUAL FIXES UNDONE AGAIN'));
+ assert.ok(active.includes('Both omitted revisions #3, #5 and #6'));
 });

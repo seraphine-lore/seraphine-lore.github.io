@@ -35,6 +35,8 @@ Fifteen distinct Reddit threads are now listed across the original and supplemen
 
 The CTO began this investigation because his wife experienced sexual harassment simply for playing Seraphine whilst grieving a bereavement. The [project showcase evidence](/seraphine-reddit-project-showcase/) preserves his public disclosure. The [21 July 2025 player discussion](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/) and [26 December 2025 player discussion](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) document further accounts of sexist and sexuality-based abuse. Choosing a feminine champion does not give anyone permission to sexually harass a REAL, SENTIENT person.
 
+[Reddit: Skarner revenge meme — original lore and player targeting](/reddit-against-all-evil-seraphine-can-conjure-all-the-wickedness-her-hextech-platform-can-produce-we-will-send-unto-her-only-you-rip-and-tear-skarner-until-its-done/) records a historical comment explicitly encouraging the targeting of Seraphine players in-game.
+
 ## 1. Release day: abuse before the player has even played the match
 
 The newly retrieved [29 October 2020 launch-day discussion](https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/) is particularly important. Its author describes three normal matches, with hostility appearing in champion select, disruptive interactions during play, repeated pings and an insulting post-match message. The player explicitly considers giving up Seraphine despite enjoying her.

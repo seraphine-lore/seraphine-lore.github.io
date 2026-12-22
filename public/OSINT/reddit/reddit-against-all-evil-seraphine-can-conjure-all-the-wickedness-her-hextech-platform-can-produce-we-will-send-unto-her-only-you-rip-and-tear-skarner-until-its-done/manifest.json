@@ -1,0 +1,95 @@
+{
+  "title": "Against all evil Seraphine can conjure, all the wickedness her hextech platform can produce, we will send unto her only you. Rip and tear, Skarner, until it's done.",
+  "subreddit": "r/SkarnerMains",
+  "source_share_id": "VSdh4FC2YL",
+  "capture_date": "2026-12-21",
+  "displayed_time": "08:01",
+  "capture_timezone": "Asia/Singapore",
+  "post_displayed_age": "6y",
+  "displayed_post_score": 321,
+  "displayed_comment_count": 31,
+  "archive_status": "Local archive; repository binary upload pending",
+  "note": "Git blob hashes calculated from original supplied bytes, not confirmation of upload. The supplied .png filenames contain WebP data; archived copies retain bytes with .webp extensions.",
+  "screenshots": [
+    {
+      "original": "1000438866.png",
+      "filename": "01-original-post-and-opening-comments.webp",
+      "bytes": 99646,
+      "sha256": "3602ca359532f200024206f2a28d8c39a36f1b7775dc6e893bca160f2f23d1a6",
+      "git_blob": "84996d498b2cff5bd6c5d486c28a106c61c90859",
+      "width": 709,
+      "height": 1536,
+      "mime_type": "image/webp"
+    },
+    {
+      "original": "1000438867.png",
+      "filename": "02-dreamsong-primary-source-reply.webp",
+      "bytes": 79046,
+      "sha256": "d96ed88760ea528e73417e0788e0bcd5031749d13a996fa844c531f07f86d0a6",
+      "git_blob": "248ee20d6986778fec7bac6ab3b583a6480bed75",
+      "width": 709,
+      "height": 1536,
+      "mime_type": "image/webp"
+    },
+    {
+      "original": "1000438868.png",
+      "filename": "03-reply-brackern-and-personal-gain.webp",
+      "bytes": 119754,
+      "sha256": "206d8bb69cc435cfee10f4adf02e8311fcf577f36f47f448f1a669ede27b7f29",
+      "git_blob": "2f969354257ea3306b9bf3386679394480d6a26e",
+      "width": 709,
+      "height": 1536,
+      "mime_type": "image/webp"
+    },
+    {
+      "original": "1000438869.png",
+      "filename": "04-reply-engagement-comparison.webp",
+      "bytes": 123922,
+      "sha256": "0e34c5c7f88af897dc7a9e8beb2496c5d501ce93b6ccd64c2c4aea824d787fd8",
+      "git_blob": "3aef90046d8e4feea07bd75c958ab937f60a5255",
+      "width": 709,
+      "height": 1536,
+      "mime_type": "image/webp"
+    },
+    {
+      "original": "1000438870.png",
+      "filename": "05-reply-conclusion-and-crystal-discussion.webp",
+      "bytes": 81110,
+      "sha256": "4674930d5ffc09225253ab610729a99feae61fa490d67f186ee532f183c168c8",
+      "git_blob": "bec636c87188ddd19555098cc51c96727ec7f678",
+      "width": 709,
+      "height": 1536,
+      "mime_type": "image/webp"
+    },
+    {
+      "original": "1000438871.png",
+      "filename": "06-seraphine-player-targeting.webp",
+      "bytes": 53582,
+      "sha256": "006070e047501d2a9348eb740fe3a978c0090e863b481820cd987c05fc74b72c",
+      "git_blob": "c0de1009880a839b97aa05be3414ecf245d8cf44",
+      "width": 709,
+      "height": 1536,
+      "mime_type": "image/webp"
+    },
+    {
+      "original": "1000438872.png",
+      "filename": "07-hextech-double-standards.webp",
+      "bytes": 66550,
+      "sha256": "dfdc4801f6daf0ea2f3f358fd9f2a3e6a6c2daeb957a60f54b2bafc1c4fa4a4a",
+      "git_blob": "da6897b1f27696e96e9ef52a2bdd5c70bb558441",
+      "width": 709,
+      "height": 1536,
+      "mime_type": "image/webp"
+    },
+    {
+      "original": "1000438873.png",
+      "filename": "08-hextech-discussion-and-final-reply.webp",
+      "bytes": 63006,
+      "sha256": "784bad2802ddeac6d7aff734b3c8c1578ffa206e2922808ac38b5e7fd0c319d4",
+      "git_blob": "3e174d96eb7f0d96defa9b0e81a1dbaa0f6714b9",
+      "width": 709,
+      "height": 1536,
+      "mime_type": "image/webp"
+    }
+  ]
+}
