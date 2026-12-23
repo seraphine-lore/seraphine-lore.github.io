@@ -97,6 +97,29 @@ The deleted parent comment prevents reconstruction of the full exchange. Unlike 
 
 Criticism of the project should engage with its published sources, methods and conclusions. The human experiences behind the investigation deserve consideration.
 
+<span id="reddit-moderation-and-engagement-2026-12-03"></span>
+
+## 2–3 December 2026 — Reddit engagement and moderation
+
+The [public-post evidence register](/OSINT/reddit-investigation/public-posts/manifest.json) records a r/LeagueOfMemes post titled “I miss your kind too skarner, wanna hear their song?” :p, with a displayed score of 265 and six comments on 2 December at 12:49 (device time). Its source URL and original screenshot are unavailable in the repository.
+
+The [Skarner custom-skin case study](/seraphine-it-that-sings-skarner-custom-skin/) records the June 2021 artwork (29.2K score, 915 comments) and the 12 November 2026 custom skin (517 score, 38 comments at the 2 December capture). The Instagram showcase remains in the [community-culture archive](/OSINT/community-culture/manifest.json).
+
+| Community | Capture (3 December, WIB) | Views | Score | Comments | Moderation observation |
+| --- | --- | ---: | ---: | ---: | --- |
+| r/leagueoflegends | 05:56 | 4.4K | 0 | 8 | No removal notice visible at capture |
+| r/youtubedrama | 07:40 | 3.4K | 0 | 16 | Explicit moderator-removal notice |
+| r/SkarnerMains | 07:40 | 375 | 2 | 1 | No removal notice visible |
+| r/SeraphineMains | 07:40 | 2.9K | 0 | 16 | No removal notice visible |
+| r/SideProject | 07:41 | 162 | 1 | 0 | No removal notice visible |
+| r/sideprojects | 07:41 | 38 | 1 | 0 | No removal notice visible |
+
+The five later captures total ~6,875 post views, excluding the earlier r/leagueoflegends snapshot. These figures are displayed engagement counts, not unique readers. The 2021 artwork and 2026 project post were published in different communities.
+
+Source: investigator-supplied captures 1000297348.png and 1000297458.png–1000297466.png. Original captures are not published in this section.
+
+[Moderation event log](/OSINT/reddit-moderation/moderation-event-log.md) · [Original Riot lore](/seraphine-lore/) · [Original DreamSONG](/skarner-dreamsong/).
+
 ## Related evidence
 
 [First lore-related Reddit share — the revived Seraphine controversy](/seraphine-hate-train-revived/) preserves the original post title, engagement snapshot and subsequent link to the Brackern research.

@@ -13,7 +13,7 @@ If the original Brackern controversy is genuinely about the exploitation of sent
 
 **A moral standard is only useful if it survives being applied to another character.**
 
-This comparison examines the consistency of arguments about fictional conduct. It is not a demand that players dislike particular champions, nor a ranking of the morality of their fans. Enjoying a villain is not an endorsement of villainy. The same freedom to enjoy a fictional character belongs to Seraphine players.
+Enjoying a villain is not an endorsement of villainy. The same freedom to enjoy a fictional character belongs to Seraphine players.
 
 ## Camille and Clan Ferros: follow the historical source
 
@@ -104,4 +104,4 @@ The primary sources demonstrate why context, agency and motivation matter. Criti
 - [Seraphine misogyny](/seraphine-misogyny/)
 - [Seraphine parasocial hatred](/seraphine-parasocial-hatred/)
 
-**Research scope:** Official Riot biographies, champion profiles and the 2023 development update were checked on 12 December 2026, along with the contemporary archive. No comparative population survey or champion-specific harassment-rate analysis was conducted for this article.
+**Sources checked on 12 December 2026:** Riot biographies, champion profiles, the 2023 development update and the contemporary archive.

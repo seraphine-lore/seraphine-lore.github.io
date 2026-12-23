@@ -28,7 +28,7 @@ test('every registered influencer video and consolidated creator has exactly one
   assert.equal(researchHeroSubtitle('/seraphine-guide/'), undefined);
 });
 
-test('subtitles foreground the distinct source findings, quotations and attributed judgement', () => {
+test('subtitles foreground the distinct source findings, quotations and direct findings', () => {
   for (const [slug, phrases] of Object.entries({
     'seraphine-skooch': ['MILKED HER FOR EVERY SINGLE VIEW', '14 November 2020', 'FOUR VIDEOS'],
     'skooch-how-seraphine-got-worse': ['06:41–06:58', '12 October', 'EMPATHY, SONG'],
@@ -47,10 +47,10 @@ test('subtitles foreground the distinct source findings, quotations and attribut
     'tbskyen-seraphines-lore-makes-her-toothless-part-2': ['HOPING TO HEAL THE CITY SHE LOVES', '00:26–00:31', 'SAME DAY'],
     'tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3': ['00:27', 'SAME-DAY TRILOGY'],
     'seraphine-nickyboi': ['CYCLE OF HATE', 'I HELPED ENCOURAGED', '6 January 2022'],
-    'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends': ['10:07', 'NARCISSISTIC, SELFISH SOCIOPATH', 'EMPATHY', "The CTO's judgement"],
+    'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends': ['10:07', 'NARCISSISTIC, SELFISH SOCIOPATH', 'EMPATHY', 'CHERRY-PICKING'],
     'seraphine-proguides': ['challenged the Sona-copy bandwagon', 'SAME article', 'constructive criticism'],
     'proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends': ['08:01–08:17', '10:04–10:36', '12:41–13:14', 'Fairer coverage'],
-    'craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong': ['15:29–15:35', '20:17–20:26', 'I DESPISE THE HATRED', "The CTO's judgement"],
+    'craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong': ['15:29–15:35', '20:17–20:26', 'I DESPISE THE HATRED', 'deficient primary-source verification'],
   })) for (const phrase of phrases) assert.ok(influencerHeroSubtitles[slug].includes(phrase), slug + ': ' + phrase);
 });
 

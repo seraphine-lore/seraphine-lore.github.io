@@ -5,7 +5,7 @@ h1: "Seraphine League of Legends — Original Lore, Controversy and the Evidence
 description: "Discover Seraphine's original League of Legends lore: Riot's 12 October 2020 developer article, Skarner, Brackern, DreamSONG, ELEGY, biography revisions and misinformation."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #operation-nightmareELEGY**
+**HUNTtheTRUTH · #JusticeForSkarnerPhine**
 
 ## Who is Seraphine in League of Legends?
 

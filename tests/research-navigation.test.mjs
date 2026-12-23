@@ -48,7 +48,7 @@ test('human impact first, without accordions, scripts or new tabs', () => {
 test('notice is explicitly project-labelled and avoids the redundant legal footer', () => {
   const notice = read('src/components/InvestigationUpdate.astro');
   assert.match(notice, /PROJECT RED NOTICE/);
-  assert.match(notice, /INTELLIGENCE SHARED WITH THE IPI/);
+  assert.doesNotMatch(notice, /INTELLIGENCE SHARED WITH THE IPI/);
   assert.doesNotMatch(notice, /Project editorial alert|Not an official legal notice/);
 });
 

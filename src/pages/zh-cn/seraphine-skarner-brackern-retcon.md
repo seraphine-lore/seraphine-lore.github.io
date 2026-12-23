@@ -5,7 +5,7 @@ description: "考察 2020 年 #JusticeForSkarner 争议、Jeevun Sidhu 对萨勒
 original: "/seraphine-skarner-brackern-retcon/"
 ---
 
-本文为站内英文研究文章的简体中文译文。原始资料链接、日期、时间戳及关键英文引文予以保留；中文引文仅供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-skarner-brackern-retcon/)。
 
 2020 年反对浪潮中，#JusticeForSkarner 标签广泛出现，尽管《英雄联盟》官方网站已于 10 月 12 日记载萨勒芬妮与斯卡纳家人的直接联系。本调查审查的创作者指控遗漏了文章关于共情与壳人族歌声的解释。Jeevun Sidhu 于 10 月 29 日确认，她会尝试让壳人族的声音被听见；Riot 后来的斯卡纳设定改写则移除了原始水晶故事线。
 

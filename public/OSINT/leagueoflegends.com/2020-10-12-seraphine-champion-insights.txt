@@ -1,0 +1,140 @@
+# *Champion Insights: Seraphine*
+
+Runeterra’s premier idol.
+
+[Dev](https://www.leagueoflegends.com/en-gb/news/dev/)
+
+Riot Cashmiir
+
+12/10/2020
+
+Seraphine’s a one-of-a-kind champ. She’s got [social media accounts](https://twitter.com/seradotwav), takes selfies with her cat, and is collaborating with[ global pop group K/DA](https://euw.leagueoflegends.com/en-gb/event/kda-official-fan-club/). Except... that’s not the Seraphine we’re here to talk about.
+
+
+
+The Seraphine we all watched go from bedroom artist to international pop sensation isn’t exactly the same one you’ll see on the Rift. She’s not “the K/DA” champion—that’s her real-world persona. Seraphine’s a Piltovan pop star who wants to connect with everyone around her. She’s sensitive, tenacious, and supportive. And she wants you to be her biggest fan.
+
+
+
+But that doesn’t explain how we got to this Seraphine. How did she become a Runeterran singing sensation? Who is she really? And how in the world do we have a pop star in League?
+
+## A Piltovan Pop Star
+
+The term “pop star” probably brings up images of huge cultural icons with backup dancers, lights, and packed stadiums. So how does that fit in Runeterra, a world where people use swords, shields, and the occasional [semi-internal-magazine handgun?](https://euw.leagueoflegends.com/en-gb/news/dev/champion-insights-samira/)
+
+
+
+“There’s a pretty wide variety of technology available in Runeterra, so we had a few options to explore for Seraphine,” says narrative writer Rayla “Jellbug” Heide. “But the first pitch in my head was that she was a singer from Piltover and Zaun. Zaun in particular is a somber place with dark characters, and we hadn’t really had a chance to explore the creative and positive elements of that region, which I thought could be really exciting.”
+
+
+
+Piltover and Zaun are the hub of technological advancement in Runeterra. We’ve met the inventors, scientists, and... mad scientists of these twin cities. But what about the artists? The musicians? We know who fuels Piltover and Zaun’s inquisitive minds, but who nourishes their spirits?
+
+[01_Seraphine_Concept.jpg](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/72898503bb121989a9d829b7e230539a27a1f580-800x577.jpg)
+
+“It was logical that Seraphine come from Piltover and Zaun because the level of technology makes them feel semi-related to the real world,” says concept artist Anna “Newmilky” Nikonova. “Pop stars feel more like a modern phenomenon to me. I kept thinking of her taking a selfie and it was really hard to imagine how she’d fit into Runeterra organically. I needed to make sure it felt like Seraphine—and her music—was born in Piltover and Zaun; that it evolved there, and she became their pop star. So I needed to understand the type of technology she’d be able to use to make sure it didn’t feel too real-world.”
+
+[02_Seraphine_Spread.jpg](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2961034f9080065a95ea485347cdca73acb6ff49-1475x700.jpg)
+
+Hextech has been a staple in Piltover and Zaun for a while. It powers the heart of the region’s inventions (and ol’ scissor legs’ Camille’s heart), and it enables some level of modernity. It’s how Seraphine uses her mic, how she performs for the masses. It’s also how the team ensured she had a unique silhouette.
+
+[03_Seraphine_Stage.jpg](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/878fc120d7321fe91f58f00566346677e8861211-1385x700.jpg)
+
+“At first Seraphine just flew around with her mic and some visual effects. But we encountered a problem we run into a lot, which is making sure new champs look as physically different as possible from other champs,” Newmilky explains. “Then we came up with the idea of the platform, which was really cool. The animators could make her dance and do fun cast animations because she doesn’t have to keep her feet on the ground.”
+
+
+
+Venue: Check. Stage prep: Check. Technology: Check. Now it was time to add some lyrics to her story.
+
+## Sing Your Soul’s Song
+
+“I really wanted Seraphine to be deeply empathetic,” shares Jellbug. “From the beginning, we were trying to figure out a way for her to be unique in the League roster and also as a performer. Pop stars tend to be larger-than-life and unapproachable. But we didn’t want that for Seraphine. So we decided to amplify her empathy and make it so she could feel other people’s emotions in the form of music.”
+
+
+
+Not only can Seraphine hear the emotions of the people around her, she can hear them from another source as well.
+
+[04_Seraphine_3.jpg](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f3898be0bd03707fdb6fa512e00539778468520b-1095x600.jpg)
+
+“Most Piltovans are unaware, but hextech relies on crystals that have brackern souls (read: Skarner’s family) within them,” says narrative writer Daniel “Istogaiden” Couts. “There are some heavy implications to this, but Seraphine's the first person who can **hear&#x20;**&#x74;he brackern in these crystals. Song is important to the brackern, and that song continues from their crystals. She connects with one in particular, losing herself in its song and, in the process, learning to handle her power.”
+
+
+
+Seraphine spent her life surrounded by a constant barrage of songs from both the citizens of Piltover and Zaun, and from the souls trapped around her. She may not be able to save them, but that doesn’t mean she doesn’t care for them—or for her fellow citizens.
+
+
+
+She wants to connect with others and elevate them so deeply, so she learns to do it the only way she knows how: music. She takes the deluge of song—both tormented and joyous—and turns it into something meaningful, something beautiful, something that makes sense to her, and gives it back to everyone around her.\
+
+
+[05_Seraphine\_.jpg](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/c45be9a058b4f081f16ee1b55a617be0892fc77d-1135x667.jpg)
+
+“There’s a magical moment when you’re in a crowd at a concert and you lock eyes with the singer... It feels so rapturous, like they’re singing just to you. It’s something I thought about a lot because Serapine literally does that,” says Istogaiden. “She can hear your soul’s song and sing it back to you in a way that other artists can’t. It’s something really beautiful.”
+
+## Music in Action
+
+All of this talk about emotions and music is good in theory, but let’s not forget that League’s a game. She may be bringing people together in Runeterra, but how can the power of music unite your Challenjour teammates on the Rift?
+
+
+
+“I was working on Seraphine at a time where I thought everyone hated each other when they played League,” recalls senior games designer Jeevun “Jag” Sidhu. “It seemed like people resented that League was a team game. I’d see posts on social media from players who hated having to play with their teammates. I really wanted Seraphine’s design to almost try to tackle that problem. I really wanted players who played Seraphine, or played *with* Seraphine, to remember that team games are fun and that everyone likes playing with friends.”
+
+[06_Seraphine_5.jpg](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/95c2bcb9b3412f7d271616cedf6621bc00f1f305-871x600.jpg)
+
+Seraphine’s kit encourages players to group up around Seraphine and play together. Her passive modifies her basic spells, providing increased damage, unique buffs, and the occasional heal. And it only gets better as more people join her entourage.
+
+
+
+“I wanted Seraphine’s abilities to feel like a way she could share the stage, and her W, Surround Sound, does that perfectly. It’s an AoE movement speed buff and shield, but when paired with her passive it changes entirely,” Jag explains. “If Seraphine already has a shield on her, then she heals herself and her allies... and they’ll heal themselves and each other. So that means the more people you have in the spell, the more benefit everyone gets.”
+
+
+
+But that’s not the only way Seraphine encourages her teammates. Her ultimate, Encore, gives her the chance to hype up her allies *and* grants her a moment to be performative.
+
+[07_Seraphine_9.jpg](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dcd42d9d7958e864a9ac89ee9e388d8477c4c372-806x700.jpg)
+
+“Mages are fun to design because their ults get to be really flashy—think Karthus or Orianna ult—and since Seraphine is a pop star, hers needed to be even more of a big moment,” says Jag. “She takes this big breath, sings out a really loud high note, and shoots out an AoE charm. Enemies take damage and walk towards her, but the cool thing about this spell is that it extends any time it hits a champion—even allies.”
+
+
+
+There’s a moment in every engage champ’s life when they Zenith Blade in too deep or go for that perfect “my mind’s telling me no, but my body’s telling me yeah” Lee Sin dash, only to realize their team can’t catch up. But that won’t be the case with Seraphine on your team. She lives for the moment when she takes center stage, hits her high note, and sends her ult through that “too deep” teammate to land the perfect five-person charm. It’s the ultimate moment of cooperation and teamwork. It’s Seraphine’s perfect show.\
+
+
+[08_SeraphineCloseup.jpg](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/87c4c962126791ccae2c9a58c4a1d9b8c1ed65e2-889x500.jpg)
+
+With her supportive gameplay locked, all that was left was to give this pop star some tunes.
+
+00:02
+
+“I previously worked on the True Damage Ekko skin, so I was pretty familiar with musical champions, but that didn’t mean Seraphine was any less challenging,” shares sound designer Jayvon “Riot Jirsan” Rymer. “Because she’s a singer, I wanted the music element to come from her voice. The Riot Voices team, which handles VO recording, got me some vocal riffs and melodies from Seraphine’s voice actor to use in her sound effects.”\
+
+
+00:05
+
+Riot Jirsan went full producer on Seraphine's raw vocal clips, using a variety of plugins to edit the recordings into the base building blocks of her sound effects. Then, to give players even more incentive to group around Seraphine, Riot Jirsan created a music system so players know when they’re in range to get maximum benefits.
+
+[iframe](https://www.youtube.com/embed/sVkjY2cv7xc?rel=0)
+
+## An Encore Performance
+
+Seraphine sings to the soul, and she only wants one thing (and it’s adorable):
+
+
+
+“Seraphine just wants everyone to know that she loves them,” Newmilky smiles.
+
+
+
+“Weird,” Istogaiden adds. “I was thinking that, too.”
+
+
+
+“Same!” Jellbug laughs.
+
+
+
+“So was I,” says Jag. “I guess that means we’re her first fans.”
+
+
+
+[https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine)

@@ -46,7 +46,7 @@ The original Camille biography identifies the historical economic beneficiaries 
 
 ## NUCLEAR JUDGEMENT — authority is not factual accuracy
 
-The CTO's judgement is that this is a further example of the same structural problem documented throughout the six-year investigation: an established publication can repeat an incomplete narrative originating in community sources, whilst an attempt to add corrective context encounters an automated publishing obstacle.
+This is a further example of the same structural problem documented throughout the six-year investigation: an established publication can repeat an incomplete narrative originating in community sources, whilst an attempt to add corrective context encounters an automated publishing obstacle.
 
 Wikipedia's own [reliable sources guidance](https://en.wikipedia.org/wiki/Wikipedia:Reliable_sources#Editorial_and_opinion_commentary) distinguishes factual reporting from attributed commentary. It does not guarantee that every claim published by an established outlet is accurate. The appropriate comparison is between the actual statements and their original evidence.
 

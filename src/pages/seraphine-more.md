@@ -56,7 +56,7 @@ Her earlier [Childhood Dreams cover](/seraphine-childhood-dreams/) establishes t
 
 ## The CTO's personal interpretation — perseverance and integrity
 
-In the existing [CTO statement on MORE](/cto-legal-statement/#more-integrity-heading), Zero describes the recording as **“My ENTJ theme song.”** His account emphasises perseverance, remembering the journey and continuing forward without giving up. The personal reading is about what the music represents to him; it is not a claim about the songwriters' private intentions.
+In the existing [CTO statement on MORE](/cto-legal-statement/#more-integrity-heading), Zero describes the recording as **“My ENTJ theme song.”** His account emphasises perseverance, remembering the journey and continuing forward without giving up.
 
 **INTEGRITY ABOVE ALL.** Musical appreciation is a valid part of this investigation in its own right. A SONG can express values that resonate with its audience without needing to be literal biography or a statement of fictional canon.
 

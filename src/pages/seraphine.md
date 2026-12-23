@@ -55,7 +55,7 @@ Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news
 
 The original biography followed on 13 October. The short story *Standing Room Only*, written by Daniel Couts and published on 29 October, explores her vulnerability, her attempts to understand individuals within a divided audience and her relationship with her crystal. Together these sources establish much more than the image of a successful pop star.
 
-**Read the original sources:** [Original Seraphine lore](/seraphine-original-lore/) · [Champion biography](/seraphine-champion-biography/) · [Champion Insights examination](/seraphine-champion-insights/) · [Standing Room Only](/seraphine-standing-room-only/) · [Historical primary-source archive](/primary-source-archive/).
+**Read the original sources:** [Seraphine Lore](/seraphine-lore/) · [Original Seraphine lore](/seraphine-original-lore/) · [Champion biography](/seraphine-champion-biography/) · [Champion Insights examination](/seraphine-champion-insights/) · [Standing Room Only](/seraphine-standing-room-only/) · [Historical primary-source archive](/primary-source-archive/).
 
 ## Personality, empathy and musical identity
 
@@ -213,6 +213,6 @@ For more direct answers, visit the [Seraphine FAQ](/seraphine-faq/) and [Seraphi
 - [SERAPHINE LORE source register](/sources/)
 - [All research articles](/research/)
 
-Seraphine, League of Legends, K/DA, artwork, recordings and related game materials belong to Riot Games or their respective rights holders. SERAPHINE LORE is an independent research and fan resource, not an official Riot Games publication. The historical source record is distinguished from later game and narrative updates.
+Seraphine, League of Legends, K/DA, artwork, recordings and related game materials belong to Riot Games or their respective rights holders.
 
 **INTEGRITY ABOVE ALL.**

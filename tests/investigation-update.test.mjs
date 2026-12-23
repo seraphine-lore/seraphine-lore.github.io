@@ -12,23 +12,22 @@ test('all document layouts place the recommended background context first, befor
 });
 test('update links to an existing evidence anchor and uses a timestamp', () => {
   const banner = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8');
-  const page = readFileSync(new URL('../src/pages/operation-dreamsong.astro', import.meta.url), 'utf8');
-  assert.ok(banner.includes('operation-dreamsong/#reddit-moderation-and-engagement-2026-12-03'));
+  const page = readFileSync(new URL('../src/pages/seraphine-reddit-censorship.md', import.meta.url), 'utf8');
+  assert.ok(banner.includes('seraphine-reddit-censorship/#reddit-moderation-and-engagement-2026-12-03'));
   assert.ok(page.includes('id="reddit-moderation-and-engagement-2026-12-03"'));
   // Internal evidence navigation should remain in the current tab.
   assert.match(banner, /<a href=\{url\}\s+target="_self"\s+rel="noopener noreferrer">/);
   assert.ok(banner.includes('2026-12-03T07:40:00+07:00'));
 });
 
-test('archived red notice preserves its original recipient and dated development handover', () => {
+test('website retains archived red notice; README excludes hidden content', () => {
   const banner = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8');
   const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
-  for (const source of [banner, readme]) {
-    assert.match(source, /RED NOTICE — FAO: ASHA SHARMA/);
-    assert.doesNotMatch(source, /RED NOTICE[^\n]*ELON MUSK/);
-    assert.match(source, /CTO — POST-HOSPITALISATION RECOVERY/);
-    assert.match(source, /Scentaraphine, his wife/);
-  }
+  assert.match(banner, /RED NOTICE — FAO: ASHA SHARMA/);
+  assert.doesNotMatch(banner, /RED NOTICE[^\n]*ELON MUSK/);
+  assert.match(banner, /CTO — POST-HOSPITALISATION RECOVERY/);
+  assert.match(banner, /Scentaraphine, his wife/);
+  assert.doesNotMatch(readme, /<!--|-->|CTO STATUS: 1 HP|ENDGAME — X months/);
   assert.match(banner, /datetime="2026-12-13"/);
   assert.match(banner, /datetime="2026-12-14"/);
 });
@@ -60,17 +59,31 @@ test('technical SEO context and original MGS2 viewing share a collapsed toggle; 
 test('README establishes background before the problem statement and preserves evidence-led CTO and CPO sections', () => {
   const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
   const visible = source.replace(/<!--[\s\S]*?-->/g, '');
+  const technical = readFileSync(new URL('../README-TECHNICAL.md', import.meta.url), 'utf8');
   const headings = [...visible.matchAll(/^## (.+)$/gm)].map(match => match[1]);
   const background = headings.indexOf('Background Context');
   const context = headings.indexOf('UNDERSTANDING THE CONTROVERSY');
   const comparison = headings.indexOf('MISOGYNY — THE DISPROPORTIONATE HOSTILITY');
   assert.ok(context >= 0 && comparison > context && background > comparison, 'Explain the controversy before the comparison and detailed background');
   assert.deepEqual(headings.slice(background, background + 6), ['Background Context', 'Problem Statement', 'NPO Objective', 'Investigation Overview', 'Business Context and Impact', 'Research Scope and Methodology']);
-  for (const section of ['CTO Breakthroughs', 'CTO Recommendations', 'CPO Review and Reader Advisory', 'Acceptance Criteria', 'Factually Recorded Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
-  for (const fact of ['144', '181 JavaScript', '232 canonical', '£362.91', 'CTO BREAKTHROUGH', 'CTO RECOMMENDATION', 'CPO REVIEW', 'COMPLICITY SAFETY ACT']) assert.ok(visible.includes(fact), fact);
+  for (const section of ['CTO Breakthroughs', 'CPO Review and Reader Advisory', 'Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
+  for (const fact of ['144', '£362.91', 'CTO BREAKTHROUGH', 'CPO REVIEW', 'COMPLICITY SAFETY ACT']) assert.ok(visible.includes(fact), fact);
+  assert.ok(visible.includes('**CPO REVIEW — estimated minimum reading and review time: 8+ hours.**'));
+  const integrity = JSON.parse(readFileSync(new URL('../public/OSINT/integrity/manifest.json', import.meta.url), 'utf8'));
+  assert.ok(!Object.hasOwn(integrity, 'time_estimate'));
   assert.doesNotMatch(visible, /\*\*RED NOTICE — FAO: ASHA SHARMA|CTO STATUS: 1 HP|ENDGAME — X months|TE: 1 HR|!\[INVESTIGATION UPDATE/);
   assert.equal((visible.match(/m\.youtube\.com\/watch\?v=jIYBod0ge3Y/g) || []).length, 1);
-  assert.match(visible, /Primary Acceptance Criterion \(UX\)/);
+  assert.match(visible, /\[Technical documentation\]\(README-TECHNICAL\.md\)/);
+  assert.match(technical, /Primary Acceptance Criterion \(UX\)/);
+  for (const section of ['Product Delivery Framework', 'Acceptance Criteria', 'Definition of Done', 'Technical Architecture', 'Release and Engineering Metrics']) {
+    assert.ok(!headings.includes(section), section);
+    assert.ok(technical.includes('## ' + section), section);
+  }
+  for (const source of [visible, technical]) assert.doesNotMatch(source, /<!--|-->|^## Delivery Status and Outstanding Work|^### Restore a backup/m);
+  assert.match(visible, /Seraphine's song \[\*Made Me This Way\*\]\(https:\/\/www\.youtube\.com\/watch\?v=wkFGt-66oeY\)/);
+  assert.doesNotMatch(visible, /^## (?:CTO Recommendations|Public Correspondence|Factually Recorded Search Rankings)$/m);
+  assert.ok(visible.indexOf('technology-59809774') > 0 && visible.indexOf('technology-59809774') < visible.indexOf('## UNDERSTANDING THE CONTROVERSY'));
+  assert.equal((visible.match(/technology-59809774/g) ?? []).length, 1);
 });
 
 test('README establishes the original narrative and evidence before the NightmareELEGY meta-satire', () => {

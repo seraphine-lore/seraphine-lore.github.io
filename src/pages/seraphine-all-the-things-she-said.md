@@ -39,8 +39,6 @@ The SONG concerns a girl drawn to another girl while struggling with intrusive t
 | Acceptance | The narrator wants space to experience her feelings without condemnation. |
 | Solidarity | The SONG can resonate with listeners who have experienced exclusion. |
 
-This is a reading of the composition, not a claim about the private lives of the performers. No lyrics are reproduced here.
-
 ## LGBT representation — evidence, not stereotypes
 
 The choice of this SONG is relevant to Seraphine's representation. In [lead writer Bethany Higa's account of the campaign](https://www.bethanyhiga.com/marketing/seradotwav), she identifies women, LGBTQ+ people and the second-generation Asian diaspora among the audiences she wanted to reach. The creative foundation she describes is empathy, kindness and solidarity. This is direct testimony about the campaign's aims.
@@ -59,7 +57,7 @@ The [Childhood Dreams artwork](/images/seraphine-childhood-dreams.jpg) depicts S
 
 Contrast that musical identity with the [June 2021 community artwork depicting her fictional body being dismembered](/seraphine-is-so-pretty/) and the [2026 It That Sings custom skin](/seraphine-it-that-sings-skarner-custom-skin/), whose creator acknowledged the earlier artwork as a reference. The investigation preserves the [original evidence register](/OSINT/community-culture/manifest.json) without embedding disturbing images on this SONG page.
 
-**COMMUNITY MISOGYNY · PARASOCIAL HATRED · SEXUAL HARASSMENT OF PLAYERS · MINORS SAFEGUARDING.** The community evidence extends beyond criticism of a fictional character. It includes documented sexual harassment and discriminatory abuse directed towards real players. Young fans and LGBT players deserve to enjoy the music and the game without being treated as targets for humiliation. The evidence of fictional dismemberment and evidence of real-player abuse are distinct; their relevance here is the shared community context, not a claim that any one SONG caused the abuse.
+**COMMUNITY MISOGYNY · PARASOCIAL HATRED · SEXUAL HARASSMENT OF PLAYERS · MINORS SAFEGUARDING.** The community evidence extends beyond criticism of a fictional character. It includes documented sexual harassment and discriminatory abuse directed towards real players. Young fans and LGBT players deserve to enjoy the music and the game without being treated as targets for humiliation.
 
 See [player harassment research](/seraphine-player-harassment/), [community MISOGYNY](/seraphine-misogyny/), [parasocial hatred](/seraphine-parasocial-hatred/) and [MINORS safeguarding](/seraphine-child-safeguarding/). The [Press briefing](/press/) brings these findings together for journalists. The [Fact Check](/seraphine-fact-check/) addresses the separate question of FALSE NARRATIVES, influencer cherry-picking and attention farming.
 

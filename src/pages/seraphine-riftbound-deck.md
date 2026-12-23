@@ -11,7 +11,7 @@ description: "The complete official Seraphine Showdown Deck for Riftbound Radian
 
 Seraphine's Radiance preconstructed deck rewards building a group of allies, coordinating their actions and converting that teamwork into spell efficiency. It was released on 23 October 2026 as part of the Seraphine versus Evelynn Showdown Decks product.
 
-This guide begins with Riot's exact published list, then explains how to play it and how to experiment with upgrades. For the character, card artwork references and individual core cards, see [Seraphine Riftbound](/seraphine-riftbound/).
+For the character, card artwork references and individual core cards, see [Seraphine Riftbound](/seraphine-riftbound/).
 
 ## Official 40-card decklist
 
@@ -126,4 +126,4 @@ The deck gives Seraphine an identity built around collective action: the other u
 
 Related reading: [Seraphine Riftbound](/seraphine-riftbound/) · [Original DreamSONG narrative](/seraphine-helped-brackern-skarner/) · [Primary-source archive](/primary-source-archive/).
 
-Decklist and rules references reviewed 11 December 2026. This is an independent fan guide, not an official Riot publication. Upgrade trials have not been playtested by the project.
+Decklist and rules references reviewed 11 December 2026. Upgrade trials have not been playtested by the project.

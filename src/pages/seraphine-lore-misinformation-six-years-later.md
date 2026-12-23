@@ -16,7 +16,7 @@ Skarner's [2016 DreamSONG](/skarner-dreamsong/) establishes the struggle to comm
 
 ## 2021 — incomplete comparisons and hostility
 
-The [27 January 2021 TBSkyen review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) directly compares three of six biography revisions. The omitted changes concern the ELEGY, hearing the crystal and everyone deserving to be heard. His [18 June trilogy](/seraphine-tbskyen/) acknowledges hostility and Seraphine's altruistic motivation while repeating the career-exploitation interpretation. Part 3 shows official concept artwork without the associated developer narrative explanation.
+The [27 January 2021 TBSkyen review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) directly compares three of six biography revisions. The omitted changes concern the ELEGY, hearing the crystal and everyone deserving to be heard. His [18 June trilogy](/seraphine-tbskyen/) acknowledges hostility and Seraphine's altruistic motivation while repeating the career-exploitation accusation. Part 3 shows official concept artwork without the associated developer narrative explanation.
 
 ## 11 October 2026 — the “Academic Retrospective”
 
@@ -42,6 +42,6 @@ A comment repeating the false accusation that Seraphine killed Skarner's family 
 
 **SIX YEARS LATER.** Riot's original sources identify the human crystal thieves and Clan Ferros's historical exploitation of the Brackern. Yet an accusation that Seraphine killed Skarner's family received 544 likes beneath a fair retelling of her lore. The October retrospective repeated the personal-gain narrative; the Ares lore claim reached 263,300 views against 31 views for the investigator's offer of five original sources.
 
-**CTO JUDGEMENT — CONFIRMATION BIAS, BANDWAGON FARMING AND PARASOCIAL HATRED.** The continued circulation of these false claims, alongside the return of horror imagery and documented player harassment, is the problem this investigation confronts. **TRUTH >>>>>> ENGAGEMENT.**
+**CONFIRMATION BIAS, BANDWAGON FARMING AND PARASOCIAL HATRED.** The continued circulation of these false claims, alongside the return of horror imagery and documented player harassment, is the problem this investigation confronts. **TRUTH >>>>>> ENGAGEMENT.**
 
 [Full investigation](/seraphine-lore-misinformation-investigation/) · [Misinformation analysis](/seraphine-misinformation/) · [AI source provenance](/seraphine-ai-misinformation/) · [Primary-source archive](/primary-source-archive/) · [Investigation timeline](/seraphine-investigation-timeline/).

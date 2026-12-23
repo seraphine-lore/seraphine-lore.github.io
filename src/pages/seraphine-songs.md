@@ -86,7 +86,7 @@ The fictional singer is explicitly presented as a child with a guitar in the [Ch
 
 Compare those musical origins with the [June 2021 community horror artwork](/seraphine-is-so-pretty/), which depicts her body being dismembered, and the [November 2026 It That Sings custom skin](/seraphine-it-that-sings-skarner-custom-skin/), whose creator explicitly acknowledged the earlier image as a main reference. The original thread's punitive comments and 29.2K recorded Reddit score make this contrast relevant to the investigation of normalised parasocial hatred. The disturbing exhibits are retained in the [evidence register](/OSINT/community-culture/manifest.json), rather than displayed here.
 
-**COMMUNITY MISOGYNY · SEXUAL HARASSMENT OF PLAYERS · MINORS SAFEGUARDING.** The concern extends beyond a fictional character to real players and young fans who may encounter sexualised insults, discriminatory abuse and disturbing imagery. See [player harassment and independent research](/seraphine-player-harassment/), [parasocial hatred](/seraphine-parasocial-hatred/), [misogyny](/seraphine-misogyny/) and [child safeguarding](/seraphine-child-safeguarding/). The fictional imagery and real-player evidence are distinct; the documented connection is the community context, not a claim that listening to music causes abuse.
+**COMMUNITY MISOGYNY · SEXUAL HARASSMENT OF PLAYERS · MINORS SAFEGUARDING.** The concern extends beyond a fictional character to real players and young fans who may encounter sexualised insults, discriminatory abuse and disturbing imagery. See [player harassment and independent research](/seraphine-player-harassment/), [parasocial hatred](/seraphine-parasocial-hatred/), [misogyny](/seraphine-misogyny/) and [child safeguarding](/seraphine-child-safeguarding/).
 
 ## Childhood Dreams
 
@@ -156,7 +156,7 @@ Use the official music video descriptions and licensed music listings for lyrics
 
 ## Ownership and sources
 
-Seraphine, K/DA, the original songs, recordings, artwork and related materials belong to Riot Games or their respective rights holders. This independent research project claims no ownership of those works and is not endorsed by Riot. No music files or complete lyrics are redistributed here.
+Seraphine, K/DA, the original songs, recordings, artwork and related materials belong to Riot Games or their respective rights holders.
 
 **Source review: 12 and 20 December 2026.** The distributed release listings, official music video credits, Riot's publication index and existing research were checked. Earlier individual SoundCloud posting timestamps and a comprehensive inventory of live or alternate recordings have not been independently established in this guide.
 

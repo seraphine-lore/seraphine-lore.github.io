@@ -11,7 +11,7 @@ description: "Trace the Seraphine hate train from 2020 to 2026: influencer ampli
 
 Seraphine's October 2020 introduction to League of Legends brought together several distinct controversies: Riot's marketing and monetisation, the design and gameplay of a new champion, and the implications of the original Hextech narrative. Those are legitimate subjects for criticism. The Seraphine hate train describes a different phenomenon: the repeated circulation of hostile interpretations, the persistence of punitive imagery and the extension of hostility towards real players.
 
-There is no single explanation for why every critic dislikes Seraphine. The evidence does, however, allow us to examine how particular claims were amplified and how the original source context could be lost in the process. This article traces those mechanisms rather than treating everyone who dislikes a champion as part of one organised group.
+The chronology below traces how repeated lore claims, selective source coverage and influencer recommendations amplified the original controversy.
 
 **An accusation does not become canon because it has become a familiar joke.**
 
@@ -86,7 +86,7 @@ Criticism of game design is not abuse. Criticism of a character's fictional acti
 
 An online shorthand can survive even when its historical source is no longer consulted. The [Claude evidence index](/seraphine-claude/) and [Gemini evidence index](/seraphine-gemini/) preserve dated generated answers, challenges and subsequent corrections. The models themselves describe secondary narratives as contributing to their initial framing; those explanations are generated statements rather than independently verified descriptions of training data.
 
-On 6 December 2026 a captured AI Overview explicitly corrected the claim that Seraphine killed Skarner or his species. See the [dated search record](/OSINT/seo/2026-12-06-google-search-correction.md). This is a documented corrective result, not a guarantee of how every future answer will be generated. The same source standard should apply to an AI answer as to an influencer video.
+On 6 December 2026 a captured AI Overview explicitly corrected the claim that Seraphine killed Skarner or his species. See the [dated search record](/OSINT/seo/2026-12-06-google-search-correction.md).
 
 ## 6. How to challenge a popular claim without creating another hate train
 
@@ -119,7 +119,7 @@ The archive documents renewed controversy and recurring imagery in 2026. It cann
 
 [Seraphine parasocial hatred](/seraphine-parasocial-hatred/) · [Seraphine double standards](/seraphine-double-standards/) · [Seraphine harassment](/seraphine-harassment/) · [Seraphine SEO](/seraphine-seo/) · [Primary-source archive](/primary-source-archive/).
 
-**Research scope:** This synthesis uses the existing dated repository evidence and case studies. No new audience survey, platform analytics, screenshots or external source retrieval were performed for this article. Recorded figures refer to the original captures.
+**Sources:** Dated repository evidence, case studies and original engagement captures.
 
 For the dated evidence from 2016 to December 2026, see the [Seraphine Investigation Timeline](/seraphine-investigation-timeline/).
 

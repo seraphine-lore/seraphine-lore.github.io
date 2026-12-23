@@ -59,4 +59,4 @@ The official Radiance product includes a preconstructed Seraphine deck with her 
 - [Seraphine and the Brackern — DreamSONG](/seraphine-helped-brackern-skarner/)
 - [Primary-source archive](/primary-source-archive/)
 
-Card information reviewed 11 December 2026. This is an independent fan and research resource, not an official Riot Games publication.
+Card information reviewed 11 December 2026.

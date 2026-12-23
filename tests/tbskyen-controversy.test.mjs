@@ -14,7 +14,8 @@ test('TBSkyen controversy preserves the original Patreon correspondence and publ
   assert.ok(page.includes('This account has blocked you.'));
   assert.ok(page.includes('I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.'));
   assert.ok(page.includes('4 November 2026'));
-  assert.ok(page.includes('My judgement as CTO'));
+  assert.ok(page.includes('I believe his reaction to my polite investigative outreach'));
+  assert.doesNotMatch(page, /My judgement as CTO/);
   assert.ok(page.includes('share his side of the story'));
   assert.ok(original.includes('id="tbskyen-patreon-outreach"'));
   assert.ok(original.includes('](/tbskyen-controversy/)'));

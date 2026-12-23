@@ -5,7 +5,7 @@ description: "Riot 于 2020 年 10 月 12 日发布的 Champion Insights: Seraph
 original: "/seraphine-champion-insights/"
 ---
 
-本文为站内英文研究文章的简体中文译文。原始资料链接、日期、时间戳及关键英文引文予以保留；中文引文仅供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-champion-insights/)。
 
 Riot 于 2020 年 10 月 12 日在《英雄联盟》官方网站发布了《Champion Insights: Seraphine》，早于原始传记和英雄正式上线。文章确立了她的共情能力、与壳人族歌声的关系以及合作型技能设计。本调查认为，这与她明知而利用壳人族追求个人名声的指控相矛盾。
 

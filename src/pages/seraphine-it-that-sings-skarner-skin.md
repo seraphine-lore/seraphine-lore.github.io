@@ -50,7 +50,7 @@ The creator chose to draw on the 2021 artwork. The creator chose to carry that c
 
 - **Narrative depth:** A shocking silhouette does not communicate the original Brackern tragedy or develop Skarner's character.
 - **Originality:** Acknowledging an existing concept is proper attribution, but it does not make the borrowed premise more insightful.
-- **Thematic coherence:** In the CTO's judgement, turning the empathetic songstress into an element of horror is a reductive treatment of the very relationship the original narrative made interesting.
+- **Thematic coherence:** Turning the empathetic songstress into an element of horror is a reductive treatment of the very relationship the original narrative made interesting.
 - **Community responsibility:** Artists and distributors can consider the context in which imagery is received, particularly where a controversy has also generated abuse of real players.
 
 Halloween explains the horror aesthetic. It does not exempt the creative decision from criticism. Nor does technical competence transform an aesthetically disturbing and narratively disappointing concept into a thoughtful tribute.

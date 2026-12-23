@@ -171,4 +171,4 @@ The [Seraphine League of Legends research guide](/seraphine-league-of-legends/) 
 - [General character profile](/seraphine/)
 - [All research](/research/)
 
-Seraphine, League of Legends, K/DA and related materials belong to their respective rights holders. This is an independent fan and research resource.
+Seraphine, League of Legends, K/DA and related materials belong to their respective rights holders.

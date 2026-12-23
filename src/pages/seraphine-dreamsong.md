@@ -11,7 +11,7 @@ description: "Explore how Seraphine's original 2020 characterisation complements
 
 Dreamsong is Skarner's original 2016 short story, written by Rayla Heide. It establishes song as an essential means of Brackern communication. Skarner seeks to convey the suffering of his people to humans who cannot understand his plea. Four years later, Riot introduced Seraphine with the ability to hear the consciousness of Brackern trapped in Hextech crystals. This is the connection at the heart of the original investigation: one character wants humanity to hear his people; the other can listen to them and express emotion through music.
 
-Read [Riot's archived Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) and the [complete Skarner DreamSONG analysis](/skarner-dreamsong/) for the earlier story on its own terms. This article concentrates on Seraphine's role in the complementary narrative, rather than retelling Skarner's entire biography.
+[Seraphine Lore](/seraphine-lore/) · Read [Riot's archived Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) and the [complete Skarner DreamSONG analysis](/skarner-dreamsong/) for the earlier story on its own terms.
 
 ## From 2016 to 2020 — the evidence
 
@@ -58,10 +58,6 @@ No. Dreamsong is the title of Skarner's original short story. The connection to 
 ### Did Seraphine and Skarner meet in Dreamsong?
 
 No meeting between the two is established in the short story. The relationship discussed here is the documented thematic and functional connection across the historical narratives.
-
-### What does Operation DreamSONG mean?
-
-[Operation DreamSONG](/operation-dreamsong/) is the independent investigation's terminology, inspired by this original narrative connection; it is not the title of a separate Riot publication.
 
 ### How does the elegy relate to DreamSONG?
 

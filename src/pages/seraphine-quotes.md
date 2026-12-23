@@ -11,7 +11,7 @@ description: "Explore selected Seraphine quotes from League of Legends, her musi
 
 Seraphine's dialogue is an important part of her characterisation. Her remarks convey curiosity, musical humour, uncertainty, empathy and a desire to connect with other people. They also reflect the different situations in which players encounter her: travelling, protecting teammates, engaging opponents and recovering after a setback.
 
-This guide selects representative quotations for commentary and provides a thematic reading guide to the wider public archive. For the complete recordings and transcripts, use the [League of Legends Wiki — Seraphine Audio](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio). For recording sets and gameplay triggers, see our [Seraphine audio guide](/seraphine-audio/).
+For the complete recordings and transcripts, use the [League of Legends Wiki — Seraphine Audio](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio). For recording sets and gameplay triggers, see our [Seraphine audio guide](/seraphine-audio/).
 
 ## Listening, not merely performing
 
@@ -72,4 +72,4 @@ The complete available audio and transcript sets can be browsed at the [League W
 
 ## Source and ownership notice
 
-Seraphine, League of Legends, associated character dialogue and recordings are the intellectual property of Riot Games and relevant rights holders. This independent fan research provides selected quotations for criticism, commentary and reference, with links to the publicly accessible original sources. Public availability is not a claim of public-domain status. The article draws on Wiki transcriptions rather than a separate listening review.
+Seraphine, League of Legends, associated character dialogue and recordings are the intellectual property of Riot Games and relevant rights holders. Public availability is not a claim of public-domain status. The article draws on Wiki transcriptions rather than a separate listening review.

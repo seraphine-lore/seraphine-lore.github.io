@@ -13,7 +13,7 @@ Riot Games published crucial primary-source narrative evidence on its official w
 
 Influencer examinations presented material originating from that very publication whilst its crucial narrative explanations were OMITTED.
 
-My judgement: this is AUDIENCE MANIPULATION through CHERRY-PICKING, selling audiences a misleading narrative about Seraphine's characterisation.
+AUDIENCE MANIPULATION THROUGH CHERRY-PICKING — selling audiences a misleading narrative about Seraphine's characterisation.
 
 Meanwhile, influencers themselves openly acknowledged the commercial and engagement incentives surrounding their content.
 
@@ -259,7 +259,7 @@ I know Marc tried to address it. My criticism is that the response was too vague
 
 There is a commercial outcome worth examining: the campaign’s lead writer, [Bethany Higa, in her own portfolio](https://www.bethanyhiga.com/portfolio/seradotwav), reports more than 600,000 followers at its peak and describes Seraphine’s K/DA skin as one of League’s highest-performing skins. Those reported results do not isolate how much, if any, came from hostile memes.
 
-**My criticism is not that Riot failed to control every meme. It is that, in my judgement, its response did too little to make its own explanation clear while the controversy kept the character in circulation.**
+**My criticism is not that Riot failed to control every meme. It is that its response did too little to make its own explanation clear while the controversy kept the character in circulation.**
 
 ### The October 2020 timeline & secondary official sources:
 
@@ -470,7 +470,7 @@ Yet [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of
 
 **Visual evidence — 10:07 / 18:15:** A screenshot (30 November 2026; original file `1000293780.png`) shows three Seraphine concept designs and their accompanying platform explorations displayed in [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/)’s video, during the chapter labelled “LiterallyNoOne - Boondogglery”. The artwork corresponds to the design material identified in Riot’s [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) (12 October 2020). [Watch the source frame at 10:07](https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s). Approximately 40 seconds later, the audited 10:47–11:32 segment characterises Seraphine as a <span data-nosnippet="">narcissistic, selfish sociopath</span>. The screenshot fixes the artwork use to a reproducible timestamp; the sequence strengthens the documented contrast between selected visual material and omitted narrative context. [Visual exhibit](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Individual video examination](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/).
 
-**CHERRY-PICKING — FORTY SECONDS APART.** At **10:07**, [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) displays concept artwork originating from Riot's *Champion Insights: Seraphine*. Approximately FORTY SECONDS later (10:47–11:32), he characterises Seraphine as a “<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>”. The publication containing that artwork, released TWELVE DAYS earlier, explicitly establishes EMPATHY as fundamental to her characterisation, explains the Brackern's SONG and her connection to the crystal, and distinguishes being unable to save trapped souls from indifference. This crucial context was OMITTED. My judgement: this selective presentation constitutes audience manipulation. The audience was shown Riot's artwork whilst being denied the accompanying narrative context in the video.
+**CHERRY-PICKING — FORTY SECONDS APART.** At **10:07**, [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) displays concept artwork originating from Riot's *Champion Insights: Seraphine*. Approximately FORTY SECONDS later (10:47–11:32), he characterises Seraphine as a “<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>”. The publication containing that artwork, released TWELVE DAYS earlier, explicitly establishes EMPATHY as fundamental to her characterisation, explains the Brackern's SONG and her connection to the crystal, and distinguishes being unable to save trapped souls from indifference. This crucial context was OMITTED. This selective presentation misrepresents Riot's original characterisation — AUDIENCE MANIPULATION THROUGH CHERRY-PICKING. The audience was shown Riot's artwork whilst being denied the accompanying narrative context in the video.
 
 [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/)'s video **uses concept art taken directly from Riot's *Champion Insights: Seraphine*** — the very same article that **explicitly established empathy as her defining character trait**, the same article saying **song is important to the Brackern and that their song continues from their crystals**.
 
@@ -794,7 +794,7 @@ The matching title documents the recurrence of the same wording in community dis
 
 **CUMULATIVE FINDING — 12, 13 AND 14 OCTOBER.** By the third video, [T B Skyen](/tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine/) had examined Skarner's lore and Seraphine's original biography, explicitly recognised her intended empathy and altruism, and referred to Riot's published media and developer commentary. *Champion Insights* had been available for two days. His own statements demonstrate awareness of the intended empathetic characterisation, yet Riot's express distinction between inability to rescue the Brackern and indifference was OMITTED from the exploitation framing. He also expressly opposed harassment of Riot creatives.
 
-**Finding:** Repeated selective characterisation, acknowledged empathy and the continued selfish-exploitation accusation contrary to Riot's documented motivations. My judgement is that this framing misled the audience; criticism of Riot's narrative execution remains a separate question.
+**Finding:** Repeated selective characterisation, acknowledged empathy and the continued selfish-exploitation accusation contrary to Riot's documented motivations. This framing presented a misleading account of Riot's published characterisation; criticism of Riot's narrative execution remains a separate question.
 
 #### TBSkyen — 27 January 2021: What’s the Deal with Seraphine?
 
@@ -901,7 +901,7 @@ Instead, approximately one minute (17:57–18:57) is dedicated to ridiculing the
 
 His acknowledgement of Riot's intended empathy and acceptance that Seraphine need not possess a comprehensive political solution further undermine the categorical accusation that she knowingly does nothing. Singing their elegy gives expression to Brackern suffering through the medium connecting her to them, with the potential to raise awareness. The interconnected revisions also provide a foundation for the protest-singer direction he proposes.
 
-**PLAUSIBLE DENIABILITY? Apply the same scrutiny to his own presentation of the evidence.** In my judgement, the selective comparison misled the audience about the substance of Riot's revisions.
+**PLAUSIBLE DENIABILITY? Apply the same scrutiny to his own presentation of the evidence.** The selective comparison omitted three of the six revisions, misrepresenting the substance of Riot's changes.
 
 **Cross-examination questions for each influencer:** (1) What did they actually claim or imply about Seraphine's knowledge and motivations? (2) Which biography/voice-line passages did they present? (3) Did they acknowledge the Brackern's song, Seraphine's connection to it, her inability to save the souls and Riot's stated empathy-centred intent? (4) Did they distinguish disagreement with Riot's execution from assertions about what Riot intended? (5) Did their framing treat the biography alone as the entire available Runeterra development record? Use verified short quotations only where wording matters, otherwise timestamped summaries.
 
@@ -970,7 +970,7 @@ The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combin
 | Timestamp | Claim or evidence presented |
 | --- | --- |
 | 00:05–00:13 | Seraphine exists primarily as a vehicle for K/DA; the champion's design allegedly worked backwards from the skin. |
-| 00:15–00:24 | Criticises the perceived lack of Piltover and Zaun influence in her final design. |
+| 00:15–00:24 | Criticises the lack of Piltover and Zaun influence he identifies in her final design. |
 | 00:25–00:29 | Explicitly identifies love for her home cities as her driving motivation. The on-screen subtitle is visible at 00:27. |
 | 00:27–00:33 | Displays official Seraphine concept artwork and praises alternative designs for connecting her to her home culture. |
 | 00:34–00:44 | Criticises the overlap with Sona's long hair and floating movement. |
@@ -1023,7 +1023,7 @@ The Patreon conversation subsequently displayed “This account has blocked you.
 
 **Source:** Investigator's Patreon correspondence, screenshot dated 4 November (2026 outreach). The screenshot records the stated intention to refund the pledge and confirms the block.
 
-[Dedicated TBSkyen controversy page — my experience, right of reply and CTO judgement](/tbskyen-controversy/).
+[Dedicated TBSkyen controversy page — my experience, right of reply and findings](/tbskyen-controversy/).
 
 ### Cross-examination synthesis — recurring framing, primary-source omissions and counterexamples
 
@@ -1132,13 +1132,13 @@ His argument concerns **potential commercial exploitation**. His own [concession
 
 In his [27 January 2021 character review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/), at 1:13:46–1:14:10, he again discusses audience engagement and promotes his Patreon, merchandise and tip jar, whilst expressly telling viewers they need not contribute. The same review compares three of the six October biography revisions, omitting the crystal’s warning about unchecked hatred, Seraphine’s continuing hope of hearing it and her inclusive closing motivation. The source comparison and the commercial context can both be examined without treating a voluntary appeal for support as evidence of exploitation.
 
-The concern about young audiences also intersects with the controversy’s gendered hostility. A [28 November 2022 SeraphineMains discussion](https://www.reddit.com/r/SeraphineMains/comments/z6lvuy/) explicitly connected the backlash to mockery of **what teenage girls like**, questioning hostility towards a highly feminine character and her female or queer fans. This is an attributed community interpretation of that hostility; it does not establish the age or gender of every Seraphine player.
+The concern about young audiences also intersects with the controversy’s gendered hostility. A [28 November 2022 SeraphineMains discussion](https://www.reddit.com/r/SeraphineMains/comments/z6lvuy/) explicitly connected the backlash to mockery of **what teenage girls like**, questioning hostility towards a highly feminine character and her female or queer fans. 
 
 The accompanying player accounts describe concrete forms of sexist abuse. In the [21 July 2025 discussion](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/), a player identifying himself as male reports insults invoking menstruation and women’s supposed inability to play games. The [26 December 2025 account](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/the_harassment_you_get_playing_seraphine_is/) reports gender-based exclusion, sexuality-related insults and gameplay disruption. These accounts describe how choosing a feminine champion can become the basis for assumptions about a player’s identity and discriminatory treatment.
 
 By [18 June 2021](https://www.youtube.com/watch?v=htpGH8LQ6tg&t=35s), [TBSkyen](/seraphine-tbskyen/) was already describing comments containing slurs or violent insults, which he said he deleted. His approximate 80% figure was his estimate about comments he personally received. In his [6 January 2022 public thread](https://x.com/NickyBoiYT/status/1478992366577012736), [NickyBoi](/seraphine-nickyboi/) expressed concern about his contribution to the cycle of hatred and asked people to leave Seraphine’s players alone. The detailed acknowledgements and dated player reports follow below.
 
-**MINORS. REAL, SENTIENT TEENAGERS. COMPLICITY.** [TBSkyen](/seraphine-tbskyen/) himself raised concerns about a “13-year-old kid” following Seraphine's marketing in October 2020. By June 2021, he acknowledged slurs and violent insults whilst repeating misleading lore. My judgement is straightforward: recognising younger audiences' vulnerability whilst amplifying the controversy that exposes them to hostility is incompatible with the safeguarding principles invoked against Riot. A teenage girl who enjoyed @seradotwav, K/DA’s music or playing Seraphine was entitled to enjoy those things without bullying, sexist abuse or pressure to accept an inaccurate account of the character. See [MINORS safeguarding](/seraphine-child-safeguarding/) and [PARASOCIAL HATRED](/seraphine-parasocial-hatred/).
+**MINORS. REAL, SENTIENT TEENAGERS. COMPLICITY.** [TBSkyen](/seraphine-tbskyen/) himself raised concerns about a “13-year-old kid” following Seraphine's marketing in October 2020. By June 2021, he acknowledged slurs and violent insults whilst repeating misleading lore. Recognising younger audiences' vulnerability whilst amplifying the controversy that exposes them to hostility is incompatible with the safeguarding principles invoked against Riot. A teenage girl who enjoyed @seradotwav, K/DA’s music or playing Seraphine was entitled to enjoy those things without bullying, sexist abuse or pressure to accept an inaccurate account of the character. See [MINORS safeguarding](/seraphine-child-safeguarding/) and [PARASOCIAL HATRED](/seraphine-parasocial-hatred/).
 
 The selected videos’ cumulative views establish reach, not the number or ages of distinct viewers. The investigation documents public harassment reports and influencer acknowledgements; it does not establish the number of affected MINORS or attribute every individual incident to a particular video.
 
@@ -1560,7 +1560,7 @@ What *does* matter is ensuring communities have informed opinions so e.g. casual
 
 [TBSkyen](/seraphine-tbskyen/) recognised the vulnerability of MINORS and subsequently acknowledged slurs and violent insults. [Skooch](/seraphine-skooch/) openly admitted milking the controversy for views. [NickyBoi](/seraphine-nickyboi/) publicly acknowledged feeling that he had helped encourage the cycle of hatred.
 
-My judgement? **COMPLICITY.** Recognising the human consequences whilst continuing to amplify misleading narratives about a fictional teenage girl.
+**COMPLICITY.** Recognising the human consequences whilst continuing to amplify misleading narratives about a fictional teenage girl.
 
 After all… knowingly exploiting sentient beings for personal gain is precisely what they accused Seraphine of. 
 

@@ -11,7 +11,7 @@ description: "A documented comparison of ChatGPT, Claude and Google Gemini: fals
 
 **An AI-generated answer is not an independent primary source.** When an answer reproduces FALSE NARRATIVES from influencer commentary, community discussion or an unsourced wiki passage, a polished response can give those claims an appearance of authority they have not earned. The same standard applies to an AI assisting the investigation itself.
 
-This comparison brings together the documented [Claude](/seraphine-claude/), [Gemini](/seraphine-gemini/) and [ChatGPT](/seraphine-chatgpt/) cases from November–December 2026. It compares the observed outputs and corrective records, not the providers' overall accuracy or performance. These were separate conversations, not a controlled benchmark with identical prompts.
+November–December 2026: [Claude](/seraphine-claude/) and [Gemini](/seraphine-gemini/) acknowledged source errors; [ChatGPT](/seraphine-chatgpt/) acknowledged failures in sourcing and task execution. These were separate conversations, not a controlled benchmark.
 
 ## BEFORE and AFTER — the documented cases
 
@@ -50,7 +50,7 @@ This comparison brings together the documented [Claude](/seraphine-claude/), [Ge
 
 [Written acknowledgement and corrective Git history](/seraphine-chatgpt/).
 
-The Claude and Gemini statements describe their own generated responses and explanations. They are not direct audits of training data or retrieval infrastructure. ChatGPT's written acknowledgement concerns conversational execution, not a claim about the training corpus. The quotes retain their original wording.
+Claude and Gemini's acknowledgements are generated statements, not direct audits of training data or retrieval infrastructure. ChatGPT acknowledged failures in conversational execution.
 
 ## Failure-mode comparison
 

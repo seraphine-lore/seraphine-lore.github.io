@@ -34,9 +34,9 @@ At [07:53–07:58](https://www.youtube.com/watch?v=RTFrfPpw6mk&t=473s), TBSkyen 
 
 He was openly discussing his own monetisation of audience relationships. At 24:12–24:28, he raised concerns about a hypothetical 13-year-old following Seraphine's campaign. At 25:55–26:40, he acknowledged that Riot had been careful with the campaign, including the absence of a direct appeal from Seraphine to purchase merchandise to support her journey.
 
-**My judgement as CTO:** I believe his reaction to my polite investigative outreach shows awareness of his own manipulative behaviour. In my view, he was looking for any reason to block my attempt to give him a chance to respond. Calling me a “parasocial weirdo” through the very Patreon platform whose audience relationships he had openly acknowledged leveraging is extraordinary hypocrisy. It dismisses the person asking the questions instead of answering the questions themselves.
+I believe his reaction to my polite investigative outreach shows awareness of his own manipulative behaviour. In my view, he was looking for any reason to block my attempt to give him a chance to respond. Calling me a “parasocial weirdo” through the very Patreon platform whose audience relationships he had openly acknowledged leveraging is extraordinary hypocrisy. It dismisses the person asking the questions instead of answering the questions themselves.
 
-The recorded exchange establishes his response and the block. The judgement about his reasons is mine.
+The recorded exchange establishes his response and the block.
 
 ## What did I want him to respond to?
 

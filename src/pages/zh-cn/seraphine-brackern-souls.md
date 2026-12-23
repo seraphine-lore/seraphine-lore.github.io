@@ -5,7 +5,7 @@ description: "原始背景故事中，萨勒芬妮使用海克斯水晶并聆听
 original: "/seraphine-brackern-souls/"
 ---
 
-本文为站内英文文章的简体中文译文，保留原始资料链接与关键英文引文。引文译文供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-brackern-souls/)。
 
 **#JusticeForSkarnerPhine · #nightmareELEGY**
 

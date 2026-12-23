@@ -5,7 +5,7 @@ description: "解析 Rayla Heide 的 2016 年 Dreamsong、无名幸存女性、�
 original: "/skarner-dreamsong/"
 ---
 
-本文为站内英文研究文章的简体中文译文。原始资料链接、日期、时间戳及关键英文引文予以保留；中文引文仅供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/skarner-dreamsong/)。
 
 Rayla Heide 的 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/)确立了一位依赖相互联系，并以歌声交流、哀悼和疗愈的古老壳人族。斯卡纳努力与人类沟通的困境，是原始故事的核心。四年后，Riot 推出了一名具有深切共情能力、能够通过海克斯水晶听见壳人族的歌手。原始资料支持一种比常见争议所描述的更密切的叙事联系。
 

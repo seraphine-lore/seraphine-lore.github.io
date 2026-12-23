@@ -9,7 +9,7 @@ description: "Dated Seraphine Google Gemini and AI Mode conversation links, scre
 
 ## Google Gemini and Seraphine lore: conversation evidence index
 
-This page consolidates the project's Google AI / Gemini conversation evidence in one place. It separates the initial generated answers, the source framing challenged by the CTO, subsequent corrections and feedback acknowledgements. A shared conversation is a record of what an AI system said, not a substitute for the original Riot narrative.
+The 6 December 2026 search capture records Google's correction concerning Skarner and his species. On 12 December, Gemini acknowledged that its earlier answer blurred community memes and canon, and a feedback acknowledgement was captured.
 
 **Repetition is not corroboration. A citation to commentary is not equivalent to a citation to the underlying primary source.**
 

@@ -11,7 +11,7 @@ description: "Yes. Riot explicitly designed Seraphine to be deeply empathetic. E
 
 Yes. Empathy is an explicit part of Seraphine's original character design, not an explanation invented after the October 2020 controversy. Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October 2020, describes her as experiencing the emotions of others through music. Her ambitions emerge from that ability and from her own experience of isolation.
 
-This article examines empathy as a specific narrative mechanism: perceiving another person's experience, recognising their suffering, responding to it and accepting the limits of what one can do. For a broader account of her personality and motivations, see the [existing characterisation research](/seraphine-personality/).
+Seraphine's empathy lets her perceive others' emotions, recognise their suffering and respond through music. For a broader account of her personality and motivations, see the [existing characterisation research](/seraphine-personality/).
 
 **Listening is not a weakness. Nor is the inability to solve every problem evidence that someone does not care.**
 

@@ -70,7 +70,7 @@ For positive community contributions, see [Seraphine Fanbase](/seraphine-fanbase
 
 ## Sources and ownership
 
-The champion profile, launch patch and original Champion Insights were rechecked on 12 December 2026. Other entries point to the existing research and its source records; this is not a new verification of every linked archive or a complete catalogue of all future releases. The character, music, art and game assets belong to Riot Games and relevant rights holders. This independent fan reference provides original commentary and links to publicly accessible sources.
+The champion profile, launch patch and original Champion Insights were rechecked on 12 December 2026. Other entries reference the existing source records. The character, music, art and game assets belong to Riot Games and relevant rights holders.
 
 For a central claim-by-claim index, see [Seraphine Fact Check](/seraphine-fact-check/).
 

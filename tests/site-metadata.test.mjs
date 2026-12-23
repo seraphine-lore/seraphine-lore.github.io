@@ -13,7 +13,7 @@ test('all document layouts use concise browser and social titles without the ope
   for (const [name, source] of documentLayouts) {
     assert.doesNotMatch(source, /const siteTitle = [^\n]*#operation-nightmareELEGY/, name);
     if (name === 'SiteLayout.astro') assert.ok(source.includes('searchMetadata(Astro.url.pathname, title, sourceDescription)'), name);
-    else assert.ok(source.includes('const siteTitle = `${title} | SERAPHINE LORE`;'), name);
+    else assert.ok(source.includes('searchMetadata(Astro.url.pathname, `${title} | SERAPHINE LORE`, sourceDescription)'), name);
     assert.ok(source.includes('<title>{siteTitle}</title>'), name);
     assert.match(source, /property="og:site_name" content=(?:\{siteName\}|"SERAPHINE LORE")/, name);
     assert.match(source, /class="wordmark"[^>]*>[\s\S]*?SERAPHINE LORE/, name);
@@ -28,33 +28,40 @@ test('all document layouts use concise browser and social titles without the ope
 
 test('homepage search metadata presents the original lore and safeguarding evidence', () => {
   const meta = searchMetadata('/', 'Seraphine Lore Misinformation Investigation | SERAPHINE LORE', 'Old description');
-  assert.equal(meta.title, 'Seraphine Lore — Original Story, Misinformation & Player Harassment');
+  assert.equal(meta.title, 'Seraphine Lore — Original Story, Skarner & Misinformation');
+  assert.match(meta.description, /helped the Brackern by HEARING their suffering and SINGING their ELEGY/);
+  assert.match(meta.description, /real-player harassment/);
   assert.doesNotMatch(meta.title + meta.description, /#operation-nightmareELEGY/);
 });
 
-test('all 25 English influencer routes use concise findings about audience influence and player harm', () => {
+test('English influencer routes use distinct source-specific search metadata', () => {
   const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'));
   assert.equal(videos.length, 18);
   const slugs = [...videos.map(video => video.slug), 'seraphine-necrit', 'seraphine-tbskyen', 'seraphine-skooch', 'seraphine-nickyboi', 'seraphine-proguides', 'seraphine-deicideares', 'seraphine-youtube'];
   assert.equal(new Set(slugs).size, 25);
+  const titles = new Set();
+  const descriptions = new Set();
   for (const slug of slugs) {
     const meta = searchMetadata('/' + slug + '/', 'Old title', 'Old description');
     assert.notEqual(meta.title, 'Old title', slug);
-    assert.ok(meta.description.length > 0 && meta.description.length <= 160, slug);
-    assert.match(meta.description, /audience|viewers|fans/i, slug);
-    assert.match(meta.description, /\binfluencers?\b/i, slug);
-    assert.match(meta.description, /harass|harm|hostil|risk|abuse/i, slug);
+    assert.ok(meta.description.trim().length > 0 && meta.description.length <= 200, slug);
+    assert.notEqual(meta.description, 'Old description', slug);
     assert.doesNotMatch(meta.title, /#operation-nightmareELEGY/, slug);
+    assert.ok(!titles.has(meta.title), slug);
+    assert.ok(!descriptions.has(meta.description), slug);
+    titles.add(meta.title);
+    descriptions.add(meta.description);
     if (slug === 'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent') {
-      const original = videos.find(video => video.slug === slug).title;
-      assert.ok(meta.title.includes('“' + original + '” — '), slug);
-      assert.match(meta.title, /^Seraphine Lore FACT CHECK:/);
-    } else assert.ok(meta.title.length <= 60, slug);
+      assert.match(meta.title, /Hextech Stage: Omitted Brackern Context/);
+      assert.doesNotMatch(meta.title, /souls of the innocent/i);
+      assert.match(meta.description, /cares for the Brackern despite being unable to rescue them/);
+    }
   }
   const consolidated = searchMetadata('/seraphine-tbskyen/', '', '').description;
-  for (const phrase of ['13-year-old', '@seradotwav', 'Patreon', 'young players', 'harassment']) assert.ok(consolidated.includes(phrase), phrase);
+  for (const phrase of ['13-year-old', 'Patreon', 'THREE of SIX', 'slurs', 'safeguarding']) assert.ok(consolidated.includes(phrase), phrase);
   const craisze = searchMetadata('/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/', '', '').description;
-  assert.ok(craisze.includes("master's coursework"));
+  assert.match(craisze, /"academic"/);
+  assert.match(craisze, /revised biography wording as original lore/);
   const generator = readFileSync(new URL('../scripts/generate-influencer-pages.mjs', import.meta.url), 'utf8');
   assert.ok(generator.includes("'| Original video title | '+tableText(video.title)+' |'"));
 });
@@ -68,6 +75,8 @@ test('ten translated TBSkyen pages retain the 13-year-old safeguarding and Patre
     assert.ok(desc.length <= 160, locale);
     for (const phrase of ['13', '@seradotwav', 'Patreon']) assert.ok(desc.includes(phrase), locale + ': ' + phrase);
     assert.ok(source.includes('original: "/seraphine-tbskyen/"'), locale);
+    const meta = searchMetadata('/' + locale + '/tbskyen/', title + ' | SERAPHINE LORE', desc);
+    for (const phrase of ['13', 'Patreon', '80']) assert.ok(meta.description.includes(phrase), locale + ': ' + phrase);
   }
 });
 
@@ -76,11 +85,20 @@ test('topic-first pages retain their search intent and unaffected descriptions',
     { title: 'Seraphine Build', description: 'Build details' });
   assert.deepEqual(searchMetadata('/seraphine-example/', 'Seraphine Example | SERAPHINE LORE', 'Original evidence'),
     { title: 'Seraphine Lore: Example', description: 'Original evidence' });
-  assert.match(searchMetadata('/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/', '', '').title, /^Seraphine Lore FACT CHECK:/);
+  assert.match(searchMetadata('/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/', '', '').title, /Hextech Stage: Omitted Brackern Context/);
 });
 
 test('legacy and current brand suffixes are removed from topic-first search titles', () => {
   for (const brand of ['SERAPHINE LORE', 'SERAPHINE-LORE']) {
     assert.equal(searchMetadata('/seraphine-build/', 'Seraphine Build | ' + brand, 'Build details').title, 'Seraphine Build');
+  }
+});
+
+test('primary lore descriptions state the original narrative findings', () => {
+  for (const slug of ['seraphine-original-lore', 'seraphine-helped-brackern-skarner', 'seraphine-skarner', 'seraphine-dreamsong']) {
+    const meta = searchMetadata('/' + slug + '/', '', '');
+    assert.match(meta.description, /helped/);
+    assert.match(meta.description, /HEARING/);
+    assert.match(meta.description, /SINGING their ELEGY/);
   }
 });

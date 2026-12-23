@@ -113,7 +113,7 @@ The 29 October revisions and [Standing Room Only](/seraphine-standing-room-only/
 
 ## Criticism, consequences and accountability
 
-In his [6 January 2022 public thread](https://x.com/NickyBoiYT/status/1478992366577012736), NickyBoi acknowledged his perceived contribution to the hostility around the character and asked people to leave her players alone. That acknowledgement matters. It is not an admission that every later instance of harassment was caused by his video, nor a reason to harass him in return.
+In his [6 January 2022 public thread](https://x.com/NickyBoiYT/status/1478992366577012736), NickyBoi acknowledged feeling that he had helped encourage the cycle of hatred and asked people to leave her players alone. That acknowledgement matters. It is not an admission that every later instance of harassment was caused by his video, nor a reason to harass him in return.
 
 The public discussion should be held to a basic standard: represent the source fairly, distinguish the fictional character from the company's commercial decisions, and correct errors instead of allowing an unsupported moral label to become accepted lore.
 

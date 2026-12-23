@@ -65,7 +65,7 @@ The combined chronology below consolidates the prior register with the new resea
 | --- | --- | --- |
 | 29 Oct 2020 | Hostility in three normal matches; possible withdrawal from playing the champion | [Launch-day account](https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/) |
 | 30 Oct 2020 | Allied bans, insults and criticism for buying a skin | [Existing register](https://www.reddit.com/r/SeraphineMains/comments/jl4et7/) |
-| 6 Nov 2020 | Hover bans, perceived sabotage and scapegoating | [New player account](https://www.reddit.com/r/SeraphineMains/comments/jozaox/) |
+| 6 Nov 2020 | Player account of hover bans, gameplay sabotage and scapegoating | [New player account](https://www.reddit.com/r/SeraphineMains/comments/jozaox/) |
 | 19 Jan 2021 | Allied ban followed by personal and disability-related insults | [Normal draft](https://www.reddit.com/r/SeraphineMains/comments/l0na80/) |
 | 4 Sep 2021 | Ranked role dispute and an allied ban | [Player reply](https://www.reddit.com/r/SeraphineMains/comments/phhjzo/) |
 | 6 May 2022 | Champion-specific toxicity and reports of allied bans | [Discussion](https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/) |
@@ -76,7 +76,7 @@ The combined chronology below consolidates the prior register with the new resea
 | 21 Jul 2025 | Sexist abuse and heightened scrutiny described by a male player | [Existing register](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/) |
 | 12 Nov 2025 | Rude ranked comments; champion-specific cause not established | [Contextual discussion](https://www.reddit.com/r/SeraphineMains/comments/1ouvxxy/) |
 | 1 Dec 2025 | Recurring allied hover bans described alongside Riot's announced change | [Hover-ban discussion](https://www.reddit.com/r/SeraphineMains/comments/1pbgzjo/) |
-| 26 Dec 2025 | Sexist and sexuality-based insults, perceived disruption when choosing mid/APC | [Player account](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) |
+| 26 Dec 2025 | Player account of sexist and sexuality-based insults and gameplay disruption when choosing mid/APC | [Player account](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) |
 | 30 Mar 2026 | Scapegoating and repeated pings; replies describe mixed experiences | [Player discussion](https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/) |
 | Approx. Oct 2026; captured 30 Nov | Bullying for liking Seraphine | [Archived YouTube evidence](/seraphine-player-harassment/) |
 

@@ -83,9 +83,11 @@ This is no longer solely a discussion of fictional lore: the comment expressly i
 
 The extended corrective reply also displayed eight views. These are the captured Reddit scores and views, not raw upvote totals or a poll of the entire player community. The CTO's reply is much newer than the original thread.
 
-## CTO JUDGEMENT — THE META-SATIRE OF #JusticeForSkarner
+<span id="cto-judgement--the-meta-satire-of-justiceforskarner"></span>
 
-The CTO's reply argues that Seraphine complemented Skarner's original lore and that the influencer narratives clashed with the original material, not SkarnerPhine. In the CTO's judgement, the hostility contributed to the loss of the original narrative the community claimed to defend. The screenshots document the hostility and the corrective reply, rather than Riot's internal reasons for the later rework.
+## THE META-SATIRE OF #JusticeForSkarner
+
+The CTO's reply argues that Seraphine complemented Skarner's original lore and that the influencer narratives clashed with the original material, not SkarnerPhine. The CTO concludes that the hostility contributed to the loss of the original narrative the community claimed to defend. The screenshots document the hostility and the corrective reply, rather than Riot's internal reasons for the later rework.
 
 **HATRED LEFT UNCHECKED.**
 

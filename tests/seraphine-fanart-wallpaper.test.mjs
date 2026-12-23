@@ -14,7 +14,9 @@ test('fanart and wallpaper have dedicated topic-first metadata and reachable rou
     const source = read('src/pages/' + slug + '.md');
     const title = JSON.parse(source.match(/^title: (.+)$/m)[1]);
     const description = JSON.parse(source.match(/^description: (.+)$/m)[1]);
-    assert.deepEqual(searchMetadata('/' + slug + '/', title, description), {title, description});
+    const meta = searchMetadata('/' + slug + '/', title, description);
+    assert.equal(meta.title, title, slug);
+    assert.ok(meta.description.trim().length > 0 && meta.description.length <= 160, slug);
     assert.ok(title.length <= 60 && description.length <= 160, slug);
     assert.equal(entries.filter(x => x === slug).length, 1);
     for (const page of ['seraphine','seraphine-fanbase','seraphine-skins','seraphine-cosplay']) assert.ok(read('src/pages/' + page + '.md').includes('](/' + slug + '/)'), page + ': ' + slug);

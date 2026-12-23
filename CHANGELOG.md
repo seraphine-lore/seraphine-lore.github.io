@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-22 (UTC) — Playwright OSINT evidence collection
+
+- Add the standalone Seraphine OSINT Crawler v1.0.0 with Windows setup and launch scripts, pinned Playwright dependency, synthetic browser tests, and the initial eight-post Reddit capture queue. Capture visible post and comment evidence, timestamps, screenshots, HTML snapshots and SHA-256 manifests; keep the crawler and input queue outside the published website and exclude local capture archives and virtual environments from Git.
+- Refine README capitalisation, Craisze’s "academic" retrospective and teenage safeguarding; remove optional soundtrack references.
+- Remove duplicate README material and archived notices.
+- Separate technical documentation into `README-TECHNICAL.md`, remove the delivery-status and backup-restoration sections, and link Seraphine’s *Made Me This Way*.
+- Refine search titles and descriptions across 218 canonical pages, including translated pages, and foreground the original Brackern lore findings.
+- Add the dedicated `/seraphine-lore/` landing page with the original 2016–2020 sources, biography chronology, six revisions, Brackern fact checks and links from the homepage, character guide, original lore and research directory.
+- Remove the obsolete recommendations and correspondence from the README and published site; move the BBC discrimination-settlement source to the opening misogyny context, simplify the Search Rankings heading and correct the song-reference capitalisation.
+- Retire the Operation DreamSONG article and redirect its URL to the consolidated Reddit moderation evidence; retain the original DreamSONG lore and mock interview archive.
+- Shorten the press briefing, correct its evidence counts, remove administrative placeholders and repair the BBC homepage link attributes.
+- Replace the incomplete NickyBoi caption with the timestamped source comparison and audience-manipulation finding, retaining both visual exhibits in their existing locations.
+- Complete the approved editorial audit: remove repetitive article disclaimers and process commentary, shorten translation attributions, strengthen both timestamped influencer captions and retain the original evidence, source credits and exhibit placement.
+
 ## 2026-12-22 (UTC) — Seraphine hate fact-finding and search intent
 
 - Add `/seraphine-hate/` with the approved claim-by-claim fact-finding matrix, original-source verdicts, K/DA guest-artist clarification and real-player evidence. Exclude reproduced false accusations from search snippets without hiding corrective evidence.

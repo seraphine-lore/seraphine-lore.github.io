@@ -11,7 +11,7 @@ description: "Explore Seraphine's League of Legends fanbase through dated exampl
 
 Seraphine's fanbase includes players, musicians, illustrators, cosplayers and people who connect with her optimism, musical identity and visual design. The character is not reducible to the arguments surrounding her release. Neither is the community that enjoys playing her reducible to a stereotype.
 
-This article records examples of creative participation and appreciation. It complements the investigation's documentation of [player harassment](/seraphine-player-harassment/) and [bullying](/seraphine-bullying/) by recognising what people contribute when a community gives them space to create, play and be heard.
+The six examples below sit alongside the records of [player harassment](/seraphine-player-harassment/) and [bullying](/seraphine-bullying/).
 
 **HEAR the SONG. LISTEN to the people.**
 
@@ -34,7 +34,7 @@ That chronology matters. Artistic engagement was already part of Seraphine's pub
 | 6 April 2025 | [Launch-era fan art shared again](https://www.reddit.com/r/SeraphineMains/comments/1jsvva1/) | An illustrator describes drawing Seraphine because of her gameplay, design and positive characterisation. |
 | 26 September 2025 | [Convention cosplay discussion](https://www.reddit.com/r/SeraphineMains/comments/1nr1rd2/) | A cosplayer describes enjoying the event and appreciating other League cosplayers. |
 
-These six public examples are a qualitative collection, not a representative survey of the community. The Reddit dates are the displayed publication dates; original artwork creation dates can differ. The source posts remain the place to view the art and credit its creators. No fan images are copied into this article.
+These six public examples are a qualitative collection, not a representative survey of the community. The Reddit dates are the displayed publication dates; original artwork creation dates can differ.
 
 ## SONG, empathy and creative identity
 
@@ -81,4 +81,4 @@ Start with [Seraphine Facts](/seraphine-facts/), the [audio hub](/seraphine-audi
 
 ## Source and ownership notice
 
-Public source references were retrieved for this update. The page links to original community contributions without republishing their images or collecting personal profiles. Seraphine and official game assets belong to Riot Games and relevant rights holders; fan-created works remain attributable to their respective creators. This is an independent fan reference.
+Seraphine and official game assets belong to Riot Games and relevant rights holders; fan-created works remain attributable to their respective creators.

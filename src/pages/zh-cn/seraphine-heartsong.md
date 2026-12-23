@@ -5,7 +5,7 @@ description: "了解 Heartsong 萨勒芬妮 2026 年发布、Hearts' Chorus 世�
 original: "/seraphine-heartsong/"
 ---
 
-本文为站内英文研究文章的简体中文译文。原始资料链接、日期、时间戳及关键英文引文予以保留；中文引文仅供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-heartsong/)。
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
@@ -47,7 +47,7 @@ Heartsong 在 [League Wiki 音频档案](https://wiki.leagueoflegends.com/en-us/
 
 在[现有个人相似性段落](/seraphine-likeness-allegation/#finding-meta-satire-nightmaresong-2026)中，CTO 描述了皮肤强调的善良与希望，与他所欣赏的妻子品质之间的相似之处。这种对照涉及他在两人关系中所体验到的价值观。
 
-CTO 将个人经历与皮肤主题联系起来，而不是提出有关其创作来源的主张。另见 [Made Me This Way 歌曲分析及个人解读（英文）](/seraphine-made-me-this-way/)。
+另见 [Made Me This Way 歌曲分析及个人解读（英文）](/seraphine-made-me-this-way/)。
 
 ## SONG、童年与未成年人保护
 

@@ -2,14 +2,17 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
-test('IPI notice documents intelligence sharing and ends with integrity', () => {
-  const notice = read('src/components/InvestigationUpdate.astro');
-  const block = notice.match(/<p><b>P1 — INTELLIGENCE SHARED WITH THE IPI[\s\S]*?<\/p>/)?.[0];
-  assert.ok(block);
-  for (const text of ['2026-12-05T15:55:52Z', 'seven image exhibits', 'SEXUAL HARASSMENT OF PLAYERS', 'PARASOCIAL HATRED', 'COMMUNITY MISOGYNY', 'MINORS SAFEGUARDING']) assert.ok(block.includes(text), text);
-  assert.doesNotMatch(block, /handover|handed over|pending|SEE\. YOU\./i);
-  assert.match(block, /<b>INTEGRITY ABOVE ALL\.<\/b><\/p>$/);
-  assert.match(read('public/OSINT/2026-12-05-ipi-correspondence.md'), /record of outgoing correspondence/);
+test('removed correspondence is absent from the public articles and notice source', () => {
+  for (const path of ['README.md', 'src/pages/seraphine-reddit-censorship.md', 'src/pages/press.md', 'src/components/InvestigationUpdate.astro', '.github/assets/investigation-update.svg']) {
+    const article = read(path);
+    assert.doesNotMatch(article, /Investigation correspondence — 3 December 2026|13:41 WIB — Investigation correspondence|P1 — INTELLIGENCE SHARED WITH THE IPI|2026-12-05-ipi-correspondence\.md|I CANNOT BE SILENCED\. I AM ETERNAL\./, path);
+  }
+  assert.match(read('astro.config.mjs'), /'\/operation-dreamsong': '\/seraphine-reddit-censorship\/'/);
+  const home = read('src/pages/index.astro');
+  const research = read('src/data/research.ts');
+  assert.ok(home.includes('https://www.bbc.com/news/technology-59809774'));
+  const start = research.indexOf('"slug": "seraphine-misogyny"');
+  assert.ok(research.slice(start, research.indexOf('"sections": [', start)).includes('technology-59809774'));
 });
 test('music and press connect the child artwork, historical age, horror archive and player safeguarding', () => {
   for (const slug of ['seraphine-songs','seraphine-childhood-dreams','seraphine-more','seraphine-made-me-this-way','seraphine-heartsong','seraphine-lgbt','press']) {

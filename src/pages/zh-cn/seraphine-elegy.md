@@ -5,7 +5,7 @@ description: "萨勒芬妮的挽歌是什么？考察原始语音、2020 年 10 
 original: "/seraphine-elegy/"
 ---
 
-本文为站内英文研究文章的简体中文译文。原始资料链接、日期、时间戳及关键英文引文予以保留；中文引文仅供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-elegy/)。
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 

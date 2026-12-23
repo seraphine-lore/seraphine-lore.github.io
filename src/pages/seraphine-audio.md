@@ -171,8 +171,8 @@ See [Is Seraphine selfish?](/seraphine-selfish/), [Is Seraphine a narcissist?](/
 
 ## Ownership and attribution
 
-Seraphine, League of Legends, Wild Rift, Legends of Runeterra, the original characters, dialogue, audio recordings, music and related game assets belong to Riot Games or their respective rights holders. This independent fan research project claims no ownership of those third-party materials. Riot Games does not endorse or sponsor this project. See [Riot Games' fan-project policy](https://www.riotgames.com/en/legal).
+Seraphine, League of Legends, Wild Rift, Legends of Runeterra, the original characters, dialogue, audio recordings, music and related game assets belong to Riot Games or their respective rights holders. See [Riot Games' fan-project policy](https://www.riotgames.com/en/legal).
 
-The linked League Wiki is a community reference. The project attributes dialogue excerpts to the relevant game and audio set and provides original research and analysis. Full transcripts and recordings remain available through the linked archives. This page does not redistribute audio files.
+The linked League Wiki is a community reference. Full transcripts and recordings remain available through the linked archives.
 
 **Source review:** 12 December 2026. The review used indexed audio and historical transcript records; limited archive access prevented a separate listening review.

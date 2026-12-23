@@ -237,7 +237,7 @@ const indexBody=[
   "Necrit compared only TWO of SIX biography revisions; TBSkyen compared only THREE. Both omitted revisions #3, #5 and #6. NickyBoi and TBSkyen displayed Riot's official concept artwork without presenting the associated developer explanation of Seraphine's empathy and inability to rescue the Brackern. The timestamped evidence also records public acknowledgements of hatred, slurs, violent insults and Patreon incentives.",
   '**[REAL PLAYERS. SEXUAL HARASSMENT.](/seraphine-player-abuse/) [MISOGYNY.](/seraphine-misogyny/) [PARASOCIAL HATRED.](/seraphine-parasocial-hatred/) [MINORS.](/seraphine-child-safeguarding/)**',
   'Each video links to its timestamped cross-examination, original upload and primary sources.',
-  '**CTO JUDGEMENT — COMPLICITY IN THE PROPAGATION OF MISINFORMATION AND ATTENTION FARMING.** The '+sampled.length+'-video audience sample includes ~'+initialTotal.toLocaleString('en-GB')+' views across the original '+initial.length+' videos from 2020.',
+  '**COMPLICITY IN THE PROPAGATION OF MISINFORMATION AND ATTENTION FARMING.** The '+sampled.length+'-video audience sample includes ~'+initialTotal.toLocaleString('en-GB')+' views across the original '+initial.length+' videos from 2020.',
   ...groups.map(([heading,items])=>'## '+heading+'\n\n'+[
     '| Published | Influencer | Video and examination | Recorded views | Evidence focus |',
     '| --- | --- | --- | --- | --- |',

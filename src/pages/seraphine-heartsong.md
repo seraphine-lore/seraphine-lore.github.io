@@ -45,7 +45,7 @@ See the [Seraphine audio reference](/seraphine-audio/) and [audio trivia and Wik
 
 In the [existing personal similarities section](/seraphine-likeness-allegation/#finding-meta-satire-nightmaresong-2026), the CTO describes a parallel between the skin's emphasis on kindness and hope and the qualities he admires in his wife. That comparison concerns her values as he experiences them in their relationship.
 
-The CTO draws a personal parallel with the skin’s themes, not a claim about its creative origins. See also the [Made Me This Way song analysis and personal interpretation](/seraphine-made-me-this-way/).
+See also the [Made Me This Way song analysis and personal interpretation](/seraphine-made-me-this-way/).
 
 ## SONG, childhood and safeguarding
 

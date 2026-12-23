@@ -98,4 +98,4 @@ The archive establishes recurring examples of gendered hostility across the inve
 
 Related research: [Seraphine misogyny](/seraphine-misogyny/) · [Seraphine harassment](/seraphine-harassment/) · [Seraphine player abuse](/seraphine-player-abuse/) · [Seraphine parasocial hatred](/seraphine-parasocial-hatred/) · [Original lore investigation](/seraphine-lore-misinformation-investigation/).
 
-**Research scope:** Existing dated public-source records and three rechecked academic abstracts. No new player testimonies, match logs or original exhibits were collected for this article.
+**Sources:** Dated public-source records and three rechecked academic abstracts.

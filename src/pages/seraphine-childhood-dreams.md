@@ -53,7 +53,7 @@ The SONG explores creative ambition, the persistence of youthful aspirations and
 | Inspiration | The excitement of creating something new sustains the narrator's ambition. |
 | Persistence | Returning to long-held aspirations gives continuity to a changing sense of self. |
 
-This is a thematic reading, not a statement of the songwriters' private intentions. The experience of creative absorption is not a recommendation to sacrifice sleep or relationships. For the complete words, see the [licensed JOOX lyrics and credits listing](https://www.joox.com/my-en/single/hmjKEmy6lumaNpc2v00QLw%3D%3D). No full lyrics are reproduced here.
+For the complete words, see the [licensed JOOX lyrics and credits listing](https://www.joox.com/my-en/single/hmjKEmy6lumaNpc2v00QLw%3D%3D).
 
 ## From Indie to Superstar — musical identity and collaboration
 
@@ -71,7 +71,7 @@ The original [K/DA artist profile](https://www.leagueoflegends.com/en-us/event/k
 
 ## Preserved Childhood Dreams exhibit
 
-The investigation's existing [YouTube search screenshot](/images/seraphine-childhood-dreams.jpg) is preserved at its original repository location. Its [source metadata](/images/seraphine-childhood-dreams.source.json) records the JPEG's dimensions, byte count, Git blob checksum and listening link. The image is not altered or duplicated for this article. It records a later search observation, rather than the July 2020 release or a statement of authorial intent.
+The investigation's existing [YouTube search screenshot](/images/seraphine-childhood-dreams.jpg) is preserved at its original repository location. Its [source metadata](/images/seraphine-childhood-dreams.source.json) records the JPEG's dimensions, byte count, Git blob checksum and listening link. It records a later search observation, rather than the July 2020 release or a statement of authorial intent.
 
 ## Childhood musical origins versus horror imagery
 
@@ -79,7 +79,7 @@ The fictional singer is explicitly presented as a child with a guitar in the [Ch
 
 Compare those musical origins with the [June 2021 community horror artwork](/seraphine-is-so-pretty/), which depicts her body being dismembered, and the [November 2026 It That Sings custom skin](/seraphine-it-that-sings-skarner-custom-skin/), whose creator explicitly acknowledged the earlier image as a main reference. The original thread's punitive comments and 29.2K recorded Reddit score make this contrast relevant to the investigation of normalised parasocial hatred. The disturbing exhibits are retained in the [evidence register](/OSINT/community-culture/manifest.json), rather than displayed here.
 
-**COMMUNITY MISOGYNY · SEXUAL HARASSMENT OF PLAYERS · MINORS SAFEGUARDING.** The concern extends beyond a fictional character to real players and young fans who may encounter sexualised insults, discriminatory abuse and disturbing imagery. See [player harassment and independent research](/seraphine-player-harassment/), [parasocial hatred](/seraphine-parasocial-hatred/), [misogyny](/seraphine-misogyny/) and [child safeguarding](/seraphine-child-safeguarding/). The fictional imagery and real-player evidence are distinct; the documented connection is the community context, not a claim that listening to music causes abuse.
+**COMMUNITY MISOGYNY · SEXUAL HARASSMENT OF PLAYERS · MINORS SAFEGUARDING.** The concern extends beyond a fictional character to real players and young fans who may encounter sexualised insults, discriminatory abuse and disturbing imagery. See [player harassment and independent research](/seraphine-player-harassment/), [parasocial hatred](/seraphine-parasocial-hatred/), [misogyny](/seraphine-misogyny/) and [child safeguarding](/seraphine-child-safeguarding/).
 
 ## Musical appreciation and accurate criticism
 

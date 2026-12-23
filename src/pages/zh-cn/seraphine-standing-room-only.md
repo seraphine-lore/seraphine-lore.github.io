@@ -5,7 +5,7 @@ description: "Daniel Couts 于 2020 年 10 月发布的原始短篇故事，描�
 original: "/seraphine-standing-room-only/"
 ---
 
-本文为站内英文研究文章的简体中文译文。原始资料链接、日期、时间戳及关键英文引文予以保留；中文引文仅供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-standing-room-only/)。
 
 [Standing Room Only](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/)是 Daniel Couts 创作、以萨勒芬妮第一人称讲述的短篇故事。它描绘她的自我怀疑、对两位个体的共情、社会分裂的短暂缓解，以及重新尝试与水晶沟通的过程。
 

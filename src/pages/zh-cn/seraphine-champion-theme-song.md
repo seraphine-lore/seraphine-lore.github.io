@@ -5,7 +5,7 @@ description: "萨勒芬妮于 2020 年 10 月 29 日发布的官方主题曲、R
 original: "/seraphine-champion-theme-song/"
 ---
 
-本文为站内英文研究文章的简体中文译文。原始资料链接、日期、时间戳及关键英文引文予以保留；中文引文仅供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-champion-theme-song/)。
 
 Seraphine, The Starry-Eyed Songstress（星籁歌姬）是 Riot 官方英雄主题曲，由 Jasmine Clarke 演唱，词曲署名 Riot Music Team。Riot 自己的文档确立，英雄主题曲的创作以人物叙事、背景故事、设计及地区身份为基础。
 

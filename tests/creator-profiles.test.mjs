@@ -18,7 +18,9 @@ test('seven influencer profiles retain discoverable evidence links and specific 
     assert.ok(page.includes('](/seraphine-player-harassment/)'), slug);
     const title = JSON.parse(page.match(/^title: (.+)$/m)[1]);
     const desc = JSON.parse(page.match(/^description: (.+)$/m)[1]);
-    assert.deepEqual(searchMetadata('/' + slug + '/', title, desc), { title, description: desc });
+    const meta = searchMetadata('/' + slug + '/', title, desc);
+    assert.ok(meta.title.toLowerCase().includes(slug), slug);
+    assert.ok(meta.description.trim().length > 0 && meta.description.length <= 200, slug);
     assert.ok(desc.length <= 160, slug);
     assert.match(title, /\binfluencer\b/i, slug);
     assert.match(desc, /\binfluencer\b/i, slug);

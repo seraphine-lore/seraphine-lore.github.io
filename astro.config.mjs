@@ -11,6 +11,7 @@ export default defineConfig({
   build: { inlineStylesheets: 'never' },
   integrations: [sitemap()],
   redirects: {
+    '/operation-dreamsong': '/seraphine-reddit-censorship/',
     '/seraphine-wikipedia-rollback': '/seraphine-wikipedia-lore-corrections-rollback/',
     '/seraphine-wikipedia-source-filter': '/seraphine-wikipedia-source-filtering-and-editorial-bias/',
     '/investigation': '/seraphine-lore-misinformation-investigation/',

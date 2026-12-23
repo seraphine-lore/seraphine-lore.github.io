@@ -8,6 +8,7 @@ import '../styles/report.css';
 import MarkdownFindingLinks from '../components/MarkdownFindingLinks.astro';
 import { socialCard } from '../lib/social-cards.mjs';
 import { buildStructuredData, serializeStructuredData } from '../lib/structured-data.mjs';
+import { searchMetadata } from '../lib/search-metadata.mjs';
 import AllLinksNewTab from '../components/AllLinksNewTab.astro';
 import HomeSoundtrack from '../components/HomeSoundtrack.astro';
 import ResearchQuickLinks from '../components/ResearchQuickLinks.astro';
@@ -18,9 +19,9 @@ import { hreflangAlternates } from '../lib/locales.mjs';
 interface Meta { title: string; description: string; original: string }
 interface Props extends Partial<Meta> { frontmatter?: Meta; headings?: { depth: number; slug: string; text: string }[] }
 const { frontmatter, headings = [], ...props } = Astro.props;
-const { title = 'Analiza historii Seraphine', description = '', original = '/' } = frontmatter ?? props;
+const { title = 'Analiza historii Seraphine', description: sourceDescription = '', original = '/' } = frontmatter ?? props;
 const fullInvestigation = original === '/seraphine-lore-misinformation-investigation/';
-const siteTitle = `${title} | SERAPHINE LORE`;
+const { title: siteTitle, description } = searchMetadata(Astro.url.pathname, `${title} | SERAPHINE LORE`, sourceDescription);
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const translateHelp = 'https://translate.google.com/?op=websites&sl=en&tl=pl';
 const sourceUrl = new URL(original, Astro.site).href;

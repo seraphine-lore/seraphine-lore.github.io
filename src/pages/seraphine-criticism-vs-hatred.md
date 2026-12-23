@@ -97,4 +97,4 @@ Use the game's reporting and communication controls, preserve relevant evidence 
 
 [Seraphine hate train](/seraphine-hate-train/) · [Seraphine parasocial hatred](/seraphine-parasocial-hatred/) · [Seraphine double standards](/seraphine-double-standards/) · [Seraphine attention farming](/seraphine-attention-farming/) · [Primary-source archive](/primary-source-archive/).
 
-**Research scope:** This article synthesises existing repository evidence and cited sources. No new player testimony, audience data or external source retrieval was conducted for this article.
+**Sources:** Existing repository evidence and cited sources.

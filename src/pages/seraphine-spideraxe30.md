@@ -5,7 +5,7 @@ h1: "Spideraxe30, Seraphine and the Official League of Legends Wiki — Editoria
 description: "Examine the historical Seraphine wiki changelog, Spideraxe30's recorded October 2020 revision, Riot's original Champion Insights, Marc Merrill's acknowledgement, Jeevun Sidhu's clarification and the subsequent AI attribution error."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #operation-nightmareELEGY**
+**HUNTtheTRUTH · #JusticeForSkarnerPhine**
 
 ## Expertise demands evidence
 

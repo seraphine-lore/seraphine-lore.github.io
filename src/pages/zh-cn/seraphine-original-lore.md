@@ -5,7 +5,7 @@ description: "了解《英雄联盟》萨勒芬妮2020年原始背景故事、�
 original: "/seraphine-original-lore/"
 ---
 
-本文为站内英文文章的简体中文译文，保留原始资料链接与关键英文引文。引文译文供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-original-lore/)。
 
 2020 年 10 月 12 日，Riot 在《英雄联盟》官方网站发布了《Champion Insights: Seraphine》，时间早于内容创作者的背景故事视频。英文调查指出：Skooch 的对比未纳入这一来源；NickyBoi 在 10:07 展示了源自该文章的美术作品，却未介绍相关叙事背景；T B Skyen 与 Necrit 的指控也没有讨论文章对共情能力和壳人族苦难的明确解释。
 

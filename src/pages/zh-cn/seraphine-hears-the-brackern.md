@@ -5,7 +5,7 @@ description: "是的。Riot于2020年10月12日发布的开发者文章明确记
 original: "/seraphine-hears-the-brackern/"
 ---
 
-本文为站内英文文章的简体中文译文，保留原始资料链接与关键英文引文。引文译文供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-hears-the-brackern/)。
 
 **#JusticeForSkarnerPhine · #nightmareELEGY**
 

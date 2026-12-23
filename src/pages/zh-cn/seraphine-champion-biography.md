@@ -5,7 +5,7 @@ description: "萨勒芬妮原始传记、童年、情绪感知、壳人族联系
 original: "/seraphine-champion-biography/"
 ---
 
-本文为站内英文文章的简体中文译文，保留原始资料链接与关键英文引文。引文译文供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-champion-biography/)。
 
 Riot 于 2020 年 10 月 13 日发布萨勒芬妮在符文之地的原始英雄传记 The Starry-Eyed Songstress。原始文本以及前一天发布的开发者说明，记载了她童年的困扰、感知情绪的能力和帮助他人的愿望。
 

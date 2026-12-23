@@ -5,13 +5,13 @@ description: "斯卡纳在恕瑞玛的历史传记、祖先水晶、人类盗窃
 original: "/skarner-biography/"
 ---
 
-本文为站内英文研究文章的简体中文译文。原始资料链接、日期、时间戳及关键英文引文予以保留；中文引文仅供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/skarner-biography/)。
 
 斯卡纳原始水晶先锋传记确立了一位致力于保护族人的恕瑞玛壳人族。Riot 于 2016 年 5 月发布的叙事与 Dreamsong 记录了水晶纽带、祖先意识、苦难及其寻找被盗族人的过程。
 
 ## 水晶先锋的历史传记
 
-Riot 于 2016 年 5 月 12 日发布的传记与 Dreamsong 保存在[同期 Surrender at 20 档案](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html)中。[League Wiki 历史记录](https://wiki.leagueoflegends.com/en-us/Universe:Skarner)列出了包括 2019 年 6 月在内的后续修订。本文讨论与萨勒芬妮于 2020 年发布时相关的恕瑞玛叙事。
+Riot 于 2016 年 5 月 12 日发布的传记与 Dreamsong 保存在[同期 Surrender at 20 档案](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html)中。[League Wiki 历史记录](https://wiki.leagueoflegends.com/en-us/Universe:Skarner)列出了包括 2019 年 6 月在内的后续修订。
 
 ## 壳人族生命水晶与祖先意识
 

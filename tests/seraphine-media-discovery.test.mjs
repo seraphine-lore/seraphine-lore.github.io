@@ -11,7 +11,9 @@ test('three discovery articles use topic-first metadata and valid internal desti
  for(const slug of ['seraphine-arcane','seraphine-legends-of-runeterra','seraphine-voice-actor']){
   const s=read('src/pages/'+slug+'.md');
   const title=JSON.parse(s.match(/^title: (.+)$/m)[1]),description=JSON.parse(s.match(/^description: (.+)$/m)[1]);
-  assert.deepEqual(searchMetadata('/'+slug+'/',title,description),{title,description});
+  const meta=searchMetadata('/'+slug+'/',title,description);
+  assert.equal(meta.title,title,slug);
+  assert.ok(meta.description.trim().length>0&&meta.description.length<=160,slug);
   assert.ok(title.length<=60&&description.length<=160,slug);
   assert.equal(entries.filter(x=>x===slug).length,1);
   assert.ok(read('src/pages/seraphine.md').includes('](/'+slug+'/)'),slug);

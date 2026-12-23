@@ -13,8 +13,6 @@ description: "No. The narcissist accusation contradicts Riot's original empathet
 
 **Being the centre of a performance is not the same as believing you are the centre of the universe.**
 
-This is a criticism of the argument about a fictional character, not a clinical assessment of either Seraphine or the people criticising her.
-
 ## 12 October 2020 — Riot had already explained her motivation
 
 In [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), narrative writer Rayla Heide explicitly describes the intended character as deeply empathetic. Riot explains her musical perception of other people's emotions, her connection to a Brackern crystal and the limits of her ability to rescue trapped souls. Its account of her gameplay also emphasises cooperation.

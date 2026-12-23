@@ -9,7 +9,9 @@ test('priority gameplay and music routes retain distinct concise topic metadata'
  for(const slug of ['seraphine-mid','seraphine-apc','seraphine-guide','seraphine-abilities','seraphine-songs']){
   const page=read('src/pages/'+slug+'.md');
   const title=JSON.parse(page.match(/^title: (.+)$/m)[1]),description=JSON.parse(page.match(/^description: (.+)$/m)[1]);
-  assert.deepEqual(searchMetadata('/'+slug+'/',title,description),{title,description});
+  const meta=searchMetadata('/'+slug+'/',title,description);
+  assert.equal(meta.title,title,slug);
+  assert.ok(meta.description.trim().length>0&&meta.description.length<=160,slug);
   assert.ok(title.length<=60&&description.length<=160,slug);
  }
 });

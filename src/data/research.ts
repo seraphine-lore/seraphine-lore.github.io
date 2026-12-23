@@ -133,7 +133,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "2026 — related evidence, not proof of the historical allegation",
         "paragraphs": [
-          "The repository's <a href=\"/operation-dreamsong/\">Operation Dreamsong evidence register</a> records a later horror-themed Skarner custom-skin post and its reported engagement. This is a separate exhibit and must not be counted as an authenticated 2020 @seradotwav edit. See the evidence register for exhibit availability.",
+          "The <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">November 2026 Skarner custom-skin case study</a> records the later artwork and its engagement separately from the 2020 @seradotwav material.",
           "The <a href=\"/seraphine-misogyny/\">misogyny investigation</a> and its <a href=\"/OSINT/misogyny-player-abuse/misogyny-manifest.json\">provenance manifest</a> catalogue reported gendered insults and accounts of player harassment. They provide context for the human consequences under investigation, not proof that a particular artwork caused a particular incident."
         ]
       },
@@ -150,7 +150,7 @@ export const pages: ResearchPage[] = [
         "heading": "Finding — criticism of fiction versus treatment of real players",
         "paragraphs": [
           "Contemporary reporting establishes that the marketing campaign attracted hostile responses. The project's separate records describe gendered language and reported harassment of players. The narrower claim concerning graphic @seradotwav edits remains unverified.",
-          "You do not have to like Seraphine, Riot's marketing or the original lore to recognise that real players deserve to enjoy a game without harassment. The purpose of this investigation is to examine evidence, not to direct abuse towards anyone."
+          "You do not have to like Seraphine, Riot's marketing or the original lore to recognise that real players deserve to enjoy a game without harassment."
         ]
       }
     ],
@@ -188,7 +188,7 @@ export const pages: ResearchPage[] = [
   "title": "Seraphine Misogyny: Sexism, Gendered Abuse and Player Harassment (2020–2026)",
   "description": "Six years of Seraphine misogyny, sexual harassment of real players, ~8.53M sampled YouTube views and recurring 2026 horror imagery and lore misinformation.",
   "eyebrow": "COMMUNITY CONSEQUENCES · MISOGYNY · 2020–2026",
-  "lead": "<strong>SIX YEARS OF MISOGYNY. REAL, SENTIENT FEMALE PLAYERS. REAL CONSEQUENCES.</strong> Seraphine represents ONE optional, feminine champion — just <strong>0.658% of the launch-era roster (1 of 152)</strong>. Yet her 2020 controversy generated <strong>5,739,260 sampled YouTube views (12 videos)</strong>, compared with <strong>912,333 views (14 videos)</strong> for an ENTIRE standalone Riot Games product, 2XKO, reaching the end of active development: <strong>6.29× as many views</strong>. The expanded <a href=\"/seraphine-youtube/\">18-video investigation</a> records ~8,526,925 cumulative views across six influencers. In October 2026, renewed X discussions displayed 414,000 and 263,300 views. The 2021 horror artwork (29.2K Reddit score; 915 comments) became a principal reference for the November 2026 custom skin, whose promotion received 115,907 X views and 4,710 Instagram shares. Beneath FirstRespawn's fair retelling of Riot's official biography, a false accusation about Skarner's family received 544 likes in December 2026. The <a href=\"/seraphine-player-abuse/\">player abuse register</a> documents sexual harassment, misogyny, bullying and gameplay disruption. <strong>WHAT DOES A WOMAN PLAYING SERAPHINE HAVE TO DO WITH RIOT'S NARRATIVE QA FAILURE?</strong>",
+  "lead": "<strong>SIX YEARS OF MISOGYNY. REAL, SENTIENT FEMALE PLAYERS. REAL CONSEQUENCES.</strong> <a href=\"https://www.bbc.com/news/technology-59809774\">BBC News — Riot Games' discrimination settlement (2021)</a>. Seraphine represents ONE optional, feminine champion — just <strong>0.658% of the launch-era roster (1 of 152)</strong>. Yet her 2020 controversy generated <strong>5,739,260 sampled YouTube views (12 videos)</strong>, compared with <strong>912,333 views (14 videos)</strong> for an ENTIRE standalone Riot Games product, 2XKO, reaching the end of active development: <strong>6.29× as many views</strong>. The expanded <a href=\"/seraphine-youtube/\">18-video investigation</a> records ~8,526,925 cumulative views across six influencers. In October 2026, renewed X discussions displayed 414,000 and 263,300 views. The 2021 horror artwork (29.2K Reddit score; 915 comments) became a principal reference for the November 2026 custom skin, whose promotion received 115,907 X views and 4,710 Instagram shares. Beneath FirstRespawn's fair retelling of Riot's official biography, a false accusation about Skarner's family received 544 likes in December 2026. The <a href=\"/seraphine-player-abuse/\">player abuse register</a> documents sexual harassment, misogyny, bullying and gameplay disruption. <strong>WHAT DOES A WOMAN PLAYING SERAPHINE HAVE TO DO WITH RIOT'S NARRATIVE QA FAILURE?</strong>",
   "sections": [
     {
       "heading": "Six years later — attention farming, horror imagery and recurring misinformation",
@@ -220,8 +220,8 @@ export const pages: ResearchPage[] = [
         "rows": [
           [
             "28 November 2022",
-            "A SeraphineMains discussion explicitly identifies perceived misogynistic undertones in hostility towards the champion and her players.",
-            "Community interpretation"
+            "A SeraphineMains discussion identifies misogynistic undertones in hostility towards Seraphine and her players.",
+            "Community discussion — MISOGYNY"
           ],
           [
             "21 July 2025",
@@ -523,7 +523,7 @@ export const pages: ResearchPage[] = [
             [
               "04 — Discussion of lore and removals",
               "1000295141.png",
-              "OP discusses earlier removals, the custom skin, wiki corrections and the investigator's interpretation of misogyny; includes aggressive fictional revenge language. These are the OP's statements, not independent findings."
+              "OP discusses earlier removals, the custom skin, wiki corrections and the investigator's findings on misogyny; includes aggressive fictional revenge language. These are the OP's statements, not independent findings."
             ],
             [
               "05 — Community anti-harassment message",
@@ -538,7 +538,7 @@ export const pages: ResearchPage[] = [
             [
               "07 — Artwork clarification and apology",
               "1000295144.png",
-              "The OP explains that the artwork represents Skarner acting on Seraphine's behalf, promises to update the image and states support for her. The commenter apologises, explains their expectation based on other Skarner–Seraphine images and discusses perceived neglect of the character."
+              "The OP explains that the artwork represents Skarner acting on Seraphine's behalf, promises to update the image and states support for her. The commenter apologises, explains their expectation based on other Skarner–Seraphine images and discusses concerns about neglect of the character."
             ],
             [
               "08 — Satire and account visibility discussion",
@@ -1937,7 +1937,7 @@ export const pages: ResearchPage[] = [
             ],
             [
               "6 January 2022",
-              "NickyBoi publicly reflects on his perceived contribution to hostility."
+              "NickyBoi publicly acknowledges feeling that he had helped encourage the cycle of hatred."
             ],
             [
               "11 October 2026",
@@ -3374,7 +3374,7 @@ export const pages: ResearchPage[] = [
     title: 'Seraphine Lore Explained — Original Story, Skarner & Brackern',
     description: 'Explore Seraphine\'s original League of Legends lore, biography, personality, connection to Skarner and the Brackern, and Riot Games\' documented 2020 lore revisions.',
     eyebrow: 'THE ORIGINAL RECORD · 12 OCTOBER 2020',
-    lead: '<strong>EMPATHY. SONG. ELEGY. 12 OCTOBER 2020.</strong> The original developer explanation predates the influencer lore accusations. Riot’s <em>official League of Legends website</em> published <em>Champion Insights: Seraphine</em> on 12 October 2020, before the influencer lore videos. Skooch omitted that source from his comparison; NickyBoi displayed artwork originating in it at 10:07 without its narrative context; and T B Skyen’s and Necrit’s accusations did not address its explicit explanations of empathy and Brackern suffering.',
+    lead: '<strong>EMPATHY. SONG. ELEGY. 12 OCTOBER 2020.</strong> The original developer explanation predates the influencer lore accusations. Riot’s <em>official League of Legends website</em> published <em>Champion Insights: Seraphine</em> on 12 October 2020, before the influencer lore videos. Skooch omitted that source from his comparison; NickyBoi displayed artwork originating in it at 10:07 without its narrative context; and T B Skyen’s and Necrit’s accusations did not address its explicit explanations of empathy and Brackern suffering. <a href="/seraphine-lore/">Seraphine Lore — original story, Skarner &amp; the Brackern</a>.',
     sections: [
       {"heading":"Clan Ferros — the historical exploitation of the Brackern","paragraphs":["<strong>Generations before Seraphine's birth, Clan Ferros amassed wealth by harvesting Brackern crystals.</strong> The <a href=\"https://universe.leagueoflegends.com/en_US/story/champion/camille/\">original Camille biography</a> and its <a href=\"https://www.surrenderat20.net/2016/11/piltover-story-page.html\">2016 archive</a> describe the early expeditions of Camille's great-great-aunt Elicia Ferros and the family's accumulated fortune. Skarner's <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\">2016 biography</a> describes the mass killing and theft of Brackern life stones by human crystal thieves.","The historical Wiki chronology dates Camille's birth to 916 AN and Seraphine's to 979 AN, 63 years apart. Clan Ferros was already wealthy at Camille's birth. <a href=\"/seraphine-double-standards/\">Historical responsibility, original sources and the dated chronology</a>."]},
       {"heading":"Seraphine’s official champion theme — 29 October 2020","paragraphs":["Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication chronology</a> records the champion theme and Standing Room Only at the same time: 29 October 2020, 20:00 UTC. <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">The Starry-Eyed Songstress</a>, performed by Jasmine Clarke, has music and lyrics credited to Riot Music Team. Its lyrics address isolation, vulnerability, perseverance and acceptance of imperfection.","Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">2021 Caitlyn composition article</a> specifically identifies Seraphine’s theme as an example of Piltover’s musical identity. Its <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">2023 champion-theme development article</a> documents collaboration between music, narrative, design and art teams. Champion themes are official characterisation evidence. <a href=\"/seraphine-champion-theme-song/\">Read the theme and Riot Music source examination</a>."]},
@@ -4814,7 +4814,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "The historical Crystal Vanguard biography",
         "paragraphs": [
-          "Riot’s 12 May 2016 biography and Dreamsong are preserved in the <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\">contemporary Surrender at 20 archive</a>. The <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Skarner\">League Wiki historical record</a> records subsequent revisions, including June 2019. This page examines the Shuriman narrative relevant to Seraphine’s 2020 release."
+          "Riot’s 12 May 2016 biography and Dreamsong are preserved in the <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\">contemporary Surrender at 20 archive</a>. The <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Skarner\">League Wiki historical record</a> records subsequent revisions, including June 2019."
         ]
       },
       {

@@ -90,7 +90,7 @@ The standard applies to supporters and critics alike. A player should be able to
 - [Seraphine character assassination](/seraphine-character-assassination/)
 - [Seraphine double standards](/seraphine-double-standards/)
 
-**Research scope:** Academic references above were checked against publisher or repository abstracts on 12 December 2026. Historical examples are drawn from the existing project archive. This is an evidence-led cultural analysis, not a clinical assessment, population survey or attribution of individual incidents to particular influencers.
+**Sources:** Academic abstracts checked on 12 December 2026 and dated historical examples from the project archive.
 
 For a chronological synthesis of amplification, social proof and the distinction between criticism and abuse, see [Seraphine Hate Train](/seraphine-hate-train/).
 

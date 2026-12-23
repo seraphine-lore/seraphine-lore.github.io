@@ -76,7 +76,7 @@ Riot's [2021 statement on LGBTQIA+ storytelling](https://www.leagueoflegends.com
 
 ## 7. LGBT fandom and bisexual visibility
 
-Fans were discussing a gay or bisexual reading of Seraphine as early as [September 2020](https://www.reddit.com/r/SeraphineMains/comments/izvy01/). A [24 September 2024 Bi Visibility Day discussion](https://www.reddit.com/r/SeraphineMains/comments/1fonqho/) brings together the song, Scratch and Ekko as reasons for a bisexual interpretation. These discussions document community interpretation, rather than a developer announcement.
+Fans were discussing a gay or bisexual reading of Seraphine as early as [September 2020](https://www.reddit.com/r/SeraphineMains/comments/izvy01/). A [24 September 2024 Bi Visibility Day discussion](https://www.reddit.com/r/SeraphineMains/comments/1fonqho/) brings together the song, Scratch and Ekko as reasons for a bisexual interpretation. These are fan discussions, rather than a developer announcement.
 
 Fans do not need a formal canon label in order to identify with a fictional character. Nor should a bisexual reading be dismissed merely because a character admires someone of a different gender. It is equally legitimate for another fan to interpret the existing material differently.
 
@@ -110,6 +110,6 @@ The combined material makes a bisexual reading worth taking seriously. It should
 
 Related research: [Original lore](/seraphine-original-lore/) · [Seraphine sexism](/seraphine-sexism/) · [Seraphine player abuse](/seraphine-player-abuse/) · [Seraphine Belle Delphine](/seraphine-belle-delphine/) · [Seraphine accessibility](/seraphine-accessibility/).
 
-**Research scope:** 12 December 2026. Official release metadata, the campaign writer's account, Riot developer articles, game dialogue transcripts and dated community discussions. The review covers recording links and published chapter descriptions, not an independent listening review.
+**Sources reviewed on 12 December 2026:** Official release metadata, the campaign writer's account, Riot developer articles, game dialogue transcripts, recording links, published chapter descriptions and dated community discussions.
 
 [The original @seradotwav campaign — creative intent, representation and community reception](/seraphine-seradotwav/).

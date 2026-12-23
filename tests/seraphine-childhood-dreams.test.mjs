@@ -8,7 +8,7 @@ const article = read('src/pages/seraphine-childhood-dreams.md');
 test('Childhood Dreams distinguishes the original, social-media cover and distributed single', () => {
   for (const phrase of ['17 February 2017', '17 July 2020', '25 September 2020', 'Jasmine Clarke', 'Ariadne Jenssen and Sebastian Teigen', 'Absofacto and Kosuke Kasza', '2 minutes 44 seconds', 'https://open.spotify.com/album/5zjrTAAnB6fe6ngHCbkPQ4', 'https://us.millenium.gg/news/19782.html', '/seraphine-champion-theme-song/']) assert.ok(article.includes(phrase), phrase);
   assert.match(article, /not by a newly retrieved original SoundCloud timestamp/);
-  assert.match(article, /No full lyrics are reproduced here/);
+  assert.doesNotMatch(article, /No full lyrics are reproduced here|not a recommendation to sacrifice sleep or relationships/);
   assert.doesNotMatch(article, /I dream a hundred dreams a minute/);
 });
 

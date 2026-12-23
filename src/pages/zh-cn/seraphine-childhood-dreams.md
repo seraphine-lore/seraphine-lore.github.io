@@ -5,7 +5,7 @@ description: "了解萨勒芬妮的 Childhood Dreams 翻唱、Jasmine Clarke 的
 original: "/seraphine-childhood-dreams/"
 ---
 
-本文为站内英文研究文章的简体中文译文。原始资料链接、日期、时间戳及关键英文引文予以保留；中文引文仅供阅读参考，并非 Riot 官方本地化文本。
+简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-childhood-dreams/)。
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
@@ -55,7 +55,7 @@ Childhood Dreams 是挪威艺人 ARY 于 2017 年发行的歌曲的翻唱，为�
 | 灵感 | 创造新事物的兴奋感维持着叙述者的抱负。 |
 | 坚持 | 回到长久以来的愿望，为不断变化的自我认知提供延续性。 |
 
-这是对主题的解读，而非对词曲作者私下意图的陈述。投入创作的体验并非建议牺牲睡眠或人际关系。完整歌词见[获授权的 JOOX 歌词及署名页面](https://www.joox.com/my-en/single/hmjKEmy6lumaNpc2v00QLw%3D%3D)；本文不转载整首歌词。
+完整歌词见[获授权的 JOOX 歌词及署名页面](https://www.joox.com/my-en/single/hmjKEmy6lumaNpc2v00QLw%3D%3D)。
 
 ## 从 Indie 到 Superstar — 音乐身份与合作
 
@@ -73,7 +73,7 @@ Riot 的[官方终极皮肤说明](https://www.leagueoflegends.com/en-us/news/ga
 
 ## 保存的 Childhood Dreams 证据
 
-本调查既有的 [YouTube 搜索截图](/images/seraphine-childhood-dreams.jpg)保留在仓库原始位置。[来源元数据](/images/seraphine-childhood-dreams.source.json)记录 JPEG 尺寸、字节数、Git blob 校验值及聆听链接。本文没有修改或复制该图片。它记录后来的搜索观察，而不是 2020 年 7 月的发布或创作者意图的声明。
+本调查既有的 [YouTube 搜索截图](/images/seraphine-childhood-dreams.jpg)保留在仓库原始位置。[来源元数据](/images/seraphine-childhood-dreams.source.json)记录 JPEG 尺寸、字节数、Git blob 校验值及聆听链接。它记录后来的搜索观察，而不是 2020 年 7 月的发布或创作者意图的声明。
 
 ## 童年音乐起点与恐怖图像的对照
 
@@ -81,7 +81,7 @@ Riot 的[官方终极皮肤说明](https://www.leagueoflegends.com/en-us/news/ga
 
 将这些音乐起点与[2021 年 6 月描绘其虚构肢解的社区恐怖美术作品（英文）](/seraphine-is-so-pretty/)以及[2026 年 11 月 It That Sings 自制皮肤（英文）](/seraphine-it-that-sings-skarner-custom-skin/)作对照；后者创作者明确承认以早期图片作为主要参考。原始帖子的惩罚性评论与记录的 29.2K Reddit 分数，使这项对照与对拟社会仇恨常态化的调查相关。令人不适的证据保存在[证据登记册](/OSINT/community-culture/manifest.json)，本文不直接展示。
 
-**社区厌女现象 · 玩家性骚扰 · 未成年人保护。** 关注的不仅是虚构角色，还包括可能遇到性化侮辱、歧视性辱骂及令人不适的图像的真实玩家与年轻粉丝。参阅[玩家骚扰与独立研究（英文）](/seraphine-player-harassment/)、[拟社会仇恨（英文）](/seraphine-parasocial-hatred/)、[厌女现象（英文）](/seraphine-misogyny/)及[儿童保护（英文）](/seraphine-child-safeguarding/)。虚构图像与真实玩家证据是不同类别；有记录的联系是社区背景，而不是声称听音乐导致虐待行为。
+**社区厌女现象 · 玩家性骚扰 · 未成年人保护。** 关注的不仅是虚构角色，还包括可能遇到性化侮辱、歧视性辱骂及令人不适的图像的真实玩家与年轻粉丝。参阅[玩家骚扰与独立研究（英文）](/seraphine-player-harassment/)、[拟社会仇恨（英文）](/seraphine-parasocial-hatred/)、[厌女现象（英文）](/seraphine-misogyny/)及[儿童保护（英文）](/seraphine-child-safeguarding/)。
 
 ## 音乐欣赏与准确批评
 
