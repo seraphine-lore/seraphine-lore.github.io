@@ -255,7 +255,7 @@ Her music includes:
 
 Six years of misinformation surrounding Seraphine's original characterisation are documented across 18 YouTube videos, six influencers and 144 video–source classifications, representing ~8.53 million cumulative views.
 
-The investigation documents omitted primary sources, incomplete biography comparisons, influencer admissions, community MISOGYNY and the harassment of real players.
+Omitted primary sources, incomplete biography comparisons, influencer admissions, community MISOGYNY and harassment of real players.
 
 [Full investigation](/seraphine-lore-misinformation-investigation/) · [Influencer evidence matrix](/seraphine-youtube/) · [Real player abuse](/seraphine-player-abuse/) · [Historical primary-source archive](/primary-source-archive/)
 

@@ -10,7 +10,7 @@ heroSubtitle: "1 AND 20 DECEMBER 2026 — 34,637 AND 3,339 BYTES REMOVED. The re
 
 ## The editorial record
 
-This case study concerns the public edits to Wikipedia's *Seraphine (League of Legends)* article and its Talk page between 20 November and 21 December 2026. The revision-history captures identify the Wikipedia account Kung Fu Man as the editor responsible for two article reversions and one separate Talk-page reversion. The investigation examines the specific corrections, the reasons recorded in the edit summaries and the consequences for the completeness of the article.
+Between 20 November and 21 December 2026, the revision-history captures identify the Wikipedia account Kung Fu Man as the editor responsible for two reversions of the *Seraphine (League of Legends)* article and one separate Talk-page reversion.
 
 **WHICH SOURCES, SPECIFICALLY? WHICH STATEMENTS DO THEY FAIL TO SUPPORT?**
 

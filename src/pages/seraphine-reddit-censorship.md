@@ -68,7 +68,7 @@ A community can restrict promotional submissions, including posts directing peop
 
 The irony is that the project examines influencer accountability, misinformation, misogyny and online harassment — precisely the sorts of online controversies that motivated me to approach Charlie in the first place. I wanted him to consider the research; the moderation decision is not a response from Charlie himself.
 
-**The distinction matters: the earlier showcase was explicitly removed by Reddit's filters. This submission was explicitly removed by subreddit moderators, with spam cited as the reason.**
+**The earlier showcase was explicitly removed by Reddit's filters. This submission was explicitly removed by subreddit moderators, with spam cited as the reason.**
 
 The supplied Reddit share URL is retained for readers. The original screenshots remain privately preserved; the published exhibits are lossless crops of their decoded pixels with the specified redaction.
 

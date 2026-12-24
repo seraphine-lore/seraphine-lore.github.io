@@ -33,7 +33,7 @@ Read the [complete biography revision comparison](/seraphine-lore-changes/) rath
 
 Skarner's 2016 story depicts grief at what humanity took from the Brackern and his effort to communicate that grief. Seraphine's 2020 elegy complements that narrative by depicting a human who can perceive the song of consciousness within crystals and express sorrow through music.
 
-The comparison is not an assertion that the two characters met, that the elegy physically rescued the souls, or that the crystal is Skarner. It is an analysis of the original writers' use of song as a means of communication and remembrance.
+Song connects the original writers' themes of communication and remembrance.
 
 See [Seraphine DreamSONG](/seraphine-dreamsong/) for the distinct historical and communication-focused analysis and [Skarner DreamSONG](/skarner-dreamsong/) for the original story and its unnamed survivor.
 

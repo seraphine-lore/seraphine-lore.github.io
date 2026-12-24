@@ -113,8 +113,6 @@ Riot monetises optional digital content, including skins and event passes. Champ
 
 Seraphine’s 2020 release combined a fictional social media campaign, collaboration with K/DA and a 3,250 RP Ultimate skin. The release also prompted commercialisation criticism and the Sona-copy allegation. Riot's [2020 development retrospective](https://www.leagueoflegends.com/en-gb/news/dev/dev-a-look-back-at-league-in-2020/) identifies Seraphine as a mid-lane release; [patch 13.21](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-13-21-notes/) confirms her original mid-lane design and the later player preference for support. [Patch 10.2](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-10-2-notes/) identifies Sona as an enchanter. The allegation of knowing Brackern exploitation for personal fame is unsupported by Riot Games’ primary-source evidence and contradicts her documented motivations.
 
-The investigation examines how those separate criticisms became associated with accusations of knowingly exploiting the Brackern, and how influencer coverage compared with the primary evidence available at the time.
-
 ### Wild Rift and Mobile Legends: Bang Bang
 
 | Product | Developer | Platform and market context |

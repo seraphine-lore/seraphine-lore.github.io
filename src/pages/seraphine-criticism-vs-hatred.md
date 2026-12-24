@@ -13,8 +13,6 @@ Nobody is obliged to like Seraphine. Players are entitled to dislike her music, 
 
 **Freedom to criticise a fictional character is not a licence to mistreat the real people who enjoy that character.**
 
-The investigation applies that distinction to its own work as well as to the commentary it examines. A sharp rebuttal can be justified by the evidence; personal retaliation is not a substitute for one. The aim is better criticism, not compulsory admiration.
-
 ## 1. Four different questions that should not be confused
 
 | Question | Appropriate evidence or response |

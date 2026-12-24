@@ -15,7 +15,7 @@ This does not make every negative opinion about the champion sexist. Criticism o
 
 **Pink hair is not a moral failing. Femininity is not a gameplay defect. Neither tells you whether a human being is capable of playing League of Legends.**
 
-This article examines the reasoning and participation barriers behind the conduct. The [Seraphine misogyny register](/seraphine-misogyny/) preserves the dated evidence; the [player harassment register](/seraphine-player-harassment/) and [expanded player abuse investigation](/seraphine-player-abuse/) preserve the wider history of reported in-game abuse.
+Dated evidence: [Seraphine misogyny register](/seraphine-misogyny/), [player harassment register](/seraphine-player-harassment/) and [expanded player abuse investigation](/seraphine-player-abuse/).
 
 ## 1. Sexism was being challenged before the champion was playable
 

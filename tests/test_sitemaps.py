@@ -54,6 +54,45 @@ class SitemapTests(unittest.TestCase):
         for name, content in originals.items():
             self.assertEqual((self.dist / name).read_bytes(), content)
 
+    def test_seraphine_copy_and_index(self):
+        self.fixture([self.page("/"), self.page("/pt-br/")])
+        generate(self.dist)
+        self.assertEqual((self.dist / "sitemap-seraphine.xml").read_bytes(),
+                         (self.dist / "sitemap.xml").read_bytes())
+        root = ET.parse(self.dist / "sitemap-seraphine-index.xml").getroot()
+        self.assertEqual(root.tag, f"{{{NS}}}sitemapindex")
+        self.assertEqual(len(root), 1)
+        locations = root.findall(f"{{{NS}}}sitemap/{{{NS}}}loc")
+        self.assertEqual([loc.text for loc in locations], [ORIGIN + "/sitemap-seraphine.xml"])
+
+    def test_nested_sitemap_matches_canonical_xml(self):
+        self.fixture([self.page("/"), self.page("/de-de/")])
+        generate(self.dist)
+        self.assertEqual((self.dist / "sitemap/sitemap.xml").read_bytes(),
+                         (self.dist / "sitemap.xml").read_bytes())
+
+    def test_refuses_nested_overwrite(self):
+        self.fixture([self.page("/")])
+        nested = self.dist / "sitemap/sitemap.xml"
+        nested.parent.mkdir()
+        nested.write_bytes(b"existing")
+        with self.assertRaisesRegex(ValueError, "Refusing to overwrite"):
+            generate(self.dist)
+        self.assertEqual(nested.read_bytes(), b"existing")
+        self.assertFalse((self.dist / "sitemap.xml").exists())
+
+    def test_refuses_seraphine_overwrite(self):
+        self.fixture([self.page("/")])
+        for name in ("sitemap-seraphine.xml", "sitemap-seraphine-index.xml"):
+            with self.subTest(name=name):
+                path = self.dist / name
+                path.write_bytes(b"existing")
+                with self.assertRaisesRegex(ValueError, "Refusing to overwrite"):
+                    generate(self.dist)
+                self.assertEqual(path.read_bytes(), b"existing")
+                self.assertFalse((self.dist / "sitemap.xml").exists())
+                path.unlink()
+
     def test_rejects_noncanonical_page(self):
         home = self.page("/")
         wrong = self.page("/wrong/", canonical=home)

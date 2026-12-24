@@ -85,11 +85,15 @@ def astro_urls(dist):
 def generate(dist):
     urls = canonical_urls(dist)
     legacy = astro_urls(dist)
-    for name in ("sitemap.txt", "sitemap.xml"):
-        if (dist / name).exists():
-            raise ValueError("Refusing to overwrite existing " + name)
+    alias = dist / "sitemap-seraphine.xml"
+    index = dist / "sitemap-seraphine-index.xml"
+    nested = dist / "sitemap" / "sitemap.xml"
     text_path = dist / "sitemap.txt"
     xml_path = dist / "sitemap.xml"
+    for path in (text_path, xml_path, alias, index, nested):
+        if path.exists():
+            raise ValueError("Refusing to overwrite existing " + str(path.relative_to(dist)))
+    nested.parent.mkdir(exist_ok=True)
     text_path.write_text("\n".join(urls) + "\n", encoding="utf-8")
     ET.register_namespace("", NS)
     root = ET.Element(TAG + "urlset")
@@ -100,6 +104,13 @@ def generate(dist):
         raise ValueError("Sitemap exceeds 50 MiB")
     if text_path.read_text(encoding="utf-8").splitlines() != urls or xml_urls(xml_path) != urls:
         raise ValueError("Alternative sitemap content mismatch")
+    xml_content = xml_path.read_bytes()
+    alias.write_bytes(xml_content)
+    nested.write_bytes(xml_content)
+    index_root = ET.Element(TAG + "sitemapindex")
+    child = ET.SubElement(index_root, TAG + "sitemap")
+    ET.SubElement(child, TAG + "loc").text = f"{ORIGIN}/{alias.name}"
+    index.write_bytes(ET.tostring(index_root, encoding="utf-8", xml_declaration=True) + b"\n")
     print(f"Alternative sitemaps validated: {len(urls)} canonical URLs in sitemap.txt and sitemap.xml")
     missing = set(urls) - set(legacy)
     extras = set(legacy) - set(urls)

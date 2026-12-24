@@ -240,6 +240,13 @@
       "sha256": "9923f13e84bb93a962f9646404fa61428f1f8f5620e5e144c696547c228dfc17",
       "sourceSha256": "80abbcaaa52e6c78d8e689e5eac47a9758b25bd37583f908ca81e3c59ba72794",
       "publicationStatus": "Published lossless PNG conversion of supplied attachment"
+    },
+    {
+      "path": "public/OSINT/seo/2026-12-23-bing-seraphine-lore-ranking-2.webp",
+      "originalFilename": "image.webp",
+      "sha256": "df0825a0403e959ae7be0719b4ca29807cc2ea725deeead98c9ce2aae49eb5cb",
+      "sourceSha256": "df0825a0403e959ae7be0719b4ca29807cc2ea725deeead98c9ce2aae49eb5cb",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
     }
   ]
 }

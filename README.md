@@ -48,19 +48,14 @@ Riot acknowledged a narrative execution defect in her original dialogue.
 
 **6.29 TIMES as many total views. 7.34 TIMES as many views per video.**
 
-| Seraphine coverage | Subscribers |
-|---|---:|
-| Necrit | ~939,000 |
-| ProGuides | ~840,000 |
-| TBSkyen Shorts | ~737,000 |
-| Skooch | ~455,000 |
-| TBSkyen main channel | ~349,000 |
-| NickyBoi | ~242,000 |
-
-| 2XKO coverage | Subscribers |
-|---|---:|
-| [penguinz0 (MoistCr1TiKaL)](https://www.youtube.com/@penguinz0) | [~18,300,000](https://vidiq.com/youtube-stats/channel/%40penguinz0/) |
-| [Maximilian Dood](https://www.youtube.com/@Maximilian_Dood) | [~1,910,000](https://vidiq.com/youtube-stats/channel/%40maximilian_dood/) |
+| Seraphine coverage | Subscribers | 2XKO coverage | Subscribers |
+|---|---:|---|---:|
+| Necrit | ~939,000 | [penguinz0 (MoistCr1TiKaL)](https://www.youtube.com/@penguinz0) | [~18,300,000](https://vidiq.com/youtube-stats/channel/%40penguinz0/) |
+| ProGuides | ~840,000 | [Maximilian Dood](https://www.youtube.com/@Maximilian_Dood) | [~1,910,000](https://vidiq.com/youtube-stats/channel/%40maximilian_dood/) |
+| TBSkyen Shorts | ~737,000 |  |  |
+| Skooch | ~455,000 |  |  |
+| TBSkyen main channel | ~349,000 |  |  |
+| NickyBoi | ~242,000 |  |  |
 
 **Twelve videos published between 12 October and 14 November 2020 ALONE.**
 
@@ -1071,9 +1066,9 @@ Following my corrective research, Google Search now displays the SINGING ELEGY a
 
 | Dated search capture | Recorded position |
 | --- | --- |
+| [Bing SEO breakthrough — 23 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-23-bing-seraphine-lore-ranking-2.webp) | **#2 for Seraphine lore — immediately below Riot Games, ten calendar days after v1.0.0** |
 | [Google search capture — 18 December 2026](https://seraphine-lore.github.io/search-rankings/) | #4 and #5 for Seraphine lore |
 | [Bing search capture — 18 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png) | #5, page one, for Seraphine lore |
-
 | [Google — seraphine tbskyen, 18 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-18-google-seraphine-tbskyen-ranking-1.png) | #1, above AI Overview |
 | [Google — tbskyen Seraphine, 18 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings-1-and-2.png) | #1 and #2 |
 

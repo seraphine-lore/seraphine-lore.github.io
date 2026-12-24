@@ -13,8 +13,6 @@ Seraphine is misunderstood when criticism of Riot's marketing, the original Hext
 
 These are not equivalent descriptions. The original sources deserve to be examined together, including the passages that complicate both the criticism and the defence.
 
-**A familiar interpretation is not necessarily a faithful interpretation.**
-
 ## Read the original narrative in publication order
 
 | Source | Why it matters |
@@ -65,7 +63,7 @@ The [Claude evidence](/seraphine-claude/) and [Gemini evidence](/seraphine-gemin
 
 ## Conclusion
 
-Seraphine's original narrative can be criticised without reducing her to a caricature. The most useful starting point is the original developer explanation, followed by the historical biography, short story, music and dialogue in their proper context. The purpose of this reading guide is to make those sources easier to find and compare, not to require readers to like the champion.
+Start with Riot's original developer explanation, followed by the historical biography, short story, music and dialogue.
 
 **Read the sources. Criticise the writing. Keep the distinction between the fictional character and the real people who play her.**
 

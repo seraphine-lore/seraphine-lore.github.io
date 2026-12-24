@@ -11,7 +11,7 @@ description: "Journalist briefing and evidence index for the Seraphine investiga
 
 Seraphine helped Skarner's people by HEARING their suffering and SINGING their ELEGY. Riot established her EMPATHY on 12 October 2020, before the launch controversy.
 
-This investigation documents six years of misinformation, community MISOGYNY and SEXUAL HARASSMENT of real players. The examination covers 18 videos, six influencers, eight primary-source pillars and 144 video–source classifications, with ~8,526,925 cumulative sampled views.
+Six years of misinformation, community MISOGYNY and SEXUAL HARASSMENT of real players. 18 videos, six influencers, eight primary-source pillars and 144 video–source classifications, with ~8,526,925 cumulative sampled views.
 
 ## Key findings and evidence for journalists
 
@@ -25,7 +25,7 @@ This investigation documents six years of misinformation, community MISOGYNY and
 | SEXUAL HARASSMENT OF PLAYERS | Player testimony includes gendered and sexuality-related insults. Independent online-gaming research reports sexual harassment among 56.6% of its sample of 182 women, not a Seraphine-specific prevalence estimate. [Player harassment and research](/seraphine-player-harassment/) · [Study](https://pubmed.ncbi.nlm.nih.gov/38712842/) |
 | PARASOCIAL HATRED AND HORROR IMAGERY | Childhood Dreams depicts the fictional singer as a child with a guitar. In the original Runeterra chronology she was 17 in 996 AN ([League Wiki, citing Riot Reav3](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)). The June 2021 artwork depicts her body being dismembered; its thread recorded a 29.2K score and punitive comments. The 2026 custom-skin creator acknowledged it as a main reference. [Childhood Dreams](/seraphine-childhood-dreams/) · [2021 artwork case study](/seraphine-is-so-pretty/) · [2026 custom skin](/seraphine-it-that-sings-skarner-custom-skin/) · [Parasocial hatred](/seraphine-parasocial-hatred/) |
 | MINORS AND SAFEGUARDING | On 12 October 2020, TBSkyen discussed a hypothetical 13-year-old following @seradotwav. On 18 June 2021, he estimated an 80% chance of having to delete comments for slurs or violent insults. [Child safeguarding](/seraphine-child-safeguarding/) |
-| WIKI AND AI CORRECTIONS | The archive documents two League Wiki audio edits totalling +3,831 bytes, a separate historical-lore contribution acknowledgement, Google indexing validation and dated Claude and Gemini corrections. [Corrections](/seraphine-corrections/) · [Wiki corrections](/seraphine-wiki-corrections/) · [Claude](/seraphine-claude/) · [Gemini](/seraphine-gemini/) |
+| WIKI AND AI CORRECTIONS | Two League Wiki audio edits totalling +3,831 bytes, a separate historical-lore contribution acknowledgement, Google indexing validation and dated Claude and Gemini corrections. [Corrections](/seraphine-corrections/) · [Wiki corrections](/seraphine-wiki-corrections/) · [Claude](/seraphine-claude/) · [Gemini](/seraphine-gemini/) |
 
 The 18-video sample measures cumulative views, not unique viewers. The player accounts are not a representative survey.
 

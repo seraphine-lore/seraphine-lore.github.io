@@ -40,7 +40,7 @@ The investigation's [timestamped capture](/OSINT/YouTube/images/why-seraphine-is
 
 **Twelve days.** The relevant developer article had been publicly available for twelve days before the video appeared.
 
-Using a source's illustrations whilst failing to address its directly contradictory narrative context is a fundamentally inadequate basis for character analysis. Showing the artwork does not demonstrate precisely which passages the commentator read, but the documented omission is material regardless of its cause.
+The commentator used the official source's artwork whilst omitting its directly contradictory narrative context.
 
 [Full video audit](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) · [Source comparison](/seraphine-nickyboi/).
 

@@ -9,7 +9,7 @@ description: "Claude's November and December 2026 Seraphine lore corrections, tr
 
 ## When Claude became an example of the problem
 
-The investigation records two dated Claude interactions in which the AI acknowledged reproducing misleading secondary framing about Seraphine. The first, on 29 November 2026, explicitly identifies two source-attribution failures and describes the influence of the 2020 framing. The second, on 2 December, revisits the original narrative, the biography revisions and real-player harassment.
+On 29 November 2026, Claude acknowledged reproducing misleading secondary framing about Seraphine, identified two source-attribution failures and described the influence of the 2020 framing. On 2 December, Claude revisited the original narrative, biography revisions and real-player harassment.
 
 **A confident answer does not become a primary source simply because an AI generated it.**
 

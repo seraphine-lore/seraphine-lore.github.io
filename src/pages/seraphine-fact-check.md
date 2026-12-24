@@ -81,7 +81,7 @@ The [primary-source archive](/primary-source-archive/) connects the underlying r
 
 ## Follow the documented corrections
 
-The [master corrections register](/seraphine-corrections/) records the Wiki additions, Google Search Console validation and dated AI answer corrections. The [Gemini](/seraphine-gemini/) and [Claude](/seraphine-claude/) articles preserve specific examples of generated answers being corrected. A corrected answer in one conversation does not establish a permanent change to the model or search index.
+The [master corrections register](/seraphine-corrections/) records the Wiki additions, Google Search Console validation and dated AI answer corrections. The [Gemini](/seraphine-gemini/) and [Claude](/seraphine-claude/) articles preserve specific examples of generated answers being corrected.
 
 The [main investigation](/seraphine-lore-misinformation-investigation/) contains the timestamped commentator audits. The source comparisons show why the omissions matter: the omitted explanations directly challenge the accusations being circulated. The [player abuse register](/seraphine-player-harassment/) documents the real people whose experiences must not be reduced to a disagreement about fictional lore.
 

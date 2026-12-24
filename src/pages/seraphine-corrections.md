@@ -7,7 +7,7 @@ description: "Dated register of Seraphine League Wiki corrections, before-and-af
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
-This register brings together documented corrections to the public information surrounding Seraphine. It distinguishes edits to reference material, search-index validation, individual AI answers and acknowledgements of feedback. The original source documents remain the foundation of the investigation. HEAR the SONG. LISTEN to the ELEGY.
+Wiki edits, search-index validation, dated AI answer corrections and feedback acknowledgements. HEAR the SONG. LISTEN to the ELEGY.
 
 ## League Wiki — before and after
 

@@ -7,6 +7,18 @@ description: "First-party Google Search Console data: top-ten average position t
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
+## 23 December 2026 — SEO BREAKTHROUGH: #2 on Bing for Seraphine lore
+
+**TEN CALENDAR DAYS after the official v1.0.0 release on 13 December 2026.** The 19:59 desktop Bing capture for `seraphine lore` displays the [Seraphine Lore homepage](/) at **#2**, immediately below Riot Games' official biography and above the League of Legends Fandom Wiki. The earlier 18 December Bing capture recorded #5.
+
+| Search engine | Query | Position in captured results |
+| --- | --- | --- |
+| Bing | seraphine lore | **#2** |
+
+The displayed title is “Seraphine Lore — Original Story, Skarner & Misinformation”, accompanied by the Seraphine portrait favicon.
+
+[View the original WebP screenshot](/OSINT/seo/2026-12-23-bing-seraphine-lore-ranking-2.webp) · [Capture provenance and SHA-256](/OSINT/seo/2026-12-23-bing-seraphine-lore-ranking-2.md) · [Project achievements](/achievements/)
+
 ## 18 December 2026 — Google #1 and #2 for TBSkyen and Seraphine
 
 Five calendar days after v1.0.0, two mobile Google captures at 20:25 show the investigation occupying the leading search results for both word orders.
@@ -30,7 +42,7 @@ The first result's snippet summarised Seraphine's empathy rather than the materi
 | **#4** | [Seraphine Lore Misinformation Investigation](/seraphine-lore-misinformation-investigation/) |
 | **#5** | [Seraphine League of Legends — Original Lore, Controversy & Misinformation](/seraphine-league-of-legends/) |
 
-The 00:33 mobile screenshot shows both results above the League of Legends Wiki. The query and numerical positions are recorded by the CTO; the capture does not include the complete results list. These positions are not Search Console averages.
+The 00:33 mobile screenshot shows both consecutive results above the League of Legends Wiki. The CTO recorded positions #4 and #5.
 
 [View the PNG screenshot](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.png) · [Dated evidence and SHA-256](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md) · [Dark Arts of SEO](/seraphine-seo/)
 

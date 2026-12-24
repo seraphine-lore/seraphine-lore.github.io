@@ -7,7 +7,7 @@ description: "Chronological evidence register from Skarner's 2016 DreamSONG to D
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
-The original evidence existed before the controversy. This timeline places the original narrative, influencer coverage, community misogyny, real-player testimony and subsequent corrections in chronological order. **Popularity is not a substitute for primary-source verification.** The date of publication matters when examining which material was available to a commentator; the date of an evidence capture matters when comparing its reach.
+The original evidence existed before the controversy.
 
 **Jump to:** [Original foundations](#original-foundations-2016) · [Release and amplification](#release-and-amplification-2020) · [Real-player consequences](#real-player-consequences-20212025) · [Renewed investigation](#renewed-investigation-2026) · [Corrections and accountability](#corrections-and-accountability-novemberdecember-2026).
 

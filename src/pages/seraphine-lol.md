@@ -11,7 +11,7 @@ description: "Explore Seraphine LoL lore, Skarner and the Brackern, 2020 champio
 
 Seraphine is the Starry-Eyed Songstress in League of Legends (LoL). Riot introduced her as a playable musical mage in October 2020, alongside an alternate fictional music career culminating in a collaboration with K/DA. Since then, her musical and cooperative identity has appeared in several different games and settings.
 
-This guide examines her development across the League franchise. It is distinct from the [general character profile](/seraphine/) and the [Seraphine League of Legends — original lore, controversy and misinformation](/seraphine-league-of-legends/) research guide.
+[General character profile](/seraphine/) · [Seraphine League of Legends — original lore, controversy and misinformation](/seraphine-league-of-legends/)
 
 ## Release and development milestones
 

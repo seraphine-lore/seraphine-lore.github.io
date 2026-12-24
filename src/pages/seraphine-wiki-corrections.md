@@ -7,7 +7,7 @@ description: "Documented League of Legends Wiki contributions correcting Seraphi
 
 **HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
 
-This page documents our contributions to the League of Legends Wiki concerning Seraphine's original characterisation and the Brackern-related dialogue. It provides a dedicated reference for the Wiki evidence within the [master corrections register](/seraphine-corrections/). The original screenshots, displayed timestamps and source references are retained so readers can examine the evidence themselves.
+League of Legends Wiki contributions: Seraphine's original characterisation and Brackern-related dialogue. [Master corrections register](/seraphine-corrections/).
 
 ## Wikipedia.org — December rollback
 
@@ -90,7 +90,7 @@ The history also records separate Heartsong transcription contributions by Terri
 
 The eight audio correction screenshots match the recorded SHA-256 values and the original supplied uploads. The older historical thank-you screenshot currently in the repository has a different SHA-256 value from the original recorded in the Wiki manifest. Both values are retained in the manifest; the original upload and the cause of the mismatch remain to be checked. The existing image has not been altered.
 
-The two historical lore revision IDs are now recorded above. The complete October audio diff, exact audio revision IDs, Wiki timezone and historical lore edit timestamps remain outstanding. This page records the available evidence without replacing missing records with guessed details. No Wiki edit is performed by creating this page.
+The two historical lore revision IDs are recorded above. The complete October audio diff, exact audio revision IDs, Wiki timezone and historical lore edit timestamps remain outstanding.
 
 ## Related research
 

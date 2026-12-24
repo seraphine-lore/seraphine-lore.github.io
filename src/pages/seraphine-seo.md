@@ -9,15 +9,19 @@ description: "A chronological record of Seraphine lore search visibility, indexi
 
 ## The Dark Arts of SEO
 
-The project's Dark Arts of SEO evidence register documents how information about Seraphine's original League of Legends narrative appears in search results, online discussions and generative AI answers. The objective is to make the source trail readable: a reader should be able to locate the original narrative material, identify subsequent revisions and examine the evidence supporting a correction.
-
-Search visibility is not the same as factual accuracy. A popular interpretation can be prominently displayed without citing an original source; an original source can remain relevant even when it is difficult to find. The investigation therefore records search observations separately from historical narrative evidence.
-
 ## Search rankings — first-party Google performance
 
 **Top-ten average Google position in THREE DAYS:** repository established 26 November 2026; average position 6.5, 17 impressions and two clicks recorded on 29 November.
 
 **+160% web impressions and +217% generative AI impressions** in the seven-day windows around the 3 December indexing milestone. See the [dedicated Search Rankings register](/search-rankings/) for keyword positions, page performance, indexing inspections and the CTO’s engineering milestones.
+
+## 23 December 2026 — Bing SEO breakthrough
+
+**#2 FOR SERAPHINE LORE — TEN CALENDAR DAYS after the official v1.0.0 release.** At 19:59 (device time), the desktop Bing results show the [homepage](/) immediately below Riot Games' official Seraphine biography and above the League of Legends Fandom Wiki. The earlier Bing result was #5 on 18 December.
+
+![Desktop Bing results for seraphine lore showing the Seraphine Lore homepage in second position, 23 December 2026](/OSINT/seo/2026-12-23-bing-seraphine-lore-ranking-2.webp)
+
+[Original WebP provenance and SHA-256](/OSINT/seo/2026-12-23-bing-seraphine-lore-ranking-2.md) · [Search Rankings register](/search-rankings/) · [Project achievements](/achievements/)
 
 ## 18 December 2026 — TWO first-page Google results for Seraphine lore
 
@@ -34,7 +38,7 @@ At 00:33 (device time), the CTO recorded two consecutive Google organic results 
 
 [PNG screenshot provenance and SHA-256](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md) · [Search Rankings register](/search-rankings/)
 
-The screenshot preserves the two consecutive results. The query and numerical positions are recorded by the CTO; the capture does not include the top of the search results. These are dated search-session positions, separate from Google Search Console averages.
+The CTO recorded positions #4 and #5 on 18 December 2026; the screenshot shows both consecutive results.
 
 ## 18 December 2026 — Bing first-page result for Seraphine lore
 
@@ -46,7 +50,7 @@ At 02:14 (device time), the CTO recorded the [Seraphine Lore Misinformation Inve
 
 [PNG screenshot provenance and SHA-256](/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.md) · [Search Rankings register](/search-rankings/) · [Project achievements](/achievements/)
 
-The screenshot shows the query and consecutive result entries; the fifth position and first-page placement are recorded by the CTO because the complete results list is outside the capture. This is a Bing search-session observation, separate from the Google rankings and Search Console averages.
+The CTO recorded position #5 on Bing on 18 December 2026.
 
 ## 3–6 December 2026 — evidence chronology
 
@@ -69,8 +73,6 @@ The 3 December record documents a Google Search Console notification validating 
 ![Google Search Console notification validating a page-indexing fix](/OSINT/seo/2026-12-03-google-search-console-validation.webp)
 
 [Read the original evidence record and image provenance](/OSINT/seo/2026-12-03-google-search-console-validation.md).
-
-The validation relates to the specified issue. The record does not provide a complete page-by-page index inventory or a controlled test of the effect of any external action on search visibility.
 
 ## Social engagement is a separate measurement
 
