@@ -4473,6 +4473,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Original publication and historical versions",
         "paragraphs": [
+          "<a href=\"/seraphine-skarner-champion-biography/\" target=\"_blank\" rel=\"noopener\">Read Skarner’s and Seraphine’s champion biographies side by side</a>.",
           "Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication record</a> dates the biography to 13 October 2020, 15:00 UTC. The <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log\">historical biography changelog</a> preserves the original and revised wording. The <a href=\"https://universe.leagueoflegends.com/en_US/story/champion/seraphine/\">official Universe biography URL</a> and the historical changelog form the publication and version record.",
           "<a href=\"/seraphine-lore-changes/\">Interactive original-versus-revised comparison</a>."
         ]
@@ -4812,6 +4813,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "The historical Crystal Vanguard biography",
         "paragraphs": [
+          "<a href=\"/seraphine-skarner-champion-biography/\" target=\"_blank\" rel=\"noopener\">Read Skarner’s and Seraphine’s champion biographies side by side</a>.",
           "Riot’s 12 May 2016 biography and Dreamsong are preserved in the <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\">contemporary Surrender at 20 archive</a>. The <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Skarner\">League Wiki historical record</a> records subsequent revisions, including June 2019."
         ]
       },

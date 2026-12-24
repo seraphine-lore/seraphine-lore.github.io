@@ -1,0 +1,110 @@
+---
+import { readFileSync } from 'node:fs';
+import CharacterLayout from '../layouts/CharacterLayout.astro';
+
+const archive = '/OSINT/leagueoflegends.com/';
+const biographies = [
+  { id: 'skarner', name: 'Skarner', version: 'The Crystal Vanguard · Shurima', page: '/skarner-biography/' },
+  { id: 'seraphine', name: 'Seraphine', version: 'The Starry-Eyed Songstress · 29 October 2020', page: '/seraphine-champion-biography/' }
+].map(entry => {
+  const url = archive + entry.id + '-original-champion-biography.txt';
+  const paragraphs = readFileSync('public' + url, 'utf8').trim().split(/\r?\n\r?\n/);
+  return { ...entry, url, paragraphs };
+});
+const frontmatter = {
+  title: 'Seraphine and Skarner Champion Biographies — Original Lore, Brackern and Hextech',
+  h1: 'Seraphine & Skarner — Two Champion Biographies, One Story',
+  eyebrow: 'SHURIMA · PILTOVER · ZAUN',
+  description: 'Read Seraphine and Skarner’s champion biographies side by side. Compare the stolen Brackern crystals, DreamSONG, Seraphine’s ELEGY and all six October 2020 revisions.',
+  intro: 'Skarner can HEAR his stolen kin calling across the desert. In Piltover, a child finally finds silence and hears someone inside a hextech crystal.',
+  citations: [
+    'https://wiki.leagueoflegends.com/en-us/Universe:Skarner',
+    'https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log',
+    'https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/',
+    'https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/'
+  ]
+};
+const headings = [
+  ['voices', 'The voices in the crystals'],
+  ['songs', 'DreamSONG and ELEGY'],
+  ['changes', 'Six biography revisions'],
+  ['biographies', 'Both biographies in full']
+].map(([slug, text]) => ({ depth: 2, slug, text }));
+---
+<CharacterLayout {frontmatter} {headings}>
+  <h2 id="voices">Who can HEAR the Brackern?</h2>
+  <div class="parallel">
+    <figure>
+      <figcaption><a href="#skarner-13">Skarner · Shurima</a></figcaption>
+      <blockquote>“These voices of the lost stones reached out to him in terror, imploring Skarner to reconnect them with their kind.”</blockquote>
+    </figure>
+    <figure>
+      <figcaption><a href="#seraphine-6">Seraphine · Piltover</a></figcaption>
+      <blockquote>“Within that quiet, though, Seraphine heard something—some<em>one</em>. The crystal had a consciousness, born of brackern blood.”</blockquote>
+    </figure>
+  </div>
+  <p>In Shurima, a band of robbers pries life stones from sleeping Brackern. Skarner spends weeks hiding the excavation before he leaves to recover the missing stones. In Piltover, Seraphine’s parents spend their savings on a shard to quiet the voices overwhelming their daughter. When the streets fall silent, one voice remains.</p>
+  <p><strong>What survives the theft?</strong> Skarner’s biography gives the answer before the robbers arrive. When he bonds with his own stone, he experiences the joy and grief of generations of Brackern. Seraphine hears that history as music, a hymn of distant deserts and ancient conflicts.</p>
+  <p>Riot’s <a href="/OSINT/leagueoflegends.com/2020-10-12-seraphine-champion-insights.txt" target="_blank" rel="noopener">Champion Insights, 12 October 2020</a>, identifies the voices as Skarner’s family. Narrative writer Daniel Couts explains, “Song is important to the brackern, and that song continues from their crystals.”</p>
+
+  <h2 id="songs">DreamSONG (2016) and ELEGY (2020)</h2>
+  <p>Why does Skarner let the last human go? Rayla Heide gives him the final word in <a href="/OSINT/leagueoflegends.com/2016-skarner-dreamsong.txt" target="_blank" rel="noopener">DreamSONG</a>.</p>
+  <blockquote><p>“She lives not with my mercy, but because I know she has heard my dreamsong, and she has no choice but to sing.”</p></blockquote>
+  <p>Four years later, Seraphine asks the voice in her crystal whether she has a song of her own. It answers, <a href="#seraphine-8">“We are all forged through others’ voices,”</a> then teaches her to SING <em>with</em> a crowd. Skarner leaves a human alive to carry his song. Seraphine learns how to carry other voices into hers.</p>
+  <h3>Who sings the ELEGY?</h3>
+  <div class="parallel">
+    <figure>
+      <figcaption><a href="#seraphine-12">The crystal · revised biography</a></figcaption>
+      <blockquote>“Her hextech crystal had sung an elegy of what hatred left unchecked could accomplish.”</blockquote>
+    </figure>
+    <figure>
+      <figcaption><a href="/seraphine-voice-lines/" target="_blank" rel="noopener">Seraphine · original voice line</a></figcaption>
+      <blockquote>“The brackern fuel our city, our future. All I can do is sing their elegy.”</blockquote>
+    </figure>
+  </div>
+  <p>The crystal sings a warning. Seraphine hears it and fears the same hatred could consume Piltover and Zaun. In her original dialogue, she takes up the song herself. Skarner sets out to bring his kin home. Seraphine wants their voices heard among the people of both cities.</p>
+
+  <h2 id="changes">What changed between 13 and 29 October 2020?</h2>
+  <ol>
+    <li><strong>The voice.</strong> The first biography calls it kind. The revision adds how difficult it is to hear and understand.</li>
+    <li><strong>The lesson.</strong> The crystal still teaches Seraphine to SING with a crowd. The revision explains how she feels its influence even when its speech is unclear.</li>
+    <li><strong>The warning.</strong> The crystal originally spoke about unchecked hatred. In the revision it sings an ELEGY about it.</li>
+    <li><strong>The platform.</strong> The first version says her family “repurposed the crystal”. The revision says they “gave the crystal a new home”.</li>
+    <li><strong>The voice she hopes to hear.</strong> Riot added a sentence immediately after the platform’s construction. “Seraphine hoped the crystal’s voice would be among them.”</li>
+    <li><strong>The closing line.</strong> “Everyone matters” becomes “everyone deserves to be heard”. The final sentence keeps the emphasis on people who are struggling.</li>
+  </ol>
+  <p><a href="/seraphine-lore-changes/" target="_blank" rel="noopener">Compare all six passages line by line</a> · <a href="https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log" target="_blank" rel="noopener">Biography change log</a></p>
+
+  <h2 id="biographies">Skarner and Seraphine’s full champion biographies</h2>
+  <p>Jump to <a href="#skarner">Skarner’s Shuriman biography</a> or <a href="#seraphine">Seraphine’s revised October 2020 biography</a>.</p>
+  <div class="parallel texts">
+    {biographies.map(({ id, name, version, page, url, paragraphs }) => (
+      <section aria-labelledby={id}>
+        <h3 id={id}>{name}</h3>
+        <p class="version">{version}</p>
+        <a href={url} target="_blank" rel="noopener">Archived text</a> · <a href={page} target="_blank" rel="noopener">Biography history</a>
+        {paragraphs.map((paragraph, index) => (
+          <p id={id + '-' + (index + 1)}>
+            {paragraph.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).map(part =>
+              part.startsWith('**') ? <strong>{part.slice(2,-2)}</strong> :
+              part.startsWith('*') ? <em>{part.slice(1,-1)}</em> : part
+            )}
+          </p>
+        ))}
+        <a href="#voices">↑ Back to the comparison</a>
+      </section>
+    ))}
+  </div>
+</CharacterLayout>
+
+<style>
+  .parallel { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; }
+  .parallel > * { margin:0; border-top:3px solid #88badb; background:var(--panel); padding:clamp(1rem,2vw,1.6rem); }
+  .parallel > :last-child { border-color:#d99cbf; }
+  .parallel figcaption, .texts .version { font:600 .9rem/1.5 var(--sans); color:var(--gold-pale); }
+  .parallel blockquote { margin:1rem 0 0; padding:0; border:0; background:none; font:1.25rem/1.6 var(--serif); }
+  .texts h3 { margin:0; }
+  .texts p[id] { scroll-margin-top:6rem; }
+  .texts p:target { outline:1px solid var(--gold); outline-offset:.5rem; background:var(--panel-2); }
+  @media (max-width: 760px) { .parallel { grid-template-columns:minmax(0,1fr); } }
+</style>

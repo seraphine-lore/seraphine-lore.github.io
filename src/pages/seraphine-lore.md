@@ -52,7 +52,7 @@ Her original biography, published on 13 October 2020, establishes her motivation
 
 > because to her, everyone matters—especially those who are struggling.
 
-[Original champion biography and historical revisions](/seraphine-champion-biography/)
+[Original champion biography and historical revisions](/seraphine-champion-biography/) · [Compare Seraphine and Skarner’s full biographies](/seraphine-skarner-champion-biography/)
 
 ## Champion Insights — 12 October 2020
 
