@@ -7,6 +7,7 @@ export const standaloneCards = [
   { slug: 'achievements', title: 'Seraphine Lore — Project Achievements', category: 'PROJECT MILESTONES' },
   { slug: 'achievement-lighthouse-2026-12-15', title: 'Lighthouse: 100 / 100 / 100 / 100', category: 'ENGINEERING MILESTONE' },
   { slug: 'primary-source-archive', title: 'Historical Primary-Source Archive: Seraphine and Skarner Lore', category: 'HISTORICAL EVIDENCE' },
+  { slug: 'seraphine-skarner-champion-biography', title: 'Seraphine & Skarner — Two Champion Biographies, One Story', category: 'ORIGINAL LORE' },
   { slug: 'research', title: 'Seraphine Research Directory', category: 'RESEARCH DIRECTORY' },
   { slug: 'october-2026-source-provenance', title: 'October 2026 Esports Commentary — Seraphine Lore and Correction Visibility', category: 'SOURCE PROVENANCE' },
   { slug: 'cto-legal-statement', title: 'CTO — Freedom of Expression', category: 'PERSONAL STATEMENT' },
