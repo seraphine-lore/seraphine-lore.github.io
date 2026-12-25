@@ -6,8 +6,6 @@ description: "20 December 2026: a Wikipedia source-filter warning interrupted Se
 heroSubtitle: "20 DECEMBER 2026 — CORRECTIVE EDIT NOT PUBLISHED. International positive reception, the genocide narrative and original Riot sources cross-examined."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## 20 December 2026 — corrective edit interrupted
 
 Following the [1 December 2026 rollback of 34,637 bytes](/seraphine-wikipedia-lore-corrections-rollback/), the CTO attempted to correct Wikipedia's Seraphine article, including its factual errors and one-sided reception coverage. The proposed changes included contemporary positive international reception and original narrative context.
@@ -57,5 +55,3 @@ The documented sequence is particularly ironic: international fanart coverage on
 A source-platform warning is not proof of intentional suppression of positive reception. The specific failure documented here is that the combined edit containing corrective material did not publish on the captured attempt, whilst the existing article retained the earlier critical framing. This is relevant to the [SEO and downstream AI misinformation investigation](/seraphine-seo/).
 
 [Wikipedia rollback investigation](/seraphine-wikipedia-lore-corrections-rollback/) · [Wiki corrections register](/seraphine-wiki-corrections/) · [Original source archive](/primary-source-archive/) · [Influencer evidence](/seraphine-youtube/).
-
-**INTEGRITY ABOVE ALL.**

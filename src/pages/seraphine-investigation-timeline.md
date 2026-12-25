@@ -5,8 +5,6 @@ h1: "Seraphine Investigation Timeline"
 description: "Chronological evidence register from Skarner's 2016 DreamSONG to December 2026: original lore, false narratives, influencer bandwagon amplification, community misogyny, player abuse, Wiki contributions and AI corrections."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 The original evidence existed before the controversy.
 
 **Jump to:** [Original foundations](#original-foundations-2016) · [Release and amplification](#release-and-amplification-2020) · [Real-player consequences](#real-player-consequences-20212025) · [Renewed investigation](#renewed-investigation-2026) · [Corrections and accountability](#corrections-and-accountability-novemberdecember-2026).
@@ -78,10 +76,11 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 | 2 December | Further five-point Claude correction preserved. | [Claude evidence](/seraphine-claude/). |
 | 3 December | Google Search Console validates an indexing fix. | [Indexing record](/OSINT/seo/2026-12-03-google-search-console-validation.md). |
 | 4 December | October discussion captured at 414K views and 1.2K likes; a separate correction post captured at 133 views with paused promotion. | [Attention farming](/seraphine-attention-farming/). Different posts and exposure periods. |
-| 5 December | October commentary captured at 263.3K views and 14K likes. | [Engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md). |
+| 5 December | October post captured at 263.3K views and 14K likes. | [Engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md). |
 | 6 December, 12:41 | Google AI Overview explicitly states that Seraphine did not kill Skarner or his species. | [Search correction](/OSINT/seo/2026-12-06-google-search-correction.md) · [Gemini hub](/seraphine-gemini/). |
 | 12 December | New Gemini conversation acknowledges conflating memes and canon, revisits empathy and the Brackern SONG, and displays a feedback receipt. | [Ten original screenshots and provenance](/OSINT/gemini/2026-12-12/record.md). |
 | 20 December | Investigator supplies both permanent official League Wiki historical lore correction links; CTO's audit records 0 → 10 supporting sources after two corrections. | [First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md). This is the date the links were supplied, not the edit timestamps. |
+| 25 December, 16:29–16:30 | Google’s “seraphine lore” AI Overview displays a Belle Delphine–Seraphine meme, omits how Seraphine HELPED the Brackern and recommends Necrit’s comparison missing FOUR of SIX revisions (67%). | [Both original screenshots](/OSINT/gemini/seraphine-lore-2026-12-25/record.md) · [Google AI and the original Riot evidence](/seraphine-gemini/). |
 
 ## Evidence at a glance
 
@@ -89,8 +88,8 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 | --- | --- |
 | Original narrative foundation | May 2016, before Seraphine's introduction |
 | Historical biography | Six compared changes, 13–29 October 2020 |
-| Selected original commentary sample | 12 videos; 5,739,260 recorded views |
-| Expanded commentary sample | 18 videos; ~8,526,925 recorded views |
+| Original video sample | 12 videos; 5,739,260 recorded views |
+| Expanded video sample | 18 videos; ~8,526,925 recorded views |
 | Public player evidence | 15 Reddit discussions and one archived YouTube account |
 | Official League Wiki historical lore contributions | Two edits, 4091925 and 4098382; zero to ten sources in the CTO's source audit |
 | Wiki audio contributions | Two edits; three substantive correction points; +3,831 bytes |
@@ -98,15 +97,13 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 
 These counts come from the existing [attention farming](/seraphine-attention-farming/), [player abuse](/seraphine-player-abuse/) and [corrections](/seraphine-corrections/) registers. Views are cumulative recorded counts across selected publications, not unique viewers, income or proof of agreement. A corrected AI answer is not proof of a model-wide fix. Wiki timestamps retain their recorded timezone status; exact audio revision IDs and historical lore edit timestamps remain outstanding. The two historical lore correction IDs are recorded above.
 
-This chronology draws on selected evidence in the archive as of 20 December 2026. The linked records distinguish original publications, public testimony, captures and investigator analysis.
+The archive covers events through 25 December 2026.
 
 **Read next:** [Fact Check](/seraphine-fact-check/) · [FAQ](/seraphine-faq/) · [Primary-source archive](/primary-source-archive/) · [Corrections](/seraphine-corrections/) · [Wiki corrections](/seraphine-wiki-corrections/).
 
-**HEAR the SONG. LISTEN to the ELEGY.**
+[Investigation methodology and correction standards](/investigation-methodology/)
 
-For the source hierarchy, OSINT preservation standards and editorial corrections process, see [Investigation Methodology](/investigation-methodology/).
-
-For a concise journalist briefing and evidence guide, see [Press and Media](/press/).
+[Press and media](/press/)
 
 ## Six years later — October–December 2026
 

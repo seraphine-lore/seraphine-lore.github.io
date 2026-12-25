@@ -30,7 +30,7 @@ Todos os sete vídeos estão disponíveis publicamente para verificação indepe
 
 Estabelecer o "conhecimento efetivo" (actual knowledge) e o "conhecimento presumido" (constructive knowledge) das evidências provenientes de fontes primárias, examinar omissões e contradições recorrentes e avaliar a "negabilidade plausível" (plausible deniability) por meio dos princípios investigativos de "actus reus" e "mens rea".
 
-Examinar a propagação posterior da desinformação por meio de "fontes de referência a montante" (upstream reference material), "indexação por mecanismos de busca" (search engine indexing) e "resultados gerados por IA a jusante" (downstream AI-generated outputs).
+Rastrear como a desinformação se propagou das fontes originais para os resultados de busca e as respostas de IA.
 
 ## Entrevista voluntária
 

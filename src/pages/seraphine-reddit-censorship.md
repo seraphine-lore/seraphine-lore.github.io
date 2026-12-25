@@ -5,7 +5,7 @@ h1: "Reddit censorship — from post filtering to public discourse"
 description: "Dated Reddit evidence of Seraphine project filtering, moderator spam classification and public discourse about the investigation."
 ---
 
-**HUNTtheTRUTH · Reddit censorship and discourse · 14 December 2026**
+**Reddit censorship and discourse · 14 December 2026**
 
 ## Reddit filtering and research visibility
 

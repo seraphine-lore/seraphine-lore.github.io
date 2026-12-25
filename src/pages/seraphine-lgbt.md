@@ -5,8 +5,6 @@ h1: "Seraphine LGBT — Is Seraphine Bisexual?"
 description: "Explore Seraphine's LGBT representation, her cover of All the Things She Said, the Ekko and Scratch interactions in Legends of Runeterra, and the difference between bisexual readings and confirmed canon."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Is Seraphine bisexual?
 
 A bisexual interpretation of Seraphine has a meaningful basis in the released material. The evidence includes a 2020 song about same-gender attraction, her enthusiastic reaction to Ekko in Legends of Runeterra, her exchanges with Scratch, and the stated creative aims of the writer behind her social-media campaign.

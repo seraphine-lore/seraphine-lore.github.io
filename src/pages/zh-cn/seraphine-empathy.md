@@ -7,8 +7,6 @@ original: "/seraphine-empathy/"
 
 简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-empathy/)。
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## 萨勒芬妮具有共情能力吗？
 
 是的。共情是萨勒芬妮原始角色设计明确的一部分，并非 2020 年 10 月争议之后才创造的解释。Riot 于 2020 年 10 月 12 日发布的 [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)描述她通过音乐感知他人的情绪。她的抱负源于这种能力以及自身孤独的经历。

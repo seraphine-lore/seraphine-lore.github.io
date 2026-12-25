@@ -5,8 +5,6 @@ h1: "Seraphine Abilities"
 description: "Seraphine abilities explained for LoL patch 26.24: Echo, Notes, Q damage, W healing, E roots and stuns, R extension, combos and original Brackern lore."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
 For builds and detailed practice, see [Seraphine kit](/seraphine-kit/), [combos](/seraphine-combos/), [gameplay guide](/seraphine-guide/) and [Seraphine vs Sona](/seraphine-vs-sona/).
@@ -132,7 +130,7 @@ Riot's [original abilities rundown](https://www.leagueoflegends.com/en-gb/event/
 | E — Beat Drop | A travelling soundwave which escalates existing movement impairment into stronger crowd control. | Her power builds on effects already present, creating opportunities for cooperation. |
 | R — Encore | A musical attack which charms enemies and travels farther when it encounters champions, including allies. | The reach of her performance grows through an audience, expressed as a combat mechanic. |
 
-See the [League Wiki ability reference](https://wiki.leagueoflegends.com/en-us/Seraphine) for detailed mechanics and patch-dependent values. This article is a characterisation analysis rather than a build guide; numerical balance changes need not change its narrative interpretation.
+See the [League Wiki ability reference](https://wiki.leagueoflegends.com/en-us/Seraphine) for detailed mechanics and patch-dependent values.
 
 ## Surround Sound — can Seraphine heal the Brackern crystals around her?
 
@@ -194,7 +192,7 @@ Both kits express their respective fictional identities. Garen's silence fits De
 
 ### Does the later Hextech retcon invalidate the historical analysis?
 
-No. This article evaluates the original continuity alongside the gameplay design released in 2020. The later narrative changes should be read separately, as documented in the [historical lore comparison](/seraphine-lore-changes/).
+No. The comparison uses the original 2020 lore and launch abilities. [Later changes to the lore](/seraphine-lore-changes/).
 
 ## Further reading
 

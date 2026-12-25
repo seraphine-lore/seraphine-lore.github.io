@@ -5,8 +5,6 @@ h1: "Seraphine vs Belle Delphine"
 description: "A critical examination of the superficial Belle Delphine comparison, the pink-hair counterfactual and Riot's documented characterisation of Seraphine."
 ---
 
-**#nightmareELEGY**
-
 ## Pink hair. Similar names. And the evidence is where, exactly?
 
 The comparison between Seraphine and Belle Delphine is a remarkably shallow way of analysing a character. A similar hair colour and rhyming names can make for an obvious visual joke. Neither explains a character's narrative, personality, motivations or artistic purpose.
@@ -25,7 +23,7 @@ These examples establish that the comparison circulated. They are illustrative e
 
 ## Change the hair colour. What is left?
 
-**CTO counterfactual:** Had Seraphine been designed with blue, brown or black hair, this comparison would never have taken off in the same way.
+**Hair colour:** Had Seraphine been designed with blue, brown or black hair, this comparison would never have taken off in the same way.
 
 Consider the same character with a different hair colour. Her empathy, voice, magical hearing, song, relationships and narrative remain unchanged. The visual shorthand driving the comparison loses its most obvious feature. Similar-sounding names alone are hardly a serious basis for equating the two.
 

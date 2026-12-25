@@ -5,13 +5,11 @@ h1: "Seraphine Bullying"
 description: "Why bullying Seraphine players is not legitimate champion criticism: documented player accounts, community exclusion, bystander responses, accessibility and prevention in League of Legends."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Why are Seraphine players bullied?
 
 A champion is a fictional character. The person selecting that champion is not. Criticism of a character's biography, marketing, appearance or balance does not justify making a real player the subject of repeated humiliation or exclusion.
 
-The [player harassment register](/seraphine-player-harassment/) documents public accounts of hostile conduct towards Seraphine players from launch onwards. The [player abuse investigation](/seraphine-player-abuse/) examines that evidence alongside Riot's platform interventions and independent research. This article addresses a narrower question: how bullying can turn a player's ordinary participation into an ongoing social cost, and what communities can do about it.
+How does repeated abuse change the way people play? The [player harassment register](/seraphine-player-harassment/) records accounts from launch onwards. The [player abuse investigation](/seraphine-player-abuse/) compares those accounts with Riot’s interventions and independent research.
 
 **Nobody should have to pass a popularity test before being allowed to enjoy a video game.**
 

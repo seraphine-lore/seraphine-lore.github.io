@@ -5,8 +5,6 @@ h1: "Seraphine Audio Trivia"
 description: "Explore Seraphine's voice-over Easter eggs, Keanu Reeves and BLACKPINK references, pop music allusions and League Wiki audio trivia."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 Seraphine's voice-over draws on contemporary pop culture as well as Riot's fictional musical universe. This guide complements our [audio and characterisation analysis](/seraphine-audio/) by identifying the cultural context behind the jokes and musical allusions.
 
 ## Cultural reference index

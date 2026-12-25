@@ -6,8 +6,6 @@ heroSubtitle: "MINORS. REAL, SENTIENT TEENAGERS. Influencers recognised the vuln
 description: "MINORS safeguarding: influencers recognised young audiences in 2020. Read their public statements, the player harassment evidence and the recurring horror imagery."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## MINORS — why safeguarding belongs in the discussion
 
 **MINORS. REAL, SENTIENT TEENAGERS. The influencers themselves raised concerns about young audiences before Seraphine was even playable.**
@@ -73,7 +71,7 @@ The [community-culture case study](/seraphine-is-so-pretty/) documents a June 20
 
 Graphic fan art is not inherently an attack on real people. However, communities should distinguish the freedom to create horror artwork from the responsibility to present it appropriately, especially when it appears in general-interest spaces accessible to younger users. The punitive language recorded in the existing case study makes this a relevant question for moderation, regardless of whether an individual viewer likes or dislikes the artwork.
 
-This page deliberately does not embed graphic images. Evidence can be retained without presenting it automatically to every visitor. Content notices should explain the nature of sensitive material before a reader chooses whether to view it; thumbnails and social previews should not defeat those notices. The engagement figures above do not establish the ages or motives of the audience.
+No graphic images are embedded. Content notices should explain the nature of sensitive material before a reader chooses whether to view it; thumbnails and social previews should not defeat those notices. The engagement figures above do not establish the ages or motives of the audience.
 
 ## 3. Practical safeguards for gaming communities
 

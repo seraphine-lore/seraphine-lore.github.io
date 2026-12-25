@@ -5,8 +5,6 @@ h1: "Seraphine Hate Train"
 description: "Trace the Seraphine hate train from 2020 to 2026: influencer amplification, bandwagon effects, player harassment and AI misinformation."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## How did the Seraphine hate train begin?
 
 Seraphine's October 2020 introduction to League of Legends brought together several distinct controversies: Riot's marketing and monetisation, the design and gameplay of a new champion, and the implications of the original Hextech narrative. Those are legitimate subjects for criticism. The Seraphine hate train describes a different phenomenon: the repeated circulation of hostile interpretations, the persistence of punitive imagery and the extension of hostility towards real players.

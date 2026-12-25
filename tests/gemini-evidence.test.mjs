@@ -31,3 +31,32 @@ test('Gemini index is linked from shared notice, AI research and SEO article', (
     assert.ok(source.includes('seraphine-gemini/'), path);
   }
 });
+
+test('25 December Google AI Overview preserves both original captures and full-size links', () => {
+  const path = 'OSINT/gemini/seraphine-lore-2026-12-25/';
+  const root = new URL('../public/' + path, import.meta.url);
+  const index = JSON.parse(readFileSync(new URL('manifest.json', root), 'utf8'));
+  const notes = readFileSync(new URL('record.md', root), 'utf8');
+  assert.equal(index.query, 'seraphine lore');
+  assert.equal(index.record_date, '2026-12-25');
+  assert.deepEqual(index.exhibits.map(e => e.displayed_device_time), ['16:29', '16:30']);
+  const hashes = [
+    '7ac9dd8b3bf5052b50382aad4172bb7d0086de370f4e424858010130aed051bb',
+    '0810ff75b40968c5af75a65198da3d412754a4da7d4cce376148e935806a89e3'
+  ];
+  for (const [i, e] of index.exhibits.entries()) {
+    const bytes = readFileSync(new URL(e.public_filename, root));
+    assert.equal(bytes.length, e.bytes);
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), hashes[i]);
+    assert.equal(e.sha256, hashes[i]);
+    assert.equal(bytes.toString('ascii', 8, 12), 'WEBP');
+    assert.ok(notes.includes('(' + e.public_filename + ')'));
+    const image = '/' + path + e.public_filename;
+    assert.ok(article.includes('src="' + image + '"'));
+    assert.ok(article.includes('href="' + image + '" target="_blank"'));
+  }
+  for (const anchor of ['manifest.json','record.md']) assert.ok(article.includes('/' + path + anchor));
+  for (const source of ['skarner-dreamsong','seraphine-voice-lines','seraphine-lore-changes','seraphine-helped-brackern-skarner','necrit-they-changed-seraphines-lore-is-it-better']) {
+    assert.ok(article.includes('/' + source + '/'), source);
+  }
+});

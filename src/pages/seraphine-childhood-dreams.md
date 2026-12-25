@@ -5,8 +5,6 @@ h1: "Seraphine Childhood Dreams"
 description: "Explore Seraphine's Childhood Dreams cover, Jasmine Clarke's vocals, ARY's original SONG, the July 2020 social-media debut, September single release and the journey from indie musician to K/DA collaborator."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Childhood Dreams — before the spotlight
 
 *Childhood Dreams* is a cover of Norwegian artist ARY's 2017 SONG, performed for Seraphine's 2020 fictional music campaign. Long before the K/DA collaboration in MORE, it introduced an independent musician whose ambition was accompanied by uncertainty, introspection and a desire to create. The SONG is an important part of her musical identity, not a Runeterra lore event.
@@ -83,7 +81,7 @@ Compare those musical origins with the [June 2021 community horror artwork](/ser
 
 ## Musical appreciation and accurate criticism
 
-**HEAR the SONG. LISTEN to the artist before judging the character.** Artistic interpretation, marketing criticism and factual claims about Runeterra should be assessed on their own evidence. The [official Champion Insights article](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) distinguishes the K/DA persona from the Piltovan musician. The [Runeterra champion theme](/seraphine-champion-theme-song/) and [original lore](/seraphine-original-lore/) are the relevant sources for that setting. The cover does not establish the events of the Brackern story.
+Artistic interpretation, marketing criticism and factual claims about Runeterra should be assessed on their own evidence. The [official Champion Insights article](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) distinguishes the K/DA persona from the Piltovan musician. The [Runeterra champion theme](/seraphine-champion-theme-song/) and [original lore](/seraphine-original-lore/) are the relevant sources for that setting. The cover does not establish the events of the Brackern story.
 
 Our criticism of [community MISOGYNY](/seraphine-sexism/) and [FALSE NARRATIVES and influencer attention farming](/seraphine-fact-check/) is addressed in the dedicated evidence-led articles. Musical preference remains distinct from abuse or factual misrepresentation; see [Criticism versus Hatred](/seraphine-criticism-vs-hatred/).
 

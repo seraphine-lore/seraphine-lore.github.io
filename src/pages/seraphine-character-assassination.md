@@ -5,8 +5,6 @@ h1: "Seraphine Character Assassination"
 description: "Examine how selective quotations, omitted Champion Insights passages and repeated moral accusations distorted Seraphine’s original League of Legends characterisation."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## From criticism of a character to a different character altogether
 
 Riot's original Seraphine is a young musician who struggles with overwhelming perception, learns to listen to others and wants to connect divided communities. The launch-era controversy frequently presented something very different: a performer indifferent to suffering, exploiting the Brackern for personal fame.

@@ -5,8 +5,6 @@ h1: "Seraphine Double Standards"
 description: "Compare Seraphine's original League of Legends lore with Camille, Thresh, Jhin and Singed. Examine Hextech responsibility, narrative intent, selective moral scrutiny and player harassment."
 ---
 
-**#nightmareELEGY**
-
 ## Why is Seraphine judged differently?
 
 If the original Brackern controversy is genuinely about the exploitation of sentient beings, the historical institutions that harvested their crystals deserve scrutiny too. If the objection is to using souls, compare how different champions actually relate to those souls. If the accusation is selfishness or indifference, examine the documented motivation of the character being accused.

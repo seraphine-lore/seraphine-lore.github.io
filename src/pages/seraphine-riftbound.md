@@ -5,7 +5,7 @@ h1: "Seraphine Riftbound"
 description: "Explore Seraphine in Riot Games' Riftbound trading card game: the Radiance release, Mind and Order Legend, champion units, Encore and the connection between her mechanics and characterisation."
 ---
 
-**#nightmareELEGY · Radiance · Character appreciation**
+**Radiance · Character appreciation**
 
 ## Six years later — Seraphine takes centre stage
 

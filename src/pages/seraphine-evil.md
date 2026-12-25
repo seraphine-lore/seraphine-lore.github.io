@@ -5,8 +5,6 @@ h1: "Is Seraphine Evil?"
 description: "No. Riot's original 2020 lore portrays Seraphine as empathetic and concerned for others. Clan Ferros's Brackern harvesting predates her birth by generations."
 ---
 
-**#JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## No — the original characterisation is not that of a malicious person
 
 Riot's October 2020 narrative presents Seraphine as a musician whose ability to perceive emotions informs her desire to connect with others. The ethical controversy surrounding Hextech is real within the historical fictional setting, but it does not turn every user of that technology into a deliberately malicious character.

@@ -5,8 +5,6 @@ h1: "Seraphine FAQ — Frequently Asked Questions"
 description: "Direct answers to questions about Seraphine, Skarner, Brackern souls, false lore narratives, influencer attention farming, community misogyny, SONG, skins and gameplay, with source-linked evidence."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
 Direct answers first. Evidence and further reading immediately afterwards. Every answer is visible without opening a disclosure or accordion. For the full claim-by-claim evidence matrix, see [Seraphine Fact Check](/seraphine-fact-check/).
@@ -130,7 +128,5 @@ No. She was released as a new champion with a different kit. Riot originally des
 ### Where should I start if I want primary sources rather than commentary?
 
 **Start with Riot's original Champion Insights, the historical biography, Skarner's DreamSONG, the short story and the official champion theme.** Check dates and continuity before comparing them with later commentary. [Primary-source archive](/primary-source-archive/) · [Fact Check](/seraphine-fact-check/).
-
-**HEAR the SONG. LISTEN to the ELEGY.**
 
 For the dated evidence from 2016 to December 2026, see the [Seraphine Investigation Timeline](/seraphine-investigation-timeline/).

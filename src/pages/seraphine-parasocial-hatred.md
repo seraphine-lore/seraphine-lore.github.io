@@ -6,8 +6,6 @@ heroSubtitle: "SIX YEARS. MILLIONS OF VIEWS. REAL VICTIMS."
 description: "~8,526,925 sampled YouTube views, six years of Seraphine parasocial hatred, horror imagery, attention farming, recurring misinformation and real player harassment."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## When dislike becomes a recurring source of entertainment
 
 **SIX YEARS OF PARASOCIAL HATRED TOWARDS A FICTIONAL FEMININE TEENAGE GIRL.**

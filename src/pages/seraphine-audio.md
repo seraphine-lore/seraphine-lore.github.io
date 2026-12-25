@@ -5,8 +5,6 @@ h1: "Seraphine Audio — Voice Lines, Quotes and Champion Interactions"
 description: "Explore Seraphine's League of Legends voice lines, champion interactions, historical Skarner dialogue, K/DA, Battle Dove, Heartsong, Wild Rift and Legends of Runeterra audio archives."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Listen to Seraphine's voice lines
 
 [English voice actor, singers and international voice credits](/seraphine-voice-actor/).

@@ -6,13 +6,9 @@ heroSubtitle: "Riot published the original evidence on 12 October 2020. FALSE NA
 description: "Fact-check false Seraphine lore narratives against Riot’s original sources. Examine community misogyny, influencer cherry-picking, bandwagon amplification, attention farming and real player abuse."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## FALSE NARRATIVES, COMMUNITY MISOGYNY AND ATTENTION FARMING
 
-This is not a collection of harmless lore myths. It is a fact-check of false factual accusations and materially misleading presentations of Riot's original writing, alongside an examination of the community misogyny, influencer amplification and views incentives documented during the 2020–2026 investigation.
-
-Did Seraphine kill Skarner's family? No: the original biography identifies the crystal thieves. Clan Ferros harvested Brackern crystals generations before her birth in 979 AN. Did she refuse a rescue she could perform? Riot's original developer explanation describes precisely why she could not save the trapped Brackern. Did she lack empathy? Empathy was central to her intended characterisation. These are not inconvenient footnotes to be discarded when they undermine a popular accusation.
+Did Seraphine kill Skarner's family? No: the original biography identifies the crystal thieves. Clan Ferros harvested Brackern crystals generations before her birth in 979 AN. Did she refuse a rescue she could perform? Riot's original developer explanation describes precisely why she could not save the trapped Brackern. Did she lack empathy? Empathy was central to her intended characterisation.
 
 **Clan Ferros — generations before Seraphine's birth:** Riot's [2016 Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) ([contemporary archive](https://www.surrenderat20.net/2016/11/piltover-story-page.html)) identifies Brackern crystal harvesting as the source of much of Clan Ferros's fortune and names Camille's great-great-aunt Elicia in the earlier account. Clan Ferros was already wealthy when Camille was born. The historical Wiki chronology dates [Camille's birth to 916 AN](https://leagueoflegends.fandom.com/wiki/Camille) and [Seraphine's birth to 979 AN](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine) — 63 years apart. The genocidal exploitation of the Brackern predates Seraphine's birth by generations. Riot's [2016 Skarner biography](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html) identifies human crystal thieves as the perpetrators of the raid. See the [historical responsibility and chronology](/seraphine-double-standards/).
 
@@ -89,12 +85,10 @@ The [main investigation](/seraphine-lore-misinformation-investigation/) contains
 
 Identify the precise claim, follow the linked source comparison, check its publication date and continuity, and distinguish explicit wording from deductions. If evidence changes, record the correction rather than silently replacing the historical source. For a general introduction, see [Seraphine Facts](/seraphine-facts/) and [Why Is Seraphine Misunderstood?](/seraphine-misunderstood/).
 
-**HEAR the SONG. LISTEN to the ELEGY.**
-
 For quick, always-visible answers, see [Seraphine FAQ](/seraphine-faq/).
 
 For the dated evidence from 2016 to December 2026, see the [Seraphine Investigation Timeline](/seraphine-investigation-timeline/).
 
-For the source hierarchy, OSINT preservation standards and editorial corrections process, see [Investigation Methodology](/investigation-methodology/).
+[Investigation methodology and correction standards](/investigation-methodology/)
 
-For a concise journalist briefing and evidence guide, see [Press and Media](/press/).
+[Press and media](/press/)

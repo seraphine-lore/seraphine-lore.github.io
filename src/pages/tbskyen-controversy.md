@@ -6,8 +6,6 @@ description: "TBSkyen controversy: the CTO's 4 November 2026 Patreon outreach, r
 heroSubtitle: "RIGHT OF REPLY. PATREON. IMMEDIATE BLOCK. On 4 November 2026, I approached TBSkyen to hear his side of the story. The response: a personal insult and a block. Compare this with his own admission of leveraging parasocial relationships for Patreon subscriptions."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 [TBSkyen influencer profile](/tbskyen/) · [Full TBSkyen cross-examination](/seraphine-tbskyen/) · [All influencer evidence](/seraphine-youtube/)
 
 ## 4 November 2026 — my experience with TBSkyen on Patreon
@@ -70,5 +68,3 @@ The wider stakes are the treatment of **REAL, SENTIENT PLAYERS**, including [SEX
 - [Influencer attention farming](/seraphine-attention-farming/)
 - [Original Seraphine lore and developer evidence](/seraphine-original-lore/)
 - [Investigation methodology](/investigation-methodology/)
-
-**INTEGRITY ABOVE ALL.**

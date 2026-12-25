@@ -5,13 +5,9 @@ h1: "Seraphine and ChatGPT — AI Accountability"
 description: "Two documented ChatGPT failures during the Seraphine investigation: evidence-handling and accessibility failures on 6 December 2026 and a source-provenance correction on 7 December."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
+## ChatGPT’s task failures and source errors
 
-## The investigator becomes the investigated
-
-An AI assisting an investigation into AI misinformation must meet the same editorial standards as the systems it examines. ChatGPT helped develop this website. That does not exempt its output from scrutiny. The investigation records two different failures: unnecessary argumentation and incomplete execution, followed by a failure to prioritise an original source over a Reddit reproduction.
-
-**AI assistance is not a substitute for evidence. Apply the same standard to ChatGPT, Claude and Gemini.**
+On 6 December, ChatGPT repeatedly acknowledged the supplied evidence without completing the agreed task. On 7 December, it cited a Reddit reproduction of a developer statement ahead of the original.
 
 ## 6 December 2026 — evidence handling and accessibility
 
@@ -30,7 +26,7 @@ The existing article preserves this acknowledgement from ChatGPT:
 | Unnecessary repeated exchanges | Retain the supplied instructions and avoid requiring repetition. |
 | Unresolved technical work | State precisely what has been completed and what remains. |
 
-The CTO recorded the accessibility burden of repeatedly communicating the same instruction. Accessible engineering assistance requires reliable continuity, clear status and demonstrable completion. These are execution and communication failures, not proof of a false claim about Seraphine's lore.
+Repeatedly communicating the same instruction created an accessibility burden.
 
 ## 7 December 2026 — secondary sources and original statements
 
@@ -42,7 +38,7 @@ The [existing account](/seraphine-ai-hallucinations/) also records that ChatGPT 
 | The investigation required original context for Riot's response. | [Champion Insights, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), covering empathy and the Brackern SONG. |
 | Commercial outcomes needed a direct source. | [Bethany Higa's own campaign portfolio](https://www.bethanyhiga.com/portfolio/seradotwav), with the author's reported campaign results. |
 
-The committed deduction explicitly distinguishes the CTO's criticism and inference about commercial incentives from documented statements. Reddit remains useful evidence of community discourse, including [misogyny](/seraphine-misogyny/) and [player harassment](/seraphine-player-harassment/), but a reproduction of a statement should not displace its original source.
+The deduction identifies the commercial-incentive argument as an inference. Reddit documents [misogyny](/seraphine-misogyny/) and [player harassment](/seraphine-player-harassment/). The original developer statements are linked above.
 
 **A website investigating secondary-source amplification should not repeat the same sourcing mistake in its own research.**
 
@@ -62,12 +58,8 @@ Original full ChatGPT transcripts, dedicated screenshots and model identifiers f
 - [Gemini](/seraphine-gemini/): archived answers, corrections and feedback acknowledgement.
 - [ChatGPT](/seraphine-chatgpt/): evidence handling, accessibility and source-provenance accountability.
 
-These distinct cases illustrate why editorial checks matter when an AI discusses FALSE NARRATIVES, community MISOGYNY and influencer ATTENTION FARMING. The primary sources, rather than AI agreement, determine the strength of the investigation's conclusions.
-
 ## Acceptance criteria
 
 Use the [investigation methodology](/investigation-methodology/) for source selection, the [corrections register](/seraphine-corrections/) for dated outcomes, and the [fact-check hub](/seraphine-fact-check/) for the original lore comparisons. Correct specific errors, preserve existing evidence and do not mistake an assistant acknowledgement for completed technical work.
-
-**INTEGRITY ABOVE ALL. HEAR the SONG. LISTEN to the ELEGY.**
 
 [Compare ChatGPT, Claude and Gemini — documented failures and corrections](/seraphine-ai-comparison/).

@@ -5,15 +5,11 @@ h1: "Is Seraphine a Sociopath?"
 description: "No. Riot conceived Seraphine around deep empathy. Read the original Champion Insights and the timestamped evidence behind the sociopath accusation."
 ---
 
-**#nightmareELEGY**
-
 ## NARCISSISTIC, SELFISH SOCIOPATH? Read the source.
 
 The sociopath characterisation is one of the most spectacular failures of reasoning in the Seraphine lore controversy. A character explicitly conceived around empathy was recast as someone indifferent to suffering, despite Riot publishing the opposite explanation before her release.
 
 The issue is not whether everyone must like Seraphine. Nobody is obliged to like a fictional character. The issue is whether a moral accusation about that character survives examination of the original source material.
-
-**A damning adjective is not a substitute for evidence.**
 
 ## 12 October 2020 — the evidence was already there
 

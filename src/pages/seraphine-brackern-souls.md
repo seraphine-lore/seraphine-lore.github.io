@@ -5,8 +5,6 @@ h1: "Does Seraphine Use Brackern Souls?"
 description: "Seraphine uses a Hextech crystal in the original lore and hears its Brackern SONG. Clan Ferros harvested crystals generations before her birth; she sings their ELEGY."
 ---
 
-**#JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Yes, in the original Hextech setting — but what does that actually mean?
 
 The original 2020 lore establishes that Seraphine uses Hextech equipment and that naturally occurring Hextech crystals can contain Brackern consciousness. Her parents acquired a crystal to help her manage overwhelming emotional sound; the original biography subsequently describes its repurposing into her stage.
@@ -51,7 +49,7 @@ The ethical critique of using Hextech is legitimate. The leap from that critique
 
 Riot's [six biography revisions](/seraphine-lore-changes/) alter the clarity of the crystal's speech, its relationship to the stage, the warning conveyed by its song and Seraphine's continuing desire to hear it. Revision 4 changes the description of repurposing the crystal to wording that gives it a new home in the stage. This does not erase the historical Hextech problem; it changes how the relationship is presented.
 
-The elegy, hope of hearing the crystal and inclusive closing motivation — revisions 3, 5 and 6 — are especially important when assessing later commentary. They make it substantially harder to defend a reading in which Seraphine is simply indifferent to the consciousness.
+Revisions 3, 5 and 6 contradict the false narrative that Seraphine was indifferent to the Brackern. The crystal SANG an ELEGY, Seraphine hoped to HEAR its voice again and her biography says everyone deserves to be heard.
 
 Riot's [29 October developer clarification](https://twitter.com/JeevunSidhu/status/1321936795597066241), preserved in the [primary-source archive](/primary-source-archive/), also distinguishes what players know about Brackern souls from what Seraphine understands. It describes her intended willingness to give them a voice. The original encounter dialogue remains a legitimate criticism of the released writing; see the [voice-line evidence](/seraphine-voice-lines/).
 

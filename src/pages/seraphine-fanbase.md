@@ -5,15 +5,11 @@ h1: "Seraphine Fanbase"
 description: "Explore Seraphine's League of Legends fanbase through dated examples of fan art, cosplay, musical appreciation and supportive community participation, from 2020 onwards."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## More than a controversy
 
 Seraphine's fanbase includes players, musicians, illustrators, cosplayers and people who connect with her optimism, musical identity and visual design. The character is not reducible to the arguments surrounding her release. Neither is the community that enjoys playing her reducible to a stereotype.
 
 The six examples below sit alongside the records of [player harassment](/seraphine-player-harassment/) and [bullying](/seraphine-bullying/).
-
-**HEAR the SONG. LISTEN to the people.**
 
 ## October 2020 — fan creativity before the playable release
 

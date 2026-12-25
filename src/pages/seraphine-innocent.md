@@ -5,13 +5,9 @@ h1: "Is Seraphine Innocent?"
 description: "Seraphine did not carry out the attack on Skarner's people. The original biography identifies human crystal thieves; Clan Ferros harvested crystals generations earlier."
 ---
 
-**#JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Innocent of what, exactly?
 
-Seraphine is not depicted perpetrating the historical attack on Skarner's people. The original narrative instead depicts a musician who develops a connection with a Brackern consciousness. Her use of Hextech raises a separate ethical question. A serious assessment must identify the specific conduct being criticised rather than treating every accusation as interchangeable.
-
-**Responsibility must follow the evidence, not the popularity of the accusation.**
+Seraphine is not depicted perpetrating the historical attack on Skarner's people. The original narrative instead depicts a musician who develops a connection with a Brackern consciousness. Her use of Hextech raises a separate ethical question.
 
 ## The historical chain of responsibility
 
@@ -40,7 +36,7 @@ Knowledge of suffering is not identical to the power to end it. Equally, good in
 
 The original writing could have confronted the implications of using Hextech more explicitly. The cheerful delivery of the original Skarner interaction also created a genuine tonal problem. Our [audio trivia evidence](/seraphine-audio-trivia/) documents the developer context and subsequent Wiki corrections. Acknowledging these problems is compatible with rejecting the claim that Seraphine killed Skarner's family.
 
-The [six biography revisions](/seraphine-lore-changes/) should be read in chronological order, not substituted for one another. Later continuity changes likewise do not determine what the October 2020 material said.
+The [six biography revisions](/seraphine-lore-changes/) compare the 13 and 29 October 2020 texts. Later rewrites changed the continuity.
 
 ## Selective evidence is not a verdict
 

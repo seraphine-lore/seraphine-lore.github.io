@@ -5,8 +5,6 @@ h1: "Did Seraphine Kill Skarner's Family?"
 description: "No. Clan Ferros harvested Brackern crystals generations before Seraphine's birth in 979 AN. Skarner's original biography identifies human thieves as the attackers."
 ---
 
-**#JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## No. The original lore identifies the perpetrators.
 
 Seraphine did not kill Skarner's family or exterminate the Brackern in the original League of Legends narrative. The historical Skarner biography identifies human crystal thieves as responsible for the attack on his sleeping kin. Seraphine's story concerns her later connection to the consciousness within a Hextech crystal, not participation in that attack.

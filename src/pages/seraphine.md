@@ -214,5 +214,3 @@ For more direct answers, visit the [Seraphine FAQ](/seraphine-faq/) and [Seraphi
 - [All research articles](/research/)
 
 Seraphine, League of Legends, K/DA, artwork, recordings and related game materials belong to Riot Games or their respective rights holders.
-
-**INTEGRITY ABOVE ALL.**

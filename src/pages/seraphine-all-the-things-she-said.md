@@ -5,8 +5,6 @@ h1: "Seraphine All the Things She Said"
 description: "Explore Seraphine's 2020 cover of t.A.T.u.'s All the Things She Said, Jasmine Clarke's recording, LGBT representation, teenage artists, community MISOGYNY and player safeguarding."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## All the Things She Said — HEAR the SONG
 
 Seraphine's cover of *All the Things She Said* brings a story of same-gender attraction, judgement and the desire to be understood into her musical catalogue. It is one of three covers released commercially on 25 September 2020, alongside [Childhood Dreams](/seraphine-childhood-dreams/) and [POP/STARS](/seraphine-pop-stars/). These recordings belong to her independent musical journey before the K/DA collaboration in [MORE](/seraphine-more/).
@@ -79,10 +77,8 @@ See [player harassment research](/seraphine-player-harassment/), [community MISO
 
 **No.** It belongs to the fictional contemporary music campaign. See [K/DA Seraphine](/seraphine-kda/) and [the Runeterra champion theme](/seraphine-champion-theme-song/) for the distinction between the settings.
 
-## HEAR the SONG. LISTEN to the ELEGY.
+## Related SONGS
 
 Explore the [complete SONG catalogue](/seraphine-songs/), [Childhood Dreams](/seraphine-childhood-dreams/), [MORE](/seraphine-more/) and [Made Me This Way](/seraphine-made-me-this-way/).
 
-**INTEGRITY ABOVE ALL.**
-
-**Source review: 13 December 2026.** Recording metadata, the campaign writer's account, contemporary reporting and existing archived community research. No new imagery or complete lyrics are reproduced.
+**Source review: 13 December 2026.** Recording metadata, the campaign writer's account, contemporary reporting and existing archived community research.

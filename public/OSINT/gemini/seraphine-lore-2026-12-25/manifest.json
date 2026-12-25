@@ -1,0 +1,31 @@
+{
+  "record_date": "2026-12-25",
+  "source": "Google Search AI Overview screenshots",
+  "query": "seraphine lore",
+  "time_basis": "Device clock. Time zone not displayed.",
+  "originals_preserved": true,
+  "exhibits": [
+    {
+      "original_filename": "1000440856.png",
+      "public_filename": "seraphine-lore-google-ai-overview-belle-delphine-pikachu.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 86466,
+      "sha256": "7ac9dd8b3bf5052b50382aad4172bb7d0086de370f4e424858010130aed051bb",
+      "displayed_device_time": "16:29",
+      "description": "The “seraphine lore” search displays the Belle Delphine–Seraphine composite and surprised Pikachu beneath Riot Games’ official biography."
+    },
+    {
+      "original_filename": "1000440857.png",
+      "public_filename": "seraphine-lore-google-ai-overview-reddit-necrit.webp",
+      "media_type": "image/webp",
+      "width": 709,
+      "height": 1536,
+      "bytes": 114436,
+      "sha256": "0810ff75b40968c5af75a65198da3d412754a4da7d4cce376148e935806a89e3",
+      "displayed_device_time": "16:30",
+      "description": "Google’s “seraphine lore” AI Overview displays Reddit opinions, the hypocrisy accusation, Necrit’s source attribution and the video recommendation."
+    }
+  ]
+}

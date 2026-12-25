@@ -5,8 +5,6 @@ h1: "Seraphine MORE"
 description: "Explore Seraphine's contribution to K/DA MORE, Lexie Liu's vocals, the Mandarin and English bridge, perseverance, collaboration and the distinction between K/DA and Runeterra."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## K/DA MORE — the SONG and its release
 
 *MORE* is the K/DA collaboration released on 28 October 2020, featuring Seraphine as a guest artist. Its multilingual performance brings together English, Korean and Mandarin Chinese. Her bridge offers a distinct musical perspective within a confident ensemble performance: movement, determination and the prospect of progressing together.
@@ -58,9 +56,7 @@ Her earlier [Childhood Dreams cover](/seraphine-childhood-dreams/) establishes t
 
 In the existing [CTO statement on MORE](/cto-legal-statement/#more-integrity-heading), Zero describes the recording as **“My ENTJ theme song.”** His account emphasises perseverance, remembering the journey and continuing forward without giving up.
 
-**INTEGRITY ABOVE ALL.** Musical appreciation is a valid part of this investigation in its own right. A SONG can express values that resonate with its audience without needing to be literal biography or a statement of fictional canon.
-
-The existing statement contains a selected transcription with wording different from the currently retrieved official description. Its personal commentary is retained as written; for the released SONG's lyrics, this article directs readers to the official source. No complete lyrics or translations are reproduced here.
+The personal account preserves the original transcription, with wording different from the currently retrieved official description.
 
 ## Why the K/DA and Runeterra distinction matters
 

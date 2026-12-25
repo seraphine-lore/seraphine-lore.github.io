@@ -5,11 +5,9 @@ h1: "Seraphine Harassment"
 description: "Why does Seraphine receive so much harassment? Explore the 2020–2026 evidence of hostility, misogyny, bullying of Seraphine players and the distinction between criticism and abuse."
 ---
 
-**#nightmareELEGY**
-
 Criticise the champion. Criticise Riot Games. Criticise the marketing, the gameplay or the writing. None of that gives anyone a licence to bully another human being for choosing a character in a video game.
 
-The Seraphine harassment investigation examines the relationship between sustained hostility towards a fictional character and the treatment of real people who enjoy playing her. The evidence spans October 2020 to November 2026. This page is an overview of the different forms of hostility; the [Seraphine player harassment evidence register](/seraphine-player-harassment/) contains the detailed chronology and source links.
+Between October 2020 and November 2026, Seraphine players described insults, teammates banning their selected champion and disruption during matches. [Dated player accounts and sources](/seraphine-player-harassment/).
 
 ## What is Seraphine harassment?
 
@@ -57,8 +55,6 @@ Graphic imagery requires appropriate content warnings. Riot must provide accessi
 - [Seraphine misogyny](/seraphine-misogyny/) — gendered hostility and sexist player abuse.
 - [Seraphine polarised commentary](/seraphine-polarised-commentary/) — case studies in public discourse.
 - [Seraphine's original narrative and DreamSONG](/seraphine-helped-brackern-skarner/) — the original thematic contrast with unchecked hatred.
-
-
 
 For the expanded 12 December 2026 investigation, including eight additional public discussions, Riot’s allied-hover ban reforms and independent research, read [Seraphine Player Abuse](/seraphine-player-abuse/). The [updated player harassment register](/seraphine-player-harassment/) preserves the dated accounts and supplemental source classifications.
 

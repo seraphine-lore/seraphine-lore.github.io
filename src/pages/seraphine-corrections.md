@@ -5,9 +5,7 @@ h1: "Seraphine Corrections"
 description: "Dated register of Seraphine League Wiki corrections, before-and-after audio trivia comparisons, historical lore contributions, Google indexing validation and Claude and Gemini corrections."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
-Wiki edits, search-index validation, dated AI answer corrections and feedback acknowledgements. HEAR the SONG. LISTEN to the ELEGY.
+Wiki edits, search-index validation, dated AI answer corrections and feedback acknowledgements.
 
 ## League Wiki — before and after
 
@@ -66,13 +64,11 @@ The 6 December shared Google conversation is separately indexed in the [Gemini h
 
 [Dark Arts of SEO](/seraphine-seo/) · [AI misinformation](/seraphine-ai-misinformation/) · [AI hallucinations](/seraphine-ai-hallucinations/) · [Historical voice lines](/seraphine-voice-lines/) · [DreamSONG](/seraphine-dreamsong/) · [ELEGY](/seraphine-elegy/) · [Main investigation](/seraphine-lore-misinformation-investigation/).
 
-**INTEGRITY ABOVE ALL.**
-
 For a central claim-by-claim index, see [Seraphine Fact Check](/seraphine-fact-check/).
 
 For the dated evidence from 2016 to December 2026, see the [Seraphine Investigation Timeline](/seraphine-investigation-timeline/).
 
-For the source hierarchy, OSINT preservation standards and editorial corrections process, see [Investigation Methodology](/investigation-methodology/).
+[Investigation methodology and correction standards](/investigation-methodology/)
 
 [ChatGPT accountability — evidence handling and source-provenance corrections](/seraphine-chatgpt/).
 

@@ -5,8 +5,6 @@ h1: "Spideraxe30, Seraphine and the Official League of Legends Wiki — Editoria
 description: "Examine the historical Seraphine wiki changelog, Spideraxe30's recorded October 2020 revision, Riot's original Champion Insights, Marc Merrill's acknowledgement, Jeevun Sidhu's clarification and the subsequent AI attribution error."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine**
-
 ## Expertise demands evidence
 
 Spideraxe30 is an established League of Legends Wiki contributor who publicly represented its editing team during the transition to the official Riot-supported wiki in October 2024.
@@ -153,8 +151,6 @@ The preserved revision history identifies Spideraxe30's contribution during Octo
 
 Expertise should be demonstrated through evidence — not inferred from reputation, popularity or institutional association.
 
-**TRUTH >>>>>> AUTHORITY WITHOUT EVIDENCE.**
-
 ## Further reading
 
 - [Original Seraphine lore](/seraphine-original-lore/)
@@ -165,5 +161,3 @@ Expertise should be demonstrated through evidence — not inferred from reputati
 - [AI misinformation investigation](/seraphine-ai-misinformation/)
 - [Primary-source archive](/primary-source-archive/)
 - [Full misinformation investigation](/seraphine-lore-misinformation-investigation/)
-
-**#JusticeForSeraphine · #JusticeForSkarner · #JusticeForSkarnerPhine**

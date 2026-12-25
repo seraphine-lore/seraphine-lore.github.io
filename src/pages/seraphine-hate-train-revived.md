@@ -5,7 +5,7 @@ h1: "Looks like the Seraphine hate train and lore controversy has revived itself
 description: "The author's first lore-related Reddit submission, documenting the revived Seraphine controversy and the discussion of the original 2020 lore."
 ---
 
-**HUNTtheTRUTH · First lore-related Reddit share**
+**First lore-related Reddit share**
 
 ## The beginning of my public lore discussion
 
@@ -57,8 +57,6 @@ The 25.6k figure is the displayed post view count at capture, not a count of peo
 [Evidence register and SHA-256 provenance](/OSINT/reddit-first-lore-share/manifest.json) · [Seraphine hate train research](/seraphine-hate-train/).
 
 See the [Reddit censorship and discourse archive](/seraphine-reddit-censorship/) for the separately documented filtering and moderator-removal incidents.
-
-**HEAR the SONG. Truth above all.**
 
 ## Six years later — October–December 2026
 

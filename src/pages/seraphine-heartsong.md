@@ -5,8 +5,6 @@ h1: "Heartsong Seraphine"
 description: "Explore Heartsong Seraphine's 2026 release, Hearts' Chorus universe, compassion and hope, audio archive and connections to her original League of Legends characterisation."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## What is Heartsong Seraphine?
 
 Heartsong Seraphine is a Legendary League of Legends skin released on 26 August 2026. Riot announced its availability in [Patch 26.17](https://www.leagueoflegends.com/en-gb/news/game-updates/league-of-legends-patch-26-17-notes/). The [League Wiki cosmetics record](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics) lists six chromas; the [champion record](https://wiki.leagueoflegends.com/en-us/Seraphine) records the 1,820 RP price.

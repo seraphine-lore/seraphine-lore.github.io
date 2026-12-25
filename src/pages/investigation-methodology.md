@@ -5,9 +5,7 @@ h1: "Investigation Methodology"
 description: "How the Seraphine investigation examines false lore narratives, influencer attention farming, community misogyny and real player abuse through primary sources, dated OSINT evidence and transparent corrections."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
-**INTEGRITY ABOVE ALL.** A popular claim does not become true through repetition. The investigation examines false narratives about Seraphine, influencer source omissions, bandwagon amplification, community misogyny and the consequences for real players. This methodology explains how to examine the evidence, reproduce the comparisons and challenge a finding, including findings made by this project. It is a public-source investigation, not a representative survey or an independent audit of platform systems.
+A popular claim does not become true through repetition. The investigation examines false narratives about Seraphine, influencer source omissions, bandwagon amplification, community misogyny and the consequences for real players. This methodology explains how to examine the evidence, reproduce the comparisons and challenge a finding, including findings made by this project. It is a public-source investigation, not a representative survey or an independent audit of platform systems.
 
 ## 1. Primary sources before secondary narratives
 
@@ -59,7 +57,5 @@ The [SEO register](/seraphine-seo/) distinguishes indexing validation from actua
 Apply the same standard to this project. Preserve the original record, identify the incorrect assertion, record the corrected wording and supporting source, and link the change from the [corrections register](/seraphine-corrections/). Where evidence is incomplete, specify the missing item rather than inventing a replacement. Preserve local version history and distinguish automated integrity and route checks from editorial verification. A passing test does not certify every historical claim.
 
 To review a finding, start with the [Fact Check](/seraphine-fact-check/), follow the primary-source reference, compare it with the claim in its historical context, then consult the [timeline](/seraphine-investigation-timeline/) and corrections register. This makes the argument open to scrutiny without requiring agreement with the investigator's conclusions.
-
-**HEAR the SONG. LISTEN to the ELEGY.**
 
 For a concise journalist briefing and evidence guide, see [Press and Media](/press/).

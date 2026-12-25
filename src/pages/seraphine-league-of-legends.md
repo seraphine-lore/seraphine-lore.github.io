@@ -5,8 +5,6 @@ h1: "Seraphine League of Legends — Original Lore, Controversy and the Evidence
 description: "Discover Seraphine's original League of Legends lore: Riot's 12 October 2020 developer article, Skarner, Brackern, DreamSONG, ELEGY, biography revisions and misinformation."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine**
-
 ## Who is Seraphine in League of Legends?
 
 Seraphine, the Starry-Eyed Songstress, is a musical mage whose original characterisation centres on empathy and hearing other people's emotions as music. Released on 29 October 2020, she was originally designed for mid lane. Her abilities and music emphasise connection and cooperation.
@@ -53,8 +51,6 @@ Seraphine's original voice-over includes:
 > All I can do is sing their elegy.
 
 [Historical voice-over record](/seraphine-voice-lines/).
-
-**HEAR the SONG. LISTEN to the ELEGY.**
 
 This connection concerns two complementary original narratives: a Brackern struggling to be heard and a human who can hear their song. Her ELEGY gives expression to their suffering. Neither a confirmed meeting between the two champions nor a completed physical rescue is necessary to recognise that thematic connection.
 

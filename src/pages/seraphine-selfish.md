@@ -5,8 +5,6 @@ h1: "Is Seraphine Selfish?"
 description: "No. Seraphine's original biography and Champion Insights establish empathy, concern for the Brackern and her desire to uplift others through music."
 ---
 
-**#nightmareELEGY**
-
 ## No — ambition is not selfishness
 
 **FALSE** — as per <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>, Seraphine's musical ambition serves her desire to connect with and uplift others. Riot explicitly establishes her concern for the trapped Brackern. The claim that she cares only about herself is **OBJECTIVELY WRONG** as a description of her original characterisation. The FALSE NARRATIVE omits this decisive context.
@@ -19,9 +17,7 @@ description: "No. Seraphine's original biography and Champion Insights establish
 
 Riot explicitly addresses the moral distinction at the centre of this controversy: the limits of her ability to help trapped souls do not amount to a lack of concern. That explanation predates the 24 October video examined below and the subsequent biography revisions.
 
-This matters because the accusation of selfishness requires evidence of motivation, not merely the existence of a moral problem in the world she inhabits.
-
-[Examine the developer article in context](/seraphine-champion-insights/) · [Original lore](/seraphine-original-lore/).
+[Champion Insights and Seraphine’s motivation](/seraphine-champion-insights/) · [Original lore](/seraphine-original-lore/).
 
 ## The stage is a legitimate ethical question — not a complete personality assessment
 

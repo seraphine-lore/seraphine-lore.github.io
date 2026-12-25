@@ -5,8 +5,6 @@ h1: "Seraphine Sexism"
 description: "An evidence-led analysis of sexism surrounding Seraphine in League of Legends, from October 2020 gender stereotypes and the Belle Delphine comparison to reported discrimination against real players and independent gaming research."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Is the hatred towards Seraphine sexist?
 
 Some of it demonstrably is. The archived discussions include sexualised insults, contempt for femininity and accounts of players being judged by gender rather than performance. The evidence dates back to the original October 2020 controversy, before Seraphine was even playable.

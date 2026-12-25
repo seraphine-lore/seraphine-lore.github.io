@@ -5,8 +5,6 @@ h1: "Seraphine is so pretty"
 description: "An evidence-led examination of the June 2021 Seraphine horror artwork, its Reddit reception and its cultural reuse in November 2026."
 ---
 
-**#nightmareELEGY**
-
 ## Nearly 30K — five years and five months later
 
 In June 2021, a Reddit post titled *Seraphine is so pretty, which inspired me to design a new skin* presented body-horror artwork depicting Seraphine as part of a monstrous Skarner-inspired creature.

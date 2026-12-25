@@ -30,7 +30,7 @@ Los siete vídeos están disponibles públicamente para su comprobación indepen
 
 Establecer el «conocimiento efectivo» (actual knowledge) y el «conocimiento imputable» (constructive knowledge) de las evidencias procedentes de fuentes primarias, examinar las omisiones y contradicciones recurrentes y evaluar la «negación plausible» (plausible deniability) mediante los principios de investigación de «actus reus» y «mens rea».
 
-Examinar la posterior propagación de desinformación mediante «fuentes de referencia de origen» (upstream reference material), «indexación en buscadores» (search engine indexing) y «resultados de IA en etapas posteriores» (downstream AI-generated outputs).
+Rastrear cómo se propagó la desinformación desde las fuentes originales hasta los resultados de búsqueda y las respuestas de la IA.
 
 ## Entrevista voluntaria
 

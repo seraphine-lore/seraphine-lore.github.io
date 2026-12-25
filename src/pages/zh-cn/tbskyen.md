@@ -30,7 +30,7 @@ original: "/seraphine-tbskyen/"
 
 确定对一手证据的“实际知悉”（actual knowledge）与“推定知悉”（constructive knowledge），审查反复出现的遗漏与矛盾，并运用“行为要件”（actus reus）和“主观要件”（mens rea）的调查思路评估“合理否认”（plausible deniability）。
 
-审查错误信息随后通过“上游参考资料”（upstream reference material）、“搜索引擎索引”（search engine indexing）及“下游 AI 生成结果”（downstream AI-generated outputs）的传播过程。
+追查错误信息如何从引用资料传入搜索结果和人工智能生成的回答。
 
 ## 自愿访谈
 

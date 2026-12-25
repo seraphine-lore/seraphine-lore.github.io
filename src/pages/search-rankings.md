@@ -5,8 +5,6 @@ h1: "Search Rankings — The Dark Arts of SEO"
 description: "First-party Google Search Console data: top-ten average position three calendar days after repository creation, 160% growth in web impressions and the CTO's technical SEO engineering."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## 23 December 2026 — SEO BREAKTHROUGH: #2 on Bing for Seraphine lore
 
 **TEN CALENDAR DAYS after the official v1.0.0 release on 13 December 2026.** The 19:59 desktop Bing capture for `seraphine lore` displays the [Seraphine Lore homepage](/) at **#2**, immediately below Riot Games' official biography and above the League of Legends Fandom Wiki. The earlier 18 December Bing capture recorded #5.
@@ -164,5 +162,3 @@ The next objective is sustained visibility for evidence-backed research, particu
 Search type: web; data state: final; dates use Google's Pacific Time reporting convention. Generative AI impressions are included within overall web performance, not an additional traffic total. Page-level and property-level aggregates can differ. The query table is a selected subset, not a complete keyword export. The supplementary notification screenshot is retained separately rather than republishing the account email address.
 
 [Dark Arts of SEO](/seraphine-seo/) · [Corrections](/seraphine-corrections/) · [Investigation Methodology](/investigation-methodology/) · [All research](/research/)
-
-**INTEGRITY ABOVE ALL.**

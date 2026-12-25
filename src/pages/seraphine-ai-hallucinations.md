@@ -4,7 +4,7 @@ title: "Seraphine — AI Hallucinations and the Propagation of Misinformation"
 description: "A source-led examination of AI factual errors, historical lore versions and corrective search visibility."
 ---
 
-**#nightmareELEGY · 6 December 2026**
+**6 December 2026**
 
 ## 1. Five citations can repeat one mistake
 
@@ -74,8 +74,6 @@ The investigation documents accounts of [player harassment](/seraphine-player-ha
 - Avoid treating repeated secondary claims as independent confirmation.
 - Correct unsupported assertions when contrary evidence is supplied.
 
-**TRUTH >>>>>> ENGAGEMENT.**
-
 ## 9. ChatGPT: unnecessary argumentation and failure to act on supplied evidence
 
 **6 December 2026 — AI accountability and investigative workflow failures**
@@ -100,7 +98,6 @@ Despite the CTO repeatedly identifying the specific academic video screenshot an
 
 Repeatedly communicating the same instruction disrupts AI-assisted engineering workflows and creates an unnecessary accessibility burden.
 
-
 ### Accountability
 
 The investigation's standards must apply equally to ChatGPT, Claude, Gemini and other AI systems.
@@ -118,10 +115,6 @@ An AI helping build an investigation into AI failures subsequently becomes evide
 **7 December 2026 — ChatGPT gets in its own way.** Whilst helping draft the CTO’s detective deduction about Riot’s response to the Seraphine controversy, ChatGPT cited a Reddit thread reproducing a developer’s statement. An AI helping investigate the propagation of misinformation through Reddit had itself fallen back on Reddit as a source instead of prioritising the original statement. LOL. The CTO challenged the sourcing, and the committed deduction subsequently cited Marc Merrill’s original statement, Riot’s official publication and Bethany Higa’s own portfolio instead. Reddit can document what circulated there, but a repost is not the original source. See the [committed deduction](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1b3b3ac7f602cc58e070bc927922761003170daa).
 
 **ChatGPT: investigating source provenance whilst becoming its own source-provenance case study.**
-
-**TRUTH >>>>>> ENGAGEMENT.**
-
-**#nightmareELEGY**
 
 [ChatGPT accountability — evidence handling and source-provenance corrections](/seraphine-chatgpt/).
 

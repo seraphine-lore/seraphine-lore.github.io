@@ -5,8 +5,6 @@ h1: "Seraphine Bandwagon Effect"
 description: "How false Seraphine lore narratives acquired apparent authority through selective source coverage, influencer amplification, views incentives and repeated publication from 2020 to 2026."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## False narratives, not merely repeated opinions
 
 The Seraphine controversy is not simply a case of many people expressing the same dislike of a fictional character. The research question is how demonstrably inaccurate accounts of the original lore, and misleading omissions of its context, became recurring material for attention-generating commentary. There is a crucial difference between disliking Riot's writing and making factual assertions about what that writing establishes.

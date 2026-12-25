@@ -5,13 +5,9 @@ h1: "Seraphine — Accessibility, Neurodiversity and Communication"
 description: "Accessible evidence presentation, neurodivergent communication and barriers to participation in online gaming communities."
 ---
 
-**#nightmareELEGY**
-
 ## Accessibility is part of the engineering work
 
-An evidence-led website should allow readers to navigate its arguments, examine the underlying sources and understand what each exhibit demonstrates without unnecessary barriers. Accessibility concerns both the technical implementation and the way information is presented.
-
-This page sets out the project's accessibility objectives and the checks required to assess their implementation. It also examines communication barriers in online gaming communities.
+Readers need to be able to reach the original evidence, navigate the findings and understand each exhibit.
 
 ## Neurodiversity and communication
 

@@ -5,8 +5,6 @@ h1: "Seraphine Elegy"
 description: "What is Seraphine's elegy? Examine her original voice line, the 29 October 2020 biography revision, the meaning of mourning and the connection with Skarner's Dreamsong."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## What is Seraphine's elegy?
 
 An elegy is an expression of grief or remembrance, especially for the dead. In Seraphine's historical Runeterra narrative, the term connects her musical abilities to the suffering of the Brackern. It occurs in her original voice-over and the revised biography. It is not simply another name for her stage performance or her official champion theme.
@@ -53,7 +51,7 @@ The [official champion theme](/seraphine-champion-theme-song/) supplies further 
 
 ## Why the warning about hatred is central
 
-The original narrative uses grief as part of a broader ethical conflict, rather than treating suffering as an opportunity for ridicule. The investigation's term #nightmareELEGY draws on the contrast between this musical theme and documented hostility surrounding the fictional character and real players. That terminology is the project's own interpretive framing, not a Riot lore title.
+The crystal’s ELEGY warns Seraphine about HATRED LEFT UNCHECKED. The project’s name nightmareELEGY draws on the contrast between that warning and the hostility directed at Seraphine and real players.
 
 Legitimate criticism of writing remains distinct from hostile conduct towards players. See [criticism versus hatred](/seraphine-criticism-vs-hatred/) and the [player harassment register](/seraphine-player-harassment/) for the separate evidence concerning real people.
 

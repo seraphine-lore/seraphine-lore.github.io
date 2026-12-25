@@ -6,8 +6,6 @@ heroSubtitle: "Clan Ferros harvested Brackern crystals generations before Seraph
 description: "Riot's 2016 Camille and Skarner biographies document Brackern crystal theft, mass killing and Clan Ferros's wealth generations before Seraphine's birth."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine**
-
 ## Historical responsibility — the original Runeterra lore
 
 Clan Ferros accumulated most of its wealth from crystals harvested from the Brackern. Riot's [original Camille biography, preserved in 2016](https://www.surrenderat20.net/2016/11/piltover-story-page.html), identifies Camille's great-great-aunt Elicia Ferros in the early expeditions and establishes that the clan was already wealthy when Camille was born.

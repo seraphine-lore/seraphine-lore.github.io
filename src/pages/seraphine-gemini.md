@@ -1,85 +1,388 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Seraphine Google Gemini AI Misinformation — Evidence, Corrections and Chat Logs"
-h1: "Seraphine and Google Gemini — AI Misinformation"
-description: "Dated Seraphine Google Gemini and AI Mode conversation links, screenshots, corrections, feedback receipts and primary-source comparisons."
+title: "Seraphine HELPED the Brackern — Google AI Misinformation and Propaganda"
+h1: "Seraphine HELPED the Brackern — Google AI Amplifies SIX YEARS of Misinformation"
+description: "Seraphine HELPED the Brackern. Google AI omitted her empathy, ELEGY and connection to Skarner whilst recommending Necrit’s comparison missing 67% of revisions."
 ---
 
-**#nightmareELEGY · HUNTtheTRUTH**
+## 25 December 2026 — SIX YEARS LATER
 
-## Google Gemini and Seraphine lore: conversation evidence index
+**Skarner, [DreamSONG](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) — May 2016**
 
-The 6 December 2026 search capture records Google's correction concerning Skarner and his species. On 12 December, Gemini acknowledged that its earlier answer blurred community memes and canon, and a feedback acknowledgement was captured.
+> I SING for my dead kin, so they know what they stole.
 
-**Repetition is not corroboration. A citation to commentary is not equivalent to a citation to the underlying primary source.**
+> The softskins do not SING back. They do not seem to HEAR me…
 
-## All recorded Google AI / Gemini share links
+**Riot Games, [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) — 12 October 2020**
 
-| Record date | Shared reference | Evidence record |
-| --- | --- | --- |
-| 6 December 2026 | [Primary conversation share](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) | [Original provenance record](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md) |
-| 6 December 2026 | [Earlier share 01](https://share.google/aimode/0RAc1RAjwHD1Fs4s6) | Same conversation, as identified by the CTO |
-| 6 December 2026 | [Earlier share 02](https://share.google/aimode/FJErmTcTq4QsQV38N) | Same conversation, as identified by the CTO |
-| 12 December 2026 | [Seraphine and Skarner friends — new conversation](https://share.google/aimode/XuQYP7dJMGH6Ao4uM) | [Ten original screenshots and dated OSINT record](/OSINT/gemini/2026-12-12/record.md) |
+> Seraphine's the FIRST PERSON who can HEAR the brackern in these crystals.
 
-Four share URLs are recorded. The three earlier URLs refer to one conversation according to the CTO. The 12 December entry is a separate submitted evidence set; the full shared transcript was not accessible during preparation.
+**Seraphine, [original voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) — October 2020**
 
-## 6 December — previous breakthrough
+> The brackern fuel our city, our future. All I can do is SING their ELEGY.
 
-The shared red notice already records the CTO's account of the earlier Google AI interaction and location-permission concern. The separate search capture at 12:41 for `Seraphine lore Skarner` records Google AI Overview stating:
+> I miss your kind too, Skarner. Would you like to HEAR their SONG?
+
+**Skarner wanted humanity to HEAR his people. Seraphine HEARD them. Seraphine SANG their ELEGY. Seraphine offered Skarner the opportunity to HEAR their SONG.**
+
+[Seraphine HELPED the Brackern.](/seraphine-helped-brackern-skarner/)
+
+Six years later, Google’s AI Overview still amplified the false narrative surrounding her treatment of those very same Brackern.
+
+## 1. Google AI introduces Seraphine with a Belle Delphine meme
+
+On 25 December 2026, at 16:29, the Google search query was simply **“seraphine lore”**.
+
+The first organic result was Riot Games’ [official Seraphine biography](https://universe.leagueoflegends.com/en_US/story/champion/seraphine/).
+
+Directly beneath it, Google’s AI Overview introduced Seraphine using an image combining Belle Delphine’s face with Seraphine’s, accompanied by surprised Pikachu.
+
+| Search parameter | Recorded evidence |
+|---|---|
+| Search engine | Google |
+| Search query | seraphine lore |
+| Date | 25 December 2026 |
+| Time | 16:29 |
+| First organic result | Riot Games — Seraphine Biography |
+| AI Overview image | Belle Delphine–Seraphine composite with surprised Pikachu |
+| Search requesting memes | NO |
+| Search requesting controversy | NO |
+
+<figure>
+  <a href="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-belle-delphine-pikachu.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-belle-delphine-pikachu.webp" alt="Google “seraphine lore” search on 25 December 2026 showing Riot’s official biography above the Belle Delphine–Seraphine composite with surprised Pikachu in the AI Overview." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>Exhibit 1 · 25 December 2026, 16:29 — The “seraphine lore” search displays the Belle Delphine–Seraphine composite and surprised Pikachu beneath Riot Games’ official biography. <a href="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-belle-delphine-pikachu.webp" target="_blank" rel="noopener noreferrer">Open the full screenshot</a>.</figcaption>
+</figure>
+
+Riot Games explicitly addressed the distinction between Seraphine’s social media persona and her canonical Runeterra character in the opening paragraph of [Champion Insights on 12 October 2020](/OSINT/leagueoflegends.com/2020-10-12-seraphine-champion-insights.txt).
+
+> Except... that’s not the Seraphine we’re here to talk about.
+
+**SIX YEARS LATER, Google used a community meme to introduce the canonical lore of a fictional teenage girl.**
+
+## 2. Google amplifies the false narrative whilst omitting how Seraphine HELPED the Brackern
+
+At 16:30, Google prominently surfaced Reddit opinions and influencer material under **“Expanded Versions &amp; The Brackern Retcon”**.
+
+**Google AI Overview — “Brackern &amp; Hextech Controversy”**
+
+> At launch, her lore tied her crystal to the brackern (the ancient crystal race associated with Skarner), sparking backlash over the perceived hypocrisy of a unity pop star using a soul-bound crystal. Riot tweaked her bio, removed misleading voice lines, and after Skarner's rework severed the brackern-hextech link, her old crystal lore became an awkward continuity hangover.
+
+The source attribution displayed **“YouTube · Necrit +4”**.
+
+<figure>
+  <a href="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-reddit-necrit.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-reddit-necrit.webp" alt="Google “seraphine lore” AI Overview on 25 December 2026 showing Reddit opinions, the Brackern controversy and the recommendation of Necrit’s biography comparison." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>Exhibit 2 · 25 December 2026, 16:30 — Google’s “seraphine lore” AI Overview displays Reddit opinions, the hypocrisy accusation, Necrit’s source attribution and the video recommendation. <a href="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-reddit-necrit.webp" target="_blank" rel="noopener noreferrer">Open the full screenshot</a>.</figcaption>
+</figure>
+
+[Both original screenshots and device times](/OSINT/gemini/seraphine-lore-2026-12-25/record.md) · [SHA-256 manifest](/OSINT/gemini/seraphine-lore-2026-12-25/manifest.json)
+
+### What did Google’s Brackern paragraph omit?
+
+| Original evidence | Google’s Brackern paragraph |
+|---|---|
+| Skarner’s original DreamSONG | **OMITTED** |
+| Skarner’s struggle to communicate with humanity | **OMITTED** |
+| Seraphine being the FIRST PERSON capable of HEARING the Brackern within the crystals | **OMITTED** |
+| The cultural significance of SONG to the Brackern | **OMITTED** |
+| The Brackern continuing their SONG within the crystals | **OMITTED** |
+| The crystal helping Seraphine understand her powers | **OMITTED** |
+| Riot Games explicitly establishing Seraphine’s empathy | **OMITTED** |
+| Seraphine SINGING their ELEGY | **OMITTED** |
+| Seraphine offering Skarner the opportunity to HEAR his people’s SONG | **OMITTED** |
+| The crystal’s warning about HATRED LEFT UNCHECKED | **OMITTED** |
+| Seraphine hoping to HEAR the crystal’s voice again | **OMITTED** |
+| Riot’s developer clarification concerning giving the Brackern a voice | **OMITTED** |
+| Community accusation of hypocrisy | INCLUDED |
+| Removal of what Google called “misleading voice lines” | INCLUDED |
+| Influencer video recommendation | INCLUDED below the paragraph |
+
+Google preserved the accusation whilst omitting the original evidence that directly challenges it.
+
+## 3. “Misleading voice lines”? READ THE ACTUAL VOICE LINES.
+
+### Original Brackern voice line
+
+> The brackern fuel our city, our future. All I can do is SING their ELEGY.
+
+Seraphine explicitly acknowledges the existence of the Brackern, their exploitation within Piltover’s infrastructure, the limitations of her own abilities and her response to their suffering through SINGING their ELEGY.
+
+An ELEGY expresses mourning and remembrance. Riot Games had already established the cultural significance of SONG to the Brackern.
+
+### Original Skarner encounter
+
+> I miss your kind too, Skarner. Would you like to HEAR their SONG?
+
+Seraphine explicitly acknowledges Skarner’s loss and offers him the opportunity to HEAR his people.
+
+Riot removed both lines in patch 10.24.
+
+**Google mentioned their removal. Google omitted their contents.**
+
+[Original voice-over archive](https://wiki.leagueoflegends.com/en-us/Seraphine/History) · [Complete voice-line cross-examination](/seraphine-voice-lines/)
+
+## 4. FOUR YEARS before Seraphine existed, Skarner was already begging humanity to HEAR him
+
+In May 2016, Riot Games published Rayla “Jellbug” Heide’s original [DreamSONG](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/).
+
+> I SING for my dead kin, so they know what they stole.
+
+His attempt to communicate with humanity failed.
+
+> The softskins do not SING back. They do not seem to HEAR me…
+
+> I SING to HEAL this tearing wound.
+
+In the [May 2016 narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html), Rayla Heide described the problem.
+
+> Skarner certainly had trouble communicating with humans.
+
+She explained the Brackern’s communication abilities.
+
+> Their minds reach out to each other and SING over great distances.
+
+Heide also identified who could pass on Skarner’s message.
+
+> She's the only one who can PASS ON Skarner's DreamSONG to the other humans.
+
+The human survivor was an unnamed individual. The narrative concept of a human capable of communicating Skarner’s suffering already existed in 2016.
+
+**FOUR YEARS LATER, the same narrative writer contributed to Seraphine’s characterisation.**
+
+## 5. Riot Games’ FIRST Seraphine lore explicitly established her empathy AND how she helped
+
+On **12 October 2020**, Riot Games published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on its OWN WEBSITE.
+
+Rayla Heide explicitly described the intended character as **“DEEPLY EMPATHETIC”**.
+
+Daniel “Istogaiden” Couts explained how Seraphine could HEAR Skarner’s people.
+
+> Seraphine's the FIRST PERSON who can HEAR the brackern in these crystals.
+
+> SONG is important to the brackern, and that SONG continues from their crystals.
+
+Riot explained that Seraphine heard the songs of the trapped souls, developed a relationship with a particular crystal and transformed the emotions she heard into music for others.
+
+Riot then explicitly addressed her inability to rescue the trapped souls.
+
+> She may not be able to save them, but that doesn’t mean she doesn’t care for them—or for her fellow citizens.
+
+**Published SEVENTEEN DAYS before the biography revisions.**
+
+### SING. HEAR. SONG. ELEGY.
+
+| Skarner — 2016 | Seraphine — 2020 |
+|---|---|
+| SINGS for his dead kin. | SINGS their ELEGY. |
+| Humans cannot HEAR him. | FIRST PERSON capable of HEARING the Brackern within Hextech crystals. |
+| Attempts to communicate what humanity stole. | Explicitly acknowledges the Brackern powering Piltover. |
+| Communicates through SONG. | Transforms the emotions and suffering she hears into music. |
+| Experiences the loss of his people. | Offers him the opportunity to HEAR their SONG. |
+| Attempts to HEAL through singing. | Uses music to address division and suffering. |
+| Descends into violence following failed communication. | Acts upon the crystal’s warning about HATRED LEFT UNCHECKED. |
+
+**Seraphine’s abilities directly address Skarner’s original struggle to communicate with humanity.**
+
+She HEARD the suffering of his people. She SANG their ELEGY. She gave expression to their suffering through the very medium central to Brackern communication. She carried forward their warning about unchecked hatred.
+
+**She HELPED them.**
+
+The incompetent reading of Riot Games’ original lore conflates an inability to physically liberate an entire civilisation with doing absolutely nothing to help them.
+
+[Complete DreamSONG cross-examination](/skarner-dreamsong/) · [Seraphine HELPED the Brackern and Skarner](/seraphine-helped-brackern-skarner/)
+
+## 6. Google recommends an influencer who omitted 67% of Riot Games’ biography revisions
+
+**Google’s video recommendation, 16:30**
+
+> For a quick breakdown of how Riot edited her launch wording around the crystal and brackern, watch They Changed Seraphine's Lore - Is it Better?
+
+### Necrit — They Changed Seraphine's Lore - Is it Better?
+
+| Evidence | Detail |
+|---|---|
+| Published | 4 November 2020 |
+| Recorded views | ~330,081 |
+| Biography comparison | 02:14–02:42 |
+| Duration | 28 seconds |
+| Total revisions | SIX |
+| Revisions compared | TWO |
+| Revisions omitted | FOUR |
+| Percentage omitted | **67%** |
+
+[Complete Necrit cross-examination](/necrit-they-changed-seraphines-lore-is-it-better/)
+
+### What did Necrit omit?
+
+| # | Riot Games’ biography revision | Necrit |
+|---|---|---|
+| 1 | The crystal’s voice becomes difficult to HEAR and comprehend. | 02:14–02:26 |
+| 2 | The crystal rarely speaks clearly, yet Seraphine feels its influence. | 02:26–02:42 |
+| 3 | The crystal has SUNG an ELEGY about HATRED LEFT UNCHECKED. | **OMITTED** |
+| 4 | The crystal receives a new home instead of being repurposed. | **OMITTED** |
+| 5 | Seraphine hopes to HEAR the crystal’s voice amongst the others. | **OMITTED** |
+| 6 | EVERYONE MATTERS becomes EVERYONE DESERVES TO BE HEARD. | **OMITTED** |
+
+Necrit subsequently narrates material relevant to revision #5 whilst reading *Standing Room Only* at 06:45–06:55 and 12:45–13:16. It remains absent from his biography revision comparison.
+
+### The very next revision was the ELEGY
+
+Necrit’s comparison concludes at **02:42**. The very next revision concerns the crystal’s ELEGY.
+
+> Her hextech crystal had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish.
+
+The following sentence establishes Seraphine’s determination to prevent the same fate from befalling Piltover and Zaun.
+
+**Revision #5**
+
+> Seraphine hoped the crystal’s voice would be among them.
+
+**Revision #6**
+
+> because to her, EVERYONE DESERVES TO BE HEARD—ESPECIALLY THOSE WHO ARE STRUGGLING.
+
+**Necrit omitted all THREE interconnected revisions establishing how Seraphine responded to the Brackern, why she acted and who she wanted to HEAR.**
+
+[All SIX biography revisions](/seraphine-lore-changes/)
+
+### Necrit then questions Seraphine’s motivation
+
+At **13:17–14:25**, Necrit questions Seraphine’s “real motivations” and what she personally gains from uniting Piltover and Zaun.
+
+During that same discussion, he acknowledges her motivation.
+
+> She just does it because she wants to make the world happier.
+
+The biography already supplied her motivation. The Brackern crystal warned her about HATRED LEFT UNCHECKED. Seraphine acted upon that warning.
+
+**Necrit omitted the revision establishing that connection before subsequently questioning her motivation.**
+
+SIX YEARS LATER, Google recommended his video to explain those very revisions.
+
+## 7. Standing Room Only — the Brackern could HEAR her too
+
+On 29 October 2020, Riot Games published Daniel Couts’ [Standing Room Only](https://universe.leagueoflegends.com/en_US/story/seraphine-color-story/).
+
+Seraphine describes the moment of contact.
+
+> The voice could HEAR me—and I wanted so badly to keep listening.
+
+During moments of harmony between Piltover and Zaun, Seraphine experiences renewed contact with the crystal.
+
+The story concludes with her promise.
+
+> But I won't ever stop trying to listen.
+
+| DreamSONG — 2016 | Standing Room Only — 2020 |
+|---|---|
+| “They do not seem to HEAR me” | “The voice could HEAR me” |
+| “The softskins do not SING back.” | Seraphine SINGS and continues listening. |
+| Skarner struggles to communicate with humanity. | Seraphine establishes reciprocal communication with a Brackern crystal. |
+
+The original narrative established communication in BOTH directions.
+
+The crystal helped Seraphine understand her abilities. Seraphine listened to the crystal, responded to its suffering and remained determined to understand it.
+
+## 8. Riot Games explicitly confirmed Seraphine would GIVE THE BRACKERN A VOICE
+
+**Jeevun “Jag” Sidhu, Riot Games gameplay designer — 29 October 2020**
+
+> She absolutely would do her best to GIVE THE BRACKERN A VOICE if she knew what she was dealing with.
+
+[Original developer statement](https://twitter.com/JeevunSidhu/status/1321936795597066241) · [Contemporary Reddit publication](https://www.reddit.com/r/SeraphineMains/comments/jkk42b)
+
+Sidhu distinguished the audience’s knowledge of the Brackern’s historical exploitation from Seraphine’s own understanding.
+
+The original voice-over already established her response through SINGING their ELEGY. Sidhu’s clarification established her willingness to become a further advocate for them as her understanding developed.
+
+Google’s captured Brackern paragraph omitted both.
+
+## 9. Google AI versus Riot Games — the verdict
+
+| False narrative | Original evidence | Verdict |
+|---|---|---|
+| Seraphine did not care about the Brackern. | Champion Insights explicitly establishes her empathy. | **FALSE** |
+| Seraphine did absolutely nothing to help them. | She HEARD their suffering, SANG their ELEGY and gave expression to their experience. | **FALSE** |
+| Seraphine ignored Skarner’s suffering. | She acknowledged his loss and offered him the opportunity to HEAR his people's SONG. | **FALSE** |
+| Empathy was introduced after the backlash through biography revisions. | Champion Insights established her empathy on 12 October 2020. | **FALSE** |
+| The Brackern connection disappeared entirely following the biography revisions. | Revisions #3, #5 and #6 preserve the crystal’s ELEGY, continuing relationship and inclusive motivation. | **FALSE** |
+| Seraphine had no motivation to unite Piltover and Zaun. | The crystal’s warning about unchecked hatred directly informs her determination to act. | **FALSE** |
+| Necrit compared all six biography revisions. | TWO compared. FOUR omitted. | **FALSE** |
+
+Google’s AI Overview reproduced the controversy whilst omitting the original material necessary to understand how Seraphine HELPED the very people she was accused of disregarding.
+
+## 10. SIX YEARS of misinformation and propaganda
+
+| Date | Evidence |
+|---|---|
+| May 2016 | Skarner’s DreamSONG establishes humanity’s failure to HEAR him. |
+| May 2016 | Rayla Heide explains Brackern communication and the human intermediary. |
+| 12 October 2020 | Champion Insights establishes Seraphine’s empathy and ability to HEAR the Brackern. |
+| 13 October 2020 | [Original biography](/seraphine-original-lore/) establishes her motivation to help those struggling. |
+| October 2020 | Original voice-over establishes her ELEGY and offer to Skarner. |
+| 29 October 2020 | SIX biography revisions reinforce the crystal’s ELEGY and Seraphine’s determination to listen. |
+| 29 October 2020 | Standing Room Only establishes reciprocal communication. |
+| 29 October 2020 | Jeevun Sidhu confirms her willingness to GIVE THE BRACKERN A VOICE if she understood what she was dealing with. |
+| 4 November 2020 | Necrit omits 67% of the biography revisions from his comparison. |
+| 6 December 2026 | Google AI states that Seraphine did not kill Skarner or his species. |
+| 12 December 2026 | Google AI acknowledges conflating community memes with canonical lore. |
+| 25 December 2026 | Google AI displays a Belle Delphine meme, omits how Seraphine helped the Brackern and recommends Necrit’s incomplete comparison. |
+
+## 11. Fictional teenage girl. Real, sentient players. REAL CONSEQUENCES.
+
+Six years of misinformation surrounding Seraphine have circulated alongside documented misogyny, sexual harassment, graphic imagery and targeted abuse of real players.
+
+On 25 December 2026, Google presented a Belle Delphine meme to someone searching simply for **“seraphine lore”**. The same answer directed readers towards an influencer’s incomplete examination of Riot Games’ original material.
+
+- [Community misogyny](/seraphine-misogyny/)
+- [Sexual harassment and abuse of real players](/seraphine-player-abuse/)
+- [Player harassment register](/seraphine-player-harassment/)
+- [Safeguarding concerns involving MINORS](/seraphine-child-safeguarding/)
+- [Influencer misinformation](/seraphine-youtube/)
+- [Six years later — the misinformation continues](/seraphine-lore-misinformation-six-years-later/)
+
+## 12. Previous Google AI corrections and feedback
+
+### 6 December 2026
+
+At 12:41, the search query **“Seraphine lore Skarner”** returned this Google AI Overview.
 
 > Seraphine did not kill Skarner or his species
 
-[Original corrective-visibility record](/OSINT/seo/2026-12-06-google-search-correction.md) · [Earlier conversation provenance](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md).
+[Original corrective search result](/OSINT/seo/2026-12-06-google-search-correction.md) · [Original conversation and location-permission evidence](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md)
 
-## 12 December — “seraphine and skarner friends”
+### 12 December 2026 — “seraphine and skarner friends”
 
-The new evidence captures the difference between an answer framed around community controversy and an answer re-examining the original narrative. The initial answer calls the characters controversial opposites, cites community commentary and also acknowledges a cooperative interpretation of the crystal relationship. Following the challenge, the system acknowledges that it blurred community memes and canon.
+| Time | Evidence |
+|---|---|
+| 14:06 | Initial answer displaying Reddit and YouTube sources. Google called the characters controversial opposites and acknowledged a cooperative reading of the crystal relationship. |
+| 14:08 | Google AI distinguishes the absence of a documented friendship from a canonical enemy relationship. |
+| 14:08 | Google AI acknowledges the influence of the secondary narrative. |
+| 14:11 | Feedback concerning gendered abuse submitted and acknowledged. |
+| 14:12 | Original answer revisited and preserved. |
 
-| Stage | What the screenshots document |
-| --- | --- |
-| 14:06 query | Initial answer with Reddit and YouTube source chips; the answer is revisited in the 14:12 screenshots. |
-| 14:08 challenge | The system distinguishes a lack of documented friendship from a canonical enemy relationship. |
-| 14:08 follow-up | The system acknowledges its earlier secondary-source framing and describes training data and search retrieval as contributing factors. |
-| 14:11 feedback | Feedback form captures include a link to gendered abuse evidence, and Google displays an acknowledgement. |
-
-Times are those displayed by the device; screenshot clock and prompt timestamps are recorded separately in the [OSINT record](/OSINT/gemini/2026-12-12/record.md).
-
-## The generated acknowledgement
+**Google AI’s acknowledgement**
 
 > Yes—the training data and web search results used to generate my first answer reflected that exact secondary narrative.
 
-[Original acknowledgement screenshot](/OSINT/gemini/2026-12-12/1000361299.webp).
+[Original acknowledgement](/OSINT/gemini/2026-12-12/1000361299.webp)
 
-The answer contrasts repeated Reddit, YouTube and wiki narratives with Riot's original developer explanation and the thematic parallels to Dreamsong. Its explanation of the underlying training data is a generated statement, not an independently inspected record of the model's training corpus.
+Google subsequently acknowledged that Seraphine HEARD the Brackern’s SONG, SANG their ELEGY and acted out of empathy. She helped Skarner’s people by giving voice to their suffering.
 
-## Corrected framing: empathy, not malice
+[Original corrected answer](/OSINT/gemini/2026-12-12/1000361300.webp) · [Google feedback receipt](/OSINT/gemini/2026-12-12/1000361296.webp) · [Riot’s original publications](/primary-source-archive/)
 
-The subsequent response states that Seraphine heard the Brackern's song, sang their elegy and acted out of empathy rather than malice or self-serving exploitation. This should be read alongside the dated primary sources, not treated as a new independent authority on the lore.
+### Original conversation references
 
-[Original corrected-answer screenshot](/OSINT/gemini/2026-12-12/1000361300.webp).
+| Date | Reference |
+|---|---|
+| 6 December 2026 | [Primary conversation](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) |
+| 6 December 2026 | [Earlier share 01](https://share.google/aimode/0RAc1RAjwHD1Fs4s6) |
+| 6 December 2026 | [Earlier share 02](https://share.google/aimode/FJErmTcTq4QsQV38N) |
+| 12 December 2026 | [Separate conversation](https://share.google/aimode/XuQYP7dJMGH6Ao4uM) |
 
-The original narrative connects Seraphine and Skarner through song, remembrance and communication; the cited sources do not confirm a canonical friendship. Compare the [original Riot material](/primary-source-archive/) and [DreamSONG narrative analysis](/seraphine-helped-brackern-skarner/).
+The three earlier URLs refer to one conversation on 6 December. Ten uncropped WebP screenshots preserve the separate 12 December exchange. The full shared transcript was unavailable.
 
-## Feedback and real-player consequences
+[Ten original screenshots and device times](/OSINT/gemini/2026-12-12/record.md) · [Original filenames and SHA-256 manifest](/OSINT/gemini/2026-12-12/manifest.json)
 
-The feedback submitted in this evidence set references [gendered abuse directed at real players](/seraphine-misogyny/). Google displayed “Thanks for letting us know”. The receipt is documented separately from any eventual response to the feedback.
+### AI misinformation and accountability
 
-[Feedback acknowledgement screenshot](/OSINT/gemini/2026-12-12/1000361296.webp) · [Player abuse research](/seraphine-player-abuse/) · [Player harassment register](/seraphine-player-harassment/).
-
-## Original evidence and methodology
-
-All ten screenshots are retained without cropping or re-encoding. The actual encoding is WebP; the original supplied filenames and SHA-256 hashes are recorded in the manifest.
-
-- [Complete 12 December OSINT record and exhibit index](/OSINT/gemini/2026-12-12/record.md)
-- [Machine-readable SHA-256 manifest](/OSINT/gemini/2026-12-12/manifest.json)
-- [Claude evidence and corrections](/seraphine-claude/)
-- [Earlier AI misinformation evidence](/seraphine-ai-misinformation/)
-- [AI hallucinations and accountability](/seraphine-ai-hallucinations/)
-- [Dark Arts of SEO](/seraphine-seo/)
-
-**INTEGRITY ABOVE ALL.**
-
-[ChatGPT accountability — evidence handling and source-provenance corrections](/seraphine-chatgpt/).
-
-[Compare ChatGPT, Claude and Gemini — documented failures and corrections](/seraphine-ai-comparison/).
+[ChatGPT](/seraphine-chatgpt/) · [Claude](/seraphine-claude/) · [AI misinformation](/seraphine-ai-misinformation/) · [AI hallucinations](/seraphine-ai-hallucinations/) · [AI comparison](/seraphine-ai-comparison/) · [Dark Arts of SEO](/seraphine-seo/)

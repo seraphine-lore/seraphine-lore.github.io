@@ -6,8 +6,6 @@ heroSubtitle: "SIX YEARS OF HATRED. ORIGINAL PRIMARY SOURCES. REAL PLAYER CONSEQ
 description: "Why do people hate Seraphine in League of Legends? Explore six years of influencer attention farming, misinformation, community misogyny and harassment of real players."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 Why do people hate Seraphine in League of Legends? Since her October 2020 release, Seraphine has been accused of genocide, selfishness, exploiting Skarner's family for personal fame and copying another playable champion, Sona.
 
 But how many of these accusations survive examination against Riot Games' original publications?

@@ -6,8 +6,6 @@ heroSubtitle: "5,739,260 vs 912,333 sampled views. ONE optional, feminine champi
 description: "An evidence-led analysis of Seraphine controversy engagement, influencer amplification, commercial incentives and the visibility of corrections from 2020 to 2026."
 ---
 
-**#nightmareELEGY**
-
 ## CTO / Detective — Working Hypothesis
 
 Seraphine can be instrumentalised by opposing extremes of the controversy. Public support or criticism of a character is not, by itself, evidence of accurate research.
@@ -76,7 +74,7 @@ The [Gemini evidence](/seraphine-gemini/) and [Claude evidence](/seraphine-claud
 
 Advertising, sponsorships, subscriptions and promotional opportunities can make audience retention commercially valuable. None of those mechanisms is inherently improper. The question is whether the published work meets a consistent evidence standard regardless of the popularity of its conclusion. Revenue, sponsorship terms and private intentions are not established by the archived engagement figures.
 
-The same standard applies to this investigation: cite original material, preserve corrections, distinguish observation from inference and avoid treating popularity as validation. The [SEO evidence](/seraphine-seo/) records corrective visibility without claiming a proven causal mechanism.
+The [search captures](/seraphine-seo/) show where corrections appeared. The records do not identify what changed the rankings.
 
 ## What the evidence supports
 

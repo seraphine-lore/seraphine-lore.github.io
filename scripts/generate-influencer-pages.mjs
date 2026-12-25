@@ -152,9 +152,9 @@ function redditExhibits(video) {
 for(const [slug,name,title,h1,description,lead,sections] of config){
  const featuredImage=videos.find(v=>v.creatorSlugs.includes(slug)&&v.featuredImage)?.featuredImage;
  const frontmatter = {layout:'../layouts/InfluencerLayout.astro',title, h1,description,name,...(featuredImage?{featuredImage}:{})};
- const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n')+'\n- [Ares (@deicideares) — esports commentary](/seraphine-deicideares/)';
+ const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n')+'\n- [Ares (@deicideares) — October 2026 false narrative](/seraphine-deicideares/)';
  const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+[extract(prefix), redditExhibits(video)].filter(Boolean).join('\n\n'); }).join('\n\n');
- const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/). The following cross-examinations are drawn from the [full investigation](/seraphine-lore-misinformation-investigation/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
+ const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
  writeFileSync(new URL('seraphine-'+slug+'.md',root),content);
 }
 
@@ -197,7 +197,7 @@ for(const video of videos) {
     '| Original video title | '+tableText(video.title)+' |',
     '| Influencer | '+video.creator+' |',
     '| Published | '+dateLabel(video.published)+' |',
-    '| Views | '+viewsLabel(video)+' |',
+    '| Cumulative views | '+viewsLabel(video)+' |',
     '| Evidence category | '+video.category+' |',
   ];
   if(video.viewsRecorded) metadata.push('| Views recorded | '+dateLabel(video.viewsRecorded)+' |');
@@ -209,11 +209,14 @@ for(const video of videos) {
     ] : []),
     '## Video evidence',
     metadata.join('\n'),
-    'Engagement figures are recorded cumulative views.',
     '## Primary-source cross-examination',
     evidence,
     redditExhibits(video),
-    '## Continue the evidence trail',
+    ...(video.slug === 'necrit-they-changed-seraphines-lore-is-it-better' ? [
+      '## 25 December 2026 — Google AI recommends this incomplete comparison SIX YEARS LATER',
+      'Google’s AI Overview for “seraphine lore” recommended this video to explain Riot’s biography revisions. At 02:14–02:42 Necrit compared TWO of SIX revisions. He omitted FOUR (67%) from his comparison, including the crystal’s ELEGY about unchecked hatred. [Google’s recommendation and both original screenshots](/seraphine-gemini/).'
+    ] : []),
+    '## Related sources',
     '[YouTube evidence index](/seraphine-youtube/) · [Full investigation](/seraphine-lore-misinformation-investigation/) · [Original lore](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Source register](/sources/)',
     creatorLinks.join(' · '),
     related.length?'<span id="other-videos-from-the-same-creator" aria-hidden="true"></span>\n\n### Other videos from the same influencer\n\n'+related.map(v=>'- '+videoLink(v)).join('\n'):'',

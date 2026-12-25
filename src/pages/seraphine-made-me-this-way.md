@@ -5,8 +5,6 @@ h1: "Seraphine Made Me This Way"
 description: "Explore the meaning of Seraphine and Jasmine Clarke's 2020 song Made Me This Way, its themes of identity and emotional attachment, and the CTO's personal interpretation."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Made Me This Way — release and credits
 
 *Made Me This Way* is a Seraphine and Jasmine Clarke single released on 16 October 2020. The [distributed recording](https://www.youtube.com/watch?v=F91ojw4de5U) credits Edward Kosuke Kasza, Jonathan Visger, Sophia Alexa and Chris Zane as composers and lyricists, with Riot Games as the recording rights holder. [Spotify's release listing](https://open.spotify.com/album/4dcvCbwzaHHB8lpU6oTPjj) independently records the release date and a running time of 2 minutes 48 seconds.
@@ -37,7 +35,7 @@ For the complete words and credited songwriters, see the [JOOX song and lyrics l
 
 In his existing [Coincidence and independent creation passage](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation), the CTO describes hearing his wife express similar sentiments of affection, gratitude and personal growth in her own words. For him, the song's emotional attachment and the experience of being shaped by someone one loves are especially recognisable. He considers the song a remarkably fitting artistic expression of his experience of their relationship.
 
-The comparison is not intended as a definitive interpretation of every songwriter's intention. It records what the music means to the CTO. His wife's own experiences and choices remain her own, and this section does not claim to speak on her behalf.
+The comparison records what the music means to the CTO. His wife's own experiences and choices remain her own, and this section does not claim to speak on her behalf.
 
 A further personal parallel is the [Heartsong Seraphine](/seraphine-heartsong/) narrative, which he associates with her kindness and hope. These references can be meaningful without requiring a literal connection between a real person and a fictional character. The original article itself uses personal resemblance to illustrate why similarities alone do not establish creative appropriation.
 

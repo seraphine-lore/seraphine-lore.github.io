@@ -7,8 +7,6 @@ original: "/seraphine-childhood-dreams/"
 
 简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-childhood-dreams/)。
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Childhood Dreams — 聚光灯之前
 
 Childhood Dreams 是挪威艺人 ARY 于 2017 年发行的歌曲的翻唱，为萨勒芬妮 2020 年虚构音乐宣传活动录制。早在与 K/DA 合作推出 MORE 之前，它就介绍了一位独立音乐人：她的抱负伴随着不确定、自省及创造的愿望。这首 SONG 是其音乐身份的重要部分，并非符文之地发生的剧情事件。
@@ -85,7 +83,7 @@ Riot 的[官方终极皮肤说明](https://www.leagueoflegends.com/en-us/news/ga
 
 ## 音乐欣赏与准确批评
 
-**HEAR the SONG. LISTEN to the artist before judging the character. — 听见歌曲，先聆听音乐人，再评判角色。** 艺术解读、营销批评与符文之地的事实说法应各自依据其证据进行评估。[官方 Champion Insights 文章](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)区分 K/DA 人物形象与皮尔特沃夫音乐人。[符文之地英雄主题曲](/zh-cn/seraphine-champion-theme-song/)及[原始背景故事](/zh-cn/seraphine-original-lore/)是该设定的相关资料。翻唱并不能确立壳人族故事中的事件。
+艺术解读、营销批评与符文之地的事实说法应各自依据其证据进行评估。[官方 Champion Insights 文章](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)区分 K/DA 人物形象与皮尔特沃夫音乐人。[符文之地英雄主题曲](/zh-cn/seraphine-champion-theme-song/)及[原始背景故事](/zh-cn/seraphine-original-lore/)是该设定的相关资料。翻唱并不能确立壳人族故事中的事件。
 
 本项目对[社区厌女现象（英文）](/seraphine-sexism/)及[错误叙事与创作者流量利用（英文）](/seraphine-fact-check/)的批评见专门的证据文章。音乐偏好不同于辱骂或事实歪曲；参阅[批评与仇恨（英文）](/seraphine-criticism-vs-hatred/)。
 

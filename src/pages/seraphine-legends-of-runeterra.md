@@ -59,7 +59,7 @@ Her original level-up requirement was six New spells. Patch 3.19 increased it to
 
 The [25 October 2022 Mastering Runeterra report](https://masteringruneterra.com/lor-best-decks-25-oct-2022/) recorded Viktor/Seraphine Shadow Isles at approximately 54% wins in 2,000 games. Its [28 October report](https://masteringruneterra.com/lor-best-decks-oct-28-2022/) recorded approximately 53% over slightly more than 900 games for the leading list. These figures document the original Domination meta, not current ranked performance.
 
-Choose a distinct spell package that matches the deck's win condition. Ezreal supports direct-damage strategies, whereas Viktor rewards generated cards and longer games. Do not treat an old deck list as current-format legal without checking the client. This article covers the collectible champion and historical constructed decks, not a current Standard tier ranking.
+Choose a distinct spell package that matches the deck's win condition. Ezreal supports direct-damage strategies, whereas Viktor rewards generated cards and longer games. Do not treat an old deck list as current-format legal without checking the client. These are historical constructed decks.
 
 ## Seraphine's family and musical development
 

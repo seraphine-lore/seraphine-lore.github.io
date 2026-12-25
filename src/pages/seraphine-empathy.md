@@ -5,8 +5,6 @@ h1: "Seraphine Empathy"
 description: "Yes. Riot explicitly designed Seraphine to be deeply empathetic. Explore Champion Insights, her biography, DreamSONG, Standing Room Only and her champion theme."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Is Seraphine empathetic?
 
 Yes. Empathy is an explicit part of Seraphine's original character design, not an explanation invented after the October 2020 controversy. Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October 2020, describes her as experiencing the emotions of others through music. Her ambitions emerge from that ability and from her own experience of isolation.

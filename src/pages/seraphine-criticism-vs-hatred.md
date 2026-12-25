@@ -5,8 +5,6 @@ h1: "Seraphine Criticism vs Hatred"
 description: "Distinguish legitimate criticism of Seraphine, Riot Games and League of Legends from inaccurate lore claims, sustained hostility and harassment of real players using the original 2020–2026 evidence."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Criticism is not the enemy. Dishonesty and abuse are.
 
 Nobody is obliged to like Seraphine. Players are entitled to dislike her music, visual design, abilities, personality or the commercial strategy behind her introduction. They are equally entitled to criticise Riot Games for inconsistencies in its narrative and for the quality of its writing. None of those freedoms requires another player to accept personal abuse as the price of participation.

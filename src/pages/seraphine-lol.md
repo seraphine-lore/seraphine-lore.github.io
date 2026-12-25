@@ -51,7 +51,7 @@ The gameplay design turns the idea of a collective performance into mechanical i
 | Beat Drop | Crowd control that responds to existing movement impairments. |
 | Encore | A musical wave extending through champion interactions, including allies. |
 
-This is a conceptual summary, not a patch-specific description of every numerical effect. The [Seraphine abilities](/seraphine-abilities/) and [kit guide](/seraphine-kit/) cover individual mechanics. Riot's [original abilities rundown](https://www.leagueoflegends.com/en-gb/event/seraphine-abilities-rundown/) documents the launch design.
+The [Seraphine abilities](/seraphine-abilities/) and [kit guide](/seraphine-kit/) cover individual mechanics. Riot's [original abilities rundown](https://www.leagueoflegends.com/en-gb/event/seraphine-abilities-rundown/) documents the launch design.
 
 ## Why Seraphine was originally designed for mid lane
 

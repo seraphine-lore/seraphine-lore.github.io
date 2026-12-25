@@ -5,8 +5,6 @@ h1: "It That Sings — Skarner Skin"
 description: "A critical examination of the November 2026 custom Skarner skin, its creator's acknowledged 2021 artwork reference and the contradiction with the original DreamSONG narrative."
 ---
 
-**#nightmareELEGY**
-
 ## Five years and five months later — is this really the tribute?
 
 In November 2026, an unofficial Skarner skin titled *It That Sings* transformed the earlier Seraphine body-horror concept into a playable modification. The CTO considers the design grotesque and a particularly poor tribute to the original Seraphine–Skarner narrative.
@@ -19,7 +17,7 @@ On 12 November 2026, the creator presented the skin as a Halloween project. On 1
 
 > That art was one of the main references for making this.
 
-This is an explicit creative choice, not a visual connection guessed by the investigation. The creator also described revisiting a shelved project and incorporating spider elements. The [existing evidence-led case study](/seraphine-it-that-sings-skarner-custom-skin/) and [provenance register](/OSINT/community-culture/manifest.json) preserve the source history.
+The creator also described revisiting a shelved project and incorporating spider elements. The [existing evidence-led case study](/seraphine-it-that-sings-skarner-custom-skin/) and [provenance register](/OSINT/community-culture/manifest.json) preserve the source history.
 
 The earlier artwork's reception included punitive interpretations linked to the Brackern controversy. In the CTO's view, revisiting that concept years later without examining the narrative accusations surrounding it is a squandered opportunity. A creator working with Skarner's identity could have explored the tragedy of his people, his culture and his struggle to communicate. Instead, the design recycles the image of Seraphine as an object of horror.
 
@@ -54,8 +52,6 @@ The creator chose to draw on the 2021 artwork. The creator chose to carry that c
 - **Community responsibility:** Artists and distributors can consider the context in which imagery is received, particularly where a controversy has also generated abuse of real players.
 
 Halloween explains the horror aesthetic. It does not exempt the creative decision from criticism. Nor does technical competence transform an aesthetically disturbing and narratively disappointing concept into a thoughtful tribute.
-
-This is a critique of the published work and its acknowledged reference. The creator's personal motives are not established by the design alone.
 
 ## A better tribute to Skarner
 

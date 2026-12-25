@@ -6,8 +6,6 @@ heroSubtitle: "r/SkarnerMains — 321 score, 31 comments. The original Brackern 
 description: "Reddit Seraphine lore fact-check: Skarner's DreamSONG, Riot's original Champion Insights, Hextech, Clan Ferros, player targeting and the six-year misinformation investigation."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Reddit — the original post and its reception
 
 **r/SkarnerMains · 321 score · 31 comments.** Captured 21 December 2026 at 08:01 SGT. Reddit displayed the original post as six years old. Comments asking when Seraphine would be released suggest pre-release discussion; the exact posting date is not shown.

@@ -5,8 +5,6 @@ h1: "Seraphine Quotes"
 description: "Explore selected Seraphine quotes from League of Legends, her musical humour, empathy, champion interactions, historical Brackern dialogue and Legends of Runeterra context."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Seraphine quotes and their meaning
 
 Seraphine's dialogue is an important part of her characterisation. Her remarks convey curiosity, musical humour, uncertainty, empathy and a desire to connect with other people. They also reflect the different situations in which players encounter her: travelling, protecting teammates, engaging opponents and recovering after a setback.

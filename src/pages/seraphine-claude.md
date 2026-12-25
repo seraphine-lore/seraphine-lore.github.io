@@ -5,13 +5,9 @@ h1: "Seraphine and Claude — AI Misinformation"
 description: "Claude's November and December 2026 Seraphine lore corrections, training-data acknowledgement, ten archived screenshots and primary-source comparisons."
 ---
 
-**#nightmareELEGY · HUNTtheTRUTH**
-
-## When Claude became an example of the problem
+## Claude’s two source errors
 
 On 29 November 2026, Claude acknowledged reproducing misleading secondary framing about Seraphine, identified two source-attribution failures and described the influence of the 2020 framing. On 2 December, Claude revisited the original narrative, biography revisions and real-player harassment.
-
-**A confident answer does not become a primary source simply because an AI generated it.**
 
 ## 29 November 2026 — training-data acknowledgement
 
@@ -33,13 +29,11 @@ The second evidence set displays the application label **Opus 5.5 Max**. In the 
 
 | Area | Claude's documented correction | Compare the underlying evidence |
 | --- | --- | --- |
-| Original characterisation | Distinguishes commentary about exploitation for fame from Riot's depiction of empathy and Brackern song. | [Original lore](/seraphine-original-lore/) |
+| Original characterisation | Contrasts the false narrative that Seraphine exploited the Brackern for fame with Riot’s account of her empathy and the Brackern’s SONG. | [Original lore](/seraphine-original-lore/) |
 | Historical responsibility | Identifies Piltover's exploitation and Clan Ferros's crystal harvesting as predating Seraphine. | [Brackern souls](/seraphine-brackern-souls/) |
 | Narrative execution | Recognises the problematic voice-over delivery and October 2020 developer clarifications. | [Primary-source archive](/primary-source-archive/) |
 | Biography revisions | Identifies revisions #3, #5 and #6 and describes omissions from influencer comparisons. | [Six biography revisions](/seraphine-lore-changes/) |
 | Real-player consequences | Acknowledges bans, slurs and sexist abuse and its own repetition of the framing. | [Player abuse](/seraphine-player-abuse/) · [Harassment evidence](/seraphine-player-harassment/) |
-
-These are Claude's stated corrections, not independent corroboration of every finding. The original Riot documents and dated evidence remain the authorities for the historical comparison.
 
 ## Feedback and customer impact
 
@@ -76,8 +70,6 @@ The December public files are PNG derivatives of the supplied WebP files; the ea
 
 The [Google Gemini evidence index](/seraphine-gemini/) records a similar sequence: secondary framing followed by an acknowledgement and correction after a primary-source challenge. These are two distinct AI providers and separate conversations. They demonstrate observed output errors, not a verified shared database or a universal defect affecting every answer.
 
-A useful correction should identify the historical version of the lore, cite the original source for its claim, explain any discrepancy and distinguish community commentary from canon. This standard applies equally to Claude, Gemini and ChatGPT.
-
 ## Related evidence
 
 - [Spideraxe30 — historical wiki revision and the complicity wording](/seraphine-spideraxe30/)
@@ -88,8 +80,6 @@ A useful correction should identify the historical version of the lore, cite the
 - [AI hallucinations and accountability](/seraphine-ai-hallucinations/)
 - [Gemini evidence and corrections](/seraphine-gemini/)
 - [Dark Arts of SEO](/seraphine-seo/)
-
-**INTEGRITY ABOVE ALL.**
 
 [ChatGPT accountability — evidence handling and source-provenance corrections](/seraphine-chatgpt/).
 

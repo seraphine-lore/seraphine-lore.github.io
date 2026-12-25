@@ -5,8 +5,6 @@ h1: "Can Seraphine Hear the Brackern?"
 description: "Yes. Riot's 12 October 2020 Champion Insights establishes Seraphine's ability to HEAR Brackern SONG. Read the original lore, ELEGY and six biography revisions."
 ---
 
-**#JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Yes — hearing the Brackern is explicitly part of the original lore
 
 Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October 2020, explains that Seraphine can hear the Brackern within Hextech crystals. This is an original developer explanation, not a detail invented after the backlash.
@@ -54,7 +52,7 @@ Read the [full colour-story analysis](/seraphine-standing-room-only/) for the co
 
 ## Why the missing developer context matters
 
-The [five-influencer source matrix](/seraphine-sociopath/) documents the omission of the relevant Champion Insights explanation from the examined launch-era commentary. The [main investigation](/seraphine-lore-misinformation-investigation/) links to the individual cross-examinations and distinguishes explicit citation, reuse of official artwork and omission from coverage.
+The [five-influencer source matrix](/seraphine-sociopath/) identifies which launch videos omitted Riot’s explanation of Seraphine’s empathy. The [full investigation](/seraphine-lore-misinformation-investigation/) separates direct citations, reuse of Riot artwork and omissions.
 
 An argument that treats Seraphine as fully aware of everything the audience knows must confront the original developer explanation and the subsequent clarification. **Quoting the existence of the souls while ignoring the limits of her comprehension is not a complete examination of the narrative.**
 

@@ -7,8 +7,6 @@ original: "/seraphine-hears-the-brackern/"
 
 简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-hears-the-brackern/)。
 
-**#JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## 是的——听见壳人族是原始设定中明确记载的能力
 
 Riot 于 2020 年 10 月 12 日发布的 [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)解释了萨勒芬妮能够听见海克斯水晶中的壳人族。这是原始开发者说明，而不是反对浪潮过后才创造的细节。

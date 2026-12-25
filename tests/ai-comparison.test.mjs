@@ -13,7 +13,7 @@ test('AI comparison preserves source quotations and case-specific evidence scope
     assert.ok(read(slug).includes(quote), slug);
     assert.ok(article.includes(quote), slug);
   }
-  for (const text of ['not a controlled benchmark', 'Not established by the two archived ChatGPT cases.', 'not direct audits of training data', 'HEAR the SONG. LISTEN to the ELEGY.']) assert.ok(article.includes(text), text);
+  for (const text of ['not a controlled benchmark', 'Not established by the two archived ChatGPT cases.', 'not direct audits of training data', '/primary-source-archive/']) assert.ok(article.includes(text), text);
 });
 
 test('AI comparison has reciprocal links with all provider hubs and correction registers', () => {

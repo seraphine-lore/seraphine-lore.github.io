@@ -1,6 +1,6 @@
 ---
 layout: ../layouts/InfluencerLayout.astro
-title: "Seraphine Lore: Ares (@deicideares) — October 2026 Esports Commentary and Correction Visibility"
+title: "Seraphine Lore: Ares (@deicideares) — October 2026 False Narrative and Correction"
 h1: "Ares (@deicideares) — Seraphine Lore Cross-Examination"
 description: "263,300 VIEWS. 14,000 LIKES. Compare @deicideares’s 22 October 2026 lore claim with the investigator’s five-source offer (31 views), the original Riot evidence and the subsequent correction."
 name: "Ares (@deicideares)"
@@ -29,7 +29,7 @@ This examination concerns the public lore claim, the subsequent source discussio
 
 *Captured on 5 December 2026 at 07:48 WIB; the displayed 263.3K and 14K are rounded figures.*
 
-![@deicideares's original October 2026 lore commentary and displayed engagement](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)
+![@deicideares's original October 2026 lore claim and displayed engagement](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)
 
 The post quotes the [21 October 2026 discussion](https://x.com/goldendoggyxx/status/2112944215269265494), which criticised League YouTubers for enabling the hate train and ignoring developer blogs. That discussion displayed 414K views, 1.2K likes, 239 reposts and 117 replies in the [4 December capture](/OSINT/seo/2026-12-04-october-discussion-engagement.md). It also endorsed TBSkyen's analysis; see the [timestamped TBSkyen cross-examination](/seraphine-tbskyen/) and [polarised commentary case study](/seraphine-polarised-commentary/).
 

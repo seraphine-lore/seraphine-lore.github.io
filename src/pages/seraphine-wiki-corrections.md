@@ -5,8 +5,6 @@ h1: "Seraphine Wiki Corrections"
 description: "Documented League of Legends Wiki contributions correcting Seraphine's historical lore and audio trivia, with dated revision evidence, before-and-after comparisons and original OSINT screenshots."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 League of Legends Wiki contributions: Seraphine's original characterisation and Brackern-related dialogue. [Master corrections register](/seraphine-corrections/).
 
 ## Wikipedia.org — December rollback
@@ -41,7 +39,7 @@ Three substantive corrections across two documented revisions. The times are pre
 
 The significance is not that every criticism of the original voice-over must disappear. Rather, the intended characterisation and the execution of the recorded line should be assessed together. The original source explains concern for the Brackern even where rescue is beyond her capacity. The vocal-delivery explanation remains an editorial deduction, not a confirmed diagnosis of a production error.
 
-See the [original voice-over research](/seraphine-voice-lines/), [audio trivia](/seraphine-audio-trivia/), [empathy analysis](/seraphine-empathy/), [DreamSONG](/seraphine-dreamsong/) and [ELEGY](/seraphine-elegy/) for the full narrative context. HEAR the SONG. LISTEN to the ELEGY.
+See the [original voice-over research](/seraphine-voice-lines/), [audio trivia](/seraphine-audio-trivia/), [empathy analysis](/seraphine-empathy/), [DreamSONG](/seraphine-dreamsong/) and [ELEGY](/seraphine-elegy/) for the full narrative context.
 
 Primary references: [Champion Insights, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) and [Marc Merrill's statement, 28 October 2020](https://x.com/MarcMerrill/status/1321595282878996482).
 
@@ -95,5 +93,3 @@ The two historical lore revision IDs are recorded above. The complete October au
 ## Related research
 
 [All corrections](/seraphine-corrections/) · [Audio trivia](/seraphine-audio-trivia/) · [Six biography revisions](/seraphine-lore-changes/) · [Primary-source archive](/primary-source-archive/) · [Dark Arts of SEO](/seraphine-seo/).
-
-**INTEGRITY ABOVE ALL.**

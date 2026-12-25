@@ -5,8 +5,6 @@ h1: "Seraphine Music & Songs"
 description: "All six core Seraphine music releases: Childhood Dreams, POP/STARS, Made Me This Way, MORE, other covers, champion theme, artists and listening links."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
 ## All Seraphine songs — discography and listening guide

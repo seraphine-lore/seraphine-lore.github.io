@@ -7,8 +7,6 @@ original: "/seraphine-brackern-souls/"
 
 简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-brackern-souls/)。
 
-**#JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## 是的，在原版海克斯科技设定中——但这究竟意味着什么？
 
 2020 年原始背景故事明确，萨勒芬妮使用海克斯科技设备，而天然形成的海克斯水晶可以包含壳人族的意识。父母取得一颗水晶来帮助她应对令人难以承受的情绪声音；原始传记随后记载了将其改造成舞台设备的过程。

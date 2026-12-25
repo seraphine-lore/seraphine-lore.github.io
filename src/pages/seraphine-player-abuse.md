@@ -6,8 +6,6 @@ heroSubtitle: "SEXUAL HARASSMENT. MISOGYNY. BULLYING. GAMEPLAY SABOTAGE. Six yea
 description: "A detailed evidence-led investigation of abuse towards Seraphine players from 2020 to 2026, with first-hand accounts, Riot Games policy changes, gender discrimination research and practical reporting guidance."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Real players. Real consequences.
 
 A fictional musician does not queue for League of Legends. A human being does. A fictional character cannot be insulted out of a match, intimidated into changing roles or persuaded that a hobby is no longer worth pursuing. A human being can.
@@ -98,7 +96,7 @@ A team-based game requires cooperation between strangers. When one person treats
 
 ## 5. Riot's own evidence: the allied-hover ban change
 
-This is one of the most important new findings, because the source is the developer, not a community anecdote. In [Patch 25.20](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-25-20-notes/), Riot described an association between allied bans of hovered champions and higher reporting rates, poorer win rates and worse reported player experiences. It introduced a pilot in North America and Oceania to disallow those bans.
+In [Patch 25.20](https://www.leagueoflegends.com/en-gb/news/game-updates/patch-25-20-notes/), Riot described an association between allied bans of hovered champions and higher reporting rates, poorer win rates and worse reported player experiences. It introduced a pilot in North America and Oceania to disallow those bans.
 
 The [Ranked 2026 developer update](https://www.leagueoflegends.com/en-ph/news/dev/dev-ranked-2026/) explained the rationale: protecting a teammate's opportunity to play their preferred champion outweighed allowing another ally to exclude it merely because they might encounter it on the opposition. On 1 December 2025, the supplemental Seraphine discussion linked above described frequent allied hover bans and welcomed the announced change.
 

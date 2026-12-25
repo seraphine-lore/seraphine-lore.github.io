@@ -5,8 +5,6 @@ h1: "Did Seraphine Commit Genocide? No."
 description: "Seraphine did not commit the Brackern genocide. Clan Ferros amassed its fortune from Brackern crystals generations before Seraphine's birth in 979 AN."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Clan Ferros — generations before Seraphine was even born
 
 Seraphine did not kill Skarner's family or commit genocide against the Brackern. In Riot's original Runeterra narrative, human crystal thieves attacked the sleeping Brackern, stole their life stones and killed members of their species. Clan Ferros built its fortune through harvesting Brackern crystals, generations before Seraphine was born.

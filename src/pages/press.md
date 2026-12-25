@@ -5,8 +5,6 @@ h1: "Press and Media"
 description: "Journalist briefing and evidence index for the Seraphine investigation: original Riot sources, influencer source omissions, community misogyny, sexual harassment of players, parasocial hatred, fictional dismemberment imagery, safeguarding and AI misinformation."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Media briefing — 13 December 2026
 
 Seraphine helped Skarner's people by HEARING their suffering and SINGING their ELEGY. Riot established her EMPATHY on 12 October 2020, before the launch controversy.
@@ -41,7 +39,5 @@ The 18-video sample measures cumulative views, not unique viewers. The player ac
 | [Corrections register](/seraphine-corrections/) | Before-and-after records and unresolved provenance items. |
 
 [Project website](https://seraphine-lore.github.io/) · [GitHub repository](https://github.com/seraphine-lore/seraphine-lore.github.io)
-
-**HEAR the SONG. LISTEN to the ELEGY.**
 
 [Original @seradotwav campaign — writer’s account, SONGS, audience and community reception](/seraphine-seradotwav/).

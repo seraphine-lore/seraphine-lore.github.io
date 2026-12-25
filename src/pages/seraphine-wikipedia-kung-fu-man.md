@@ -6,8 +6,6 @@ description: "Dated evidence of two Seraphine Wikipedia article rollbacks, a sep
 heroSubtitle: "1 AND 20 DECEMBER 2026 — 34,637 AND 3,339 BYTES REMOVED. The revision history, source-specific corrections and published Talk-page discussion."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## The editorial record
 
 Between 20 November and 21 December 2026, the revision-history captures identify the Wikipedia account Kung Fu Man as the editor responsible for two reversions of the *Seraphine (League of Legends)* article and one separate Talk-page reversion.
@@ -182,5 +180,3 @@ The investigation's criticism is directed at the handling of the individual corr
 Four earlier original captures were recovered and hashed: the two first-rollback screenshots, the separate Talk-page revision history and the automated warning. Their original binaries are not yet present in the repository. The manifest records their exact checksums and the underlying chronology; the live diff and later response remain outstanding.
 
 **FACTUAL ACCURACY ABOVE EDITORIAL CONVENIENCE.**
-
-**INTEGRITY ABOVE ALL.**

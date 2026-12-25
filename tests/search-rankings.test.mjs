@@ -18,7 +18,7 @@ test('ranking milestone totals and percent changes match preserved Search Consol
 test('rankings are discoverable from SEO and the research directory with measurement scope preserved',()=>{
  assert.ok(read('src/pages/seraphine-seo.md').includes('/search-rankings/'));
  assert.ok(read('src/lib/research-navigation.mjs').includes("['search-rankings'"));
- for(const term of ['not a guaranteed','selected subset','predates measurement','INTEGRITY ABOVE ALL.']) assert.ok(article.includes(term),term);
+ for(const term of ['not a guaranteed','selected subset','predates measurement','23 December 2026']) assert.ok(article.includes(term),term);
 });
 
 test('three-day ranking milestone matches first recorded impressions',()=>{

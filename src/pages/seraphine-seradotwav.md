@@ -5,8 +5,6 @@ h1: "Seraphine @seradotwav"
 description: "The original 2020 Seraphine social-media campaign, musical journey, LGBT representation, community misogyny, parasocial hatred, fictional dismemberment imagery and sexual harassment towards real players."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## @seradotwav — from childhood dreams to the world stage
 
 @seradotwav was Riot Games' 2020 social-media narrative about an aspiring fictional musician. Across Twitter, Instagram and music platforms, the campaign presented Seraphine developing her confidence, releasing SONGS and eventually collaborating with K/DA. It gave audiences a way to follow an artist's journey before her debut in League of Legends.
@@ -62,5 +60,3 @@ The campaign writer's account places empathy and representation at the centre of
 The question is not whether everyone should like Seraphine. It is whether criticism remains accurate and whether players, including women and LGBTQ+ fans, can enjoy the character without harassment. **No fictional character preference excuses abuse of a real person.**
 
 [Original lore investigation](/seraphine-lore-misinformation-investigation/) · [K/DA](/seraphine-kda/) · [LGBT representation](/seraphine-lgbt/) · [Investigation timeline](/seraphine-investigation-timeline/) · [All research](/research/)
-
-**INTEGRITY ABOVE ALL.**

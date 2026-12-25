@@ -5,8 +5,6 @@ h1: "Seraphine POP/STARS"
 description: "Seraphine's POP/STARS cover, Jasmine Clarke's recording, August 2020 musical origins, K/DA MORE, community MISOGYNY and player safeguarding."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## POP/STARS — HEAR the SONG
 
 Before collaborating with K/DA in MORE, Seraphine covered the group's 2018 debut SONG. Her gentler, stripped-back arrangement contrasts with the original ensemble's assertive production. The cover presents an independent musician interpreting music she admires, rather than already belonging to the group.
@@ -79,10 +77,8 @@ See [player harassment](/seraphine-player-harassment/), [community MISOGYNY](/se
 
 **No.** The [official champion theme](/seraphine-champion-theme-song/) is separate from the fictional contemporary music campaign.
 
-## HEAR the SONG. LISTEN to the ELEGY.
+## Related SONGS
 
 Explore the [complete SONG catalogue](/seraphine-songs/), [All the Things She Said](/seraphine-all-the-things-she-said/) and [Made Me This Way](/seraphine-made-me-this-way/).
 
-**INTEGRITY ABOVE ALL.**
-
-**Source review: 13 December 2026.** Original Riot video credits, distributed cover metadata, contemporary reporting and the existing community archive. No new imagery or complete lyrics reproduced.
+**Source review: 13 December 2026.** Original Riot video credits, distributed cover metadata, contemporary reporting and the existing community archive.

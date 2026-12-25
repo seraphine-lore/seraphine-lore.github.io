@@ -7,8 +7,6 @@ description: "All Seraphine skins: 14 PC appearances, 11 skin products, release 
 
 **Mobile version:** [Seraphine Wild Rift skins](/seraphine-wild-rift-skins/).
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
 ## All Seraphine skins in League of Legends

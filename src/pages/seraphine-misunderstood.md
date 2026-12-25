@@ -5,8 +5,6 @@ h1: "Why Is Seraphine Misunderstood?"
 description: "Why is Seraphine misunderstood in League of Legends? Compare Riot's original lore, champion theme, historical revisions, influencer commentary and documented AI corrections."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## The short answer
 
 Seraphine is misunderstood when criticism of Riot's marketing, the original Hextech setting and the execution of her dialogue is substituted for an assessment of her actual character. The original developer explanation describes empathy and an ambition to connect people through music. The controversy frequently centres instead on an interpretation of her as indifferent to the Brackern.

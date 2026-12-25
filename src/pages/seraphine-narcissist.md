@@ -5,8 +5,6 @@ h1: "Is Seraphine a Narcissist?"
 description: "No. The narcissist accusation contradicts Riot's original empathetic characterisation of Seraphine. Examine the 12 October 2020 developer explanation."
 ---
 
-**#nightmareELEGY**
-
 ## A stage is not a personality
 
 **FALSE** — as per <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>, empathy and concern for others are central to Seraphine's original characterisation. The categorical narcissist label contradicts that characterisation. She is a performer whose abilities allow her to hear the emotions of others, and whose ambition is to connect people through music. Enjoying attention, wanting an audience and appearing confident on a stage do not, by themselves, establish a fundamentally self-centred character.

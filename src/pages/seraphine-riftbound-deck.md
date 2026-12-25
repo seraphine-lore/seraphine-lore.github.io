@@ -5,7 +5,7 @@ h1: "Seraphine Riftbound Deck"
 description: "The complete official Seraphine Showdown Deck for Riftbound Radiance, including 40 cards, runes, battlefields, champion choices, spell synergies and practical upgrade ideas."
 ---
 
-**#nightmareELEGY · Radiance · Deck guide**
+**Radiance · Deck guide**
 
 ## Seraphine Showdown Deck — Mind and Order
 
@@ -121,8 +121,6 @@ Check the [official Radiance FAQ](https://playriftbound.com/en-us/news/organized
 ## The Starry-Eyed Songstress
 
 The deck gives Seraphine an identity built around collective action: the other units make her performance possible, and her performance can bring the team back together. That is a thematic reading of the gameplay, consistent with the [original character design](/seraphine-original-lore/).
-
-**A performance built together.**
 
 Related reading: [Seraphine Riftbound](/seraphine-riftbound/) · [Original DreamSONG narrative](/seraphine-helped-brackern-skarner/) · [Primary-source archive](/primary-source-archive/).
 

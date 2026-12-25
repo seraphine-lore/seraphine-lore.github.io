@@ -5,8 +5,6 @@ h1: "Seraphine DreamSONG"
 description: "Explore how Seraphine's original 2020 characterisation complements Skarner's 2016 Dreamsong through Brackern communication, reciprocal listening and musical empathy."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## What is the connection between Seraphine and DreamSONG?
 
 Dreamsong is Skarner's original 2016 short story, written by Rayla Heide. It establishes song as an essential means of Brackern communication. Skarner seeks to convey the suffering of his people to humans who cannot understand his plea. Four years later, Riot introduced Seraphine with the ability to hear the consciousness of Brackern trapped in Hextech crystals. This is the connection at the heart of the original investigation: one character wants humanity to hear his people; the other can listen to them and express emotion through music.

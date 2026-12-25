@@ -5,8 +5,6 @@ h1: "Seraphine — SEO, Search Visibility and Source Provenance"
 description: "A chronological record of Seraphine lore search visibility, indexing, social engagement and AI-generated results, December 2026."
 ---
 
-**#nightmareELEGY**
-
 ## The Dark Arts of SEO
 
 ## Search rankings — first-party Google performance
@@ -95,9 +93,9 @@ The CTO regards this observation as a significant milestone in the investigation
 
 Compare the [Spideraxe30 wiki revision record](/seraphine-spideraxe30/) with the original Riot sources and the [wiki corrections](/seraphine-wiki-corrections/).
 
-Search results and AI-generated summaries should be compared against the historical documents they describe. The investigation's primary-source archive and biography revision history provide that baseline. A result appearing in a search interface does not itself settle a question about the original narrative.
+Compare the search result with [Riot’s original publications](/primary-source-archive/) and the [six biography revisions](/seraphine-lore-changes/).
 
-The Google AI conversation record retains three shared references associated with one conversation. Transcript comparison, cited passages and response provenance are recorded as outstanding work in that evidence record.
+Three links refer to the same Google AI conversation. The original record lists the transcript passages and citations still awaiting comparison.
 
 ## 12 December 2026 — Google AI conversation correction
 
@@ -105,7 +103,7 @@ A further conversation records the initial community-source framing, a subsequen
 
 ## Evidence-handling method
 
-For each new search observation, retain the exact query, displayed result, capture date, device time where available, and referenced source. Preserve the original screenshot; record any public redaction separately. Clearly distinguish search snippets, AI-generated summaries, official source documents and commentary. Use accessible descriptive links to make primary sources and dated corrections easy to locate.
+The dated records identify the search query, displayed result and device time where available. The archive distinguishes search snippets, AI answers and original publications. Public redactions are recorded separately.
 
 ## Related research
 

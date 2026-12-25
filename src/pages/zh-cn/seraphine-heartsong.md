@@ -7,8 +7,6 @@ original: "/seraphine-heartsong/"
 
 简体中文译文（非 Riot 官方本地化）。[英文原文](/seraphine-heartsong/)。
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine · #nightmareELEGY**
-
 ## Heartsong 萨勒芬妮是什么？
 
 Heartsong 萨勒芬妮是于 2026 年 8 月 26 日发布的《英雄联盟》传说级皮肤。Riot 在 [26.17 版本说明](https://www.leagueoflegends.com/en-gb/news/game-updates/league-of-legends-patch-26-17-notes/)中宣布其上线。[League Wiki 皮肤记录](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics)列出六款炫彩；[英雄记录](https://wiki.leagueoflegends.com/en-us/Seraphine)记载价格为 1,820 RP。

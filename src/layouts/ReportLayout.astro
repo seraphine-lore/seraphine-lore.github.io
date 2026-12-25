@@ -114,7 +114,7 @@ const sections = isFullInvestigation && investigationSections.length ? investiga
 <SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1 ?? frontmatter.title} breadcrumbLabel={Astro.url.pathname === '/seraphine-lore-misinformation-investigation/' ? 'Full investigation' : (frontmatter.h1 ?? frontmatter.title)} featuredImage={frontmatter.featuredImage} pageType={Astro.url.pathname === '/seraphine-faq/' ? 'page' : Astro.url.pathname === '/press/' ? 'collection' : 'article'}>
   <header class="simple-hero report-hero">
     <div class="container narrow">
-      <p class="eyebrow">{isFullInvestigation ? 'HUNTTHETRUTH · RIOT’S OFFICIAL LORE OMITTED FROM INFLUENCER NARRATIVES' : 'HUNTtheTRUTH · #JusticeForSkarnerPhine'}</p>
+      {isFullInvestigation && <p class="eyebrow">RIOT’S OFFICIAL LORE OMITTED FROM INFLUENCER NARRATIVES</p>}
       <h1>{frontmatter.h1 ?? frontmatter.title}</h1>
       <p>{researchHeroSubtitle(Astro.url.pathname) ?? frontmatter.heroSubtitle ?? frontmatter.description}</p>
       <FeaturedImage image={frontmatter.featuredImage} />
@@ -125,7 +125,7 @@ const sections = isFullInvestigation && investigationSections.length ? investiga
       <div class="report-toc-header">
         <p class="eyebrow">{isFullInvestigation ? 'THE INVESTIGATION' : 'ON THIS PAGE'}</p>
         <h2>{isFullInvestigation ? 'Investigation contents' : 'Article contents'}</h2>
-        {isFullInvestigation && <p>Jump directly to the dated sources, influencer cross-examinations and misinformation findings in this report.</p>}
+
       </div>
       <ol class="report-toc-list">
         {sections.map((section) => (
@@ -153,7 +153,13 @@ const sections = isFullInvestigation && investigationSections.length ? investiga
       <a href="/seraphine-youtube/">YouTube evidence</a>
       <a href="/sources/">Sources</a>
     </nav>
-    <article class="report-body"><slot /><section id="nickyboi-visual-evidence"><h2>NickyBoi — timestamped visual evidence</h2><p>10:07 / 18:15 — concept artwork in the 24 October 2020 video. <a href="https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s">Watch the source frame</a>.</p><FeaturedImage image={nickyboiImage} /></section><section id="tbskyen-part-3-visual-evidence"><h2>TBSkyen Part 3 — timestamped visual evidence</h2><p>00:27 / 00:59 — official concept art and acknowledgement of motivation in the 18 June 2021 Short. <a href="/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/">Read the individual examination</a>.</p><FeaturedImage image={tbskyenPart3Image} /></section></article>
+    <article class="report-body">
+      <slot />
+      {isFullInvestigation && <>
+        <section id="nickyboi-visual-evidence"><h2>NickyBoi — timestamped visual evidence</h2><p>10:07 / 18:15 — concept artwork in the 24 October 2020 video. <a href="https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s">Watch the source frame</a>.</p><FeaturedImage image={nickyboiImage} /></section>
+        <section id="tbskyen-part-3-visual-evidence"><h2>TBSkyen Part 3 — timestamped visual evidence</h2><p>00:27 / 00:59 — official concept art and acknowledgement of motivation in the 18 June 2021 Short. <a href="/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/">Read the individual examination</a>.</p><FeaturedImage image={tbskyenPart3Image} /></section>
+      </>}
+    </article>
     <div class="report-end-link"><a href={sections.length ? '#report-contents' : '#main'}>{sections.length ? (isFullInvestigation ? '↑ Back to investigation contents' : '↑ Back to article contents') : '↑ Back to top'}</a></div>
   </div>
   <MarkdownFindingLinks />

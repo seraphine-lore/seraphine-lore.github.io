@@ -6,8 +6,6 @@ description: "Wikipedia restored an earlier Seraphine article on 1 December 2026
 heroSubtitle: "NUCLEAR JUDGEMENT — 1 DECEMBER 2026. 34,637 BYTES REMOVED, INCLUDING FACTUAL CORRECTIONS. Six years of SEO damage, original Riot sources omitted and the opportunity for corrected information to propagate interrupted."
 ---
 
-**HUNTtheTRUTH · #JusticeForSkarnerPhine**
-
 ## The main article rollback
 
 On 1 December 2026 at 05:07, Wikipedia editor Kung Fu Man restored revision 1386546861 by 308 Bees. The history records a net reduction of **34,637 bytes** and the edit summary “…this is wikipedia, not a wikia…”.
@@ -90,5 +88,3 @@ The official League Wiki is a separate reference resource from Wikipedia.org. Th
 ## OSINT record
 
 [Capture log and original-file checksums](/OSINT/Wikipedia/2026-12-20-main-article-rollback.md) · [27 December 2025 historical baseline](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&oldid=1329750868) · [Wiki corrections](/seraphine-wiki-corrections/) · [SEO investigation](/seraphine-seo/).
-
-**INTEGRITY ABOVE ALL.**

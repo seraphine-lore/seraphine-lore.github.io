@@ -5,15 +5,13 @@ h1: "Is Seraphine a Psychopath?"
 description: "No. Riot's original 2020 lore establishes empathy and concern for others. Compare the historical Brackern evidence and developer explanation."
 ---
 
-**#nightmareELEGY**
-
 **FALSE** — as per <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>, empathy, concern for others and musical connection are central to Seraphine's original characterisation. The accusation of indifference contradicts the official lore.
 
 The accusation that Seraphine is indifferent to the Brackern contradicts Riot's official developer explanation. A more dramatic label cannot turn that FALSE NARRATIVE into canon.
 
 ## Psychopath or sociopath? A different word is not new evidence
 
-The historical influencer quotation documented by this investigation is the *sociopath* comparison, not the word *psychopath*. Readers encountering either label should examine the underlying claims rather than treating the terms as interchangeable clinical conclusions.
+The historical influencer quotation documented by this investigation is the *sociopath* comparison, not the word *psychopath*.
 
 [Is Seraphine a sociopath?](/seraphine-sociopath/) contains the original quotation, timestamped video evidence, the five-influencer Champion Insights omission matrix and the chronology of cross-recommendations. This companion article addresses the related psychopath search question without inventing a separate historical accusation.
 
