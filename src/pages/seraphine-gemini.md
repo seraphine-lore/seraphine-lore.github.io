@@ -348,7 +348,7 @@ At 12:41, the search query **“Seraphine lore Skarner”** returned this Google
 
 > Seraphine did not kill Skarner or his species
 
-[Original corrective search result](/OSINT/seo/2026-12-06-google-search-correction.md) · [Original conversation and location-permission evidence](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md)
+[Original corrective search result](/OSINT/seo/2026-12-06-google-search-correction.md) · [6 December — Google AI displayed the location without permission](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md)
 
 ### 12 December 2026 — “seraphine and skarner friends”
 

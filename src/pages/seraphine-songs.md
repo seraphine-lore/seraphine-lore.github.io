@@ -106,7 +106,7 @@ Her cover of the t.A.T.u. song brings same-gender romantic themes into the music
 
 The original single explores personal identity, attachment, vulnerability and the emotional influence another person can have. Its English and Mandarin passages make it a particularly useful companion to MORE, without making the two songs interchangeable in meaning.
 
-Read [Seraphine — Made Me This Way: song meaning and personal resonance](/seraphine-made-me-this-way/). The CTO describes its personal resonance with his wife as **“100% her to me.”** The original [personal similarities section](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation) records the wider comparison in the CTO's own voice.
+Read [Seraphine — Made Me This Way: song meaning and personal resonance](/seraphine-made-me-this-way/). **“100% her to me.”** [Original comparison](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation).
 
 ## K/DA MORE — Seraphine's collaboration
 
@@ -118,8 +118,8 @@ Seraphine's section brings movement, ambition and forward-looking imagery into a
 | --- | --- |
 | [Seraphine MORE](/seraphine-more/) | Mandarin bridge, credits, musical identity and perseverance. |
 | [K/DA Seraphine](/seraphine-kda/) | Career chronology, Ultimate skin and the distinction from Runeterra. |
-| [MORE — personal interpretation](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation) | The CTO's existing discussion of the song and its personal significance. |
-| [MORE — CTO integrity statement](/cto-legal-statement/#more-integrity-heading) | Existing first-person commentary. |
+| [MORE — original comparison](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation) | Original comparison and recording. |
+| [MORE — integrity statement](/cto-legal-statement/#more-integrity-heading) | Perseverance and integrity. |
 | [Seraphine Audio Trivia](/seraphine-audio-trivia/) | Musical references and Easter eggs within her dialogue. |
 
 ## The Starry-Eyed Songstress — official champion theme
@@ -150,7 +150,7 @@ No. MORE is the K/DA collaboration. The Starry-Eyed Songstress is the official R
 
 ### Where can I read the lyrics and song meanings?
 
-Use the official music video descriptions and licensed music listings for lyrics where available. Our dedicated [Made Me This Way](/seraphine-made-me-this-way/) and [champion theme](/seraphine-champion-theme-song/) articles provide original thematic commentary; the existing MORE references above preserve the CTO's personal interpretation.
+Use the official music video descriptions and licensed music listings for lyrics where available. Our dedicated [Made Me This Way](/seraphine-made-me-this-way/) and [champion theme](/seraphine-champion-theme-song/) articles provide original thematic commentary.
 
 ## Ownership and sources
 

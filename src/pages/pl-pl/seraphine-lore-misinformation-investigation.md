@@ -52,7 +52,7 @@ Gdy wpływowe osoby wzmacniają takie postawy, a odbiorcy zaczynają traktować 
 
 **Nie trzeba lubić Seraphine, żeby ten problem miał dla nas znaczenie.** Chodzi o to, jak społeczność League ocenia informacje, kwestionuje popularne narracje i traktuje innych graczy — zwłaszcza gdy tysiące ludzi powtarzają to samo.
 
-Dlatego uważam, że te ustalenia zasługują na otwartą analizę, z udostępnieniem oryginalnych źródeł, aby każdy mógł je samodzielnie ocenić. Jako inżynier oprogramowania potrafię korzystać z OSINT, ale wszystko jest publicznie i otwarcie dostępne.
+Te ustalenia zasługują na otwartą analizę, z udostępnieniem oryginalnych źródeł, aby każdy mógł je samodzielnie ocenić. Jako inżynier oprogramowania potrafię korzystać z OSINT, ale wszystko jest publicznie i otwarcie dostępne.
 
 Mój własny punkt odniesienia: zacząłem grać w League około 2020 roku, a jej fabułą zainteresowałem się po ponownym obejrzeniu *Arcane* w 2026 roku. W 2026 roku przeczytałem również komiksy o Ashe, Lux i Zedzie, które bardzo mi się podobały.
 
@@ -254,15 +254,15 @@ Ten błąd sam w sobie zasługuje na krytykę. Datowane materiały Riot rozróż
 
 **Dedukcja detektywistyczna — „Any publicity is good publicity” (Każdy rozgłos jest dobry)?**
 
-Wiem, że Marc próbował się do tego odnieść. Moja krytyka dotyczy tego, że odpowiedź była zbyt ogólnikowa. Obietnica poprawienia fabuły nie jest tym samym co jasne wyjaśnienie, co postać miała reprezentować, i odpowiedź na tezy napędzające kontrowersję. Zobacz [pierwotną wypowiedź Marca Merrilla z 28 października 2020](https://x.com/MarcMerrill/status/1321595282878996482).
+Marc próbował się do tego odnieść. Odpowiedź była zbyt ogólna. Obietnica poprawienia fabuły nie jest tym samym co jasne wyjaśnienie, co postać miała reprezentować, i odpowiedź na tezy napędzające kontrowersję. Zobacz [pierwotną wypowiedź Marca Merrilla z 28 października 2020](https://x.com/MarcMerrill/status/1321595282878996482).
 
-**Riot posiadał już te materiały.** Jego własny [artykuł Champion Insights z 12 października 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) wprost wyjaśniał empatię Seraphine, pieśń Brackernów i jej więź z kryształem. Moim zdaniem Riot mógł bezpośrednio przywołać to wyjaśnienie w odpowiedzi: wskazać niespójny materiał, wyjaśnić zamierzoną charakterystykę i odróżnić ją od wrogiej interpretacji. Mógł też wprost powiązać *Dreamsong* Skarnera ze *Standing Room Only* Seraphine. Nie wymagałoby to wymyślania nowej historii.
+**Riot posiadał już te materiały.** Jego własny [artykuł Champion Insights z 12 października 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) wprost wyjaśniał empatię Seraphine, pieśń Brackernów i jej więź z kryształem. Riot mógł bezpośrednio przywołać to wyjaśnienie w odpowiedzi: wskazać niespójny materiał, wyjaśnić zamierzoną charakterystykę i odróżnić ją od wrogiej interpretacji. Mógł też wprost powiązać *Dreamsong* Skarnera ze *Standing Room Only* Seraphine. Nie wymagałoby to wymyślania nowej historii.
 
-**Moja dedukcja detektywistyczna jest taka, że kierownictwo Riot mogło tolerować trwający cykl memów, ponieważ utrzymywał widoczność IP i potencjalnie jego wartość komercyjną.** Memy generują uwagę; uwagę można zamienić w pieniądze. Podejście „każdy rozgłos jest dobry”. To moja dedukcja na temat bodźców, a nie udokumentowane przyznanie się Marca.
+**Dedukcja — kierownictwo Riot mogło tolerować trwający cykl memów, ponieważ utrzymywał widoczność IP i potencjalnie jego wartość komercyjną.** Memy generują uwagę; uwagę można zamienić w pieniądze. Podejście „każdy rozgłos jest dobry”. To moja dedukcja na temat bodźców, a nie udokumentowane przyznanie się Marca.
 
 Istnieje wynik komercyjny, któremu warto się przyjrzeć: główna autorka kampanii, [Bethany Higa, we własnym portfolio](https://www.bethanyhiga.com/portfolio/seradotwav), podaje ponad 600 000 obserwujących w szczytowym okresie i opisuje skórkę K/DA Seraphine jako jedną z najlepiej sprzedających się skórek League. Te wyniki nie pozwalają wyodrębnić, jaka ich część — o ile jakakolwiek — wynikała z wrogich memów.
 
-**Moja krytyka nie dotyczy tego, że Riot nie kontrolował każdego mema. Dotyczy tego, że moim zdaniem jego odpowiedź zbyt słabo wyjaśniła własne stanowisko, podczas gdy kontrowersja utrzymywała postać w obiegu.**
+**Problemem nie było to, że Riot nie kontrolował każdego mema. Firma zbyt słabo wyjaśniła własne stanowisko, podczas gdy kontrowersja utrzymywała postać w obiegu.**
 
 ### Chronologia października 2020 i dodatkowe oficjalne źródła:
 
@@ -737,7 +737,7 @@ Mimo wyraźnego badania zmienionej biografii [Necrit](/necrit-they-changed-serap
 
 **~315 875 wyświetleń · ~18 000 polubień · czas trwania 12:36.** Dostarczony zrzut ekranu z telefonu pokazuje datę 22 grudnia 2022, ~316 tys. wyświetleń i ~18 tys. polubień. Wynik wyszukiwania YouTube pokazuje datę 21 grudnia 2022 i ~315 875 wyświetleń (sprawdzono 20 grudnia 2026). Analiza opiera się na dostarczonej transkrypcji wypowiedzi, a nie na niezależnym sprawdzeniu każdej klatki obrazu.
 
-**00:24–00:34 — istnienie Brackernów.** [Necrit](/necrit-how-riot-fixed-seraphine/) mówi, że Seraphine mogła rozmawiać z Brackernami, ale „she never told anyone that the Brackern even exists” (nigdy nikomu nie powiedziała, że Brackernowie w ogóle istnieją). Porównaj jej pierwotną kwestię głosową z 2020 roku: „The brackern fuel our city, our future. All I can do is SING their ELEGY.” (Brackernowie zasilają nasze miasto, naszą przyszłość. Jedyne, co mogę zrobić, to ZAŚPIEWAĆ ich ELEGIĘ.) Wprost wymienia Brackernów i ich wykorzystywanie w dialogu. Kwestia informuje graczy o ich istnieniu; nie przedstawia publicznego ogłoszenia skierowanego do Piltover. [Necrit](/necrit-how-riot-fixed-seraphine/) nie odnosi się do tej kwestii, pierwotnej interakcji ze Skarnerem ani październikowych wyjaśnień twórców Riot. CTO identyfikuje pierwotny błąd realizacji kwestii głosowych i kontroli jakości (VO/QA) jako wadę przekazania intencji narracyjnej Riot. [Pierwotne kwestie głosowe](/seraphine-voice-lines/) · [Wyjaśnienia twórców](/seraphine-lore-changes/).
+**00:24–00:34 — istnienie Brackernów.** [Necrit](/necrit-how-riot-fixed-seraphine/) mówi, że Seraphine mogła rozmawiać z Brackernami, ale „she never told anyone that the Brackern even exists” (nigdy nikomu nie powiedziała, że Brackernowie w ogóle istnieją). Porównaj jej pierwotną kwestię głosową z 2020 roku: „The brackern fuel our city, our future. All I can do is SING their ELEGY.” (Brackernowie zasilają nasze miasto, naszą przyszłość. Jedyne, co mogę zrobić, to ZAŚPIEWAĆ ich ELEGIĘ.) Wprost wymienia Brackernów i ich wykorzystywanie w dialogu. Kwestia informuje graczy o ich istnieniu; nie przedstawia publicznego ogłoszenia skierowanego do Piltover. [Necrit](/necrit-how-riot-fixed-seraphine/) nie odnosi się do tej kwestii, pierwotnej interakcji ze Skarnerem ani październikowych wyjaśnień twórców Riot. Pierwotny błąd w realizacji kwestii głosowych i kontroli jakości (VO/QA) zatarł zamysł narracyjny twórców Riot. [Pierwotne kwestie głosowe](/seraphine-voice-lines/) · [Wyjaśnienia twórców](/seraphine-lore-changes/).
 
 **00:46–00:51 — „managed to fix seraphine” (udało się naprawić Seraphine).** [Champion Insights Riot z 12 października 2020](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) już ustanawia empatię, zmagania z opanowaniem zdolności i rozróżnienie między niemożnością uratowania uwięzionych dusz a obojętnością. Dostarczona transkrypcja [Necrita](/necrit-how-riot-fixed-seraphine/) nie omawia tego artykułu.
 
@@ -789,7 +789,7 @@ Mimo wyraźnego badania zmienionej biografii [Necrit](/necrit-they-changed-serap
 
 Dwa pokrywające się zrzuty ekranu dostarczone 15 grudnia 2026 dokumentują dyskusję na r/SeraphineMains zatytułowaną **„seraphine's stage is canonically powered by the souls of the innocent”** — identycznie jak [film TBSkyena z 13 października 2020](https://www.youtube.com/watch?v=xDl7-WITHNo). Wątek pokazuje 21 komentarzy; pierwotny wpis i autor są usunięci.
 
-Komentarz prowadzącego analizę kwestionuje ujęcie filmu, cytuje pierwotne wyjaśnienie twórców Riot i odsyła bezpośrednio do [Champion Insights: Seraphine — 12 października 2020](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) i [pierwotnego ogłoszenia Riot](https://x.com/LeagueOfLegends/status/1316423524597153792). **„Timestamps don't lie.” (Znaczniki czasu nie kłamią.)**
+Komentarz kwestionuje ujęcie filmu, cytuje pierwotne wyjaśnienie twórców Riot i odsyła bezpośrednio do [Champion Insights: Seraphine — 12 października 2020](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) i [pierwotnego ogłoszenia Riot](https://x.com/LeagueOfLegends/status/1316423524597153792). **„Timestamps don't lie.” (Znaczniki czasu nie kłamią.)**
 
 Identyczny tytuł dokumentuje powrót tego samego sformułowania w dyskusji społeczności. Na podstawie tych zrzutów nie można przypisać usuniętego konta influencerowi ani żadnemu konkretnemu fanowi.
 
@@ -813,7 +813,7 @@ Identyczny tytuł dokumentuje powrót tego samego sformułowania w dyskusji spo�
 
 **ŁĄCZNE USTALENIE — 12, 13 I 14 PAŹDZIERNIKA.** Do trzeciego filmu [T B Skyen](/tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine/) przeanalizował fabułę Skarnera i pierwotną biografię Seraphine, wprost uznał jej zamierzoną empatię i altruizm oraz odniósł się do opublikowanych materiałów Riot i komentarzy twórców. *Champion Insights* był dostępny od dwóch dni. Jego własne wypowiedzi wykazują świadomość zamierzonej empatycznej charakterystyki, a jednak w ujęciu dotyczącym wykorzystywania POMINIĘTO jednoznaczne rozróżnienie Riot między niemożnością uratowania Brackernów a obojętnością. Wprost sprzeciwiał się również nękaniu twórców Riot.
 
-**Ustalenie:** Powtarzająca się wybiórcza charakterystyka, uznana empatia i trwający zarzut egoistycznego wykorzystywania sprzeczny z udokumentowanymi motywacjami Riot. W mojej ocenie takie ujęcie wprowadziło odbiorców w błąd; krytyka wykonania fabuły Riot pozostaje odrębną kwestią.
+**Ustalenie:** Powtarzająca się wybiórcza charakterystyka, uznana empatia i trwający zarzut egoistycznego wykorzystywania sprzeczny z udokumentowanymi motywacjami Riot. Takie ujęcie wprowadziło odbiorców w błąd; krytyka wykonania fabuły Riot pozostaje odrębną kwestią.
 
 #### TBSkyen — 27 stycznia 2021: What’s the Deal with Seraphine?
 
@@ -920,7 +920,7 @@ Zamiast tego około minuty (17:57–18:57) poświęcono wyśmiewaniu sformułowa
 
 Jego uznanie zamierzonej empatii Riot i akceptacja, że Seraphine nie musi posiadać kompleksowego rozwiązania politycznego, dodatkowo podważają kategoryczny zarzut, że świadomie nic nie robi. Śpiewanie ich elegii wyraża cierpienie Brackernów poprzez medium, które ją z nimi łączy, potencjalnie zwiększając świadomość. Powiązane zmiany zapewniają również podstawę proponowanego przez niego kierunku piosenkarki protestacyjnej.
 
-**WIARYGODNE ZAPRZECZENIE? Zastosuj tę samą kontrolę do jego własnej prezentacji dowodów.** W mojej ocenie wybiórcze porównanie wprowadziło odbiorców w błąd co do treści zmian Riot.
+**WIARYGODNE ZAPRZECZENIE? Zastosuj tę samą kontrolę do jego własnej prezentacji dowodów.** Wybiórcze porównanie wprowadziło odbiorców w błąd co do treści zmian Riot.
 
 **Pytania analizy porównawczej dla każdego influencera:** (1) Co faktycznie twierdzili lub sugerowali na temat wiedzy i motywacji Seraphine? (2) Które fragmenty biografii i kwestii głosowych przedstawili? (3) Czy uznali pieśń Brackernów, jej więź z nią, niemożność uratowania dusz i deklarowaną przez Riot intencję opartą na empatii? (4) Czy odróżnili niezgodę na wykonanie Riot od twierdzeń dotyczących jego intencji? (5) Czy ich ujęcie traktowało samą biografię jako cały dostępny zapis rozwoju Runeterry? Używaj sprawdzonych krótkich cytatów tylko tam, gdzie brzmienie ma znaczenie, w pozostałych przypadkach streszczeń ze znacznikami czasu.
 
@@ -1007,7 +1007,7 @@ Wszystkie trzy Shorty opublikowano 18 czerwca 2021. [TBSkyen](/tbskyen-seraphine
 
 **Dowód wizualny — 00:27 / 00:59:** Zapis z 30 listopada 2026 (oryginalny plik 1000294167.png) przypisuje zarówno oficjalną grafikę koncepcyjną, jak i uznanie altruistycznej motywacji do 00:27 / 00:59. Widoczny napis brzmi: „And when A LOVE OF THE CITIES SHE CALLS HER HOME is the DRIVING FORCE THAT MOTIVATES HER, that's kinda disappointing.” (A gdy MIŁOŚĆ DO MIAST, KTÓRE NAZYWA SWOIM DOMEM, jest SIŁĄ NAPĘDOWĄ JEJ MOTYWACJI, to trochę rozczarowujące.) Przedstawiony projekt odpowiada lewej koncepcji widocznej na zrzucie [NickyBoia](/seraphine-nickyboi/) z 10:07. Dokumentuje to wspólne pochodzenie materiałów wizualnych obok POMINIĘTEGO kontekstu fabularnego. [Dowód wizualny](/seraphine-lore-misinformation-investigation/#tbskyen-part-3-visual-evidence) · [Indywidualna analiza filmu](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/).
 
-**Wiarygodne zaprzeczenie — ten sam wzorzec doboru źródeł co u [NickyBoia](/seraphine-nickyboi/).** W 00:27 zrzut pokazuje grafikę oznaczoną „Official Seraphine concept art” (oficjalna grafika koncepcyjna Seraphine), zidentyfikowaną przez prowadzącego analizę jako pochodzącą z [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) Riot (12 października 2020). W 00:29–00:33 [TBSkyen](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) zauważa: „especially when her concept art shows versions that clearly understand the importance of connecting her to her home culture” (szczególnie gdy jej grafika koncepcyjna pokazuje wersje, które wyraźnie rozumieją znaczenie powiązania jej z rodzimą kulturą). Artykuł zawierający tę grafikę wyjaśnia również empatię Seraphine, jej więź z Brackernami, znaczenie ich pieśni i rozróżnienie między niemożnością uratowania uwięzionych dusz a obojętnością wobec nich. Porównaj [analizę NickyBoia](/seraphine-nickyboi/). Zgodność grafik ustala wspólne źródło materiału wizualnego obok pominiętego kontekstu fabularnego.
+**Wiarygodne zaprzeczenie — ten sam wzorzec doboru źródeł co u [NickyBoia](/seraphine-nickyboi/).** W 00:27 zrzut pokazuje grafikę oznaczoną „Official Seraphine concept art” (oficjalna grafika koncepcyjna Seraphine) z artykułu [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) Riot (12 października 2020). W 00:29–00:33 [TBSkyen](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) zauważa: „especially when her concept art shows versions that clearly understand the importance of connecting her to her home culture” (szczególnie gdy jej grafika koncepcyjna pokazuje wersje, które wyraźnie rozumieją znaczenie powiązania jej z rodzimą kulturą). Artykuł zawierający tę grafikę wyjaśnia również empatię Seraphine, jej więź z Brackernami, znaczenie ich pieśni i rozróżnienie między niemożnością uratowania uwięzionych dusz a obojętnością wobec nich. Porównaj [analizę NickyBoia](/seraphine-nickyboi/). Zgodność grafik ustala wspólne źródło materiału wizualnego obok pominiętego kontekstu fabularnego.
 
 **K/DA i projekt regionalny.** Ten sam artykuł twórców dokumentuje pierwotną propozycję Rayli Heide dotyczącą piosenkarki z Piltover i Zaun, rozważania Anny Nikonovej dotyczące regionalnego projektu oraz rolę platformy w odróżnianiu sylwetki Seraphine i umożliwianiu ekspresyjnych animacji. Te udokumentowane rozważania mają znaczenie dla twierdzenia, że Seraphine w Runeterrze była dodatkiem stworzonym po fakcie, oraz dla porównania z Soną. Krytyka ostatecznego projektu wizualnego jest odrębna od twierdzenia, że podstawowe rozważania regionalne były nieobecne.
 
@@ -1030,7 +1030,7 @@ Liczby są zaokrąglonymi wartościami widocznymi w zapisie z 29 listopada 2026.
 
 #### TBSkyen — 4 listopada 2026: kontakt przez Patreon i odpowiedź
 
-Prowadzący analizę skontaktował się z [TBSkyenem](/seraphine-tbskyen/) przez Patreon, udostępniając rekomendację muzyczną i [dyskusję na Reddicie](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) przedstawioną jako „Prequel to our (hopeful) discussion” (wstęp do naszej, miejmy nadzieję, dyskusji).
+4 listopada 2026 r. do [TBSkyena](/seraphine-tbskyen/) wysłano przez Patreon rekomendację muzyczną i [dyskusję na Reddicie](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) przedstawioną jako „Prequel to our (hopeful) discussion” (wstęp do naszej, miejmy nadzieję, dyskusji).
 
 [TBSkyen](/seraphine-tbskyen/) odpowiedział:
 
@@ -1042,9 +1042,9 @@ W rozmowie na Patreonie następnie pojawiło się „This account has blocked yo
 
 **IRONIA.** 12 października 2020 [TBSkyen](/seraphine-tbskyen/) otwarcie przyznał, że wykorzystuje RELACJE PARASPOŁECZNE, aby przyciągnąć subskrybentów na Patreonie. 4 listopada 2026, kiedy zwróciłem się do niego poprzez tę właśnie platformę z materiałami badawczymi, nazwał mnie „parasocial weirdo” (dziwakiem uwikłanym w relację paraspołeczną) i zablokował zamiast odnieść się do udostępnionego materiału.
 
-**Źródło:** Korespondencja prowadzącego analizę na Patreonie, zrzut ekranu z 4 listopada (kontakt w 2026). Zrzut dokumentuje deklarowany zamiar zwrotu wpłaty i potwierdza blokadę.
+**Źródło:** Korespondencja na Patreonie, zrzut ekranu z 4 listopada (kontakt w 2026). Zrzut dokumentuje deklarowany zamiar zwrotu wpłaty i potwierdza blokadę.
 
-[Dedykowana strona kontrowersji TBSkyena — moje doświadczenie, prawo do odpowiedzi i ocena CTO](/tbskyen-controversy/).
+[TBSkyen — korespondencja na Patreonie i prawo do odpowiedzi](/tbskyen-controversy/).
 
 ### Synteza analiz porównawczych — powtarzające się ujęcia, pominięcia źródeł pierwotnych i kontrprzykłady
 
@@ -1173,7 +1173,7 @@ Zrzut ekranu z 30 listopada 2026 (`1000294381.png`) dokumentuje komentarz pod [f
 >
 > Gram w tę grę po prostu dla zabawy i uwielbiam Seraphine ❤️ Czuję radość, grając nią, bo jest naprawdę urocza lol, czasami czuję, jakbyśmy były we dwoje przeciwko całemu światu (społeczności fanów. Często mnie prześladowano za to, że ją lubię)
 
-Odpowiedzi prowadzącego analizę wyrażają współczucie i opisują podobne doświadczenie w jego gospodarstwie domowym. Komentarz pojawia się pod tą samą retrospektywą, która potępia nienawiść fandomu w 20:17–20:26.
+Odpowiedzi wyrażają współczucie i opisują podobne doświadczenie w rodzinie osoby odpowiadającej. Komentarz pojawia się pod tą samą retrospektywą, która potępia nienawiść fandomu w 20:17–20:26.
 
 | Data | Publiczna relacja gracza |
 | --- | --- |
@@ -1337,7 +1337,7 @@ Relacje paraspołeczne mogą wpływać na odczuwane zaufanie. [Społeczny dowód
 
 #### Porównawcza analiza publiczności — Seraphine a 2XKO
 
-Jedna opcjonalna bohaterka w League of Legends kontra cała samodzielna gra Riot, której aktywny rozwój dobiega końca. Ilustracyjny szacunek zakresu produktu dokonany przez prowadzącego analizę to mniej niż 0,05% szerszej oferty opcjonalnych treści.
+Jedna opcjonalna bohaterka w League of Legends kontra cała samodzielna gra Riot, której aktywny rozwój dobiega końca. Ilustracyjny szacunek zakresu produktu to mniej niż 0,05% szerszej oferty opcjonalnych treści.
 
 Ogłoszenie Riot z 20 sierpnia 2026 wskazało grudzień jako koniec aktywnego rozwoju. [Informacje o aktualizacji z 12 listopada](https://2xko.riotgames.com/en-gb/news/game-updates/2xko-patch-notes-1-3-3b-november-12-2026/) potwierdziły ostatnią aktualizację przed tym terminem i dalszą dostępność serwerów dobierania graczy.
 
@@ -1409,7 +1409,7 @@ Są to dowody dotyczące dalszego rozpowszechniania informacji, analitycznie odr
 
 #### 30 listopada 2026 — rozpowszechnianie sprostowań w komentarzach pod filmem
 
-Sześć zrzutów ekranu dokumentuje próby zamieszczenia przez prowadzącego analizę [listy sprostowań Wikipedii i League Wiki](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) pod retrospektywą. O 15:37 lista jest widoczna, w tym źródła pierwotne Riot, zmiany biografii, historyczny kontekst Klanu Ferros i sprostowania faktów dotyczących podobieństwa. O 15:38 nowo zamieszczona odpowiedź brzmi „My comments keep getting deleted. Log.” (Moje komentarze są ciągle usuwane. Zapis.) wraz z potwierdzeniem aplikacji „Reply added”. Dłuższa lista sprostowań wielokrotnie znikała. Przyczyna jej usuwania pozostaje nieustalona.
+Sześć zrzutów ekranu dokumentuje próby zamieszczenia [listy sprostowań Wikipedii i League Wiki](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) pod retrospektywą. O 15:37 lista jest widoczna, w tym źródła pierwotne Riot, zmiany biografii, historyczny kontekst Klanu Ferros i sprostowania faktów dotyczących podobieństwa. O 15:38 nowo zamieszczona odpowiedź brzmi „My comments keep getting deleted. Log.” (Moje komentarze są ciągle usuwane. Zapis.) wraz z potwierdzeniem aplikacji „Reply added”. Dłuższa lista sprostowań wielokrotnie znikała. Przyczyna jej usuwania pozostaje nieustalona.
 
 Golden Doggy, używający nazwy @typicalphathom na YouTube, krytykuje akademickie ujęcie. Sześć eksponatów zarejestrowano w `public/OSINT/YouTube/images/`. [Pełny incydent dotyczący rozpowszechniania sprostowań i eksponaty](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
@@ -1502,7 +1502,7 @@ Wielokrotnie doświadczyłem gaslightingu ze strony Google AI / Gemini, mimo że
 
 [Publiczny zapis rozmowy](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [Zapis pochodzenia dowodów OSINT](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md) · [Dedykowana analiza dezinformacji AI](/seraphine-ai-misinformation/).
 
-Wiele adresów URL udostępniania odnosi się do jednej rozmowy, co potwierdził CTO.
+Trzy linki prowadzą do tej samej rozmowy z Google AI.
 
 ### 8. Sześć lat później pierwotne dowody nadal istnieją
 
@@ -1559,7 +1559,7 @@ Istniejącej krytyki nie usunięto po prostu dlatego, że była negatywna. **Cel
 | Kontrowersje / wykorzystywanie Brackernów | Historyczne wykorzystywanie połączono z zarzucaną współwiną pojedynczej postaci | Przywrócić [biografię Camille](https://universe.leagueoflegends.com/en_US/story/champion/camille/), dokumentującą wydobywanie kryształów przez Klan Ferros wiele pokoleń wcześniej; odróżnić tę historię od opublikowanych działań Seraphine i deklarowanych intencji twórców. |
 | Odnowiona kontrowersja z 2026 roku | Dalsze powielanie historycznej interpretacji | Przedłożyć retrospektywę z przypisaniem wypowiedzi autorom, obejmującą dyskusję na X z 21–22 października, [oryginalny film Craisze z 11 października](https://www.youtube.com/watch?v=mFYmIWNxx6w), [audyt ze znacznikami czasu](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), analizę, publiczne repozytorium i macierz dowodów. |
 
-Rejestr sprostowań dokumentuje trzynaście obszarów poruszonych w przedłożonych materiałach. 30 listopada 2026 prowadzący analizę poinformował również o opublikowaniu rozszerzonej [sekcji linków zewnętrznych Wikipedii](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#External_links), łączącej oficjalne źródła Riot dotyczące charakterystyki, historycznej fabuły, twórców i muzyki, obok jawnie wskazanego odsyłacza do tej analizy. [Historia edycji artykułu](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history) dokumentuje późniejsze zmiany redakcyjne.
+Rejestr sprostowań dokumentuje trzynaście obszarów poruszonych w przedłożonych materiałach. Wpis z 30 listopada 2026 r. odnotowuje również opublikowanie rozszerzonej [sekcji linków zewnętrznych Wikipedii](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#External_links), łączącej oficjalne źródła Riot dotyczące charakterystyki, historycznej fabuły, twórców i muzyki, obok jawnie wskazanego odsyłacza do tej analizy. [Historia edycji artykułu](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history) dokumentuje późniejsze zmiany redakcyjne.
 
 **ARGUMENTUM AD POPULUM.** Zarzut świadomego wykorzystywania Brackernów dla osobistej sławy jest sprzeczny z udokumentowaną pierwotną charakterystyką Riot Games. Cytowania Wikipedii dokumentują twierdzenia komentatorów; pierwotna biografia i wyjaśnienie twórców Riot ustalają motywacje Seraphine.
 
@@ -1573,11 +1573,11 @@ Historyczny rejestr zmian opisywał zmiany Seraphine jako czyniące ją „ignor
 
 Pierwotne wyjaśnienie twórców Riot, publiczne przyznanie Marca Merrilla, wyjaśnienie Jeevuna Sidhu i kluczowe historyczne dowody fabularne POMINIĘTO.
 
-SZEŚĆ LAT PÓŹNIEJ ja, CTO, skorygowałem historyczny rejestr zmian, przywracając DZIESIĘĆ źródeł na poparcie poprzez dwie edycje.
+SZEŚĆ LAT PÓŹNIEJ dwie poprawki przywróciły DZIESIĘĆ źródeł w historycznym rejestrze zmian.
 
 **0 → 10 ŹRÓDEŁ.**
 
-[CTO — sprostowania Wiki i dowody historyczne](/seraphine-wiki-corrections/).
+[Sprostowania na Wiki i dowody historyczne](/seraphine-wiki-corrections/).
 
 | Wcześniejszy problem | Zgłoszone zastosowanie sprostowania |
 | --- | --- |
@@ -1587,15 +1587,15 @@ SZEŚĆ LAT PÓŹNIEJ ja, CTO, skorygowałem historyczny rejestr zmian, przywrac
 
 Wcześniejsze ujęcie współwiny przedstawiało możliwą interpretację jako ustalone wyjaśnienie. Ówczesne wypowiedzi twórców Riot odróżniają zrozumienie Seraphine od wiedzy gracza, ustanawiają jej empatię i opisują, jak zareagowałaby na sytuację Brackernów, gdyby ją rozumiała. Interpretacja osobistej sławy jest sprzeczna z jej udokumentowaną charakterystyką; pierwotny błąd wykonania fabuły i sześć późniejszych zmian nie ustalają tego zarzutu.
 
-**League Wiki — uznanie historycznych sprostowań fabuły przez społeczność.** 30 listopada 2026 o 17:26 (UTC+7) League of Legends Wiki wysłała niezamówione powiadomienie, że współtwórca `1Dawn2Dusk3` podziękował prowadzącemu analizę za edycję [Universe:The Starry-Eyed Songstress](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history). Podsumowanie edycji wskazuje Dreamsong (2016), sesję pytań i odpowiedzi Rayli Heide dotyczącą fabuły, Champion Insights, wyjaśnienia twórców, wszystkie sześć zmian biografii, pierwotne kwestie głosowe i Standing Room Only.
+**League Wiki — uznanie historycznych sprostowań fabuły przez społeczność.** 30 listopada 2026 o 17:26 (UTC+7) League of Legends Wiki wysłała niezamówione powiadomienie, że współtwórca `1Dawn2Dusk3` podziękował za edycję [Universe:The Starry-Eyed Songstress](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history). Podsumowanie edycji wskazuje Dreamsong (2016), sesję pytań i odpowiedzi Rayli Heide dotyczącą fabuły, Champion Insights, wyjaśnienia twórców, wszystkie sześć zmian biografii, pierwotne kwestie głosowe i Standing Room Only.
 
-**OFICJALNA LEAGUE WIKI — 0 → 10 ŹRÓDEŁ.** Audyt źródeł CTO przed i po zmianie dokumentuje **0 źródeł na poparcie** wcześniejszego wyjaśnienia „ignorant rather than complicit” w rejestrze zmian oraz **10 źródeł** po jego dwóch historycznych sprostowaniach fabuły w 2026 roku, sześć lat po pierwotnej kontrowersji. Liczba ta dotyczy historycznego wyjaśnienia w rejestrze zmian oficjalnej League of Legends Wiki, a nie Wikipedia.org ani odrębnych edycji ciekawostek dotyczących nagrań głosowych.
+**OFICJALNA LEAGUE WIKI — 0 → 10 ŹRÓDEŁ.** Porównanie wersji rejestru zmian wykazuje **0 źródeł na poparcie** wcześniejszego wyjaśnienia „ignorant rather than complicit” w rejestrze zmian oraz **10 źródeł** po dwóch historycznych sprostowaniach fabuły w 2026 roku, sześć lat po pierwotnej kontrowersji. Liczba ta dotyczy historycznego wyjaśnienia w rejestrze zmian oficjalnej League of Legends Wiki, a nie Wikipedia.org ani odrębnych edycji ciekawostek dotyczących nagrań głosowych.
 
 [Pierwsze historyczne sprostowanie fabuły — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Drugie historyczne sprostowanie fabuły — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Trwały zapis pochodzenia edycji](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
 
 **SPOŁECZNY DOWÓD SŁUSZNOŚCI — niezależne uznanie społeczności.**
 
-![Wiadomość e-mail League of Legends Wiki powiadamiająca prowadzącego analizę, że 1Dawn2Dusk3 podziękował mu za edycję historycznego rejestru zmian fabuły.](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png)
+![Wiadomość e-mail League of Legends Wiki z podziękowaniem od 1Dawn2Dusk3 za edycję historycznego rejestru zmian fabuły.](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png)
 
 *Powiadomienie League of Legends Wiki o podziękowaniu za edycję, 30 listopada 2026, 17:26 (UTC+7); zrzut ekranu wykonano o 17:31 (1000294468.png).* [Manifest dowodów](/OSINT/Wikipedia/manifest.json).
 

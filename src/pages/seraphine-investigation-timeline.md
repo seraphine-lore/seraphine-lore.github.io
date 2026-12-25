@@ -70,7 +70,7 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 | 2 November, 22:21 | League Wiki audio trivia contribution records +2,286 bytes, adding original empathy and vocal-delivery context. | [Wiki before and after](/seraphine-wiki-corrections/). Combined audio additions: +3,831 bytes. |
 | 20 November | Wikipedia talk-page correction submission addresses missing primary-source context. | [Main investigation and submitted correction register](/seraphine-lore-misinformation-investigation/) · [Wikipedia discussion](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>). Submission is distinct from acceptance. |
 | 29 November, 23:15 | Claude identifies errors in its earlier characterisation and source framing. | [Claude evidence](/seraphine-claude/). |
-| 30 November, 17:26 | League Wiki historical-lore edit thank-you notification; separate Wikipedia external-links contribution recorded by the investigator. | [Wiki corrections](/seraphine-wiki-corrections/) · [Main investigation](/seraphine-lore-misinformation-investigation/). The notification is not the edit timestamp. |
+| 30 November, 17:26 | League Wiki historical-lore edit thank-you notification; separate Wikipedia external-links contribution. | [Wiki corrections](/seraphine-wiki-corrections/) · [Main investigation](/seraphine-lore-misinformation-investigation/). The notification is not the edit timestamp. |
 | 30 November | Screenshot preserves a YouTube player account describing bullying for liking Seraphine, originally posted approximately October 2026. | [Player harassment register](/seraphine-player-harassment/). |
 | 1 December | Screenshot captures a recent sexualised insult in the SkarnerMains discussion, approximately 30 November. | [Misogyny evidence and capture provenance](/seraphine-misogyny/). The original post timestamp is not established. |
 | 2 December | Further five-point Claude correction preserved. | [Claude evidence](/seraphine-claude/). |
@@ -79,7 +79,7 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 | 5 December | October post captured at 263.3K views and 14K likes. | [Engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md). |
 | 6 December, 12:41 | Google AI Overview explicitly states that Seraphine did not kill Skarner or his species. | [Search correction](/OSINT/seo/2026-12-06-google-search-correction.md) · [Gemini hub](/seraphine-gemini/). |
 | 12 December | New Gemini conversation acknowledges conflating memes and canon, revisits empathy and the Brackern SONG, and displays a feedback receipt. | [Ten original screenshots and provenance](/OSINT/gemini/2026-12-12/record.md). |
-| 20 December | Investigator supplies both permanent official League Wiki historical lore correction links; CTO's audit records 0 → 10 supporting sources after two corrections. | [First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md). This is the date the links were supplied, not the edit timestamps. |
+| 20 December | Permanent links for League Wiki revisions 4091925 and 4098382. Supporting sources increased from 0 to 10. | [First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md). This is the date the links were supplied, not the edit timestamps. |
 | 25 December, 16:29–16:30 | Google’s “seraphine lore” AI Overview displays a Belle Delphine–Seraphine meme, omits how Seraphine HELPED the Brackern and recommends Necrit’s comparison missing FOUR of SIX revisions (67%). | [Both original screenshots](/OSINT/gemini/seraphine-lore-2026-12-25/record.md) · [Google AI and the original Riot evidence](/seraphine-gemini/). |
 
 ## Evidence at a glance
@@ -91,7 +91,7 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 | Original video sample | 12 videos; 5,739,260 recorded views |
 | Expanded video sample | 18 videos; ~8,526,925 recorded views |
 | Public player evidence | 15 Reddit discussions and one archived YouTube account |
-| Official League Wiki historical lore contributions | Two edits, 4091925 and 4098382; zero to ten sources in the CTO's source audit |
+| Official League Wiki historical lore contributions | Two edits, 4091925 and 4098382; supporting sources increased from 0 to 10 |
 | Wiki audio contributions | Two edits; three substantive correction points; +3,831 bytes |
 | AI evidence | Dated Claude and Gemini outputs, corrections and source records |
 

@@ -38,7 +38,7 @@ test('subtitles foreground the distinct source findings, quotations and direct f
     'necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins': ['14:07–14:36', 'NO REAL MOTIVATION'],
     'necrit-was-seraphine-forced-into-runeterra': ['11:32', '14:26–15:24', '15:44–16:34'],
     'necrit-they-changed-seraphines-lore-is-it-better': ['TWO OF SIX', '33%', 'ELEGY', 'HEARING', 'EVERYONE DESERVES TO BE HEARD', 'SONG'],
-    'seraphine-tbskyen': ['13-year-old kid', 'THREE of SIX', "The CTO's assessment", 'COMPLICITY'],
+    'seraphine-tbskyen': ['13-year-old kid', 'THREE of SIX', "Repeating misleading lore", 'COMPLICITY'],
     'tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes': ['07:53–07:58', '24:20–24:28', '25:55–26:40', 'SUBSCRIBE TO MY PATREON'],
     'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent': ['11:45–12:55', '16:04–16:40', 'INABILITY TO SAVE', 'INDIFFERENCE'],
     'tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine': ['00:42–01:05', '03:54–04:54', '07:28–08:13'],

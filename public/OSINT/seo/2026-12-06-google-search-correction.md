@@ -3,7 +3,7 @@
 - Capture date: 6 December 2026.
 - Displayed device time: 12:41.
 - Search query: `Seraphine lore Skarner`.
-- Original screenshot: `1000301193.png` (CTO-supplied).
+- Original screenshot: `1000301193.png`.
 - Screenshot binary: retained separately; not published in this record.
 
 ## Search result
@@ -18,9 +18,9 @@ The displayed AI Overview explicitly states:
 
 > Seraphine did not kill Skarner or his species
 
-## CTO update — P1 downstream data corrections in progress
+## Google Search and AI Overview correction
 
-The CTO regards the appearance of corrective wording in Google Search and its AI Overview as a breakthrough in the investigation's correction efforts. This capture establishes the displayed result for this query, not a permanent ranking change or attribution of the AI response to a particular correction.
+On 6 December 2026 at 12:41, Google’s AI Overview for “Seraphine lore Skarner” stated “Seraphine did not kill Skarner or his species”. This capture establishes the displayed result for this query, not a permanent ranking change or attribution of the AI response to a particular correction.
 
 - [Original narrative evidence](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/)
 - [Earlier Google AI conversation record](2026-12-06-google-ai-shared-conversation.md)

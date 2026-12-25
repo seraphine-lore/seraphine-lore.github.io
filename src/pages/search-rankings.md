@@ -1,8 +1,8 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "Search Rankings — Google Search Console, SEO Performance and the CTO's Engineering"
+title: "Search Rankings — Google Search Console and SEO Performance"
 h1: "Search Rankings — The Dark Arts of SEO"
-description: "First-party Google Search Console data: top-ten average position three calendar days after repository creation, 160% growth in web impressions and the CTO's technical SEO engineering."
+description: "First-party Google Search Console data: top-ten average position three calendar days after repository creation, 160% growth in web impressions and technical SEO."
 ---
 
 ## 23 December 2026 — SEO BREAKTHROUGH: #2 on Bing for Seraphine lore
@@ -35,12 +35,12 @@ The first result's snippet summarised Seraphine's empathy rather than the materi
 
 **FIVE DAYS after the official v1.0.0 release: two consecutive first-page Google results for the primary query `Seraphine lore`.**
 
-| Position recorded by the CTO | Page |
+| Recorded position | Page |
 | --- | --- |
 | **#4** | [Seraphine Lore Misinformation Investigation](/seraphine-lore-misinformation-investigation/) |
 | **#5** | [Seraphine League of Legends — Original Lore, Controversy & Misinformation](/seraphine-league-of-legends/) |
 
-The 00:33 mobile screenshot shows both consecutive results above the League of Legends Wiki. The CTO recorded positions #4 and #5.
+The 00:33 mobile screenshot shows both consecutive results above the League of Legends Wiki. The session log records positions #4 and #5.
 
 [View the PNG screenshot](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.png) · [Dated evidence and SHA-256](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md) · [Dark Arts of SEO](/seraphine-seo/)
 
@@ -48,11 +48,11 @@ The 00:33 mobile screenshot shows both consecutive results above the League of L
 
 **FIVE DAYS after the official v1.0.0 release: page-one visibility on Bing, in addition to the recorded Google positions #4 and #5.**
 
-| Search engine | Query | Position recorded by the CTO |
+| Search engine | Query | Recorded position |
 | --- | --- | --- |
 | Bing | seraphine lore | **#5 (page one)** |
 
-The 02:14 mobile capture shows the [full investigation](/seraphine-lore-misinformation-investigation/) result immediately below the League of Legends Wiki and Wikipedia, with the correct Seraphine portrait favicon. The fifth position and page number are the CTO's count of this search session, not a Bing Webmaster Tools average.
+The 02:14 mobile capture shows the [full investigation](/seraphine-lore-misinformation-investigation/) result immediately below the League of Legends Wiki and Wikipedia, with the correct Seraphine portrait favicon. The position and page number come from one search session. Bing Webmaster Tools reports an average.
 
 [View the PNG screenshot](/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png) · [Dated evidence and SHA-256](/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.md) · [Dark Arts of SEO](/seraphine-seo/)
 
@@ -60,13 +60,13 @@ The 02:14 mobile capture shows the [full investigation](/seraphine-lore-misinfor
 
 **+160% GOOGLE SEARCH IMPRESSIONS. +217% GENERATIVE AI IMPRESSIONS.**
 
-The CTO's engineering-led investigation is achieving measurable search visibility. On 3 December 2026, Google Search Console confirmed that the page-indexing issue had been successfully fixed. A supplementary email capture shows the date and displayed time, 17:13. The original notification and its provenance are preserved in the [Dark Arts of SEO evidence register](/seraphine-seo/).
+On 3 December 2026, Google Search Console confirmed that the page-indexing issue had been successfully fixed. A supplementary email capture shows the date and displayed time, 17:13. The original notification and its provenance are preserved in the [Dark Arts of SEO evidence register](/seraphine-seo/).
 
 These are first-party Google measurements, retrieved via the connected OpenSEO integration on 13 December 2026. Not third-party traffic estimates. Not a manually selected search screenshot.
 
 ## TOP-TEN GOOGLE VISIBILITY IN THREE DAYS
 
-**THREE DAYS from repository creation to the first recorded top-ten average search position.** The CTO established the website repository and committed the GitHub Pages implementation on 26 November 2026 (`14bdb41`, `1d9e249`). By 29 November, Google Search Console recorded an average position of **6.5**, with 17 impressions and two clicks.
+**THREE DAYS from repository creation to the first recorded top-ten average search position.** The repository and the GitHub Pages implementation date from 26 November 2026 (`14bdb41`, `1d9e249`). By 29 November, Google Search Console recorded an average position of **6.5**, with 17 impressions and two clicks.
 
 | Date | Milestone | Google impressions | Average position |
 | --- | --- | ---: | ---: |
@@ -76,7 +76,7 @@ These are first-party Google measurements, retrieved via the connected OpenSEO i
 | 1 December 2026 | Five calendar days after repository creation | 65 | **6.8** |
 | 3 December 2026 | Google confirms indexing fix | 74 | **7.3** |
 
-**First-page-equivalent average visibility in just three calendar days.** This is an early, measurable result of the CTO's website engineering, not a claim that every keyword ranked on page one within that time. The three-day interval compares the dated Git history with Google's reporting dates, not an exact elapsed-time measurement from public deployment. The nine selected top-ten query averages below cover the longer measurement window ending 10 December.
+**First-page-equivalent average visibility in just three calendar days.** The three-day interval compares the dated Git history with Google's reporting dates, not an exact elapsed-time measurement from public deployment. The nine selected top-ten query averages below cover the longer measurement window ending 10 December.
 
 ## BEFORE vs AFTER
 
@@ -132,9 +132,9 @@ The [player harassment evidence register](/seraphine-player-harassment/) already
 
 All ten indexed URLs had matching declared and Google-selected canonicals, successful fetches and robots.txt access. The ten unknown URLs include newer articles; unknown is not a diagnosis of a technical failure. This is a sample, not the complete site index inventory. [See the selected URL results and daily data](/OSINT/seo/2026-12-13-search-console-performance.json).
 
-## The CTO — engineering experience demonstrated through delivery
+## Search architecture, accessibility and testing
 
-The CTO has directed an engineering programme spanning search architecture, accessible information design, multilingual discovery, evidence provenance, automated regression testing and version-controlled recovery.
+The site combines search architecture, accessible information design, multilingual discovery, evidence provenance, automated regression testing and version-controlled recovery.
 
 At the preceding local milestone (`4fbd61b`), the project had delivered:
 
@@ -151,7 +151,7 @@ At the preceding local milestone (`4fbd61b`), the project had delivered:
 
 **v1.0.0 — 13 December 2026:** The monster release consolidated 70 development commits into one 169-file commit and added 61 dedicated research pages. The final source audit found 155/155 reachable content routes, zero orphan pages and zero unresolved internal destinations. GitHub Actions passed all 107 tests, built 156 pages and verified 125 social-card PNGs during release validation. Both the tagged release and Pages deployment succeeded. See the [v1.0.0 release](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v1.0.0).
 
-**The mark of an experienced CTO is not a title alone: it is the ability to turn research into a maintainable, testable, accessible system and measure the outcome.** The Git history, source-level audits, and first-party Search Console data document the work. The ranking data predates measurement of the latest local changes; their impact will be evaluated separately.
+The Git history, source-level audits, and first-party Search Console data document the work. The ranking data predates measurement of the latest local changes; their impact will be evaluated separately.
 
 The next objective is sustained visibility for evidence-backed research, particularly the articles concerning real players. Rank is not proof of factual accuracy. Source quality and accountability remain the standard.
 

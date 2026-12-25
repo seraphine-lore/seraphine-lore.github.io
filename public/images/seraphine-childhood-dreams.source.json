@@ -1,6 +1,6 @@
 {
   "asset": "seraphine-childhood-dreams.jpg",
-  "description": "Full YouTube search screenshot uploaded by the investigator, replacing the previous cropped artwork.",
+  "description": "Full YouTube search screenshot, replacing the previous cropped artwork.",
   "processing": "Original repository-uploaded JPEG bytes retained without cropping, re-encoding or alteration. File extension corrected to match the JPEG signature.",
   "output_dimensions": {
     "width": 945,

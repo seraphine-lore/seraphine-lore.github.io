@@ -8,7 +8,7 @@ heroSubtitle: "20 DECEMBER 2026 — CORRECTIVE EDIT NOT PUBLISHED. International
 
 ## 20 December 2026 — corrective edit interrupted
 
-Following the [1 December 2026 rollback of 34,637 bytes](/seraphine-wikipedia-lore-corrections-rollback/), the CTO attempted to correct Wikipedia's Seraphine article, including its factual errors and one-sided reception coverage. The proposed changes included contemporary positive international reception and original narrative context.
+Following the [1 December 2026 rollback of 34,637 bytes](/seraphine-wikipedia-lore-corrections-rollback/), the next attempted correction addressed factual errors and one-sided reception coverage in Wikipedia's Seraphine article. The proposed changes included contemporary positive international reception and original narrative context.
 
 At approximately 17:02 on the device clock (UTC+8), the Wikipedia preview displayed **“Error, edit not published.”** The automated filter identified a reference to a blogging or web-hosting platform and warned about self-published sources. It also offered the option to publish again after checking the source.
 
@@ -26,7 +26,7 @@ This is contemporary, independently published evidence of positive reception of 
 
 On **15 October 2020**, Gita Jackson published [League of Legends' Fake Anime Pop Star Is Sad Tweeting About Genocide](https://www.vice.com/en/article/league-of-legends-fake-anime-pop-star-is-sad-tweeting-about-genocide/) in Vice. The article describes Seraphine as a beneficiary of a genocide in the fictional game's continuity. Its linked sources for this part of the argument were Reddit and the former League of Legends Fandom Wiki, not Riot's original developer explanation.
 
-Wikipedia's controversies section attributes this criticism to Jackson. The article supplied by the investigator also includes later commentary from TheGamer referring to genocide. See [Wikipedia's controversies section](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies) and the [27 December 2025 historical article revision](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&oldid=1329750868).
+Wikipedia's controversies section attributes this criticism to Jackson. The article also includes later commentary from TheGamer referring to genocide. See [Wikipedia's controversies section](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies) and the [27 December 2025 historical article revision](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&oldid=1329750868).
 
 The Vice article's publication in an established outlet does not make its interpretation of fictional lore authoritative. The underlying source chain must be checked.
 

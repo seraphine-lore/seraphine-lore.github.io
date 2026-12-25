@@ -27,7 +27,7 @@ The preserved revision-history screenshot identifies:
 
 [Historical revision comparison — oldid 3146159](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=3146159) · [Preserved revision provenance](/OSINT/Wikipedia/league-wiki-october-2020-revision-provenance.md).
 
-The investigator attributes the disputed changelog wording to Spideraxe30's edit. The revision-history screenshot records his contribution; the linked text comparison was inaccessible during this review and the correspondence between the supplied oldid and the screenshot entry has not been established.
+The source register attributes the disputed changelog wording to Spideraxe30's edit. The revision-history screenshot records his contribution; the linked text comparison was inaccessible during this review and the correspondence between the supplied oldid and the screenshot entry has not been established.
 
 ## “Ignorant rather than complicit” — WHERE ARE THE PRIMARY SOURCES?
 
@@ -43,11 +43,11 @@ Why was Riot's directly relevant original developer explanation absent from that
 
 ## SIX YEARS LATER — TWO CORRECTIONS, ZERO TO TEN SOURCES
 
-The CTO's before-and-after source audit records **0 supporting sources** for the earlier “ignorant rather than complicit” changelog explanation and **10 sources** after his two historical lore corrections in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
+The 2020 changelog cited **0 supporting sources** for the “ignorant rather than complicit” explanation. Revisions 4091925 and 4098382 brought the total to **10 sources** in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
 
 [First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Corrected changelog](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress#Change_log) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
 
-The investigator supplied the two correction revisions on 20 December 2026. These are distinct from the historical comparison, oldid 3146159, and do not establish who originally introduced each disputed phrase without examining that earlier diff.
+The two correction revisions were supplied on 20 December 2026. These are distinct from the historical comparison, oldid 3146159, and do not establish who originally introduced each disputed phrase without examining that earlier diff.
 
 ## 12 October 2020 — Riot had ALREADY explained her characterisation
 
@@ -145,7 +145,7 @@ It demonstrates why editorial accountability matters: information published by t
 
 The criticism is directed at the standard of published research, the unsupported historical framing and the omission of directly relevant Riot Games evidence.
 
-The preserved revision history identifies Spideraxe30's contribution during October 2020. The investigator's attribution of the disputed wording is recorded alongside the original comparison link.
+The preserved revision history identifies Spideraxe30's contribution during October 2020. The original comparison link accompanies the attribution of the disputed wording.
 
 **How did a reference resource maintained by experienced League of Legends contributors present such an incomplete account when the original developer article, Riot's co-founder's acknowledgement, the subsequent developer clarification and the historical biography revisions were available for examination?**
 

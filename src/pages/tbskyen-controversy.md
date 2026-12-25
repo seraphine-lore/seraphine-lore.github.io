@@ -2,13 +2,13 @@
 layout: ../layouts/ReportLayout.astro
 title: "TBSkyen Controversy — Patreon Block & Seraphine Evidence"
 h1: "TBSkyen Controversy"
-description: "TBSkyen controversy: the CTO's 4 November 2026 Patreon outreach, rude response and block, alongside the influencer's parasocial monetisation admission."
+description: "TBSkyen controversy: the 4 November 2026 Patreon outreach, rude response and block, alongside the influencer's parasocial monetisation admission."
 heroSubtitle: "RIGHT OF REPLY. PATREON. IMMEDIATE BLOCK. On 4 November 2026, I approached TBSkyen to hear his side of the story. The response: a personal insult and a block. Compare this with his own admission of leveraging parasocial relationships for Patreon subscriptions."
 ---
 
 [TBSkyen influencer profile](/tbskyen/) · [Full TBSkyen cross-examination](/seraphine-tbskyen/) · [All influencer evidence](/seraphine-youtube/)
 
-## 4 November 2026 — my experience with TBSkyen on Patreon
+## 4 November 2026 — Patreon correspondence with TBSkyen
 
 I approached TBSkyen politely through Patreon because I wanted to give him an opportunity to respond to my investigation and share his side of the story. I shared a music recommendation and introduced a [Reddit discussion](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) as a “Prequel to our (hopeful) discussion”.
 

@@ -6,7 +6,7 @@ heroSubtitle: "5,739,260 vs 912,333 sampled views. ONE optional, feminine champi
 description: "An evidence-led analysis of Seraphine controversy engagement, influencer amplification, commercial incentives and the visibility of corrections from 2020 to 2026."
 ---
 
-## CTO / Detective — Working Hypothesis
+## Working Hypothesis
 
 Seraphine can be instrumentalised by opposing extremes of the controversy. Public support or criticism of a character is not, by itself, evidence of accurate research.
 
@@ -36,7 +36,7 @@ See also [Autism, ADHD and Neurodiversity](/seraphine-neurodiversity/).
 
 ## Attention is not evidence
 
-The attention economy rewards the ability to attract and retain an audience. Controversy can provide a recurring subject for videos, reactions and discussion. That is an incentive structure, not proof that any particular influencer was paid for a particular claim. The CTO's attention-farming hypothesis asks whether repeated controversy can become more rewarding than the work of checking and correcting it.
+The attention economy rewards the ability to attract and retain an audience. Controversy can provide a recurring subject for videos, reactions and discussion. That is an incentive structure, not proof that any particular influencer was paid for a particular claim. Can repeated controversy become more rewarding than checking and correcting the underlying claim?
 
 **A million views cannot turn an omitted passage into a passage that never existed.**
 

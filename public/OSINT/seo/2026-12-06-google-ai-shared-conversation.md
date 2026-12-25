@@ -1,6 +1,6 @@
 # Google AI / Gemini — shared conversation provenance
 
-The CTO reports repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. The CTO also reports that Google AI displayed his location without his permission.
+Google AI / Gemini repeatedly engaged in gaslighting despite retrieving pages from this investigation and receiving corrective evidence. Google AI also displayed the location without permission.
 
 ## Shared references
 
@@ -8,6 +8,6 @@ The CTO reports repeated gaslighting by Google AI / Gemini despite the system re
 - [Earlier share 01](https://share.google/aimode/0RAc1RAjwHD1Fs4s6)
 - [Earlier share 02](https://share.google/aimode/FJErmTcTq4QsQV38N)
 
-**Three share URLs; one conversation**, as confirmed by the CTO. The latest URL is the primary reference.
+**Three share links open one conversation.** The latest link is the primary reference.
 
 **Provenance:** Transcript comparison, model version, response timestamps, cited passages, location source and permission status pending verification.

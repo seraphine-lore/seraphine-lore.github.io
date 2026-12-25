@@ -33,7 +33,7 @@ Device clocks and Wikipedia's displayed history times are preserved separately; 
 
 ## 20 November — the original source-integrity complaint
 
-The initial Talk-page topic was entitled “Significant problems contaminating SEO over 6+ years.” The author identified Riot's 12 October 2020 [Champion Insights](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) and developer statements as missing context.
+The initial Talk-page topic was entitled “Significant problems contaminating SEO over 6+ years.” The correction cited Riot's 12 October 2020 [Champion Insights](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) and developer statements as missing context.
 
 The 30 November correction summary subsequently described original narrative material, six biography revisions, the ELEGY, Clan Ferros' historical exploitation, the likeness allegation's chronology, positive international reception and the distinction between Runeterra and K/DA.
 
@@ -93,7 +93,7 @@ The exact rollback summary:
 
 [Corrective revision 1392502911](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&diff=prev&oldid=1392502911) · [Following revision comparison](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&diff=next&oldid=1392502911) · [OSINT capture record](/OSINT/Wikipedia/2026-12-20-second-wikipedia-rollback.md).
 
-The complete revision comparison was inaccessible. The screenshot establishes the reversal and the generic sourcing objection; the author identifies the following material as part of the corrective submissions.
+The complete revision comparison was inaccessible. The screenshot establishes the reversal and the generic sourcing objection; the corrective submissions included the following material.
 
 ## SOURCE-SPECIFIC CROSS-EXAMINATION
 
@@ -131,7 +131,7 @@ A source's reputation does not transform its moral interpretation into an establ
 
 The 20 December reply, signed **14:09 UTC**, asks which specific sources are unsuitable for which corresponding statements. On 21 December at 00:40–00:41 device time, the existing reply was formatted, with the original timestamp retained.
 
-The publication confirmation is visible. The displayed edit summary is the investigator's wording:
+The publication confirmation is visible. The displayed edit summary reads:
 
 > Directly format Kung Fu Man blocking factual corrections and quoting WP:PRIMARY
 
@@ -160,7 +160,7 @@ The captured record ends with the published request. The formatting revision ID 
 
 The two article reversions represent net removals of **37,976 bytes across separate events**. They should not be treated as a count of unique factual corrections. The documented restoration of earlier wording is significant because reference websites can be reused by search engines, derivative publications and AI retrieval systems. Repeated incomplete accounts can make omitted primary-source context harder to discover.
 
-The investigation's criticism is directed at the handling of the individual corrections and the breadth of the recorded rollback reasons. An encyclopaedia can remain concise whilst accurately distinguishing a claimant from the employee she dated and spoken dialogue from singing credits. An objection to a combined edit is not an explanation of each separate factual issue.
+The failure concerned the handling of the individual corrections and the breadth of the recorded rollback reasons. An encyclopaedia can remain concise whilst accurately distinguishing a claimant from the employee she dated and spoken dialogue from singing credits. An objection to a combined edit is not an explanation of each separate factual issue.
 
 [Dark Arts of SEO](/seraphine-seo/) · [AI misinformation evidence](/seraphine-ai-misinformation/) · [Official League Wiki corrections](/seraphine-wiki-corrections/).
 

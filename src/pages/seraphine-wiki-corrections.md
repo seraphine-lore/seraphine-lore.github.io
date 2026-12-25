@@ -45,23 +45,23 @@ Primary references: [Champion Insights, 12 October 2020](https://www.leagueofleg
 
 ## Historical lore contribution — ZERO TO TEN SOURCES
 
-The separate historical lore contribution concerns the Wiki page [Universe: The Starry-Eyed Songstress](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress). A notification screenshot dated 30 November 2026 shows a community contributor thanking the investigator for the edit. The archived record gives a notification time of 17:26 and capture time of 17:31 (UTC+7).
+The separate historical lore contribution concerns the Wiki page [Universe: The Starry-Eyed Songstress](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress). A notification screenshot dated 30 November 2026 shows a community contributor sending thanks for the edit. The archived record gives a notification time of 17:26 and capture time of 17:31 (UTC+7).
 
 | Before | After — scope recorded in the edit summary |
 | --- | --- |
-| **0 supporting sources** for the “ignorant rather than complicit” explanation, per the CTO's audit. | **10 sources** after the two corrections, per the same audit. Expanded historical context covering DreamSONG (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only. |
+| **0 supporting sources** for the “ignorant rather than complicit” explanation. | **10 sources** after the two corrections (4091925 and 4098382). Expanded historical context covering DreamSONG (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only. |
 
-The CTO's before-and-after source audit records **0 supporting sources** for the earlier “ignorant rather than complicit” changelog explanation and **10 sources** after his two historical lore corrections in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
+The 2020 changelog cited **0 supporting sources** for the “ignorant rather than complicit” explanation. Revisions 4091925 and 4098382 brought the total to **10 sources** in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
 
 [First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
 
-The 30 November acknowledgement records the thank-you notification. It is not the actual edit timestamp. The investigator supplied the two permanent revision IDs on 20 December 2026; the live comparisons returned access errors during this review.
+The 30 November acknowledgement records the thank-you notification. It is not the actual edit timestamp. The two permanent revision IDs were supplied on 20 December 2026; the live comparisons returned access errors during this review.
 
 [Original acknowledgement screenshot](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png) · [Wiki evidence manifest](/OSINT/Wikipedia/manifest.json).
 
 ### Historical comparison reference — October 2020
 
-The supplied [oldid 3146159 comparison](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=3146159) belongs to the historical comparison evidence, not either of our two 2026 correction revision IDs (4091925 and 4098382). The archived history screenshot records 29 October 2020 at 20:43 and +4,538 bytes; the exact relationship between that history entry and the supplied oldid has not been independently established. See the [historical provenance record](/OSINT/Wikipedia/league-wiki-october-2020-revision-provenance.md).
+The supplied [oldid 3146159 comparison](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=3146159) belongs to the historical comparison evidence, not either of the two 2026 correction revision IDs (4091925 and 4098382). The archived history screenshot records 29 October 2020 at 20:43 and +4,538 bytes; the exact relationship between that history entry and the supplied oldid has not been independently established. See the [historical provenance record](/OSINT/Wikipedia/league-wiki-october-2020-revision-provenance.md).
 
 [Spideraxe30 and Seraphine — historical wiki sourcing and editorial accountability](/seraphine-spideraxe30/).
 

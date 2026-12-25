@@ -1,6 +1,6 @@
 # Ares (@deicideares) — public exchange transcription and capture register
 
-Transcribed from the investigator-supplied screenshots reviewed on 17 December 2026. This record identifies the underlying capture files; original screenshots of the October reply thread remain with the investigator. No private messages or unrelated accounts are reproduced. The original 22 October claim is linked to its existing public screenshot exhibit. Four public reply-thread crops are supplied below; original files remain unchanged.
+Transcribed from the screenshots reviewed on 17 December 2026. This record identifies the underlying capture files; original screenshots of the October reply thread remain privately archived. No private messages or unrelated accounts are reproduced. The original 22 October claim is linked to its existing public screenshot exhibit. Four public reply-thread crops are supplied below; original files remain unchanged.
 
 | Post date | Speaker | Capture filename / public exhibit | Displayed metrics |
 | --- | --- | --- | --- |
@@ -26,23 +26,23 @@ Transcribed from the investigator-supplied screenshots reviewed on 17 December 2
 5. If I remember this conversation at the end of my day ill definitely dm you
 6. I won’t for now and I’ll explain why when we talk later tn
 
-## Transcription — investigator's source offer
+## Transcription — source offer
 
 > I do however have the 5 sources of evidence which is still available and can DM you if open to sharing. It would make for a fun topic perhaps for people to discuss.
 
-[Dedicated examination, including the remaining investigator excerpts and narrative source comparison](/seraphine-deicideares/) · [Original commentary evidence](2026-12-05-x-reporting-and-engagement.md) · [October source chronology](/october-2026-source-provenance/).
+[Dedicated examination, including the remaining reply excerpts and narrative source comparison](/seraphine-deicideares/) · [Original commentary evidence](2026-12-05-x-reporting-and-engagement.md) · [October source chronology](/october-2026-source-provenance/).
 
 The counts are dated screenshot observations rather than a current platform export. The first post's figures were captured on 5 December; the reply-thread capture dates are not independently established beyond their displayed post dates. Missing like counts are not imputed as zero. The original investigation records an acknowledged reference error; no verbatim acknowledgement is supplied by these particular captures.
 
 ## Public screenshot exhibits
 
-![22–23 October public replies: Skarner support, 19.3K views and 1.4K likes; tank preference, 17K views and 741 likes; investigator reply, 467 views and 5 likes.](seraphine-deicideares-2026-10-22-skarner-engagement.webp)
+![22–23 October public replies: Skarner support, 19.3K views and 1.4K likes; tank preference, 17K views and 741 likes; reply, 467 views and 5 likes.](seraphine-deicideares-2026-10-22-skarner-engagement.webp)
 
-![29 October public thread: historical source-access explanation, investigator’s 46-view reply and five-source offer showing 31 views.](seraphine-deicideares-2026-10-29-source-offer.webp)
+![29 October public thread: historical source-access explanation, 46-view reply and five-source offer showing 31 views.](seraphine-deicideares-2026-10-29-source-offer.webp)
 
 ![29–30 October public replies: 31-view source offer, 28-view conditional DM reply, 23-view repost request and 39-view deferred repost. Personal context redacted.](seraphine-deicideares-2026-10-30-repost-response.webp)
 
-![29 October historical-access post showing 50 views, three replies and one like; investigator’s SWE spike reply showing 23 views and one like.](seraphine-deicideares-2026-10-29-historical-access.webp)
+![29 October historical-access post showing 50 views, three replies and one like; SWE spike reply showing 23 views and one like.](seraphine-deicideares-2026-10-29-historical-access.webp)
 
 ## Exhibit provenance
 

@@ -90,7 +90,7 @@
     {
       "url": "https://www.instagram.com/legacyforgeskins/",
       "role": "Instagram custom skin showcase",
-      "status": "Investigator-supplied screenshot; specific reel permalink not supplied",
+      "status": "Screenshot; specific reel permalink not supplied",
       "indexedSource": "https://keepface.com/forgedmediacontact",
       "observedEngagement": {
         "captureDate": "2026-12-02",
@@ -144,7 +144,7 @@
       "originalFormat": "WebP",
       "originalSha256": "a78835ac8829f36efb69e8933325c037920bc98040f9cd5e9df5234adcd873eb",
       "sha256": "e18a2f5593bb2b7aadba1d2362c1b40eadeffc1fdd4bd2b88b3f9ae50342de3c",
-      "sourceNote": "Investigator-supplied screenshot; PNG conversion preserves decoded pixels.",
+      "sourceNote": "Screenshot; PNG conversion preserves decoded pixels.",
       "repositoryBlobSha": "1e96ae7eaa127a25e2aac14d104d09b23d60c4f2"
     },
     {
@@ -166,7 +166,7 @@
       "originalSha256": "3fbb13b157dfdd30f365c35ffed6ef02deb85242ac028ddce3350fc295603fcc",
       "sha256": "25ead9292ef2e48e9211b399238d9a8a5ad5a45a4e9c45e059f5a6c95c0dc793",
       "uploadStatus": "optional archival preservation — not required for publication",
-      "sourceNote": "Investigator-supplied capture; converted to PNG. Publication uses the existing Instagram showcase with separate Reddit source and engagement figures."
+      "sourceNote": "Capture; converted to PNG. Publication uses the existing Instagram showcase with separate Reddit source and engagement figures."
     },
     {
       "filename": "2026-it-that-sings-instagram-engagement.jpeg",

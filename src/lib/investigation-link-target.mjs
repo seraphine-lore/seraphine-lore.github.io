@@ -5,5 +5,6 @@ export function investigationLinkTarget(destination, origin, sourcePath, insideR
   if (destination.origin !== origin) return '_blank';
   const path = sourcePath.replace(/\/+$/, '');
   const target = destination.pathname.replace(/\/+$/, '');
+  if (insideReport && (path === '/tbskyen-tiktok' || path === '/seraphine-tbskyen') && target.startsWith('/OSINT/tiktok/tbskyen/')) return '_blank';
   return (path === investigation || path === '/pl-pl' + investigation) && insideReport && creatorRoute.test(target) ? '_blank' : '_self';
 }

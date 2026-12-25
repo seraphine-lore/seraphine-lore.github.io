@@ -2,7 +2,7 @@
 layout: ../layouts/InfluencerLayout.astro
 title: "Seraphine Lore: Ares (@deicideares) — October 2026 False Narrative and Correction"
 h1: "Ares (@deicideares) — Seraphine Lore Cross-Examination"
-description: "263,300 VIEWS. 14,000 LIKES. Compare @deicideares’s 22 October 2026 lore claim with the investigator’s five-source offer (31 views), the original Riot evidence and the subsequent correction."
+description: "263,300 VIEWS. 14,000 LIKES. Compare @deicideares’s 22 October 2026 lore claim with the five-source offer (31 views), the original Riot evidence and the subsequent correction."
 name: "Ares (@deicideares)"
 evidenceKind: "social-commentary"
 breadcrumbLabel: "Ares (@deicideares)"
@@ -57,9 +57,9 @@ My reply on 23 October:
 
 These statements establish a shared appreciation of Skarner as a champion and @deicideares's gameplay preference. Neither establishes the accuracy of the earlier lore claim.
 
-![22–23 October public replies: Skarner support, 19.3K views and 1.4K likes; tank preference, 17K views and 741 likes; investigator reply, 467 views and 5 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)
+![22–23 October public replies: Skarner support, 19.3K views and 1.4K likes; tank preference, 17K views and 741 likes; reply, 467 views and 5 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)
 
-*Source: investigator-supplied public thread capture, 1000297230.webp. The [original October chronology](/october-2026-source-provenance/#recorded-visibility) preserves the corresponding engagement record.*
+*Source: public thread capture, 1000297230.webp. The [original October chronology](/october-2026-source-provenance/#recorded-visibility) preserves the corresponding engagement record.*
 
 ## 29 October 2026 — historical source access
 
@@ -101,9 +101,9 @@ I also wrote:
 
 The five-source offer documents a direct opportunity to examine the surviving evidence. The individual five items are not enumerated in the captured reply; the primary-source comparison below supplies the documented narrative context.
 
-![29 October public thread: historical source-access explanation, investigator’s 46-view reply and five-source offer showing 31 views.](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp)
+![29 October public thread: historical source-access explanation, 46-view reply and five-source offer showing 31 views.](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp)
 
-![29 October historical-access post showing 50 views, three replies and one like; investigator’s SWE spike reply showing 23 views and one like.](/OSINT/seo/seraphine-deicideares-2026-10-29-historical-access.webp)
+![29 October historical-access post showing 50 views, three replies and one like; SWE spike reply showing 23 views and one like.](/OSINT/seo/seraphine-deicideares-2026-10-29-historical-access.webp)
 
 *Sources for the 29 October exchange: 1000297225(1).webp, 1000297226.webp and 1000297228(1).webp; [October exchange chronology](/october-2026-source-provenance/#october-exchange). Original spelling and capitalisation retained.*
 
@@ -127,7 +127,7 @@ Ares (@deicideares):
 
 *Source: 1000297226.webp, public thread capture. Unrelated personal context redacted in the public exhibit.*
 
-The [main investigation](/seraphine-lore-misinformation-investigation/) records that he acknowledged a reference error during the subsequent exchange. It also records that he opposed misinformation and cited Worlds commitments. The investigator's original account records one like for the correction and acknowledgement. The exact wording of the acknowledged error is not reproduced in the available public captures, so it is not presented as a verbatim quotation.
+The [main investigation](/seraphine-lore-misinformation-investigation/) records that he acknowledged a reference error during the subsequent exchange. It also records that he opposed misinformation and cited Worlds commitments. The original account records one like for the correction and acknowledgement. The exact wording of the acknowledged error is not reproduced in the available public captures, so it is not presented as a verbatim quotation.
 
 **A reference correction and a public correction with comparable visibility are two different things.** The public record here contains a deferred repost; it does not contain a subsequent public retraction of the original lore claim.
 
@@ -166,7 +166,7 @@ The counts are captured at different times for different posts; the rounded tota
 
 ## Findings — evidence versus popularity
 
-**RESEARCH FAILURE:** the popular old-lore claim supplies no primary-source explanation. The subsequent historical-access explanation does not answer the surviving Riot evidence. A reference error was acknowledged, according to the investigator's contemporaneous account.
+**RESEARCH FAILURE:** the popular old-lore claim supplies no primary-source explanation. The subsequent historical-access explanation does not answer the surviving Riot evidence. A reference error was acknowledged, according to the contemporaneous account.
 
 **CORRECTION VISIBILITY:** five surviving sources were offered; the original claim obtained 263,300 displayed views, compared with 31 for that offer. The request to repost the correction image was deferred. The available record does not establish a later repetition of the original claim after the reference correction.
 

@@ -4,7 +4,7 @@ title: "Seraphine — Autism, ADHD and Neurodiversity in Gaming Fanbases"
 description: "Research questions and source comparisons concerning Seraphine and online gaming communities."
 ---
 
-## CTO / Detective — Working Hypothesis
+## Working Hypothesis
 
 An exploratory research question is whether neurodivergent people are disproportionately represented in particular online gaming and character-focused communities. This requires representative evidence rather than individual encounters.
 

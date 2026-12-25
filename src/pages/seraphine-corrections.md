@@ -27,13 +27,13 @@ Primary references: [Riot's Champion Insights, 12 October 2020](https://www.leag
 
 ## Historical lore Wiki contribution — November acknowledgement
 
-A separate [League Wiki notification screenshot](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png), recorded on 30 November 2026 at 17:26 (device capture at 17:31), shows a contributor thanking the investigator for an edit to Universe:The Starry-Eyed Songstress. The visible edit summary records expanded historical context. The archived manifest specifies UTC+7 for this notification.
+A separate [League Wiki notification screenshot](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png), recorded on 30 November 2026 at 17:26 (device capture at 17:31), shows a contributor sending thanks for an edit to Universe:The Starry-Eyed Songstress. The visible edit summary records expanded historical context. The archived manifest specifies UTC+7 for this notification.
 
 | Subject | Before | After — documented scope of the contribution |
 | --- | --- | --- |
-| Historical chronology | Zero supporting sources for the “ignorant rather than complicit” explanation (CTO's source audit). | Ten sources after the two 2026 corrections (same audit). DreamSONG (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only included in the edit summary. |
+| Historical chronology | Zero supporting sources for the “ignorant rather than complicit” explanation. | Ten sources after revisions 4091925 and 4098382 in 2026. DreamSONG (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only included in the edit summary. |
 
-The CTO's before-and-after source audit records **0 supporting sources** for the earlier “ignorant rather than complicit” changelog explanation and **10 sources** after his two historical lore corrections in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
+The 2020 changelog cited **0 supporting sources** for the “ignorant rather than complicit” explanation. Revisions 4091925 and 4098382 brought the total to **10 sources** in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
 
 [First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
 

@@ -4,14 +4,14 @@
 **Device time:** 02:14  
 **Search engine:** Bing  
 **Visible query:** `seraphine lore`  
-**Recorded placement:** Page one, fifth result (CTO's count).  
+**Recorded placement:** Page one, fifth result in the recorded session.  
 **Context:** Five calendar days after [v1.0.0, the official public release](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v1.0.0) on 13 December 2026.
 
 ## Displayed evidence
 
 The mobile Bing screenshot shows the League of Legends Wiki result, the Wikipedia result and the Seraphine Lore Misinformation Investigation result in that order. The latter displays the hostname seraphine-lore.github.io and the Seraphine portrait favicon. The displayed title begins “Seraphine Lore Misinformation Investigation – SERAPHINE-LORE | # …”. The snippet begins “18 Jun 2021 · Childhood Dreams – SONG and safeguarding context.” This displayed date is not the website release date.
 
-The CTO recorded the investigation as the fifth result on the first page. The query is visible; the full list of preceding results and page boundary are not in the screenshot. This is a dated Bing search-session observation, not an average position or a universal ranking guarantee.
+The session log places the investigation fifth on page one. The query is visible; the full list of preceding results and page boundary are not in the screenshot. This is a dated Bing search-session observation, not an average position or a universal ranking guarantee.
 
 ## Screenshot provenance
 

@@ -39,7 +39,7 @@ The existing [five-influencer evidence matrix](/seraphine-sociopath/) examines t
 
 For example, the 24 October NickyBoi video displays concept artwork from the developer article shortly before its sociopath comparison. ProGuides explicitly cites the article for design discussion whilst omitting the rescue context. TBSkyen acknowledges the intended positive characterisation in his October coverage, yet continues criticising the implications of the crystal relationship. The individual audits preserve these distinctions, rather than treating every commentator as having made the same claim.
 
-The CTO's criticism is that cherry-picking primary-source context made a distorted interpretation easier to repeat. Cross-recommendations and the later Skooch–NickyBoi collaboration gave the framing further exposure. A recommendation is not a new primary source; several videos repeating the same interpretation are not several independent confirmations of the underlying lore.
+Cherry-picking primary-source context made a distorted interpretation easier to repeat. Cross-recommendations and the later Skooch–NickyBoi collaboration gave the framing further exposure. A recommendation is not a new primary source; several videos repeating the same interpretation are not several independent confirmations of the underlying lore.
 
 See the [complete video evidence index](/seraphine-youtube/) and [main investigation](/seraphine-lore-misinformation-investigation/) for the chronology and individual source comparisons.
 

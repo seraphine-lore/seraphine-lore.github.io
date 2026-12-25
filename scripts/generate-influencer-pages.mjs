@@ -1,4 +1,5 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { tikTokEvidence, tikTokLink } from './tbskyen-tiktok.mjs';
 const root = new URL('../src/pages/', import.meta.url);
 const source = readFileSync(new URL('seraphine-lore-misinformation-investigation.md', root), 'utf8');
 const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'));
@@ -155,8 +156,15 @@ for(const [slug,name,title,h1,description,lead,sections] of config){
  const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n')+'\n- [Ares (@deicideares) — October 2026 false narrative](/seraphine-deicideares/)';
  const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+[extract(prefix), redditExhibits(video)].filter(Boolean).join('\n\n'); }).join('\n\n');
  const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
- writeFileSync(new URL('seraphine-'+slug+'.md',root),content);
+ const page = slug === 'tbskyen'
+   ? content.replace(lead, lead + '\n\n' + tikTokLink + ' · [Screenshots and full comment](#tiktok-screenshots-and-full-comment)')
+     + '\n' + tikTokEvidence + '\n'
+   : content;
+ writeFileSync(new URL('seraphine-'+slug+'.md',root),page);
 }
+
+const tikTokArticle = readFileSync(new URL('../src/data/tbskyen-tiktok.md', import.meta.url), 'utf8');
+writeFileSync(new URL('tbskyen-tiktok.md', root), tikTokArticle.trimEnd() + '\n\n' + tikTokEvidence + '\n');
 
 const indexSlug = 'seraphine-youtube';
 const dateLabel = value => new Intl.DateTimeFormat('en-GB', { day:'numeric', month:'long', year:'numeric', timeZone:'UTC' }).format(new Date(value+'T00:00:00Z'));
@@ -219,6 +227,7 @@ for(const video of videos) {
     '## Related sources',
     '[YouTube evidence index](/seraphine-youtube/) · [Full investigation](/seraphine-lore-misinformation-investigation/) · [Original lore](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Source register](/sources/)',
     creatorLinks.join(' · '),
+    video.creatorSlugs.includes('tbskyen') ? tikTokLink : '',
     related.length?'<span id="other-videos-from-the-same-creator" aria-hidden="true"></span>\n\n### Other videos from the same influencer\n\n'+related.map(v=>'- '+videoLink(v)).join('\n'):'',
   ].filter(Boolean).join('\n\n');
   writeMarkdown(video.slug,frontmatter,body);
@@ -251,6 +260,7 @@ const indexBody=[
   '<span id="consolidated-creator-examinations" aria-hidden="true"></span>\n\n## Consolidated influencer examinations',
   config.map(([slug,name])=>'- ['+name+'](/seraphine-'+slug+'/)').join('\n')+'\n- [Craisze — downstream retrospective](/'+videos.find(v=>v.creator==='Craisze').slug+'/)',
   '## Supplementary social-media examination',
+  tikTokLink + ' · Six TikTok posts, 13 screenshots and the full comment by MrMisfortune.',
   '[Ares (@deicideares) — October 2026 esports commentary](/seraphine-deicideares/): ~263,300 recorded views and 14,000 likes on the lore claim; ~31 views on the five-source offer. Separate from the 18-video sample.',
   '## Original sources and historical context',
   '[Champion Insights: Seraphine — Riot, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Original lore](/seraphine-original-lore/) · [All six biography revisions](/seraphine-lore-changes/) · [Brackern evidence](/seraphine-helped-brackern-skarner/) · [Champion theme](/seraphine-champion-theme-song/) · [Original Skarner biography](/skarner-biography/) · [Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)',

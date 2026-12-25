@@ -61,7 +61,7 @@ One comment explicitly says that increased Seraphine play would allow people to:
 
 Displayed score: **5**.
 
-This is no longer solely a discussion of fictional lore: the comment expressly identifies **Seraphine players** as the intended targets of in-game hostility. The CTO subsequently replied that his wife had experienced harassment. His testimony is preserved in the wider [real-player abuse investigation](/seraphine-player-abuse/). The comment documents the expressed intention to target players; it does not identify a particular match or establish who harassed his wife.
+This is no longer solely a discussion of fictional lore: the comment expressly identifies **Seraphine players** as the intended targets of in-game hostility. The later reply describes the harassment. The original disclosure appears in the [real-player abuse investigation](/seraphine-player-abuse/). The comment documents the expressed intention to target players; it does not identify a particular match or identify who carried out the harassment.
 
 **REAL, SENTIENT PLAYERS.** Selecting a champion does not make a player responsible for fictional crimes or Riot's design decisions.
 
@@ -77,15 +77,15 @@ This is no longer solely a discussion of fictional lore: the comment expressly i
 | Reply accusing Seraphine of exploiting the crystal | 5 |
 | Comment contrasting Seraphine with Jayce and Camille | 16 |
 | Comment advocating targeting Seraphine players in-game | 5 |
-| CTO's extended primary-source reply | 1 |
+| Detailed reply citing primary sources | 1 |
 
-The extended corrective reply also displayed eight views. These are the captured Reddit scores and views, not raw upvote totals or a poll of the entire player community. The CTO's reply is much newer than the original thread.
+The extended corrective reply also displayed eight views. These are the captured Reddit scores and views, not raw upvote totals or a poll of the entire player community. The reply appeared years after the original thread.
 
 <span id="cto-judgement--the-meta-satire-of-justiceforskarner"></span>
 
 ## THE META-SATIRE OF #JusticeForSkarner
 
-The CTO's reply argues that Seraphine complemented Skarner's original lore and that the influencer narratives clashed with the original material, not SkarnerPhine. The CTO concludes that the hostility contributed to the loss of the original narrative the community claimed to defend. The screenshots document the hostility and the corrective reply, rather than Riot's internal reasons for the later rework.
+Seraphine complemented Skarner's original lore and the influencer narratives clashed with the original material, not SkarnerPhine. The hostility contributed to the loss of the original narrative the community claimed to defend. The screenshots document the hostility and the corrective reply, rather than Riot's internal reasons for the later rework.
 
 **HATRED LEFT UNCHECKED.**
 

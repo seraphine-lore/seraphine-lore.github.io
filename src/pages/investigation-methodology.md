@@ -18,7 +18,7 @@ Begin with the original publication, not a commentator's summary of it. The [pri
 | Published commentary | Establish what a commentator actually communicated, not whether that claim is true. |
 | Public player testimony | Document the experiences described by the people who shared them. |
 | Engagement and platform records | Establish recorded reach, visible activity or acknowledgement at a particular date. |
-| AI outputs and investigator deductions | Record specific generated claims or reasoned interpretations; neither replaces primary evidence. |
+| AI outputs and deductions | Record specific generated claims or reasoned interpretations; neither replaces primary evidence. |
 
 Historical Runeterra, revised lore, alternate skin universes, music and gameplay mechanics must remain distinguishable. The relevance of a champion theme to characterisation does not establish every proposed in-world event. See [Fact Check](/seraphine-fact-check/).
 
@@ -56,6 +56,6 @@ The [SEO register](/seraphine-seo/) distinguishes indexing validation from actua
 
 Apply the same standard to this project. Preserve the original record, identify the incorrect assertion, record the corrected wording and supporting source, and link the change from the [corrections register](/seraphine-corrections/). Where evidence is incomplete, specify the missing item rather than inventing a replacement. Preserve local version history and distinguish automated integrity and route checks from editorial verification. A passing test does not certify every historical claim.
 
-To review a finding, start with the [Fact Check](/seraphine-fact-check/), follow the primary-source reference, compare it with the claim in its historical context, then consult the [timeline](/seraphine-investigation-timeline/) and corrections register. This makes the argument open to scrutiny without requiring agreement with the investigator's conclusions.
+To review a finding, start with the [Fact Check](/seraphine-fact-check/), follow the primary-source reference, compare it with the claim in its historical context, then consult the [timeline](/seraphine-investigation-timeline/) and corrections register.
 
 For a concise journalist briefing and evidence guide, see [Press and Media](/press/).

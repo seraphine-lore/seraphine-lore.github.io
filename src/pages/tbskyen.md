@@ -14,6 +14,8 @@ TBSkyen is an influencer producing video essays on character design, art, animat
 
 ## Seraphine investigation
 
+[TBSkyen TikTok — What His Seraphine Shorts Left Out](/tbskyen-tiktok/) · [Six TikToks, 13 screenshots and the full comment](/tbskyen-tiktok/#tiktok-screenshots-and-full-comment)
+
 **7 examined videos · 2,921,429 recorded cumulative views.** The shared Skooch–NickyBoi collaboration appears in both relevant profiles and is counted once in the master video register.
 
 | Video — linked cross-examination | Published | Views | Cherry-picking / source finding | Audience influence and implications |
@@ -28,7 +30,7 @@ TBSkyen is an influencer producing video essays on character design, art, animat
 
 ## Patreon outreach and right of reply
 
-[4 November 2026 — TBSkyen controversy, the CTO's Patreon experience and the immediate block](/tbskyen-controversy/). Compare the recorded response with his public admission of leveraging parasocial relationships for Patreon subscriptions.
+[4 November 2026 — TBSkyen controversy, Patreon correspondence and the immediate block](/tbskyen-controversy/). Compare the recorded response with his public admission of leveraging parasocial relationships for Patreon subscriptions.
 
 ## Findings and accountability
 

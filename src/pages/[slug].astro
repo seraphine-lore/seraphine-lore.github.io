@@ -81,6 +81,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
         <p class="eyebrow">CONTINUE READING</p>
         <h2>Follow the evidence</h2>
         <div class="related-links">
+          {video?.creatorSlugs.includes('tbskyen') && <a href={href('tbskyen-tiktok/')}>TBSkyen TikTok — What His Seraphine Shorts Left Out <span aria-hidden="true">↗</span></a>}
           {relatedPages.map((related) => <a href={href(`${related.slug}/`)}>{related.title} <span aria-hidden="true">↗</span></a>)}
         </div>
       </section>

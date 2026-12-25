@@ -20,6 +20,6 @@ The responses demonstrate disagreement with the original allegation from the day
 | 1000301096.png | WebP | 709 × 1536 | 85790 | 13b37c83a8795a7997cfb49b4d134cc635f105260a55ba482b31f0adf248a02c |
 | 1000301097.png | WebP | 709 × 1536 | 49852 | 7b2972fec239dfd0d6a76fc1471788c896fb6ce9c89efba056ee04faf96627bf |
 
-Original captures retained by the investigator; binary exhibits not republished.
+Original captures retained privately; binary exhibits not republished.
 
 [Historical likeness-allegation analysis](https://seraphine-lore.github.io/seraphine-likeness-allegation/).

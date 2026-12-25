@@ -116,7 +116,7 @@ The [Skarner custom-skin case study](/seraphine-it-that-sings-skarner-custom-ski
 
 The five later captures total ~6,875 post views, excluding the earlier r/leagueoflegends snapshot. These figures are displayed engagement counts, not unique readers. The 2021 artwork and 2026 project post were published in different communities.
 
-Source: investigator-supplied captures 1000297348.png and 1000297458.png–1000297466.png. Original captures are not published in this section.
+Source: captures 1000297348.png and 1000297458.png–1000297466.png. Original captures are not published in this section.
 
 [Moderation event log](/OSINT/reddit-moderation/moderation-event-log.md) · [Original Riot lore](/seraphine-lore/) · [Original DreamSONG](/skarner-dreamsong/).
 

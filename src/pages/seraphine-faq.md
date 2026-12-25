@@ -105,7 +105,7 @@ No. She was released as a new champion with a different kit. Riot originally des
 
 ### Does Seraphine heal allies?
 
-**Yes.** Surround Sound provides shielding and can heal allies; exact mechanics depend on the patch. The CTO's suggestion that her music may also offer restorative relief to Brackern consciousnesses is a narrative deduction, not an explicitly confirmed event. [Abilities and healing deduction](/seraphine-abilities/).
+**Yes.** Surround Sound provides shielding and can heal allies; exact mechanics depend on the patch. Her music could also provide relief to Brackern consciousnesses. The original story does not show Surround Sound healing a crystal. [Abilities and healing deduction](/seraphine-abilities/).
 
 ### Where can I find all Seraphine skins?
 

@@ -8,7 +8,7 @@
       "notificationTime": "17:26",
       "timezone": "UTC+7",
       "title": "League Wiki — community acknowledgement of historical lore corrections",
-      "description": "On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 thanked the investigator for the edit to Universe:The Starry-Eyed Songstress. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.",
+      "description": "On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to Universe:The Starry-Eyed Songstress. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.",
       "classification": "Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.",
       "sha256": "83c06cbe8ef82cbd6faaaaca763ace95cc0c16e27ff4d4ed6fe075a893487ec5",
       "uploadStatus": "pending",
@@ -41,8 +41,8 @@
       "source_count": {
         "before": 0,
         "after": 10,
-        "scope": "Historical changelog explanation; CTO's before-and-after source audit",
-        "verification": "Investigator-supplied count; live comparisons inaccessible during this review"
+        "scope": "Historical changelog explanation and before-and-after source count",
+        "verification": "Source count from the dated comparison record; live comparisons inaccessible during this review"
       },
       "record": "league-wiki-2026-historical-lore-corrections.md"
     },

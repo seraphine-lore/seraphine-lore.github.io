@@ -31,7 +31,7 @@ Fifteen distinct Reddit threads are now listed across the original and supplemen
 
 ## SEXUAL HARASSMENT — REAL, SENTIENT players
 
-The CTO began this investigation because his wife experienced sexual harassment simply for playing Seraphine whilst grieving a bereavement. The [project showcase evidence](/seraphine-reddit-project-showcase/) preserves his public disclosure. The [21 July 2025 player discussion](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/) and [26 December 2025 player discussion](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) document further accounts of sexist and sexuality-based abuse. Choosing a feminine champion does not give anyone permission to sexually harass a REAL, SENTIENT person.
+The investigation began after a player was sexually harassed for playing Seraphine whilst grieving a bereavement. The [project showcase evidence](/seraphine-reddit-project-showcase/) preserves the original public disclosure. The [21 July 2025 player discussion](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/) and [26 December 2025 player discussion](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) document further accounts of sexist and sexuality-based abuse. Choosing a feminine champion does not give anyone permission to sexually harass a REAL, SENTIENT person.
 
 [Reddit: Skarner revenge meme — original lore and player targeting](/reddit-against-all-evil-seraphine-can-conjure-all-the-wickedness-her-hextech-platform-can-produce-we-will-send-unto-her-only-you-rip-and-tear-skarner-until-its-done/) records a historical comment explicitly encouraging the targeting of Seraphine players in-game.
 
@@ -172,7 +172,7 @@ The present register preserves specific accounts. A voluntary, anonymous survey 
 
 ## 14 December 2026 — project showcase and player harassment
 
-The [Reddit project showcase case study](/seraphine-reddit-project-showcase/) records the author’s clarification about his wife’s sexual harassment and the visible reception of that disclosure.
+The [Reddit project showcase case study](/seraphine-reddit-project-showcase/) records the reply describing the sexual harassment and the visible reception of that disclosure.
 
 ## Conclusion — share the stage, not the blame
 

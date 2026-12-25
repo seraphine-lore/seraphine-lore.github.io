@@ -52,9 +52,9 @@ Riot's [Ultimate skin explainer, 12 October 2020](https://www.leagueoflegends.co
 
 Her earlier [Childhood Dreams cover](/seraphine-childhood-dreams/) establishes the independent musician’s aspirations. Her [POP/STARS cover](/seraphine-pop-stars/) is a particularly useful contrast: a musician first interprets the group's existing work, then contributes her own voice to a new release. The transition from admiration to collaboration is one of the central ideas connecting the [Seraphine SONG catalogue](/seraphine-songs/) and [K/DA career chronology](/seraphine-kda/).
 
-## The CTO's personal interpretation — perseverance and integrity
+## MORE — perseverance and integrity
 
-In the existing [CTO statement on MORE](/cto-legal-statement/#more-integrity-heading), Zero describes the recording as **“My ENTJ theme song.”** His account emphasises perseverance, remembering the journey and continuing forward without giving up.
+**“My ENTJ theme song.”** The [MORE integrity statement](/cto-legal-statement/#more-integrity-heading) emphasises perseverance, remembering the journey and continuing forward without giving up.
 
 The personal account preserves the original transcription, with wording different from the currently retrieved official description.
 

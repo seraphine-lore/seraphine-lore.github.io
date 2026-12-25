@@ -51,7 +51,7 @@ Sources: [Riot's champion profile](https://www.leagueoflegends.com/en-us/champio
 | Is Seraphine empathetic? | Explicitly documented as a creative objective. |
 | Did she attack Skarner's family? | The original sources attribute the historical attack to other people. |
 | Did she physically free the Brackern? | The original developer account distinguishes her empathy from her inability to rescue them. |
-| Does her healing spell prove she heals Brackern crystals in the story? | The CTO's narrative deduction, not an expressly confirmed event. |
+| Does her healing spell prove she heals Brackern crystals in the story? | No. Surround Sound can heal allies. The cited story does not show Seraphine healing a Brackern crystal. |
 | Is her champion theme relevant to canon? | Official characterisation evidence; the precise in-world performance has additional Wiki-attributed developer context. |
 | Is she bisexual? | A character interpretation examined through songs and interactions in [Seraphine LGBT](/seraphine-lgbt/); an explicit official label has not been identified. |
 | Is K/DA the same continuity as Runeterra? | No; the virtual music setting and original Runeterra narrative should be distinguished. |

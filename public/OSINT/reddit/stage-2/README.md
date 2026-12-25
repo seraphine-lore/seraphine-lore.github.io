@@ -1,6 +1,6 @@
 # Stage Two — correcting six years of Wiki misinformation
 
-**20 December 2026, 23:56–23:57 (device time, UTC+8).** Nine investigator-supplied screenshots of the revised published r/SeraphineMains PSA.
+**20 December 2026, 23:56–23:57 (device time, UTC+8).** Nine screenshots of the revised published r/SeraphineMains PSA.
 
 Stage One — [Happy Birthday Seraphine, original Reddit post](https://www.reddit.com/r/SeraphineMains/s/majo4FPxVC).
 
@@ -8,7 +8,7 @@ Stage Two title: JusticeForSeraphine | CTO's Official League Wiki Fixes Done ✅
 
 The post was displayed with age “10m”, score 1, no comments and 89 views at capture. These are snapshot metrics. No removal or filter action is established by this evidence. The original Stage Two permalink has not yet been supplied.
 
-The screenshots preserve the four official League Wiki correction categories, ten Wikipedia correction categories, both December rollback summaries, the SEO/AI argument and the conclusion, including the author's discussion of continued genocide accusations and parasocial hatred. Correction 10 adds the author's comparison of PC Gamer and Vice coverage with Riot's 2016 Camille biography, Clan Ferros' historical crystal harvesting and Seraphine's ELEGY. The images are preserved unchanged, not a reconstruction of the article or a verification of every assertion in the post.
+The screenshots preserve the four official League Wiki correction categories, ten Wikipedia correction categories, both December rollback summaries, the SEO/AI argument and the conclusion, including the discussion of continued genocide accusations and parasocial hatred. Correction 10 adds the comparison of PC Gamer and Vice coverage with Riot's 2016 Camille biography, Clan Ferros' historical crystal harvesting and Seraphine's ELEGY. The images are preserved unchanged, not a reconstruction of the article or a verification of every assertion in the post.
 
 [Wikipedia Talk page linked in the post](https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)).
 

@@ -22,7 +22,7 @@ Source: [Community-culture evidence and provenance register](/OSINT/community-cu
 
 ## Horror art, hostility and context
 
-The CTO considers the graphic depiction disgusting, particularly in the context of hostility towards Seraphine and the original dispute over the Brackern. The archived discussion includes reactions invoking justice and retribution, alongside responses expressing disgust or amusement. This is relevant to the investigation because it connects some of the reception to the lore controversy, rather than merely to the artistic genre.
+The graphic depiction is disgusting, particularly in the context of hostility towards Seraphine and the original dispute over the Brackern. The archived discussion includes reactions invoking justice and retribution, alongside responses expressing disgust or amusement. This is relevant to the investigation because it connects some of the reception to the lore controversy, rather than merely to the artistic genre.
 
 Horror artwork is not inherently misogynistic. The issue examined here is the reception and reuse of a graphic depiction of a female character in a community where punitive interpretations of her narrative circulated. A Reddit score measures net voting on a post; it does not identify the motives of every person who voted.
 

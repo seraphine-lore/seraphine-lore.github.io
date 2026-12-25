@@ -18,7 +18,7 @@ Fernando “Serex” Méndez wrote in [The Hive Gaming](https://thehivegaming.ro
 
 Méndez welcomed the potential for music and cinematics arising from the collaboration. His playful subtitle was “Report Riot, talent overloaded.”
 
-Source access: the original URL returned HTTP 500 for the CTO; the indexed article retains its publication date, byline and text.
+Source access: the original URL returned HTTP 500; the indexed article retains its publication date, byline and text.
 
 ## 9 October 2020 — Mexico City joins international fan art
 

@@ -30,7 +30,7 @@ Examiner les omissions et contradictions selon les notions de connaissance effec
 
 ## Entretien volontaire
 
-Le 4 novembre 2026, une proposition d’échange a été envoyée sur Patreon. L’enquêteur a été bloqué après la réponse suivante :
+Le 4 novembre 2026, une proposition d’échange a été envoyée sur Patreon. Le compte a été bloqué après la réponse suivante :
 
 « Tu as l’air d’un type bizarre dans une relation parasociale, alors je vais rembourser ta contribution et te bloquer. »
 
@@ -202,7 +202,7 @@ La reconnaissance de Claude du 29 novembre 2026 et les exemples d’attribution 
 
 ## Ironie — La voix de Skarner
 
-Le 1er décembre 2026, l’enquêteur a présenté des sources primaires relatives à Dreamsong du point de vue de « Skarner », mais la publication a été supprimée de r/loreofleague et r/SkarnerMains.
+Le 1er décembre 2026, la publication a présenté des sources primaires relatives à Dreamsong du point de vue de « Skarner », mais elle a été supprimée de r/loreofleague et r/SkarnerMains.
 
 11:17 — Un modérateur de r/loreofleague a indiqué que son équipe n’avait pas supprimé la publication et que Reddit semblait en être à l’origine. La cause exacte n’a pas été confirmée.
 

@@ -2,9 +2,9 @@
 
 **#nightmareELEGY · OSINT evidence record**
 
-- Source: ten CTO-supplied screenshots and [shared Google AI conversation](https://share.google/aimode/XuQYP7dJMGH6Ao4uM).
+- Source: ten original screenshots and [shared Google AI conversation](https://share.google/aimode/XuQYP7dJMGH6Ao4uM).
 - Record date: 12 December 2026 (submission date). Device displays 14:08–14:12; timezone not visible. The question is timestamped 14:06 and the follow-up question 14:08.
-- Product surface: Google Search conversational AI / AI Mode, referred to as Google AI / Gemini by the CTO. Model version not displayed.
+- Product surface: Google Search conversational AI / AI Mode (Google AI / Gemini). Model version not displayed.
 - The supplied share link could not be retrieved during preparation. This record transcribes the visible screenshots, not the complete conversation.
 
 ## Initial answer and source attribution

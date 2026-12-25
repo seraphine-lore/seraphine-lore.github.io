@@ -20,7 +20,7 @@ The original 20 December signed timestamp is retained in the formatted reply. Th
 
 ## Recorded reply content
 
-The investigator asks which source is unreliable for which factual statement and under which Wikipedia policy. The reply identifies Riot's Champion Insights and DreamSONG as primary sources, the employment and illustration chronology in PC Gamer's reporting, the spoken voice credit in Michele Panu's professional biography, and contemporary international reception in Arena Esports and Inven Global. The published formatting links WP:PRIMARY, WP:NPOV, WP:DUE and WP:NONENG. The conclusion requests an independent editorial review.
+Which source is unreliable, which factual statement does that affect, and under which Wikipedia policy? The reply identifies Riot's Champion Insights and DreamSONG as primary sources, the employment and illustration chronology in PC Gamer's reporting, the spoken voice credit in Michele Panu's professional biography, and contemporary international reception in Arena Esports and Inven Global. The published formatting links WP:PRIMARY, WP:NPOV, WP:DUE and WP:NONENG. The conclusion requests an independent editorial review.
 
 This record preserves the actual discussion and confirmation; it is not an assessment that all proposed article changes satisfy Wikipedia policy.
 

@@ -29,7 +29,7 @@ The chronology includes later first-hand accounts from 2022, 2023, 2024, 2025 an
 
 ## SEXUAL HARASSMENT — REAL, SENTIENT players
 
-The CTO’s wife experienced sexual harassment simply for playing Seraphine whilst grieving a bereavement. This experience began the investigation. Read the [public disclosure and project showcase](/seraphine-reddit-project-showcase/) and the [expanded player abuse investigation](/seraphine-player-abuse/), including the July and December 2025 accounts of sexist and sexuality-based abuse.
+The investigation began after a player was sexually harassed for playing Seraphine whilst grieving a bereavement. Read the [public disclosure and project showcase](/seraphine-reddit-project-showcase/) and the [expanded player abuse investigation](/seraphine-player-abuse/), including the July and December 2025 accounts of sexist and sexuality-based abuse.
 
 ## Influencer discourse and its consequences
 

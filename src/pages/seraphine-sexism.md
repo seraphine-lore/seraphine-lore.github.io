@@ -33,7 +33,7 @@ The archived [Seraphine vs Belle Delphine analysis](/seraphine-belle-delphine/) 
 
 A visual comparison is not inherently sexist. It becomes a problem when sexualised associations are used as evidence of a fictional woman's moral character, or when they become grounds for insulting the people who like her. Neither Seraphine nor Belle Delphine needs to be demeaned to test whether the comparison is meaningful.
 
-The CTO's hair-colour counterfactual is a useful reasoning test: change Seraphine's hair colour and keep her dialogue, motivations, history, musical abilities and relationships identical. The visual shorthand loses an obvious basis, but the character herself remains the same. The counterfactual challenges the explanatory power of the comparison; it is not a measured prediction about every commentator's behaviour.
+Change Seraphine's hair colour and keep her dialogue, motivations, history, musical abilities and relationships identical. The visual shorthand loses an obvious basis, but the character herself remains the same. The counterfactual challenges the explanatory power of the comparison; it is not a measured prediction about every commentator's behaviour.
 
 Read Riot's [Champion Insights, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) and compare the actual design intentions with the stereotype. Empathy, cooperation and musical connection must be evaluated using the story and design evidence, not the associations of an unrelated internet personality.
 

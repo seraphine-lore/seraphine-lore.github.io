@@ -1,6 +1,6 @@
 # Wikipedia.org — main article rollback evidence
 
-Captured 20 December 2026, device clock 16:09. Two screenshots supplied by investigator. Original files are WebP despite .png filenames.
+Captured 20 December 2026, device clock 16:09. Two original screenshots. Original files are WebP despite .png filenames.
 
 | Original | Bytes | SHA-256 |
 | --- | ---: | --- |

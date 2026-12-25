@@ -24,7 +24,7 @@ The [Craisze retrospective cross-examination](/craisze-seraphine-six-years-later
 
 ## 21–30 October 2026 — esports commentary and correction visibility
 
-The [Ares (@deicideares) examination](/seraphine-deicideares/) quotes the 22 October old-lore claim (263,300 displayed views and 14,000 likes at the 5 December capture), the subsequent historical-access explanation, and the investigator's public offer of five surviving sources (31 views). Compare the [October chronology](/october-2026-source-provenance/) and the original Riot publications.
+The [Ares (@deicideares) examination](/seraphine-deicideares/) quotes the 22 October old-lore claim (263,300 displayed views and 14,000 likes at the 5 December capture), the subsequent historical-access explanation, and the public offer of five surviving sources (31 views). Compare the [October chronology](/october-2026-source-provenance/) and the original Riot publications.
 
 ## 12 November 2026 — It That Sings
 
@@ -40,7 +40,7 @@ A comment repeating the false accusation that Seraphine killed Skarner's family 
 
 ## ARGUMENTUM AD POPULUM — confirmation bias and bandwagon farming
 
-**SIX YEARS LATER.** Riot's original sources identify the human crystal thieves and Clan Ferros's historical exploitation of the Brackern. Yet an accusation that Seraphine killed Skarner's family received 544 likes beneath a fair retelling of her lore. The October retrospective repeated the personal-gain narrative; the Ares lore claim reached 263,300 views against 31 views for the investigator's offer of five original sources.
+**SIX YEARS LATER.** Riot's original sources identify the human crystal thieves and Clan Ferros's historical exploitation of the Brackern. Yet an accusation that Seraphine killed Skarner's family received 544 likes beneath a fair retelling of her lore. The October retrospective repeated the personal-gain narrative; the Ares lore claim reached 263,300 views against 31 views for the offer of five original sources.
 
 **CONFIRMATION BIAS, BANDWAGON FARMING AND PARASOCIAL HATRED.** The continued circulation of these false claims, alongside the return of horror imagery and documented player harassment, is the problem this investigation confronts. **TRUTH >>>>>> ENGAGEMENT.**
 

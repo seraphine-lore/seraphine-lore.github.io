@@ -38,7 +38,7 @@ On 6 January 2022, [NickyBoi publicly acknowledged](https://x.com/NickyBoiYT/sta
 
 > I still hate Seraphine and everything she stands for, but ffs LEAVE HER PLAYERS ALONE, accept that there are people who like her
 
-**COMPLICITY & ACCOUNTABILITY.** The investigation's criticism is that continuing to amplify misleading lore and attention-farming narratives, whilst recognising both younger-audience vulnerability and the hostility surrounding the character, is incompatible with the safeguarding standard invoked against Riot. A fictional character cannot experience harassment. Real teenagers who follow her music, enjoy her character and play the game can.
+**COMPLICITY & ACCOUNTABILITY.** Continuing to amplify misleading lore and attention-farming narratives, whilst recognising both younger-audience vulnerability and the hostility surrounding the character, is incompatible with the safeguarding standard invoked against Riot. A fictional character cannot experience harassment. Real teenagers who follow her music, enjoy her character and play the game can.
 
 The [full influencer evidence register](/seraphine-youtube/) documents 18 videos, six influencers, ~8,526,925 cumulative views, eight historical evidence pillars and 144 video–source classifications. The [player abuse investigation](/seraphine-player-abuse/) and [community misogyny research](/seraphine-misogyny/) document the treatment of real, sentient players.
 

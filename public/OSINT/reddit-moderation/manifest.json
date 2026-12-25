@@ -51,7 +51,7 @@
       "deviceTime": "11:16",
       "messageTime": "11:10",
       "sha256": "b894fc310cd496255674b2437d1226f4fba5086dc8e4ef0d093f4123372df18d",
-      "observation": "Investigator asks for the removal reason with reference to rules and offers to tailor the post, including removing the image. No moderator response visible.",
+      "observation": "The message asks which rule led to removal and offers to tailor the post, including removing the image. No moderator response visible.",
       "format": "PNG",
       "path": "public/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore.png",
       "uploadStatus": "pending",
@@ -68,7 +68,7 @@
       "deviceTime": "11:16",
       "messageTime": "11:12",
       "sha256": "9c9799cc3971510b6d69cda8c0fc273ba024106d0fed9a90547e1fcfe099cc3c",
-      "observation": "Investigator requests a rule-based explanation of the removal and offers to tailor the post. No moderator response visible.",
+      "observation": "The message asks which rule led to removal and offers to tailor the post. No moderator response visible.",
       "format": "PNG",
       "path": "public/OSINT/reddit-moderation/skarnermains-modmail-censorship.png",
       "uploadStatus": "pending",
@@ -86,7 +86,7 @@
       "moderatorReplyTime": "11:17",
       "investigatorReplyTime": "11:19",
       "sha256": "dd2b77f168a0d38a29ab18faf49a2d4decc16c87408c862c4c87fe69c7a58d6b",
-      "observation": "At 11:17, a moderator explicitly states that the r/loreofleague moderation team did not remove the post and attributes the apparent removal to Reddit. No specific site rule is identified. At 11:19 the investigator thanks the moderator and reports previous shadowban issues and High CQS.",
+      "observation": "At 11:17, a moderator explicitly states that the r/loreofleague moderation team did not remove the post and attributes the apparent removal to Reddit. No specific site rule is identified. At 11:19, the reply thanks the moderator and mentions previous shadowban issues and High CQS.",
       "moderatorStatement": "I don’t know. We didn’t remove it. It seems to have been done by reddit, must be breaking site rules or something.",
       "format": "PNG",
       "path": "public/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore-moderator-response.png",
@@ -105,7 +105,7 @@
       "embeddedCaptureTime": "17:14",
       "messageTime": "17:14",
       "displayedAge": "1m",
-      "observation": "The embedded capture shows an unrelated holiday appreciation post with a red Removed indicator at one minute old and a Media processing completed notification. The enclosing direct-message capture shows the investigator asking Wombat_7379 to inspect the account again and reporting a separate Reddit account-help post removed by filters. No reply from Wombat_7379 or specific reason for the Indonesia post removal is visible.",
+      "observation": "The embedded capture shows an unrelated holiday appreciation post with a red Removed indicator at one minute old and a Media processing completed notification. The direct message asks Wombat_7379 to check the account again and mentions a separate Reddit account-help post removed by filters. No reply from Wombat_7379 or specific reason for the Indonesia post removal is visible.",
       "format": "PNG",
       "width": 853,
       "height": 1536,
@@ -114,7 +114,7 @@
       "originalFormat": "WebP",
       "originalSha256": "89a0c235ed51944697aebda3a4371e9b4f2d437f0cdb1e87eabea4b32bed0ae3",
       "sha256": "499eedf5a5ca203b069182df77189422b8a23143ee60ed1cff99064efd65d9b6",
-      "sourceNote": "User-supplied privacy-cropped replacement; PNG conversion preserves decoded pixels."
+      "sourceNote": "Privacy-cropped replacement; PNG conversion preserves decoded pixels."
     },
     {
       "originalFilename": "1000295161.png",
@@ -126,7 +126,7 @@
       "deviceTime": "01:03",
       "displayedAge": "13h",
       "embeddedCaptureTime": "10:29",
-      "observation": "The r/SeraphineMains post displays a red Removed indicator, a displayed age of 13h and the Top Contributor flair. Its title matches the DreamSONG post previously recorded in r/SkarnerMains and r/loreofleague. The embedded 10:29 screenshot shows the earlier gendered-insult meme at a displayed score of five and two comments. The investigator reports that r/SeraphineMains moderators were not responsible; no direct moderator confirmation or removal reason appears in this capture.",
+      "observation": "The r/SeraphineMains post displays a red Removed indicator, a displayed age of 13h and the Top Contributor flair. Its title matches the DreamSONG post previously recorded in r/SkarnerMains and r/loreofleague. The embedded 10:29 screenshot shows the earlier gendered-insult meme at a displayed score of five and two comments. The moderation log records that r/SeraphineMains moderators were not responsible; no direct moderator confirmation or removal reason appears in this capture.",
       "format": "PNG",
       "width": 709,
       "height": 1536,
@@ -154,7 +154,7 @@
       "originalFormat": "WebP",
       "originalSha256": "6f914c954d5fac19d2f20249778a72021b2226169d6932800b8e50833c328125",
       "sha256": "4193f6bab1305878fc8ae99030ad9ddf6848f152f8278c15395cc01d8501790d",
-      "sourceNote": "User-supplied overlapping thread screenshot. PNG conversion preserves decoded pixels."
+      "sourceNote": "Overlapping thread screenshot. PNG conversion preserves decoded pixels."
     },
     {
       "originalFilename": "1000295139.png",
@@ -174,7 +174,7 @@
       "originalFormat": "WebP",
       "originalSha256": "d37989903d5215c59f6516aebd6ab42b16ee924b36e28ed16527665b328d2da6",
       "sha256": "691d597f550cdc05f1e9c1b9d864f4ae90038a903cf78a65c6ad5aefae556cfe",
-      "sourceNote": "User-supplied overlapping thread screenshot. PNG conversion preserves decoded pixels."
+      "sourceNote": "Overlapping thread screenshot. PNG conversion preserves decoded pixels."
     },
     {
       "originalFilename": "1000295140.png",
@@ -194,7 +194,7 @@
       "originalFormat": "WebP",
       "originalSha256": "397550474f0a59c36f1196a9ae85490b871243346a888e94ef7c5b8a654c8e24",
       "sha256": "1267a1f89e71298722ac4cb8dd3b89932cb3cd294b280763f77b129faefe0315",
-      "sourceNote": "User-supplied overlapping thread screenshot. PNG conversion preserves decoded pixels."
+      "sourceNote": "Overlapping thread screenshot. PNG conversion preserves decoded pixels."
     },
     {
       "originalFilename": "1000295141.png",
@@ -205,7 +205,7 @@
       "captureDate": "2026-12-01",
       "deviceTime": "23:42",
       "sequence": 4,
-      "observation": "OP discusses earlier removals, the custom skin, wiki corrections and the investigator's findings on misogyny; includes aggressive fictional revenge language. These are the OP's statements, not independent findings.",
+      "observation": "OP discusses earlier removals, the custom skin, wiki corrections and the findings on misogyny; includes aggressive fictional revenge language. These are the OP's statements, not independent findings.",
       "format": "PNG",
       "width": 709,
       "height": 1536,
@@ -214,7 +214,7 @@
       "originalFormat": "WebP",
       "originalSha256": "74aaefa7c4a1d2bccadbe438831b6814e997d273a972624051c3260631a2eee3",
       "sha256": "411c01905a577bf7030069f1c4c145e604d528124b3339a06cc67affee2e0f73",
-      "sourceNote": "User-supplied overlapping thread screenshot. PNG conversion preserves decoded pixels."
+      "sourceNote": "Overlapping thread screenshot. PNG conversion preserves decoded pixels."
     },
     {
       "originalFilename": "1000295142.png",
@@ -234,7 +234,7 @@
       "originalFormat": "WebP",
       "originalSha256": "760ea683105bba1ff01d6ae992e8079e0fb41f02a9549a2fac5f61cac1bae5ad",
       "sha256": "aa1a06532d8cab82df69c022ec14c898d8be9df114e837c6bc923f1b7e8b1bf6",
-      "sourceNote": "User-supplied overlapping thread screenshot. PNG conversion preserves decoded pixels."
+      "sourceNote": "Overlapping thread screenshot. PNG conversion preserves decoded pixels."
     },
     {
       "originalFilename": "1000295143.png",
@@ -254,7 +254,7 @@
       "originalFormat": "WebP",
       "originalSha256": "80f478a1c0ee4c89c36bdd71accedd9f52d51510f4d0ac77d7bcf60b23f6254a",
       "sha256": "8db18924ab2f8ef863eed34cd018919db71fdc2b8e24c45b67cbc1f11da2efbc",
-      "sourceNote": "User-supplied overlapping thread screenshot. PNG conversion preserves decoded pixels."
+      "sourceNote": "Overlapping thread screenshot. PNG conversion preserves decoded pixels."
     },
     {
       "originalFilename": "1000295144.png",
@@ -274,7 +274,7 @@
       "originalFormat": "WebP",
       "originalSha256": "377f6258ec15c26721ec1c5f781915c75e51a3b8cbe805b95d47738dcb54fbf7",
       "sha256": "f0cc19936b299f5b0ccdbb19ea1f9feb3314de59f97e9b941ae40fbcb6052b3c",
-      "sourceNote": "User-supplied overlapping thread screenshot. PNG conversion preserves decoded pixels."
+      "sourceNote": "Overlapping thread screenshot. PNG conversion preserves decoded pixels."
     },
     {
       "originalFilename": "1000295145.png",
@@ -294,7 +294,7 @@
       "originalFormat": "WebP",
       "originalSha256": "278720e79ba6df39c67cc4ecc1d3f4de594c541c724024a443bdb9d25f331ba8",
       "sha256": "813fc3973db6fc795630f1e7a3ca0ac97b828b1f6cf44f7e3b3d892b3637a9f8",
-      "sourceNote": "User-supplied overlapping thread screenshot. PNG conversion preserves decoded pixels."
+      "sourceNote": "Overlapping thread screenshot. PNG conversion preserves decoded pixels."
     },
     {
       "originalFilename": "1000298512.png",
@@ -325,7 +325,7 @@
       "type": "crosspost-capture",
       "submissionDate": "2026-12-04",
       "deviceTime": "03:43",
-      "observation": "The screenshot shows the project crosspost and Educational flair; full original displays 0 upvotes and 18 comments. No removal indicator is visible. Removal reported by investigator, not independently confirmed.",
+      "observation": "The screenshot shows the project crosspost and Educational flair; full original displays 0 upvotes and 18 comments. No removal indicator is visible. Removal recorded in the moderation log, not independently confirmed.",
       "format": "WebP",
       "width": 709,
       "height": 530,
@@ -418,7 +418,7 @@
       "originalSha256": "59ca1e8ba126e2682454cfb2ddb7aceb312ca96766ca9c3bff7739d4553ec102",
       "sha256": "59ca1e8ba126e2682454cfb2ddb7aceb312ca96766ca9c3bff7739d4553ec102",
       "gitBlobSha": "4bb65c1a658add11e6d84d6e6cda9d4289f8ef12",
-      "sourceNote": "Original supplied WebP bytes, preserved unchanged. The screenshot shows the platform's filter-removal notice but does not identify the specific rule or filter trigger. The investigator subsequently supplied the post share URL.",
+      "sourceNote": "Original supplied WebP bytes, preserved unchanged. The screenshot shows the platform's filter-removal notice but does not identify the specific rule or filter trigger. A follow-up message supplied the post share URL.",
       "sourceUrl": "https://www.reddit.com/r/coolgithubprojects/s/69nANGrodc"
     },
     {
@@ -434,7 +434,7 @@
       "displayedCommentCount": 0,
       "title": "SERAPHINE-LORE: An Astro-powered investigation into SIX years of League of Legends misinformation — even Wikipedia omitted official lore, AI retrieval now amplifies FALSE NARRATIVES, SEO contamination | 155 research pages, 11 languages, first-page Google visibility achieved",
       "observation": "The second submission appears in the supplied profile screenshot with nine views and no visible removal indicator at capture. Its subsequent moderation status is not established.",
-      "sourceNote": "Investigator supplied the share URL and profile screenshot. No new image binary published in this update."
+      "sourceNote": "The original submission includes the share URL and profile screenshot. No new image binary published in this update."
     }
   ]
 }

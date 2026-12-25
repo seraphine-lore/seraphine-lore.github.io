@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Hate Train and Lore Controversy Revived 6 Years Later"
 h1: "Looks like the Seraphine hate train and lore controversy has revived itself 6 years later...."
-description: "The author's first lore-related Reddit submission, documenting the revived Seraphine controversy and the discussion of the original 2020 lore."
+description: "The first public lore-related Reddit submission, documenting the revived Seraphine controversy and the discussion of the original 2020 lore."
 ---
 
 **First lore-related Reddit share**
@@ -45,7 +45,7 @@ The follow-up capture displays **25.6k views** on the post. It shows the same tw
 
 <figure>
   <img src="/OSINT/reddit-first-lore-share/2026-12-14-first-lore-evidence-link.png" alt="Author's CTO HAX label followed by the link to the Seraphine and Brackern research" width="615" height="145" loading="lazy" />
-  <figcaption>CTO HAX: the link to the original lore evidence posted in my subsequent reply.</figcaption>
+  <figcaption>CTO HAX: the link to the original lore evidence posted in the subsequent reply.</figcaption>
 </figure>
 
 I recall challenging the earlier argument with the original DreamSONG and Brackern material. The deleted replies can no longer be compared with the source record. Their original contents, exact deletion times and reasons for deletion are not visible.

@@ -13,13 +13,13 @@ The 22 October post reads “Some people genuinely have no idea how much she cla
 
 The new screenshot resolves the previous uncertainty about the displayed 14K like count. The 4 December correction-post capture separately recorded 133 views and paused promotion. These are different posts and exposure periods.
 
-The investigator reports repeated complaints without a satisfactory resolution. The six receipts establish acknowledgement of reports; they do not establish the individual targets or outcomes, or whether a complaint was ignored after receipt.
+Repeated complaints produced no satisfactory resolution. The six receipts establish acknowledgement of reports; they do not establish the individual targets or outcomes, or whether a complaint was ignored after receipt.
 
 [Player harassment reports](https://seraphine-lore.github.io/seraphine-misogyny/) · [October chronology](https://seraphine-lore.github.io/october-2026-source-provenance/).
 
 ## Additional case-email evidence — 08:21
 
-A further inbox screenshot supplied on 5 December displays three case-related email previews under “Yesterday”, including two beginning “Thanks for reporting” and a reply beginning “We're glad you wrote. Unfortunately, the e...”. The investigator reports that the complaints did not produce a satisfactory resolution. **Evidence status:** Email previews captured; final disposition unknown.
+A further inbox screenshot supplied on 5 December displays three case-related email previews under “Yesterday”, including two beginning “Thanks for reporting” and a reply beginning “We're glad you wrote. Unfortunately, the e...”. The complaints did not produce a satisfactory resolution. **Evidence status:** Email previews captured; final disposition unknown.
 
 ![Redacted case-email inbox evidence](2026-12-05-x-case-email-evidence.webp)
 

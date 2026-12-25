@@ -30,7 +30,7 @@ Pominięcia i sprzeczności są analizowane w świetle faktycznej wiedzy (actual
 
 ## Dobrowolna rozmowa
 
-4 listopada 2026 roku zaproponowano rozmowę za pośrednictwem Patreona. Po poniższej odpowiedzi prowadzący analizę został zablokowany:
+4 listopada 2026 roku zaproponowano rozmowę za pośrednictwem Patreona. Po poniższej odpowiedzi konto zostało zablokowane:
 
 „Wyglądasz na dziwaka uwikłanego w relację paraspołeczną, więc zwrócę ci wpłatę i cię zablokuję”.
 
@@ -202,7 +202,7 @@ Przyznanie się Claude'a z 29 listopada 2026 roku i przykłady przypisywania źr
 
 ## Ironia — głos Skarnera
 
-1 grudnia 2026 roku prowadzący analizę przedstawił źródła pierwotne dotyczące Dreamsong z perspektywy „Skarnera”, jednak wpis usunięto z r/loreofleague i r/SkarnerMains.
+1 grudnia 2026 roku wpis przedstawiał źródła pierwotne dotyczące Dreamsong z perspektywy „Skarnera”, jednak usunięto go z r/loreofleague i r/SkarnerMains.
 
 11:17 — Moderator r/loreofleague stwierdził, że jego zespół nie usunął wpisu i że prawdopodobnie zrobił to Reddit. Dokładna przyczyna nie została potwierdzona.
 
@@ -216,7 +216,7 @@ Faktyczna wiedza: własne wypowiedzi twórcy o zamierzonej empatii, wyjaśnienia
 
 Wiedza przypisywana: publicznie dostępne źródła pierwotne i okresy 107 oraz 90 dni na przeprowadzenie analizy.
 
-**Wniosek: odrzucenie wiarygodnego zaprzeczenia (PLAUSIBLE DENIABILITY DENIED) — w ocenie prowadzącego analizę materiały przyczyniły się do nasilenia wrogości wobec Seraphine i jej graczy.**
+**Wniosek: odrzucenie wiarygodnego zaprzeczenia (PLAUSIBLE DENIABILITY DENIED) — materiały przyczyniły się do nasilenia wrogości wobec Seraphine i jej graczy.**
 
 Relacje o nękaniu graczy:
 

@@ -521,7 +521,7 @@ Varias fuentes secundarias dependientes entre sí que repiten la misma interpret
 
 1 de diciembre de 2026.
 
-El investigador, presentándose como «Skarner», publicó evidencias históricas de fuentes primarias referentes a la relación narrativa original entre Seraphine y Skarner.
+Desde la perspectiva de «Skarner», la publicación presentó las fuentes originales de la historia de Seraphine y Skarner.
 
 Título de la publicación:
 

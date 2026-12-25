@@ -4,8 +4,8 @@
   "chat_title_as_reported_by_investigator": "Complicit Anthropic, Attempt Correction Contaminated DB re worldwide Sexual Harassment due to League of Legends Community and Influencers",
   "model_label": "Opus 5.5 Max",
   "capture_notes": "The five 18:13 captures are ordered by the conversation's visible progression and overlap, not by upload order. Four earlier 16:34–16:37 screenshots corroborate the feedback and correction. Device times are transcribed as displayed; timezone is not established by the captures.",
-  "provenance": "Investigator-supplied screenshots. Uploaded files named .png contained WebP data. PNG derivatives preserve decoded RGB pixels; source and derivative SHA-256 digests are recorded separately. Git blob SHA-1 values verified against GitHub object creation results. Original supplied WebP bytes are retained in the separately prepared evidence ZIP.",
-  "scope": "The title is the investigator's description of the issue, not a verified finding about Anthropic's legal responsibility or internal databases. The exhibits establish the displayed model output, investigator statements and feedback form, not independent proof of the underlying retrieval mechanism or provider receipt. The earlier private conversation and its screenshots are excluded.",
+  "provenance": "Screenshots. Uploaded files named .png contained WebP data. PNG derivatives preserve decoded RGB pixels; source and derivative SHA-256 digests are recorded separately. Git blob SHA-1 values verified against GitHub object creation results. Original supplied WebP bytes are retained in the separately prepared evidence ZIP.",
+  "scope": "The title describes the issue, not a verified finding about Anthropic's legal responsibility or internal databases. The exhibits establish the displayed model output, messages and feedback form, not independent proof of the underlying retrieval mechanism or provider receipt. The earlier private conversation and its screenshots are excluded.",
   "exhibits": [
     {
       "id": "01",
@@ -53,7 +53,7 @@
       "bytes": 467446,
       "sha256": "37c34d65f2f6990fdfbab6d5ed660f6a4aedb6027b62ff9fc7f68ae078d6b6a3",
       "git_blob_sha": "184d077c2b78cf26f33176cfbe90d1cb531eeffe",
-      "description": "Source links, investigator's report of feedback submission and Claude's response about the feedback route."
+      "description": "Source links, feedback submission record and Claude's response about the feedback route."
     },
     {
       "id": "04",
@@ -69,7 +69,7 @@
       "bytes": 491411,
       "sha256": "102da21a9b81e86ba01649855a691dd7715fd536ef13cbd6ae496eacded3eed2",
       "git_blob_sha": "a5a40e6e00aa843ffa41ab83ccfbc1e5735297f5",
-      "description": "Clarification about feedback advice, followed by investigator's reported Claude cancellation, ChatGPT upgrade and fictional in-game references."
+      "description": "Clarification about feedback advice, followed by record of Claude cancellation, ChatGPT upgrade and fictional in-game references."
     },
     {
       "id": "05",

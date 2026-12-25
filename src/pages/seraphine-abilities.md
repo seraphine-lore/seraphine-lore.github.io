@@ -134,7 +134,7 @@ See the [League Wiki ability reference](https://wiki.leagueoflegends.com/en-us/S
 
 ## Surround Sound — can Seraphine heal the Brackern crystals around her?
 
-**CTO deduction:** In the original 2020 continuity, Seraphine's healing music could plausibly provide relief or healing to the Brackern consciousnesses within nearby Hextech crystals. Her W is an unusually relevant piece of supporting gameplay evidence for that interpretation, because its restorative effect is associated with her music and extends to others around her.
+In the original 2020 continuity, Seraphine's healing music could plausibly provide relief or healing to the Brackern consciousnesses within nearby Hextech crystals. Her W is an unusually relevant piece of supporting gameplay evidence for that interpretation, because its restorative effect is associated with her music and extends to others around her.
 
 This deduction concerns the story, not the game’s targeting rules for Hextech crystals.
 
@@ -184,7 +184,7 @@ Yes. Surround Sound provides shielding, movement assistance and conditional heal
 
 ### Does Seraphine heal the Brackern crystals?
 
-That is the CTO's narrative deduction based on the original crystal lore, her perception of Brackern song and her healing ability. It is plausible within the historical setting, but a specific instance of crystal restoration or soul release has not been documented in the sources reviewed here.
+The original lore connects Seraphine’s hearing to the crystal. Surround Sound heals nearby allies. The cited story never depicts a crystal being restored or a soul released.
 
 ### Why compare Seraphine with Garen?
 

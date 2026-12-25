@@ -11,7 +11,7 @@ description: "A chronological record of Seraphine lore search visibility, indexi
 
 **Top-ten average Google position in THREE DAYS:** repository established 26 November 2026; average position 6.5, 17 impressions and two clicks recorded on 29 November.
 
-**+160% web impressions and +217% generative AI impressions** in the seven-day windows around the 3 December indexing milestone. See the [dedicated Search Rankings register](/search-rankings/) for keyword positions, page performance, indexing inspections and the CTO’s engineering milestones.
+**+160% web impressions and +217% generative AI impressions** in the seven-day windows around the 3 December indexing milestone. See the [dedicated Search Rankings register](/search-rankings/) for keyword positions, page performance, indexing inspections and engineering milestones.
 
 ## 23 December 2026 — Bing SEO breakthrough
 
@@ -25,9 +25,9 @@ description: "A chronological record of Seraphine lore search visibility, indexi
 
 **#4 AND #5 — FIVE DAYS after the official v1.0.0 release (13 December 2026).**
 
-At 00:33 (device time), the CTO recorded two consecutive Google organic results for the primary query `Seraphine lore`. Both appeared above the League of Legends Wiki in this capture.
+At 00:33 (device time), the mobile capture showed two consecutive Google organic results for the recorded query `Seraphine lore`. Both appeared above the League of Legends Wiki in this capture.
 
-| Position recorded by the CTO | Page |
+| Recorded position | Page |
 | --- | --- |
 | **#4** | [Seraphine Lore Misinformation Investigation](/seraphine-lore-misinformation-investigation/) |
 | **#5** | [Seraphine League of Legends — Original Lore, Controversy & Misinformation](/seraphine-league-of-legends/) |
@@ -36,19 +36,17 @@ At 00:33 (device time), the CTO recorded two consecutive Google organic results 
 
 [PNG screenshot provenance and SHA-256](/OSINT/seo/2026-12-18-google-seraphine-lore-rankings-4-and-5.md) · [Search Rankings register](/search-rankings/)
 
-The CTO recorded positions #4 and #5 on 18 December 2026; the screenshot shows both consecutive results.
+The search log records positions #4 and #5 on 18 December 2026. The capture shows both results together.
 
 ## 18 December 2026 — Bing first-page result for Seraphine lore
 
 **#5 ON BING — FIVE DAYS after the official v1.0.0 release.**
 
-At 02:14 (device time), the CTO recorded the [Seraphine Lore Misinformation Investigation](/seraphine-lore-misinformation-investigation/) as the fifth result on Bing's first page for the primary query `seraphine lore`. The capture shows our domain immediately below the League of Legends Wiki and Wikipedia results, with the Seraphine portrait favicon displayed correctly.
+At 02:14 (device time), the recorded Bing session placed the [Seraphine Lore Misinformation Investigation](/seraphine-lore-misinformation-investigation/) fifth on page one for the primary query `seraphine lore`. The capture shows seraphine-lore.github.io immediately below the League of Legends Wiki and Wikipedia results, with the Seraphine portrait favicon displayed correctly.
 
 ![Mobile Bing search for seraphine lore showing the investigation result below League of Legends Wiki and Wikipedia, 18 December 2026](/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png)
 
 [PNG screenshot provenance and SHA-256](/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.md) · [Search Rankings register](/search-rankings/) · [Project achievements](/achievements/)
-
-The CTO recorded position #5 on Bing on 18 December 2026.
 
 ## 3–6 December 2026 — evidence chronology
 
@@ -59,7 +57,7 @@ The CTO recorded position #5 on Bing on 18 December 2026.
 | 4 December | Captured engagement metrics for an October discussion. | [October discussion engagement](/OSINT/seo/2026-12-04-october-discussion-engagement.md) |
 | 4 December | Captured correction-post engagement and a paused promotion. | [Correction-post status](/OSINT/seo/2026-12-04-x-correction-boost-paused.md) |
 | 5 December | Captured engagement metrics and platform acknowledgements of reports. | [Reporting and engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) |
-| 6 December | Three share URLs recorded for one Google AI conversation, as identified by the CTO. | [AI conversation provenance](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md) |
+| 6 December | The three share links open the same Google AI conversation. | [AI conversation provenance](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md) |
 | 6 December | Corrective wording recorded in a search result and AI Overview. | [Search correction capture](/OSINT/seo/2026-12-06-google-search-correction.md) |
 
 Dates refer to evidence submissions or captures as specified in the individual records. Device times and source-file provenance remain recorded with each exhibit.
@@ -85,7 +83,7 @@ The search capture was recorded at **12:41**, as displayed on the device, for th
 
 > Seraphine did not kill Skarner or his species
 
-The CTO regards this observation as a significant milestone in the investigation's correction efforts. Its evidential value is the wording displayed for that query at the recorded capture time. The screenshot binary is retained separately and is not included in the published evidence record.
+The screenshot binary is retained separately and is not included in the published evidence record.
 
 [Read the dated capture record](/OSINT/seo/2026-12-06-google-search-correction.md).
 
@@ -95,7 +93,7 @@ Compare the [Spideraxe30 wiki revision record](/seraphine-spideraxe30/) with the
 
 Compare the search result with [Riot’s original publications](/primary-source-archive/) and the [six biography revisions](/seraphine-lore-changes/).
 
-Three links refer to the same Google AI conversation. The original record lists the transcript passages and citations still awaiting comparison.
+Google AI also displayed the location without permission. The original record lists the transcript passages and citations still awaiting comparison.
 
 ## 12 December 2026 — Google AI conversation correction
 

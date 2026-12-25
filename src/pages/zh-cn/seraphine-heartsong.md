@@ -41,11 +41,11 @@ Heartsong 在 [League Wiki 音频档案](https://wiki.leagueoflegends.com/en-us/
 
 参阅[萨勒芬妮音频参考（英文）](/seraphine-audio/)及[音频细节与 Wiki 贡献（英文）](/seraphine-audio-trivia/)获取背景及资料链接。引用音频时应区分皮肤与互动，不应将其与原始英雄语音混为一谈。
 
-## 个人共鸣 — CTO 的陈述
+## 善意与希望
 
-在[现有个人相似性段落](/seraphine-likeness-allegation/#finding-meta-satire-nightmaresong-2026)中，CTO 描述了皮肤强调的善良与希望，与他所欣赏的妻子品质之间的相似之处。这种对照涉及他在两人关系中所体验到的价值观。
+[原文对照](/seraphine-likeness-allegation/#finding-meta-satire-nightmaresong-2026)将这款皮肤所强调的善良与希望，与爱人身上的相同品质联系起来。
 
-另见 [Made Me This Way 歌曲分析及个人解读（英文）](/seraphine-made-me-this-way/)。
+另见 [Made Me This Way 歌曲分析与原文对照（英文）](/seraphine-made-me-this-way/)。
 
 ## SONG、童年与未成年人保护
 

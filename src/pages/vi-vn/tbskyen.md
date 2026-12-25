@@ -30,7 +30,7 @@ Xem xét những thiếu sót và mâu thuẫn trong bằng chứng từ góc đ
 
 ## Trao đổi tự nguyện
 
-Ngày 4 tháng 11 năm 2026, một lời mời trao đổi được gửi qua Patreon. Sau khi nhận được phản hồi dưới đây, người điều tra bị chặn:
+Ngày 4 tháng 11 năm 2026, một lời mời trao đổi được gửi qua Patreon. Tài khoản đã bị chặn sau phản hồi dưới đây:
 
 “Bạn có vẻ là một kẻ kỳ quặc có mối quan hệ một chiều với người nổi tiếng, nên tôi sẽ hoàn lại khoản đóng góp của bạn và chặn bạn.”
 
@@ -202,7 +202,7 @@ Lời thừa nhận của Claude ngày 29 tháng 11 năm 2026 và trường hợ
 
 ## Nghịch lý — Tiếng nói của Skarner
 
-Ngày 1 tháng 12 năm 2026, người điều tra đăng bằng chứng sơ cấp về Dreamsong dưới góc nhìn của “Skarner”, nhưng bài đăng bị gỡ khỏi r/loreofleague và r/SkarnerMains.
+Ngày 1 tháng 12 năm 2026, bài đăng trình bày các nguồn sơ cấp về Dreamsong dưới góc nhìn của “Skarner”, nhưng đã bị gỡ khỏi r/loreofleague và r/SkarnerMains.
 
 11:17 — Người kiểm duyệt r/loreofleague trả lời rằng họ không gỡ bài và có vẻ Reddit đã thực hiện việc đó. Nguyên nhân chính xác chưa được xác định.
 

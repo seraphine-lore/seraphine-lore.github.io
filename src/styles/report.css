@@ -33,3 +33,37 @@
 
 /* Standalone contents links have large targets without changing inline citations. */
 .report-toc-links a { display:inline-flex; align-items:center; min-height:44px; }
+
+.report-body .tiktok-comment {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 1rem/1.65 var(--sans);
+  padding: clamp(1rem,3vw,2rem);
+  color: var(--ink);
+}
+.tiktok-post {
+  border-top: 1px solid var(--line);
+  padding-block: 1.6rem 2rem;
+  scroll-margin-top: 1.5rem;
+}
+.tiktok-post header, .tiktok-post figcaption {
+  color: var(--gold-pale);
+  font: 600 .88rem/1.6 var(--sans);
+}
+.report-body .tiktok-post h3 {
+  font-size: clamp(1.3rem,2vw,1.8rem);
+  margin: .45rem 0 1rem;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.tiktok-frames {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,245px),1fr));
+  gap: 1.25rem;
+  justify-items: center;
+}
+.tiktok-frames figure { margin: 0; width: min(100%,340px); }
+.tiktok-frames a { display: block; border-radius: 10px; }
+.tiktok-frames img { display: block; width: 100%; border-radius: 10px; border: 1px solid var(--line); }
+.tiktok-frames a:is(:hover,:focus-visible) img { border-color: var(--gold-pale); }
+.tiktok-frames figcaption { padding-top: .6rem; text-align: center; }

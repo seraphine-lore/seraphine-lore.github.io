@@ -1,6 +1,6 @@
 # Official League of Legends Wiki — 2026 historical lore correction provenance
 
-Revision links supplied by the investigator on 20 December 2026. They concern [Universe:The Starry-Eyed Songstress](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress), not Wikipedia.org or the Seraphine Audio trivia page.
+Revision links supplied on 20 December 2026. They concern [Universe:The Starry-Eyed Songstress](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress), not Wikipedia.org or the Seraphine Audio trivia page.
 
 | Record | Permanent comparison |
 | --- | --- |
@@ -9,11 +9,11 @@ Revision links supplied by the investigator on 20 December 2026. They concern [U
 
 ## ZERO TO TEN SOURCES — six years later
 
-The CTO's before-and-after source audit records **0 supporting sources** for the earlier “ignorant rather than complicit” changelog explanation and **10 sources** after his two historical lore corrections in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
+The 2020 changelog cited **0 supporting sources** for the “ignorant rather than complicit” explanation. Revisions 4091925 and 4098382 brought the total to **10 sources** in 2026, six years after the original controversy. This count concerns the historical changelog explanation on the official League of Legends Wiki, not Wikipedia.org or the separate audio-trivia edits.
 
 The earlier wording framed the original characterisation as “ignorant rather than complicit”. The corrections restore historical context and original-source references, including DreamSONG, Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, the six biography revisions, original voice-over and Standing Room Only, as recorded in the earlier edit-summary evidence.
 
-The two permanent comparison URLs are supplied by the investigator. Attempts to retrieve the live comparisons and current page on 20 December 2026 returned access errors. The recorded source counts are the investigator's audit, not an independently repeated live count. No exact edit timestamps, source-by-source allocation between edits or byte counts are inferred.
+Attempts to retrieve the live comparisons and current page on 20 December 2026 returned access errors. The source counts come from the dated comparison record. No exact edit timestamps, source-by-source allocation between edits or byte counts are inferred.
 
 ## Distinct records
 

@@ -37,7 +37,7 @@ A cultural allusion is not necessarily a literal statement of a character's beli
 - [Historical 2020 revision comparison — supplied oldid 3146159](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=3146159)
 - [Historical revision provenance record](/OSINT/Wikipedia/league-wiki-october-2020-revision-provenance.md)
 
-The supplied historical comparison (oldid 3146159) is not the verified revision ID of the 2026 lore contribution acknowledged on 30 November. The specific audio edit revision IDs also remain to be recovered; this page does not attribute every trivia entry to the CTO. See the [central corrections and before-and-after register](/seraphine-corrections/) and the dedicated [Wiki corrections evidence index](/seraphine-wiki-corrections/).
+The supplied historical comparison (oldid 3146159) is not the verified revision ID of the 2026 lore contribution acknowledged on 30 November. The precise 2026 audio revision IDs remain outstanding. See the [central corrections and before-and-after register](/seraphine-corrections/) and the dedicated [Wiki corrections evidence index](/seraphine-wiki-corrections/).
 
 ## Our audio trivia corrections — October and November 2026
 

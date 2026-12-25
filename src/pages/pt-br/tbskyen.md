@@ -518,7 +518,7 @@ REPETIÇÃO NÃO É VERIFICAÇÃO.
 
 1º de dezembro de 2026.
 
-O investigador, apresentando-se como "Skarner", submeteu evidências históricas de fontes primárias referentes à relação narrativa original entre Seraphine e Skarner.
+A publicação apresentou as fontes originais da história de Seraphine e Skarner sob a perspectiva de Skarner.
 
 Título da publicação:
 

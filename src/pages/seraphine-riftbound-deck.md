@@ -120,7 +120,7 @@ Check the [official Radiance FAQ](https://playriftbound.com/en-us/news/organized
 
 ## The Starry-Eyed Songstress
 
-The deck gives Seraphine an identity built around collective action: the other units make her performance possible, and her performance can bring the team back together. That is a thematic reading of the gameplay, consistent with the [original character design](/seraphine-original-lore/).
+The deck gives Seraphine an identity built around collective action: the other units make her performance possible, and her performance can bring the team back together. The same emphasis on collective action appears in the [original character design](/seraphine-original-lore/).
 
 Related reading: [Seraphine Riftbound](/seraphine-riftbound/) · [Original DreamSONG narrative](/seraphine-helped-brackern-skarner/) · [Primary-source archive](/primary-source-archive/).
 

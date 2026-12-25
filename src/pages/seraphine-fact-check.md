@@ -70,7 +70,7 @@ The [primary-source archive](/primary-source-archive/) connects the underlying r
 | --- | --- | --- |
 | Was empathy a design objective? | Explicit developer characterisation. | [Empathy](/seraphine-empathy/) |
 | Does her W heal allies? | Gameplay fact; exact mechanics are patch-dependent. | [Abilities](/seraphine-abilities/) |
-| Does her healing also provide relief to Brackern consciousnesses? | CTO narrative deduction connecting the restorative mechanic with the original lore; not a confirmed story event. | [Abilities and healing deduction](/seraphine-abilities/) |
+| Does her healing also provide relief to Brackern consciousnesses? | Gameplay supports the possibility. The cited story does not depict crystal healing. | [Abilities and healing deduction](/seraphine-abilities/) |
 | Is her champion theme sung in the short story? | Wiki-attributed developer context; the underlying original statements remain outstanding. | [Champion theme](/seraphine-champion-theme-song/) |
 | Is Seraphine bisexual? | Interpretation of SONG and character interactions, not an expressly confirmed official orientation in the reviewed sources. | [LGBT analysis](/seraphine-lgbt/) |
 | Does K/DA establish historical Runeterra events? | No; distinguish the musical alternate setting from historical Runeterra. | [K/DA](/seraphine-kda/) |

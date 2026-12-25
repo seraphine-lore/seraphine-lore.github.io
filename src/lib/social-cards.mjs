@@ -10,7 +10,7 @@ export const standaloneCards = [
   { slug: 'seraphine-skarner-champion-biography', title: 'Seraphine & Skarner — Two Champion Biographies, One Story', category: 'ORIGINAL LORE' },
   { slug: 'research', title: 'Seraphine Research Directory', category: 'RESEARCH DIRECTORY' },
   { slug: 'october-2026-source-provenance', title: 'Seraphine Lore — October 2026 False Narrative and Correction', category: 'SOURCE PROVENANCE' },
-  { slug: 'cto-legal-statement', title: 'CTO — Freedom of Expression', category: 'PERSONAL STATEMENT' },
+  { slug: 'cto-legal-statement', title: 'Freedom of Expression', category: 'PERSONAL STATEMENT' },
 ];
 
 export function cardSlug(path = '/') {

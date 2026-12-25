@@ -61,14 +61,14 @@ export const pages: ResearchPage[] = [
         "heading": "22 October — the opposing interpretation resurfaces",
         "paragraphs": [
           "The <a href=\"https://x.com/deicideares/status/2113284073640845328\">22 October post by @deicideares</a> repeated the false narrative that Seraphine clashed with Skarner’s original lore. The <a href=\"/seraphine-deicideares/\">individual DeicideAres examination</a> quotes the public statements and compares engagement. The <a href=\"/october-2026-source-provenance/\">October case study</a> records the subsequent discussion, source offer and reported acknowledgement of a reference error.",
-          "The 5 December 2026 screenshot now records 14K likes, 263.3K views, 545 reposts, 87 replies and 866 bookmarks for the esports commentary (07:48 device time). The investigator's separate December post linking the research displayed 133 views and paused promotion. These are different measures on different posts."
+          "The 5 December 2026 screenshot now records 14K likes, 263.3K views, 545 reposts, 87 replies and 866 bookmarks for the esports commentary (07:48 device time). A separate December post linking the research displayed 133 views and paused promotion. These are different measures on different posts."
         ]
       },
       {
         "heading": "Finding — the same standard for both sides",
         "paragraphs": [
           "Criticising influencer misinformation while endorsing an analysis without accounting for its documented source omissions is an inconsistency in the commentary. Likewise, criticism of a fictional character does not establish the accuracy of the lore claims made about her.",
-          "The evidence supports examining selective source use across opposing viewpoints. It does not establish the speakers' private motives or that either deliberately sought to exploit a character for engagement. The supplied screenshot does not show the later agreement or account blocks reported by the investigator.",
+          "The evidence supports examining selective source use across opposing viewpoints. It does not establish the speakers' private motives or that either deliberately sought to exploit a character for engagement. The supplied screenshot does not show the later agreement or account blocks described in the correspondence record.",
           "The relevant question is what the published claims establish when tested against the original sources. The wider <a href=\"/seraphine-misogyny/\">player harassment evidence</a> and <a href=\"/seraphine-ai-misinformation/\">AI misinformation investigation</a> address the consequences and propagation separately."
         ]
       }
@@ -438,8 +438,8 @@ export const pages: ResearchPage[] = [
       {
         "heading": "MAJOR FINDING — Google AI / Gemini: source retrieval and location privacy",
         "paragraphs": [
-          "The CTO reports repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. The CTO also reports that Google AI displayed his location without his permission.",
-          "<a href=\"https://share.google/aimode/0BDNv2yzrcPUD2Ir3\">Public conversation evidence</a> · <a href=\"/OSINT/seo/2026-12-06-google-ai-shared-conversation.md\">OSINT provenance record</a>. Multiple share URLs refer to one underlying conversation, as confirmed by the CTO.",
+          "Google AI / Gemini repeatedly engaged in gaslighting despite retrieving pages from this investigation and receiving corrective evidence. Google AI also displayed the location without permission.",
+          "<a href=\"https://share.google/aimode/0BDNv2yzrcPUD2Ir3\">Public conversation evidence</a> · <a href=\"/OSINT/seo/2026-12-06-google-ai-shared-conversation.md\">OSINT provenance record</a>. The three share links open the same Google AI conversation.",
           "12 December 2026 — <a href=\"/seraphine-gemini/\">Gemini conversation evidence index</a> records a new source-framing correction and feedback acknowledgement, with ten original screenshots in the <a href=\"/OSINT/gemini/2026-12-12/record.md\">dated OSINT register</a>.",
           "25 December 2026 — <a href=\"/seraphine-gemini/\">Google’s AI Overview for “seraphine lore”</a> repeated the hypocrisy accusation, omitted how Seraphine HELPED the Brackern and recommended Necrit’s comparison missing FOUR of SIX biography revisions (67%), including the crystal’s ELEGY."
         ]
@@ -475,7 +475,7 @@ export const pages: ResearchPage[] = [
     title: 'Reddit Shadowban Case Study: Seraphine Lore Corrections and Removed Posts (2026)',
     description: 'A dated OSINT case study of recurring Reddit account restrictions, removed posts, contributor history and evidence-based Seraphine lore corrections in November–December 2026.',
     eyebrow: 'PLATFORM VISIBILITY · NOVEMBER–DECEMBER 2026',
-    lead: "A community contributor, Wombat_7379, inspected the investigator’s Reddit profile using a third-party service and reported finding no apparent spam: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q> <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Read the original r/ShadowBan discussion</a>. The investigator reports two account restrictions in November 2026, despite a High Contributor Quality Score and prior community engagement. The restrictions interrupted dissemination of source-based corrections.",
+    lead: "A community contributor, Wombat_7379, inspected the Reddit profile using a third-party service and reported finding no apparent spam: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q> <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Read the original r/ShadowBan discussion</a>. The moderation log records two account restrictions in November 2026, despite a High Contributor Quality Score and prior community engagement. The restrictions interrupted dissemination of source-based corrections.",
     featuredImage: {"src":"/OSINT/reddit-shadowban/community-profile-inspection.png","alt":"Wombat_7379’s third-party profile inspection reporting no apparent spam.","caption":"Featured evidence — Wombat_7379’s profile inspection in the original r/ShadowBan discussion. Original attachment 1000293697.png."},
     sections: [
       {
@@ -483,7 +483,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "At 01:03 on 2 December 2026 (device time, UTC+7 context), the r/SeraphineMains post <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> displayed a red Removed indicator, an age of 13 hours and the Top Contributor flair.",
           "This records a third subreddit displaying a removal indicator for the same-titled DreamSONG post, following the r/SkarnerMains and r/loreofleague captures of 1 December 2026. The embedded 10:29 screenshot again shows the earlier gendered-insult meme at a displayed score of five and two comments.",
-          "The investigator reports that r/SeraphineMains moderators did not remove the post. This capture does not contain a moderator statement or identify the removal mechanism. The earlier r/loreofleague moderator denial is separately documented below.",
+          "The moderation log records that r/SeraphineMains moderators did not remove the post. This capture does not contain a moderator statement or identify the removal mechanism. The earlier r/loreofleague moderator denial is separately documented below.",
           "Original file: 1000295161.png. <a href=\"/OSINT/reddit-moderation/manifest.json\">Screenshot provenance manifest</a>."
         ],
         "image": {
@@ -495,9 +495,9 @@ export const pages: ResearchPage[] = [
       {
         "heading": "1 December 2026 — r/SeraphineMains discussion preserved before removal",
         "paragraphs": [
-          "Eight overlapping screenshots supplied by the investigator record the r/SeraphineMains discussion at 23:42 on 1 December 2026 (device time, UTC+7 context), before the removal indicator captured at 01:03 on 2 December. The first screenshot shows a displayed post score of 9, 12 comments and 2.2k views. The captures preserve the visible discussion, not a complete export of every comment or the entire original post body.",
-          "The discussion includes an embedded community anti-harassment message, evidence of a wiki edit acknowledgement, earlier moderation correspondence, and a misunderstanding of fictional fan artwork. A commenter initially interpreted the image as celebrating harm to Seraphine; after the investigator explained the intended protective interpretation, the commenter apologised and explained their prior expectation. This records the interpretation and its correction, rather than treating the initial response as hostility towards the investigator.",
-          "The captures retain the investigator's own commentary, including statements of opinion, satire and aggressive game-related metaphors, for contextual completeness. The archived discussion does not establish a reason for the later removal. The eight captures are registered in their supplied order; the subsequent removal capture has its own finding above. The original filenames and recorded observations are retained below; the eight screenshot files are not currently present in the public archive.",
+          "Eight overlapping screenshots record the r/SeraphineMains discussion at 23:42 on 1 December 2026 (device time, UTC+7 context), before the removal indicator captured at 01:03 on 2 December. The first screenshot shows a displayed post score of 9, 12 comments and 2.2k views. The captures preserve the visible discussion, not a complete export of every comment or the entire original post body.",
+          "The discussion includes an embedded community anti-harassment message, evidence of a wiki edit acknowledgement, earlier moderation correspondence, and a misunderstanding of fictional fan artwork. A commenter initially interpreted the image as celebrating harm to Seraphine; after the reply explained the intended protective interpretation, the commenter apologised and explained their prior expectation.",
+          "The archived discussion does not establish a reason for the later removal. The eight captures are registered in their supplied order; the subsequent removal capture has its own finding above. The original filenames and recorded observations are retained below; the eight screenshot files are not currently present in the public archive.",
           "<a href=\"/OSINT/reddit-moderation/manifest.json\">Screenshot provenance manifest</a> — original filenames, source and converted SHA-256 hashes, dimensions and upload status."
         ],
         "table": {
@@ -525,7 +525,7 @@ export const pages: ResearchPage[] = [
             [
               "04 — Discussion of lore and removals",
               "1000295141.png",
-              "OP discusses earlier removals, the custom skin, wiki corrections and the investigator's findings on misogyny; includes aggressive fictional revenge language. These are the OP's statements, not independent findings."
+              "OP discusses earlier removals, the custom skin, wiki corrections and the findings on misogyny; includes aggressive fictional revenge language. These are the OP's statements, not independent findings."
             ],
             [
               "05 — Community anti-harassment message",
@@ -554,8 +554,8 @@ export const pages: ResearchPage[] = [
         "heading": "1 December 2026 — unrelated Indonesia holiday post removed",
         "paragraphs": [
           "At 17:15 on 1 December 2026 (device time, UTC+7 context), a direct-message capture with community contributor Wombat_7379 records a further removal incident outside the lore investigation. The embedded 17:14 screenshot shows the r/indonesia post <q>Terima Kasih Indonesia. 10 times + here, never boring.</q> with a red Removed indicator and a displayed age of one minute, alongside a notification that media processing had completed.",
-          "The post expresses appreciation for Indonesia and describes the investigator's holiday experiences. Its subject differs materially from the DreamSONG correction posts removed earlier that day. The investigator also reports that a separate account-help post asking about Premium messaging and posting limits was removed by filters; the notification for that separate incident is not visible in this capture.",
-          "The investigator requests another account inspection from Wombat_7379, who previously reported finding no apparent spam in the profile. No response to this new request is shown. The capture establishes another post-level removal across unrelated subject matter; it does not identify the technical trigger, confirm a new account-level shadowban, or establish deliberate targeting of the investigation.",
+          "The post expresses appreciation for Indonesia and describes a holiday there. Its subject differs materially from the DreamSONG correction posts removed earlier that day. The accompanying message also states that a separate account-help post asking about Premium messaging and posting limits was removed by filters; the notification for that separate incident is not visible in this capture.",
+          "The message asks Wombat_7379 to check the account again, who previously reported finding no apparent spam in the profile. No response to this new request is shown. The capture establishes another post-level removal across unrelated subject matter; it does not identify the technical trigger, confirm a new account-level shadowban, or establish deliberate targeting of the investigation.",
           "Privacy-cropped source file: 1000294721.jpg. <a href=\"/OSINT/reddit-moderation/manifest.json\">Screenshot provenance manifest</a>."
         ],
         "image": {
@@ -569,7 +569,7 @@ export const pages: ResearchPage[] = [
   "paragraphs": [
     "Five captures from 1 December 2026, following the earlier reported account restoration, document separate post-level removal indicators in r/SkarnerMains and r/loreofleague and subsequent requests for explanations. Both posts carry the title <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> and reproduce a screenshot of the gendered-insult post examined in the <a href=\"/seraphine-misogyny/\">misogyny evidence register</a>.",
     "At 11:15, the r/SkarnerMains post was displayed as five minutes old and the r/loreofleague post as 43 minutes old. Both displayed a red removal indicator. The latter displayed 258 views. The embedded 10:29 screenshot showed the earlier <a href=\"https://www.reddit.com/r/SkarnerMains/s/RMLnQtxAzL\">SkarnerMains meme</a> at a displayed score of five and two comments. This is a captured contrast in post visibility, not proof of the reason or mechanism of removal.",
-    "The investigator requested rule-based explanations in both communities and offered to tailor the posts. No moderator reply is visible in the initial 11:16 captures. A subsequent 11:20 capture records the r/loreofleague moderator’s denial of removing the post and apparent attribution to Reddit. The precise trigger remains undetermined. These post-level events are logged separately from the prior account-level restrictions.",
+    "The messages asked both communities which rules applied and offered to tailor the posts. No moderator reply is visible in the initial 11:16 captures. A subsequent 11:20 capture records the r/loreofleague moderator’s denial of removing the post and apparent attribution to Reddit. The precise trigger remains undetermined. These post-level events are logged separately from the prior account-level restrictions.",
     "<a href=\"/OSINT/reddit-moderation/manifest.json\">Moderation screenshot provenance manifest</a>."
   ],
   "table": {
@@ -592,12 +592,12 @@ export const pages: ResearchPage[] = [
       [
         "r/loreofleague",
         "1000294586.png · 11:16",
-        "Investigator asks for the removal reason with reference to rules and offers to tailor the post, including removing the image. No moderator response visible."
+        "The message asks which rule led to removal and offers to tailor the post, including removing the image. No moderator response visible."
       ],
       [
         "r/SkarnerMains",
         "1000294587.png · 11:16",
-        "Investigator requests a rule-based explanation of the removal and offers to tailor the post. No moderator response visible."
+        "The message asks which rule led to removal and offers to tailor the post. No moderator response visible."
       ]
     ]
   }
@@ -629,44 +629,44 @@ export const pages: ResearchPage[] = [
       {
   "heading": "r/loreofleague — modmail: removed post about lore",
   "paragraphs": [
-    "Investigator asks for the removal reason with reference to rules and offers to tailor the post, including removing the image. No moderator response visible.",
+    "The message asks which rule led to removal and offers to tailor the post, including removing the image. No moderator response visible.",
     "Original file: 1000294586.png. Capture: 1 December 2026, 11:16 (device time)."
   ],
   "image": {
     "src": "/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore.png",
-    "alt": "Investigator asks for the removal reason with reference to rules and offers to tailor the post, including removing the image. No moderator response visible.",
+    "alt": "The message asks which rule led to removal and offers to tailor the post, including removing the image. No moderator response visible.",
     "caption": "r/loreofleague · 1 December 2026, 11:16 · 1000294586.png"
   }
 },
       {
   "heading": "r/SkarnerMains — modmail: censorship",
   "paragraphs": [
-    "Investigator requests a rule-based explanation of the removal and offers to tailor the post. No moderator response visible.",
+    "The message asks which rule led to removal and offers to tailor the post. No moderator response visible.",
     "Original file: 1000294587.png. Capture: 1 December 2026, 11:16 (device time)."
   ],
   "image": {
     "src": "/OSINT/reddit-moderation/skarnermains-modmail-censorship.png",
-    "alt": "Investigator requests a rule-based explanation of the removal and offers to tailor the post. No moderator response visible.",
+    "alt": "The message asks which rule led to removal and offers to tailor the post. No moderator response visible.",
     "caption": "r/SkarnerMains · 1 December 2026, 11:16 · 1000294587.png"
   }
 },
       {
   "heading": "1 December 2026 — moderator denies removing the DreamSONG post",
   "paragraphs": [
-    "At 11:17, responding to the investigator’s request for a rule-based explanation, the r/loreofleague moderation team stated: <q>I don’t know. We didn’t remove it. It seems to have been done by reddit, must be breaking site rules or something.</q>",
-    "This directly records the moderation team’s denial of responsibility and its assessment that the removal appeared to originate with Reddit. The statement does not identify a specific rule or technical trigger. At 11:19, the investigator thanked the moderator and referenced the earlier account visibility incidents and High Contributor Quality Score. No response from r/SkarnerMains is established by these captures."
+    "At 11:17, responding to the request for a rule-based explanation, the r/loreofleague moderation team stated: <q>I don’t know. We didn’t remove it. It seems to have been done by reddit, must be breaking site rules or something.</q>",
+    "This directly records the moderation team’s denial of responsibility and its assessment that the removal appeared to originate with Reddit. The statement does not identify a specific rule or technical trigger. At 11:19, the reply thanked the moderator and referenced the earlier account visibility incidents and High Contributor Quality Score. No response from r/SkarnerMains is established by these captures."
   ],
   "image": {
     "src": "/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore-moderator-response.png",
-    "alt": "r/loreofleague moderator says the team did not remove the post and suggests Reddit did; investigator thanks the moderator.",
-    "caption": "r/loreofleague modmail · moderator response 11:17, investigator response 11:19 · captured 1 December 2026, 11:20 · 1000294588.png."
+    "alt": "r/loreofleague moderator says the team did not remove the post and suggests Reddit did; reply thanks the moderator.",
+    "caption": "r/loreofleague modmail · moderator response 11:17, follow-up reply 11:19 · captured 1 December 2026, 11:20 · 1000294588.png."
   }
 },
       {
   "heading": "The meta-irony — Skarner's DreamSONG could not be HEARD",
   "paragraphs": [
     "In Rayla Heide’s 2016 <a href=\"/skarner-dreamsong/\">Dreamsong</a>, Skarner attempts to communicate his people’s suffering through song. Humanity’s inability to hear him is central to the original narrative. He leaves a human survivor who has heard his message; Riot’s 2020 <a href=\"/seraphine-champion-insights/\">Champion Insights</a> later establishes Seraphine’s ability to hear the Brackern.",
-    "On 1 December 2026, the investigator wrote from Skarner’s perspective: <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> The post responded to a meme calling for Seraphine to be silenced using a sexualised insult. Both copies displayed removal indicators, while the embedded capture of the meme showed a net score of five and two comments.",
+    "The 1 December 2026 post presented the evidence from Skarner’s perspective: <q>Product Engineer \"Skarner\" reads and loves DreamSONG 2016. I wish someone could HEAR it.</q> The post responded to a meme calling for Seraphine to be silenced using a sexualised insult. Both copies displayed removal indicators, while the embedded capture of the meme showed a net score of five and two comments.",
     "The meta-irony is that a post discussing Skarner’s struggle to be heard was itself prevented from remaining visible. A fictional narrative about failed communication thus has a real-world parallel in the dissemination of its own primary-source evidence. The moderator’s subsequent denial of removing the post adds a documented platform-visibility dimension to that parallel. The comparison concerns the observed outcome, not a claim that the removal mechanism or motive has been established.",
     "Related evidence: <a href=\"/seraphine-misogyny/\">misogyny and gendered abuse</a> · <a href=\"/seraphine-helped-brackern-skarner/\">SING, HEAR, SONG, ELEGY</a> · <a href=\"/seraphine-lore-changes/\">the six biography revisions</a>."
   ]
@@ -674,11 +674,11 @@ export const pages: ResearchPage[] = [
       {
         "heading": "The irony — evidence-based corrections lose visibility",
         "paragraphs": [
-          "While the historical influencer interpretations accumulated millions of views, the investigator’s request for independent QA and proofreading of the primary-source corrections displays a removal indicator. The same account previously received a High Contributor Quality Score and Top 1% Commenter achievement, and posts with substantial engagement also display removal markers.",
+          "While the historical influencer interpretations accumulated millions of views, the request for independent QA and proofreading of the primary-source corrections displays a removal indicator. The same account previously received a High Contributor Quality Score and Top 1% Commenter achievement, and posts with substantial engagement also display removal markers.",
           "The removal indicators extend across unrelated communities as well as Seraphine discussions. Approximate publication dates are derived from the 30 November captures."
         ]
       },
-      {"heading":"November 2026 — initial account restriction and restoration","paragraphs":["The investigator reported a Reddit account restriction while sharing links to official lore sources. The <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">r/ShadowBan discussion</a> displays a High Contributor Quality Score badge and a community contributor's examination of possible moderation triggers. The investigator's 22 November X post shows the account-ban notice.","The responding contributor, Wombat_7379 (flair: Not an Admin), proposed possible external-link filtering or user reports, but did not establish the trigger. After inspecting the profile through a third-party site, they stated: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q>","The investigator subsequently reported <q>INCIDENT RESOLVED.</q> and <q>Root cause: Undetermined.</q> The X commentary additionally reports 36 achievements, contributor activity and unanswered support tickets. The evidence illustrates the difficulty of distributing corrections on a platform where engagement can reward repeated secondary interpretations, with the moderation trigger unresolved.","Five screenshots (1000293696.png–1000293700.png) record the initial incident."]},
+      {"heading":"November 2026 — initial account restriction and restoration","paragraphs":["The moderation log records a Reddit account restriction while links to official lore sources were being shared. The <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">r/ShadowBan discussion</a> displays a High Contributor Quality Score badge and a community contributor's examination of possible moderation triggers. The 22 November X post shows the account-ban notice.","The responding contributor, Wombat_7379 (flair: Not an Admin), proposed possible external-link filtering or user reports, but did not establish the trigger. After inspecting the profile through a third-party site, they stated: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q>","A subsequent update stated <q>INCIDENT RESOLVED.</q> and <q>Root cause: Undetermined.</q> The X commentary additionally reports 36 achievements, contributor activity and unanswered support tickets. The evidence illustrates the difficulty of distributing corrections on a platform where engagement can reward repeated secondary interpretations, with the moderation trigger unresolved.","Five screenshots (1000293696.png–1000293700.png) record the initial incident."]},
       {
         "heading": "Initial account restriction — High Contributor Quality Score",
         "paragraphs": [
@@ -694,7 +694,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Independent community profile inspection — no apparent spam",
         "paragraphs": [
-          "After inspecting the investigator’s profile through a third-party site, Wombat_7379 reported: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q> <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Original discussion</a>.",
+          "After inspecting the profile through a third-party site, Wombat_7379 reported: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q> <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Original discussion</a>.",
           "Original file: 1000293697.png. Recorded 29 November 2026."
         ],
         "image": {
@@ -706,12 +706,12 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Reported restoration — root cause undetermined",
         "paragraphs": [
-          "Investigator reports restoration; root cause undetermined.",
+          "Account restored. Cause unknown.",
           "Original file: 1000293698.png. Recorded 29 November 2026."
         ],
         "image": {
           "src": "/OSINT/reddit-shadowban/incident-resolved-root-cause-undetermined.png",
-          "alt": "Investigator reports restoration; root cause undetermined.",
+          "alt": "Account restored. Cause unknown.",
           "caption": "Initial Reddit incident — original file 1000293698.png."
         }
       },
@@ -742,9 +742,9 @@ export const pages: ResearchPage[] = [
       {
         "heading": "30 November 2026 — recurring Reddit visibility incident",
         "paragraphs": [
-          "Ten further captures dated 30 November 2026, at device times 16:06–16:12, extend the earlier five-screenshot incident record. Following the previously reported restoration, the investigator reports a renewed account restriction and states that the account remains blocked on 30 November.",
+          "Ten further captures dated 30 November 2026, at device times 16:06–16:12, extend the earlier five-screenshot incident record. Following the previously reported restoration, the log records a renewed account restriction and states that the account remains blocked on 30 November.",
           "The profile captures show removal markers on research-related and unrelated posts across several communities. The Seraphine investigation QA and proofreading request is among the affected posts. The captures also preserve historical engagement figures and contributor achievements, including Top 1% Commenter on 2 November.",
-          "The recurrence extends the documented difficulty of distributing evidence-based corrections. The earlier community review reported no apparent spam in the investigator’s profile; the current account restriction and the separate reported subreddit modmail mute are recorded as distinct events. The cause of the account restriction remains unidentified.",
+          "The recurrence extends the documented difficulty of distributing evidence-based corrections. The earlier community review reported no apparent spam in the profile; the current account restriction and the separate reported subreddit modmail mute are recorded as distinct events. The cause of the account restriction remains unidentified.",
           "The displayed scores and comment counts are snapshots from different posts and capture times. See the ten exhibits below and the earlier <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">r/ShadowBan discussion</a>."
         ],
         "table": {
@@ -792,7 +792,7 @@ export const pages: ResearchPage[] = [
             [
               "1000294396.png",
               "16:11",
-              "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments."
+              "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The moderation log records the earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments."
             ],
             [
               "1000294397.png",
@@ -894,12 +894,12 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Just unsubbed from LeagueOfMemes",
         "paragraphs": [
-          "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
+          "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The moderation log records the earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
           "Original file: 1000294396.png. Capture: 30 November 2026, 16:11 (device time)."
         ],
         "image": {
           "src": "/OSINT/reddit-shadowban/just-unsubbed-from-leagueofmemes.png",
-          "alt": "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The investigator reports earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
+          "alt": "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The moderation log records the earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:11. Original 1000294396.png."
         }
       },
@@ -1422,7 +1422,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "A screenshot dated 30 November 2026 records a public comment under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and dates approximately to October 2026.",
           "<q>I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)</q>",
-          "The investigator’s replies express sympathy and report a similar experience in his household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
+          "The replies express sympathy and describe a similar experience in the respondent’s household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
           "Original file: 1000294381.png."
         ],
         "image": {
@@ -1595,7 +1595,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Evidence basis and comparison boundaries",
         "paragraphs": [
-          "The 2XKO figures are taken from the investigator's 29 November 2026 comparison record; the original 13-video aggregate and additional Dopey Short are preserved separately. Individual 2XKO video titles, counts and screenshot filenames have not yet been recovered in full for publication. The Seraphine figures are taken from the investigation's video evidence register.",
+          "The 2XKO figures are taken from the 29 November 2026 comparison record; the original 13-video aggregate and additional Dopey Short are preserved separately. Individual 2XKO video titles, counts and screenshot filenames have not yet been recovered in full for publication. The Seraphine figures are taken from the investigation's video evidence register.",
           "The comparison measures cumulative views across the selected samples. The 2020 Seraphine videos have had a longer accumulation period than the 2026 2XKO coverage.",
           "<strong>0.658% of the launch-era champion roster vs an entire standalone game: 5,739,260 views (12 videos) vs 912,333 views (14 videos) — 6.29× as many sampled views.</strong>"
         ]
@@ -1796,7 +1796,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "A screenshot dated 30 November 2026 records a public comment under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and dates approximately to October 2026.",
           "<q>I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)</q>",
-          "The investigator’s replies express sympathy and report a similar experience in his household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
+          "The replies express sympathy and describe a similar experience in the respondent’s household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
           "Original file: 1000294381.png."
         ],
         "image": {
@@ -1809,8 +1809,8 @@ export const pages: ResearchPage[] = [
         "heading": "30 November 2026 — correction-list comment visibility incident",
         "paragraphs": [
           "Six screenshots captured on 30 November 2026 document efforts to post the Wikipedia and League of Legends Wiki correction register in the comments of <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s retrospective</a>. The video is paused at 04:45 / 22:38 throughout the captures.",
-          "At 15:37, the investigator’s account @RundasRework displays a newly posted reply beginning <q>Yes my comments keep getting deleted.</q> The reply contains corrections derived from Riot’s original publications and contemporary reporting, including Champion Insights, Dreamsong, the six biography revisions, unsupported complicity framing, the original elegy, Standing Room Only, Clan Ferros and the likeness-allegation chronology.",
-          "At 15:38, the capture instead shows the newly posted reply <q>My comments keep getting deleted. Log.</q> and the application’s Reply added confirmation. The investigator reports repeated disappearance of the longer correction list. The removal mechanism remains unidentified.",
+          "At 15:37, the account @RundasRework displays a newly posted reply beginning <q>Yes my comments keep getting deleted.</q> The reply contains corrections derived from Riot’s original publications and contemporary reporting, including Champion Insights, Dreamsong, the six biography revisions, unsupported complicity framing, the original elegy, Standing Room Only, Clan Ferros and the likeness-allegation chronology.",
+          "At 15:38, the capture instead shows the newly posted reply <q>My comments keep getting deleted. Log.</q> and the application’s Reply added confirmation. The longer correction list disappeared repeatedly. The removal mechanism remains unidentified.",
           "Another commenter, displayed as @typicalphathom, writes <q>There's absolutely nothing academic about this misinformation hitpiece</q>. This is a public audience criticism captured alongside the correction attempts. Golden Doggy uses the YouTube handle @typicalphathom.",
           "The earlier edited comment challenging the retrospective’s historical analysis remains visible in the final captures. This incident adds a dated record of correction dissemination to the existing Reddit visibility incident and the <a href=\"/seraphine-player-harassment/\">player harassment evidence</a>."
         ],
@@ -1824,7 +1824,7 @@ export const pages: ResearchPage[] = [
             [
               "01-correction-list-introduction.png",
               "15:37",
-              "Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list."
+              "Newest comments: @typicalphathom criticises the retrospective; the newly posted reply reports comments being deleted and begins the wiki correction list."
             ],
             [
               "02-correction-list-canonical-history.png",
@@ -1839,7 +1839,7 @@ export const pages: ResearchPage[] = [
             [
               "04-correction-list-ending.png",
               "15:37",
-              "End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis."
+              "End of the correction list and the earlier edited comment challenging the retrospective’s historical analysis."
             ],
             [
               "05-correction-list-ending-newest.png",
@@ -1857,11 +1857,11 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Correction dissemination exhibit 1 — 15:37",
         "paragraphs": [
-          "Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list."
+          "Newest comments: @typicalphathom criticises the retrospective; the newly posted reply reports comments being deleted and begins the wiki correction list."
         ],
         "image": {
           "src": "/OSINT/YouTube/images/01-correction-list-introduction.png",
-          "alt": "Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list.",
+          "alt": "Newest comments: @typicalphathom criticises the retrospective; the newly posted reply reports comments being deleted and begins the wiki correction list.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 1 of 6."
         }
       },
@@ -1890,11 +1890,11 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Correction dissemination exhibit 4 — 15:37",
         "paragraphs": [
-          "End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis."
+          "End of the correction list and the earlier edited comment challenging the retrospective’s historical analysis."
         ],
         "image": {
           "src": "/OSINT/YouTube/images/04-correction-list-ending.png",
-          "alt": "End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis.",
+          "alt": "End of the correction list and the earlier edited comment challenging the retrospective’s historical analysis.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 4 of 6."
         }
       },
@@ -2111,7 +2111,7 @@ export const pages: ResearchPage[] = [
         "heading": "The concept artwork and the original developer article",
         "paragraphs": [
           "The 30 November 2026 capture (original file 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context.",
-          "At 00:27, the video displays material labelled “Official Seraphine concept art”. The investigator identifies this as artwork from Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\"><em>Champion Insights: Seraphine</em></a>, published on 12 October 2020.",
+          "At 00:27, the video displays material labelled “Official Seraphine concept art”. Riot included this concept artwork in <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\"><em>Champion Insights: Seraphine</em></a>, published on 12 October 2020.",
           "At 00:29–00:33, TBSkyen discusses the alternative designs: <q>especially when her concept art shows versions that clearly understand the importance of connecting her to her home culture</q>.",
           "Riot’s developer article discusses not only regional design but also Seraphine’s empathy, Brackern song, her connection to the crystal and her inability to rescue the trapped souls. These are directly relevant to Part 1’s interpretation. The artwork documents the same selective-source pattern examined in the <a href=\"/seraphine-nickyboi/\">NickyBoi cross-examination</a>."
         ]
@@ -2229,7 +2229,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Video evidence — 18 June 2021",
         "paragraphs": [
-          "The title and engagement figures are recorded from the investigator's screenshot of 29 November 2026. Quotations below use the supplied timestamped transcript; obvious speech-recognition errors in character and place names are normalised."
+          "The title and engagement figures are recorded from the screenshot of 29 November 2026. Quotations below use the supplied timestamped transcript; obvious speech-recognition errors in character and place names are normalised."
         ],
         "table": {
           "headers": [
@@ -3425,7 +3425,7 @@ export const pages: ResearchPage[] = [
         ['Did criticism of the stage and Hextech therefore have no basis?', 'The stage design and published lore are distinct from the documented characterisation.']
       ] } },
       { heading: 'Why the voice-over matters', paragraphs: [
-        'The early first-encounter line addressing Skarner’s missing kind was criticised for its delivery. The line was subsequently removed. The investigation considers this an important failure of narrative execution: what reached the public could conflict with the empathetic personality described in the developer article.',
+        'The early first-encounter line addressing Skarner’s missing kind was criticised for its delivery. The line was subsequently removed. The delivery failed to communicate the intended characterisation. What reached the public could conflict with the empathetic personality described in the developer article.',
         'On 29 October 2020, gameplay designer Jeevun “Jag” Sidhu explained that the recorded lines had been removed because they did not fit the story the team was telling. The original developer statement and the shipped dialogue should be examined together, rather than treating either as the entire record.',
         "On 29 October 2020, <a href=\"https://twitter.com/JeevunSidhu/status/1321936795597066241\">Jeevun Sidhu stated</a>: <q>She absolutely would do her best to GIVE THE BRACKERN A VOICE if she knew what she was dealing with.</q>"
       ] },
@@ -3473,7 +3473,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "October 2020: #JusticeForSkarner and Riot’s immediate lore revisions",
         "paragraphs": [
-          "The #JusticeForSkarner hashtag appeared in the October 2020 backlash. Riot co-founder Marc Merrill publicly acknowledged disputed material on 28 October (<a href=\"https://x.com/MarcMerrill/status/1321595282878996482\">original statement</a>), and Riot then made six identifiable changes to Seraphine’s biography. Riot removed the controversial Skarner encounter VO separately. The CTO identifies the VO/QA delivery failure as a defect in communicating the original narrative intention. The revisions followed the public criticism and addressed the published characterisation. See the <a href=\"/seraphine-lore-changes/\">six-change comparison</a>.",
+          "The #JusticeForSkarner hashtag appeared in the October 2020 backlash. Riot co-founder Marc Merrill publicly acknowledged disputed material on 28 October (<a href=\"https://x.com/MarcMerrill/status/1321595282878996482\">original statement</a>), and Riot then made six identifiable changes to Seraphine’s biography. Riot removed the controversial Skarner encounter VO separately. The original VO/QA failure obscured Riot’s stated narrative intent. The revisions followed the public criticism and addressed the published characterisation. See the <a href=\"/seraphine-lore-changes/\">six-change comparison</a>.",
           "Riot revised Seraphine’s existing portrayal, but did not publish the later Brackern advocacy storyline Sidhu had described. Skarner’s original crystal-exploitation storyline remained unresolved at that point.",
           "The #JusticeForSkarner criticism accused Seraphine of failing the Brackern. Sidhu’s 29 October statement said she would try to give them a voice when she knew their situation."
         ]
@@ -3663,7 +3663,7 @@ export const pages: ResearchPage[] = [
     eyebrow: 'THE OCTOBER 2020 REVISION RECORD',
     lead: 'Riot’s 29 October 2020 biography revision comprised <strong>six identified textual changes</strong>, rather than just the passages presented by some subsequent commentators. Its <em>official League of Legends article</em> had already established Seraphine’s empathy and Brackern connection on 12 October. The Skarner voice-line correction was separate.',
     sections: [
-      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 thanked the investigator for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","According to the CTO's source audit: zero supporting sources for the original “ignorant rather than complicit” explanation; ten sources after his two historical lore corrections, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
+      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","The 2020 changelog cited zero supporting sources for “ignorant rather than complicit”. Revisions 4091925 and 4098382 brought the total to ten, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>."]},
       { heading: 'Six identified changes', paragraphs: [
         'The change register compares the biographies dated 13 and 29 October 2020. Ellipses denote surrounding text.'
@@ -3734,7 +3734,7 @@ export const pages: ResearchPage[] = [
       {"heading":"Clan Ferros — the historical exploitation of the Brackern","paragraphs":["<strong>Generations before Seraphine's birth, Clan Ferros amassed wealth by harvesting Brackern crystals.</strong> The <a href=\"https://universe.leagueoflegends.com/en_US/story/champion/camille/\">original Camille biography</a> and its <a href=\"https://www.surrenderat20.net/2016/11/piltover-story-page.html\">2016 archive</a> describe the early expeditions of Camille's great-great-aunt Elicia Ferros and the family's accumulated fortune. Skarner's <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\">2016 biography</a> describes the mass killing and theft of Brackern life stones by human crystal thieves.","The historical Wiki chronology dates Camille's birth to 916 AN and Seraphine's to 979 AN, 63 years apart. Clan Ferros was already wealthy at Camille's birth. <a href=\"/seraphine-double-standards/\">Historical responsibility, original sources and the dated chronology</a>."]},
       {"heading":"Six years later — October–December 2026","paragraphs":["<a href=\"/seraphine-lore-misinformation-six-years-later/\">Six-year lore misinformation chronology</a>: the October retrospective, November custom skin and FirstRespawn’s fair lore retelling with a false family-killing comment displaying 544 likes on 15 December 2026. Distinguish the influencer’s account from the comments and compare each exhibit with the original Riot sources."]},
       {"heading":"Horror imagery of a fictional feminine teenage girl — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 horror illustration of Seraphine, a fictional, feminine late-teen character. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +517 and 38 comments on 2 December 2026. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, including concerns for teenage girl fans, distinct from evidence of direct player harassment."]},
-      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 thanked the investigator for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","According to the CTO's source audit: zero supporting sources for the original “ignorant rather than complicit” explanation; ten sources after his two historical lore corrections, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
+      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","The 2020 changelog cited zero supporting sources for “ignorant rather than complicit”. Revisions 4091925 and 4098382 brought the total to ten, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>, <a href=\"/seraphine-skooch/\">Skooch</a>, <a href=\"/seraphine-proguides/\">ProGuides</a>."]},
       { heading: 'The Riot article published on League’s official website — and omitted from the lore claims', paragraphs: [
         'Riot’s <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">Champion Insights: Seraphine</a> was public on 12 October 2020. Rayla Heide described the intention to make Seraphine deeply empathetic. Daniel Couts explained her overwhelming perception of other people’s emotions, her special connection with a Brackern crystal and her use of music to connect with and uplift people.',
@@ -3773,7 +3773,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Further reading — Reddit shadowban and correction visibility",
         "paragraphs": [
-          "The investigator reports two Reddit account restrictions in November 2026, separated by a reported restoration. The evidence includes a High Contributor Quality Score, prior community engagement and removal indicators on research-related and unrelated posts, including the request for independent proofreading. The restriction interrupted dissemination of the source-based corrections.",
+          "The moderation log records two Reddit account restrictions in November 2026, separated by a reported restoration. The evidence includes a High Contributor Quality Score, prior community engagement and removal indicators on research-related and unrelated posts, including the request for independent proofreading. The restriction interrupted dissemination of the source-based corrections.",
           "<a href=\"/seraphine-reddit-shadowban/\">Read the dedicated Reddit shadowban case study and all 15 screenshot records.</a>"
         ]
       },
@@ -3800,7 +3800,7 @@ export const pages: ResearchPage[] = [
       {"heading":"Seraphine misogyny — six years of gendered abuse","paragraphs":["Dated community discussions identify misogynistic language before Seraphine’s October 2020 release, including an objection from within SkarnerMains itself. Later player accounts describe sexist harassment; a late November 2026 screenshot records a recurring sexualised insult. <a href=\"/seraphine-misogyny/\">Read the dedicated evidence register</a>."]},
       {"heading":"Horror imagery of a fictional feminine teenage girl — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 horror illustration of Seraphine, a fictional, feminine late-teen character. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +517 and 38 comments on 2 December 2026. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, including concerns for teenage girl fans, distinct from evidence of direct player harassment."]},
       {"heading":"Seraphine’s official champion theme — 29 October 2020","paragraphs":["Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication chronology</a> records the champion theme and Standing Room Only at the same time: 29 October 2020, 20:00 UTC. <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">The Starry-Eyed Songstress</a>, performed by Jasmine Clarke, has music and lyrics credited to Riot Music Team. Its lyrics address isolation, vulnerability, perseverance and acceptance of imperfection.","Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">2021 Caitlyn composition article</a> specifically identifies Seraphine’s theme as an example of Piltover’s musical identity. Its <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">2023 champion-theme development article</a> documents collaboration between music, narrative, design and art teams. Champion themes are official characterisation evidence. <a href=\"/seraphine-champion-theme-song/\">Read the theme and Riot Music source examination</a>."]},
-      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 thanked the investigator for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","According to the CTO's source audit: zero supporting sources for the original “ignorant rather than complicit” explanation; ten sources after his two historical lore corrections, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email notifying the investigator that 1Dawn2Dusk3 thanked them for their historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
+      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","The 2020 changelog cited zero supporting sources for “ignorant rather than complicit”. Revisions 4091925 and 4098382 brought the total to ten, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>, <a href=\"/seraphine-skooch/\">Skooch</a>, <a href=\"/seraphine-proguides/\">ProGuides</a>."]},
       { heading: 'Official League of Legends developer sources omitted from influencer narratives', table: { headers: ['Published', 'Source', 'What it establishes'], rows: [
         ['12 Oct 2020', 'Champion Insights: Seraphine', 'Narrative intention, empathy, magical hearing, Brackern songs and concept art.'],
@@ -3842,13 +3842,13 @@ export const pages: ResearchPage[] = [
       {
         "heading": "YouTube correction dissemination — 30 November 2026",
         "paragraphs": [
-          "Six captures document the investigator’s reported repeated disappearance of the wiki correction list under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s retrospective</a>. See the <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">complete incident chronology and exhibits</a>."
+          "Six captures document the repeated disappearance of the wiki correction list under <a href=\"https://www.youtube.com/watch?v=mFYmIWNxx6w\">Craisze’s retrospective</a>. See the <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">complete incident chronology and exhibits</a>."
         ],
         "points": [
-          "01-correction-list-introduction.png — 15:37: Newest comments: @typicalphathom criticises the retrospective; the investigator’s newly posted reply reports comments being deleted and begins the wiki correction list.",
+          "01-correction-list-introduction.png — 15:37: Newest comments: @typicalphathom criticises the retrospective; the newly posted reply reports comments being deleted and begins the wiki correction list.",
           "02-correction-list-canonical-history.png — 15:37: Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction.",
           "03-correction-list-likeness-chronology.png — 15:37: Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception.",
-          "04-correction-list-ending.png — 15:37: End of the correction list and the investigator’s earlier edited comment challenging the retrospective’s historical analysis.",
+          "04-correction-list-ending.png — 15:37: End of the correction list and the earlier edited comment challenging the retrospective’s historical analysis.",
           "05-correction-list-ending-newest.png — 15:37: Newest comments view showing the final two corrections and the earlier edited comment.",
           "06-comment-visibility-incident.png — 15:38: Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view."
         ]
@@ -5079,7 +5079,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Contemporary public reception — 13 November 2020",
         "paragraphs": [
-          "A response dated 13 November 2020 under the <a href=\"https://step-nie.medium.com/the-problem-with-seraphine-58dc16c07e79\">original Medium article</a> disputed the inference that shared character traits establish individual appropriation. The investigator's 3 December 2026 screenshot displays approximately 2,000 claps for that response under Medium's 'Most relevant' ordering. The 6 December 2026 captures show that the same edited response displayed 2K claps and 18 replies. A second response supporting the claimant displayed 716 claps and three replies; a third, citing the lead designer’s partner as inspiration, displayed 702 claps and six replies. All three responses are dated 13 November 2020. The disagreement was therefore contemporary with the original allegation, rather than a retrospective objection. Sidhu’s earlier statement specifically concerns gameplay inspiration. <a href=\"/OSINT/2026-12-06-medium-likeness-reception.md\">OSINT capture register — 6 December 2026</a>."
+          "A response dated 13 November 2020 under the <a href=\"https://step-nie.medium.com/the-problem-with-seraphine-58dc16c07e79\">original Medium article</a> disputed the inference that shared character traits establish individual appropriation. The 3 December 2026 screenshot displays approximately 2,000 claps for that response under Medium's 'Most relevant' ordering. The 6 December 2026 captures show that the same edited response displayed 2K claps and 18 replies. A second response supporting the claimant displayed 716 claps and three replies; a third, citing the lead designer’s partner as inspiration, displayed 702 claps and six replies. All three responses are dated 13 November 2020. The disagreement was therefore contemporary with the original allegation, rather than a retrospective objection. Sidhu’s earlier statement specifically concerns gameplay inspiration. <a href=\"/OSINT/2026-12-06-medium-likeness-reception.md\">OSINT capture register — 6 December 2026</a>."
         ]
       },
       {

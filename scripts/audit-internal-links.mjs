@@ -28,7 +28,16 @@ function literalTargets(source) {
 export function auditInternalLinks() {
   const temp = mkdtempSync(join(tmpdir(), 'seraphine-link-audit-'));
   try {
-    for (const path of ['scripts/generate-influencer-pages.mjs','src/data/videos.json','src/pages/seraphine-lore-misinformation-investigation.md']) {
+    const tikTokArchive = 'public/OSINT/tiktok/tbskyen/2026-12-25';
+    for (const path of [
+      'scripts/generate-influencer-pages.mjs',
+      'scripts/tbskyen-tiktok.mjs',
+      'src/data/videos.json',
+      'src/data/tbskyen-tiktok.md',
+      'src/pages/seraphine-lore-misinformation-investigation.md',
+      `${tikTokArchive}/manifest.json`,
+      `${tikTokArchive}/comment.txt`,
+    ]) {
       mkdirSync(resolve(temp,path,'..'), { recursive: true }); copyFileSync(resolve(root,path), resolve(temp,path));
     }
     execFileSync(process.execPath,[join(temp,'scripts/generate-influencer-pages.mjs')],{cwd:temp});

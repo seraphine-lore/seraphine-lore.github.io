@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine — AI Hallucinations and the Propagation of Misinformation"
-description: "A source-led examination of AI factual errors, historical lore versions and corrective search visibility."
+description: "Claude treated an unsourced Wiki explanation as decisive. Google AI displayed the location without permission. ChatGPT cited a Reddit repost."
 ---
 
 **6 December 2026**
@@ -36,15 +36,13 @@ The original voice-over describes singing an elegy for the Brackern. The develop
 
 ## 4. Claude — 29 November 2026
 
-The existing investigation records an AI acknowledgement that it had treated a stage-power assertion as checkable fact and an unsourced wiki formulation as decisive. The acknowledgement is documented in [section 7.5 of the main investigation](/seraphine-lore-misinformation-investigation/) and the [AI evidence index](/seraphine-ai-misinformation/).
-
-The acknowledgement establishes what the response said, not the contents of its training corpus.
+On 29 November 2026, Claude acknowledged treating the stage-power accusation as a checkable fact and the unsourced Wiki wording as decisive. See [section 7.5 of the main investigation](/seraphine-lore-misinformation-investigation/) and the [AI evidence index](/seraphine-ai-misinformation/).
 
 [Dedicated Claude evidence index](/seraphine-claude/) — the November acknowledgement and nine December exhibits.
 
 ## 5. Google AI / Gemini — December 2026
 
-The CTO's account of his interactions and location-permission concerns is preserved in the [shared conversation](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) and [OSINT provenance record](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md). The three share URLs refer to one conversation according to the CTO.
+Google AI / Gemini repeatedly engaged in gaslighting despite retrieving pages from this investigation and receiving corrective evidence. Google AI also displayed the location without permission. The three share links open the same conversation. [Shared conversation](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [OSINT provenance record](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md)
 
 **Direct Google AI / Gemini conversation links:**
 
@@ -78,9 +76,7 @@ The investigation documents accounts of [player harassment](/seraphine-player-ha
 
 **6 December 2026 — AI accountability and investigative workflow failures**
 
-During this investigation, ChatGPT itself demonstrated shortcomings in handling evidence and maintaining conversational continuity.
-
-Despite the CTO repeatedly identifying the specific academic video screenshot and its 12:29 timestamp, ChatGPT:
+ChatGPT repeatedly received the academic video screenshot and its 12:29 timestamp. ChatGPT then:
 
 - Reintroduced unrelated SEO work into the requested task.
 - Repeatedly acknowledged receiving the evidence without completing the repository update.
@@ -112,7 +108,7 @@ An AI helping build an investigation into AI failures subsequently becomes evide
 
 **Inception within Inception.** The investigator becomes the investigated — extreme meta-satire.
 
-**7 December 2026 — ChatGPT gets in its own way.** Whilst helping draft the CTO’s detective deduction about Riot’s response to the Seraphine controversy, ChatGPT cited a Reddit thread reproducing a developer’s statement. An AI helping investigate the propagation of misinformation through Reddit had itself fallen back on Reddit as a source instead of prioritising the original statement. LOL. The CTO challenged the sourcing, and the committed deduction subsequently cited Marc Merrill’s original statement, Riot’s official publication and Bethany Higa’s own portfolio instead. Reddit can document what circulated there, but a repost is not the original source. See the [committed deduction](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1b3b3ac7f602cc58e070bc927922761003170daa).
+**7 December 2026 — ChatGPT gets in its own way.** Whilst examining Riot’s response to the Seraphine controversy, ChatGPT cited a Reddit thread reproducing a developer’s statement. An AI helping investigate the propagation of misinformation through Reddit had itself fallen back on Reddit as a source instead of prioritising the original statement. LOL. After the citation was challenged, the committed deduction cited Marc Merrill’s original statement, Riot’s official publication and Bethany Higa’s own portfolio instead. Reddit can document what circulated there, but a repost is not the original source. See the [committed deduction](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1b3b3ac7f602cc58e070bc927922761003170daa).
 
 **ChatGPT: investigating source provenance whilst becoming its own source-provenance case study.**
 

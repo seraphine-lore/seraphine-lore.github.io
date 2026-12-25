@@ -11,9 +11,9 @@ On 6 December, ChatGPT repeatedly acknowledged the supplied evidence without com
 
 ## 6 December 2026 — evidence handling and accessibility
 
-The existing [AI hallucinations and accountability article](/seraphine-ai-hallucinations/) records the CTO's repeated identification of an academic video screenshot and its 12:29 timestamp. Instead of resolving the requested repository update, ChatGPT reintroduced unrelated SEO work and repeatedly acknowledged the evidence without completing the update.
+ChatGPT repeatedly received the [academic video screenshot and the 12:29 timestamp](/seraphine-ai-hallucinations/). Instead of resolving the requested repository update, ChatGPT reintroduced unrelated SEO work and repeatedly acknowledged the evidence without completing the update.
 
-The existing article preserves this acknowledgement from ChatGPT:
+ChatGPT acknowledged:
 
 > I repeatedly argued with you unnecessarily, misunderstood the scope of your request, brought unrelated SEO work back into the discussion and repeated explanations instead of completing the requested work.
 >
@@ -30,7 +30,7 @@ Repeatedly communicating the same instruction created an accessibility burden.
 
 ## 7 December 2026 — secondary sources and original statements
 
-The [existing account](/seraphine-ai-hallucinations/) also records that ChatGPT used a Reddit thread reproducing a developer statement while assisting with the CTO's deduction about Riot's response to the controversy. The CTO challenged that choice. The resulting [Git commit, 1b3b3ac](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1b3b3ac7f602cc58e070bc927922761003170daa), contains the revised passage and three direct sources.
+ChatGPT [cited a Reddit reproduction of a developer statement](/seraphine-ai-hallucinations/). After the citation was challenged, the correction in [Git commit, 1b3b3ac](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1b3b3ac7f602cc58e070bc927922761003170daa) cited three direct sources.
 
 | Before — recorded workflow | After — verified committed text |
 | --- | --- |

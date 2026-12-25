@@ -21,7 +21,7 @@
       "width": 709,
       "height": 1536,
       "sha256": "5dea76497923f37b030740d050e7b364cf848abdecf95216eb62578fb465d9d3",
-      "observation": "Discussion view showing two distinct deleted/removed comment placeholders, a surviving discussion of pre-Arcane Hextech, and the author’s reply."
+      "observation": "Discussion view showing two distinct deleted/removed comment placeholders, a surviving discussion of pre-Arcane Hextech, and the reply."
     },
     {
       "filename": "1000368320.png",
@@ -29,7 +29,7 @@
       "width": 709,
       "height": 1536,
       "sha256": "24003f66caf86f192884d078321a488faeda693a64a4f8b4c0bade7837597470",
-      "observation": "Overlapping view of the same discussion and the author’s reply; not an additional deletion."
+      "observation": "Overlapping view of the same discussion and the reply; not an additional deletion."
     },
     {
       "filename": "1000368324.png",
@@ -51,7 +51,7 @@
     "displayedReplyAge": "1m",
     "displayedReplyScore": 1,
     "authorEvidenceUrl": "https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/",
-    "observation": "The surviving discussion raises broader continuity questions. The two placeholders overlap earlier captures; they are not counted as new deletions. The author’s later response links the Brackern article. Neither the deletion timing relative to earlier evidence nor the reason is visible."
+    "observation": "The surviving discussion raises broader continuity questions. The two placeholders overlap earlier captures; they are not counted as new deletions. The later response links the Brackern article. Neither the deletion timing relative to earlier evidence nor the reason is visible."
   },
   "publicExhibits": [
     {

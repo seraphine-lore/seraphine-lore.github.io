@@ -2,14 +2,14 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine Made Me This Way — Song Meaning, Lyrics and Personal Resonance"
 h1: "Seraphine Made Me This Way"
-description: "Explore the meaning of Seraphine and Jasmine Clarke's 2020 song Made Me This Way, its themes of identity and emotional attachment, and the CTO's personal interpretation."
+description: "Seraphine and Jasmine Clarke’s Made Me This Way (2020) — identity, emotional attachment and the quoted comparison."
 ---
 
 ## Made Me This Way — release and credits
 
 *Made Me This Way* is a Seraphine and Jasmine Clarke single released on 16 October 2020. The [distributed recording](https://www.youtube.com/watch?v=F91ojw4de5U) credits Edward Kosuke Kasza, Jonathan Visger, Sophia Alexa and Chris Zane as composers and lyricists, with Riot Games as the recording rights holder. [Spotify's release listing](https://open.spotify.com/album/4dcvCbwzaHHB8lpU6oTPjj) independently records the release date and a running time of 2 minutes 48 seconds.
 
-The [2020 lyric-video upload](https://www.youtube.com/watch?v=wkFGt-66oeY) is the recording reference originally supplied by the CTO in the [personal similarities section of the likeness article](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation). It is retained alongside the distributed recording for continuity.
+The [2020 lyric-video upload](https://www.youtube.com/watch?v=wkFGt-66oeY) is linked in the [personal similarities section of the likeness article](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation).
 
 For the other recordings, see the [Seraphine songs and discography guide](/seraphine-songs/), including the [MORE SONG analysis](/seraphine-more/).
 
@@ -29,15 +29,13 @@ The English and Mandarin sections contribute to a portrayal of intimacy and emot
 
 For the complete words and credited songwriters, see the [JOOX song and lyrics listing](https://www.joox.com/my-en/single/qOdffPap75gpPhf8cbiKSg%3D%3D). The analysis above is original commentary rather than a replacement transcript.
 
-## The CTO's personal interpretation
+## Made Me This Way — the original comparison
 
-**“100% her to me.”** — Zero's personal description of the song's resonance with his wife and their relationship, 12 December 2026.
+**“100% her to me.”** — 12 December 2026.
 
-In his existing [Coincidence and independent creation passage](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation), the CTO describes hearing his wife express similar sentiments of affection, gratitude and personal growth in her own words. For him, the song's emotional attachment and the experience of being shaped by someone one loves are especially recognisable. He considers the song a remarkably fitting artistic expression of his experience of their relationship.
+The [original comparison](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation) connects the song with expressions of affection, gratitude and personal growth in a relationship.
 
-The comparison records what the music means to the CTO. His wife's own experiences and choices remain her own, and this section does not claim to speak on her behalf.
-
-A further personal parallel is the [Heartsong Seraphine](/seraphine-heartsong/) narrative, which he associates with her kindness and hope. These references can be meaningful without requiring a literal connection between a real person and a fictional character. The original article itself uses personal resemblance to illustrate why similarities alone do not establish creative appropriation.
+[Heartsong Seraphine](/seraphine-heartsong/) draws a parallel with kindness and hope. The original article itself uses personal resemblance to illustrate why similarities alone do not establish creative appropriation.
 
 ## Music as characterisation — distinct settings
 
@@ -48,7 +46,7 @@ A further personal parallel is the [Heartsong Seraphine](/seraphine-heartsong/) 
 | [Seraphine champion theme](/seraphine-champion-theme-song/) | Original Runeterra musical characterisation. |
 | [Seraphine audio](/seraphine-audio/) | Spoken dialogue and audio archive navigation. |
 | [Seraphine Heartsong](/seraphine-heartsong/) | Hope and compassion in the Hearts' Chorus setting. |
-| [Seraphine likeness comparison](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation) | The CTO's existing first-person personal comparison. |
+| [Seraphine likeness comparison](/seraphine-likeness-allegation/#finding-coincidence-and-independent-creation) | Original comparison. |
 
 ## SONG, childhood and safeguarding
 
@@ -74,4 +72,4 @@ Listen to the [distributed YouTube recording](https://www.youtube.com/watch?v=F9
 
 ## Ownership
 
-The song, lyrics and character belong to their respective rights holders. This independent article provides musical commentary and records the CTO's personal interpretation. It does not claim ownership of the original work.
+The song, lyrics and character belong to their respective rights holders. This independent article provides musical commentary. It does not claim ownership of the original work.

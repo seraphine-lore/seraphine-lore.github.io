@@ -24,9 +24,9 @@ test('Mid, APC and role guide preserve dated comparisons and distinct role advic
   for(const link of p.matchAll(/\]\(\/([a-z0-9-]+)\/\)/g))assert.ok(routes.has(link[1]),link[1]);
  }
 });
-test('abilities retain the original CTO deduction and current documented patch mechanics',()=>{
+test('abilities distinguish possible Brackern healing from documented patch mechanics',()=>{
  const s=read('src/pages/seraphine-abilities.md');
- for(const marker of ['CTO deduction:','Garen, petricite','40%','up to 75%','16%','160 health','11 seconds','160 / 140 / 120','25.19','26.14','26.18','missing-health multiplier','does not consume the prepared basic-spell Echo'])assert.ok(s.includes(marker),marker);
+ for(const marker of ['could plausibly provide relief or healing to the Brackern consciousnesses','Garen, petricite','40%','up to 75%','16%','160 health','11 seconds','160 / 140 / 120','25.19','26.14','26.18','missing-health multiplier','does not consume the prepared basic-spell Echo'])assert.ok(s.includes(marker),marker);
 });
 test('music catalogue retains release chronology, performer credits and original testimony',()=>{
  const s=read('src/pages/seraphine-songs.md');

@@ -72,7 +72,7 @@ A summary that treats these changes solely as a reduction in her knowledge misse
 
 Riot's [April 2022 champion roadmap](https://www.leagueoflegends.com/en-us/news/dev/champion-roadmap-april-2022/) explored retaining elements of the original crystal narrative. Its [March 2023 development article](https://www.leagueoflegends.com/en-gb/news/dev/dev-searching-for-skarner-s-sting/) subsequently described a new direction informed by player surveys, thematic and gameplay findings.
 
-The 2024 rework replaced the original crystal-based Brackern story with a different narrative set in Ixtal. It did not publish a conclusion in which the original trapped Brackern were rescued. The [historical retcon analysis](/seraphine-skarner-brackern-retcon/) examines that unrealised story, the documented product decisions and the investigation's interpretation of the surrounding controversy.
+The 2024 rework replaced the original crystal-based Brackern story with a different narrative set in Ixtal. It did not publish a conclusion in which the original trapped Brackern were rescued. The [historical retcon analysis](/seraphine-skarner-brackern-retcon/) compares the 2024 rework with the original storyline and the documented product decisions.
 
 ## Misinformation: repeated claims are not independent evidence
 

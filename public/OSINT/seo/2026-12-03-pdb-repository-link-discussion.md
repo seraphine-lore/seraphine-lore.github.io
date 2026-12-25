@@ -2,7 +2,7 @@
 
 - Evidence submitted: 3 December 2026.
 - Screenshot clock: 19:57 (date and time zone not visible in the screenshot).
-- Source: user-supplied screenshot of a Personality Database reply thread.
+- Source: screenshot of a Personality Database reply thread.
 - Repository URL shown: https://github.com/seraphine-lore/seraphine-lore.github.io
 
 ## Observations

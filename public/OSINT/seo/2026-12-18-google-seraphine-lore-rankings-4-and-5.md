@@ -2,15 +2,15 @@
 
 **Capture date:** 18 December 2026  
 **Device time:** 00:33  
-**Search query:** `Seraphine lore` (recorded by the CTO)  
+**Search query:** `Seraphine lore` (session log)  
 **Context:** Five calendar days after [v1.0.0, the official public release](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v1.0.0) on 13 December 2026.
 
-| Position recorded by the CTO | Page |
+| Recorded position | Page |
 | --- | --- |
 | **#4** | [Seraphine Lore Misinformation Investigation](/seraphine-lore-misinformation-investigation/) |
 | **#5** | [Seraphine League of Legends — Original Lore, Controversy & Misinformation](/seraphine-league-of-legends/) |
 
-The screenshot shows two consecutive results from seraphine-lore.github.io, below the Reddit result group and above the beginning of the League of Legends Wiki result. The first entry displays the website hostname; the second displays GitHub with the same hostname. The legacy blackletter S favicon remains visible in the capture. The query and numerical positions are recorded from the CTO's accompanying statement, as the search bar and earlier positions are outside the frame. This is a single search-session observation, not a Search Console average.
+The screenshot shows two consecutive results from seraphine-lore.github.io, below the Reddit result group and above the beginning of the League of Legends Wiki result. The first entry displays the website hostname; the second displays GitHub with the same hostname. The legacy blackletter S favicon remains visible in the capture. The session log supplies the query and positions. The crop excludes the search bar and preceding results. This is a single search-session observation, not a Search Console average.
 
 ## Screenshot provenance
 

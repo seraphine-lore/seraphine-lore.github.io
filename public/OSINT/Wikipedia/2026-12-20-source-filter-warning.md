@@ -15,9 +15,9 @@
 
 The screenshot displays “Error, edit not published.” It states that an automated filter detected references to a blogging or web-hosting platform, explains the restrictions on self-published sources, warns against self-promotion and offers another publish attempt after checking the source. It also links to Wikipedia's source guidance and error-reporting process.
 
-## Investigator's account and findings
+## Correction and source-filter warning
 
-The investigator was attempting to correct the Seraphine article's factual errors, add positive international reception and restore historical Riot lore. The capture records non-publication of the combined edit at that moment, not a final decision on its individual references. The specific triggering URL and subsequent publication result are not visible.
+The proposed edit sought to correct the Seraphine article's factual errors, add positive international reception and restore historical Riot lore. The capture records non-publication of the combined edit at that moment, not a final decision on its individual references. The specific triggering URL and subsequent publication result are not visible.
 
 ## Source comparison
 

@@ -39,11 +39,11 @@ Heartsong has its own audio set in the [League Wiki audio archive](https://wiki.
 
 See the [Seraphine audio reference](/seraphine-audio/) and [audio trivia and Wiki contributions](/seraphine-audio-trivia/) for context and source links. Audio sets should be cited by skin and interaction rather than conflating them with the original champion's voice-over.
 
-## Personal resonance — the CTO's account
+## Kindness and hope
 
-In the [existing personal similarities section](/seraphine-likeness-allegation/#finding-meta-satire-nightmaresong-2026), the CTO describes a parallel between the skin's emphasis on kindness and hope and the qualities he admires in his wife. That comparison concerns her values as he experiences them in their relationship.
+The [original comparison](/seraphine-likeness-allegation/#finding-meta-satire-nightmaresong-2026) connects Heartsong Seraphine’s kindness and hope with those same qualities in a loved one.
 
-See also the [Made Me This Way song analysis and personal interpretation](/seraphine-made-me-this-way/).
+See also the [Made Me This Way recording and original comparison](/seraphine-made-me-this-way/).
 
 ## SONG, childhood and safeguarding
 
