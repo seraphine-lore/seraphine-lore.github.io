@@ -6,6 +6,9 @@ description: "263,300 VIEWS. 14,000 LIKES. Compare @deicideares’s 22 October 2
 name: "Ares (@deicideares)"
 evidenceKind: "social-commentary"
 breadcrumbLabel: "Ares (@deicideares)"
+featuredImage:
+  src: "/OSINT/seo/seraphine-deicideares-profile.webp"
+  alt: "Ares (@deicideares) wearing headphones and a blue jersey"
 ---
 
 **263,300 VIEWS. 14,000 LIKES. 545 REPOSTS. 87 REPLIES. 866 BOOKMARKS.**

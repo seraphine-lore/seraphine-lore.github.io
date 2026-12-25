@@ -247,6 +247,13 @@
       "sha256": "df0825a0403e959ae7be0719b4ca29807cc2ea725deeead98c9ce2aae49eb5cb",
       "sourceSha256": "df0825a0403e959ae7be0719b4ca29807cc2ea725deeead98c9ce2aae49eb5cb",
       "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/seo/seraphine-deicideares-profile.webp",
+      "originalFilename": "image(1).webp",
+      "sha256": "dc6b296af23fda4725a63717a34512af6d40a0523234d1c3ed4311e1362f5a78",
+      "sourceSha256": "dc6b296af23fda4725a63717a34512af6d40a0523234d1c3ed4311e1362f5a78",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
     }
   ]
 }

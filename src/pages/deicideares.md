@@ -4,6 +4,9 @@ title: "Ares (@deicideares) — Esports Influencer & Seraphine Lore"
 h1: "Ares (@deicideares) — influencer profile and Seraphine investigation"
 description: "Esports influencer @deicideares: old-lore claim drew 263.3K views; five-source offer drew 31. Evidence, audience influence and player harassment."
 creator: "Ares (@deicideares)"
+featuredImage:
+  src: "/OSINT/seo/seraphine-deicideares-profile.webp"
+  alt: "Ares (@deicideares) wearing headphones and a blue jersey"
 ---
 
 ## Public career and channel background

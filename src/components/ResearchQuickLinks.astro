@@ -141,10 +141,10 @@ const footerGroups = footerGroupOrder.map(id => researchGroups.find(group => gro
     box-sizing: border-box;
     font-weight: 600;
     justify-content: center;
-    display: block;
   }
   .research-quick-links a.research-horror-link:hover { background: #a32a38; color: #fff; }
   .research-quick-links a.research-horror-link:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .research-quick-links--header :global(.creator-navigation > ul) { list-style: none; padding-inline-start: 0; }
   .research-priority-list { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .6rem; padding: 0; margin: 0; width: 100%; }
   .research-priority-list li { display: flex; min-width: 0; max-width: 100%; }
   .research-priority-list a {
