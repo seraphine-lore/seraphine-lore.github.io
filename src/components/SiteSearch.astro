@@ -85,9 +85,17 @@ const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
         current = rankEntries(entries, query);
         limit = 8;
         render();
+        root.dispatchEvent(new CustomEvent('site-search-results', {
+          bubbles: true,
+          detail: {outcome: current.length ? 'results' : 'empty', resultCount: current.length}
+        }));
       } catch {
         if (id !== request) return;
         status.textContent = 'Search could not load. Submit again to retry.';
+        root.dispatchEvent(new CustomEvent('site-search-results', {
+          bubbles: true,
+          detail: {outcome: 'error', resultCount: 0}
+        }));
       }
     };
     input.addEventListener('input', () => {

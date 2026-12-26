@@ -26,11 +26,11 @@
       mp.__SV = 1.2;
     }
 
-    // Anonymous audience measurement only; no user identification or replay.
+    // Anonymous replay is enabled with text and input masking.
     mp.init('3a1be5732147a8fe89f39dac0cf7d45a', {
       api_host: 'https://api-eu.mixpanel.com',
       app_host: 'https://eu.mixpanel.com',
-      track_pageview: true,
+      track_pageview: false,
       autocapture: {
         pageview: 'url-with-path',
         click: true,
@@ -44,18 +44,16 @@
         block_selectors: ['form', 'input', 'textarea', 'select', '[contenteditable]', '[role="search"]', '.research-search', '.search-results', '.mp-no-track', '.mp-sensitive'],
         block_attrs: ['href', 'name', 'title', 'aria-label', 'aria-labelledby', 'aria-describedby']
       },
-      consent_mode: 'exempt',
-      consent_exempt_allowlist: {
-        events: ['Internal Link Clicked'],
-        properties: [
-          'source_path', 'destination_path', 'link_type', 'destination_anchor',
-          '$pageX', '$pageY', '$viewportWidth', '$viewportHeight'
-        ]
-      },
-      disable_persistence: true,
+      consent_mode: 'no_consent_required',
+      disable_persistence: false,
       ip: false,
       batch_requests: false,
-      record_sessions_percent: 0,
+      record_sessions_percent: 100,
+      record_mask_all_text: true,
+      record_mask_all_inputs: true,
+      record_block_selector: 'img, video, iframe',
+      record_console: false,
+      record_network: false,
       record_heatmap_data: false,
       flags: false,
       remote_settings_mode: 'disabled',
@@ -68,7 +66,7 @@
     });
 
     // Delegation also covers links inserted by the research search.
-    function trackInternalLink(event) {
+    function trackLink(event) {
       if (!event.isTrusted || (event.type === 'auxclick' && event.button !== 1) ||
           (event.type === 'click' && event.button !== 0)) return;
       const link = event.target?.closest?.('a[href]');
@@ -76,8 +74,14 @@
       let destination;
       try { destination = new URL(link.getAttribute('href'), document.baseURI); }
       catch { return; }
-      if (destination.origin !== window.location.origin ||
-          destination.protocol !== 'https:') return;
+      if (destination.protocol !== 'https:') return;
+      if (destination.origin !== window.location.origin) {
+        window.mixpanel.track('External Link Clicked', {
+          source_path: window.location.pathname,
+          destination_host: destination.hostname
+        }, {transport: 'sendBeacon', send_immediately: true});
+        return;
+      }
       const samePageAnchor = destination.pathname === window.location.pathname && Boolean(destination.hash);
       const properties = {
         source_path: window.location.pathname,
@@ -96,8 +100,68 @@
         transport: 'sendBeacon', send_immediately: true
       });
     }
-    document.addEventListener('click', trackInternalLink, {capture: true, passive: true});
-    document.addEventListener('auxclick', trackInternalLink, {capture: true, passive: true});
+
+    function componentFor(element) {
+      if (element.closest('[data-site-search]')) return 'site_search';
+      if (element.closest('[data-locale-control]')) return 'language_selector';
+      if (element.closest('[data-home-soundtrack]')) return 'soundtrack';
+      if (element.closest('#biography-revision-viewer')) return 'biography_revision';
+      if (element.closest('#influencer-evidence-matrix')) return 'evidence_matrix';
+      if (element.closest('details')) return 'disclosure';
+      return 'page_control';
+    }
+
+    function trackInteraction(interactionType, component) {
+      window.mixpanel.track('UI Interaction', {
+        source_path: window.location.pathname,
+        interaction_type: interactionType,
+        component
+      });
+    }
+
+    document.addEventListener('click', event => {
+      const link = event.target?.closest?.('a[href]');
+      if (link) {
+        trackLink(event);
+        return;
+      }
+      if (!event.isTrusted || event.button !== 0) return;
+      const button = event.target?.closest?.('button, [role="button"]');
+      if (button) trackInteraction('button_click', componentFor(button));
+    }, {capture: true, passive: true});
+    document.addEventListener('auxclick', trackLink, {capture: true, passive: true});
+    document.addEventListener('change', event => {
+      if (!event.isTrusted) return;
+      const control = event.target?.closest?.('select, input[type="checkbox"], input[type="radio"], input[type="range"]');
+      if (control) trackInteraction('control_change', componentFor(control));
+    }, {capture: true, passive: true});
+    document.addEventListener('submit', event => {
+      if (!event.isTrusted) return;
+      const form = event.target?.closest?.('form');
+      if (form) trackInteraction(form.matches('[role="search"]') ? 'search_submit' : 'form_submit',
+        componentFor(form));
+    }, {capture: true, passive: true});
+    document.addEventListener('toggle', event => {
+      if (!event.isTrusted || !event.target?.matches?.('details')) return;
+      trackInteraction(event.target.open ? 'disclosure_open' : 'disclosure_close', componentFor(event.target));
+    }, {capture: true, passive: true});
+    for (const mediaEvent of ['play', 'pause', 'ended']) {
+      document.addEventListener(mediaEvent, event => {
+        if (!event.isTrusted || !event.target?.matches?.('audio, video')) return;
+        trackInteraction('media_' + mediaEvent, componentFor(event.target));
+      }, {capture: true, passive: true});
+    }
+    document.addEventListener('site-search-results', event => {
+      const root = event.target?.closest?.('[data-site-search]');
+      const {outcome, resultCount} = event.detail ?? {};
+      if (!root || !['results', 'empty', 'error'].includes(outcome) ||
+          !Number.isInteger(resultCount) || resultCount < 0) return;
+      window.mixpanel.track('Research Search Completed', {
+        source_path: window.location.pathname,
+        search_outcome: outcome,
+        result_count: resultCount
+      });
+    });
 
     const tag = document.createElement('script');
     tag.async = true;

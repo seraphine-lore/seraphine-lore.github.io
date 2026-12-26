@@ -4,12 +4,13 @@
         window.__seraphineClarityLoaded ||
         navigator.globalPrivacyControl === true ||
         navigator.doNotTrack === '1' ||
-        window.location.search ||
-        window.location.hash) return;
+        navigator.doNotTrack === 'yes' ||
+        window.location.search) return;
 
     window.__seraphineClarityLoaded = true;
-    // Mask document content and descendants before loading the vendor SDK.
-    document.documentElement.setAttribute('data-clarity-mask', 'true');
+    document.querySelectorAll('input, textarea, select, [contenteditable="true"]').forEach(element => {
+      element.setAttribute('data-clarity-mask', 'true');
+    });
 
     window.clarity = window.clarity || function () {
       (window.clarity.q = window.clarity.q || []).push(arguments);
@@ -18,6 +19,42 @@
       ad_Storage: 'denied',
       analytics_Storage: 'denied'
     });
+
+    function trackEvent(name) {
+      window.clarity('event', name);
+    }
+
+    document.addEventListener('site-search-results', event => {
+      const outcome = event.detail?.outcome;
+      if (outcome === 'results') trackEvent('research_search_results');
+      else if (outcome === 'empty') trackEvent('research_search_no_results');
+      else if (outcome === 'error') trackEvent('research_search_error');
+    });
+    document.addEventListener('change', event => {
+      if (!event.isTrusted) return;
+      const control = event.target;
+      if (control?.matches?.('#revision-selector')) trackEvent('biography_revision_changed');
+      else if (control?.matches?.('[data-matrix-creator], [data-matrix-finding]')) {
+        trackEvent('evidence_matrix_filter_changed');
+      }
+    }, {capture: true});
+    document.addEventListener('click', event => {
+      if (event.isTrusted && event.target?.closest?.('[data-locale-control] a[data-choice], [data-locale-suggestion]')) {
+        trackEvent('language_selected');
+      }
+    }, {capture: true});
+    document.addEventListener('toggle', event => {
+      if (event.isTrusted && event.target?.matches?.('details')) {
+        trackEvent(event.target.open ? 'disclosure_opened' : 'disclosure_closed');
+      }
+    }, {capture: true});
+    for (const mediaEvent of ['play', 'pause']) {
+      document.addEventListener(mediaEvent, event => {
+        if (event.isTrusted && event.target?.matches?.('[data-soundtrack-audio]')) {
+          trackEvent('soundtrack_' + mediaEvent);
+        }
+      }, {capture: true});
+    }
 
     const tag = document.createElement('script');
     tag.async = true;

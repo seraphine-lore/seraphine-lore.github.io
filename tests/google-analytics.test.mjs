@@ -32,7 +32,7 @@ test('all eleven document layouts include one shared analytics component', () =>
   }
 });
 
-test('GA4 loads asynchronously once, with storage denied and no advertising signals', () => {
+test('GA4 loads asynchronously once, with analytics storage granted and advertising denied', () => {
   const s = simulate();
   s.run(); s.run();
   assert.equal(s.appended.length, 1);
@@ -40,7 +40,10 @@ test('GA4 loads asynchronously once, with storage denied and no advertising sign
   assert.equal(s.appended[0].async, true);
   const commands = s.window.dataLayer.map(entry => Array.from(entry));
   assert.equal(commands[0][0], 'consent');
-  for (const value of Object.values(commands[0][2])) assert.equal(value, 'denied');
+  assert.equal(commands[0][2].analytics_storage, 'granted');
+  assert.equal(commands[0][2].ad_storage, 'denied');
+  assert.equal(commands[0][2].ad_user_data, 'denied');
+  assert.equal(commands[0][2].ad_personalization, 'denied');
   const config = commands.find(entry => entry[0] === 'config');
   assert.equal(config[1], 'G-YV1HZW885M');
   assert.equal(config[2].allow_google_signals, false);
