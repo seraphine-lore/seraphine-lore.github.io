@@ -24,7 +24,11 @@ test('seven influencer profiles retain discoverable evidence links and specific 
     assert.ok(desc.length <= 160, slug);
     assert.match(title, /\binfluencer\b/i, slug);
     assert.match(desc, /\binfluencer\b/i, slug);
-    assert.match(page, /^h1: .*influencer profile/m, slug);
+    if (slug === 'deicideares') {
+      assert.match(page, /^h1: "Ares \(@deicideares\) — .+ views for the claim, .+ for the offer of sources"$/m, slug);
+    } else {
+      assert.match(page, /^h1: .*influencer profile/m, slug);
+    }
     const rows = videos.filter(v => v.creatorSlugs.includes(slug) || (slug === 'craisze' && v.creator === 'Craisze'));
     for (const v of rows) {
       assert.ok(page.includes('(/' + v.slug + '/)'), v.slug);

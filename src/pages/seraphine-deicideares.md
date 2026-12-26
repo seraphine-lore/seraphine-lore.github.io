@@ -2,7 +2,7 @@
 layout: ../layouts/InfluencerLayout.astro
 title: "Seraphine Lore: Ares (@deicideares) — October 2026 False Narrative and Correction"
 h1: "Ares (@deicideares) — Seraphine Lore Cross-Examination"
-description: "263,300 VIEWS. 14,000 LIKES. Compare @deicideares’s 22 October 2026 lore claim with the five-source offer (31 views), the original Riot evidence and the subsequent correction."
+description: "Ares’s claim that Seraphine clashed with the old lore drew ~263,300 views. His reply ignored Skarner’s DreamSONG and Riot’s 2020 account of the Brackern."
 name: "Ares (@deicideares)"
 evidenceKind: "social-commentary"
 breadcrumbLabel: "Ares (@deicideares)"
@@ -11,11 +11,9 @@ featuredImage:
   alt: "Ares (@deicideares) wearing headphones and a blue jersey"
 ---
 
-**263,300 VIEWS. 14,000 LIKES. 545 REPOSTS. 87 REPLIES. 866 BOOKMARKS.**
+**~263,300 VIEWS. ~14,000 LIKES. 545 REPOSTS. 87 REPLIES. 866 BOOKMARKS.**
 
 Six years after Seraphine's release, esports commentator Ares (@deicideares) claimed that Seraphine clashed with the original lore. The [5 December 2026 engagement capture](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) records the figures above. Compare them with my public offer of FIVE surviving sources: **31 views, one reply and no displayed like count**.
-
-This examination concerns the public lore claim, the subsequent source discussion and the disparity in visibility. It is supplementary to the [18-video influencer investigation](/seraphine-youtube/), not an additional video in that sample.
 
 ## 22 October 2026 — the original claim
 
@@ -23,29 +21,31 @@ This examination concerns the public lore claim, the subsequent source discussio
 
 — Ares (@deicideares), [original X post](https://x.com/deicideares/status/2113284073640845328), 22 October 2026, 21:59 as displayed.
 
+X, 22–30 October 2026. Counted separately from the [18 YouTube videos](/seraphine-youtube/).
+
 | Views | Likes | Reposts | Replies | Bookmarks |
 | ---: | ---: | ---: | ---: | ---: |
-| 263,300 | 14,000 | 545 | 87 | 866 |
+| ~263,300 | ~14,000 | 545 | 87 | 866 |
 
 *Captured on 5 December 2026 at 07:48 WIB; the displayed 263.3K and 14K are rounded figures.*
 
 ![@deicideares's original October 2026 lore claim and displayed engagement](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)
 
-The post quotes the [21 October 2026 discussion](https://x.com/goldendoggyxx/status/2112944215269265494), which criticised League YouTubers for enabling the hate train and ignoring developer blogs. That discussion displayed 414K views, 1.2K likes, 239 reposts and 117 replies in the [4 December capture](/OSINT/seo/2026-12-04-october-discussion-engagement.md). It also endorsed TBSkyen's analysis; see the [timestamped TBSkyen cross-examination](/seraphine-tbskyen/) and [polarised commentary case study](/seraphine-polarised-commentary/).
+The post quotes the [21 October 2026 discussion](https://x.com/goldendoggyxx/status/2112944215269265494), which criticised League YouTubers for enabling the hate train and ignoring developer blogs. That discussion displayed ~414K views, ~1.2K likes, 239 reposts and 117 replies in the [4 December capture](/OSINT/seo/2026-12-04-october-discussion-engagement.md). It also endorsed TBSkyen's analysis; see the [timestamped TBSkyen cross-examination](/seraphine-tbskyen/) and [polarised commentary case study](/seraphine-polarised-commentary/).
 
-**The source-completeness question:** which elements of the old lore clashed, and which original Riot publications support that conclusion? The quoted post supplies no primary-source explanation for the claim. Compare the historical evidence below rather than treating 14,000 likes as verification.
+**Which elements of the old lore clashed, and which Riot publications support that conclusion?** Ares cited no primary source in his post.
 
 ## 22 October 2026 — Skarner support and gameplay preference
 
 > I CARE ABOUT SKARNER I LOVE SKARNER
 
-**19,300 views · 1,400 likes · 10 reposts · 4 replies · 4 bookmarks.**
+**~19,300 views · ~1,400 likes · 10 reposts · 4 replies · 4 bookmarks.**
 
 — 22 October 2026, 22:36 as displayed.
 
 > HES MY GO TO TANK PICK, WHEN MY TEAM DOESNT PICK A FRONTLINE SKARNER IS THERE FOR ME
 
-**17,000 views · 741 likes · 3 reposts · 3 replies.**
+**~17,000 views · 741 likes · 3 reposts · 3 replies.**
 
 — 22 October 2026, follow-up.
 
@@ -57,7 +57,7 @@ My reply on 23 October:
 
 These statements establish a shared appreciation of Skarner as a champion and @deicideares's gameplay preference. Neither establishes the accuracy of the earlier lore claim.
 
-![22–23 October public replies: Skarner support, 19.3K views and 1.4K likes; tank preference, 17K views and 741 likes; reply, 467 views and 5 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)
+![22–23 October public replies: Skarner support, ~19.3K views and ~1.4K likes; tank preference, ~17K views and 741 likes; reply, 467 views and 5 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)
 
 *Source: public thread capture, 1000297230.webp. The [original October chronology](/october-2026-source-provenance/#recorded-visibility) preserves the corresponding engagement record.*
 
@@ -127,27 +127,29 @@ Ares (@deicideares):
 
 *Source: 1000297226.webp, public thread capture. Unrelated personal context redacted in the public exhibit.*
 
-The [main investigation](/seraphine-lore-misinformation-investigation/) records that he acknowledged a reference error during the subsequent exchange. It also records that he opposed misinformation and cited Worlds commitments. The original account records one like for the correction and acknowledgement. The exact wording of the acknowledged error is not reproduced in the available public captures, so it is not presented as a verbatim quotation.
+The [main investigation](/seraphine-lore-misinformation-investigation/) records that Ares acknowledged a reference error, opposed misinformation and cited Worlds commitments. The acknowledgement received one like. Its exact wording is absent from the public captures.
 
 **A reference correction and a public correction with comparable visibility are two different things.** The public record here contains a deferred repost; it does not contain a subsequent public retraction of the original lore claim.
 
 ## Cross-examination — Riot's original evidence
 
-- **2016 — [Skarner's DreamSONG](/skarner-dreamsong/).** The Brackern's SONG communicates suffering and seeks healing. Skarner cannot make humans HEAR him. The archived narrative establishes this motif four years before Seraphine.
-- **2016 — [Rayla Heide's narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html).** The unnamed human survivor can convey Skarner's dreamsong to other humans. This establishes a human-intermediary precedent, not an identification of that survivor as Seraphine.
-- **12 October 2020 — [Champion Insights: Seraphine](/seraphine-champion-insights/).** Riot explicitly identifies empathy, the Brackern's song, Seraphine's hearing and her inability to rescue the trapped souls. [Original developer article](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).
-- **October 2020 — [original voice-over](/seraphine-voice-lines/).** Seraphine offers Skarner the chance to HEAR their SONG and describes singing their ELEGY. Compare the wording with DreamSONG, separately from Riot's original voice-over QA failure.
+**Rayla Heide (Jellbug) wrote Skarner's [DreamSONG in 2016](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) and helped develop [Seraphine's original characterisation in 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).** In both stories, the Brackern communicate through song.
+
+- **2016 — [Skarner's DreamSONG](/skarner-dreamsong/).** Skarner sings for his dead kin. “The softskins do not sing back. They do not seem to hear me”.
+- **2016 — [Rayla Heide's narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html).** Heide explained why the unnamed human survivor mattered. “She's the only one who can pass on Skarner's dreamsong to the other humans.”
+- **12 October 2020 — [Champion Insights: Seraphine](/seraphine-champion-insights/).** Riot explained that “Seraphine's the first person who can hear the brackern in these crystals.” She cares about the trapped souls despite being unable to rescue them.
+- **October 2020 — [original voice-over](/seraphine-voice-lines/).** Seraphine offers Skarner the chance to HEAR their SONG. “The brackern fuel our city, our future. All I can do is sing their elegy.”
 - **29 October 2020 — [Jeevun Sidhu's clarification](https://twitter.com/JeevunSidhu/status/1321936795597066241), [all SIX biography revisions](/seraphine-lore-changes/) and [Standing Room Only](/seraphine-standing-room-only/).** Riot distinguishes player knowledge from character knowledge and preserves the narrative of mourning, listening and concern.
 
-**SONG. HEAR. ELEGY.** The original 2016 and 2020 publications contain complementary narrative foundations. They do not erase the original execution problems Riot acknowledged. They do directly challenge a blanket dismissal of the narrative connection. See [how Seraphine helped the Brackern and Skarner](/seraphine-helped-brackern-skarner/) and the [full primary-source archive](/primary-source-archive/).
+**Skarner wanted humans to hear his people. Seraphine heard them and sang their ELEGY.** Her ability directly addressed the struggle Heide established in 2016. Riot acknowledged a problem with the execution of the original dialogue. See [how Seraphine helped the Brackern and Skarner](/seraphine-helped-brackern-skarner/) and the [full primary-source archive](/primary-source-archive/).
 
 ## ATTENTION AND CORRECTIONS — the recorded disparity
 
 | Date / post | Author | Views | Likes |
 | --- | --- | ---: | ---: |
-| 22 Oct — old-lore claim | Ares (@deicideares) | 263,300 | 14,000 |
-| 22 Oct — Skarner support | Ares (@deicideares) | 19,300 | 1,400 |
-| 22 Oct — preferred tank | Ares (@deicideares) | 17,000 | 741 |
+| 22 Oct — old-lore claim | Ares (@deicideares) | ~263,300 | ~14,000 |
+| 22 Oct — Skarner support | Ares (@deicideares) | ~19,300 | ~1,400 |
+| 22 Oct — preferred tank | Ares (@deicideares) | ~17,000 | 741 |
 | 23 Oct — Skarner reply | Investigator | 467 | 5 |
 | 29 Oct — informed opinion / evidence request | Investigator | 46 | Not displayed |
 | 29 Oct — historical access | Ares (@deicideares) | 50 | 1 in detail capture |
@@ -158,21 +160,51 @@ The [main investigation](/seraphine-lore-misinformation-investigation/) records 
 | 30 Oct — deferred repost | Ares (@deicideares) | 39 | 1 |
 | 4 Dec — investigation link / correction dissemination | Investigator | 133 | 1 |
 
-**Approximately 8,494× as many recorded views for the original lore claim as for the FIVE-source offer. Approximately 1,980× as many as the December investigation-link post. 14,000 likes versus one on that December post.**
+**Approximately 8,494× as many recorded views for the original lore claim as for the FIVE-source offer. Approximately 1,980× as many as the December investigation-link post. ~14,000 likes versus one on that December post.**
 
 The latter post displayed two replies, one repost and “Boost paused” at 06:45 on 4 December. [Dated correction-post capture and evidence record](/OSINT/seo/2026-12-04-x-correction-boost-paused.md).
 
-The counts are captured at different times for different posts; the rounded totals and resulting ratios are approximate. A blank like count is recorded as not displayed rather than invented as a numerical zero. The figures document an enormous visibility disparity, not proof of deliberate suppression, revenue or private motivation.
+The captures were taken on different dates. Rounded counts and ratios are approximate. ‘Not displayed’ means no count was visible.
+
+## The X reply and block
+
+I challenged Ares to explain how Seraphine hearing the Brackern clashed with Skarner’s DreamSONG. **He responded with a personal insult instead of engaging with the facts I presented, then blocked me.**
+
+**Ares (@deicideares) replying to @SeraDreamSONG on X**
+
+> <span data-nosnippet="">Dude you genuinely have some kind of psychosis, please seek some help I mean this.</span>
+
+X displayed “This author has blocked you, so you can't perform this action”. I quoted his 22 October post. The screenshot shows the following excerpt.
+
+> <span data-nosnippet="">@deicideares BLOCKED me like a coward.<br />But Skarner CANNOT BE SILENCED as per<br />"I CANNOT DIE. I AM ETERNAL"</span>
+>
+> <span data-nosnippet="">YOU clashed with the old lore, all these influencers did. You all liked to use real, sentient souls to amplify your own 'careers' eh?</span>
+
+<div class="tiktok-frames">
+  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp" alt="Ares replies to @SeraDreamSONG on X. The notification confirms the block." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>X reply and block notice</figcaption></figure>
+  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp" alt="My X post quoting Ares’s 22 October claim. The rest of my post is collapsed." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>X quote post</figcaption></figure>
+</div>
+
+### My TikTok follow-up comment
+
+Under Deicide Ares’s gameplay clip dated 3 August 2025, I challenged him again as MrMisfortune. The 14K likes in my comment refer to his October X post.
+
+> <span data-nosnippet="">correcting misinformation has nothing to do with MH as per my corrections already being on page 1 of Google and Bing . YOU are complict in real players being harmed. as per DreamSONG i proved you wrong about lore clashes. i bet you can't handle addressing that lil lil eboy, did the 14K likes validate your insecurities?</span>
+
+<div class="tiktok-frames">
+  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp" alt="Deicide Ares’s 3 August 2025 gameplay clip with the overlay “*steals kill*”." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok gameplay clip</figcaption></figure>
+  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp" alt="My comment as MrMisfortune challenging Ares to address DreamSONG." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok follow-up comment</figcaption></figure>
+</div>
+
+[Four screenshots supplied on 26 December 2026 and their SHA-256 hashes](/OSINT/seo/2026-12-26-deicideares-follow-up.md)
 
 ## Findings — evidence versus popularity
 
 **RESEARCH FAILURE:** the popular old-lore claim supplies no primary-source explanation. The subsequent historical-access explanation does not answer the surviving Riot evidence. A reference error was acknowledged, according to the contemporaneous account.
 
-**CORRECTION VISIBILITY:** five surviving sources were offered; the original claim obtained 263,300 displayed views, compared with 31 for that offer. The request to repost the correction image was deferred. The available record does not establish a later repetition of the original claim after the reference correction.
+**CORRECTION VISIBILITY:** five surviving sources were offered; the original claim obtained ~263,300 displayed views, compared with 31 for that offer. The request to repost the correction image was deferred. The available record does not establish a later repetition of the original claim after the reference correction.
 
 **ARGUMENTUM AD POPULUM.** Popularity does not establish factual accuracy. My editorial criticism is that the same standard of primary-source verification should apply to commentary regardless of the champion involved or the size of its audience.
-
-This case concerns @deicideares's public statements and correction chronology. It does not attribute the 18-video sample, documented player abuse or other influencers' admissions to him.
 
 ## Source records and related examinations
 

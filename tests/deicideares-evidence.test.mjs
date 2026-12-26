@@ -9,10 +9,11 @@ const route = '/seraphine-deicideares/';
 test('Ares (@deicideares) is a separate social-media examination with dated engagement evidence', () => {
   const page = read('src/pages/seraphine-deicideares.md');
   assert.match(page, /evidenceKind: "social-commentary"/);
-  for (const value of ['18-video sample']) assert.ok(page.includes(value), value);
+  assert.ok(page.includes('Counted separately from the [18 YouTube videos](/seraphine-youtube/)'));
   assert.ok(page.includes('Some people genuinely have no idea how much she clashed with the old lore it’s insane.'));
   assert.ok(page.includes('I do however have the 5 sources of evidence which is still available'));
-  assert.ok(page.includes('not displayed'));
+  assert.match(page, /\| Not displayed \|/);
+  assert.ok(page.includes('‘Not displayed’ means no count was visible.'));
   assert.ok(page.includes('/OSINT/seo/2026-12-17-deicideares-public-exchange.md'));
   assert.equal(JSON.parse(read('src/data/videos.json')).length, 18);
 });
@@ -52,5 +53,27 @@ test('public exhibits preserve verified screenshot bytes and the original claim 
     assert.equal(createHash('sha256').update(bytes).digest('hex'), sha, name);
     assert.ok(page.includes('/OSINT/seo/' + name), name);
     assert.ok(register.includes(sha), name);
+  }
+});
+
+test('Ares follow-up links the X exchange and TikTok comment to the four archived originals', () => {
+  const page = read('src/pages/seraphine-deicideares.md');
+  const record = 'OSINT/seo/2026-12-26-deicideares-follow-up.md';
+  const register = read('public/' + record);
+  const { files } = JSON.parse(read('public/OSINT/image-register.json'));
+  for (const file of ['src/pages/deicideares.md', 'src/pages/seraphine-deicideares.md', 'README.md']) {
+    assert.ok(read(file).includes(record), file);
+  }
+  for (const label of ['x-reply-and-block', 'x-quote-post', 'tiktok-gameplay', 'tiktok-comment']) {
+    const name = 'seraphine-deicideares-2026-12-26-' + label + '.webp';
+    const path = 'public/OSINT/seo/' + name;
+    const entries = files.filter(file => file.path === path);
+    assert.equal(entries.length, 1, name);
+    const bytes = readFileSync(new URL('../' + path, import.meta.url));
+    const hash = createHash('sha256').update(bytes).digest('hex');
+    assert.equal(hash, entries[0].sha256, name);
+    assert.equal(hash, entries[0].sourceSha256, name);
+    assert.ok(register.split('\n').some(row => row.includes(name) && row.includes(hash)), name);
+    assert.ok(page.includes('src="/OSINT/seo/' + name + '"'), name);
   }
 });

@@ -4,9 +4,9 @@
 
 ## SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES
 
-An independent, engineering-led investigation into six years (2020–2026) of misinformation surrounding Seraphine's original *League of Legends* characterisation, influencer attention farming, community MISOGYNY, search engine optimisation (SEO) contamination and the subsequent propagation of false narratives through artificial intelligence.
+An independent, engineering-led [open-source intelligence (OSINT)](public/OSINT/) investigation into six years (2020–2026) of misinformation surrounding Seraphine's original *League of Legends* characterisation, influencer attention farming, community MISOGYNY, search engine optimisation (SEO) contamination and the subsequent propagation of false narratives through artificial intelligence.
 
-[BBC News — Riot Games' discrimination settlement (2021)](https://www.bbc.com/news/technology-59809774).
+In December 2021, Riot Games, the developer of *League of Legends*, agreed to a $100 million settlement over claims of sex discrimination, unequal pay and sexual harassment in the workplace. [BBC News — Riot Games' discrimination settlement (2021)](https://www.bbc.com/news/technology-59809774).
 
 This investigation began after my wife experienced SEXUAL HARASSMENT simply for playing Seraphine following a bereavement.
 
@@ -18,7 +18,11 @@ This investigation began after my wife experienced SEXUAL HARASSMENT simply for 
 
 **Skarner** is another champion and a surviving member of the **Brackern**, an ancient, sentient species whose stolen life crystals were used to power magical technology known as Hextech. Human crystal hunters attacked the sleeping Brackern; the wealthy family known as Clan Ferros harvested their crystals generations before Seraphine's birth.
 
-The misinformation examined in this investigation centres on two accusations: that Seraphine killed Skarner's family and that she knowingly exploited the suffering of the Brackern for personal fame. Riot's original 2016 and 2020 publications establish her connection to Skarner's struggle, her EMPATHY and her ability to HEAR the Brackern. She SINGS their ELEGY — a song of mourning — despite being unable to rescue them.
+**Rayla Heide (Jellbug), the SAME narrative writer behind Skarner's [DreamSONG (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/), helped develop [Seraphine's original characterisation (2020)](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).** Seraphine helped the Brackern by hearing their suffering and singing their ELEGY — a song of mourning — directly addressing Skarner's fundamental struggle established in 2016.
+
+Despite this, misogynists within the community chose to spread fake news that Seraphine killed Skarner's people and knowingly exploited their suffering for personal fame. Influencer misinformation amplified these accusations, overshadowing **Riot Games' own official narrative material**.
+
+This parasocial hatred towards a fictional teenage girl has led to [real players being harassed, including sexual harassment](https://seraphine-lore.github.io/seraphine-player-abuse/).
 
 Riot acknowledged a narrative execution defect in her original dialogue.
 
@@ -208,6 +212,8 @@ His January 2021 review compared only THREE of SIX biography revisions. On 18 Ju
 
 COMPLICITY.
 
+[TBSkyen TikTok OSINT — six posts, 13 screenshots and the full comment](public/OSINT/tiktok/tbskyen/2026-12-25/README.md)
+
 ### Skooch — ~1.95 MILLION sampled views
 
 On 14 November 2020, [Skooch](https://seraphine-lore.github.io/skooch/) acknowledged:
@@ -260,7 +266,9 @@ The original narrative connection between Skarner and Seraphine was established 
 
 **ARGUMENTUM AD POPULUM — treating popularity as proof of truth. SIX YEARS LATER.**
 
-[Full cross-examination](https://seraphine-lore.github.io/seraphine-deicideares/) · [Original narrative connection](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/)
+[Full cross-examination](https://seraphine-lore.github.io/seraphine-deicideares/) · [Original narrative connection](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/) · [Ares OSINT — X exchange, 22–30 October 2026](public/OSINT/seo/2026-12-17-deicideares-public-exchange.md)
+
+Ares responded with a personal insult instead of engaging with the facts I presented about DreamSONG, then blocked me. [His X reply, the block notice and my TikTok follow-up comment](public/OSINT/seo/2026-12-26-deicideares-follow-up.md)
 
 ## WIKIPEDIA, SEO AND ARTIFICIAL INTELLIGENCE
 
@@ -488,7 +496,7 @@ The captured comment reads: “What about the part wheb she k\*lled skarner's fa
 
 | Misinformation — 18:29 | Horror meme — 19:40 |
 | :---: | :---: |
-| [<img src="public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-comment-misinformation.png" width="340" alt="Punitive misinformation comment and factual correction engagement comparison" />](public/OSINT/community-culture/2026-12-18-it-that-SINGS-divine-skins-instagram-comment-misinformation.png) | [<img src="public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-she-ate-them-meme.png" width="340" alt="She ate them horror meme with 1196 likes and reply linking original Seraphine Skarner lore" />](public/OSINT/community-culture/2026-12-18-it-that-SINGS-divine-skins-instagram-she-ate-them-meme.png) |
+| [<img src="public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-comment-misinformation.png" width="340" alt="Punitive misinformation comment and factual correction engagement comparison" />](public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-comment-misinformation.png) | [<img src="public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-she-ate-them-meme.png" width="340" alt="She ate them horror meme with 1196 likes and reply linking original Seraphine Skarner lore" />](public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-she-ate-them-meme.png) |
 | **188 likes** | **1,196 likes** |
 | My factual correction: ZERO displayed likes | My reply linking the original lore: ZERO displayed likes |
 
@@ -749,6 +757,7 @@ Historical responsibility for the exploitation lies with [Clan Ferros](https://w
 | Original colour story | [Standing Room Only](https://seraphine-lore.github.io/seraphine-standing-room-only/) |
 | Historical source archive | [Versioned primary-source records and JSON download](https://seraphine-lore.github.io/primary-source-archive/) |
 | Documentary record | [Source register](https://seraphine-lore.github.io/sources/) |
+| OSINT archive | [Screenshots, transcripts and evidence registers](public/OSINT/) |
 
 Consolidated influencer examinations and the Craisze retrospective: [Skooch](https://seraphine-lore.github.io/seraphine-skooch/), [Necrit](https://seraphine-lore.github.io/seraphine-necrit/), [TBSkyen](https://seraphine-lore.github.io/seraphine-tbskyen/), [NickyBoi](https://seraphine-lore.github.io/seraphine-nickyboi/), [ProGuides](https://seraphine-lore.github.io/seraphine-proguides/) and [Craisze](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 

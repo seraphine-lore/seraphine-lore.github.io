@@ -254,6 +254,34 @@
       "sha256": "dc6b296af23fda4725a63717a34512af6d40a0523234d1c3ed4311e1362f5a78",
       "sourceSha256": "dc6b296af23fda4725a63717a34512af6d40a0523234d1c3ed4311e1362f5a78",
       "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp",
+      "originalFilename": "1000441052.webp",
+      "sha256": "3545c3f1c0c8f22bfe11e5bf89838d7d88cb321eeefd88305f52cb946dc42c9a",
+      "sourceSha256": "3545c3f1c0c8f22bfe11e5bf89838d7d88cb321eeefd88305f52cb946dc42c9a",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp",
+      "originalFilename": "1000441000.webp",
+      "sha256": "9f46bd52db55c0d65f71bd0ae1b32399e77881130233a485bdb5efb652deb892",
+      "sourceSha256": "9f46bd52db55c0d65f71bd0ae1b32399e77881130233a485bdb5efb652deb892",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp",
+      "originalFilename": "1000441063.webp",
+      "sha256": "3879dffd31ef878b4d273550764a401c3d35429bda6a9ef384064282d156b58e",
+      "sourceSha256": "3879dffd31ef878b4d273550764a401c3d35429bda6a9ef384064282d156b58e",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp",
+      "originalFilename": "1000441064.webp",
+      "sha256": "22bb76748507c516704372e79e68280dbb967940857d58c605b0d550d0263073",
+      "sourceSha256": "22bb76748507c516704372e79e68280dbb967940857d58c605b0d550d0263073",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
     }
   ]
 }

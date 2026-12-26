@@ -67,9 +67,9 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Finding — the same standard for both sides",
         "paragraphs": [
-          "Criticising influencer misinformation while endorsing an analysis without accounting for its documented source omissions is an inconsistency in the commentary. Likewise, criticism of a fictional character does not establish the accuracy of the lore claims made about her.",
-          "The evidence supports examining selective source use across opposing viewpoints. It does not establish the speakers' private motives or that either deliberately sought to exploit a character for engagement. The supplied screenshot does not show the later agreement or account blocks described in the correspondence record.",
-          "The relevant question is what the published claims establish when tested against the original sources. The wider <a href=\"/seraphine-misogyny/\">player harassment evidence</a> and <a href=\"/seraphine-ai-misinformation/\">AI misinformation investigation</a> address the consequences and propagation separately."
+          "The supplied screenshot does not show the later agreement or account blocks described in the correspondence record.",
+          "See the <a href=\"/seraphine-misogyny/\">player harassment evidence</a> and the <a href=\"/seraphine-ai-misinformation/\">AI misinformation investigation</a>.",
+          "The 21 October post criticised YouTubers for ignoring Riot’s developer blogs, yet endorsed TBSkyen’s analysis as fair and unbiased. At 11:45–12:55 on 13 October 2020, TBSkyen portrayed Seraphine as indifferent to the trapped souls. He omitted a key point from Riot’s 12 October Champion Insights article. Seraphine cared about the trapped souls even though she could not rescue them."
         ]
       }
     ],
