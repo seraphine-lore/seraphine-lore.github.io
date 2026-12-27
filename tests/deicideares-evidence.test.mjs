@@ -56,7 +56,7 @@ test('public exhibits preserve verified screenshot bytes and the original claim 
   }
 });
 
-test('Ares follow-up links the X exchange and TikTok comment to the four archived originals', () => {
+test('Ares follow-up links the X exchange, TikTok comment and profile to all five archived originals', () => {
   const page = read('src/pages/seraphine-deicideares.md');
   const record = 'OSINT/seo/2026-12-26-deicideares-follow-up.md';
   const register = read('public/' + record);
@@ -64,7 +64,10 @@ test('Ares follow-up links the X exchange and TikTok comment to the four archive
   for (const file of ['src/pages/deicideares.md', 'src/pages/seraphine-deicideares.md', 'README.md']) {
     assert.ok(read(file).includes(record), file);
   }
-  for (const label of ['x-reply-and-block', 'x-quote-post', 'tiktok-gameplay', 'tiktok-comment']) {
+  assert.ok(page.includes('## DeicideAres — the hypocrisy of opposing misinformation'));
+  assert.ok(page.includes('“Account not found” and “No posts” for @deicideares'));
+  assert.ok(register.includes('1000441172.png'));
+  for (const label of ['x-reply-and-block', 'x-quote-post', 'tiktok-gameplay', 'tiktok-comment', 'tiktok-account-not-found']) {
     const name = 'seraphine-deicideares-2026-12-26-' + label + '.webp';
     const path = 'public/OSINT/seo/' + name;
     const entries = files.filter(file => file.path === path);

@@ -129,7 +129,7 @@ Ares (@deicideares):
 
 The [main investigation](/seraphine-lore-misinformation-investigation/) records that Ares acknowledged a reference error, opposed misinformation and cited Worlds commitments. The acknowledgement received one like. Its exact wording is absent from the public captures.
 
-**A reference correction and a public correction with comparable visibility are two different things.** The public record here contains a deferred repost; it does not contain a subsequent public retraction of the original lore claim.
+**A reference correction and a public correction with comparable visibility are two different things.** Ares deferred my repost request. The available record shows neither a public retraction nor a later repetition of the claim after the reference correction.
 
 ## Cross-examination — Riot's original evidence
 
@@ -166,9 +166,11 @@ The latter post displayed two replies, one repost and “Boost paused” at 06:4
 
 The captures were taken on different dates. Rounded counts and ratios are approximate. ‘Not displayed’ means no count was visible.
 
+**ARGUMENTUM AD POPULUM.** Popularity does not establish factual accuracy. My editorial criticism is that the same standard of primary-source verification should apply to commentary regardless of the champion involved or the size of its audience.
+
 ## The X reply and block
 
-I challenged Ares to explain how Seraphine hearing the Brackern clashed with Skarner’s DreamSONG. **He responded with a personal insult instead of engaging with the facts I presented, then blocked me.**
+I challenged Ares to explain how Seraphine hearing the Brackern clashed with Skarner’s DreamSONG.
 
 **Ares (@deicideares) replying to @SeraDreamSONG on X**
 
@@ -194,17 +196,32 @@ Under Deicide Ares’s gameplay clip dated 3 August 2025, I challenged him again
 <div class="tiktok-frames">
   <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp" alt="Deicide Ares’s 3 August 2025 gameplay clip with the overlay “*steals kill*”." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok gameplay clip</figcaption></figure>
   <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp" alt="My comment as MrMisfortune challenging Ares to address DreamSONG." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok follow-up comment</figcaption></figure>
+  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp" alt="TikTok displays “Account not found” and “No posts” for @deicideares." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>@deicideares after my challenge on TikTok</figcaption></figure>
 </div>
 
-[Four screenshots supplied on 26 December 2026 and their SHA-256 hashes](/OSINT/seo/2026-12-26-deicideares-follow-up.md)
+[Five screenshots supplied on 26 December 2026 and their SHA-256 hashes](/OSINT/seo/2026-12-26-deicideares-follow-up.md)
 
-## Findings — evidence versus popularity
+## DeicideAres — the hypocrisy of opposing misinformation
 
-**RESEARCH FAILURE:** the popular old-lore claim supplies no primary-source explanation. The subsequent historical-access explanation does not answer the surviving Riot evidence. A reference error was acknowledged, according to the contemporaneous account.
+DeicideAres [expressed his opposition to misinformation in our correspondence](/seraphine-lore-misinformation-investigation/). His subsequent conduct makes that declaration entirely unconvincing.
 
-**CORRECTION VISIBILITY:** five surviving sources were offered; the original claim obtained ~263,300 displayed views, compared with 31 for that offer. The request to repost the correction image was deferred. The available record does not establish a later repetition of the original claim after the reference correction.
+He is himself a prime example of the misinformation he claims to oppose. His [false narrative](https://x.com/deicideares/status/2113284073640845328) accumulated **[~263,300 views and ~14,000 likes](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)**, whilst my [offer of FIVE surviving primary sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) received just 31 views.
 
-**ARGUMENTUM AD POPULUM.** Popularity does not establish factual accuracy. My editorial criticism is that the same standard of primary-source verification should apply to commentary regardless of the champion involved or the size of its audience.
+When challenged directly with Rayla Heide's original [DreamSONG (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/), he resorted to a personal insult, failed to address the factual evidence and [blocked me on X](/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp).
+
+I subsequently [challenged him on TikTok](/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp). He blocked me there too.
+
+On 22 October 2026, he publicly declared:
+
+> I CARE ABOUT SKARNER I LOVE SKARNER
+
+**[~19,300 views and ~1,400 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)**
+
+Had his concern for Skarner extended to the character's actual narrative, I would have expected him to recognise the significance of DreamSONG, or at the very least engage with the evidence once I presented it directly to him.
+
+Skarner's fundamental struggle was humanity's inability to HEAR his people. [Seraphine's original characterisation](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) directly addressed that struggle, developed by the SAME narrative writer.
+
+**This was attention farming. His declaration of “I LOVE SKARNER” was an echo chamber rallying cry. He publicly proclaimed his love for Skarner before thousands, yet resorted to a personal insult and blocked me when challenged with Skarner's own DreamSONG.**
 
 ## Source records and related examinations
 

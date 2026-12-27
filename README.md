@@ -30,13 +30,13 @@ Riot acknowledged a narrative execution defect in her original dialogue.
 
 **18 videos · Six YouTube influencers · ~8.53 MILLION cumulative views · Eight primary-source evidence pillars · 144 video–source classifications.**
 
-**[Visit the website](https://seraphine-lore.github.io/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [REAL PLAYER ABUSE](https://seraphine-lore.github.io/seraphine-player-abuse/) · [Seraphine Lore](https://seraphine-lore.github.io/seraphine-lore/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Research directory](https://seraphine-lore.github.io/research/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [CHANGELOG](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/CHANGELOG.md)**
+**[Visit the website](https://seraphine-lore.github.io/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [REAL PLAYER ABUSE](https://seraphine-lore.github.io/seraphine-player-abuse/) · [Seraphine Lore](https://seraphine-lore.github.io/seraphine-lore/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Research directory](https://seraphine-lore.github.io/research/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [Technical documentation](README-TECHNICAL.md) · [CHANGELOG](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/CHANGELOG.md)**
 
-## Contents
+## Key Sections in This README
 
-[Understanding the controversy](#understanding-the-controversy) · [Misogyny and 2XKO comparison](#misogyny--the-disproportionate-hostility) · [Community propaganda](#community-propaganda-and-misinformation--october-2020) · [Real player abuse](#real-player-abuse--first-hand-accounts) · [Influencer examinations](#influencer-cross-examination--their-own-words) · [Wikipedia, SEO and AI](#wikipedia-seo-and-artificial-intelligence) · [Original primary sources](#the-original-primary-sources--2016-and-2020)
+[Community misogyny](#community-misogyny--documented-evidence) · [Real player abuse](#real-player-abuse--first-hand-accounts) · [Influencer cross-examinations](#influencer-cross-examination--their-own-words) · [Wikipedia, SEO and AI](#wikipedia-seo-and-artificial-intelligence)
 
-[Background context](#background-context) · [Problem statement](#problem-statement) · [Research methodology](#research-scope-and-methodology) · [Established findings](#established-findings) · [Evidence register](#evidence-register) · [Propagation timeline](#information-propagation-timeline) · [Safeguarding and community impact](#safeguarding-and-community-impact) · [Corrective actions](#corrective-actions-and-remediation) · [Technical documentation](README-TECHNICAL.md) · [Personal statement](#personal-statement-and-acknowledgements)
+[Original Riot sources](#the-original-primary-sources--2016-and-2020) · [Established findings](#established-findings) · [Evidence register](#evidence-register) · [Safeguarding and community impact](#safeguarding-and-community-impact)
 
 ## MISOGYNY — THE DISPROPORTIONATE HOSTILITY
 

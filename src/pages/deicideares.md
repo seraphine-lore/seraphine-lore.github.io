@@ -28,9 +28,11 @@ Ares (@deicideares) covers League of Legends esports and gameplay. On 22 October
 
 In [DreamSONG (2016)](/skarner-dreamsong/), Skarner sings for his dead kin and humans cannot hear him. Four years later, [Riot Games explained](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) that Seraphine could hear the Brackern in the crystals. Rayla Heide wrote DreamSONG and helped develop Seraphine’s characterisation.
 
-[Ares responded with a personal insult instead of engaging with the facts I presented about DreamSONG, then blocked me.](/seraphine-deicideares/#the-x-reply-and-block) My [TikTok follow-up comment](/OSINT/seo/2026-12-26-deicideares-follow-up.md) challenged him to answer the original point.
+[Ares responded with a personal insult instead of engaging with the facts I presented about DreamSONG, then blocked me on X.](/seraphine-deicideares/#the-x-reply-and-block) After I [challenged him on TikTok](/OSINT/seo/2026-12-26-deicideares-follow-up.md), he blocked me there too.
 
 **His claim drew ~263,300 views. My offer of five sources drew ~31.** Ares deferred my request to repost the evidence and later acknowledged a reference error.
+
+[DeicideAres — the hypocrisy of opposing misinformation](/seraphine-deicideares/#deicideares--the-hypocrisy-of-opposing-misinformation)
 
 ## Real-player consequences and evidence
 
