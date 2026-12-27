@@ -1,0 +1,34 @@
+{
+  "page": "Seraphine (League of Legends)",
+  "correctiveArticleRevision": 1393178207,
+  "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&diff=prev&oldid=1393178207",
+  "revisionTimestampUTC": "2026-12-24T21:03Z",
+  "notificationTimeSource": "Email timestamps as displayed in the photographs",
+  "checksumScope": "Archived WebP files",
+  "captures": [
+    {
+      "original": "1000441229.jpg",
+      "filename": "seraphine-wikipedia-edit-thanks-2026-12-24-2109.webp",
+      "notificationDate": "2026-12-24",
+      "notificationTime": "21:09",
+      "format": "WebP",
+      "width": 1536,
+      "height": 1152,
+      "bytes": 142802,
+      "sha256": "57afc15fc0cccd35a06abc4d41eb8a223fa2df8a949cdf852fb21282798a7822",
+      "gitBlobSha": "84fc96b0465a015acdf66e1a1a37182e7526d016"
+    },
+    {
+      "original": "1000441228.jpg",
+      "filename": "seraphine-wikipedia-edit-thanks-2026-12-27-1019.webp",
+      "notificationDate": "2026-12-27",
+      "notificationTime": "10:19",
+      "format": "WebP",
+      "width": 1536,
+      "height": 1152,
+      "bytes": 111510,
+      "sha256": "eccebdccbb37de2b57036422a3266aa256c0a1f52951d9ff4bd4311eda7386eb",
+      "gitBlobSha": "410b5a3a704160d339eb9f2c5ee489f92914eb78"
+    }
+  ]
+}

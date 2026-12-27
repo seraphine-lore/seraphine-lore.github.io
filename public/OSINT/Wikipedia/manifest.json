@@ -85,6 +85,18 @@
       "article": "/seraphine-wikipedia-kung-fu-man/",
       "publishedCaptures": 9,
       "unpublishedEarlierCaptures": 4
+    },
+    {
+      "type": "wikipedia_edit_thanks",
+      "correctiveArticleRevision": 1393178207,
+      "revisionTimestampUTC": "2026-12-24T21:03Z",
+      "notificationDates": [
+        "2026-12-24",
+        "2026-12-27"
+      ],
+      "count": 2,
+      "record": "2026-12-24-seraphine-edit-thanks/README.md",
+      "manifest": "2026-12-24-seraphine-edit-thanks/manifest.json"
     }
   ]
 }

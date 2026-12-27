@@ -289,6 +289,20 @@
       "sha256": "89b12aad776551a4aa462379629b6365576f6a5fffbe607f662b7b9c8ed32215",
       "sourceSha256": "89b12aad776551a4aa462379629b6365576f6a5fffbe607f662b7b9c8ed32215",
       "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/Wikipedia/2026-12-24-seraphine-edit-thanks/seraphine-wikipedia-edit-thanks-2026-12-24-2109.webp",
+      "originalFilename": "1000441229.jpg",
+      "sha256": "57afc15fc0cccd35a06abc4d41eb8a223fa2df8a949cdf852fb21282798a7822",
+      "sourceSha256": "57afc15fc0cccd35a06abc4d41eb8a223fa2df8a949cdf852fb21282798a7822",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/Wikipedia/2026-12-24-seraphine-edit-thanks/seraphine-wikipedia-edit-thanks-2026-12-27-1019.webp",
+      "originalFilename": "1000441228.jpg",
+      "sha256": "eccebdccbb37de2b57036422a3266aa256c0a1f52951d9ff4bd4311eda7386eb",
+      "sourceSha256": "eccebdccbb37de2b57036422a3266aa256c0a1f52951d9ff4bd4311eda7386eb",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
     }
   ]
 }
