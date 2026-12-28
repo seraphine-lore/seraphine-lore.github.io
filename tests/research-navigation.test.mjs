@@ -45,9 +45,10 @@ test('human impact first, without accordions, scripts or new tabs', () => {
   assert.doesNotMatch(directory, /<details|<button|<script/);
   assert.match(directory, /group\.entries\.map/);
 });
-test('notice is explicitly project-labelled and avoids the redundant legal footer', () => {
+test('header identifies the investigation and omits the retired notice', () => {
   const notice = read('src/components/InvestigationUpdate.astro');
-  assert.match(notice, /PROJECT RED NOTICE/);
+  assert.match(notice, /SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES/);
+  assert.doesNotMatch(notice, /PROJECT RED NOTICE/);
   assert.doesNotMatch(notice, /INTELLIGENCE SHARED WITH THE IPI/);
   assert.doesNotMatch(notice, /Project editorial alert|Not an official legal notice/);
 });

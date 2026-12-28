@@ -13,7 +13,7 @@
     "agenticBrowsing": "2/2"
   },
   "fieldData": "No Data",
-  "conversion": "The conversation attachment was delivered in WebP format. The published PNG preserves the decoded RGBA pixels exactly, with no resizing, cropping or redaction.",
+  "conversion": "The original file was WebP. The published PNG preserves the decoded RGBA pixels exactly, with no resizing, cropping or redaction.",
   "captures": [
     {
       "filename": "2026-12-18-seraphine-lore-lighthouse-mobile-overview.png",

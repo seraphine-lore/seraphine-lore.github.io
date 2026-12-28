@@ -1,6 +1,6 @@
 # Wikipedia Talk page — formatted corrective reply, 21 December 2026
 
-**Capture: 00:40–00:41 local device time.** Eight original screenshots, supplied in order. The local capture date is inferred from the conversation crossing midnight (UTC+8); the screenshots themselves show time only.
+**Capture: 00:40–00:41 local device time.** The eight screenshots show time only. The local date is inferred from their sequence across midnight (UTC+8).
 
 [Original Talk topic](https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500) · [Corrective article revision 1392502911](https://en.wikipedia.org/w/index.php?oldid=1392502911) · [Second article rollback record](../2026-12-20-second-wikipedia-rollback.md).
 

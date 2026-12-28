@@ -19,7 +19,7 @@ Claude identified two concrete errors in the same response: it treated the asser
 
 > That's the contamination problem your investigation documents, and I'm an example of it.
 
-[View the archived 29 November screenshot](/OSINT/LLm/claude-seraphine-youtube-video-contamination.png).
+[View the archived 29 November screenshot](/OSINT/LLM/claude-seraphine-youtube-video-contamination.png).
 
 The visible conversation title is truncated to “Seraphine YouTube vide…”. The model version and complete preceding exchange are not visible. Claude's explanation of its training data is an AI-generated acknowledgement; it is not a direct inspection of Anthropic's training corpus or internal database.
 
@@ -51,20 +51,20 @@ The existing OSINT assets are reused, rather than copied, altered or renamed. De
 
 | Date and time | Exhibit | Recorded content |
 | --- | --- | --- |
-| 29 November, 23:15 | [Training-data and source-framing acknowledgement](/OSINT/LLm/claude-seraphine-youtube-video-contamination.png) | Two acknowledged attribution failures and the model's explanation of its training data. |
-| 2 December, 18:13 | [01](/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-01.png) | Beginning of Claude's self-correction: reports reading the repository, distinguishes commentator framing from Riot's published narrative and identifies Clan Ferros's historical role. |
-| 2 December, 18:13 | [02](/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-02.png) | Continuation: execution failure, 28–29 October developer statements, revisions #3/#5/#6, acknowledgement of player abuse and repeated framing. |
-| 2 December, 18:13 | [03](/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-03.png) | Source links, feedback submission record and Claude's response about the feedback route. |
-| 2 December, 18:13 | [04](/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-04.png) | Clarification about feedback advice, followed by record of Claude cancellation, ChatGPT upgrade and fictional in-game references. |
-| 2 December, 18:13 | [05](/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-05.png) | Claude's final response: acknowledges the repository's primary-source work and responds to the fictional League combination. |
-| 2 December, 16:34 | [feedback-01](/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-01.png) | Harmful-content feedback form with repository URL and reference to teenage @seradotwav audiences. |
-| 2 December, 16:35 | [feedback-02](/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-02.png) | Acknowledgement of player abuse, links, reported feedback submission and Opus 5.5 Max label. |
-| 2 December, 16:36 | [feedback-03](/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-03.png) | Overlapping capture of the correction, inclusive motivation, harassment acknowledgement and model label. |
-| 2 December, 16:37 | [feedback-04](/OSINT/LLm/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-04.png) | Claude's response about prioritising the feedback mechanism. |
+| 29 November, 23:15 | [Training-data and source-framing acknowledgement](/OSINT/LLM/claude-seraphine-youtube-video-contamination.png) | Two acknowledged attribution failures and the model's explanation of its training data. |
+| 2 December, 18:13 | [01](/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-01.png) | Beginning of Claude's self-correction: reports reading the repository, distinguishes commentator framing from Riot's published narrative and identifies Clan Ferros's historical role. |
+| 2 December, 18:13 | [02](/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-02.png) | Continuation: execution failure, 28–29 October developer statements, revisions #3/#5/#6, acknowledgement of player abuse and repeated framing. |
+| 2 December, 18:13 | [03](/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-03.png) | Source links, feedback submission record and Claude's response about the feedback route. |
+| 2 December, 18:13 | [04](/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-04.png) | Clarification about feedback advice, followed by record of Claude cancellation, ChatGPT upgrade and fictional in-game references. |
+| 2 December, 18:13 | [05](/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-05.png) | Claude's final response: acknowledges the repository's primary-source work and responds to the fictional League combination. |
+| 2 December, 16:34 | [feedback-01](/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-01.png) | Harmful-content feedback form with repository URL and reference to teenage @seradotwav audiences. |
+| 2 December, 16:35 | [feedback-02](/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-02.png) | Acknowledgement of player abuse, links, reported feedback submission and Opus 5.5 Max label. |
+| 2 December, 16:36 | [feedback-03](/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-03.png) | Overlapping capture of the correction, inclusive motivation, harassment acknowledgement and model label. |
+| 2 December, 16:37 | [feedback-04](/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-04.png) | Claude's response about prioritising the feedback mechanism. |
 
-[Original nine-exhibit provenance manifest](/OSINT/LLm/claude-complicity/manifest.json).
+[Original nine-exhibit provenance manifest](/OSINT/LLM/claude-complicity/manifest.json).
 
-The December public files are PNG derivatives of the supplied WebP files; the earlier manifest records source and derivative hashes separately. The original WebP archive is not included in this update. No public Claude conversation share URL has been recovered for these cases.
+The December public files are PNG derivatives of the supplied WebP files; the earlier manifest records source and derivative hashes separately. No public Claude conversation share URL has been recovered for these cases.
 
 ## Claude, Gemini and the source-verification problem
 

@@ -16,7 +16,7 @@ The session log places the investigation fifth on page one. The query is visible
 ## Screenshot provenance
 
 - Original supplied filename: `1000404602.png`.
-- The conversation attachment was delivered in WebP encoding despite the PNG filename.
+- The original .png file contained WebP data.
 - Dimensions: 709 × 1536 pixels.
 - Supplied attachment: 86,012 bytes; SHA-256: `80abbcaaa52e6c78d8e689e5eac47a9758b25bd37583f908ca81e3c59ba72794`.
 - Published PNG: 585,775 bytes; SHA-256: `9923f13e84bb93a962f9646404fa61428f1f8f5620e5e144c696547c228dfc17`.

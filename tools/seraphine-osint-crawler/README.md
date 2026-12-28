@@ -108,7 +108,7 @@ Reddit can change its markup, hide scores, require a login for some content, or 
 
 ## 6. Technical verification
 
-The implementation was tested against synthetic modern and legacy Reddit-style pages in Chromium, using Python Playwright. Tests cover post/body extraction, nested replies, visible expansion, screenshot generation and mapping, HTTP access denial, URL handling and ZIP checksums. A live Reddit session and Windows installation have not been tested in the delivery environment; the supplied selectors may require adjustment after the first real capture. For a first live run, use a one-post input file to confirm coverage before running the full queue.
+The implementation was tested against synthetic modern and legacy Reddit-style pages in Chromium, using Python Playwright. Tests cover post/body extraction, nested replies, visible expansion, screenshot generation and mapping, HTTP access denial, URL handling and ZIP checksums. Live Reddit capture and Windows installation were untested at the time of this check. For a first live run, use a one-post input file to confirm coverage before running the full queue.
 
 After setup, run the local test suite:
 

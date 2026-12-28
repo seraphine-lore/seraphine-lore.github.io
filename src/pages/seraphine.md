@@ -75,7 +75,7 @@ Seraphine's 2020 characterisation introduces a human who can hear their SONG. Ri
 
 The historical biography was revised in October 2020, including the passage containing an ELEGY. Our interactive comparison preserves the six identified changes rather than collapsing them into a single retcon.
 
-DreamSONG and ELEGY are complementary narrative themes: a Brackern seeking to be heard and a musician learning to listen. The project examines this connection as a narrative possibility, not as confirmation of an in-world meeting or a published future storyline. Later changes to Skarner and Hextech must be distinguished from the 2020 material.
+DreamSONG and ELEGY are complementary narrative themes: a Brackern seeking to be heard and a musician learning to listen. The shared themes suggest a possible storyline. They do not confirm that the two champions met or that Riot published a continuation. Later changes to Skarner and Hextech must be distinguished from the 2020 material.
 
 **Follow the evidence:** [Seraphine and Skarner](/seraphine-skarner/) · [Original Skarner biography](/skarner-biography/) · [Original Skarner DreamSONG](/skarner-dreamsong/) · [Seraphine DreamSONG](/seraphine-dreamsong/) · [ELEGY](/seraphine-elegy/) · [Brackern souls](/seraphine-brackern-souls/) · [HEARING the Brackern](/seraphine-hears-the-brackern/) · [Helping the Brackern](/seraphine-helped-brackern-skarner/) · [All six biography revisions](/seraphine-lore-changes/) · [Later Brackern retcon](/seraphine-skarner-brackern-retcon/).
 
@@ -152,7 +152,7 @@ For dates, skin prices, the PC and Wild Rift catalogues and individual character
 
 Her 2020 introduction produced discussion of the K/DA marketing campaign, the price and design of her Ultimate skin, her place in Piltover and Zaun, her gameplay and the ethical implications of Hextech in the original story.
 
-Our independent investigation examines a further issue: how incomplete coverage of Riot's original developer explanation, the biography and the later revisions contributed to false factual characterisations. The historical Brackern attack, the ability to hear the crystals and the capacity to free their occupants are separate questions. The original sources should be read together.
+Incomplete coverage of Riot’s original developer explanation, biography and later revisions contributed to false claims about Seraphine. The historical Brackern attack, the ability to hear the crystals and the capacity to free their occupants are separate questions. The original sources should be read together.
 
 The research also documents gendered hostility and harassment directed at real players. Criticism of character design, writing or monetisation is legitimate; factual accuracy and the treatment of players are distinct concerns.
 

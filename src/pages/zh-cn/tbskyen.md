@@ -4,7 +4,7 @@ title: "TBSkyen — 萨勒芬妮：仇恨与未成年人保护"
 description: "TBSkyen 曾担忧13岁的 @seradotwav 粉丝，却通过 Patreon 将观众关系变现，再以错误信息加剧仇恨，使青少年玩家面临骚扰风险。"
 original: "/seraphine-tbskyen/"
 ---
-本文为调查任务正文的简体中文译本，并非英文完整报告所有页面的全文翻译。引文为辅助阅读而翻译，视频原标题、日期和时间戳均保留。核查确切措辞时，请参阅[TBSkyen 英文完整报告](/seraphine-tbskyen/)和[一手资料档案](/primary-source-archive/)。附件编号对应调查任务正文，并不表示本页新增了附件。
+引文为辅助阅读而翻译，视频原标题、日期和时间戳均保留。核查确切措辞时，请参阅[TBSkyen 英文完整报告](/seraphine-tbskyen/)和[一手资料档案](/primary-source-archive/)。
 
 ## 调查范围
 

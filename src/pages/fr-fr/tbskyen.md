@@ -4,7 +4,7 @@ title: "TBSkyen — Seraphine : haine et mineurs"
 description: "TBSkyen alertait sur les fans de 13 ans de @seradotwav, monétisait son public via Patreon et attisait la haine. Risque de harcèlement des jeunes joueurs."
 original: "/seraphine-tbskyen/"
 ---
-Cette page présente un résumé français de l’enquête. Les citations sont traduites pour faciliter la lecture ; les formulations exactes peuvent être vérifiées dans le [rapport complet en anglais](/seraphine-tbskyen/) et les [archives des sources primaires](/primary-source-archive/).
+Les citations sont traduites pour faciliter la lecture ; les formulations exactes peuvent être vérifiées dans le [rapport complet en anglais](/seraphine-tbskyen/) et les [archives des sources primaires](/primary-source-archive/).
 
 ## Périmètre de l’enquête
 

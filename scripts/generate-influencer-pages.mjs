@@ -10,7 +10,7 @@ const config = [
     "Necrit’s Seraphine Lore Misinformation",
     "Necrit’s Seraphine Lore Misinformation: A Primary-Source Cross-Examination",
     "Examine Necrit’s Seraphine lore claims, Skarner controversy and retcon analysis against Riot’s original developer evidence, including omitted biography revisions.",
-    "Necrit compared two of six October biography changes in his November review. The evidence below traces his earlier criticism, acknowledged narrative context and subsequent comparison. His December 2022 video repeats the Brackern criticism without examining the original ELEGY or developer explanation.",
+    "Necrit compared two of six October biography changes in his November review. His December 2022 video repeats the Brackern criticism without examining the original ELEGY or developer explanation.",
     [
       [
         "Necrit — 14 October",

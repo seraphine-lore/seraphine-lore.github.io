@@ -61,8 +61,6 @@ The original material offers far more creative possibilities than recycling a fi
 
 ## Evidence and related research
 
-Graphic artwork is not embedded in this article. The archival sources and detailed cultural comparison are available separately in the established case study.
-
 - [It That Sings — complete evidence-led case study](/seraphine-it-that-sings-skarner-custom-skin/)
 - [Community-culture provenance register](/OSINT/community-culture/manifest.json)
 - [Seraphine is so pretty — original artwork and engagement](/seraphine-is-so-pretty/)

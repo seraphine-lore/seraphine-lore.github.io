@@ -57,7 +57,7 @@ The accounts document champion-specific hostility, role stereotypes, personal in
 
 ## 3. Six years of public player experiences
 
-The combined chronology below consolidates the prior register with the new research. Source links point to public testimony, not alleged offenders' profiles. Where a post is missing, only surviving material is described.
+Source links point to public testimony, not alleged offenders' profiles. Where a post is missing, only surviving material is described.
 
 | Date | Experience described | Source |
 | --- | --- | --- |

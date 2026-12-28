@@ -29,7 +29,9 @@ test('all document layouts use concise browser and social titles without the ope
 test('homepage search metadata presents the original lore and safeguarding evidence', () => {
   const meta = searchMetadata('/', 'Seraphine Lore Misinformation Investigation | SERAPHINE LORE', 'Old description');
   assert.equal(meta.title, 'Seraphine Lore — Original Story, Skarner & Misinformation');
-  assert.match(meta.description, /helped the Brackern by HEARING their suffering and SINGING their ELEGY/);
+  const lead = 'Seraphine helped the Brackern by singing their elegy to spread awareness.';
+  assert.ok(meta.description.startsWith(lead));
+  assert.ok(readFileSync(new URL('../src/pages/index.astro', import.meta.url), 'utf8').includes('<p class="hero-deck">' + lead));
   assert.match(meta.description, /real-player harassment/);
   assert.doesNotMatch(meta.title + meta.description, /#operation-nightmareELEGY/);
 });

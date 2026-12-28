@@ -15,7 +15,7 @@
 | 20 December 2026, 09:03 | RundasRework | +3,339 | Corrected factual errors concerning the claimant's employment, in-game voice actor and illustration... |
 | 20 December 2026, 12:14 | Kung Fu Man | −3,339 | Undid revision 1392502911 by RundasRework (talk) rv unreliable sources |
 
-The elapsed interval is **3 hours and 11 minutes**, calculated from the displayed Wiki times. The entire 3,339-byte net addition was reversed. The edit summary does not name a disputed source or explain which statement it fails to support. The screenshot does not display the new rollback revision ID. The live before-and-after comparison could not be retrieved during this review.
+The elapsed interval is **3 hours and 11 minutes**, calculated from the displayed Wiki times. The entire 3,339-byte net addition was reversed. The edit summary does not name a disputed source or explain which statement it fails to support. The screenshot does not display the new rollback revision ID. The full revision comparison was inaccessible at the time.
 
 [Corrective revision 1392502911](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&diff=prev&oldid=1392502911) · [Following revision comparison](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&diff=next&oldid=1392502911) · [Revision history](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&action=history).
 

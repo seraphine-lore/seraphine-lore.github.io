@@ -1,13 +1,13 @@
 {
   "name": "seraphine-lore",
-  "version": "1.9.8",
+  "version": "1.9.9",
   "private": true,
   "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "node scripts/generate-influencer-pages.mjs && npm run prepare:performance && astro dev",
     "build": "node scripts/generate-influencer-pages.mjs && npm run prepare:performance && astro build",
-    "postbuild": "node scripts/inline-homepage-css.mjs",
+    "postbuild": "node scripts/optimise-homepage.mjs",
     "preview": "astro preview",
     "prepare:performance": "node scripts/prepare-performance-assets.mjs"
   },

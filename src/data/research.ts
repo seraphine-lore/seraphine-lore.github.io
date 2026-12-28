@@ -126,7 +126,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "The specific allegation — graphic edits of @seradotwav",
         "paragraphs": [
-          "The investigation has received a report that graphic edits of the account's artwork circulated. No authenticated original example, dated reply permalink or archived copy establishing this particular claim has yet been examined for this article.",
+          "The investigation has received a report that graphic edits of the account's artwork circulated. The material examined so far contains no authenticated original example, dated reply permalink or archived copy establishing this claim.",
           "A hostile meme, an original horror illustration, a graphic alteration of an official image and a direct abusive reply are different evidence categories. A finding about one does not establish the others. The prevalence, dates, authorship and distribution of the reported edits remain undetermined."
         ]
       },
@@ -328,7 +328,7 @@ export const pages: ResearchPage[] = [
     "eyebrow": "AI AND SEARCH PROVENANCE · NOVEMBER 2026",
     "lead": "Six years after Riot published Seraphine’s original developer explanation, Google AI Overview source displays prominently surfaced historical influencer interpretations, and Claude acknowledged presenting secondary framing as factual authority. This index connects the captured outputs to the contemporary primary-source record.",
     "featuredImage": {
-      "src": "/OSINT/LLm/claude-seraphine-youtube-video-contamination.png",
+      "src": "/OSINT/LLM/claude-seraphine-youtube-video-contamination.png",
       "alt": "Claude acknowledges repeating secondary framing as fact in a Seraphine lore conversation.",
       "caption": "Claude, 29 November 2026 — acknowledgement of inaccurate source framing."
     },
@@ -441,7 +441,7 @@ export const pages: ResearchPage[] = [
           "Google AI / Gemini repeatedly engaged in gaslighting despite retrieving pages from this investigation and receiving corrective evidence. Google AI also displayed the location without permission.",
           "<a href=\"https://share.google/aimode/0BDNv2yzrcPUD2Ir3\">Public conversation evidence</a> · <a href=\"/OSINT/seo/2026-12-06-google-ai-shared-conversation.md\">OSINT provenance record</a>. The three share links open the same Google AI conversation.",
           "12 December 2026 — <a href=\"/seraphine-gemini/\">Gemini conversation evidence index</a> records a new source-framing correction and feedback acknowledgement, with ten original screenshots in the <a href=\"/OSINT/gemini/2026-12-12/record.md\">dated OSINT register</a>.",
-          "25 December 2026 — <a href=\"/seraphine-gemini/\">Google’s AI Overview for “seraphine lore”</a> repeated the hypocrisy accusation, omitted how Seraphine HELPED the Brackern and recommended Necrit’s comparison missing FOUR of SIX biography revisions (67%), including the crystal’s ELEGY."
+          "25 December 2026 — <a href=\"/seraphine-gemini/\">Google’s AI Overview for “seraphine lore”</a> repeated the hypocrisy accusation, omitted how Seraphine helped the Brackern by singing their elegy to spread awareness and recommended Necrit’s comparison despite four of the six biography revisions (67%) being omitted, including the one about the crystal’s elegy."
         ]
       }
     ],
@@ -1084,7 +1084,7 @@ export const pages: ResearchPage[] = [
           "Dreamsong establishes a call-and-response mechanism: distant Brackern suffering reaches Skarner, he responds with sorrow, and hope returns. His attempt to communicate with humans initially fails. The ending leaves a human survivor who can convey his experience.",
           "Standing Room Only begins with Seraphine hearing the crystal during a moment of harmony between Piltover and Zaun. Couts writes: <q>The voice could hear me—and I wanted so badly to keep listening</q>. Communication fades when the cities’ songs separate. The performance brings people together temporarily, after which the crystal’s voice returns.",
           "The story closes: <q>But I won't ever stop trying to listen.</q> Her relationship with the crystal is not simply a source of stage power: the published story depicts reciprocal contact, uncertainty about comprehension and her determination to keep listening.",
-          "This is a particularly important distinction in the historical audit. Both stories depict emotionally meaningful song, while their characters have different capacities and immediate objectives. Skarner can communicate remotely with other Brackern and physically recover a namestone; Seraphine can perceive their song within Hextech and express suffering to others. Neither the story nor the Q&A establishes that her crystal contains Skarner himself."
+          "Both stories depict emotionally meaningful song, while their characters have different capacities and immediate objectives. Skarner can communicate remotely with other Brackern and physically recover a namestone; Seraphine can perceive their song within Hextech and express suffering to others. Neither the story nor the Q&A establishes that her crystal contains Skarner himself."
         ]
       },
       {
@@ -1589,7 +1589,7 @@ export const pages: ResearchPage[] = [
         "heading": "Product feedback, scope and information quality",
         "paragraphs": [
           "Cross-functional product teams assess audience feedback against evidence of product defects. Criticism of gameplay, commercial strategy and creative execution should be separated from historical claims about a fictional character. A high-engagement narrative can dominate feedback even when important evidence contradicts it.",
-          "The Seraphine case documents genuine QA problems alongside the omission of published authorial intent. Riot's original Brackern storyline was ultimately replaced. The project examines accurate product feedback alongside repeated unsupported interpretations."
+          "The Seraphine case documents genuine QA problems alongside the omission of published authorial intent. Riot's original Brackern storyline was ultimately replaced."
         ]
       },
       {
@@ -1699,7 +1699,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "The supplied screenshot captures the video at <a href=\"/OSINT/YouTube/images/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png\">12:29 / 22:37 — Marketing and misalignments</a>, immediately before the historical video montage examined below. The visible subtitles introduce the discussion of Seraphine’s lore. The comments panel displays 247 comments and an earlier edited comment questioning the retrospective’s independent scrutiny of historical influencer claims.",
           "The screenshot is a record of the video position and public discussion. The historical lore claims themselves are examined against Riot’s original publications in the timestamped evidence below.",
-          "OSINT screenshot filename reserved for manual upload: <code>public/OSINT/YouTube/images/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png</code>. Original supplied file: 1000368657.png (WebP encoding, 709 × 1536 pixels). Original SHA-256: <code>3818d08c491674f0ee8a2bcb89f1f1cbb729b262b247656ea727e1171108f764</code>."
+          "Archived screenshot, 12:29 / 22:37 — <code>public/OSINT/YouTube/images/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png</code> (PNG, 1,080 × 2,340 pixels). PNG SHA-256: <code>d9b988d21fcc4c3c7b354611de07ce051d4fdb60907c3386f1c62f9d6d398b1e</code>. Original capture: 1000368657.png (WebP, 709 × 1536 pixels). Original SHA-256: <code>3818d08c491674f0ee8a2bcb89f1f1cbb729b262b247656ea727e1171108f764</code>."
         ]
       },
       {
@@ -5005,7 +5005,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "The 2021 comments that portray Seraphine as individually responsible for Brackern deaths conflict with the historical evidence: Camille’s biography places the harvesting of crystals generations earlier; Riot’s 12 October 2020 Champion Insights establishes empathy and distinguishes inability to rescue the souls from indifference; Seraphine’s original elegy and revised biography connect her song with remembrance of suffering.",
           "The revised biography describes the crystal’s elegy as a warning about what HATRED LEFT UNCHECKED could accomplish. This is the thematic contrast with the punitive interpretations recorded here. Read the <a href=\"/seraphine-helped-brackern-skarner/\">Brackern advocacy evidence</a>, <a href=\"/seraphine-lore-changes/\">six biography revisions</a> and <a href=\"/seraphine-misinformation/\">six-year misinformation propagation analysis</a>.",
-          "Evidence register: <a href=\"/OSINT/community-culture/manifest.json\">source provenance manifest</a>. The original-post screenshot and the 2 December custom-skin screenshot are registered with their engagement figures and hashes. Earlier proposed screenshots remain optional archival preservation."
+          "Evidence register: <a href=\"/OSINT/community-culture/manifest.json\">source provenance manifest</a>. The original-post screenshot and the 2 December custom-skin screenshot are registered with their engagement figures and hashes."
         ]
       }
     ],
@@ -5108,7 +5108,7 @@ export const pages: ResearchPage[] = [
           "I first listened to <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">K/DA — MORE</a> around my birthday in late 2026. Its themes also resonate with my ENTJ personality (<a href=\"https://www.personality-database.com/profile/208192/kda-more-ft-madison-beer-gidle-lexie-jaira-burns-seraphine-2020s-songs-mbti-personality-type\">Personality Database community typing of MORE</a>). My wife shares the exact sentiments expressed in Seraphine's verse in MORE. Her own words of gratitude, humble success and personal growth describe our relationship and how her life changed; she expresses those sentiments towards me, rather than an audience. The sentiment expressed in <a href=\"https://www.youtube.com/watch?v=wkFGt-66oeY\"><em>Made Me This Way</em> (Seraphine, 2020)</a> resonates with my experience of our relationship — she has even said those same words to me. To me, the song reflects the similarities I see in our relationship: profound emotional attachment, being shaped by someone you love and finding it difficult to stop thinking about them. <a href=\"/seraphine-made-me-this-way/\">Read my personal interpretation of Made Me This Way</a>. See also <a href=\"/seraphine-heartsong/\">Heartsong Seraphine</a>.",
           "Similar appearance. Similar personality. Similar values. More than 20 similar photographs. Even a significant coincidental date.",
           "So, by the same logic, should I sue Riot Games? ;)",
-          "<strong>Seraphine — K/DA MORE: my ENTJ theme song.</strong> The following passages are transcribed from my four supplied lyric-video screenshots.",
+          "<strong>Seraphine — K/DA MORE: my ENTJ theme song.</strong> I transcribed these passages from my four lyric-video screenshots.",
           "<q>Way out <span lang=\"zh-Hans\">感觉犹如海浪</span>, on the wave now <span lang=\"zh-Hans\">不断往前遨游</span>, never weighed down</q><br>English meaning: Way out, feeling like ocean waves, on the wave now, keep swimming forward without stopping, never weighed down.",
           "<q>This is how I do it everyday Wow, wow</q>",
           "<q lang=\"zh-Hans\">这一路上的奇迹 都记住了你的 每一个瞬间, 无比的耀眼</q><br>English meaning: The miracles along this journey remember every moment of yours, incomparably radiant.",

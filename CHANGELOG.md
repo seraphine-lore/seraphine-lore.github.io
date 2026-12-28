@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-28 (UTC) — [v1.9.9](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v1.9.9) — Homepage performance and original lore evidence
+
+- Inline the homepage stylesheets, minified soundtrack controller and 2,146-byte WebP portrait. Keep the original 128×128 favicon and shared assets for internal pages.
+- Resolve static link targets at build time. Retain browser handling for dynamically inserted links, including search results and language suggestions.
+- Defer offscreen research cards, remove the hero background blur and use ResizeObserver to update soundtrack clearance when the controls change size.
+- Check the contents, order and number of Google Analytics, Microsoft Clarity and Mixpanel loaders before publication. Keep Mixpanel Session Replay at 100% of eligible sessions with text and input masking.
+- Explain how Seraphine helped the Brackern by singing their elegy to spread awareness. Link the two Google AI Overview screenshots to Necrit’s comparison at 02:14–02:42 and all six biography revisions.
+
 ## 2026-12-27 (UTC) — TBSkyen’s personal insult and Patreon block
 
 - Publish my invitation of 4 November 2026 at 08:33 and TBSkyen’s reply across 11 English articles and ten translated profiles. Compare his “parasocial weirdo” insult with his 12 October 2020 Patreon admission at 07:53–07:58.
@@ -36,7 +44,7 @@
 - Refine search titles and descriptions across 218 canonical pages, including translated pages, and foreground the original Brackern lore findings.
 - Add the dedicated `/seraphine-lore/` landing page with the original 2016–2020 sources, biography chronology, six revisions, Brackern fact checks and links from the homepage, character guide, original lore and research directory.
 - Remove the obsolete recommendations and correspondence from the README and published site; move the BBC discrimination-settlement source to the opening misogyny context, simplify the Search Rankings heading and correct the song-reference capitalisation.
-- Retire the Operation DreamSONG article and redirect its URL to the consolidated Reddit moderation evidence; retain the original DreamSONG lore and mock interview archive.
+- Retire the Operation DreamSONG article and redirect its URL to the consolidated Reddit moderation evidence; retain the original DreamSONG lore.
 - Shorten the press briefing, correct its evidence counts, remove administrative placeholders and repair the BBC homepage link attributes.
 - Replace the incomplete NickyBoi caption with the timestamped source comparison and audience-manipulation finding, retaining both visual exhibits in their existing locations.
 - Complete the approved editorial audit: remove repetitive article disclaimers and process commentary, shorten translation attributions, strengthen both timestamped influencer captions and retain the original evidence, source credits and exhibit placement.
@@ -461,7 +469,7 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 - Expand Simplified Chinese localisation with 18 translated articles, including the historical biography, Champion Insights, DreamSONG, ELEGY and HEARTSONG. Retain reciprocal hreflang and the existing language infrastructure.
 - Generate standalone XML and plain-text canonical sitemaps alongside Astro's original sitemap index and child sitemap. Preserve robots.txt discovery and deployment-integrated IndexNow notifications.
 - Record the 15 December search baseline: 913 Google impressions, 12 clicks and 1.31% CTR in the displayed reporting period; first recorded indexing of 11 pages on 28 November during BETA. Official v1.0.0 release remains 13 December.
-- Record Bing sitemap acceptance and the completed priority Brave, Wiby and Marginalia submissions. Google sitemap fetch failures remain outstanding. Resume the manual Google priority queue at HEARTSONG (16 remaining at the recorded checkpoint). English lore discovery remains the priority.
+- Record Bing sitemap acceptance and the completed priority Brave, Wiby and Marginalia submissions. Google sitemap fetch failures remain outstanding. English lore discovery remains the priority.
 
 ### Engineering achievements, performance and accessibility
 
@@ -635,7 +643,7 @@ Love you. <3
 
 - Advance the package version from 0.9.1 to 1.0.0. Upgrade Astro 7.4.13 to 7.4.14 and Sharp 0.34.5 to 0.35.6; retain @astrojs/sitemap 3.7.6. Address the Sharp librsvg advisory GHSA-wq5f-xc86-pv6w.
 - Generate and commit the npm v3 lockfile from the official registry; verify its SHA-256 and a clean `npm ci`.
-- Complete the full npm audit: zero critical, high or low findings; four moderate package findings in the Astro/SVGO/CSS dependency chain remain. Reject npm's proposed breaking Astro 5 downgrade. Preserve the [audit report](docs/npm-audit-2026-12-13.json) and [remediation record](docs/dependency-security-audit-2026-12-13.md).
+- Complete the full npm audit: zero critical, high or low findings; four moderate package findings in the Astro/SVGO/CSS dependency chain remain. Reject npm's proposed breaking Astro 5 downgrade. Preserve the [audit report](docs/npm-audit-2026-12-13.json).
 - Fix the CI research-navigation test to verify generated video evidence via the YouTube register without disabling existing checks ([15e9487](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/15e948783c498ebde2750b2475242709e80ff73d)).
 - Validate all 107 regression tests, a production build of 156 pages and 125 generated 1200 × 630 social-card PNGs on the isolated [release validation run](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49098308050).
 - Retain the existing Pages deployment, tagged-release workflow and verified backup automation. Live publication is checked separately.

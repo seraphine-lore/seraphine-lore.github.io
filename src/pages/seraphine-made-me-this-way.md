@@ -72,4 +72,4 @@ Listen to the [distributed YouTube recording](https://www.youtube.com/watch?v=F9
 
 ## Ownership
 
-The song, lyrics and character belong to their respective rights holders. This independent article provides musical commentary. It does not claim ownership of the original work.
+The song, lyrics and character belong to their respective rights holders.

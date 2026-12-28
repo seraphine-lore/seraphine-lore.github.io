@@ -55,7 +55,7 @@ The 2020 changelog cited **0 supporting sources** for the “ignorant rather tha
 
 [First historical lore correction — 4091925](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4091925) · [Second historical lore correction — 4098382](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=4098382) · [Permanent revision provenance](/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md).
 
-The 30 November acknowledgement records the thank-you notification. It is not the actual edit timestamp. The two permanent revision IDs were supplied on 20 December 2026; the live comparisons returned access errors during this review.
+The 30 November acknowledgement records the thank-you notification. It is not the actual edit timestamp. The two permanent revision IDs were supplied on 20 December 2026. Attempts to open the comparisons that day returned access errors.
 
 [Original acknowledgement screenshot](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png) · [Wiki evidence manifest](/OSINT/Wikipedia/manifest.json).
 

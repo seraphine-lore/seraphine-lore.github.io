@@ -9,7 +9,7 @@ New to the character? Start with our [Seraphine character guide](/seraphine/) fo
 
 ## All Seraphine songs — discography and listening guide
 
-Seraphine's music is part of her identity, both as the Piltovan musician in Runeterra and as an independent artist in the fictional K/DA music universe. This guide connects the six core recordings associated with Riot's 2020 character introduction to their original release sources and our more detailed articles.
+Seraphine's music is part of her identity, both as the Piltovan musician in Runeterra and as an independent artist in the fictional K/DA music universe.
 
 | Song | Release date | Type | Listen and explore |
 | --- | --- | --- | --- |

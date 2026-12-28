@@ -97,4 +97,4 @@ The long reply also compares the Seraphine influencer coverage with 2XKO. The cu
 
 ## OSINT evidence
 
-[Eight-capture evidence manifest](/OSINT/reddit/reddit-against-all-evil-seraphine-can-conjure-all-the-wickedness-her-hextech-platform-can-produce-we-will-send-unto-her-only-you-rip-and-tear-skarner-until-its-done/manifest.json) — capture order, original filenames, byte counts and SHA-256 checksums. The original images are preserved in the local archive; binary publication remains pending. The source share identifier is recorded without an outbound Reddit hyperlink.
+[Eight-capture evidence manifest](/OSINT/reddit/reddit-against-all-evil-seraphine-can-conjure-all-the-wickedness-her-hextech-platform-can-produce-we-will-send-unto-her-only-you-rip-and-tear-skarner-until-its-done/manifest.json) — capture order, original filenames, byte counts and SHA-256 checksums. The eight original images are archived locally.

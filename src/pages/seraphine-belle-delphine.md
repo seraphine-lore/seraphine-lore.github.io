@@ -27,8 +27,6 @@ These examples establish that the comparison circulated. They are illustrative e
 
 Consider the same character with a different hair colour. Her empathy, voice, magical hearing, song, relationships and narrative remain unchanged. The visual shorthand driving the comparison loses its most obvious feature. Similar-sounding names alone are hardly a serious basis for equating the two.
 
-This is a test of the reasoning behind the comparison, not an experiment establishing what every historical commenter would have done.
-
 ## The actual character — Riot's own documentation
 
 Riot's [Champion Insights: Seraphine, 12 October 2020](https://www.leagueoflegends.com/en-au/news/dev/champion-insights-seraphine/) explicitly distinguishes the contemporary K/DA social-media persona from the Runeterran character. The designers explain that empathy, music and connection were central to her conception. They also describe her capacity to hear the Brackern and her concern for the souls around her.

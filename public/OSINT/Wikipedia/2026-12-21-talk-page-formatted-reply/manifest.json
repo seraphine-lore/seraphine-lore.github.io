@@ -1,7 +1,7 @@
 {
   "captureDate": "2026-12-21",
   "deviceTime": "00:40–00:41",
-  "dateBasis": "Local date inferred from the supplied conversation sequence crossing midnight; screenshot clocks show time only.",
+  "dateBasis": "Local date inferred from the sequence across midnight (UTC+8). The screenshots show time only.",
   "timezone": "UTC+8 (conversation local time; device timezone not independently established)",
   "page": "Talk:Seraphine (League of Legends)",
   "topicTitle": "Significant problems contaminating SEO over 6+ years.",

@@ -16,7 +16,7 @@ Thai gaming publication [Mustplay](https://www.mustplay.in.th/content/page/5f9bb
 
 Riot maintains an [official Thai-language Seraphine page](https://wildrift.leagueoflegends.com/th-th/champions/seraphine/) covering her abilities and skins.
 
-The November report documents positive local engagement; historical Thai Spotlight rating counts remain outstanding.
+The November report documents positive local engagement. Historical Thai Spotlight rating counts remain unavailable.
 
 See [Wild Rift](/seraphine-wild-rift/) and [K/DA](/seraphine-kda/).
 

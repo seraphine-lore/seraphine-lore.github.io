@@ -74,4 +74,4 @@ Use the Heartsong audio tab in the [League Wiki](https://wiki.leagueoflegends.co
 - [League Wiki — Seraphine cosmetics](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics)
 - [League Wiki — Seraphine audio](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio)
 
-Seraphine and associated game assets belong to their respective rights holders. This independent article provides commentary and source references.
+Seraphine and associated game assets belong to their respective rights holders.

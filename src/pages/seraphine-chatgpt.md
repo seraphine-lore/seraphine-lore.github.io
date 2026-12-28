@@ -50,7 +50,7 @@ The deduction identifies the commercial-incentive argument as an inference. Redd
 | 7 December 2026 | [Existing accountability article](/seraphine-ai-hallucinations/) | Account of the Reddit sourcing error and subsequent correction. |
 | 7 December 2026 | [Git commit 1b3b3ac](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/1b3b3ac7f602cc58e070bc927922761003170daa) | The corrected committed text and its direct source links; commit object checked in the local archive. |
 
-Original full ChatGPT transcripts, dedicated screenshots and model identifiers for these two exchanges are not present in the repository evidence set used for this article. The recorded acknowledgement is not a provider investigation outcome. The commit documents the correction, not the full preceding conversation. Neither case establishes a change to OpenAI's training data or a permanent model-wide correction.
+The repository lacks full transcripts, dedicated screenshots and model identifiers for both exchanges. The recorded acknowledgement is not a provider investigation outcome. The commit documents the correction, not the full preceding conversation. Neither case establishes a change to OpenAI's training data or a permanent model-wide correction.
 
 ## Accountability across AI providers
 

@@ -15,7 +15,7 @@ The screenshot shows two consecutive results from seraphine-lore.github.io, belo
 ## Screenshot provenance
 
 - Original filename: `1000393479.png`.
-- The conversation attachment was delivered as WebP despite the original PNG filename. The publication asset was converted to an actual PNG without resizing or changing decoded pixels.
+- The original .png file contained WebP data. The publication asset was converted to an actual PNG without resizing or changing decoded pixels.
 - Dimensions: 709 × 1536 pixels.
 - Supplied attachment: 88,406 bytes; SHA-256: `d94a0f4cca1bba83dabd8ba24af66e723308ecf6047ac731f9b5e8275f731d7c`.
 - Published PNG: 530,011 bytes; SHA-256: `6bd30dd66900d645664c01d4a6d6a79b8385f99270bfaefed255042f98358c54`.

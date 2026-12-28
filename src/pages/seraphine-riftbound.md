@@ -44,7 +44,7 @@ Riot's [original Champion Insights: Seraphine, published 12 October 2020](https:
 
 The Riftbound design is thematically consistent with those ideas: cooperation, inspiration, a growing audience and abilities that benefit from allies acting together. The comparison concerns character design; trading-card mechanics cannot independently settle disputed historical lore.
 
-It is worth appreciating what the character actually does across Riot's games. The **Starry-Eyed Songstress** has a mechanical identity that rewards coordination and makes the collective performance matter.
+The **Starry-Eyed Songstress** has a mechanical identity that rewards coordination and makes the collective performance matter.
 
 ## Showdown Deck — Seraphine versus Evelynn
 

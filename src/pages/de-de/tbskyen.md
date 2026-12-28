@@ -4,7 +4,7 @@ title: "TBSkyen — Seraphine: Hetze und Jugendschutz"
 description: "TBSkyen warnte vor Risiken für 13-jährige @seradotwav-Fans, verdiente via Patreon an seinem Publikum und schürte Hass. Junge Spieler riskieren Belästigung."
 original: "/seraphine-tbskyen/"
 ---
-Diese Seite enthält eine deutsche Zusammenfassung der Untersuchung. Zitate wurden zum leichteren Verständnis übersetzt. Der genaue Wortlaut kann im [vollständigen englischen Bericht](/seraphine-tbskyen/) und im [Primärquellenarchiv](/primary-source-archive/) überprüft werden.
+Zitate wurden zum leichteren Verständnis übersetzt. Der genaue Wortlaut kann im [vollständigen englischen Bericht](/seraphine-tbskyen/) und im [Primärquellenarchiv](/primary-source-archive/) überprüft werden.
 
 ## Umfang der Untersuchung
 

@@ -10,39 +10,23 @@ test('all document layouts place the recommended background context first, befor
     assert.match(source, /<header class="topbar">\s*<InvestigationUpdate\s*\/>\s*<div class="topbar-inner">[\s\S]*?<ResearchQuickLinks[^>]*placement="header"[^>]*\/>[\s\S]*?<\/header>/, name);
   }
 });
-test('update links to an existing evidence anchor and uses a timestamp', () => {
-  const banner = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8');
+test('Reddit moderation evidence retains its anchor and local capture time', () => {
   const page = readFileSync(new URL('../src/pages/seraphine-reddit-censorship.md', import.meta.url), 'utf8');
-  assert.ok(banner.includes('seraphine-reddit-censorship/#reddit-moderation-and-engagement-2026-12-03'));
   assert.ok(page.includes('id="reddit-moderation-and-engagement-2026-12-03"'));
-  // Internal evidence navigation should remain in the current tab.
-  assert.match(banner, /<a href=\{url\}\s+target="_self"\s+rel="noopener noreferrer">/);
-  assert.ok(banner.includes('2026-12-03T07:40:00+07:00'));
+  assert.ok(page.includes('Capture (3 December, WIB)'));
+  assert.ok(page.includes('| r/youtubedrama | 07:40 |'));
 });
 
-test('website retains archived red notice; README excludes hidden content', () => {
+test('the header and README contain no hidden notice', () => {
   const banner = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8');
   const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
-  assert.match(banner, /RED NOTICE — FAO: ASHA SHARMA/);
-  assert.doesNotMatch(banner, /RED NOTICE[^\n]*ELON MUSK/);
-  assert.match(banner, /CTO — POST-HOSPITALISATION RECOVERY/);
-  assert.match(banner, /Scentaraphine, his wife/);
+  assert.doesNotMatch(banner, /<!--|SHOW_LEGACY_RED_NOTICE|notice-toggle/);
+  assert.equal((banner.match(/<details\b/g) ?? []).length, 1);
   assert.doesNotMatch(readme, /<!--|-->|CTO STATUS: 1 HP|ENDGAME — X months/);
-  assert.match(banner, /datetime="2026-12-13"/);
-  assert.match(banner, /datetime="2026-12-14"/);
 });
 
-test('technical SEO context and original MGS2 viewing share a collapsed toggle; legacy notice is build-time gated', () => {
-  const banner = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8');
-  assert.match(banner, /const SHOW_LEGACY_RED_NOTICE = false;/);
-  const legacy = banner.indexOf('{SHOW_LEGACY_RED_NOTICE && (');
-  const current = banner.indexOf('{!SHOW_LEGACY_RED_NOTICE && (');
-  assert.ok(legacy > 0 && current > legacy);
-  const archived = banner.slice(legacy, current);
-  const visible = banner.slice(current, banner.indexOf('<style>', current));
-  assert.match(archived, /PROJECT RED NOTICE/);
-  assert.match(archived, /ChildhoodDreams/);
-  assert.match(archived, /culture-exhibits/);
+test('technical SEO context and original MGS2 viewing share a collapsed toggle', () => {
+  const visible = readFileSync(new URL('../src/components/InvestigationUpdate.astro', import.meta.url), 'utf8').split('<style>')[0];
   assert.match(visible, /SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES/);
   assert.match(visible, /\(SEO, AI, SEXUAL HARASSMENT, MISOGYNY &amp; CHILD SAFETY\)/);
   assert.match(visible, /1 DECEMBER 2026 — FACTUAL FIXES UNDONE/);

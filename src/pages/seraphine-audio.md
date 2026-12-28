@@ -11,7 +11,7 @@ description: "Explore Seraphine's League of Legends voice lines, champion intera
 
 Seraphine's spoken dialogue, singing, humming, ability sounds and musical themes are part of her characterisation. Reading the dialogue in context and listening to the original delivery can reveal aspects of her personality that are easily lost when a single line is quoted in isolation.
 
-**Complete audio reference: [Seraphine/Audio — League of Legends Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio).** The community-maintained wiki provides Riot's in-game audio recordings and transcripts. This independent research page indexes those sources and provides original commentary; it is not a replacement for the audio archive.
+**Complete audio reference: [Seraphine/Audio — League of Legends Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio).** The community-maintained wiki provides Riot's in-game audio recordings and transcripts.
 
 See the [Seraphine skins catalogue](/seraphine-skins/) for the visual designs, release dates and alternate-universe contexts of these audio sets.
 

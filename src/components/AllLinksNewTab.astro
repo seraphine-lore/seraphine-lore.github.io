@@ -29,7 +29,7 @@
   const initialise = () => {
     if (document.documentElement.dataset.newTabLinks === 'ready') return;
     document.documentElement.dataset.newTabLinks = 'ready';
-    prepareSubtree(document);
+    if (!document.body.hasAttribute('data-static-link-targets')) prepareSubtree(document);
 
     // Search results, language suggestions and finding permalinks arrive later.
     // Write attributes only when needed, so our observer cannot loop on itself.

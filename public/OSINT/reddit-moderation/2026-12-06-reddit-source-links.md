@@ -19,7 +19,7 @@ Eight original Reddit share URLs supplied on 6 December 2026. Preserved for retr
 
 - Lux meme: **369 votes** reported on 6 December; **367 votes and 29 comments** in the 30 November capture.
 - The account displayed **High CQS**. In the [previously recorded community profile inspection](https://seraphine-lore.github.io/seraphine-reddit-shadowban/), u/Wombat_7379 stated: “Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.” The existing case study records the subsequent restrictions and unresolved cause.
-- The GitHub investigation crossposts in r/leagueoflegends and r/SkarnerMains are already covered by the [moderation event log](moderation-event-log.md). No new permalink for either crosspost was supplied with this batch. The recorded r/leagueoflegends moderator-removal capture is distinct from the earlier crosspost capture without a visible removal notice.
+- The GitHub investigation crossposts in r/leagueoflegends and r/SkarnerMains are already covered by the [moderation event log](moderation-event-log.md). The 6 December records contain no new permalink for either crosspost. The recorded r/leagueoflegends moderator-removal capture is distinct from the earlier crosspost capture without a visible removal notice.
 - Compare the visibility of the original lore with the competing false narrative. See the moderation event log for the recorded post-level outcomes and attribution.
 
 ## Related records

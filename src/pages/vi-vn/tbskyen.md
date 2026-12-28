@@ -4,7 +4,7 @@ title: "TBSkyen — Seraphine và an toàn trẻ em"
 description: "TBSkyen lo ngại cho fan @seradotwav 13 tuổi, kiếm tiền từ khán giả qua Patreon rồi lan truyền tin sai lệch. Người chơi trẻ có nguy cơ bị quấy rối."
 original: "/seraphine-tbskyen/"
 ---
-Đây là bản tóm tắt tiếng Việt của nhiệm vụ điều tra. Các trích dẫn được dịch để hỗ trợ đọc hiểu; có thể kiểm tra cách diễn đạt chính xác trong [báo cáo đầy đủ tiếng Anh](/seraphine-tbskyen/) và [kho lưu trữ nguồn sơ cấp](/primary-source-archive/).
+Các trích dẫn được dịch để hỗ trợ đọc hiểu; có thể kiểm tra cách diễn đạt chính xác trong [báo cáo đầy đủ tiếng Anh](/seraphine-tbskyen/) và [kho lưu trữ nguồn sơ cấp](/primary-source-archive/).
 
 ## Phạm vi điều tra
 

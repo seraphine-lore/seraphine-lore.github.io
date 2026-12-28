@@ -8,6 +8,4 @@
 - Consolidate the PC 26.24 and Wild Rift 7.3h build refreshes and dated build changelogs, preserving the 2020–2021 archives.
 - Update regression coverage and synchronise the package and lockfile to 1.7.1. No dependency or canonical URL changes.
 
-Release publication is gated by the successful production build, regression tests and Pages deployment.
-
 TRUTH >>>>>> ENGAGEMENT.

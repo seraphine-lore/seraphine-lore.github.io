@@ -23,7 +23,6 @@ const audioUrl = `${root}${soundtrackAssetPath()}`;
   const choices = widget?.querySelectorAll<HTMLButtonElement>('[data-soundtrack-choice]');
   if (widget && audio && choices?.length === 2 && !widget.dataset.initialised) {
     widget.dataset.initialised = 'true';
-    document.body.dataset.soundtrackPresent = 'true';
     let channel: BroadcastChannel | null = null;
     const id = crypto.randomUUID();
     const readState = () => {
@@ -85,14 +84,23 @@ const audioUrl = `${root}${soundtrackAssetPath()}`;
     document.addEventListener('click', retryAfterInteraction);
     document.addEventListener('keydown', retryAfterInteraction);
 
-    const measure = () => {
-      const bottom = Number.parseFloat(getComputedStyle(widget).bottom) || 12;
-      document.documentElement.style.setProperty('--soundtrack-clearance', `${Math.ceil(widget.getBoundingClientRect().height + bottom + 16)}px`);
+    let clearance = 0;
+    const updateClearance = (height: number) => {
+      const next = Math.ceil(height) + 16;
+      if (next === clearance) return;
+      clearance = next;
+      document.documentElement.style.setProperty('--soundtrack-clearance', `calc(${next}px + var(--soundtrack-bottom))`);
     };
-    const observer = 'ResizeObserver' in window ? new ResizeObserver(measure) : null;
-    observer?.observe(widget);
-    window.addEventListener('resize', measure);
-    measure();
+    const measure = () => updateClearance(widget.getBoundingClientRect().height);
+    const observer = 'ResizeObserver' in window ? new ResizeObserver(([entry]) => {
+      updateClearance(entry.borderBoxSize?.[0]?.blockSize ?? widget.getBoundingClientRect().height);
+    }) : null;
+    const observeSize = () => {
+      if (observer) observer.observe(widget, { box: 'border-box' });
+      else measure();
+    };
+    if (!observer) window.addEventListener('resize', measure);
+    observeSize();
     window.addEventListener('pagehide', () => {
       controller.leave();
       channel?.close();
@@ -102,8 +110,7 @@ const audioUrl = `${root}${soundtrackAssetPath()}`;
     window.addEventListener('pageshow', (event) => {
       if (!event.persisted) return;
       openChannel();
-      observer?.observe(widget);
-      measure();
+      observeSize();
       controller.resume();
     });
     void controller.start();
@@ -114,7 +121,7 @@ const audioUrl = `${root}${soundtrackAssetPath()}`;
     position: fixed;
     z-index: 80;
     inset-inline-end: max(.75rem, env(safe-area-inset-right));
-    bottom: max(.75rem, env(safe-area-inset-bottom));
+    bottom: var(--soundtrack-bottom);
     box-sizing: border-box;
     width: min(12rem, calc(100% - 1.5rem));
     max-height: calc(100dvh - 1.5rem);

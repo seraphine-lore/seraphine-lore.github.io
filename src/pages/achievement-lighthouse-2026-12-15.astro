@@ -93,7 +93,6 @@ const available = screenshots.filter(image => existsSync(resolve(process.cwd(), 
     <p><a href="https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49556234491">Validated production build — 151 JavaScript tests, four Python tests and 229 canonical URLs</a>.</p>
     <h2>Screenshot archive</h2>
     <p>{available.length} of {screenshots.length} PNG screenshots available in the public archive. <a href="/OSINT/achievements/2026-12-15-lighthouse-sha256.txt">PNG SHA-256 checksums</a>.</p>
-    {available.length === 0 && <p>The screenshots have been registered and are awaiting upload.</p>}
     <div class="achievement-gallery">
       {available.map(image => (
         <figure>

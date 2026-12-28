@@ -27,7 +27,7 @@ The preserved revision-history screenshot identifies:
 
 [Historical revision comparison — oldid 3146159](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=3146159) · [Preserved revision provenance](/OSINT/Wikipedia/league-wiki-october-2020-revision-provenance.md).
 
-The source register attributes the disputed changelog wording to Spideraxe30's edit. The revision-history screenshot records his contribution; the linked text comparison was inaccessible during this review and the correspondence between the supplied oldid and the screenshot entry has not been established.
+The source register attributes the disputed changelog wording to Spideraxe30's edit. The revision-history screenshot records his contribution; the revision comparison was inaccessible, so the supplied oldid remains unmatched to the screenshot entry.
 
 ## “Ignorant rather than complicit” — WHERE ARE THE PRIMARY SOURCES?
 

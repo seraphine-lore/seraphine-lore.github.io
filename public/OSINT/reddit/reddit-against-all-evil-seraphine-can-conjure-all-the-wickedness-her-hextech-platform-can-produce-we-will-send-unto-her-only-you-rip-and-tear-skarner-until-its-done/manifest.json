@@ -8,8 +8,8 @@
   "post_displayed_age": "6y",
   "displayed_post_score": 321,
   "displayed_comment_count": 31,
-  "archive_status": "Local archive; repository binary upload pending",
-  "note": "Git blob hashes calculated from original supplied bytes, not confirmation of upload. The supplied .png filenames contain WebP data; archived copies retain bytes with .webp extensions.",
+  "archive_status": "Originals archived locally",
+  "note": "Git blob hashes identify the original files. The .png files contain WebP data. The archived .webp copies retain the original bytes.",
   "screenshots": [
     {
       "original": "1000438866.png",

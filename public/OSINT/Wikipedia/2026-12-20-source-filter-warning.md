@@ -9,7 +9,7 @@
 - Actual format: WebP (RIFF, ICC profile), 709 × 1536 pixels.
 - File size: 93,176 bytes.
 - SHA-256: a0554097e03dfe1375d6439871d64a5c2f846905d12430f94ca90a20b2f39005.
-- Original binary supplied in conversation; repository binary upload pending. Hash calculated from original attachment, not a screenshot reconstruction.
+- The checksum identifies the original WebP file, which is absent from the public archive.
 
 ## Visible warning
 

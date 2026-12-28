@@ -5,7 +5,7 @@
 - Source: ten original screenshots and [shared Google AI conversation](https://share.google/aimode/XuQYP7dJMGH6Ao4uM).
 - Record date: 12 December 2026 (submission date). Device displays 14:08–14:12; timezone not visible. The question is timestamped 14:06 and the follow-up question 14:08.
 - Product surface: Google Search conversational AI / AI Mode (Google AI / Gemini). Model version not displayed.
-- The supplied share link could not be retrieved during preparation. This record transcribes the visible screenshots, not the complete conversation.
+- The share link was inaccessible. The transcript covers only the messages visible in the screenshots.
 
 ## Initial answer and source attribution
 

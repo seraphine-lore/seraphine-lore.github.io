@@ -31,14 +31,10 @@ The project's existing timestamped T B Skyen review examines the 13 October 2020
 
 Champion Insights predates the October video by one day. The champion theme does not: it was released on 29 October. Its absence from the earlier video cannot count as an omission of an available source.
 
-The separate 27 January 2021 review postdates the theme. According to the existing investigation's saved transcript (00:00–1:15:52), it does not explicitly discuss the theme. The review must be assessed independently from the October material.
+The separate 27 January 2021 review postdates the theme. According to the existing investigation's saved transcript (00:00–1:15:52), it does not explicitly discuss the theme.
 
-The audit also records criticism of Riot's narrative execution and the creator's express opposition to harassment of Riot creatives in his 14 October video. These remain relevant contextual evidence.
+The audit also records criticism of Riot's narrative execution and the creator's express opposition to harassment of Riot creatives in his 14 October video.
 
 ## Finding
 
 The primary sources support Seraphine's intended empathy and the continuity of the SONG / HEAR / ELEGY motifs. The selfish-indifference interpretation conflicts with Riot's published explanation of her intended characterisation.
-
-This does not resolve every criticism of the original narrative's execution, establish an individual's private motives or assign responsibility for subsequent harassment.
-
-**Research lesson:** Source completeness and chronology matter regardless of whether commentary supports or criticises a character.

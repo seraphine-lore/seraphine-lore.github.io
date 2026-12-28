@@ -44,7 +44,7 @@ Criticism of a character, horror art and harassment of real people are distinct.
 
 ## Evidence and related research
 
-The community-culture archive preserves the original screenshot. This page links to the evidence without displaying graphic artwork. The existing case study provides the detailed comparison and source history.
+The community-culture archive preserves the original screenshot.
 
 - [Community-culture provenance register](/OSINT/community-culture/manifest.json)
 - [Original Seraphine narrative](/seraphine-original-lore/)

@@ -1,5 +1,5 @@
 {
-  "description": "1 December 2026 Reddit post-level moderation evidence; device times as displayed, UTC+7 context. Repository exhibits converted from original WebP attachments to PNG without further pixel loss. Original and PNG SHA-256 hashes recorded; PNG binaries pending upload. No original post permalinks supplied for the removed posts.",
+  "description": "1 December 2026 Reddit post-level moderation evidence; device times as displayed, UTC+7 context. Repository exhibits converted from original WebP attachments to PNG without further pixel loss. The archive records SHA-256 hashes for the originals and conversions. The 15 PNG conversions are absent from the public archive. No original post permalinks supplied for the removed posts.",
   "relatedSource": "https://www.reddit.com/r/SkarnerMains/s/RMLnQtxAzL",
   "captures": [
     {
@@ -17,7 +17,7 @@
       "observation": "Profile shows greyed title and red removal indicator. The embedded screenshot displays the earlier gendered-insult post at 10:29 with score 5 and two comments.",
       "format": "PNG",
       "path": "public/OSINT/reddit-moderation/skarnermains-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "e2460863502efdbdf7311c476bb3b6dc3ed83913f9aaa61698df010b5ca21fc8"
     },
@@ -37,7 +37,7 @@
       "observation": "Profile shows greyed title and red removal indicator; 258 views visible. The same embedded screenshot is used.",
       "format": "PNG",
       "path": "public/OSINT/reddit-moderation/loreofleague-product-engineer-skarner-reads-and-loves-dreamsong-2016-i-wish-someone-could-hear-it.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "af89624c6b849fa9dbd385ac072ea0baf56065e5f0b7261ca2354020b95abf87"
     },
@@ -54,7 +54,7 @@
       "observation": "The message asks which rule led to removal and offers to tailor the post, including removing the image. No moderator response visible.",
       "format": "PNG",
       "path": "public/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "ad0c4946b015e1fd75154082790f2b96982f12509ad7aece952d33aeb958727a"
     },
@@ -71,7 +71,7 @@
       "observation": "The message asks which rule led to removal and offers to tailor the post. No moderator response visible.",
       "format": "PNG",
       "path": "public/OSINT/reddit-moderation/skarnermains-modmail-censorship.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "0bdcba0a8d30ed2619d544f753f0fdf9b29fe7f14e4c653e8b9e285ef1fc3ad2"
     },
@@ -90,7 +90,7 @@
       "moderatorStatement": "I don’t know. We didn’t remove it. It seems to have been done by reddit, must be breaking site rules or something.",
       "format": "PNG",
       "path": "public/OSINT/reddit-moderation/loreofleague-modmail-removed-post-about-lore-moderator-response.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "5d3dc418b76a1c78881e3dcd48404ae3b964d6fbed1c7625e6f0c8dbafb322b6"
     },
@@ -110,7 +110,7 @@
       "width": 853,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/indonesia-holiday-post-removed-wombat-7379-chat.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "89a0c235ed51944697aebda3a4371e9b4f2d437f0cdb1e87eabea4b32bed0ae3",
       "sha256": "499eedf5a5ca203b069182df77189422b8a23143ee60ed1cff99064efd65d9b6",
@@ -131,7 +131,7 @@
       "width": 709,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-2016-post-removed.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "9e71730eae923c299072636cef4fe84a21d4cee01fe4c18980e7bea92bfa4cf0",
       "sha256": "3d3eb610685b2b84516a54572222eb6b6dd69eb4b1e528541d12db2ed661a263"
@@ -150,7 +150,7 @@
       "width": 709,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-01-engagement-and-modmail.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "6f914c954d5fac19d2f20249778a72021b2226169d6932800b8e50833c328125",
       "sha256": "4193f6bab1305878fc8ae99030ad9ddf6848f152f8278c15395cc01d8501790d",
@@ -170,7 +170,7 @@
       "width": 709,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-02-previous-removal-and-modmail.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "d37989903d5215c59f6516aebd6ab42b16ee924b36e28ed16527665b328d2da6",
       "sha256": "691d597f550cdc05f1e9c1b9d864f4ae90038a903cf78a65c6ad5aefae556cfe",
@@ -190,7 +190,7 @@
       "width": 709,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-03-wiki-edit-acknowledgement.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "397550474f0a59c36f1196a9ae85490b871243346a888e94ef7c5b8a654c8e24",
       "sha256": "1267a1f89e71298722ac4cb8dd3b89932cb3cd294b280763f77b129faefe0315",
@@ -210,7 +210,7 @@
       "width": 709,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-04-discussion-on-lore-and-removals.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "74aaefa7c4a1d2bccadbe438831b6814e997d273a972624051c3260631a2eee3",
       "sha256": "411c01905a577bf7030069f1c4c145e604d528124b3339a06cc67affee2e0f73",
@@ -230,7 +230,7 @@
       "width": 709,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-05-community-anti-harassment-message.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "760ea683105bba1ff01d6ae992e8079e0fb41f02a9549a2fac5f61cac1bae5ad",
       "sha256": "aa1a06532d8cab82df69c022ec14c898d8be9df114e837c6bc923f1b7e8b1bf6",
@@ -250,7 +250,7 @@
       "width": 709,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-06-artwork-and-initial-response.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "80f478a1c0ee4c89c36bdd71accedd9f52d51510f4d0ac77d7bcf60b23f6254a",
       "sha256": "8db18924ab2f8ef863eed34cd018919db71fdc2b8e24c45b67cbc1f11da2efbc",
@@ -270,7 +270,7 @@
       "width": 709,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-07-artwork-clarification-and-apology.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "377f6258ec15c26721ec1c5f781915c75e51a3b8cbe805b95d47738dcb54fbf7",
       "sha256": "f0cc19936b299f5b0ccdbb19ea1f9feb3314de59f97e9b941ae40fbcb6052b3c",
@@ -290,7 +290,7 @@
       "width": 709,
       "height": 1536,
       "path": "public/OSINT/reddit-moderation/seraphinemains-dreamsong-thread-08-satire-and-shadowban-discussion.png",
-      "uploadStatus": "pending",
+      "uploadStatus": "not in public archive",
       "originalFormat": "WebP",
       "originalSha256": "278720e79ba6df39c67cc4ecc1d3f4de594c541c724024a443bdb9d25f331ba8",
       "sha256": "813fc3973db6fc795630f1e7a3ca0ac97b828b1f6cf44f7e3b3d892b3637a9f8",
@@ -393,7 +393,7 @@
       "width": 709,
       "height": 1536,
       "originalSha256": "cc362820553634a957dd1594a8ce17f8bb2ac654fb2c679f186c053b67d277a2",
-      "sourceNote": "Subreddit attributed by submitter; the screenshot shows the Moderators screen but not the community name. Status and tenure are UI labels at capture; they do not establish individual participation in any removal. Aggregate record only; original screenshot retained in the conversation, not republished."
+      "sourceNote": "Subreddit attributed by submitter; the screenshot shows the Moderators screen but not the community name. Status and tenure are UI labels at capture; they do not establish individual participation in any removal. Only aggregate figures are public."
     },
     {
       "filename": "2026-12-14-coolgithubprojects-reddit-filter-removal.webp",
@@ -434,7 +434,7 @@
       "displayedCommentCount": 0,
       "title": "SERAPHINE-LORE: An Astro-powered investigation into SIX years of League of Legends misinformation — even Wikipedia omitted official lore, AI retrieval now amplifies FALSE NARRATIVES, SEO contamination | 155 research pages, 11 languages, first-page Google visibility achieved",
       "observation": "The second submission appears in the supplied profile screenshot with nine views and no visible removal indicator at capture. Its subsequent moderation status is not established.",
-      "sourceNote": "The original submission includes the share URL and profile screenshot. No new image binary published in this update."
+      "sourceNote": "The original submission includes the share URL and profile screenshot."
     }
   ]
 }

@@ -23,7 +23,7 @@ Seraphine's cover of *All the Things She Said* brings a story of same-gender att
 | Writers | Martin Kierszenbaum, Trevor Charles Horn, Elena Vladimirovna Kiper, Ivan Nikolaevich Shapovalov, Valerij Valentinovich Polienko and Sergey Galoyan |
 | Recording rights | Riot Games, 2020 |
 
-The [Apple Music single](https://music.apple.com/us/album/all-the-things-she-said-single/1832856919) and [distributed recording](https://www.youtube.com/watch?v=FRUq854BvKU) confirm the release date. The [Genie release booklet](https://www.genie.co.kr/detail/albumInfo?axnm=81602288) and [Bugs credits](https://music.bugs.co.kr/album/20351123?wl_ref=M_contents_01_04) provide the fuller writing and production credits. The commercial distribution date is distinct from any earlier social-media appearance; the original posting timestamp has not been recovered for this article.
+The [Apple Music single](https://music.apple.com/us/album/all-the-things-she-said-single/1832856919) and [distributed recording](https://www.youtube.com/watch?v=FRUq854BvKU) confirm the release date. The [Genie release booklet](https://www.genie.co.kr/detail/albumInfo?axnm=81602288) and [Bugs credits](https://music.bugs.co.kr/album/20351123?wl_ref=M_contents_01_04) provide the fuller writing and production credits. The commercial distribution date is distinct from any earlier social-media appearance; the original posting time is unknown.
 
 ## What does All the Things She Said mean?
 

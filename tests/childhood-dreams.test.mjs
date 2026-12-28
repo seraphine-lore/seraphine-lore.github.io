@@ -4,26 +4,26 @@ import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
-const notice = read('src/components/InvestigationUpdate.astro');
 const childhood = read('src/components/ChildhoodDreams.astro');
 
-test('Childhood Dreams appears directly after MGS2 and before the cultural comparison', () => {
-  assert.match(notice, /import ChildhoodDreams from '\.\/ChildhoodDreams\.astro';/);
-  const mgs = notice.indexOf('id="prerequisite-player"');
-  const childhoodPosition = notice.indexOf('<ChildhoodDreams />');
-  const comparison = notice.indexOf('<section class="culture-comparison"');
-  assert.ok(mgs >= 0 && mgs < childhoodPosition && childhoodPosition < comparison);
-  assert.match(notice, /<\/section>\s*<ChildhoodDreams \/>\s*<section class="culture-comparison"/);
+test('Childhood Dreams links the recording, artwork, metadata and both cultural comparisons', () => {
+  const article = read('src/pages/seraphine-childhood-dreams.md');
+  for (const link of ['watch?v=2y9nE6E1cow', '/images/seraphine-childhood-dreams.jpg',
+    '/images/seraphine-childhood-dreams.source.json', '/seraphine-is-so-pretty/',
+    '/seraphine-it-that-sings-skarner-custom-skin/']) assert.ok(article.includes(link), link);
+  assert.match(article, /MINORS SAFEGUARDING/);
 });
 
-test('the existing warning, closed disclosure and both archived exhibits remain', () => {
-  const comparison = notice.match(/<section class="culture-comparison"[\s\S]*?<\/section>/)?.[0];
-  assert.ok(comparison);
-  assert.match(comparison, /Five years and five months later/);
-  assert.match(comparison, /<details>\s*<summary>View the two archived exhibits \(disturbing fictional body-horror imagery involving a teenage character\)<\/summary>/);
-  assert.match(comparison, /seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin\.png/);
-  assert.match(comparison, /2026-it-that-sings-instagram-engagement\.jpeg/);
-  assert.equal((comparison.match(/<img /g) ?? []).length, 2);
+test('both archived cultural exhibits match their recorded checksums', () => {
+  const { captures } = JSON.parse(read('public/OSINT/community-culture/manifest.json'));
+  for (const filename of ['seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png',
+    '2026-it-that-sings-instagram-engagement.jpeg']) {
+    const capture = captures.find(item => item.filename === filename);
+    assert.equal(capture.path, 'public/OSINT/community-culture/' + filename);
+    const image = readFileSync(new URL('../' + capture.path, import.meta.url));
+    if (capture.sha256) assert.equal(createHash('sha256').update(image).digest('hex'), capture.sha256);
+    else assert.equal(createHash('sha1').update('blob ' + image.length + '\0').update(image).digest('hex'), capture.repositoryBlobSha);
+  }
 });
 
 test('the uploaded Childhood Dreams artwork matches its recorded checksum', () => {

@@ -58,7 +58,7 @@ The final visible November article contribution was at 13:11 on 30 November. The
 | 07:30 | +11,976 | Renewed controversy and historical misinformation propagation. |
 | 13:11 | +1,983 | Expand external links to original narrative and development sources. |
 
-The first five visible entries are not necessarily the entire set of changes restored by the rollback. The complete before-and-after diff was inaccessible during this review. The captured edit summary raises an editorial scope objection; it does not individually explain the employment, voice-credit or source omissions.
+The first five visible entries are not necessarily the entire set of changes restored by the rollback. The full revision comparison was inaccessible at the time. The captured edit summary raises an editorial scope objection; it does not individually explain the employment, voice-credit or source omissions.
 
 [Permanent rollback comparison — 1388979310](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&diff=prev&oldid=1388979310) · [Restored revision](https://en.wikipedia.org/w/index.php?oldid=1386546861) · [Original capture record and checksums](/OSINT/Wikipedia/2026-12-20-main-article-rollback.md).
 

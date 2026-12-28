@@ -41,7 +41,7 @@ citations:
 | Mid | Doran's Ring and potions | Blackfire Torch, Rylai's and Seraph's Embrace; Crimson Lucidity when available | Flash + Teleport | Q → E → W |
 | APC | Doran's Ring and potions | Blackfire Torch, Rylai's and Seraph's Embrace; Ionian Boots of Lucidity; situational Imperial Mandate | Flash + Teleport | Q → E → W |
 
-Rank Encore whenever available. Farming-role core options are popular completed items, not a claim that every match requires the same purchase order.
+Rank Encore whenever available. The farming builds show popular completed items. Adapt the purchase order to the match.
 
 ### Recommended runes by role
 

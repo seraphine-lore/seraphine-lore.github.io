@@ -102,4 +102,4 @@ Use [Riot's official music video](https://www.youtube.com/watch?v=3VTkBuxU4yk), 
 
 The official video description, Riot's 2020 developer publications, the Axis Studios production portfolios and the contemporary release reproduction were consulted on 13 December 2026. A complete independent audit of alternate lyric transcriptions and the translation-credit revision history was not undertaken.
 
-The original recording, lyrics, character and video belong to their respective rights holders. This independent article provides original musical commentary and links to the original sources; it does not redistribute music or complete lyrics.
+The original recording, lyrics, character and video belong to their respective rights holders.

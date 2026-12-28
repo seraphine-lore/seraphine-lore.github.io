@@ -33,7 +33,7 @@ description: "A fair Instagram fan retelling of Seraphine's official League of L
 | Shares | 1,830 |
 | Likes on the family-killing comment | 544 |
 
-The publication year follows the December 2026 capture and the displayed relative comment age. The exact publication time was not supplied. The Reel permalink was supplied on 19 December 2026.
+The publication year follows the December 2026 capture and the displayed relative comment age. The exact publication time is unknown. The investigation received the Reel permalink on 19 December 2026.
 
 <figure>
   <a href="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png"><img src="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-instagram-engagement.png" alt="FirstRespawn (@firstrespawn) Instagram Reel What If You Were Born as Seraphine? — Seraphine lore engagement: 7,600 likes, 72 comments, 319 reposts and 1,830 shares" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></a>

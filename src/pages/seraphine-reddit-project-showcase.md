@@ -75,6 +75,6 @@ The initial filtering event and the later discussion are separate platform obser
 - [Search, AI and information provenance](/seraphine-seo/)
 - [Full investigation](/seraphine-lore-misinformation-investigation/)
 
-Original capture retained privately; public exhibits are direct pixel crops rather than altered vote figures. Account identifiers and the exact third-party comment text are excluded from publication. This case study is about the exchange and platform reception, not identifying voters.
+Original capture retained privately; public exhibits are direct pixel crops rather than altered vote figures. Account identifiers and the exact third-party comment text are excluded from publication.
 
 **HEAR the human impact. Truth above all.**

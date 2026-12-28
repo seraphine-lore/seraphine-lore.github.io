@@ -26,7 +26,7 @@ seraphine-nickyboi§Seraphine Lore: NickyBoi — Audience Manipulation§NickyBoi
 seraphine-proguides§Seraphine Lore: ProGuides — Selective Evidence§ProGuides omitted Riot’s explanation that Seraphine cared for the trapped Brackern despite being unable to rescue them, although it cited the developer article.
 seraphine-skooch§Seraphine Lore: Skooch — Hate Wagon Farming§Skooch acknowledged milking Seraphine for every view he could. Four dated videos document attention farming, omitted lore context and his audience-facing claims.
 seraphine-tbskyen§Seraphine Lore: TBSkyen — MINORS, Hate Wagon & COMPLICITY§TBSkyen cited a 13-year-old fan, described Patreon monetisation and compared just THREE of SIX lore revisions. His later comments on slurs raise safeguarding concerns.
-§Seraphine Lore — Original Story, Skarner & Misinformation§Seraphine helped the Brackern by HEARING their suffering and SINGING their ELEGY. 18 video examinations document lore misinformation and real-player harassment.
+§Seraphine Lore — Original Story, Skarner & Misinformation§Seraphine helped the Brackern by singing their elegy to spread awareness. 18 video examinations document lore misinformation and real-player harassment.
 clan-ferros-genocide§Seraphine Lore: Clan Ferros & the Original Brackern Genocide
 cto-legal-statement§Seraphine Lore — Freedom of Expression
 firstrespawn-what-if-you-were-born-as-seraphine§Seraphine Lore: FirstRespawn — “What if you were born as Seraphine?” — FAIR RETELLING§FirstRespawn fairly retold Riot’s original Seraphine biography. A separate comment falsely blaming her for Skarner’s family received 544 likes in December 2026.

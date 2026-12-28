@@ -12,7 +12,7 @@ Philippine gaming publication [UnGeek](https://www.ungeek.ph/2020/10/the-k-da-al
 
 ## Research status
 
-These articles document local interest; historical Spotlight ratings remain outstanding. No Philippine approval percentage is assigned.
+The articles document local interest. Without historical Spotlight ratings, there is no basis for a Philippine approval percentage.
 
 See [Wild Rift](/seraphine-wild-rift/) and [K/DA](/seraphine-kda/).
 

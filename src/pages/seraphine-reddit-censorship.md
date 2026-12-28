@@ -70,7 +70,7 @@ The irony is that the project examines influencer accountability, misinformation
 
 **The earlier showcase was explicitly removed by Reddit's filters. This submission was explicitly removed by subreddit moderators, with spam cited as the reason.**
 
-The supplied Reddit share URL is retained for readers. The original screenshots remain privately preserved; the published exhibits are lossless crops of their decoded pixels with the specified redaction.
+The original screenshots remain privately preserved; the published exhibits are lossless crops of their decoded pixels with the specified redaction.
 
 ## 14 December 2026 — the recorded exchange
 

@@ -53,7 +53,6 @@
 | Source integrity | Historical versions, citations, original evidence files and SHA-256 provenance remain accessible. |
 | Navigation and accessibility | Shared navigation remains directly accessible across all eleven layouts; optional MGS2 context is keyboard-accessible and requires no interaction to reach research. |
 | Engineering quality | Locked dependencies, regression tests, production build and sitemap validation pass before release publication. |
-| Red notice refactor | Only recommended MGS2 background context is rendered in the shared notice position; original notice content is preserved in source, excluded from the generated HTML, and restorable by a build-time switch. |
 | Editorial quality | Accurate facts, original testimony, verbatim quotations, deliberate emphasis and consistent terminology. |
 
 ## Definition of Done
@@ -84,6 +83,7 @@ The website uses Astro, TypeScript and Markdown, with GitHub Actions publishing 
 | `public/robots.txt` | Crawler access and canonical sitemap discovery |
 | `src/layouts/` | Shared research layouts, navigation, breadcrumbs and structured data |
 | `src/pages/og/[slug].png.ts` | Individual social preview images |
+| `scripts/optimise-homepage.mjs` | Inline homepage CSS, the soundtrack controller and the header portrait, resolve static link targets and verify analytics script integrity |
 | `scripts/prepare-performance-assets.mjs` | Source integrity checks and Sharp portrait/favicon generation |
 | `src/lib/performance-assets.mjs` | Shared delivery-asset resolution with original-source fallbacks |
 | `src/lib/image-dimensions.mjs` | Build-time intrinsic image metadata for responsive evidence images |
@@ -118,7 +118,7 @@ The development and build commands generate the video and creator pages, prepare
 
 ```bash
 node --test tests/*.test.mjs
-python3 -m unittest discover -s tests -p test_sitemaps.py
+python3 -m unittest discover -s tests -p 'test_*.py'
 ```
 
 - Repository: `seraphine-lore/seraphine-lore.github.io`
@@ -165,12 +165,15 @@ python3 -m unittest discover -s tests -p test_sitemaps.py
 | v1.9.5 — Website analytics and evidence updates | 20 December 2026 (UTC+8) |
 | v1.9.6 — Mixpanel EU Research Engagement | 20 December 2026 (UTC+8) |
 | v1.9.8 — Mixpanel Click Autocapture | 20 December 2026 (UTC+8) |
+| [v1.9.9 — Homepage performance and original lore evidence](docs/releases/RELEASE-v1.9.9.md) | 28 December 2026 (UTC) |
 
 | Engineering achievement | Recorded result |
 | --- | ---: |
 | Canonical URLs in validated 20 December pre-v1.9.0 build | 264; 15 further skin routes authored for v1.9.0 |
 | JavaScript regression tests — validated 20 December pre-v1.9.0 build | 205 passed |
-| Python regression tests | 12 passed |
+| Python regression tests — previous result | 12 passed |
+| v1.9.9 regression tests | 267 JavaScript and 16 Python tests passed |
+| v1.9.9 internal link audit | 291 of 291 content routes reachable, 0 unresolved links |
 | Sitemap consistency | 0 missing canonical URLs; 0 duplicates |
 | Mobile Lighthouse — 15 December 2026 | 100 / 100 / 100 / 100 |
 | [Mobile Lighthouse retest — 18 December 2026](https://seraphine-lore.github.io/achievement-lighthouse-2026-12-15/#2026-12-18-mobile-retest) | 100 / 100 / 100 / 100; 2/2 agentic browsing |

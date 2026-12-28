@@ -8,6 +8,4 @@
 - Serve the original SHA-256-verified 128×128 Seraphine PNG favicon, preserving the previous 48×48 URL and optimised header portrait.
 - Synchronise the package and lockfile to 1.7.0. No dependency, README, historical evidence or existing route changes.
 
-Release publication is gated by the successful production build, regression tests and Pages deployment.
-
 TRUTH >>>>>> ENGAGEMENT.

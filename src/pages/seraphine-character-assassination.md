@@ -11,7 +11,7 @@ Riot's original Seraphine is a young musician who struggles with overwhelming pe
 
 **Criticise the writing that exists. Do not replace it with writing that does not exist and then congratulate yourself for criticising it.**
 
-Here, character assassination refers to the distortion of a fictional character's established personality through selective presentation. It is not a claim that everyone who disliked Seraphine participated in a coordinated campaign.
+Here, character assassination refers to the distortion of a fictional character's established personality through selective presentation. Individual criticism alone does not establish coordination.
 
 ## The evidence was available before the accusations
 

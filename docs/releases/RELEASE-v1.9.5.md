@@ -8,6 +8,4 @@
 
 This release corrects the version number from v1.8.5 to v1.9.5 and replaces the incorrectly numbered release. Existing v1.9.0 and v1.9.1 releases are retained; all current source is preserved.
 
-Release publication follows successful build, tests and Pages deployment.
-
 [Full changelog](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/CHANGELOG.md) · [Website](https://seraphine-lore.github.io/)

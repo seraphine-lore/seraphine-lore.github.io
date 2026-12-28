@@ -4,7 +4,7 @@ title: "TBSkyen — Seraphine nefreti ve çocuklar"
 description: "TBSkyen 13 yaşındaki @seradotwav hayranları için kaygı duydu, Patreon'da kitlesinden kazandı ve nefreti körükledi. Genç oyuncular taciz riski altında."
 original: "/seraphine-tbskyen/"
 ---
-Bu sayfa incelemenin Türkçe özetidir. Alıntılar okumayı kolaylaştırmak için çevrilmiştir; özgün ifadeler [İngilizce tam raporda](/seraphine-tbskyen/) ve [birincil kaynak arşivinde](/primary-source-archive/) kontrol edilebilir.
+Alıntılar okumayı kolaylaştırmak için çevrilmiştir; özgün ifadeler [İngilizce tam raporda](/seraphine-tbskyen/) ve [birincil kaynak arşivinde](/primary-source-archive/) kontrol edilebilir.
 
 ## İnceleme kapsamı
 

@@ -109,6 +109,6 @@ The [Seraphine SONG catalogue](/seraphine-songs/) indexes the six core 2020 reco
 
 ## Ownership and sources
 
-The original composition, cover recording, character and artwork belong to their respective rights holders. This independent research article provides release information and original thematic commentary. Source review: 13 December 2026 (Malaysia local date). The original July social-media post was consulted through its contemporary reproduction; the direct YouTube recording link is preserved from the existing archive and could not be reopened during this review. The distributed single was confirmed through Spotify and Qobuz.
+The original composition, cover recording, character and artwork belong to their respective rights holders. Source review: 13 December 2026 (Malaysia local date). The original July social-media post was consulted through its contemporary reproduction; the archived YouTube link could not be reopened on 13 December 2026. The distributed single was confirmed through Spotify and Qobuz.
 
 [Follow the original @seradotwav musical campaign from Childhood Dreams to MORE](/seraphine-seradotwav/).

@@ -195,4 +195,4 @@ The [patch 26.17 cosmetics record](https://wiki.leagueoflegends.com/en-us/V26.17
 
 ## Ownership and attribution
 
-Seraphine, her official skins, splash art, game audio and associated intellectual property belong to Riot Games or their respective rights holders. This independent article provides catalogue information, criticism and original character analysis. Official splash images displayed above link to Riot's original assets. The site does not claim ownership of those images or audio.
+Seraphine, her official skins, splash art, game audio and associated intellectual property belong to Riot Games or their respective rights holders. Official splash images displayed above link to Riot's original assets. The site does not claim ownership of those images or audio.

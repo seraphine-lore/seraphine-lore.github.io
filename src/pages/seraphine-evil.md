@@ -37,7 +37,7 @@ Those are substantive criticisms of the writing. They do not require pretending 
 
 ## Apply the same standard to other champions
 
-The [double standards comparison](/seraphine-double-standards/) examines Clan Ferros and the historical extraction of Brackern crystals alongside characters whose narratives explicitly describe deliberate cruelty. This is a comparison of fictional conduct, not a judgement of the people who enjoy playing those champions.
+The [double standards comparison](/seraphine-double-standards/) examines Clan Ferros and the historical extraction of Brackern crystals alongside characters whose narratives explicitly describe deliberate cruelty.
 
 A consistent moral analysis asks who caused the harm, what the character knew, what alternatives were available, and what the character intended. It does not begin and end with whether a character is popular or irritating.
 

@@ -56,7 +56,7 @@ Sources: [Riot's champion profile](https://www.leagueoflegends.com/en-us/champio
 | Is she bisexual? | A character interpretation examined through songs and interactions in [Seraphine LGBT](/seraphine-lgbt/); an explicit official label has not been identified. |
 | Is K/DA the same continuity as Runeterra? | No; the virtual music setting and original Runeterra narrative should be distinguished. |
 
-The League Wiki also records age information attributed to a developer with an in-world year. The [Universe reference](https://wiki.leagueoflegends.com/en-us/Universe%3ASeraphine) is a useful starting point for such trivia; Riot's public champion profile does not give a numerical age. This register does not turn a time-specific age reference into an unqualified present-day age.
+The League Wiki also records age information attributed to a developer with an in-world year. The [Universe reference](https://wiki.leagueoflegends.com/en-us/Universe%3ASeraphine) is a useful starting point for such trivia; Riot's public champion profile does not give a numerical age.
 
 ## More Seraphine research
 

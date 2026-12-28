@@ -59,7 +59,7 @@ The dated Chinese Diamond+ snapshot preserved in the [Wild Rift build review](/s
 | Black Mist Scythe, Echoes of Helia, Ardent Censer | 51.1% | 23.6% |
 | Black Mist Scythe, Imperial Mandate, Rylai's Crystal Scepter | 49.5% | 19.2% |
 
-Those are core-item statistics, not Aery-versus-Ice-Overlord win rates. No independent rune-specific sample size was supplied in the recorded snapshot. Pick the rune and item route to solve the same problem rather than equating a popular item combination with a proven keystone advantage.
+Those are core-item statistics, not Aery-versus-Ice-Overlord win rates. The snapshot gives no separate sample size for each rune. Pick the rune and item route to solve the same problem rather than equating a popular item combination with a proven keystone advantage.
 
 ### Role and mode changes
 

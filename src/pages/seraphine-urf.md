@@ -14,7 +14,7 @@ citations:
 
 **PC League of Legends · Archived ARURF patch 26.4 data · Availability reviewed 20 December 2026.**
 
-The last recorded 2026 ARURF run began in patch 26.2. It has ended, and no next run is confirmed in the reviewed schedule. This is an archive and preparation guide, not a claim that URF is currently playable.
+The last recorded 2026 ARURF run began in patch 26.2. It has ended, and no next run is confirmed in the reviewed schedule.
 
 [Current ARAM Mayhem](/seraphine-aram-mayhem/) · [Arena](/seraphine-arena/) · [Standard ranked build](/seraphine-build/)
 
