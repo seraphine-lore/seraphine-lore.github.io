@@ -1,0 +1,48 @@
+{
+  "platform": "Wikitubia (Fandom)",
+  "page": "https://youtube.fandom.com/wiki/T_B_Skyen",
+  "contributorEdit": "https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804",
+  "revisionTimesDisplayed": [
+    "2026-12-24 22:00",
+    "2026-12-24 22:11"
+  ],
+  "captureDate": "2026-12-27",
+  "commentTimesDisplayed": [
+    "10/03/2023",
+    "18/07/2025",
+    "31/08/2026",
+    "15m"
+  ],
+  "captures": [
+    {
+      "original": "screencapture-youtube-fandom-wiki-T-B-Skyen-2026-12-27-11_22_48.webp",
+      "filename": "tbskyen-wikitubia-controversy-revision.webp",
+      "description": "24 December 2026, 22:00 and 22:11. The later edit renamed the section “Controversy”. Captured 27 December at 11:22:48 according to the filename.",
+      "width": 763,
+      "height": 2047,
+      "bytes": 133318,
+      "sha256": "af91ed287d0ddb9b69e854f2b34286f39869ecb04ccd5ac61bec3e8a951e11ea",
+      "gitBlobSha": "902e38e0c7974ce43bb95a69e08499d5ee72ce20"
+    },
+    {
+      "original": "screencapture-youtube-fandom-wiki-T-B-Skyen-2026-12-27-11_39_58.webp",
+      "filename": "tbskyen-wikitubia-article-and-comments.webp",
+      "description": "The full article, six-revision table, references, comment thread and embedded Patreon exchange. Capture filename dated 27 December 2026 at 11:39:58.",
+      "width": 584,
+      "height": 2047,
+      "bytes": 82672,
+      "sha256": "bde79462185b66f76fc025c8f0ccdfd5ab53aa3311c72f06c031007678d03a95",
+      "gitBlobSha": "8d647006b33fe7d1ef92934f01637fc41c1f8b8a"
+    },
+    {
+      "original": "Screenshot 2026-12-27 115121.webp",
+      "filename": "tbskyen-wikitubia-twitter-blocking-comments.webp",
+      "description": "One comment and three replies. The last reply includes the Patreon exchange. The filename records 27 December 2026 at 11:51:21. The post’s own label reads “15m”.",
+      "width": 1333,
+      "height": 1264,
+      "bytes": 56574,
+      "sha256": "bef072623aea0d3a95ce83aadf842925d63ca046f421c10152db2c2a5b287be0",
+      "gitBlobSha": "1f705516eb6707561d27f4bd9ff783b696feb774"
+    }
+  ]
+}

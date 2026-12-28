@@ -204,6 +204,14 @@ On 12 October 2020, [TBSkyen](https://seraphine-lore.github.io/tbskyen/) acknowl
 
 Patreon is a paid creator-membership platform; a parasocial relationship is a one-sided emotional attachment to a media figure. In the same video, he raised concerns about a “13-year-old kid” following Seraphine's social-media marketing campaign, which portrayed her as an aspiring musician in the alternative universe of Riot's virtual K-pop group K/DA.
 
+On **4 November 2026 at 08:33**, I offered TBSkyen the opportunity to answer my questions before I reported my findings. He responded with a **personal insult** and blocked me.
+
+> You seem like a parasocial weirdo, so I'm going to refund your pledge and block you.
+
+Wikitubia readers had already criticised him for blocking people on Twitter in March 2023 and avoiding different opinions in July 2025.
+
+[Patreon exchange and Wikitubia comments](https://seraphine-lore.github.io/tbskyen-controversy/) · [My Wikitubia edit](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804)
+
 His January 2021 review compared only THREE of SIX biography revisions. On 18 June 2021, whilst repeating the career-exploitation narrative, he acknowledged:
 
 > when i get comments about seraphine there's like an 80 PERCENT CHANCE that i HAVE TO DELETE THEM because they contain some kind of SLUR OR VIOLENT INSULT
@@ -821,7 +829,7 @@ The investigation distinguishes Riot's documented quality-assurance failure, inc
 
 The [21 October 2026 X discussion](https://x.com/goldendoggyxx/status/2112944215269265494) and [22 October response](https://x.com/deicideares/status/2113284073640845328), which attracted more than 10,000 likes, prompted the investigation. The subsequent primary-source correction was acknowledged; my boosted post recorded 133 views before promotion was paused.
 
-Craisze's [11 October 2026 "academic" retrospective](https://www.youtube.com/watch?v=mFYmIWNxx6w), described by the influencer as master's-level coursework, recycles historical misinformation. Timestamped cross-examination:
+Craisze's [11 October 2026 "academic" retrospective](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), described by the influencer as master's-level coursework, recycles historical misinformation. Timestamped cross-examination:
 
 | Timestamp | Finding |
 | --- | --- |
@@ -986,7 +994,7 @@ At **26:03–26:23**, he expressly acknowledges that Seraphine never directly as
 | Controversies / likeness allegation | Accuser erroneously identified as a former Riot employee; 2020 illustration incorrectly dated to 2019 | Distinguish the accuser from the employee she dated in 2019; restore the 2020 illustration chronology, [PC Gamer's contemporary reporting](https://www.pcgamer.com/woman-says-league-of-legends-character-seraphine-is-based-on-her-riot-denies-it/) and Riot's response. |
 | Controversies / likeness chronology | Earlier developer acknowledgement and qualifications insufficiently represented | Restore [Sidhu's 29 October 2020 acknowledgement of his partner's inspiration](https://twitter.com/JeevunSidhu/status/1321917128107155457), 14 days before the public allegation; retain competing attributed interpretations and the distinction between resemblance and established appropriation. |
 | Controversies / Brackern exploitation | Historical exploitation conflated with an individual character's alleged complicity | Restore [Camille's biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) documenting Clan Ferros's crystal harvesting generations earlier; distinguish that history from Seraphine's published actions and developer-stated intentions. |
-| Renewed 2026 controversy | Continued reuse of the historical interpretation | Submit an attributed retrospective covering the 21–22 October X discussion, [Craisze's original 11 October video](https://www.youtube.com/watch?v=mFYmIWNxx6w), the [timestamped audit](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the investigation, public repository and evidence matrix. |
+| Renewed 2026 controversy | Continued reuse of the historical interpretation | Submit an attributed retrospective covering the 21–22 October X discussion, Craisze's original 11 October video, the [timestamped audit](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the investigation, public repository and evidence matrix. |
 
 ### League of Legends Wiki — historical biography remediation
 

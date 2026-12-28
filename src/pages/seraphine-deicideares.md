@@ -19,7 +19,7 @@ Six years after Seraphine's release, esports commentator Ares (@deicideares) cla
 
 > <span data-nosnippet="">Some people genuinely have no idea how much she clashed with the old lore it’s insane.</span>
 
-— Ares (@deicideares), [original X post](https://x.com/deicideares/status/2113284073640845328), 22 October 2026, 21:59 as displayed.
+— Ares (@deicideares), <a href="https://x.com/deicideares/status/2113284073640845328" rel="nofollow">original X post</a>, 22 October 2026, 21:59 as displayed.
 
 X, 22–30 October 2026. Counted separately from the [18 YouTube videos](/seraphine-youtube/).
 
@@ -31,7 +31,7 @@ X, 22–30 October 2026. Counted separately from the [18 YouTube videos](/seraph
 
 ![@deicideares's original October 2026 lore claim and displayed engagement](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)
 
-The post quotes the [21 October 2026 discussion](https://x.com/goldendoggyxx/status/2112944215269265494), which criticised League YouTubers for enabling the hate train and ignoring developer blogs. That discussion displayed ~414K views, ~1.2K likes, 239 reposts and 117 replies in the [4 December capture](/OSINT/seo/2026-12-04-october-discussion-engagement.md). It also endorsed TBSkyen's analysis; see the [timestamped TBSkyen cross-examination](/seraphine-tbskyen/) and [polarised commentary case study](/seraphine-polarised-commentary/).
+The post quotes the <a href="https://x.com/goldendoggyxx/status/2112944215269265494" rel="nofollow">21 October 2026 discussion</a>, which criticised League YouTubers for enabling the hate train and ignoring developer blogs. That discussion displayed ~414K views, ~1.2K likes, 239 reposts and 117 replies in the [4 December capture](/OSINT/seo/2026-12-04-october-discussion-engagement.md). It also endorsed TBSkyen's analysis; see the [timestamped TBSkyen cross-examination](/seraphine-tbskyen/) and [polarised commentary case study](/seraphine-polarised-commentary/).
 
 **Which elements of the old lore clashed, and which Riot publications support that conclusion?** Ares cited no primary source in his post.
 
@@ -205,7 +205,7 @@ Under Deicide Ares’s gameplay clip dated 3 August 2025, I challenged him again
 
 DeicideAres [expressed his opposition to misinformation in our correspondence](/seraphine-lore-misinformation-investigation/). His subsequent conduct makes that declaration entirely unconvincing.
 
-He is himself a prime example of the misinformation he claims to oppose. His [false narrative](https://x.com/deicideares/status/2113284073640845328) accumulated **[~263,300 views and ~14,000 likes](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)**, whilst my [offer of FIVE surviving primary sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) received just 31 views.
+He is himself a prime example of the misinformation he claims to oppose. His <a href="https://x.com/deicideares/status/2113284073640845328" rel="nofollow">false narrative</a> accumulated **[~263,300 views and ~14,000 likes](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)**, whilst my [offer of FIVE surviving primary sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) received just 31 views.
 
 When challenged directly with Rayla Heide's original [DreamSONG (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/), he resorted to a personal insult, failed to address the factual evidence and [blocked me on X](/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp).
 

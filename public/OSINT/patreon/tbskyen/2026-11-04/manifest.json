@@ -1,0 +1,28 @@
+{
+  "platform": "Patreon",
+  "openingMessageTimeDisplayed": "2026-11-04 08:33",
+  "replyTimeDisplayed": "2mo ago",
+  "article": "/tbskyen-controversy/",
+  "captures": [
+    {
+      "original": "image(5).webp",
+      "filename": "tbskyen-patreon-personal-insult-and-block.webp",
+      "description": "RundasXSkarnerRework’s message and TBSkyen’s complete reply. The taskbar shows 27 December 2026 at 11:33. Both messages display “2mo ago”.",
+      "width": 1852,
+      "height": 1441,
+      "bytes": 69796,
+      "sha256": "a8c841aa084cc8e6f49e87bc16e63de5a8d189c819f6925a438d6f71663a35fb",
+      "gitBlobSha": "08c68fc52799d9f28725b2a93e08b6f2aec5264f"
+    },
+    {
+      "original": "1000441227.webp",
+      "filename": "tbskyen-patreon-message-timestamp.webp",
+      "description": "The tooltip over my message reads “2026-11-04 08:33”. TBSkyen’s reply displays “2mo ago”.",
+      "width": 1536,
+      "height": 1152,
+      "bytes": 51234,
+      "sha256": "8339a9beb98093ebe6cfa49eb5f08e6d8c8db06b5fc111c83a36727f1f098318",
+      "gitBlobSha": "70ed9a281a0b02e4082980355dacc7ddcc1d6de2"
+    }
+  ]
+}

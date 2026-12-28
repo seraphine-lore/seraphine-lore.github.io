@@ -10,7 +10,7 @@ creator: "NickyBoi"
 
 NickyBoi produces gaming commentary, character-design discussions, livestreams and video essays, including League of Legends and other competitive games. His channel publicly links to Patreon and other platforms for influencers. The channel snapshot consulted on 18 December 2026 displayed approximately 242,000 subscribers and 438 videos.
 
-[Official YouTube channel](https://www.youtube.com/@NickyBoi).
+YouTube channel `@NickyBoi`.
 
 ## Seraphine investigation
 

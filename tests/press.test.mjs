@@ -38,3 +38,21 @@ test('shared captions omit redundant judgement labels', () => {
   const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'));
   for (const slug of ['nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends', 'tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3']) assert.doesNotMatch(videos.find(video => video.slug === slug).featuredImage.caption, /CTO JUDGEMENT|My judgement/i);
 });
+
+test('the Seraphine TBSkyen page uses the revised caption and links each video title to its evidence', () => {
+  const component = readFileSync(new URL('../src/components/FeaturedImage.astro', import.meta.url), 'utf8');
+  const caption = readFileSync(new URL('../src/components/TBSkyenPart3Caption.astro', import.meta.url), 'utf8');
+  const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'))
+    .filter(video => video.creatorSlugs.includes('tbskyen'));
+  assert.ok(component.includes("=== root + 'seraphine-tbskyen'"));
+  assert.ok(component.includes("publicPath === '" + videos.find(video => video.featuredImage).featuredImage.src.slice(1) + "'"));
+  assert.match(component, /showPartThreeCaption \? <figcaption><TBSkyenPart3Caption \/><\/figcaption>/);
+  assert.equal(videos.length, 7);
+  const localTitles = Array.from(caption.matchAll(/<a href="#[^"]+">([^<]+)<\/a>/g), match => match[1]);
+  assert.deepEqual(localTitles, videos.map(video => video.title));
+  for (const phrase of ['HELPED Skarner’s people by HEARING their suffering and SINGING THEIR ELEGY',
+    'The SAME narrative writer', '00:27 / 00:59', '11:45–12:55', '13:03–14:49', '17:57–18:57',
+    'EMPATHY for the Brackern', 'All I can do is SING THEIR ELEGY.', 'Seraphine hoped the crystal’s VOICE would be among them.',
+    '#3 ·', '#5 ·', '#6 ·', 'To power whose career, exactly?']) assert.ok(caption.includes(phrase), phrase);
+  assert.doesNotMatch(caption, /youtu(?:be(?:-nocookie)?\.com|\.be)\//i);
+});

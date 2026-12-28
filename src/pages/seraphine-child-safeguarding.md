@@ -10,7 +10,7 @@ description: "MINORS safeguarding: influencers recognised young audiences in 202
 
 **MINORS. REAL, SENTIENT TEENAGERS. The influencers themselves raised concerns about young audiences before Seraphine was even playable.**
 
-On 12 October 2020, [TBSkyen's examination of Seraphine's marketing](https://www.youtube.com/watch?v=RTFrfPpw6mk&t=1452s) explicitly discussed a hypothetical **13-year-old** who had not yet learnt to distinguish a fictional social-media persona from reality as he had at age 30 (24:12–24:28). He recognised the vulnerability of young audiences following @seradotwav. At 25:55–26:40, he acknowledged: “They have been very careful with Seraphine.” Compare his earlier admission (07:38–10:18):
+On 12 October 2020, [TBSkyen's examination of Seraphine's marketing](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination) explicitly discussed a hypothetical **13-year-old** who had not yet learnt to distinguish a fictional social-media persona from reality as he had at age 30 (24:12–24:28). He recognised the vulnerability of young audiences following @seradotwav. At 25:55–26:40, he acknowledged: “They have been very careful with Seraphine.” Compare his earlier admission (07:38–10:18):
 
 > I leverage a PARASOCIAL RELATIONSHIP with my audience to get people to SUBSCRIBE TO MY PATREON.
 
@@ -30,7 +30,7 @@ On 18 June 2021, [TBSkyen's Short](/tbskyen-the-seraphine-hate-is-wildly-disprop
 
 The same Short repeated the career-exploitation accusation despite Riot's original developer explanation. Its companion Shorts acknowledged Seraphine's altruistic motivation. Together the trilogy accumulated approximately 2,092,000 views and 135,000 likes in the 29 November 2026 evidence capture.
 
-On 6 January 2022, [NickyBoi publicly acknowledged](https://x.com/NickyBoiYT/status/1478992366577012736):
+On 6 January 2022, <a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">NickyBoi publicly acknowledged</a>:
 
 > It’s been nothing but a viscous CYCLE OF HATE for well over a year now, something I can’t help but feel I HELPED ENCOURAGED
 

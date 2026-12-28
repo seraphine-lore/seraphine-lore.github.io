@@ -23,9 +23,9 @@ The same article explains the musical expression of her empathy, her desire to e
 
 ## 24 October 2020 — using the artwork whilst excluding the explanation
 
-In [Why Seraphine Is Everything Wrong With Modern League of Legends](https://www.youtube.com/watch?v=bDa0p_xx_KA), NickyBoi uses the characterisation **“<span data-nosnippet="">narcissistic, selfish sociopath</span>”** during the segment at approximately 10:47–11:32.
+In [Why Seraphine Is Everything Wrong With Modern League of Legends](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/), NickyBoi uses the characterisation **“<span data-nosnippet="">narcissistic, selfish sociopath</span>”** during the segment at approximately 10:47–11:32.
 
-The investigation's [timestamped capture](/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png) documents the use of concept artwork originating in Riot's developer article at [10:07](https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s), approximately forty seconds before the relevant segment begins.
+The investigation's [timestamped capture](/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png) documents the use of concept artwork originating in Riot's developer article at [10:07](/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png), approximately forty seconds before the relevant segment begins.
 
 | Date or timestamp | Evidence |
 | --- | --- |
@@ -109,7 +109,7 @@ The 29 October revisions and [Standing Room Only](/seraphine-standing-room-only/
 
 ## Criticism, consequences and accountability
 
-In his [6 January 2022 public thread](https://x.com/NickyBoiYT/status/1478992366577012736), NickyBoi acknowledged feeling that he had helped encourage the cycle of hatred and asked people to leave her players alone. That acknowledgement matters. It is not an admission that every later instance of harassment was caused by his video, nor a reason to harass him in return.
+In his <a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">6 January 2022 public thread</a>, NickyBoi acknowledged feeling that he had helped encourage the cycle of hatred and asked people to leave her players alone. That acknowledgement matters. It is not an admission that every later instance of harassment was caused by his video, nor a reason to harass him in return.
 
 The public discussion should be held to a basic standard: represent the source fairly, distinguish the fictional character from the company's commercial decisions, and correct errors instead of allowing an unsupported moral label to become accepted lore.
 

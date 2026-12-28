@@ -10,7 +10,7 @@ creator: "Necrit"
 
 Necrit is a gaming influencer whose public channel specialises in League of Legends lore, theory-crafting and explanations of Riot's fictional universe. His channel also covers game updates, cinematics and other Riot projects. The channel's public description identifies him as the League lore commentator; its catalogue includes long-form accounts of champion history and Runeterra.
 
-[Official Necrit YouTube channel](https://www.youtube.com/@Necrit) — approximately 939,000 subscribers in the channel snapshot consulted 18 December 2026.
+YouTube channel `@Necrit` — approximately 939,000 subscribers in the channel snapshot consulted 18 December 2026.
 
 ## Seraphine investigation
 

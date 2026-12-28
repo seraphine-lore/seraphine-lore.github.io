@@ -62,10 +62,6 @@ const config = [
       [
         "TBSkyen — 18 June 2021: Seraphine looks out of place in Piltover and Zaun (Part 3)",
         "Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts"
-      ],
-      [
-        "TBSkyen — 4 November",
-        "4 November 2026: Patreon outreach and response"
       ]
     ]
   ],
@@ -140,6 +136,9 @@ function extract(prefix) {
   const depth=line.match(/^#+/)[0].length;
   let end=index+1;
   while(end<lines.length && !new RegExp('^#{1,'+depth+'} ').test(lines[end])) end++;
+  // The outreach anchors start a separate passage after the third Short.
+  const outreach = lines.indexOf('<span id="tbskyen-patreon-outreach"></span>', index + 1);
+  if (outreach !== -1 && outreach < end) end = outreach;
   return lines.slice(index+1,end).map(line=>line.replace(/^#{3,6}(?= )/, hashes=>'#'.repeat(Math.max(3,hashes.length-depth+2)))).join('\n').trim();
 }
 function redditExhibits(video) {
@@ -248,7 +247,7 @@ const indexBody=[
   '**'+videos.length+' VIDEOS. SIX INFLUENCERS. ~'+sampleTotal.toLocaleString('en-GB')+' CUMULATIVE VIEWS. EIGHT EVIDENCE PILLARS. '+videos.length*8+' VIDEO–SOURCE CLASSIFICATIONS.**',
   "Necrit compared only TWO of SIX biography revisions; TBSkyen compared only THREE. Both omitted revisions #3, #5 and #6. NickyBoi and TBSkyen displayed Riot's official concept artwork without presenting the associated developer explanation of Seraphine's empathy and inability to rescue the Brackern. The timestamped evidence also records public acknowledgements of hatred, slurs, violent insults and Patreon incentives.",
   '**[REAL PLAYERS. SEXUAL HARASSMENT.](/seraphine-player-abuse/) [MISOGYNY.](/seraphine-misogyny/) [PARASOCIAL HATRED.](/seraphine-parasocial-hatred/) [MINORS.](/seraphine-child-safeguarding/)**',
-  'Each video links to its timestamped cross-examination, original upload and primary sources.',
+  'Each title links to the timestamped cross-examination and its sources.',
   '**COMPLICITY IN THE PROPAGATION OF MISINFORMATION AND ATTENTION FARMING.** The '+sampled.length+'-video audience sample includes ~'+initialTotal.toLocaleString('en-GB')+' views across the original '+initial.length+' videos from 2020.',
   ...groups.map(([heading,items])=>'## '+heading+'\n\n'+[
     '| Published | Influencer | Video and examination | Recorded views | Evidence focus |',

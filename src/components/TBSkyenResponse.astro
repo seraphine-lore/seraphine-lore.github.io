@@ -1,0 +1,92 @@
+---
+import translations from '../data/tbskyen-patreon.json';
+
+const route = Astro.url.pathname.split('/').filter(Boolean);
+const slug = route.at(-1);
+const full = slug === 'tbskyen-controversy';
+const locale = route.at(-2) as keyof typeof translations | undefined;
+const copy = (locale && translations[locale]) || translations.en;
+const profile = !locale && (slug === 'tbskyen' || slug === 'seraphine-tbskyen');
+const marketing = slug === 'tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes';
+const article = '/tbskyen-controversy/';
+const wiki = 'https://youtube.fandom.com/wiki/T_B_Skyen';
+const timestamp = '/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp';
+const ost = 'https://m.youtube.com/watch?v=UiDkCW9-exI&list=RDUiDkCW9-exI&start_radio=1';
+const reddit = 'https://www.reddit.com/r/loreofleague/s/HewpPhztg7';
+const insights = 'https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/';
+---
+<section class="tbskyen-response container narrow" id={full ? "4-november-2026--patreon-correspondence-with-tbskyen" : undefined} aria-labelledby="patreon-response">
+  <h2 id="patreon-response">{copy.heading}</h2>
+  {!full && <p>{copy.intro}</p>}
+  <blockquote>
+    <strong>RundasXSkarnerRework · <time datetime="2026-11-04T08:33">{copy.stamp}</time></strong>
+    <div lang="en">
+      <p>Hello</p>
+      <p>I missed your cherry-picking videos until now, TBSkyen... Would you like to hear the facts?</p>
+      <p>I'd like to give you the opportunity to answer my questions before I report my findings.</p>
+      {full && <>
+        <p>Probably worth listening to for energy levels, this OST is really cool:</p>
+        <p><a href={ost}>{ost}</a></p>
+        <p>Prequel to our (hopeful) discussion:</p>
+        <p><a href={reddit}>{reddit}</a></p>
+      </>}
+    </div>
+  </blockquote>
+  <blockquote class="reply" lang="en">
+    <strong>TBSkyen · Patreon</strong>
+    <p>You seem like a parasocial weirdo, so I'm going to refund your pledge and block you.</p>
+  </blockquote>
+  {full
+    ? <p><strong>TBSkyen answered my invitation with a personal insult and immediately blocked me.</strong> He did not address my criticism of his videos. The <a href="/seraphine-lore-misinformation-investigation/#tbskyen-patreon-outreach">original investigation</a> records the notice “This account has blocked you.”</p>
+    : <p><strong>{copy.answer}</strong></p>}
+  <div class="tbskyen-exhibits">
+    <figure>
+      <a href={timestamp}><img src={timestamp} alt={copy.message + ' · ' + copy.timestamp} width="1536" height="1152" loading="lazy" /></a>
+      <figcaption>{full ? 'My message · 4 November 2026 at 08:33' : copy.timestamp}</figcaption>
+    </figure>
+  </div>
+  {slug === 'seraphine-tbskyen' && <>
+    <span id="tbskyen-patreon-outreach"></span>
+    <span id="4-november-2026-patreon-outreach-and-response"></span>
+    <h3 id="4-november-2026--what-happened-after-my-invitation">4 November 2026 — What happened after my invitation?</h3>
+    <p>I included a music recommendation and linked to a <a href={reddit}>Reddit discussion</a> as a “Prequel to our (hopeful) discussion”. The conversation subsequently displayed “This account has blocked you.”</p>
+    <p><strong>The hypocrisy.</strong> On <a href="/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination">12 October 2020 at 07:53–07:58</a>, TBSkyen openly acknowledged leveraging parasocial relationships to attract Patreon subscribers. Six years later, he used the same word as a personal insult when I offered him a right of reply through Patreon.</p>
+  </>}
+  {profile && <p>More than three years before I contacted him, Inclusivebrayden had already criticised TBSkyen on Wikitubia for blocking people on Twitter. In July 2025, ImStorm3r accused him of avoiding different opinions.</p>}
+  {marketing && <>
+    <blockquote>
+      <strong>TBSkyen · 12 October 2020 · <a href="/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination">07:53–07:58</a></strong>
+      <p>I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.</p>
+    </blockquote>
+    <p>He openly described how he leveraged a parasocial relationship to attract Patreon subscribers. When I offered him a right of reply through Patreon, he used “parasocial” as an insult. That is extraordinary hypocrisy.</p>
+  </>}
+  <p class="sources">
+    {!full && <><a href={article}>{copy.full}</a> · </>}
+    <a href={(full ? '' : article) + '#wikitubia-comments'}>{full ? 'Earlier criticism of his blocking on Twitter' : copy.comments}</a> ·
+    <a href={wiki}>{copy.wiki}</a> ·
+    <a href={wiki + '?diff=2183806&oldid=2183804'}>{copy.edit}</a>
+  </p>
+  {!locale && <>
+    {slug === 'tbskyen' && <p>Across seven videos with ~2.92 million sampled views, TBSkyen questioned Seraphine’s empathy, omitted three of Riot’s six biography revisions in his comparison and later acknowledged the abuse in his comments.</p>}
+    {slug === 'seraphine-tbskyen' && <p>On 13 October 2020, he questioned whether Seraphine cared about the Brackern. The day before, Riot had already answered that question in <a href={insights}>Champion Insights: Seraphine</a>.</p>}
+    {slug === 'tbskyen-tiktok' && <p>On 25 December 2026, I posted my findings under six TikTok videos. The 13 screenshots above preserve the posts and the full comment.</p>}
+    {marketing && <p>In the wider discussion at <a href="/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination">24:12–24:28</a>, he raised concerns about a 13-year-old following Seraphine’s campaign.</p>}
+    {slug === 'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent' && <p>At 11:45–12:55, TBSkyen questioned whether Seraphine cared about the Brackern. At 16:04–16:40, he acknowledged the writers intended her to be empathetic. He left out <a href={insights}>Riot’s explanation</a> that she cared even though she might be unable to save them.</p>}
+    {slug === 'tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine' && <p>At 00:42–01:05, TBSkyen raised the idea that Seraphine used a Brackern soul to advance her career. At 07:28–08:13, he described her ability to listen empathetically. How did he reconcile those two accounts?</p>}
+    {slug === 'tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends' && <p>At 17:20–18:57, TBSkyen compared three of Riot’s six biography revisions. He skipped the crystal’s sung elegy, Seraphine’s hope of hearing its voice and the revised closing line.</p>}
+    {slug === 'tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1' && <p>He knew what his own audience was writing.</p>}
+    {slug === 'tbskyen-seraphines-lore-makes-her-toothless-part-2' && <p>At 00:26–00:31, TBSkyen said Seraphine performed in the hope of healing the city she loved. How does that square with the career-exploitation claim he repeated in Part 1 that same day?</p>}
+    {slug === 'tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3' && <p>At 00:27, he showed artwork from <a href={insights}>Riot’s Champion Insights</a>. He omitted the same article’s explanation that Seraphine cared about the Brackern even though she might be unable to save them.</p>}
+  </>}
+</section>
+
+<style>
+  .tbskyen-response { margin-block: 1.75rem; padding-block: 1.3rem; border-block: 1px solid var(--line); text-align: start; overflow-wrap: anywhere; }
+  .tbskyen-response h2 { font: 500 clamp(1.55rem, 3vw, 2.25rem)/1.2 var(--serif); color: var(--gold-pale); margin: 0 0 .9rem; }
+  .tbskyen-response p { margin: .65rem 0; font: 1.05rem/1.6 var(--sans); color: var(--ink); }
+  .tbskyen-response blockquote { margin: 1rem 0; padding: 1rem 1.2rem; background: var(--panel-2); border-inline-start: 3px solid var(--gold); }
+  .tbskyen-response blockquote strong { font: 600 .92rem/1.4 var(--sans); color: var(--gold-pale); }
+  .tbskyen-response blockquote p { font: 1.14rem/1.5 var(--serif); color: var(--ink); margin: .45rem 0 0; }
+  .tbskyen-response .reply { border-color: var(--rose); background: #231e2a; }
+  .tbskyen-response .sources, .tbskyen-response blockquote a { font: .94rem/1.7 var(--sans); }
+</style>

@@ -10,7 +10,7 @@ creator: "Craisze"
 
 Craisze published the 22-minute video essay Seraphine Six Years Later: An academic retrospective on how everything went wrong on 11 October 2026. The description recorded in the investigation identifies its origin as an aesthetics and storytelling assignment in a master's degree in global cross-media cultures. The archived capture on 29 November records approximately 61,000 views and 1,300 likes.
 
-[Original video](https://www.youtube.com/watch?v=mFYmIWNxx6w) · [Dated transcript and evidence record](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
+YouTube ID `mFYmIWNxx6w` · [Dated transcript and evidence record](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
 ## Seraphine investigation
 

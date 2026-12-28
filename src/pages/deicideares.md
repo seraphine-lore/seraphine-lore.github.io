@@ -13,7 +13,7 @@ featuredImage:
 
 Ares (@deicideares) covers League of Legends esports and gameplay. On 22 October 2026, he called Skarner his preferred tank when his team lacked a frontline.
 
-[Original 22 October 2026 public post](https://x.com/deicideares/status/2113284073640845328) · [Dated reporting and engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md).
+<a href="https://x.com/deicideares/status/2113284073640845328" rel="nofollow">Original 22 October 2026 public post</a> · [Dated reporting and engagement record](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md).
 
 ## Seraphine investigation
 

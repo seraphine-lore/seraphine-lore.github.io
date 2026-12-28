@@ -10,7 +10,7 @@ creator: "ProGuides"
 
 ProGuides is a gaming education and coaching service rather than one individual influencer. It publishes gameplay tutorials, patch guides, ranked advice and premium training material. The official service offers courses and coaching across multiple competitive games. Its League of Legends channel was shown with approximately 840,000 subscribers in a snapshot consulted 18 December 2026.
 
-[Official League YouTube channel](https://www.youtube.com/@proguidesleague) · [ProGuides website](https://www.proguides.com/).
+League YouTube channel `@proguidesleague` · Website `proguides.com`.
 
 ## Seraphine investigation
 

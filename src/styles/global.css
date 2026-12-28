@@ -57,3 +57,15 @@ body[data-soundtrack-present] { padding-bottom: var(--soundtrack-clearance, 11re
 @media (max-width:720px) { .topnav { gap:4px 12px; } }
 
 .wordmark{display:inline-flex;align-items:center;gap:.65rem}.wordmark-icon{flex:none;width:40px;height:40px;border-radius:6px;object-fit:cover;border:1px solid var(--line)}
+
+.tbskyen-exhibits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  align-items: start;
+  margin-block: 1.4rem;
+}
+.tbskyen-exhibits figure { margin: 0; min-width: 0; }
+.tbskyen-exhibits img, .tbskyen-thread img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.tbskyen-exhibits figcaption, .tbskyen-thread figcaption { margin-top: .5rem; color: var(--gold-pale); font: .9rem/1.5 var(--sans); }
+.tbskyen-thread { margin: 1.5rem auto; max-width: 42rem; }

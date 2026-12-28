@@ -1,0 +1,32 @@
+---
+interface Props {
+  thumbnail: { src: string; alt: string };
+}
+const { thumbnail } = Astro.props;
+---
+<section class="stage-evidence" aria-labelledby="stage-thumbnail">
+  <figure>
+    <a href={thumbnail.src}>
+      <img src={thumbnail.src} alt={thumbnail.alt} width="720" height="404" fetchpriority="high" />
+    </a>
+    <figcaption>TBSkyen · 13 October 2020 · Video thumbnail</figcaption>
+  </figure>
+  <h2 id="stage-thumbnail">TBSkyen’s clickbait invents a demand from Skarner and a refusal from Seraphine</h2>
+  <p>The thumbnail makes Skarner say <strong>“STOP EATING OUR SOULS!”</strong> and Seraphine reply <strong>“NO!”</strong> with a pink heart. Neither champion says those words in their original interaction.</p>
+  <p>Seraphine’s stage used a Hextech crystal. That crystal contained a Brackern soul. Riot never wrote that Seraphine ate Brackern souls or that Skarner begged her to stop and she refused.</p>
+  <p>At <strong>18:08–18:29</strong>, TBSkyen discusses what Seraphine actually offers Skarner in her <a href="/seraphine-voice-lines/">original VOICE line</a>.</p>
+  <blockquote>“I miss your kind too, Skarner. Would you like to HEAR their SONG?”</blockquote>
+  <p>In <a href="/skarner-dreamsong/">Rayla Heide’s 2016 <em>DreamSONG</em></a>, Skarner says, “I SING for my dead kin, so they know what they stole.” Four years later, Seraphine explains how she helps keep their SONG alive.</p>
+  <blockquote>“The brackern fuel our city, our future. All I can do is SING THEIR ELEGY.”</blockquote>
+  <p><strong>Riot Games had confirmed her EMPATHY for the Brackern the day before TBSkyen published his video.</strong> On 12 October 2020, <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"><em>Champion Insights: Seraphine</em></a> explained that Seraphine could HEAR the Brackern SINGING inside the crystals.</p>
+  <blockquote>“She may not be able to save them, but that doesn’t mean she doesn’t care for them—or for her fellow citizens.”</blockquote>
+</section>
+<style>
+  .stage-evidence { text-align: start; margin: 1.5rem auto 0; }
+  .stage-evidence figure { max-width: 720px; margin: 0 auto 1.25rem; }
+  .stage-evidence img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+  .stage-evidence figcaption { margin-top: .55rem; color: var(--gold-pale); font: .92rem/1.5 var(--sans); }
+  .stage-evidence h2 { color: var(--gold-pale); font: 500 clamp(1.6rem, 3vw, 2.15rem)/1.2 var(--serif); }
+  .stage-evidence p { margin: .85rem 0; color: var(--ink); font: 1.05rem/1.65 var(--sans); }
+  .stage-evidence blockquote { margin: 1rem 0; padding: 1rem; border-inline-start: 3px solid var(--gold); background: var(--panel-2); color: var(--ink); font: 1.15rem/1.5 var(--serif); }
+</style>

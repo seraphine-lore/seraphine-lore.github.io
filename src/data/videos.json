@@ -20,6 +20,7 @@
   },
   {
     "slug": "tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes",
+    "youtubeId": "RTFrfPpw6mk",
     "creator": "TBSkyen",
     "creatorSlugs": [
       "tbskyen"
@@ -55,7 +56,7 @@
       "status": "unavailable",
       "detail": "Published before the official champion theme on 29 October 2020."
     },
-    "sourceUrl": "https://www.youtube.com/watch?v=xDl7-WITHNo",
+    "youtubeId": "xDl7-WITHNo",
     "redditEvidence": {
       "captureDate": "2026-12-15",
       "title": "seraphine's stage is canonically powered by the souls of the innocent",
@@ -74,8 +75,22 @@
           "caption": "Continuation of the same correction comment, including its source links.",
           "original": "1000368669.png",
           "sha256": "7e22478630f5750d29e368a958a6db1b581744b7d5c67af4d6bbe0c1391ba75b"
+        },
+        {
+          "src": "/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-tbskyen-seraphine-stage-reddit-discussion.webp",
+          "alt": "The deleted r/SeraphineMains post, its title, the correction citing Riot Games and the replies about TBSkyen’s thumbnail.",
+          "caption": "r/SeraphineMains · 27 December 2026, 16:58:49 · Reddit shows a score of 14 and 21 comments. Some replies are collapsed.",
+          "original": "screencapture-reddit-r-SeraphineMains-comments-jb5pmu-seraphines-stage-is-canonically-powered-by-the-2026-12-27-16_58_49.webp",
+          "sha256": "2f366e93049c5c7f565e025004fbb010338e16f46a15dc7c3c052c837c79c1bd",
+          "captureDate": "2026-12-27"
         }
-      ]
+      ],
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jb5pmu/seraphines_stage_is_canonically_powered_by_the/"
+    },
+    "thumbnailEvidence": {
+      "src": "/OSINT/YouTube/images/tbskyen-seraphine-stage-stop-eating-our-souls.webp",
+      "alt": "The thumbnail gives Skarner the words “STOP EATING OUR SOULS!” and Seraphine the reply “NO!” with a pink heart.",
+      "sha256": "3751cc87166efdaefa70ba222163b2dd3f31c09138fc07f792c1330244755efa"
     }
   },
   {
@@ -197,7 +212,7 @@
       "duration": "18:15",
       "captured": "2026-11-30",
       "originalAttachment": "1000293780.png",
-      "sourceUrl": "https://www.youtube.com/watch?v=bDa0p_xx_KA&t=607s"
+      "youtubeId": "bDa0p_xx_KA"
     },
     "championThemeCoverage": {
       "status": "unavailable",
@@ -305,6 +320,7 @@
   },
   {
     "slug": "tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1",
+    "youtubeId": "htpGH8LQ6tg",
     "creator": "TBSkyen",
     "creatorSlugs": [
       "tbskyen"
@@ -377,6 +393,7 @@
   },
   {
     "slug": "necrit-how-riot-fixed-seraphine",
+    "youtubeId": "LQdOs0pjMHY",
     "creator": "Necrit",
     "creatorSlugs": [
       "necrit"
@@ -409,7 +426,7 @@
     "category": "Downstream propagation",
     "existing": true,
     "sample": true,
-    "sourceUrl": "https://www.youtube.com/watch?v=mFYmIWNxx6w",
+    "youtubeId": "mFYmIWNxx6w",
     "commentEvidence": {
       "captureDate": "2026-11-30",
       "videoTimestamp": "04:45",

@@ -144,7 +144,8 @@ test('every report uses its specific subtitle or description and renders a nonem
 test('MINORS safeguarding records audience awareness and the creators own statements', () => {
   const article = read('src/pages/seraphine-child-safeguarding.md');
   for (const phrase of ['13-year-old','24:12–24:28','@seradotwav','I leverage a PARASOCIAL RELATIONSHIP','They have been very careful with Seraphine','I know that I have MILKED HER FOR EVERY SINGLE VIEW I can','80 PERCENT CHANCE','CYCLE OF HATE','LEAVE HER PLAYERS ALONE','COMPLICITY & ACCOUNTABILITY']) assert.ok(article.includes(phrase), phrase);
-  assert.match(article, /https:\/\/www\.youtube\.com\/watch\?v=RTFrfPpw6mk&t=1452s/);
+  const marketing = videos.find(v => v.creator === 'TBSkyen' && v.published === '2020-10-12');
+  assert.ok(article.includes('](/' + marketing.slug + '/#primary-source-cross-examination)'));
 });
 
 

@@ -1,8 +1,35 @@
 # Changelog
 
-## 2026-12-22 (UTC) — Playwright OSINT evidence collection
+## 2026-12-27 (UTC) — TBSkyen’s personal insult and Patreon block
 
-- Add the standalone Seraphine OSINT Crawler v1.0.0 with Windows setup and launch scripts, pinned Playwright dependency, synthetic browser tests, and the initial eight-post Reddit capture queue. Capture visible post and comment evidence, timestamps, screenshots, HTML snapshots and SHA-256 manifests; keep the crawler and input queue outside the published website and exclude local capture archives and virtual environments from Git.
+- Publish my invitation of 4 November 2026 at 08:33 and TBSkyen’s reply across 11 English articles and ten translated profiles. Compare his “parasocial weirdo” insult with his 12 October 2020 Patreon admission at 07:53–07:58.
+- Archive the correspondence, timestamp photograph, Wikitubia revision comparison, article and four comments. Link the evidence from the English and Polish investigations and the README.
+
+## 2026-12-27 (UTC) — Wikipedia acknowledgements and DeicideAres follow-up
+
+- [407947e](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/407947e80cd522e54b62a7a8a37dab5d7a52ba25) Archive the two Wikipedia thank-you notifications for the Seraphine corrections made at 21:03 UTC on 24 December. Link both photographs from the corrections banner.
+- [018e0e4](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/018e0e4f75b536ef0d824ca3dd5875da5b552849) Add the fifth DeicideAres exhibit showing TikTok’s “Account not found” screen after the DreamSONG challenge. Revise the README introduction and section links.
+
+## 2026-12-26 (UTC) — DeicideAres and site analytics
+
+- [88bfeea](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/88bfeea07ea3a49645bf7603e4f8d69030ddb7f7) Compare DeicideAres’s claim that Seraphine clashed with the original lore against Rayla Heide’s *DreamSONG* and Riot’s *Champion Insights*. Document his personal insult and the block on X.
+- [2923c5f](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/2923c5ff5928f1f6687174b283bf5d89a1d5acb6) Update Mixpanel, Microsoft Clarity and Google Analytics. Track search outcomes, revision selections, evidence filters and language changes.
+
+## 2026-12-25 (UTC) — TBSkyen on TikTok, Google AI and the Wikipedia restoration
+
+- [10149a8](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/10149a81a1c9d980976242f3d23cc0c39379cf2c) Publish the TBSkyen TikTok examination with six posts, 13 screenshots and the full comment. Link the evidence to the seven-video examination and update the Google AI and primary-source comparisons.
+- [40f531b](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/40f531b0fef0d3871a250c975cf67c3730cfa5fe) Archive two Google AI Overview screenshots and compare the answers with Riot’s account of how Seraphine helped the Brackern and the four biography revisions Necrit omitted.
+- [ebc3b64](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/ebc3b64410eb14b4450ad688ef86bc5c90c8282a) Add the Ares photograph to his profile and Seraphine examination. Link the restored 24 December Wikipedia corrections in the shared banner.
+
+## 2026-12-24 (UTC) — Seraphine and Skarner biographies and Bing ranking
+
+- [a1b2745](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/a1b27459cd05162500d2f6fa67838880ac3f3fde) Register the social preview for the Seraphine and Skarner biography comparison.
+- [61c2128](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/61c21280dc6bf9b218db842d24f9352c856d19b7) Publish the side-by-side Seraphine and Skarner biographies, tracing the Brackern life stones from Shurima to Piltover and comparing *DreamSONG*, the elegy and all six revisions.
+- [a6e4d86](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/a6e4d868d29caf1989cf7e843e8b84335a2182b6) Archive the 23 December Bing result placing the site second for “Seraphine lore”. Record the ranking alongside the earlier fifth-place result and declare the XML and text sitemaps in robots.txt.
+
+## 2026-12-23 (UTC) — Playwright OSINT evidence collection
+
+- [3374a52](https://github.com/seraphine-lore/seraphine-lore.github.io/commit/3374a52249357cc39390f56b247e56ac9319833b) Add the standalone Seraphine OSINT Crawler v1.0.0 with Windows setup and launch scripts, pinned Playwright dependency, synthetic browser tests, and the initial eight-post Reddit capture queue. Capture visible post and comment evidence, timestamps, screenshots, HTML snapshots and SHA-256 manifests; keep the crawler and input queue outside the published website and exclude local capture archives and virtual environments from Git.
 - Refine README capitalisation, Craisze’s "academic" retrospective and teenage safeguarding; remove optional soundtrack references.
 - Remove duplicate README material and archived notices.
 - Separate technical documentation into `README-TECHNICAL.md`, remove the delivery-status and backup-restoration sections, and link Seraphine’s *Made Me This Way*.

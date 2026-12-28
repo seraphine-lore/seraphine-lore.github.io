@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { searchMetadata } from '../src/lib/search-metadata.mjs';
 import { researchGroups } from '../src/lib/research-navigation.mjs';
 
@@ -37,4 +37,34 @@ test('seven influencer profiles retain discoverable evidence links and specific 
   assert.equal(videos.length, 18);
   const tb = read('src/pages/tbskyen.md');
   for (const phrase of ['13-year-old','Patreon','MINORS','#3, #5 and #6','Champion Insights','80%']) assert.ok(tb.includes(phrase), phrase);
+});
+
+test('creator profiles and evidence pages keep upload IDs without outbound promotion', () => {
+  const ids = videos.flatMap(v => [v.youtubeId, v.visualEvidence?.youtubeId]).filter(Boolean);
+  const channels = ['TBSkyen', 'TBSkyenShorts', 'Necrit', 'NickyBoi', 'skooch', 'proguidesleague', 'Craisze'];
+  const paths = ['README.md', 'scripts/generate-influencer-pages.mjs',
+    ...['src', 'public/OSINT/YouTube'].flatMap(dir =>
+      readdirSync(new URL('../' + dir + '/', import.meta.url), { recursive: true })
+        .filter(path => /\.(?:astro|md|ts|mjs|json)$/.test(path)).map(path => dir + '/' + path))];
+  for (const path of paths) {
+    const source = read(path);
+    for (const [url] of source.matchAll(/https?:\/\/[^\s"'<>\\)]+/gi)) {
+      const link = url.toLowerCase();
+      if (/^https?:\/\/(?:[\w-]+\.)?(?:youtube(?:-nocookie)?\.com|youtu\.be)\//.test(link)) {
+        assert.ok(!ids.some(id => url.includes(id)), path + ' links to ' + url);
+        assert.ok(!channels.some(handle => link.includes('/@' + handle.toLowerCase())), path + ' links to ' + url);
+      }
+      assert.doesNotMatch(link, /^https?:\/\/(?:www\.)?(?:(?:tbskyen|proguides)\.com\/|patreon\.com\/tbskyen\b)/, path);
+    }
+  }
+});
+
+test('the Twitter controversy posts remain linked with nofollow', () => {
+  const article = read('src/pages/seraphine-lore-misinformation-investigation.md');
+  for (const handle of ['NickyBoiYT', 'goldendoggyxx', 'deicideares']) {
+    assert.ok(article.includes('href="https://x.com/' + handle + '/status/'), handle);
+    for (const [tag] of article.matchAll(new RegExp('<a href="https://x.com/' + handle + '/status/[^>]+>', 'g'))) {
+      assert.match(tag, /rel="nofollow"/);
+    }
+  }
 });

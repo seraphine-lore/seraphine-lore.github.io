@@ -1,32 +1,16 @@
 ---
 layout: ../layouts/ReportLayout.astro
-title: "TBSkyen Controversy — Patreon Block & Seraphine Evidence"
+title: "TBSkyen’s personal insult and Patreon block"
 h1: "TBSkyen Controversy"
-description: "TBSkyen controversy: the 4 November 2026 Patreon outreach, rude response and block, alongside the influencer's parasocial monetisation admission."
-heroSubtitle: "RIGHT OF REPLY. PATREON. IMMEDIATE BLOCK. On 4 November 2026, I approached TBSkyen to hear his side of the story. The response: a personal insult and a block. Compare this with his own admission of leveraging parasocial relationships for Patreon subscriptions."
+description: "Influencer TBSkyen called me a “parasocial weirdo” and blocked me after I invited him to respond to my Seraphine investigation. Read the exchange."
+heroSubtitle: "On 4 November 2026 at 08:33, I challenged TBSkyen over his cherry-picking of Riot’s Seraphine material. I gave him the opportunity to answer my questions and share his side of the story before I reported my findings."
 ---
-
-[TBSkyen influencer profile](/tbskyen/) · [Full TBSkyen cross-examination](/seraphine-tbskyen/) · [All influencer evidence](/seraphine-youtube/)
-
-## 4 November 2026 — Patreon correspondence with TBSkyen
-
-I approached TBSkyen politely through Patreon because I wanted to give him an opportunity to respond to my investigation and share his side of the story. I shared a music recommendation and introduced a [Reddit discussion](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) as a “Prequel to our (hopeful) discussion”.
-
-His response:
-
-> You seem like a parasocial weirdo, so I'm going to refund your pledge and block you.
-
-He immediately blocked me. The correspondence subsequently displayed “This account has blocked you.”
-
-I wanted a discussion about the evidence, not a personal insult. Instead of addressing the material I shared, he shut down the conversation.
-
-[Original Patreon outreach record in the main investigation](/seraphine-lore-misinformation-investigation/#tbskyen-patreon-outreach). The existing investigation records the screenshot dated 4 November 2026. His message states an intention to refund the pledge; the recorded account status confirms the block.
 
 ## The hypocrisy — his own Patreon admission
 
-Compare that response with his [12 October 2020 discussion of Seraphine's marketing](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/).
+Compare [TBSkyen’s reply to my challenge](#patreon-response) with his [12 October 2020 discussion of Seraphine's marketing](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/).
 
-At [07:53–07:58](https://www.youtube.com/watch?v=RTFrfPpw6mk&t=473s), TBSkyen stated:
+**TBSkyen · 12 October 2020 · [07:53–07:58](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination)**
 
 > I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.
 
@@ -34,7 +18,57 @@ He was openly discussing his own monetisation of audience relationships. At 24:1
 
 I believe his reaction to my polite investigative outreach shows awareness of his own manipulative behaviour. In my view, he was looking for any reason to block my attempt to give him a chance to respond. Calling me a “parasocial weirdo” through the very Patreon platform whose audience relationships he had openly acknowledged leveraging is extraordinary hypocrisy. It dismisses the person asking the questions instead of answering the questions themselves.
 
-The recorded exchange establishes his response and the block.
+<span id="wikitubia-comments"></span>
+
+## Wikitubia readers criticised TBSkyen for blocking people years before I contacted him
+
+On 10 March 2023, Inclusivebrayden criticised TBSkyen for blocking people on Twitter. On 18 July 2025, ImStorm3r accused him of avoiding different opinions. Both comments predate my Patreon message of 4 November 2026.
+
+On 27 December 2026, I posted our Patreon exchange in that same thread.
+
+[TBSkyen on Wikitubia (Fandom)](https://youtube.fandom.com/wiki/T_B_Skyen)  ·  [My Wikitubia edit](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804) · [Original comment screenshot](/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-twitter-blocking-comments.webp)
+
+**Inclusivebrayden · 10 March 2023**
+
+> Dude legit blocked so many people on Twitter for absolutely no reason.
+
+**ImStorm3r · 18 July 2025**
+
+> It's so that he can run away from different opinions
+
+**Fowa fowa man · 31 August 2026**
+
+> Like his bad takes about Pokèmon's titular monsters
+
+**RundasRework · 27 December 2026 · displayed as “15m”**
+
+> He's a manipulator, doesn't care that he COMPLICIT of real players being harmed due to farming hatred to power his own 'career'.
+>
+> He blocks people who calls him out. This is all OSINT, timestamps don't lie: [https://seraphine-lore.github.io/seraphine-tbskyen/](https://seraphine-lore.github.io/seraphine-tbskyen/)
+
+<figure class="tbskyen-thread"><a href="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-twitter-blocking-comments.webp"><img src="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-twitter-blocking-comments.webp" width="1333" height="1264" alt="Wikitubia · 27 December 2026 · Full thread and attached Patreon exchange" loading="lazy" /></a><figcaption>Wikitubia · 27 December 2026 · Full thread and attached Patreon exchange</figcaption></figure>
+
+## What changed on Wikitubia?
+
+On **24 December 2026 at 22:00**, my section appeared under the heading “Seraphine lore misinformation, omitted evidence and player harassment”. At **22:11**, another editor changed the heading to “Controversy”.
+
+The comparison shows that the editor kept all four subsections, the table comparing the six biography revisions and the references.
+
+- Parasocial relationships and teenage audiences
+- The Brackern and Seraphine’s empathy
+- January 2021 review and the six biography revisions
+- June 2021 Shorts and abusive comments
+
+In his [27 January 2021 review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) at **17:20–18:57**, TBSkyen discussed revisions 1, 2 and 4. He omitted the crystal’s sung elegy, Seraphine’s hope of hearing its voice in the crowd and the change from “everyone matters” to “everyone deserves to be heard”. Those three omissions remain visible in the Wikitubia table.
+
+[My original edit](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804) · [Controversy on Wikitubia](https://youtube.fandom.com/wiki/T_B_Skyen#Controversy)
+
+<div class="tbskyen-exhibits">
+<figure><a href="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-controversy-revision.webp"><img src="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-controversy-revision.webp" width="763" height="2047" alt="24 December · Heading change" loading="lazy" /></a><figcaption>24 December · Heading change</figcaption></figure>
+<figure><a href="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-article-and-comments.webp"><img src="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-article-and-comments.webp" width="584" height="2047" alt="27 December · Article and comments" loading="lazy" /></a><figcaption>27 December · Article and comments</figcaption></figure>
+</div>
+
+[TBSkyen influencer profile](/tbskyen/) · [Full TBSkyen cross-examination](/seraphine-tbskyen/) · [All influencer evidence](/seraphine-youtube/)
 
 ## What did I want him to respond to?
 

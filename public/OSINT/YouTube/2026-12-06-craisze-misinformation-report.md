@@ -4,7 +4,7 @@
 
 | Field | Recorded value |
 | --- | --- |
-| Video | [Seraphine Six Years Later: An academic retrospective on how everything went wrong](https://www.youtube.com/watch?v=mFYmIWNxx6w) |
+| Video | [Seraphine Six Years Later: An academic retrospective on how everything went wrong](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/) (YouTube ID `mFYmIWNxx6w`) |
 | Creator (public channel name) | Craisze |
 | Original filename | Screenshot 2026-12-06 at 01.15.04.webp |
 | Filename timestamp | 2026-12-06 01:15:04 (timezone not independently established) |

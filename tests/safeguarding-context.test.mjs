@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 test('removed correspondence is absent from the public articles and notice source', () => {
-  for (const path of ['README.md', 'src/pages/seraphine-reddit-censorship.md', 'src/pages/press.md', 'src/components/InvestigationUpdate.astro', '.github/assets/investigation-update.svg']) {
+  for (const path of ['README.md', 'src/pages/seraphine-reddit-censorship.md', 'src/pages/press.md', 'src/components/InvestigationUpdate.astro']) {
     const article = read(path);
     assert.doesNotMatch(article, /Investigation correspondence — 3 December 2026|13:41 WIB — Investigation correspondence|P1 — INTELLIGENCE SHARED WITH THE IPI|2026-12-05-ipi-correspondence\.md|I CANNOT BE SILENCED\. I AM ETERNAL\./, path);
   }

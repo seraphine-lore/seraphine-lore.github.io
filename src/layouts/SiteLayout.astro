@@ -1,4 +1,5 @@
 ---
+import TBSkyenResponse from '../components/TBSkyenResponse.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import MicrosoftClarity from '../components/MicrosoftClarity.astro';
 import Mixpanel from '../components/Mixpanel.astro';
@@ -38,6 +39,8 @@ const { title, description: sourceDescription, pageType = 'article', headline = 
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
 const href = (part: string) => `${root}${part.replace(/^\//, '')}`;
 const videoDate = (date: string) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(date + 'T00:00:00Z'));
+const pageSlug = Astro.url.pathname.split('/').filter(Boolean).at(-1) ?? '';
+const showTBSkyenResponse = /^(?:seraphine-)?tbskyen(?:-|$)/.test(pageSlug);
 const isNotFound = /^\/404(?:\/|\.html)?$/.test(Astro.url.pathname);
 const canonical = new URL(isNotFound ? href('404.html') : Astro.url.pathname, Astro.site).toString();
 const siteName = 'SERAPHINE LORE';
@@ -130,6 +133,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
       )}
       <slot />
       {pageType !== 'home' && !isNotFound && <BrackernHistoricalContext />}
+      {showTBSkyenResponse && <TBSkyenResponse />}
     </main>
     <footer class="footer">
       <div class="footer-topline"></div>

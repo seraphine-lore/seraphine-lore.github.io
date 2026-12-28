@@ -53,9 +53,10 @@ test('second rollback leads the existing notice with exact history and positive 
  assert.ok(record.includes('3 hours and 11 minutes'));
 });
 
-test('active notice excludes editorial instructions and foregrounds project findings before Wikipedia evidence', () => {
+test('the shared notice opens with dated updates without repeating the investigation summary', () => {
  const active = read('src/components/InvestigationUpdate.astro').split('{!SHOW_LEGACY_RED_NOTICE && (')[1].split('<style>')[0];
  assert.doesNotMatch(active, /nuclear judgement/i);
- assert.ok(active.indexOf('INFLUENCER MISINFORMATION AND REAL PLAYER ABUSE') < active.indexOf('20 DECEMBER 2026 — FACTUAL FIXES UNDONE AGAIN'));
- assert.ok(active.includes('Both omitted revisions #3, #5 and #6'));
+ assert.doesNotMatch(active, /INFLUENCER MISINFORMATION AND REAL PLAYER ABUSE|18 VIDEOS\. SIX INFLUENCERS\.|Both omitted revisions #3, #5 and #6|<strong>Real consequences:<\/strong>|>Influencer evidence matrix<\/a>/);
+ assert.match(active, /<section class="technical-context"[^>]*>\s*<h2>25 DECEMBER 2026 — GOOGLE AI AMPLIFIES SERAPHINE MISINFORMATION<\/h2>/);
+ assert.ok(active.includes('24 DECEMBER 2026 — WIKIPEDIA CORRECTIONS RESTORED'));
 });

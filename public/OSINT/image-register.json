@@ -303,6 +303,61 @@
       "sha256": "eccebdccbb37de2b57036422a3266aa256c0a1f52951d9ff4bd4311eda7386eb",
       "sourceSha256": "eccebdccbb37de2b57036422a3266aa256c0a1f52951d9ff4bd4311eda7386eb",
       "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-personal-insult-and-block.webp",
+      "originalFilename": "image(5).webp",
+      "sha256": "a8c841aa084cc8e6f49e87bc16e63de5a8d189c819f6925a438d6f71663a35fb",
+      "sourceSha256": "a8c841aa084cc8e6f49e87bc16e63de5a8d189c819f6925a438d6f71663a35fb",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp",
+      "originalFilename": "1000441227.webp",
+      "sha256": "8339a9beb98093ebe6cfa49eb5f08e6d8c8db06b5fc111c83a36727f1f098318",
+      "sourceSha256": "8339a9beb98093ebe6cfa49eb5f08e6d8c8db06b5fc111c83a36727f1f098318",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-controversy-revision.webp",
+      "originalFilename": "screencapture-youtube-fandom-wiki-T-B-Skyen-2026-12-27-11_22_48.webp",
+      "sha256": "af91ed287d0ddb9b69e854f2b34286f39869ecb04ccd5ac61bec3e8a951e11ea",
+      "sourceSha256": "af91ed287d0ddb9b69e854f2b34286f39869ecb04ccd5ac61bec3e8a951e11ea",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-article-and-comments.webp",
+      "originalFilename": "screencapture-youtube-fandom-wiki-T-B-Skyen-2026-12-27-11_39_58.webp",
+      "sha256": "bde79462185b66f76fc025c8f0ccdfd5ab53aa3311c72f06c031007678d03a95",
+      "sourceSha256": "bde79462185b66f76fc025c8f0ccdfd5ab53aa3311c72f06c031007678d03a95",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-twitter-blocking-comments.webp",
+      "originalFilename": "Screenshot 2026-12-27 115121.webp",
+      "sha256": "bef072623aea0d3a95ce83aadf842925d63ca046f421c10152db2c2a5b287be0",
+      "sourceSha256": "bef072623aea0d3a95ce83aadf842925d63ca046f421c10152db2c2a5b287be0",
+      "publicationStatus": "Published supplied WebP attachment without alteration"
+    },
+    {
+      "path": "public/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-tbskyen-seraphine-stage-reddit-discussion.webp",
+      "originalFilename": "screencapture-reddit-r-SeraphineMains-comments-jb5pmu-seraphines-stage-is-canonically-powered-by-the-2026-12-27-16_58_49.webp",
+      "sha256": "2f366e93049c5c7f565e025004fbb010338e16f46a15dc7c3c052c837c79c1bd",
+      "sourceSha256": "2f366e93049c5c7f565e025004fbb010338e16f46a15dc7c3c052c837c79c1bd",
+      "bytes": 178138,
+      "width": 1080,
+      "height": 2048,
+      "publicationStatus": "Supplied WebP preserved without alteration"
+    },
+    {
+      "path": "public/OSINT/YouTube/images/tbskyen-seraphine-stage-stop-eating-our-souls.webp",
+      "originalFilename": "hq720.webp",
+      "sha256": "3751cc87166efdaefa70ba222163b2dd3f31c09138fc07f792c1330244755efa",
+      "sourceSha256": "3751cc87166efdaefa70ba222163b2dd3f31c09138fc07f792c1330244755efa",
+      "bytes": 50560,
+      "width": 720,
+      "height": 404,
+      "publicationStatus": "Supplied WebP preserved without alteration"
     }
   ]
 }

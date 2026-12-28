@@ -10,7 +10,7 @@ creator: "Skooch"
 
 Skooch is a gaming video influencer whose catalogue includes League of Legends champion commentary, the Can We Talk About This? series and later videos about other games. His public channel was established in August 2014. Channel statistics for 12 December 2026 record approximately 455,000 subscribers and 814 videos.
 
-[Official YouTube channel](https://www.youtube.com/@skooch) · [Dated channel statistics, 12 December 2026](https://vidiq.com/youtube-stats/channel/%40skooch/).
+YouTube channel `@skooch` · [Dated channel statistics, 12 December 2026](https://vidiq.com/youtube-stats/channel/%40skooch/).
 
 ## Seraphine investigation
 

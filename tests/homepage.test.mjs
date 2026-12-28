@@ -8,7 +8,9 @@ test('homepage anchors explicitly open safely in a new tab', () => {
   assert.ok(anchors.length > 0);
   for (const anchor of anchors) {
     assert.match(anchor, /target="_blank"/);
-    assert.match(anchor, /rel="noopener noreferrer"/);
+    const rel = anchor.match(/rel="([^"]+)"/)?.[1].split(/\s+/) ?? [];
+    assert.ok(rel.includes('noopener') && rel.includes('noreferrer'), anchor);
+    if (anchor.includes('x.com/NickyBoiYT/')) assert.ok(rel.includes('nofollow'), anchor);
   }
 });
 

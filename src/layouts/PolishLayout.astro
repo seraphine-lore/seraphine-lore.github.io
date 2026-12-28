@@ -1,4 +1,5 @@
 ---
+import TBSkyenResponse from '../components/TBSkyenResponse.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import MicrosoftClarity from '../components/MicrosoftClarity.astro';
 import Mixpanel from '../components/Mixpanel.astro';
@@ -94,6 +95,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
       </article>
       {fullInvestigation && <MarkdownFindingLinks />}
       <BrackernHistoricalContext locale="pl-PL" />
+      {original === '/seraphine-tbskyen/' && <TBSkyenResponse />}
     </main>
     <footer class="footer">
       <div class="container narrow">

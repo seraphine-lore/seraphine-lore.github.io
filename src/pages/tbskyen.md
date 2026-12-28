@@ -10,7 +10,7 @@ creator: "TBSkyen"
 
 TBSkyen is an influencer producing video essays on character design, art, animation, writing and games. His public channels separate long-form analysis, Shorts, reactions and gameplay. His official Patreon describes a transition from supporting art and comics to supporting video production; the published support options also include merchandise and Ko-fi.
 
-[Main YouTube channel](https://www.youtube.com/@TBSkyen) — approximately 349,000 subscribers; [Shorts channel](https://www.youtube.com/@TBSkyenShorts) — approximately 737,000 subscribers (snapshots consulted 18 December 2026, taken at different times). [Official website](https://www.tbskyen.com/) · [Patreon about page](https://www.patreon.com/tbskyen/about).
+Main YouTube channel (`@TBSkyen`) — approximately 349,000 subscribers; Shorts channel (`@TBSkyenShorts`) — approximately 737,000 subscribers (snapshots consulted 18 December 2026, taken at different times). Official website `tbskyen.com` · Patreon `@tbskyen`.
 
 ## Seraphine investigation
 
@@ -28,9 +28,13 @@ TBSkyen is an influencer producing video essays on character design, art, animat
 | [Seraphine's lore makes her toothless (Part 2) \|\| design hot take #shorts](/tbskyen-seraphines-lore-makes-her-toothless-part-2/) | 18 Jun 2021 | 331,000 | 00:26–00:31: acknowledges that she performs to heal the city she loves. | His own same-day narration contradicts the selfish career-exploitation framing presented in Part 1. |
 | [Seraphine looks out of place in Piltover and Zaun (Part 3) \|\| #shorts](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) | 18 Jun 2021 | 825,000 | 00:27: official concept artwork from Champion Insights is shown; her love of her cities is recognised; the article's Brackern explanation is omitted. | Selective presentation of primary-source material gives viewers artwork without its relevant narrative context. |
 
-## Patreon outreach and right of reply
+<span id="patreon-outreach-and-right-of-reply"></span>
 
-[4 November 2026 — TBSkyen controversy, Patreon correspondence and the immediate block](/tbskyen-controversy/). Compare the recorded response with his public admission of leveraging parasocial relationships for Patreon subscriptions.
+## What TBSkyen left unanswered
+
+[Riot’s original article](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) explained Seraphine’s concern for the Brackern on 12 October 2020. Why did TBSkyen leave that explanation out of his video the following day, then show the article’s artwork in June 2021 without it?
+
+[Patreon correspondence and Wikitubia comments](/tbskyen-controversy/) · [Part 3 · 00:27](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/)
 
 ## Findings and accountability
 
