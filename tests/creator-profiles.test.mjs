@@ -22,12 +22,21 @@ test('seven influencer profiles retain discoverable evidence links and specific 
     assert.ok(meta.title.toLowerCase().includes(slug), slug);
     assert.ok(meta.description.trim().length > 0 && meta.description.length <= 200, slug);
     assert.ok(desc.length <= 160, slug);
-    assert.match(title, /\binfluencer\b/i, slug);
-    assert.match(desc, /\binfluencer\b/i, slug);
-    if (slug === 'deicideares') {
-      assert.match(page, /^h1: "Ares \(@deicideares\) — .+ views for the claim, .+ for the offer of sources"$/m, slug);
+    if (slug === 'necrit') {
+      assert.equal(title, 'Necrit — How Reliable Is the League of Legends Lore Master?');
+      assert.match(page, /^h1: "Necrit — How Reliable Is the “Master of Lore”\?"$/m);
+      assert.match(desc, /Necrit on League of Legends lore/);
+      assert.match(desc, /FOUR of SIX biography revisions/);
+      assert.equal(meta.title, title);
+      assert.equal(meta.description, desc);
     } else {
-      assert.match(page, /^h1: .*influencer profile/m, slug);
+      assert.match(title, /\binfluencer\b/i, slug);
+      assert.match(desc, /\binfluencer\b/i, slug);
+      if (slug === 'deicideares') {
+        assert.match(page, /^h1: "Ares \(@deicideares\) — .+ views for the claim, .+ for the offer of sources"$/m, slug);
+      } else {
+        assert.match(page, /^h1: .*influencer profile/m, slug);
+      }
     }
     const rows = videos.filter(v => v.creatorSlugs.includes(slug) || (slug === 'craisze' && v.creator === 'Craisze'));
     for (const v of rows) {

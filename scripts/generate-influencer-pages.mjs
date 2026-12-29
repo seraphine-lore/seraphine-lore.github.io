@@ -9,8 +9,8 @@ const config = [
     "Necrit",
     "Necrit’s Seraphine Lore Misinformation",
     "Necrit’s Seraphine Lore Misinformation: A Primary-Source Cross-Examination",
-    "Examine Necrit’s Seraphine lore claims, Skarner controversy and retcon analysis against Riot’s original developer evidence, including omitted biography revisions.",
-    "Necrit compared two of six October biography changes in his November review. His December 2022 video repeats the Brackern criticism without examining the original ELEGY or developer explanation.",
+    "Necrit manipulated Seraphine lore, reducing it to “she likes music”. Seraphine HEARD the Brackern’s SONG, SANG THEIR ELEGY & offered to let Skarner HEAR them.",
+    "At 14:26–15:24 on 18 October 2020, Necrit said “all the story mentioned is that she likes music”. [Skarner SANG for his dead kin](/skarner-dreamsong/). Seraphine HEARD the Brackern’s SONG, SANG THEIR ELEGY & asked Skarner, [“Would you like to HEAR their SONG?”](/seraphine-voice-lines/)",
     [
       [
         "Necrit — 14 October",
@@ -149,11 +149,18 @@ function redditExhibits(video) {
     '[![' + image.alt + '](' + image.src + ')](' + image.src + ')\n\n*' + image.caption + '*'
   ).join('\n\n');
 }
+function creatorEvidence(prefix, video) {
+  const evidence = extract(prefix);
+  // The creator page and the individual video layout already display theme coverage.
+  return video?.slug === 'necrit-they-changed-seraphines-lore-is-it-better'
+    ? evidence.replace(/\n\n\*\*The missing champion SONG\.\*\* [^\n]+$/, '')
+    : evidence;
+}
 for(const [slug,name,title,h1,description,lead,sections] of config){
  const featuredImage=videos.find(v=>v.creatorSlugs.includes(slug)&&v.featuredImage)?.featuredImage;
  const frontmatter = {layout:'../layouts/InfluencerLayout.astro',title, h1,description,name,...(featuredImage?{featuredImage}:{})};
  const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n')+'\n- [Ares (@deicideares) — October 2026 false narrative](/seraphine-deicideares/)';
- const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+[extract(prefix), redditExhibits(video)].filter(Boolean).join('\n\n'); }).join('\n\n');
+ const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+[creatorEvidence(prefix, video), redditExhibits(video)].filter(Boolean).join('\n\n'); }).join('\n\n');
  const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
  const page = slug === 'tbskyen'
    ? content.replace(lead, lead + '\n\n' + tikTokLink + ' · [Screenshots and full comment](#tiktok-screenshots-and-full-comment)' + "\n\n## Google AI cites our TBSkyen cross-examination\n\n**28 December 2026** — Google AI Mode linked this investigation under “Pushback & Lore Context”. Compare its wording, “empathy and limitation rather than indifference”, with TBSkyen’s “doesn’t seem to give a shit” at [11:45–12:55 on 13 October 2020](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/).\n\n[See both Google searches, the AI Mode response and the source cards](/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation).")
@@ -177,7 +184,13 @@ const writeMarkdown = (slug, frontmatter, body) => {
 if(new Set(videos.map(v=>v.slug)).size!==videos.length) throw new Error('Duplicate video evidence routes');
 for(const video of videos) {
   // Validate even the four established research pages against their original report sections.
-  const evidence = extract(video.section);
+  const rawEvidence = creatorEvidence(video.section, video);
+  // Retain links in the investigation and creator index, but avoid linking a video to itself.
+  const evidence = video.creator === 'Necrit'
+    ? rawEvidence.replace(/^\*\*Source:\*\* [^\n]+\n\n/, '')
+        .replaceAll('[Necrit](/' + video.slug + '/)', 'Necrit')
+        .replace(' · [Individual examination](/' + video.slug + '/)', '')
+    : rawEvidence;
   if(video.existing) continue;
   const creatorLinks=video.creatorSlugs.map(slug=>{
     const item=config.find(item=>item[0]===slug);
