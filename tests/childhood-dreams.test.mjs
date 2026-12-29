@@ -9,7 +9,7 @@ const childhood = read('src/components/ChildhoodDreams.astro');
 test('Childhood Dreams links the recording, artwork, metadata and both cultural comparisons', () => {
   const article = read('src/pages/seraphine-childhood-dreams.md');
   for (const link of ['watch?v=2y9nE6E1cow', '/images/seraphine-childhood-dreams.jpg',
-    '/images/seraphine-childhood-dreams.source.json', '/seraphine-is-so-pretty/',
+    '/images/seraphine-childhood-dreams.source.json', '/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/',
     '/seraphine-it-that-sings-skarner-custom-skin/']) assert.ok(article.includes(link), link);
   assert.match(article, /MINORS SAFEGUARDING/);
 });

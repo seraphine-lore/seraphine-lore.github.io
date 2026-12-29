@@ -11,6 +11,7 @@ export default defineConfig({
   build: { inlineStylesheets: 'never' },
   integrations: [sitemap()],
   redirects: {
+    '/seraphine-is-so-pretty': '/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/',
     '/operation-dreamsong': '/seraphine-reddit-censorship/',
     '/seraphine-wikipedia-rollback': '/seraphine-wikipedia-lore-corrections-rollback/',
     '/seraphine-wikipedia-source-filter': '/seraphine-wikipedia-source-filtering-and-editorial-bias/',

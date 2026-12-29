@@ -53,7 +53,7 @@ The wider concern is the ease with which a visual joke can become a shorthand fo
 - [Original Seraphine lore](/seraphine-original-lore/)
 - [Seraphine and the Brackern](/seraphine-helped-brackern-skarner/)
 - [Seraphine, misogyny and community culture](/seraphine-misogyny/)
-- [Seraphine is so pretty](/seraphine-is-so-pretty/)
+- [Seraphine is so pretty](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/)
 - [It That Sings — critical examination](/seraphine-it-that-sings-skarner-skin/)
 
 - [Seraphine sexism — gender stereotypes and real player discrimination](/seraphine-sexism/)

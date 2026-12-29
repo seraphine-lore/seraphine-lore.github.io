@@ -63,7 +63,7 @@ The original material offers far more creative possibilities than recycling a fi
 
 - [It That Sings — complete evidence-led case study](/seraphine-it-that-sings-skarner-custom-skin/)
 - [Community-culture provenance register](/OSINT/community-culture/manifest.json)
-- [Seraphine is so pretty — original artwork and engagement](/seraphine-is-so-pretty/)
+- [Seraphine is so pretty — original artwork and engagement](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/)
 - [Seraphine vs Belle Delphine](/seraphine-belle-delphine/)
 - [Player harassment evidence](/seraphine-player-harassment/)
 - [Original Seraphine narrative](/seraphine-original-lore/)

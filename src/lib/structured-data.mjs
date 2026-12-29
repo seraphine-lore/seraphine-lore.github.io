@@ -13,7 +13,8 @@ const articleDates = new Map([
   ['/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/', { datePublished: '2026-11-29', dateModified: '2026-12-29' }],
   ['/tbskyen-seraphines-lore-makes-her-toothless-part-2/', { datePublished: '2026-11-29', dateModified: '2026-12-29' }],
   ['/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/', { datePublished: '2026-11-29', dateModified: '2026-12-29' }],
-  ['/seraphine-is-so-pretty/', { datePublished: '2026-12-13', dateModified: '2026-12-29' }],
+  ['/mrtalkingtree/', { datePublished: '2026-12-29', dateModified: '2026-12-29' }],
+  ['/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/', { datePublished: '2026-12-13', dateModified: '2026-12-29' }],
 ]);
 
 /** One canonical entity graph for all document layouts. Only supply content-backed fields. */

@@ -67,7 +67,7 @@ These are first-hand public accounts, not verified match logs or a sample of chi
 
 ## 2. Graphic content and age-appropriate presentation
 
-The [community-culture case study](/seraphine-is-so-pretty/) documents a June 2021 horror artwork and its public reception. A preserved capture from 2 December 2026 records a displayed Reddit score of 29.2K and 915 comments. The [November 2026 custom-skin case study](/seraphine-it-that-sings-skarner-custom-skin/) documents the later creative reference to that artwork. The [provenance manifest](/OSINT/community-culture/manifest.json) records the source relationships and engagement snapshots.
+The [community-culture case study](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/) documents [MrTalkingTree’s June 2021 horror artwork](/mrtalkingtree/) and its public reception. A preserved capture from 2 December 2026 records a displayed Reddit score of 29.2K and 915 comments. The [November 2026 custom-skin case study](/seraphine-it-that-sings-skarner-custom-skin/) documents the later creative reference to that artwork. The [provenance manifest](/OSINT/community-culture/manifest.json) records the source relationships and engagement snapshots.
 
 Graphic fan art is not inherently an attack on real people. However, communities should distinguish the freedom to create horror artwork from the responsibility to present it appropriately, especially when it appears in general-interest spaces accessible to younger users. The punitive language recorded in the existing case study makes this a relevant question for moderation, regardless of whether an individual viewer likes or dislikes the artwork.
 

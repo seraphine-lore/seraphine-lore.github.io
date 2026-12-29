@@ -77,7 +77,7 @@ Riot 的[官方终极皮肤说明](https://www.leagueoflegends.com/en-us/news/ga
 
 虚构歌手在 [Childhood Dreams 封面](/images/seraphine-childhood-dreams.jpg)中明确被描绘为抱着吉他的孩子。她原始符文之地传记也确立了其童年音乐发展。在原始符文之地时间线中，她在 996 AN 年为 **17 岁**，依据 [League Wiki 归于 Riot Reav3 的说明](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)。这是本文所使用的历史年龄参考；K/DA 人物形象及真实演唱者与其不同。
 
-将这些音乐起点与[2021 年 6 月描绘其虚构肢解的社区恐怖美术作品（英文）](/seraphine-is-so-pretty/)以及[2026 年 11 月 It That Sings 自制皮肤（英文）](/seraphine-it-that-sings-skarner-custom-skin/)作对照；后者创作者明确承认以早期图片作为主要参考。原始帖子的惩罚性评论与记录的 29.2K Reddit 分数，使这项对照与对拟社会仇恨常态化的调查相关。令人不适的证据保存在[证据登记册](/OSINT/community-culture/manifest.json)，本文不直接展示。
+将这些音乐起点与[2021 年 6 月描绘其虚构肢解的社区恐怖美术作品（英文）](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/)以及[2026 年 11 月 It That Sings 自制皮肤（英文）](/seraphine-it-that-sings-skarner-custom-skin/)作对照；后者创作者明确承认以早期图片作为主要参考。原始帖子的惩罚性评论与记录的 29.2K Reddit 分数，使这项对照与对拟社会仇恨常态化的调查相关。令人不适的证据保存在[证据登记册](/OSINT/community-culture/manifest.json)，本文不直接展示。
 
 **社区厌女现象 · 玩家性骚扰 · 未成年人保护。** 关注的不仅是虚构角色，还包括可能遇到性化侮辱、歧视性辱骂及令人不适的图像的真实玩家与年轻粉丝。参阅[玩家骚扰与独立研究（英文）](/seraphine-player-harassment/)、[拟社会仇恨（英文）](/seraphine-parasocial-hatred/)、[厌女现象（英文）](/seraphine-misogyny/)及[儿童保护（英文）](/seraphine-child-safeguarding/)。
 

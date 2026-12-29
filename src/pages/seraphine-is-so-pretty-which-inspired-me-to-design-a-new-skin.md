@@ -1,13 +1,13 @@
 ---
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine is so pretty — Nearly 30K and the normalisation of graphic hostility"
-h1: "Seraphine is so pretty"
+h1: "Seraphine is so pretty, which inspired me to design a new skin."
 description: "An evidence-led examination of the June 2021 Seraphine horror artwork, its Reddit reception and its cultural reuse in November 2026."
 ---
 
 ## Nearly 30K — five years and five months later
 
-In June 2021, a Reddit post titled *Seraphine is so pretty, which inspired me to design a new skin* presented body-horror artwork depicting Seraphine as part of a monstrous Skarner-inspired creature.
+In June 2021, a Reddit post by [MrTalkingTree (JoJoOfTheStorm)](/mrtalkingtree/) titled *Seraphine is so pretty, which inspired me to design a new skin* presented body-horror artwork depicting Seraphine as part of a monstrous Skarner-inspired creature.
 
 The archived capture dated **2 December 2026, 09:20** records a displayed Reddit score of **29.2K** and **915 comments**. That is nearly 30,000 in net score, rather than a count of individual likes. The same artwork received media coverage in Japan and Brazil in June 2021.
 

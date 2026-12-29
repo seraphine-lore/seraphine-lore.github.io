@@ -11,7 +11,7 @@ Seraphine, The Starry-Eyed Songstress（星籁歌姬）是 Riot 官方英雄主�
 
 ## SONG、童年与未成年人保护
 
-[Childhood Dreams 封面](/zh-cn/seraphine-childhood-dreams/)描绘了童年时抱着吉他的萨勒芬妮。[League Wiki 将其原始符文之地年龄——996 AN 年 17 岁——归于 Riot Reav3 的说明](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)。[SONG 曲目目录（英文）](/seraphine-songs/)将其音乐身份与[2021 年描绘虚构肢解的美术作品（英文）](/seraphine-is-so-pretty/)及其作为[2026 年自制皮肤（英文）](/seraphine-it-that-sings-skarner-custom-skin/)参考的关系作对照。另见相互独立的[玩家骚扰与性骚扰研究（英文）](/seraphine-player-harassment/)、[社区厌女现象（英文）](/seraphine-misogyny/)、[拟社会仇恨（英文）](/seraphine-parasocial-hatred/)及[未成年人保护（英文）](/seraphine-child-safeguarding/)证据。
+[Childhood Dreams 封面](/zh-cn/seraphine-childhood-dreams/)描绘了童年时抱着吉他的萨勒芬妮。[League Wiki 将其原始符文之地年龄——996 AN 年 17 岁——归于 Riot Reav3 的说明](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)。[SONG 曲目目录（英文）](/seraphine-songs/)将其音乐身份与[2021 年描绘虚构肢解的美术作品（英文）](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/)及其作为[2026 年自制皮肤（英文）](/seraphine-it-that-sings-skarner-custom-skin/)参考的关系作对照。另见相互独立的[玩家骚扰与性骚扰研究（英文）](/seraphine-player-harassment/)、[社区厌女现象（英文）](/seraphine-misogyny/)、[拟社会仇恨（英文）](/seraphine-parasocial-hatred/)及[未成年人保护（英文）](/seraphine-child-safeguarding/)证据。
 
 ## 官方英雄主题曲 — 发布及制作署名
 

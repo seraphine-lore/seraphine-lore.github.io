@@ -178,16 +178,23 @@ test('every primary and featured research destination has a dedicated evidence-l
   })) for (const phrase of phrases) assert.ok(researchHeroSubtitles[slug].includes(phrase), slug + ': ' + phrase);
 });
 
-test('shared influencer navigation exposes all seven investigation/profile pairs and all 18 videos', () => {
-  assert.equal(creatorNavigation.length, 7);
-  assert.equal(new Set(creatorNavigation.map(row => row[2])).size, 7);
+test('shared navigation exposes seven investigation/profile pairs, the artwork investigation and all 18 videos', () => {
+  assert.equal(creatorNavigation.length, 8);
+  assert.equal(new Set(creatorNavigation.map(row => row[1])).size, 8);
+  const profiles = creatorNavigation.map(row => row[2]).filter(Boolean);
+  assert.equal(profiles.length, 7);
+  assert.equal(new Set(profiles).size, 7);
+  assert.deepEqual(creatorNavigation.filter(row => !row[2]), [
+    ['MrTalkingTree (JoJoOfTheStorm)', 'mrtalkingtree', null, 'Seraphine artwork & MISOGYNY']
+  ]);
   for (const [name, investigation, profile] of creatorNavigation) {
-    assert.ok(routes.has(profile), name);
+    if (profile) assert.ok(routes.has(profile), name);
     assert.ok(routes.has(investigation) || generatedEvidenceSlugs.has(investigation), name);
   }
   const component = read('src/components/CreatorNavigation.astro');
   assert.match(component, /creatorNavigation\.map/);
-  assert.match(component, /Influencer investigations &amp; profiles \(7\)/);
+  assert.ok(component.includes('Influencer &amp; Creator Investigations ({creatorNavigation.length})'));
+  assert.ok(component.includes('{profile && ('));
   assert.match(component, /— Influencer profile/);
   assert.ok(component.indexOf("root + investigation") < component.indexOf("root + profile"));
   const quick = read('src/components/ResearchQuickLinks.astro');

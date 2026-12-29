@@ -49,7 +49,7 @@ Heartsong 在 [League Wiki 音频档案](https://wiki.leagueoflegends.com/en-us/
 
 ## SONG、童年与未成年人保护
 
-Heartsong 延续 [Childhood Dreams](/zh-cn/seraphine-childhood-dreams/)等早期作品中的希望与联系主题；其封面描绘童年时抱着吉他的萨勒芬妮。原始符文之地时间线表明她在 996 AN 年为 17 岁（[League Wiki 引用 Riot Reav3](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)）。这一童年音乐身份与[2021 年描绘其虚构肢解的作品（英文）](/seraphine-is-so-pretty/)及其被承认为[2026 年 It That Sings 自制皮肤（英文）](/seraphine-it-that-sings-skarner-custom-skin/)参考的关系形成鲜明对比。[SONG 曲目目录（英文）](/seraphine-songs/)将该证据与[拟社会仇恨（英文）](/seraphine-parasocial-hatred/)、[社区厌女现象（英文）](/seraphine-misogyny/)、[性骚扰与玩家辱骂研究（英文）](/seraphine-player-harassment/)及[未成年人保护（英文）](/seraphine-child-safeguarding/)调查联系起来。这些是相互独立的虚构及现实证据类别。
+Heartsong 延续 [Childhood Dreams](/zh-cn/seraphine-childhood-dreams/)等早期作品中的希望与联系主题；其封面描绘童年时抱着吉他的萨勒芬妮。原始符文之地时间线表明她在 996 AN 年为 17 岁（[League Wiki 引用 Riot Reav3](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine#Trivia)）。这一童年音乐身份与[2021 年描绘其虚构肢解的作品（英文）](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/)及其被承认为[2026 年 It That Sings 自制皮肤（英文）](/seraphine-it-that-sings-skarner-custom-skin/)参考的关系形成鲜明对比。[SONG 曲目目录（英文）](/seraphine-songs/)将该证据与[拟社会仇恨（英文）](/seraphine-parasocial-hatred/)、[社区厌女现象（英文）](/seraphine-misogyny/)、[性骚扰与玩家辱骂研究（英文）](/seraphine-player-harassment/)及[未成年人保护（英文）](/seraphine-child-safeguarding/)调查联系起来。这些是相互独立的虚构及现实证据类别。
 
 ## 常见问题
 

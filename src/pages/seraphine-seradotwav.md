@@ -47,7 +47,7 @@ A [10 November 2020 contemporary commentary](https://aerinie.substack.com/p/how-
 | SEXUAL HARASSMENT AND PLAYER ABUSE | Public player accounts of personal, gendered and sexuality-related abuse, allied bans and disruption. [Player abuse](/seraphine-player-abuse/) · [Evidence register](/seraphine-player-harassment/) |
 | PARASOCIAL HATRED | Recurring hostile engagement with a fictional artist and controversy-associated imagery. [Parasocial hatred](/seraphine-parasocial-hatred/) |
 | ATTENTION FARMING | Documented commentary omissions, engagement incentives and bandwagon amplification. [Attention farming](/seraphine-attention-farming/) · [Fact Check](/seraphine-fact-check/) |
-| HORROR IMAGERY AND DISMEMBERMENT | The June 2021 artwork depicts Seraphine's body dismembered; the November 2026 custom-skin creator acknowledged the earlier artwork as a reference. [Historical artwork](/seraphine-is-so-pretty/) · [Later custom-skin evidence](/seraphine-it-that-sings-skarner-custom-skin/) |
+| HORROR IMAGERY AND DISMEMBERMENT | The June 2021 artwork depicts Seraphine's body dismembered; the November 2026 custom-skin creator acknowledged the earlier artwork as a reference. [Historical artwork](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/) · [Later custom-skin evidence](/seraphine-it-that-sings-skarner-custom-skin/) |
 
 The 2021 artwork and 2026 custom skin are separate from the reported graphic alterations of @seradotwav posts in 2020. The latter lack an authenticated original in the current archive. See [the dedicated gore-edit evidence review](/seraphine-gore/) for that distinction. No graphic images are embedded here.
 

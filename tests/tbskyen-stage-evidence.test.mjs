@@ -71,7 +71,9 @@ test('the original artwork and the later Reddit discussion remain separate, veri
   const registered = JSON.parse(read('public/OSINT/image-register.json')).files.find(item => item.path === capture.path);
   assert.equal(registered.sha256, capture.sha256);
   assert.equal(registered.sourceUrl, post.url);
-  const article = read('src/pages/seraphine-is-so-pretty.md');
+  const article = read('src/pages/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.md');
+  assert.ok(article.includes('h1: "Seraphine is so pretty, which inspired me to design a new skin."'));
+  assert.ok(read('astro.config.mjs').includes("'/seraphine-is-so-pretty': '/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/'"));
   assert.ok(article.includes(post.url));
   assert.equal(article.split('src="' + capture.path.slice(6) + '"').length, 2);
   assert.ok(article.includes(culture.captures.find(item => item.type === 'original-artwork-and-engagement').path.slice(6)));

@@ -156,7 +156,7 @@ This is an accessibility concern. Clear reporting controls, predictable moderati
 
 The safety of younger players deserves particular consideration. A fictional late-teen character and a real teenage fan are not interchangeable. The sources collected here do not identify which individual writers are minors, nor do they establish a count of affected children. The concern is whether younger participants can enjoy a game without exposure to targeted abuse or inappropriate community interactions.
 
-Public exhibits should avoid unnecessary personal identifiers, retain provenance and use warnings for graphic or disturbing material. Do not seek out people who posted about their experiences, expose private accounts or ask them to relive abuse for an investigation. Use official reporting tools for incidents, and seek the support of a trusted adult where a younger player needs help. The [2021 artwork case study](/seraphine-is-so-pretty/) is considered separately from specific in-game incidents.
+Public exhibits should avoid unnecessary personal identifiers, retain provenance and use warnings for graphic or disturbing material. Do not seek out people who posted about their experiences, expose private accounts or ask them to relive abuse for an investigation. Use official reporting tools for incidents, and seek the support of a trusted adult where a younger player needs help. The [2021 artwork case study](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/) is considered separately from specific in-game incidents.
 
 ## 11. What a player can do
 

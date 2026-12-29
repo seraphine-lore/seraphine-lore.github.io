@@ -16,7 +16,7 @@ Between October 2020 and November 2026, Seraphine players described insults, tea
 | Character-directed hostility | Insults and punitive rhetoric about a fictional character. | [Seraphine misogyny](/seraphine-misogyny/) |
 | Player harassment | Personal insults or bullying directed at someone for playing or liking Seraphine. | [Seraphine player harassment](/seraphine-player-harassment/) |
 | Gameplay disruption | Reports of deliberate champion-select bans or trolling aimed at a teammate because of their champion choice. A routine strategic ban is not automatically harassment. | [Player accounts and chronology](/seraphine-player-harassment/) |
-| Graphic horror imagery | Fictional artwork and the discussion surrounding it, considered separately from direct abuse of real people. | [Seraphine is so pretty](/seraphine-is-so-pretty/) and [It That Sings — Skarner skin](/seraphine-it-that-sings-skarner-custom-skin/) |
+| Graphic horror imagery | Fictional artwork and the discussion surrounding it, considered separately from direct abuse of real people. | [Seraphine is so pretty](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/) and [It That Sings — Skarner skin](/seraphine-it-that-sings-skarner-custom-skin/) |
 | Narrative misinformation | Selective presentation of the original story and repeated claims about Seraphine's motivations. | [Original lore investigation](/seraphine-lore-misinformation-investigation/) |
 
 ## Was Seraphine player harassment present from release?
