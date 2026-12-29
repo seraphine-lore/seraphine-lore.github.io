@@ -5,6 +5,20 @@ h1: "Search Rankings — The Dark Arts of SEO"
 description: "First-party Google Search Console data: top-ten average position three calendar days after repository creation, 160% growth in web impressions and technical SEO."
 ---
 
+## 28 December 2026 — Google AI cites the TBSkyen investigation
+
+On 18 December, Google ranked the [January review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) #1 and [Part 1](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) #2 for `tbskyen Seraphine`. TEN DAYS LATER, the project appeared within Google’s answers.
+
+| Search or prompt | What Google displayed on 28 December |
+| --- | --- |
+| `seraphine tbskyen` | Seven videos and ~2,921,429 sampled views in the snippet. AI Overview linked the investigation and profile. |
+| `tbskyen seraphine` | Voice credits in the snippet. AI Overview linked the investigation beneath it. |
+| `seraphine lore tbskyen` | AI Mode linked the investigation under “Pushback & Lore Context” and discussed the ELEGY and Clan Ferros. |
+
+Both search snippets display **30 November 2026**. That date tells us nothing about when Google last crawled the page.
+
+[Compare the nine screenshots](/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation) · [18 December rankings](/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings.md)
+
 ## 23 December 2026 — SEO BREAKTHROUGH: #2 on Bing for Seraphine lore
 
 **TEN CALENDAR DAYS after the official v1.0.0 release on 13 December 2026.** The 19:59 desktop Bing capture for `seraphine lore` displays the [Seraphine Lore homepage](/) at **#2**, immediately below Riot Games' official biography and above the League of Legends Fandom Wiki. The earlier 18 December Bing capture recorded #5.

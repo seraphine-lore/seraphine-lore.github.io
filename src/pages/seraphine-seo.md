@@ -13,6 +13,10 @@ description: "A chronological record of Seraphine lore search visibility, indexi
 
 **+160% web impressions and +217% generative AI impressions** in the seven-day windows around the 3 December indexing milestone. See the [dedicated Search Rankings register](/search-rankings/) for keyword positions, page performance, indexing inspections and engineering milestones.
 
+## 28 December 2026 — From Google #1 and #2 to AI citations
+
+FIVE DAYS after launch, two cross-examinations ranked [#1 and #2 for “tbskyen Seraphine”](/search-rankings/). TEN DAYS LATER, Google linked the investigation in AI Overview for both orders of the names. The [AI Mode answer to “seraphine lore tbskyen”](/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation) addressed Riot’s explanation of Seraphine’s EMPATHY and the history of Clan Ferros.
+
 ## 23 December 2026 — Bing SEO breakthrough
 
 **#2 FOR SERAPHINE LORE — TEN CALENDAR DAYS after the official v1.0.0 release.** At 19:59 (device time), the desktop Bing results show the [homepage](/) immediately below Riot Games' official Seraphine biography and above the League of Legends Fandom Wiki. The earlier Bing result was #5 on 18 December.

@@ -5,6 +5,105 @@ h1: "Seraphine HELPED the Brackern — Google AI Amplifies SIX YEARS of Misinfor
 description: "Seraphine HELPED the Brackern. Google AI omitted her empathy, ELEGY and connection to Skarner whilst recommending Necrit’s comparison missing 67% of revisions."
 ---
 
+## Google AI cites our TBSkyen investigation
+
+**28 December 2026 · SIX YEARS after Seraphine’s release**
+
+On 25 December, Google’s AI Overview for `seraphine lore` showed a Belle Delphine meme and recommended Necrit’s comparison, which missed FOUR of SIX biography revisions. Three days later, searches naming TBSkyen linked to the [investigation challenging his account](/seraphine-tbskyen/).
+
+### What TBSkyen showed you. What he left out.
+
+[13 October 2020, 11:45–12:55](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/) — TBSkyen said Seraphine “doesn’t seem to give a shit” about the Brackern. At 16:04–16:40, he acknowledged Riot intended her to be empathetic.
+
+Riot explained her concern for the Brackern **the day before, on 12 October 2020**, in [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).
+
+> She may not be able to save them, but that doesn’t mean she doesn’t care for them—or for her fellow citizens.
+
+[27 January 2021, 17:20–18:57](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) — TBSkyen compared **THREE of SIX** [biography revisions](/seraphine-lore-changes/). He had time to joke about an en-suite bathroom and a pool for the crystal’s “new home” in #4. He skipped the next sentence.
+
+> Seraphine hoped the crystal’s VOICE would be among them.
+
+That was #5. He also skipped the crystal’s ELEGY in #3 and **EVERYONE DESERVES TO BE HEARD** in #6.
+
+[18 June 2021, Part 1, 00:28–00:34](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) — He described the lore as “accidentally implying that she’s abusing the soul of one of Skarner’s people to power her career”.
+
+[Part 3, 00:27](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) — He showed his audience “Official Seraphine concept art”. **The artwork came from the SAME ARTICLE that explicitly said she cared for the Brackern.** He left that explanation out.
+
+### “To power her career”
+
+Here’s what TBSkyen said about his own income on [12 October 2020, 07:53–07:58](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/).
+
+> I leverage a PARASOCIAL RELATIONSHIP with my audience to get people to SUBSCRIBE TO MY PATREON.
+
+And here’s what Seraphine [actually said](/seraphine-voice-lines/) about the souls powering her stage.
+
+> The brackern fuel our city, our future... All I can do is SING THEIR ELEGY.
+
+[Skarner SANG for his dead kin.](/skarner-dreamsong/) Humanity didn’t SING back. Seraphine did.
+
+### Google AI Mode — seraphine lore tbskyen
+
+The opening repeats the career accusation as TBSkyen’s criticism. Scroll down to **“Pushback & Lore Context”**. Google links our investigation and describes HEARING the crystal and SINGING an ELEGY as **“empathy and limitation rather than indifference”**.
+
+It also states that “Clan Ferros’s exploitation predated her”. Riot’s [2016 Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) traced the family’s wealth to Brackern crystal harvesting [generations before Seraphine was born](/seraphine-double-standards/).
+
+<figure>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp" alt="seraphine lore tbskyen — Google opens with TBSkyen’s criticism of the launch story and the suggestion that Seraphine exploited a Brackern soul for her career." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>A1 · Google opens with TBSkyen’s criticism of the launch story and the suggestion that Seraphine exploited a Brackern soul for her career.</figcaption>
+</figure>
+
+<figure>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp" alt="seraphine lore tbskyen — Under “Pushback &amp; Lore Context”, Google links our TBSkyen analysis and discusses the ELEGY, developer intent and Clan Ferros." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>A2 · Under “Pushback &amp; Lore Context”, Google links our TBSkyen analysis and discusses the ELEGY, developer intent and Clan Ferros.</figcaption>
+</figure>
+
+<figure>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-investigation-source.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-investigation-source.webp" alt="seraphine lore tbskyen — The AI Mode source card names seraphine-lore.github.io beneath the suggested follow-up questions." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>A3 · The AI Mode source card names seraphine-lore.github.io beneath the suggested follow-up questions.</figcaption>
+</figure>
+
+### Google AI Overview — seraphine tbskyen
+
+Beneath TBSkyen’s videos, Google’s AI Overview links both “TBSkyen — MINORS, Hate Wagon & COMPLICITY” and “TBSkyen — Influencer, Seraphine, Patreon & MINORS”. Under “Lore scrutiny”, it records the criticism that his videos **“selectively framed or omitted parts of Riot's developer notes and empathy context”**.
+
+<figure>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-video-results.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-video-results.webp" alt="seraphine tbskyen — Google places a block of four videos above the Seraphine Lore result." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>B1 · Google places a block of four videos above the Seraphine Lore result.</figcaption>
+</figure>
+
+<figure>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-investigation-links.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-investigation-links.webp" alt="seraphine tbskyen — The result summarises SEVEN VIDEOS and ~2,921,429 sampled views. The AI Overview below links the investigation and the TBSkyen profile." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>B2 · The result summarises SEVEN VIDEOS and ~2,921,429 sampled views. The AI Overview below links the investigation and the TBSkyen profile.</figcaption>
+</figure>
+
+<figure>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-hextech.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-hextech.webp" alt="seraphine tbskyen — Google summarises TBSkyen’s criticisms of parasocial marketing, Hextech, Piltover and Zaun." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>B3 · Google summarises TBSkyen’s criticisms of parasocial marketing, Hextech, Piltover and Zaun.</figcaption>
+</figure>
+
+<figure>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-omitted-developer-notes.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-omitted-developer-notes.webp" alt="seraphine tbskyen — Under “Later Takes &amp; Pushback”, Google records both his criticism of the hostility and the challenge to his use of Riot’s developer notes." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>B4 · Under “Later Takes &amp; Pushback”, Google records both his criticism of the hostility and the challenge to his use of Riot’s developer notes.</figcaption>
+</figure>
+
+<figure>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-song-source.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-song-source.webp" alt="seraphine tbskyen — The seraphine-lore.github.io source card quotes the passage about the importance of SONG to the Brackern." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>B5 · The seraphine-lore.github.io source card quotes the passage about the importance of SONG to the Brackern.</figcaption>
+</figure>
+
+### Google AI Overview — tbskyen seraphine
+
+Reverse the names and the snippet changes from seven videos to Seraphine’s voice and singing credits. The AI Overview still links the investigation.
+
+<figure>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/tbskyen-seraphine-google-ai-overview-voice-credits.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/tbskyen-seraphine-google-ai-overview-voice-credits.webp" alt="tbskyen seraphine — The search result names Michele Panu and Jasmine Clarke. The AI Overview underneath links the TBSkyen Seraphine Lore Investigation Report." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>C1 · The search result names Michele Panu and Jasmine Clarke. The AI Overview underneath links the TBSkyen Seraphine Lore Investigation Report.</figcaption>
+</figure>
+
+The nine screenshots were supplied as PNGs. The hashes cover the WebP copies available after upload.
+
+[All nine screenshots and device times](/OSINT/gemini/tbskyen-seraphine-2026-12-28/record.md) · [SHA-256 manifest](/OSINT/gemini/tbskyen-seraphine-2026-12-28/manifest.json) · [Google #1 and #2 ten days earlier](/search-rankings/)
+
 ## 25 December 2026 — SIX YEARS LATER
 
 **Skarner, [DreamSONG](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) — May 2016**
