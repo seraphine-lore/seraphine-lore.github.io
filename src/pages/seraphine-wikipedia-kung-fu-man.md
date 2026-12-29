@@ -158,7 +158,7 @@ The captured record ends with the published request. The formatting revision ID 
 
 ## Why the article revisions matter — search and AI
 
-The two article reversions represent net removals of **37,976 bytes across separate events**. They should not be treated as a count of unique factual corrections. The documented restoration of earlier wording is significant because reference websites can be reused by search engines, derivative publications and AI retrieval systems. Repeated incomplete accounts can make omitted primary-source context harder to discover.
+The two article reversions represent net removals of **37,976 bytes across separate events**. They should not be treated as a count of unique factual corrections. Search engines, other publishers & AI systems can repeat the restored wording, making the original sources harder to find.
 
 The failure concerned the handling of the individual corrections and the breadth of the recorded rollback reasons. An encyclopaedia can remain concise whilst accurately distinguishing a claimant from the employee she dated and spoken dialogue from singing credits. An objection to a combined edit is not an explanation of each separate factual issue.
 

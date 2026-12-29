@@ -79,7 +79,7 @@ Riot 在 2020 年 10 月反对浪潮中修订萨勒芬妮的传记与语音。�
 
 2020 年 10 月 29 日修订版：<q lang="en-GB">Her hextech crystal had sung an <strong>elegy</strong> of what hatred left unchecked could accomplish.</q>（译文：她的海克斯水晶曾唱出一首挽歌，诉说不受遏制的仇恨可能造成什么后果。）
 
-2021 年 6 月 18 日，TBSkyen 在第 1 部分（00:28–00:34）再次提出利用壳人族发展事业的指控。本调查认为，Riot Games 的一手资料不支持该指控，并与所指称的动机直接矛盾。第 2 部分（00:26–00:31）中，他说：<q lang="en-GB">she starts performing hoping to heal the city she loves</q>（译文：她开始表演，希望治愈自己所爱的城市。） 第 3 部分（00:27 字幕）将其动力描述为 <q lang="en-GB">a love of the cities she calls her home</q>（译文：对她视为家园的城市的爱。） 第 3 部分还展示了源自同一篇 Riot 开发者文章的官方概念美术图，而该文包含被遗漏的叙事解释。
+2021 年 6 月 18 日，TBSkyen 在第 1 部分（00:28–00:34）再次提出利用壳人族发展事业的指控。Riot Games 的一手资料不支持该指控，并与所指称的动机直接矛盾。第 2 部分（00:26–00:31）中，他说：<q lang="en-GB">she starts performing hoping to heal the city she loves</q>（译文：她开始表演，希望治愈自己所爱的城市。） 第 3 部分（00:27 字幕）将其动力描述为 <q lang="en-GB">a love of the cities she calls her home</q>（译文：对她视为家园的城市的爱。） 第 3 部分还展示了源自同一篇 Riot 开发者文章的官方概念美术图，而该文包含被遗漏的叙事解释。
 
 2026 年 10 月 11 日，Craisze 的回顾视频重用了历史创作者片段（12:32–13:25）及 Reddit 评论（15:52–16:02），随后在 15:29–15:35 声称萨勒芬妮的行为是为了 <span data-nosnippet=""><q lang="en-GB">to build her own fame and success</q>（建立自己的名声与成功）</span>。同一视频于 20:17–20:26 又谴责粉丝群体中的仇恨。这记录了六年后早期解读的再次出现。
 

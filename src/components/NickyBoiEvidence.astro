@@ -1,0 +1,47 @@
+---
+import videos from '../data/videos.json';
+import { publicImageDimensions } from '../lib/image-dimensions.mjs';
+
+const video = videos.find(v => v.slug === 'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends')!;
+const frame = video.featuredImage!;
+const article = '/' + video.slug + '/';
+const path = Astro.url.pathname;
+const lang = path.startsWith('/zh-cn/') ? 'zh' : path.startsWith('/pl-pl/') ? 'pl' : 'en';
+const labels = {
+  en: {
+    alt: frame.alt, caption: frame.caption, capture: 'Captured 30 November 2026',
+    details: 'NickyBoi’s Seraphine lore video — timestamped examination',
+    source: 'Riot’s original lore', date: '24 October 2020'
+  },
+  pl: {
+    alt: 'Nagranie NickyBoia zatrzymane na 10:07. Trzy projekty Seraphine i szkice platformy.',
+    caption: 'Manipulacja odbiorcami przez wybiórcze cytowanie. W 10:07 NickyBoi pokazał projekty z materiału Riot „Champion Insights: Seraphine” z 12 października 2020 r. W 10:47–11:32 nazwał ją samolubną, pomijając jej empatię wobec Brackernów, których nie mogła uratować. NickyBoi manipulował widzami dla wyświetleń. Pokazał ilustracje, a pominął wyjaśnienie Riot. Film obejrzano około 2 mln razy. 6 stycznia 2022 r. przyznał, że czuł, iż przyczynił się do nakręcenia spirali nienawiści.',
+    capture: 'Zrzut ekranu z 30 listopada 2026 r.', details: 'Analiza filmu NickyBoia (EN)', source: 'Oryginalna historia Riot (EN)', date: '24 października 2020 r.'
+  },
+  zh: {
+    alt: 'NickyBoi 的视频暂停在 10:07，画面展示萨勒芬妮的三套概念设计和舞台草图。',
+    caption: '选择性引用，误导观众。10:07，NickyBoi 展示了拳头游戏于 2020 年 10 月 12 日发布的《英雄剖析：萨勒芬妮》中的设计图。10:47–11:32，他指责她自私，却略去了原文对她同理心的描述。她无法拯救壳人族，却依然关心他们。NickyBoi 为了赚取播放量操纵观众。他展示了设计图，却省略了拳头游戏的解释。视频播放量约为 200 万。2022 年 1 月 6 日，他表示自己觉得助长了这种仇恨的恶性循环。',
+    capture: '截图日期：2026 年 11 月 30 日', details: 'NickyBoi 视频逐段核查（英文）', source: '拳头游戏的原始设定（英文）', date: '2020 年 10 月 24 日'
+  }
+}[lang];
+const {width,height} = await publicImageDimensions(frame.src);
+const [lead, ...rest] = labels.caption.split('. ');
+---
+<figure class="nickyboi-evidence" lang={lang}>
+  <a href={frame.src}><img src={frame.src} width={width} height={height} loading="lazy" decoding="async" alt={labels.alt} /></a>
+  <figcaption>
+    <strong>NickyBoi · {labels.date} · 10:07 / 18:15</strong>
+    <p>{lang === 'en' ? <><strong>{lead}.</strong> {rest.join('. ')}</> : labels.caption}</p>
+    <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">{labels.source}</a>
+    {path !== article && <span> · <a href={article}>{labels.details}</a></span>}
+    <small>{labels.capture}</small>
+  </figcaption>
+</figure>
+<style>
+  .nickyboi-evidence { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; gap: 1.2rem; margin: 2rem auto; max-width: 48rem; text-align: left; }
+  .nickyboi-evidence img { display: block; height: auto; width: 100%; max-width: 20rem; margin-inline: auto; border: 1px solid var(--line); }
+  .nickyboi-evidence figcaption { font-size: 1rem; line-height: 1.6; overflow-wrap: anywhere; }
+  .nickyboi-evidence figcaption p { margin-block: .7rem; font-size: inherit; }
+  .nickyboi-evidence small { display: block; margin-top: .6rem; }
+  @media (max-width: 42rem) { .nickyboi-evidence { grid-template-columns: minmax(0, 1fr); } }
+</style>

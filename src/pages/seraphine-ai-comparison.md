@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine AI Comparison — ChatGPT, Claude and Gemini Misinformation and Accountability"
 h1: "Seraphine AI Comparison — ChatGPT vs Claude vs Gemini"
-description: "A documented comparison of ChatGPT, Claude and Google Gemini: false lore narratives, secondary-source reliance, influencer amplification, accessibility failures and corrective evidence."
+description: "Which Seraphine lore claims did ChatGPT, Claude & Gemini repeat? Compare their sources, accessibility problems & corrections."
 ---
 
 ## Claude, Google AI and ChatGPT — November and December 2026

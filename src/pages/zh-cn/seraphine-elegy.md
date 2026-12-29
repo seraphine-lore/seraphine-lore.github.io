@@ -39,7 +39,7 @@ ELEGY（挽歌）表达对壳人族的哀悼。哀悼他们的苦难并不意味
 
 ## ELEGY 直接反驳 FALSE NARRATIVE（错误叙事）
 
-**错误（FALSE）** — 根据 [Champion Insights: Seraphine（Riot Games，2020 年 10 月 12 日）](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)，萨勒芬妮关心被困壳人族，尽管其解救能力有限。她的 ELEGY 表达悲痛与纪念，而非漠不关心。本调查认为，将自私或漠不关心作为 Riot 原始角色塑造的描述，在客观上是错误的（OBJECTIVELY WRONG）。错误叙事遗漏了直接与其前提相矛盾的官方背景故事。
+**错误（FALSE）** — 根据 [Champion Insights: Seraphine（Riot Games，2020 年 10 月 12 日）](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)，萨勒芬妮关心被困壳人族，尽管其解救能力有限。她的 ELEGY 表达悲痛与纪念，而非漠不关心。将自私或漠不关心作为 Riot 原始角色塑造的描述，在客观上是错误的（OBJECTIVELY WRONG）。错误叙事遗漏了直接与其前提相矛盾的官方背景故事。
 
 [历史音频纠正（英文）](/seraphine-audio-trivia/)记录语音争议。语音表达方式并不会逆转 ELEGY 的意义，也不会抹去 Riot 原始叙事证据。
 

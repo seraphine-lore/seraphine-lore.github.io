@@ -36,7 +36,7 @@ See also [Autism, ADHD and Neurodiversity](/seraphine-neurodiversity/).
 
 ## Attention is not evidence
 
-The attention economy rewards the ability to attract and retain an audience. Controversy can provide a recurring subject for videos, reactions and discussion. That is an incentive structure, not proof that any particular influencer was paid for a particular claim. Can repeated controversy become more rewarding than checking and correcting the underlying claim?
+A controversy can draw viewers back for every new video. Does correcting the original claim attract the same audience? View counts alone reveal no payments.
 
 **A million views cannot turn an omitted passage into a passage that never existed.**
 

@@ -35,7 +35,7 @@ Her participation in the historical Hextech system does not establish narcissism
 
 ## NARCISSISTIC, SELFISH SOCIOPATH — three labels, one source problem
 
-On 24 October 2020, NickyBoi's video describes Seraphine as a <span data-nosnippet="">narcissistic, selfish sociopath</span>. The archived video audit records concept art from Riot's Champion Insights article at 10:07, approximately forty seconds before the relevant segment begins. Yet the article's directly relevant narrative explanation is absent from that assessment.
+On 24 October 2020, NickyBoi showed designs from Riot’s Champion Insights at 10:07. Forty seconds later he called Seraphine a “<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>”. He omitted the same article’s account of her empathy for the Brackern.
 
 **If the artwork is relevant enough to use, the characterisation accompanying it is relevant enough to examine.**
 

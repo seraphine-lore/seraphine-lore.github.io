@@ -24,7 +24,7 @@ Ares (@deicideares) covers League of Legends esports and gameplay. On 22 October
 | [30 October — deferred repost](/seraphine-deicideares/) | ~39 views; 1 like | Request to share the corrective image deferred | No equivalent public correction in the recorded exchange |
 | [4 December — investigation-link post](/OSINT/seo/2026-12-04-x-correction-boost-paused.md) | ~133 views; 1 like; boost paused | Separate corrective post | Recorded disparity in the visibility of the evidence |
 
-## Findings and accountability
+## What the creator said & what the sources show
 
 In [DreamSONG (2016)](/skarner-dreamsong/), Skarner sings for his dead kin and humans cannot hear him. Four years later, [Riot Games explained](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) that Seraphine could hear the Brackern in the crystals. Rayla Heide wrote DreamSONG and helped develop Seraphine’s characterisation.
 
@@ -34,7 +34,7 @@ In [DreamSONG (2016)](/skarner-dreamsong/), Skarner sings for his dead kin and h
 
 [DeicideAres — the hypocrisy of opposing misinformation](/seraphine-deicideares/#deicideares--the-hypocrisy-of-opposing-misinformation)
 
-## Real-player consequences and evidence
+## Player harassment & testimony
 
 The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/).
 

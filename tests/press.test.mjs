@@ -25,7 +25,7 @@ test('press briefing contains the dated findings without administrative placehol
 test('the NickyBoi caption documents the source omission and audience manipulation finding', () => {
   const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'));
   const caption = videos.find(video => video.slug === 'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends').featuredImage.caption;
-  for (const fact of ['10:07', '10:47–11:32', 'Champion Insights: Seraphine', '12 October', 'EMPATHY', 'Brackern', 'unable to rescue', 'omitting', 'AUDIENCE MANIPULATION THROUGH CHERRY-PICKING', '6 January 2022']) assert.ok(caption.includes(fact), fact);
+  for (const fact of ['10:07', '10:47–11:32', 'Champion Insights (12 October 2020)', 'She cared about the trapped souls', 'Brackern', 'couldn’t save them', 'He omitted', 'manipulated his audience to farm views', 'NARCISSISTIC, SELFISH SOCIOPATH', 'HEAR', 'SONG', '6 January 2022']) assert.ok(caption.includes(fact), fact);
 });
 
 test('TBSkyen caption identifies the same-day contradiction and selective source presentation', () => {

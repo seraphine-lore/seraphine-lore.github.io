@@ -28,7 +28,7 @@ For her general character profile, see [Seraphine](/seraphine/). For her develop
 | 29 October 2020 — [Biography revisions](/seraphine-lore-changes/) and [Standing Room Only](/seraphine-standing-room-only/) | Establishes the six documented changes and the short story's account of reciprocal listening. |
 | 29 October 2020 — [Official champion theme](https://www.youtube.com/watch?v=O11UcwRctAE) | Riot Music's expression of her original characterisation. |
 
-The 12 October developer article was already available when the initial influential lore commentary appeared. The later revisions cannot fairly be expected in videos published before them. This chronological distinction is central to the [primary-source archive](/primary-source-archive/) and the [investigation timeline](/seraphine-investigation-timeline/).
+Champion Insights was available from 12 October 2020. Only videos published after the 29 October revisions could address those changes. See the [primary-source archive](/primary-source-archive/) & [timeline](/seraphine-investigation-timeline/).
 
 ## Did Seraphine kill Skarner's family or the Brackern?
 
@@ -93,7 +93,7 @@ The [fact-check register](/seraphine-fact-check/) addresses specific claims, whi
 
 The investigation also documents historical omissions in wiki sourcing and examples of AI answers reproducing incomplete secondary narratives. Frequently repeated claims can acquire visibility without acquiring additional evidential support.
 
-A search result, a wiki entry and an AI-generated summary may all depend on the same underlying interpretation. Examining their source provenance is therefore more useful than counting the number of apparent confirmations.
+A wiki entry, search result & AI answer can all repeat one interpretation. Trace each claim back to its first source.
 
 See [wiki corrections](/seraphine-wiki-corrections/), [Spideraxe30 — historical wiki revision record](/seraphine-spideraxe30/), [AI misinformation](/seraphine-ai-misinformation/) and [SEO research](/seraphine-seo/).
 
@@ -101,7 +101,7 @@ See [wiki corrections](/seraphine-wiki-corrections/), [Spideraxe30 — historica
 
 Criticism of champion design, Riot's writing, monetisation or gameplay is legitimate. Harassing real people for playing a particular champion is not.
 
-The project separately documents reports of sexual harassment and gendered abuse directed at Seraphine players. The fictional character's narrative and the treatment of real players are distinct categories of evidence. Neither should be substituted for the other.
+Seraphine players describe sexual harassment & gendered abuse in their own accounts.
 
 [Community MISOGYNY](/seraphine-misogyny/) · [Player harassment](/seraphine-player-harassment/) · [Parasocial hatred](/seraphine-parasocial-hatred/) · [Criticism versus hatred](/seraphine-criticism-vs-hatred/)
 

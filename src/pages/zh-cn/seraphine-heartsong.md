@@ -76,4 +76,4 @@ Heartsong 延续 [Childhood Dreams](/zh-cn/seraphine-childhood-dreams/)等早期
 - [League Wiki — 萨勒芬妮皮肤](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics)
 - [League Wiki — 萨勒芬妮音频](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio)
 
-萨勒芬妮及相关游戏资源归各自权利人所有。本文为独立研究评论，提供分析及资料引用。
+萨勒芬妮及相关游戏资源归各自权利人所有。

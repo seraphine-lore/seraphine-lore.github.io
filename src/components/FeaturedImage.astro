@@ -1,4 +1,5 @@
 ---
+import NickyBoiEvidence from './NickyBoiEvidence.astro';
 import TBSkyenPart3Caption from './TBSkyenPart3Caption.astro';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -16,12 +17,12 @@ const showPartThreeCaption = Astro.url.pathname.replace(/\/$/, '') === root + 's
 const available = Boolean(publicPath && existsSync(resolve(process.cwd(), 'public', publicPath)));
 const dimensions = available && publicPath ? await publicImageDimensions(publicPath) : {};
 ---
-{image && available && (
+{image && available && (image.src === '/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png' ? <NickyBoiEvidence /> : (
   <figure class="featured-evidence">
     <img src={`${root}${publicPath}`} alt={image.alt} width={dimensions.width} height={dimensions.height} decoding="async" />
     {showPartThreeCaption ? <figcaption><TBSkyenPart3Caption /></figcaption> : image.caption && <figcaption>{image.caption}</figcaption>}
   </figure>
-)}
+))}
 {image && !available && (
   <figure class="featured-evidence">
     <figcaption><strong>Image not available in the public archive.</strong> {image.alt}{image.caption && <> — {image.caption}</>}</figcaption>

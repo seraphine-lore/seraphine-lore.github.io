@@ -32,8 +32,8 @@ test('subtitles foreground the distinct source findings, quotations and direct f
   for (const [slug, phrases] of Object.entries({
     'seraphine-skooch': ['MILKED HER FOR EVERY SINGLE VIEW', '14 November 2020', 'FOUR VIDEOS'],
     'skooch-how-seraphine-got-worse': ['06:41–06:58', '12 October', 'EMPATHY, SONG'],
-    'skooch-my-final-thoughts-on-seraphine': ['13:38–14:00', 'EIGHT DAYS', 'SONG'],
-    'skooch-can-we-talk-about-this-seraphine': ['09:58–10:13', 'SIXTEEN DAYS', 'ELEGY'],
+    'skooch-my-final-thoughts-on-seraphine': ['13:38–14:00', 'Eight days', 'SONG'],
+    'skooch-can-we-talk-about-this-seraphine': ['09:58–10:13', 'Sixteen days', 'ELEGY'],
     'seraphine-necrit': ['NO REAL MOTIVATION', 'TWO of SIX'],
     'necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins': ['14:07–14:36', 'NO REAL MOTIVATION'],
     'necrit-was-seraphine-forced-into-runeterra': ['11:32', '14:26–15:24', '15:44–16:34'],
@@ -47,9 +47,9 @@ test('subtitles foreground the distinct source findings, quotations and direct f
     'tbskyen-seraphines-lore-makes-her-toothless-part-2': ['HOPING TO HEAL THE CITY SHE LOVES', '00:26–00:31', 'SAME DAY'],
     'tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3': ['00:27', 'SAME-DAY TRILOGY'],
     'seraphine-nickyboi': ['CYCLE OF HATE', 'I HELPED ENCOURAGED', '6 January 2022'],
-    'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends': ['10:07', 'NARCISSISTIC, SELFISH SOCIOPATH', 'EMPATHY', 'CHERRY-PICKING'],
+    'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends': ['10:07', 'NARCISSISTIC, SELFISH SOCIOPATH', 'empathy as her defining trait', 'Audience manipulation through cherry-picking'],
     'seraphine-proguides': ['challenged the Sona-copy bandwagon', 'SAME article', 'constructive criticism'],
-    'proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends': ['08:01–08:17', '10:04–10:36', '12:41–13:14', 'Fairer coverage'],
+    'proguides-why-so-many-league-players-hate-seraphine-design-kit-lore-league-of-legends': ['08:01–08:17', '10:04–10:36', '12:41–13:14', 'inability-to-save explanation'],
     'craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong': ['15:29–15:35', '20:17–20:26', 'I DESPISE THE HATRED', 'deficient primary-source verification'],
   })) for (const phrase of phrases) assert.ok(influencerHeroSubtitles[slug].includes(phrase), slug + ': ' + phrase);
 });

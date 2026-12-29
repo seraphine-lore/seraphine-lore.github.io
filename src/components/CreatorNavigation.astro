@@ -11,6 +11,9 @@ const { placement = 'header' } = Astro.props;
         <a href={root + investigation + '/'} target="_self" hreflang="en-GB">{name} — {label}</a>{profile && (
           <span> · <a href={root + profile + '/'} target="_self" hreflang="en-GB">{name} — Influencer profile</a></span>
         )}
+        {profile === 'nickyboi' && (
+          <span> · <a href={root + 'nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/'} target="_self" hreflang="en-GB">NickyBoi — Why Seraphine is Everything Wrong with Modern League of Legends</a></span>
+        )}
       </li>
     ))}
   </ul>

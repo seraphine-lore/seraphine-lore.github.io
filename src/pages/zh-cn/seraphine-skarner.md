@@ -29,7 +29,7 @@ original: "/seraphine-skarner/"
 
 ## 为什么原始语音很重要
 
-早期首次遭遇斯卡纳的语音提及其失踪族人，语音表达方式受到批评。这句语音随后被删除。本调查认为，这是叙事执行上的重要问题：实际公开内容可能与开发者文章描述的共情性格相冲突。
+早期首次遭遇斯卡纳的语音提及其失踪族人，语音表达方式受到批评。这句语音随后被删除。这句语音的语气可能与开发者文章描述的共情性格相冲突。
 
 2020 年 10 月 29 日，游戏设计师 Jeevun “Jag” Sidhu 解释，录制的语音因不符合团队正在讲述的故事而被删除。应结合原始开发者声明与实际发布语音分析，而不应将其中任何一项视为完整记录。
 
@@ -49,7 +49,7 @@ Riot 于 2020 年 10 月 12 日发布的 [Champion Insights](https://www.leagueo
 
 原始传记（2020 年 10 月 13 日）明确确立她的动机：<q lang="en-GB">because to her, everyone matters—especially those who are struggling.</q>（译文：因为对她而言，每个人都很重要——尤其是那些正在经历困难的人。）
 
-2021 年 6 月 18 日，TBSkyen 在第 1 部分（00:28–00:34）再次提出利用壳人族发展事业的指控。本调查认为，Riot Games 的一手资料不支持该指控，并直接与所指称的动机相矛盾。他在第 2 部分（00:26–00:31）说：<q lang="en-GB">she starts performing hoping to heal the city she loves</q>（译文：她开始表演，希望治愈自己所爱的城市。） 第 3 部分（00:27 的字幕）则将其动力描述为 <q lang="en-GB">a love of the cities she calls her home</q>（译文：对她视为家园的城市的爱。） 第 3 部分还展示了源自同一篇 Riot 开发者文章的官方概念图，而那篇文章包含被遗漏的叙事解释。
+2021 年 6 月 18 日，TBSkyen 在第 1 部分（00:28–00:34）再次提出利用壳人族发展事业的指控。Riot Games 的一手资料不支持该指控，并直接与所指称的动机相矛盾。他在第 2 部分（00:26–00:31）说：<q lang="en-GB">she starts performing hoping to heal the city she loves</q>（译文：她开始表演，希望治愈自己所爱的城市。） 第 3 部分（00:27 的字幕）则将其动力描述为 <q lang="en-GB">a love of the cities she calls her home</q>（译文：对她视为家园的城市的爱。） 第 3 部分还展示了源自同一篇 Riot 开发者文章的官方概念图，而那篇文章包含被遗漏的叙事解释。
 
 2026 年 10 月 11 日，Craisze 的回顾视频重用了早期创作者片段（12:32–13:25）与 Reddit 评论（15:52–16:02），随后在 15:29–15:35 声称萨勒芬妮是为了 <span data-nosnippet=""><q lang="en-GB">to build her own fame and success</q>（建立自己的名声与成功）</span> 而行动。同一视频在 20:17–20:26 又谴责了粉丝群体中的仇恨。这记录了六年后早期解读的再次出现。
 

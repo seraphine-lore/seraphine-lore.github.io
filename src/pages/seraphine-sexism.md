@@ -23,9 +23,9 @@ Dated evidence: [Seraphine misogyny register](/seraphine-misogyny/), [player har
 | 23 October 2020 | [SkarnerMains discussion](https://www.reddit.com/r/SkarnerMains/comments/jgw7q8/) objects to misogynistic language in posts supporting Skarner. | Opposition to sexism existed within the Skarner community itself. |
 | 29–30 October 2020 | [Launch-day player account](https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/) and [next-day discussion](https://www.reddit.com/r/SeraphineMains/comments/jl4et7/) describe hostility after selecting or playing the champion. | The consequences were no longer confined to fictional lore disputes. |
 
-The 23 October discussion is particularly important. The archive records a community member objecting to misogynistic language from within a Skarner-focused forum. A player does not have to support Seraphine to oppose sexism. Nor does supporting Skarner establish hostility towards women. These are individual positions and actions, not attributes of entire communities.
+On 23 October, a member of a Skarner forum challenged misogynistic language about Seraphine. Fans could back Skarner & oppose sexism at the same time.
 
-The dates also undermine the suggestion that the issue was invented retrospectively. Contemporary players were already raising concerns about the language being used. The relevant evidence is available in the [original misogyny register](/seraphine-misogyny/).
+Players raised the issue during the launch controversy. Read the dated posts in the [misogyny register](/seraphine-misogyny/).
 
 ## 2. Belle Delphine: substituting a stereotype for a character
 
@@ -41,7 +41,7 @@ Read Riot's [Champion Insights, 12 October 2020](https://www.leagueoflegends.com
 
 ## 3. From character stereotypes to real player discrimination
 
-The strongest evidence of the wider concern comes from accounts concerning real people. The project already records the following examples:
+What players experienced
 
 | Date | Account in the archive | Discriminatory mechanism |
 | --- | --- | --- |
@@ -70,7 +70,7 @@ The [double standards article](/seraphine-double-standards/) compares documented
 
 ## 5. Independent research: this is a player-welfare issue
 
-Three independent publications already referenced by the project provide context for the mechanisms described in the accounts. Their abstracts were rechecked on 12 December 2026.
+Three studies examined similar behaviour. The abstracts were checked on 12 December 2026.
 
 - **Nguyen Thi Kim Nhung and colleagues (2026):** [Gender Discrimination in Virtual Gaming Communities](https://doi.org/10.33100/jossh.2026.2.1.10). A survey of 169 women in Vietnam's League of Legends community and 18 interviews describes gender-related insults, challenges to players' competence, reduced belonging and concealment of gender.
 - **Hong Nhung Nguyenová (2026):** [Harassment of women in the League of Legends community](https://www.muni.cz/en/research/publications/2557158). This conference abstract reports ten interviews, identifies the e-girl stereotype and discusses verbal abuse, interference with gameplay and withdrawal from participation.

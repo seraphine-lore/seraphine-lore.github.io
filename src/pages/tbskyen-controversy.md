@@ -16,7 +16,7 @@ Compare [TBSkyen’s reply to my challenge](#patreon-response) with his [12 Octo
 
 He was openly discussing his own monetisation of audience relationships. At 24:12–24:28, he raised concerns about a hypothetical 13-year-old following Seraphine's campaign. At 25:55–26:40, he acknowledged that Riot had been careful with the campaign, including the absence of a direct appeal from Seraphine to purchase merchandise to support her journey.
 
-I believe his reaction to my polite investigative outreach shows awareness of his own manipulative behaviour. In my view, he was looking for any reason to block my attempt to give him a chance to respond. Calling me a “parasocial weirdo” through the very Patreon platform whose audience relationships he had openly acknowledged leveraging is extraordinary hypocrisy. It dismisses the person asking the questions instead of answering the questions themselves.
+I believe his reaction to my polite investigative outreach shows awareness of his own manipulative behaviour. In my view, he was looking for any reason to block my attempt to give him a chance to respond. He called me a “parasocial weirdo” on Patreon after publicly acknowledging that he leveraged parasocial relationships. He blocked me instead of answering my questions. That’s extraordinary hypocrisy.
 
 <span id="wikitubia-comments"></span>
 

@@ -57,6 +57,6 @@ The 2021 artwork and 2026 custom skin are separate from the reported graphic alt
 
 The campaign writer's account places empathy and representation at the centre of the project. Riot's separate original Runeterra explanation likewise emphasises empathy, connection and the Brackern SONG. These are direct sources for the two portrayals. Neither requires fans to defend every marketing decision or lore inconsistency.
 
-The question is not whether everyone should like Seraphine. It is whether criticism remains accurate and whether players, including women and LGBTQ+ fans, can enjoy the character without harassment. **No fictional character preference excuses abuse of a real person.**
+Can women & LGBTQ+ fans play Seraphine without harassment? Disliking a character never excuses abusing a player.
 
 [Original lore investigation](/seraphine-lore-misinformation-investigation/) · [K/DA](/seraphine-kda/) · [LGBT representation](/seraphine-lgbt/) · [Investigation timeline](/seraphine-investigation-timeline/) · [All research](/research/)

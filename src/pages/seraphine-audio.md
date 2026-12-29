@@ -37,7 +37,7 @@ The [Wiki correction record](/seraphine-wiki-corrections/) documents Terriniceâ€
 
 > Everyone fights to be heard. I'll fight to listen.
 
-This movement line is particularly relevant to the investigation. It frames the character's ambition in terms of other people's opportunity to be heard, rather than merely her own opportunity to perform. Listening is an active choice, not a decorative feature of her character design.
+Everyone else fights for a chance to speak. Seraphine fights to LISTEN.
 
 Other movement dialogue explores the difficulty of understanding herself, the uncertainty of her future, the interplay of joy and sorrow, and inspiration drawn from other people's lives. These themes deserve to be considered alongside the [original Riot characterisation](/seraphine-personality/), rather than reduced to a claim about a pop star seeking attention.
 

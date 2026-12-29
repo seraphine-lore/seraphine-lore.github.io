@@ -48,7 +48,7 @@ class SnippetTests(unittest.TestCase):
         result, count = protect(source)
         self.assertEqual(count, 1)
         self.assertIn(SPAN_OPEN + "NARCISSISTIC, SELFISH SOCIOPATH" + SPAN_CLOSE, result)
-        self.assertIn("establishes EMPATHY as her defining trait", result)
+        self.assertIn("establishes empathy as her defining trait", result)
         self.assertEqual(result.replace(SPAN_OPEN, "").replace(SPAN_CLOSE, ""), source)
         self.assertEqual(protect(result), (result, 0))
         self.assertEqual(metadata_issues(Scan(result)), [])

@@ -68,10 +68,10 @@ const config = [
   [
     "nickyboi",
     "NickyBoi",
-    "NickyBoi’s Seraphine Misinformation and Hate Train",
-    "NickyBoi’s Seraphine Misinformation: Cherry-Picking, Social Engineering and the Hate Train",
-    "Investigating NickyBoi’s Seraphine accusations, selective use of Riot’s official developer article and subsequent public acknowledgement of contributing to the hostility.",
-    "NickyBoi used artwork originating in Riot’s developer article while omitting its narrative explanations. His subsequent collaboration with Skooch and January 2022 public acknowledgement are examined below.",
+    "NickyBoi’s 2020 Video, Skooch Appearance & 2022 Response",
+    "NickyBoi’s Seraphine Lore Misinformation — Cherry-Picking, Skooch & the CYCLE OF HATE",
+    "On 24 October 2020 NickyBoi called Seraphine selfish. On 14 November, as Skooch’s guest, he said Riot had removed the Brackern from Seraphine lore.",
+    "**~2,920,000 cumulative sampled views across one original upload & one guest appearance.** [NickyBoi’s channel & public statements](/nickyboi/)\n\n| Date | What happened |\n| --- | --- |\n| 12 October 2020 | Riot Games publishes [Seraphine’s original lore](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), including her empathy & the Brackern’s SONG. |\n| 13 October 2020 | Riot publishes [Seraphine’s original biography](/seraphine-original-lore/). |\n| 24 October 2020 | [NickyBoi’s upload](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) · ~2,000,000 views. |\n| 29 October 2020 | [Six biography revisions](/seraphine-lore-changes/) & developer clarification. |\n| 6 November 2020 | [Skooch recommends NickyBoi at 13:38–14:00](/skooch-my-final-thoughts-on-seraphine/). |\n| 14 November 2020 | NickyBoi appears as a guest on [Skooch’s channel](/skooch-can-we-talk-about-this-seraphine/) · ~920,000 views. |\n| 6 January 2022 | [NickyBoi asks people to leave Seraphine players alone](#nickyboi-public-thread). |",
     [
       [
         "NickyBoi — 24 October",
@@ -79,11 +79,11 @@ const config = [
       ],
       [
         "Skooch and NickyBoi — 14 November",
-        "Can we talk about this? Seraphine"
+        "Skooch featuring NickyBoi — Can we talk about this? Seraphine"
       ],
       [
         "NickyBoi — 6 January",
-        "6 January 2022: looking back at the hostility"
+        "6 January 2022 — NickyBoi on the CYCLE OF HATE"
       ]
     ]
   ],
@@ -162,7 +162,11 @@ for(const [slug,name,title,h1,description,lead,sections] of config){
  const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n')+'\n- [Ares (@deicideares) — October 2026 false narrative](/seraphine-deicideares/)';
  const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+[creatorEvidence(prefix, video), redditExhibits(video)].filter(Boolean).join('\n\n'); }).join('\n\n');
  const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
- const page = slug === 'tbskyen'
+ const page = slug === 'nickyboi'
+   ? content.replaceAll('[NickyBoi](/seraphine-nickyboi/)', 'NickyBoi')
+       .replaceAll('[Their earlier recommendations](/seraphine-nickyboi/)', 'Their earlier recommendations')
+       .replace(/### 14 November 2020 — A guest on Skooch’s channel[\s\S]*?(?=\n## Skooch featuring NickyBoi)/, '')
+   : slug === 'tbskyen'
    ? content.replace(lead, lead + '\n\n' + tikTokLink + ' · [Screenshots and full comment](#tiktok-screenshots-and-full-comment)' + "\n\n## Google AI cites our TBSkyen cross-examination\n\n**28 December 2026** — Google AI Mode linked this investigation under “Pushback & Lore Context”. Compare its wording, “empathy and limitation rather than indifference”, with TBSkyen’s “doesn’t seem to give a shit” at [11:45–12:55 on 13 October 2020](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/).\n\n[See both Google searches, the AI Mode response and the source cards](/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation).")
      + '\n' + tikTokEvidence + '\n'
    : content;
@@ -190,7 +194,13 @@ for(const video of videos) {
     ? rawEvidence.replace(/^\*\*Source:\*\* [^\n]+\n\n/, '')
         .replaceAll('[Necrit](/' + video.slug + '/)', 'Necrit')
         .replace(' · [Individual examination](/' + video.slug + '/)', '')
-    : rawEvidence;
+    : video.creator === 'NickyBoi'
+      ? rawEvidence.replace(' · [Individual video examination](/' + video.slug + '/)', '')
+          .replace('[NickyBoi’s original upload](/' + video.slug + '/)', 'NickyBoi’s original upload')
+          .replaceAll('[NickyBoi](/' + video.slug + '/)', 'NickyBoi')
+      : video.slug === 'skooch-my-final-thoughts-on-seraphine'
+        ? rawEvidence.replaceAll('[Skooch](/' + video.slug + '/)', 'Skooch')
+        : rawEvidence;
   if(video.existing) continue;
   const creatorLinks=video.creatorSlugs.map(slug=>{
     const item=config.find(item=>item[0]===slug);

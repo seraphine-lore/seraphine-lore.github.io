@@ -22,13 +22,13 @@ Source: [Community-culture evidence and provenance register](/OSINT/community-cu
 
 ## Horror art, hostility and context
 
-The graphic depiction is disgusting, particularly in the context of hostility towards Seraphine and the original dispute over the Brackern. The archived discussion includes reactions invoking justice and retribution, alongside responses expressing disgust or amusement. This is relevant to the investigation because it connects some of the reception to the lore controversy, rather than merely to the artistic genre.
+The graphic depiction is disgusting, particularly in the context of hostility towards Seraphine and the original dispute over the Brackern. The archived discussion includes reactions invoking justice and retribution, alongside responses expressing disgust or amusement.
 
 Horror artwork is not inherently misogynistic. The issue examined here is the reception and reuse of a graphic depiction of a female character in a community where punitive interpretations of her narrative circulated. A Reddit score measures net voting on a post; it does not identify the motives of every person who voted.
 
 ## Five years and five months later — It That Sings
 
-The investigation's existing case study records a custom Skarner skin posted in November 2026. On 16 November, its creator acknowledged that the earlier artwork was one of the main references. The 2 December capture records 517 as the later post's displayed net score and 38 comments.
+A custom Skarner skin appeared in November 2026. On 16 November, its creator acknowledged that the earlier artwork was one of the main references. The 2 December capture records 517 as the later post's displayed net score and 38 comments.
 
 This documented creative connection is relevant to how controversy-associated imagery persists and is reused. It is not, by itself, evidence of harassment directed at an individual player.
 
@@ -38,7 +38,7 @@ This documented creative connection is relevant to how controversy-associated im
 
 ## Fictional characters, real communities
 
-What happens when punitive jokes about a fictional character become part of the culture in which real players participate? That is a question worth examining alongside the separately documented accounts of player harassment, misogyny and accessibility barriers.
+Some commenters called the artwork “Justice” or “Retribution”. What did Seraphine players face in their own matches? Read their accounts of harassment, misogyny & barriers to playing.
 
 Criticism of a character, horror art and harassment of real people are distinct. Examine their connections through specific evidence, not generalisations about critics or horror fans.
 

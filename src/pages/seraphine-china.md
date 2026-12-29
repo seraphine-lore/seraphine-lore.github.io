@@ -22,10 +22,9 @@ A [November 2020 comparison](https://clutchpoints.com/gaming/seraphine-has-the-m
 
 ## Regional reception and AI misinformation
 
-Chinese music fandom, cosplay and Bilibili engagement belong in any account of Seraphine's international reception. English-language hostility alone cannot establish a worldwide consensus. The project examines how selective source coverage can influence search and AI answers in its [AI misinformation investigation](/seraphine-ai-misinformation/).
+Chinese music fandom, cosplay and Bilibili engagement belong in any account of Seraphine's international reception. English-language hostility alone cannot establish a worldwide consensus. Compare the [search results & AI answers](/seraphine-ai-misinformation/).
 
 Read also: [Vietnam — approximately 90% Spotlight approval](/seraphine-vietnam/) · [K/DA](/seraphine-kda/) · [Fanbase](/seraphine-fanbase/) · [Controversy](/seraphine-controversy/) · [Influencer evidence](/seraphine-youtube/).
-
 
 ## International reception research
 

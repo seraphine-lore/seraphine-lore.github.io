@@ -5,7 +5,7 @@ h1: "Investigation Methodology"
 description: "How the Seraphine investigation examines false lore narratives, influencer attention farming, community misogyny and real player abuse through primary sources, dated OSINT evidence and transparent corrections."
 ---
 
-A popular claim does not become true through repetition. The investigation examines false narratives about Seraphine, influencer source omissions, bandwagon amplification, community misogyny and the consequences for real players. It is a public-source investigation, not a representative survey or an independent audit of platform systems.
+Six influencers made 18 videos. The comparison tracks which sources they cited, which details they left out & which claims other commentators repeated. Player accounts document abuse without measuring its prevalence.
 
 ## 1. Primary sources before secondary narratives
 

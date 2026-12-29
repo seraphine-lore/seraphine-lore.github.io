@@ -2,14 +2,14 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine vs Belle Delphine — Pink hair is not a personality"
 h1: "Seraphine vs Belle Delphine"
-description: "A critical examination of the superficial Belle Delphine comparison, the pink-hair counterfactual and Riot's documented characterisation of Seraphine."
+description: "Would anyone compare Seraphine to Belle Delphine without the pink hair? Compare the meme with Riot’s account of Seraphine’s empathy."
 ---
 
 ## Pink hair. Similar names. And the evidence is where, exactly?
 
 The comparison between Seraphine and Belle Delphine is a remarkably shallow way of analysing a character. A similar hair colour and rhyming names can make for an obvious visual joke. Neither explains a character's narrative, personality, motivations or artistic purpose.
 
-The criticism here is directed at the comparison, not at Belle Delphine. A real person's work and a fictional character's identity are separate subjects. There is no intellectual merit in reducing either to a stereotype.
+Pink hair tells us nothing about Belle Delphine’s work or Seraphine’s story.
 
 ## October 2020–February 2021 — the comparison in practice
 
@@ -46,7 +46,7 @@ A critique of Riot's commercial decisions can be perfectly legitimate. But impor
 
 If an argument about a character collapses when a hair colour changes, the problem lies with the argument. Pink hair is not evidence of dishonesty, malice or moral culpability. Feminine presentation is not a character flaw.
 
-The wider concern is the ease with which a visual joke can become a shorthand for dismissing a female character, without engaging with her actual story. That is particularly relevant when the same community controversy is examined alongside documented player harassment and punitive imagery.
+Would the Belle Delphine joke work without the pink hair? The comparison skips Seraphine’s story. See the player accounts & artwork that followed.
 
 ## Related research
 

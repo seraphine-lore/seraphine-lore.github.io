@@ -35,7 +35,7 @@ These are selected, documented events across a six-year period. They do not demo
 
 Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) was published on 12 October 2020. Its account of empathy, communication and the inability to rescue the Brackern materially complicates the claim that Seraphine is indifferent to suffering. The original voice-over and biography could still reasonably be criticised for how they conveyed that story.
 
-The project's [five-commentator source matrix](/seraphine-sociopath/) documents omissions of the rescue context in the examined coverage, distinguishing explicit citation, use of artwork and instances where access to the full article is not established. The criticism concerns what the published coverage includes and excludes. A claim of deliberate omission requires evidence of intention in addition to the omission itself.
+The [matrix](/seraphine-sociopath/) shows which of five commentators cited Riot, which showed its artwork & where access remains unclear. All five omitted the explanation that Seraphine couldn’t rescue the Brackern. An omission alone doesn’t tell us why.
 
 **If the source contains an explanation that materially weakens your argument, leaving it out does not make your argument stronger. It makes your audience less informed.**
 
@@ -45,7 +45,7 @@ The [six historical biography revisions](/seraphine-lore-changes/) also matter: 
 
 Social proof describes the use of other people's behaviour or opinions as a cue when making a judgement. Repetition can make a claim familiar, whilst an information cascade can arise when subsequent judgements depend on earlier ones rather than independent evidence. These are possible mechanisms, not findings about the private thinking of individual viewers.
 
-The investigation's archived November 2020 collaboration is a useful source-provenance example. Reciprocal recommendations in October and November preceded the inclusion of one commentator's lore segment in another commentator's video. A viewer who encounters both accounts is not necessarily encountering two independently researched explanations of the lore.
+NickyBoi recommended Skooch on 24 October. Skooch returned the favour on 6 November & brought NickyBoi on to explain the lore on 14 November. Both videos used the same commentator’s account.
 
 | Mechanism | What to check | What does not follow |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ A source graph is more useful than a source count. Follow each claim back to the
 
 The main investigation's selected twelve-video 2020 sample accumulated approximately **5,739,260 views** at the recorded capture dates. Its separate fourteen-video 2XKO comparison sample accumulated approximately 912,333 views. The ratio is about 6.29 to one. The samples have different accumulation periods and are not a census of either topic or a measure of unique viewers. See the [complete comparison and its limitations](/seraphine-vs-2xko/).
 
-The archive also records a November 2020 commentator's explicit acknowledgement of repeatedly covering Seraphine for views. That statement is evidence about the stated incentive for that coverage, not proof that all negative commentary was motivated by profit. The [attention farming article](/seraphine-attention-farming/) examines the distinction between engagement and accuracy.
+On 14 November 2020, Skooch said “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can” (09:58–10:13). He was speaking for himself. See the [attention farming analysis](/seraphine-attention-farming/).
 
 In the renewed October 2026 discussion, the archived 21 October post displayed 414K views on 4 December; the 22 October response displayed 263.3K views and 14K likes on 5 December. A separate correction-post capture showed 133 views and paused promotion. The posts and exposure periods differ, so the counts cannot establish a controlled comparison of algorithmic treatment. They do demonstrate the recorded visibility of different contributions to the controversy.
 
@@ -99,7 +99,7 @@ On 6 December 2026 a captured AI Overview explicitly corrected the claim that Se
 
 ### Why do people hate Seraphine in League of Legends?
 
-The launch generated criticism of Riot's marketing, gameplay, character design and original Hextech story. Some negative interpretations subsequently spread through commentary and community discussion. Different players have different reasons for disliking her; the evidence does not establish a universal motive.
+Players criticised Riot’s marketing, gameplay, visual design & original Hextech story. Some commentators repeated false claims about what Seraphine knew.
 
 ### Did Seraphine actually kill the Brackern?
 
@@ -107,7 +107,7 @@ No. The original Skarner biography attributes the historical raid to crystal thi
 
 ### Is the Seraphine hate train over?
 
-The archive documents renewed controversy and recurring imagery in 2026. It cannot determine the current prevalence of hostility across the entire player population. Nor does it imply that every modern criticism belongs to the original controversy.
+The same imagery resurfaced in 2026. The archive can’t tell us how common that hostility is across the player base.
 
 ## Related research
 

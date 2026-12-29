@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine — SEO, Search Visibility and Source Provenance"
 h1: "Seraphine — SEO, Search Visibility and Source Provenance"
-description: "A chronological record of Seraphine lore search visibility, indexing, social engagement and AI-generated results, December 2026."
+description: "Seraphine lore in December 2026. Track search rankings, indexing, social engagement & AI answers by date."
 ---
 
 ## The Dark Arts of SEO

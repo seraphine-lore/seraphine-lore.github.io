@@ -25,7 +25,7 @@ Standing Room Only 开头，萨勒芬妮在皮尔特沃夫与祖安短暂和谐�
 
 Schala 的论文反复遭到拒绝；Roland 担忧其银器工艺的未来。萨勒芬妮感受到他们的不确定，并从他们的决心中获得力量。音乐会并未被描述为治愈结构性不公的方法：她认识到一个人的能力有限，和谐也是暂时的。
 
-Necrit 于 2020 年 11 月 4 日发布的视频讲述了主要事件，并承认她的利他动机；但本调查记录了其最终评价中被遗漏或未受到充分重视的细节。[阅读带时间戳的分析（英文）](/necrit-they-changed-seraphines-lore-is-it-better/)。
+2020 年 11 月 4 日，Necrit 讲述了演唱会的经过（05:01–13:16）。他追问萨勒芬妮的真正动机，随后自己给出了答案（13:27–14:25）：“She just does it because she wants to make the world happier.” 他希望她有更切身的动机。[查看英文视频分析](/necrit-they-changed-seraphines-lore-is-it-better/)。
 
 ## 九项进一步的叙事联系 — Dreamsong 与 Standing Room Only
 

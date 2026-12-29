@@ -1,36 +1,44 @@
 ---
 layout: "../layouts/CreatorProfileLayout.astro"
-title: "NickyBoi — Influencer Profile & Seraphine Hate Cycle"
-h1: "NickyBoi — influencer profile and Seraphine investigation"
-description: "Influencer NickyBoi omitted Riot's narrative context and acknowledged helping encourage hatred. Audience-facing claims and real-player harassment."
+title: "NickyBoi — How Reliable Is His League of Legends Commentary?"
+h1: "NickyBoi — How Reliable Is His League of Legends Commentary?"
+description: "NickyBoi’s Seraphine lore video drew ~2 million views. He later said he felt he’d helped encourage a “CYCLE OF HATE” & wrote “LEAVE HER PLAYERS ALONE”."
 creator: "NickyBoi"
 ---
 
-## Public career and channel background
+## What NickyBoi Got Wrong About Seraphine Lore
 
-NickyBoi produces gaming commentary, character-design discussions, livestreams and video essays, including League of Legends and other competitive games. His channel publicly links to Patreon and other platforms for influencers. The channel snapshot consulted on 18 December 2026 displayed approximately 242,000 subscribers and 438 videos.
+On 18 December 2026, `@NickyBoi` had ~242,000 subscribers & 438 videos. His channel links to Patreon.
 
-YouTube channel `@NickyBoi`.
+On 24 October 2020, NickyBoi published [Why Seraphine is Everything Wrong with Modern League of Legends](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/), accumulating ~2 million views.
 
-## Seraphine investigation
+At **10:07**, he displayed Riot’s official Seraphine concept artwork. **Forty seconds** later, at 10:47–11:32, he characterised Seraphine as a “<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>”.
 
-**2 examined videos · 2,920,000 recorded cumulative views.** The shared Skooch–NickyBoi collaboration appears in both relevant profiles and is counted once in the master video register.
+**Riot Games had already published Seraphine’s original lore on its own website on 12 October 2020, Twelve days before NickyBoi’s video.**
 
-| Video — linked cross-examination | Published | Views | Cherry-picking / source finding | Audience influence and implications |
+[Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) established her empathy, her ability to HEAR the Brackern’s SONG & her concern for the trapped souls despite being unable to rescue them.
+
+NickyBoi showed his audience the artwork from that very publication. **Where was that explanation when he accused her of being selfish?**
+
+## One upload & one guest appearance
+
+One NickyBoi upload & one guest appearance on Skooch’s channel drew **~2,920,000 views** between them. The [video register](/seraphine-youtube/) counts the collaboration once.
+
+| Video — linked cross-examination | Published | Views | Cherry-picking / source finding | What viewers heard & what followed |
 | --- | --- | ---: | --- | --- |
-| [Why Seraphine is Everything Wrong with Modern League of Legends](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) | 24 Oct 2020 | 2,000,000 | 10:07: Riot's concept artwork shown without its accompanying narrative explanation; 10:47–11:32: hostile characterisation. | Cherry-picked evidence misleads the audience; the influencer later acknowledges helping encourage the cycle of hatred and calls for attacks on players to stop. |
-| [Can we talk about this? Seraphine](/skooch-can-we-talk-about-this-seraphine/) | 14 Nov 2020 | 920,000 | 09:58–10:13: Skooch admits milking the subject for views. NickyBoi dismisses the Brackern aspect whilst presenting the ELEGY. | Documented negative attention farming and reciprocal influencer amplification. |
+| [Why Seraphine is Everything Wrong with Modern League of Legends](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) | 24 Oct 2020 | ~2,000,000 | 10:07: Riot's concept artwork shown without its accompanying narrative explanation; 10:47–11:32: hostile characterisation. | Cherry-picked evidence misleads the audience; the influencer later acknowledges helping encourage the cycle of hatred and calls for attacks on players to stop. |
+| [Can we talk about this? Seraphine](/skooch-can-we-talk-about-this-seraphine/) | 14 Nov 2020 | ~920,000 | 09:58–10:13: Skooch admits milking the subject for views. NickyBoi dismisses the Brackern aspect whilst presenting the ELEGY. | At 10:13–10:39 & 10:54–11:23, Skooch recommends his guest’s video & encourages viewers to subscribe. |
 
-## Findings and accountability
+## What the creator said & what the sources show
 
-**Cherry-picking and the consequences for players.** On 24 October 2020, NickyBoi displayed concept artwork from Riot's developer article at 10:07, but did not present its crucial explanation of Seraphine's empathy. His own hostile characterisation follows at 10:47–11:32. On 6 January 2022 he publicly acknowledged helping encourage a cycle of hatred and wrote:
+<a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">NickyBoi’s public Twitter thread, 6 January 2022, 07:30:33 GMT</a>
 
-> The sheer amount of hatred festered from that video keeps me up at night sometimes
+> THE SHEER AMOUNT OF HATRED festered from that video KEEPS ME UP AT NIGHT sometimes
 
-He also asked people to stop attacking Seraphine players. The original video's two million sampled views and the later 920,000-view collaboration demonstrate the scale of the examined audience exposure. His public acknowledgement makes the connection to real-player treatment a central issue rather than a peripheral lore dispute.
+> I still hate Seraphine and everything she stands for, but ffs LEAVE HER PLAYERS ALONE, accept that there are people who like her
 
-## Real-player consequences and evidence
+## Player harassment & testimony
 
-The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.
+[Player harassment register](/seraphine-player-harassment/) · [Community MISOGYNY evidence](/seraphine-misogyny/) · [MINORS safeguarding analysis](/seraphine-child-safeguarding/)
 
 **[Full NickyBoi cross-examination](/seraphine-nickyboi/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)

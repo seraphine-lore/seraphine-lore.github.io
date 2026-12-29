@@ -39,13 +39,13 @@ The connection is functional as well as thematic. Music is not merely an aesthet
 
 Heide's 2016 Q&A explains that the unnamed surviving woman can convey Skarner's experience to other humans. She explicitly identifies the woman as someone other than a champion. Seraphine therefore cannot be identified as that survivor on the basis of the published sources.
 
-The significance is the earlier establishment of a human-intermediary role. Seraphine's later ability to hear the Brackern within Hextech offers a complementary means of communication. The idea that Skarner might eventually communicate with her through a crystal is a narrative possibility, not an event depicted in either story. Nor is the consciousness within her crystal identified as Skarner himself.
+DreamSONG had already given a human survivor a role in carrying the Brackern’s SONG. Seraphine's later ability to hear the Brackern within Hextech offers a complementary means of communication. The idea that Skarner might eventually communicate with her through a crystal is a narrative possibility, not an event depicted in either story. Nor is the consciousness within her crystal identified as Skarner himself.
 
 ## Why the connection matters to the original controversy
 
 An account which describes Seraphine only as a performer using Hextech omits the very capacity that makes her relevant to Skarner's original narrative. This does not resolve the ethical questions surrounding the extraction and use of namestones. It does mean that a reading of her intentions must account for both her concern and the practical limits described by Riot.
 
-The [primary-source cross-examinations](/seraphine-lore-misinformation-investigation/) examine how selective coverage omitted the developer context. The [Brackern advocacy analysis](/seraphine-helped-brackern-skarner/) brings the historical evidence together. The subsequent [retcon](/seraphine-skarner-brackern-retcon/) changes the setting; it does not change what the historical documents said in 2016 and 2020.
+[Compare the videos](/seraphine-lore-misinformation-investigation/) with Riot’s 2016 & 2020 texts. The [Brackern advocacy analysis](/seraphine-helped-brackern-skarner/) quotes both. The later [retcon](/seraphine-skarner-brackern-retcon/) changed Skarner’s story.
 
 ## Frequently asked questions
 

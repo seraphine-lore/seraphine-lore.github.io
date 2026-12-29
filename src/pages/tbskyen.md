@@ -8,7 +8,7 @@ creator: "TBSkyen"
 
 ## Public career and channel background
 
-TBSkyen is an influencer producing video essays on character design, art, animation, writing and games. His public channels separate long-form analysis, Shorts, reactions and gameplay. His official Patreon describes a transition from supporting art and comics to supporting video production; the published support options also include merchandise and Ko-fi.
+TBSkyen covers character design, animation, writing & games across video essays, Shorts, reactions & gameplay. His Patreon shifted from art & comics to video production. He also lists merchandise & Ko-fi.
 
 Main YouTube channel (`@TBSkyen`) — approximately 349,000 subscribers; Shorts channel (`@TBSkyenShorts`) — approximately 737,000 subscribers (snapshots consulted 18 December 2026, taken at different times). Official website `tbskyen.com` · Patreon `@tbskyen`.
 
@@ -16,9 +16,9 @@ Main YouTube channel (`@TBSkyen`) — approximately 349,000 subscribers; Shorts 
 
 [TBSkyen TikTok — What His Seraphine Shorts Left Out](/tbskyen-tiktok/) · [Six TikToks, 13 screenshots and the full comment](/tbskyen-tiktok/#tiktok-screenshots-and-full-comment)
 
-**7 examined videos · 2,921,429 recorded cumulative views.** The shared Skooch–NickyBoi collaboration appears in both relevant profiles and is counted once in the master video register.
+**Seven videos · ~2,921,429 views.**
 
-| Video — linked cross-examination | Published | Views | Cherry-picking / source finding | Audience influence and implications |
+| Video — linked cross-examination | Published | Views | Cherry-picking / source finding | What viewers heard & what followed |
 | --- | --- | ---: | --- | --- |
 | [Let's think out loud about Seraphine and what she's selling for 28 minutes](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/) | 12 Oct 2020 | 147,639 | 07:53–07:58: Patreon admission; 24:12–24:28: hypothetical 13-year-old fan; 25:55–26:40: acknowledges Riot's care. | Parasocial monetisation and safeguarding double standard; the later lore coverage must be scrutinised against his own stated concerns. |
 | [seraphine's stage is canonically powered by the souls of the innocent](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/) | 13 Oct 2020 | 209,062 | 11:45–12:55: inference of indifference; 16:04–16:40: acknowledges empathy. Riot's 12 October rescue explanation omitted. | The audience receives an exploitation framing without the developer's crucial rescue context. |
@@ -26,7 +26,7 @@ Main YouTube channel (`@TBSkyen`) — approximately 349,000 subscribers; Shorts 
 | [What's the deal with Seraphine? \|\| character review (League of Legends)](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) | 27 Jan 2021 | 318,790 | 17:20–18:57: direct comparison covers #1, #2 and #4; omits #3, #5 and #6. The official champion theme is absent from the saved transcript. | Selective presentation of half the revisions undermines the review's judgement of Riot's plausible deniability. |
 | [The Seraphine hate is wildly disproportionate (Part 1) \|\| design hot take #shorts](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) | 18 Jun 2021 | 936,000 | 00:28–00:34: repeats exploitation interpretation; 00:35–00:39: estimates an 80% chance of needing to delete comments for slurs or violent insults. | Continuing misleading commentary despite recognised abuse is a safeguarding failure. |
 | [Seraphine's lore makes her toothless (Part 2) \|\| design hot take #shorts](/tbskyen-seraphines-lore-makes-her-toothless-part-2/) | 18 Jun 2021 | 331,000 | 00:26–00:31: acknowledges that she performs to heal the city she loves. | His own same-day narration contradicts the selfish career-exploitation framing presented in Part 1. |
-| [Seraphine looks out of place in Piltover and Zaun (Part 3) \|\| #shorts](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) | 18 Jun 2021 | 825,000 | 00:27: official concept artwork from Champion Insights is shown; her love of her cities is recognised; the article's Brackern explanation is omitted. | Selective presentation of primary-source material gives viewers artwork without its relevant narrative context. |
+| [Seraphine looks out of place in Piltover and Zaun (Part 3) \|\| #shorts](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) | 18 Jun 2021 | 825,000 | 00:27: official concept artwork from Champion Insights is shown; her love of her cities is recognised; the article's Brackern explanation is omitted. | At 00:27, TBSkyen showed Riot’s concept art. He left out the same article’s explanation of the Brackern’s SONG. |
 
 <span id="patreon-outreach-and-right-of-reply"></span>
 
@@ -36,7 +36,7 @@ Main YouTube channel (`@TBSkyen`) — approximately 349,000 subscribers; Shorts 
 
 [Patreon correspondence and Wikitubia comments](/tbskyen-controversy/) · [Part 3 · 00:27](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/)
 
-## Findings and accountability
+## What the creator said & what the sources show
 
 **Hypocrisy and safeguarding failure.** On 12 October 2020 (07:53–07:58), TBSkyen said:
 
@@ -44,7 +44,7 @@ Main YouTube channel (`@TBSkyen`) — approximately 349,000 subscribers; Shorts 
 
 He explicitly raised the vulnerability of a hypothetical 13-year-old following Seraphine's marketing (24:12–24:28), then conceded that Riot had been very careful with Seraphine (25:55–26:03). His subsequent January review omitted half of the six biography revisions whilst questioning Riot's plausible deniability. On 18 June 2021 he acknowledged slurs and violent insults in his comments whilst repeating the career-exploitation interpretation. His same-day Part 3 displays artwork from Champion Insights without the article's Brackern rescue explanation. These are documented contradictions in his audience-facing conduct. The same safeguarding standard he demanded of Riot must apply to his own commentary: reinforcing a hostile environment around a character admired by young fans puts MINORS at risk. [Detailed child safeguarding evidence](/seraphine-child-safeguarding/).
 
-## Real-player consequences and evidence
+## Player harassment & testimony
 
 The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.
 

@@ -28,7 +28,7 @@ The original Hextech setting also describes commercial exploitation of crystals.
 
 ## Knowledge, capacity and intent
 
-Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) of 12 October 2020 describes her empathy and her relationship with the consciousness inside a crystal. It addresses her inability to rescue the trapped souls. This matters when assessing whether the story portrays deliberate indifference.
+On 12 October 2020, [Riot explained](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) that Seraphine cared about the souls trapped in the crystal even though she couldn’t rescue them.
 
 Knowledge of suffering is not identical to the power to end it. Equally, good intentions do not automatically resolve every ethical problem with a technology. The [Brackern souls analysis](/seraphine-brackern-souls/) considers the distinction between the stage and the harmful weapon depicted in Dreamsong. The [hearing the Brackern article](/seraphine-hears-the-brackern/) considers the limits of communication.
 
@@ -40,7 +40,7 @@ The [six biography revisions](/seraphine-lore-changes/) compare the 13 and 29 Oc
 
 ## Selective evidence is not a verdict
 
-The [influencer evidence matrix](/seraphine-sociopath/) documents omissions of the developer explanation. Readers can compare the individual audits in the [main investigation](/seraphine-lore-misinformation-investigation/). The omission of material about empathy and the limits of rescue weakens categorical accusations of malicious intent. It does not by itself establish the private intentions of commentators.
+The [videos](/seraphine-lore-misinformation-investigation/) omitted Riot’s explanation of Seraphine’s empathy & the limits of her powers. The [matrix](/seraphine-sociopath/) identifies each omission. It cannot tell us why a commentator left it out.
 
 **Criticise the actual ethical conflict. Do not invent a perpetrator to make the conflict easier to explain.**
 

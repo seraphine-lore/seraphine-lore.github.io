@@ -7,7 +7,7 @@ description: "Direct answers to questions about Seraphine, Skarner, Brackern sou
 
 New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
-Direct answers first. Evidence and further reading immediately afterwards. Every answer is visible without opening a disclosure or accordion. For the full claim-by-claim evidence matrix, see [Seraphine Fact Check](/seraphine-fact-check/).
+Compare each claim with its source in [Seraphine Fact Check](/seraphine-fact-check/).
 
 **Jump to:** [Original lore](#original-lore) · [False narratives and community conduct](#false-narratives-and-community-conduct) · [SONG and characterisation](#song-and-characterisation) · [Games and cosmetics](#games-and-cosmetics) · [Corrections and sources](#corrections-and-sources).
 
@@ -53,15 +53,15 @@ Direct answers first. Evidence and further reading immediately afterwards. Every
 
 ### Why is Seraphine misunderstood?
 
-**Materially incomplete source coverage is part of the documented problem.** The investigation compares the original developer explanation, the biography, the champion theme and later commentary. False factual accusations should be corrected even when they are familiar or popular. [Misunderstood](/seraphine-misunderstood/) · [Primary-source archive](/primary-source-archive/).
+Riot explained why Seraphine cared about the Brackern even though she couldn’t save them. Compare Champion Insights, her biography & her theme with the videos. [Misunderstood](/seraphine-misunderstood/) · [Primary-source archive](/primary-source-archive/).
 
 ### Why do people hate Seraphine?
 
-**The controversy has several strands: commercialisation, narrative execution, gameplay preferences, false lore narratives and gendered hostility.** Our evidence documents the amplification of inaccurate claims, but it does not imply that every critic shares the same motive. [Hate train](/seraphine-hate-train/) · [Parasocial hatred](/seraphine-parasocial-hatred/).
+Players criticised the marketing, writing & gameplay. Some repeated false claims about the Brackern or used sexist insults. [Hate train](/seraphine-hate-train/) · [Parasocial hatred](/seraphine-parasocial-hatred/).
 
 ### What is influencer attention farming in the Seraphine controversy?
 
-**The investigation examines the commercial and attention incentives behind amplification of false narratives.** Its timestamped audits document omissions of material primary-source context, reciprocal promotion and an explicit acknowledgement of the views incentive. The recorded engagement figures measure reach, not proof of each creator's earnings or private intentions. [Attention farming](/seraphine-attention-farming/) · [Bandwagon effect](/seraphine-bandwagon-effect/) · [Main investigation](/seraphine-lore-misinformation-investigation/).
+Skooch promoted NickyBoi’s video, then featured him on 14 November 2020. At 09:58–10:13, Skooch said “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can”. View counts tell us how often the videos played. Earnings remain unknown. [Attention farming](/seraphine-attention-farming/) · [Bandwagon effect](/seraphine-bandwagon-effect/) · [Main investigation](/seraphine-lore-misinformation-investigation/).
 
 ### Is the Seraphine controversy misogynistic?
 

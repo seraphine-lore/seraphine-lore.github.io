@@ -143,7 +143,7 @@ Her unique trait is Indie, progressing to Rising Star and Superstar. A K/DA Embl
 
 ### Is this build for every TFT set?
 
-No. TFT changes its champion roster, abilities, traits and items between sets. This guide documents Set 19 only.
+No. These builds apply to Set 19. Champions, abilities, traits & items change between sets.
 
 ## Sources
 

@@ -58,7 +58,7 @@ The [October 2026 provenance chronology](/october-2026-source-provenance/) docum
 
 A negative review of a champion is not the same thing as an insult aimed at a player. The existing [player abuse investigation](/seraphine-player-abuse/) contains dated public accounts from the champion's launch onwards, including reports of players considering abandoning a champion they enjoy, being subjected to discriminatory language, or encountering deliberate disruption. Riot's own interventions against allied-hover bans provide wider platform context for one mechanism described in those accounts.
 
-The strongest evidence of harm to real people is evidence about real people. A large score on an artwork, for example, cannot replace a player account or establish the cause of an unrelated incident. Conversely, someone describing abuse does not need to establish the private psychology of the abuser before their experience deserves attention.
+A Reddit score tells us how people voted on the artwork. Players’ accounts tell us what happened in their matches. They can describe the abuse without knowing the abuser’s motive.
 
 Younger participants should be able to access gaming communities without exposure to unexpected graphic imagery or personal harassment. Appropriate content warnings, accessible reporting and proportionate moderation are practical safeguards. See [Seraphine accessibility](/seraphine-accessibility/) and [gendered player abuse](/seraphine-misogyny/).
 

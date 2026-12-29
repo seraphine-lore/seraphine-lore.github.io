@@ -157,7 +157,7 @@ Use the [official PC champion catalogue](https://www.leagueoflegends.com/en-gb/c
 
 Official alternate-universe skins are valid evidence of how Riot expresses a character across settings. They do not automatically establish events in the original Runeterra canon. For historical questions about Hextech and the Brackern, the [original lore](/seraphine-original-lore/), [champion theme](/seraphine-champion-theme-song/) and [biography revisions](/seraphine-lore-changes/) remain the appropriate contemporary evidence.
 
-Community-made skins are a different category. The [It That Sings case study](/seraphine-it-that-sings-skarner-skin/) examines a specific unofficial artwork-inspired modification; it is not part of Riot's skin catalogue. Readers can explore the official cosmetics without encountering graphic imagery on this page.
+[It That Sings](/seraphine-it-that-sings-skarner-skin/) is a fan-made skin inspired by the artwork. The official catalogue below contains no graphic images.
 
 ## Frequently asked questions
 

@@ -1,4 +1,6 @@
 ---
+import NickyBoiEvidence from '../components/NickyBoiEvidence.astro';
+import { nickyBoiSection } from '../lib/nickyboi-evidence.mjs';
 import { researchHeroSubtitle } from '../lib/research-hero-subtitles.mjs';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import BiographyRevisionViewer from '../components/BiographyRevisionViewer.astro';
@@ -15,6 +17,7 @@ export function getStaticPaths() {
 }
 interface Props { page: ResearchPage }
 const { page } = Astro.props;
+const evidenceSection = nickyBoiSection(page, '/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png');
 const referenceRel = (url: string) => /^https:\/\/x\.com\/(NickyBoiYT|deicideares|goldendoggyxx)\//i.test(url)
   ? 'noopener noreferrer nofollow'
   : 'noopener noreferrer';
@@ -70,6 +73,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
               </table>
             </div>
           )}
+          {index === evidenceSection && <NickyBoiEvidence />}
         </section>
       ))}
       {!video && !isPlatformIncident && <DreamsongNarrativeContext slug={page.slug} />}

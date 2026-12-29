@@ -31,14 +31,14 @@ Consider his FOUR videos covering Seraphine between October 2020 & December 2022
 
 YouTube channel `@Necrit` · ~939,000 subscribers recorded on 18 December 2026. The view counts below are samples from the four videos.
 
-| Video — linked cross-examination | Published | Views | Cherry-picking / source finding | Audience influence and implications |
+| Video — linked cross-examination | Published | Views | Cherry-picking / source finding | What viewers heard & what followed |
 | --- | --- | ---: | --- | --- |
 | [Rift News: Seraphine Backlash, Ranked Rewards & New Skins](/necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins/) | 14 Oct 2020 | ~215,095 | 14:07–14:36: narrates her desire to alleviate suffering, then says she has no real motivation. | Viewers hear him explain her motive seconds before he declares “NO REAL MOTIVATION”. |
 | [Was Seraphine Forced Into Runeterra?](/necrit-was-seraphine-forced-into-runeterra/) | 18 Oct 2020 | ~378,859 | 11:32 and 14:26–15:24: denies struggle and motivation after narrating both; 15:44–16:34: endorses fellow commentators. | At 15:44–16:34 he says TBSkyen’s view matched his own & endorses Skooch’s K/DA comparison. |
 | [They Changed Seraphine's Lore - Is it Better?](/necrit-they-changed-seraphines-lore-is-it-better/) | 4 Nov 2020 | ~330,081 | Examines revisions #1 and #2; skips #3, #4, #5 & #6. | The comparison ends one revision before the crystal’s warning becomes an ELEGY. |
 | [How Riot Fixed Seraphine](/necrit-how-riot-fixed-seraphine/) | 22 Dec 2022 | ~315,875 | 00:24–00:51: repeats Brackern criticism without the original ELEGY or developer clarification; praises the LoR expansion. | He praised the concert but never compared it with the concert he narrated in 2020. |
 
-## Findings and accountability
+## What the creator said & what the sources show
 
 On 14 October, Necrit said “NO REAL MOTIVATION”. On 4 November, he answered his own question at **13:17–14:25**.
 
@@ -46,7 +46,7 @@ On 14 October, Necrit said “NO REAL MOTIVATION”. On 4 November, he answered 
 
 In his [comparison of Riot’s revisions](/seraphine-lore-changes/), Necrit skipped the crystal’s ELEGY (#3), its “new home” (#4), Seraphine’s hope of HEARING its VOICE (#5) & EVERYONE DESERVES TO BE HEARD (#6).
 
-## Real-player consequences and evidence
+## Player harassment & testimony
 
 The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.
 

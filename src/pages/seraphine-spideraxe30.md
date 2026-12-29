@@ -77,11 +77,9 @@ He also confirmed that it would be fixed.
 
 [Marc Merrill's original Twitter statement](https://x.com/MarcMerrill/status/1321595282878996482) · [Contemporary reporting preserving the statement](https://www.dexerto.com/league-of-legends/riot-already-changing-seraphine-league-of-legends-fan-backlash-1442889/).
 
-This distinction is FUNDAMENTAL.
+Marc Merrill said Riot had intended to remove the material before release.
 
-The existence of incorrectly released material does not establish that its implications represented the original creative intention.
-
-Ignoring this contemporaneous acknowledgement whilst presenting an editorial interpretation of complicity fundamentally undermines the completeness of the historical account.
+The entry suggested complicity without mentioning Marc Merrill’s account of the release error.
 
 This was not some obscure retrospective fan theory. It was a public statement from the CO-FOUNDER OF RIOT GAMES.
 
@@ -95,7 +93,7 @@ Senior game designer Jeevun “Jag” Sidhu stated:
 
 Sidhu distinguished player knowledge from Seraphine's own understanding.
 
-The central question is therefore not merely whether the revisions made her less knowledgeable. It is whether the previous editorial framing accurately represented her documented motivation, empathy and original relationship with the Brackern.
+Did the entry accurately describe what Seraphine knew, why she sang & how she felt about the Brackern?
 
 The complete evidence deserves considerably more examination than an unsupported moral distinction.
 
@@ -103,7 +101,7 @@ The complete evidence deserves considerably more examination than an unsupported
 
 The revisions cannot adequately be explained through ignorance and complicity alone.
 
-Particularly significant are:
+Three revisions changed how Riot described her relationship with the Brackern.
 
 - **Revision #3:** The Brackern's warning against unchecked hatred becomes an ELEGY.
 - **Revision #5:** Seraphine explicitly hopes to hear the crystal's voice.
@@ -131,7 +129,7 @@ Official branding should increase editorial standards, not insulate community-au
 
 ## November 2026 — The downstream consequences
 
-The investigation preserves an AI response from Claude acknowledging that it repeated the wiki's unsourced “ignorant rather than complicit” formulation as authoritative information.
+Claude acknowledged repeating the wiki’s unsourced phrase “ignorant rather than complicit” as fact.
 
 [Preserved Claude evidence](/seraphine-claude/).
 
@@ -139,13 +137,13 @@ An unsupported editorial formulation had been repeated by an AI system answering
 
 This is a concrete example of an information-provenance failure.
 
-It demonstrates why editorial accountability matters: information published by trusted reference resources can subsequently be repeated without the original evidential context.
+When a reference site leaves out the source, an AI answer can repeat the error.
 
 ## Editorial accountability
 
-The criticism is directed at the standard of published research, the unsupported historical framing and the omission of directly relevant Riot Games evidence.
+The entry omitted Riot’s explanation of what Seraphine could HEAR & understand.
 
-The preserved revision history identifies Spideraxe30's contribution during October 2020. The original comparison link accompanies the attribution of the disputed wording.
+The October 2020 revision history links Spideraxe30 to the disputed wording. Compare the edits.
 
 **How did a reference resource maintained by experienced League of Legends contributors present such an incomplete account when the original developer article, Riot's co-founder's acknowledgement, the subsequent developer clarification and the historical biography revisions were available for examination?**
 

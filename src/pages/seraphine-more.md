@@ -60,7 +60,7 @@ The personal account preserves the original transcription, with wording differen
 
 ## Why the K/DA and Runeterra distinction matters
 
-Riot's [Champion Insights, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) explicitly separates the modern music persona from the Piltovan character. This distinction is essential to an accurate examination of the original character and the marketing controversy.
+Riot's [Champion Insights, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) explicitly separates the modern music persona from the Piltovan character.
 
 | Question | Source to examine |
 | --- | --- |

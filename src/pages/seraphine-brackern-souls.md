@@ -63,7 +63,7 @@ A listener is not automatically a liberator. The story does not depict a complet
 
 ## Why the influencer framing matters
 
-The [five-influencer evidence matrix](/seraphine-sociopath/) identifies relevant omissions of Champion Insights across the examined launch-era coverage. It distinguishes explicit citation, artwork reuse and absence of the material from the video. [TBSkyen's cross-examination](/seraphine-tbskyen/) is particularly relevant to the stage-exploitation allegation, because his later coverage both raises that accusation and acknowledges her desire to heal the cities she loves.
+The [five-influencer matrix](/seraphine-sociopath/) shows who cited Champion Insights, who used its artwork & who omitted it. [TBSkyen](/seraphine-tbskyen/) accused Seraphine of exploiting the soul in her stage. He also said she wanted to heal the cities she loved.
 
 Criticism of the writing should compare both sides of that narrative evidence. Presenting the technology's origin while leaving out the published explanation of her concern gives audiences only half the story. The project criticises that selective presentation, rather than assuming every commentator used the same words or had the same knowledge.
 

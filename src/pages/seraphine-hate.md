@@ -30,7 +30,7 @@ But how many of these accusations survive examination against Riot Games' origin
 
 ## Why does Seraphine hate continue?
 
-The investigation examines 18 YouTube videos across six influencers, accumulating ~8.53 MILLION views, alongside documented community propaganda, selective primary-source coverage and recurring misinformation.
+Six influencers’ 18 videos drew ~8.53 million views. Compare the claims they repeated with the Riot sources they omitted.
 
 | Evidence | Investigation |
 | --- | --- |

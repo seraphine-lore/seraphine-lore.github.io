@@ -11,7 +11,7 @@ Wiki edits, search-index validation, dated AI answer corrections and feedback ac
 
 For the dedicated before-and-after matrices, dated revision history and individual screenshots, see [Seraphine Wiki Corrections](/seraphine-wiki-corrections/).
 
-The [Seraphine Audio revision history](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio?action=history) records two edits by Master SI. Eight screenshots supplied on 12 December 2026 preserve the revision history and the November addition. The table describes the substance of the changes rather than reconstructing unavailable earlier text verbatim.
+The [Seraphine Audio revision history](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio?action=history) records two edits by Master SI. Eight screenshots supplied on 12 December 2026 preserve the revision history and the November addition. The table summarises both edits.
 
 | Subject | Before — recorded context | After — corrective contribution | Date and displayed Wiki time |
 | --- | --- | --- | --- |

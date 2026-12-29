@@ -21,7 +21,7 @@ Between October 2020 and November 2026, Seraphine players described insults, tea
 
 ## Was Seraphine player harassment present from release?
 
-Yes. The project's existing source register documents objections to misogynistic language on 13 and 23 October 2020, before the 29 October playable release. A public player account on 30 October describes champion-select bans, verbal harassment and criticism for buying her skin.
+Players challenged misogynistic language on 13 & 23 October 2020, before Seraphine’s release on 29 October. On 30 October, a player described bans in champion select, verbal abuse & criticism for buying her skin.
 
 The chronology includes later first-hand accounts from 2022, 2023, 2024, 2025 and 2026. A November 2026 archived YouTube comment also describes being bullied for liking Seraphine. These are records of specific public accounts, rather than a survey of the entire player population.
 

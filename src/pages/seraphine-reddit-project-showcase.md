@@ -9,7 +9,7 @@ description: "14 December 2026: a dated case study of how a Seraphine research p
 
 The project investigates six years of Seraphine misinformation, community MISOGYNY, parasocial hatred and harassment of real players, including the downstream effects on search and AI systems. It began with a real experience: my wife was sexually harassed in-game for playing Seraphine whilst going through a bereavement.
 
-I shared the project in r/coolgithubprojects, an engineering-project showcase community. The central issue is not whether somebody likes Seraphine. It is whether the human reason for this work receives meaningful consideration.
+I shared the project in r/coolgithubprojects. I wanted people to understand why I built it.
 
 ## 14 December 2026 — the showcase and its reception
 

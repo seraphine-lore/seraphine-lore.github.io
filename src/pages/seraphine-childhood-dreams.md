@@ -55,7 +55,7 @@ For the complete words, see the [licensed JOOX lyrics and credits listing](https
 
 ## From Indie to Superstar — musical identity and collaboration
 
-Riot's official [Ultimate skin explainer](https://www.leagueoflegends.com/en-us/news/game-updates/k-da-all-out-seraphine-ultimate-skin-explainer/) describes the progression from a bedroom producer to a recognised musician collaborating with K/DA. Childhood Dreams is particularly relevant to that early stage. Its reflective performance contrasts with MORE's confident ensemble setting.
+Riot's official [Ultimate skin explainer](https://www.leagueoflegends.com/en-us/news/game-updates/k-da-all-out-seraphine-ultimate-skin-explainer/) describes the progression from a bedroom producer to a recognised musician collaborating with K/DA. Childhood Dreams captures her bedroom-producer years. MORE puts her on stage with K/DA.
 
 | Recording | Artistic context |
 | --- | --- |
@@ -69,7 +69,7 @@ The original [K/DA artist profile](https://www.leagueoflegends.com/en-us/event/k
 
 ## Preserved Childhood Dreams exhibit
 
-The investigation's existing [YouTube search screenshot](/images/seraphine-childhood-dreams.jpg) is preserved at its original repository location. Its [source metadata](/images/seraphine-childhood-dreams.source.json) records the JPEG's dimensions, byte count, Git blob checksum and listening link. It records a later search observation, rather than the July 2020 release or a statement of authorial intent.
+The [YouTube screenshot](/images/seraphine-childhood-dreams.jpg) shows a later search for Childhood Dreams. The [archive](/images/seraphine-childhood-dreams.source.json) lists the JPEG’s dimensions, size, Git checksum & listening link. Use the July 2020 release for the original date.
 
 ## Childhood musical origins versus horror imagery
 

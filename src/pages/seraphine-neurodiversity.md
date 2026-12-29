@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/ReportLayout.astro
 title: "Seraphine — Autism, ADHD and Neurodiversity in Gaming Fanbases"
-description: "Research questions and source comparisons concerning Seraphine and online gaming communities."
+description: "How common are autism & ADHD in communities devoted to one champion?"
 ---
 
 ## Working Hypothesis

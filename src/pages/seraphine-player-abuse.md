@@ -37,7 +37,7 @@ The investigation began after a player was sexually harassed for playing Seraphi
 
 ## 1. Release day: abuse before the player has even played the match
 
-The newly retrieved [29 October 2020 launch-day discussion](https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/) is particularly important. Its author describes three normal matches, with hostility appearing in champion select, disruptive interactions during play, repeated pings and an insulting post-match message. The player explicitly considers giving up Seraphine despite enjoying her.
+On launch day, [29 October 2020](https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/), a player described three normal matches. The abuse began in champion select, continued with disruptive play & repeated pings, and ended with an insulting message. The player considered giving up a champion they enjoyed.
 
 The author posted this account on the day the champion became playable, before most of the subsequent controversy. It sits alongside the already archived [30 October 2020 account](https://www.reddit.com/r/SeraphineMains/comments/jl4et7/), which describes bans, verbal harassment and criticism for purchasing her cosmetic.
 
@@ -134,9 +134,9 @@ The studies document gender stereotypes, discriminatory comments, reduced belong
 
 ## 8. Influencers, misinformation and the responsibility to correct
 
-The [Champion Insights omission matrix](/seraphine-sociopath/) and [character assassination analysis](/seraphine-character-assassination/) document the difference between Riot's original material and selected influential interpretations. The core issue here is not that all viewers imitate commentators. It is that large-audience commentary can frame how people interpret a character, and its authors should take reasonable care over both accuracy and the treatment of real people.
+Commentators with large audiences should check Riot’s sources before repeating accusations & challenge abuse directed at players. Compare the [Champion Insights matrix](/seraphine-sociopath/) with the [character assassination analysis](/seraphine-character-assassination/).
 
-The archive preserves two particularly important acknowledgements: [TBSkyen's June 2021 discussion](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) describes frequent slurs and violent insults in comments he received; <a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">NickyBoi's January 2022 thread</a> acknowledges his concern that he had contributed to the hate cycle and calls for players to be left alone. The October 2026 Craisze retrospective also condemns fandom hostility. Despite their public condemnations of abuse, the examined coverage contains inaccurate or incomplete lore interpretations.
+[TBSkyen](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) described slurs & violent insults in June 2021. In January 2022, <a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">NickyBoi</a> said he felt he’d helped encourage a “CYCLE OF HATE” & asked people to leave players alone. Craisze condemned fandom hostility in October 2026. Their videos still misrepresented or omitted parts of Riot’s lore.
 
 The 6 September 2024 player's attribution of hostility to prominent YouTubers is a first-hand account of their own experience combined with their explanation of its cause. The project can criticise omissions and document amplification without assigning particular anonymous teammates' behaviour to a specific influencer.
 

@@ -7,7 +7,7 @@ description: "Distinguish legitimate criticism of Seraphine, Riot Games and Leag
 
 ## Criticism is not the enemy. Dishonesty and abuse are.
 
-Nobody is obliged to like Seraphine. Players are entitled to dislike her music, visual design, abilities, personality or the commercial strategy behind her introduction. They are equally entitled to criticise Riot Games for inconsistencies in its narrative and for the quality of its writing. None of those freedoms requires another player to accept personal abuse as the price of participation.
+Criticise Seraphine’s music, design, abilities, writing or launch campaign. Leave her players alone.
 
 **Freedom to criticise a fictional character is not a licence to mistreat the real people who enjoy that character.**
 
@@ -20,7 +20,7 @@ Nobody is obliged to like Seraphine. Players are entitled to dislike her music, 
 | Is a particular factual claim about the lore accurate? | Identify the relevant continuity, version and original source; correct contradictions. |
 | Is someone mistreating a real player? | Examine the actual conduct and context; use appropriate moderation channels. |
 
-A negative answer to the first question does not determine the answer to any of the others. A champion's popularity or unpopularity likewise cannot establish whether a historical claim is true.
+A champion’s popularity tells us nothing about the accuracy of a lore claim.
 
 ## 2. Legitimate criticism of Riot Games
 
@@ -79,7 +79,7 @@ No. Personal taste is not a factual allegation or harassment. People can dislike
 
 ### Is criticism of Seraphine misogynistic?
 
-Not inherently. The relevant evidence is whether the specific criticism uses gendered stereotypes or discriminatory language. See the [misogyny research](/seraphine-misogyny/) for the documented examples.
+No. Look at the words people used. Did they rely on gender stereotypes or sexist insults? See the examples in the [misogyny register](/seraphine-misogyny/).
 
 ### Does defending Seraphine mean defending all of Riot's decisions?
 

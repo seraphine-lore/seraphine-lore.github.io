@@ -35,7 +35,7 @@ At 10:13–10:39 and 10:54–11:23 the video recommends NickyBoi's coverage and 
 
 The [main investigation](/seraphine-lore-misinformation-investigation/) also preserves TBSkyen's October 2020 discussion of parasocial audience relationships and Patreon subscriptions (07:38–10:18). This establishes another stated commercial incentive in the wider commentary ecosystem. It does not establish that a specific inaccurate assertion was knowingly made to obtain money.
 
-The central criticism is that the incentive to produce popular controversy must never take precedence over checking whether the controversy's factual premises are correct. See [Attention Farming](/seraphine-attention-farming/) for the full engagement analysis.
+Check the claim before repeating it for views. See [Attention Farming](/seraphine-attention-farming/) for the figures.
 
 ## How the bandwagon reinforces a false narrative
 

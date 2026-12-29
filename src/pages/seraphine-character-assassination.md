@@ -35,7 +35,7 @@ The missing premises are not minor technicalities. They are the difference betwe
 
 ## Influencer coverage — the omitted source and its amplification
 
-The existing [five-influencer evidence matrix](/seraphine-sociopath/) examines the relevant videos individually. All five audited commentators omitted the developer explanation distinguishing inability to rescue from indifference in the examined coverage. Their source access and the strength of the evidence of selective presentation differ.
+All five commentators omitted Riot’s explanation that Seraphine cared about the souls she couldn’t save. The [matrix](/seraphine-sociopath/) shows who quoted the article, who used its artwork & where access remains unclear.
 
 For example, the 24 October NickyBoi video displays concept artwork from the developer article shortly before its sociopath comparison. ProGuides explicitly cites the article for design discussion whilst omitting the rescue context. TBSkyen acknowledges the intended positive characterisation in his October coverage, yet continues criticising the implications of the crystal relationship. The individual audits preserve these distinctions, rather than treating every commentator as having made the same claim.
 

@@ -43,7 +43,7 @@ A consistent moral analysis asks who caused the harm, what the character knew, w
 
 ## How selective coverage changes the answer
 
-The [influencer evidence matrix](/seraphine-sociopath/) documents omissions of the original developer explanation across five audited commentators. Their evidence of access differs, and the omission of relevant material is not by itself proof of private intent. Nevertheless, a character assessment that excludes the contemporaneous explanation of her motivation is incomplete.
+Five commentators left out Riot’s account of Seraphine’s motivation. The [matrix](/seraphine-sociopath/) shows which of them used other parts of the article. The omission alone tells us little about motive.
 
 The [hate train chronology](/seraphine-hate-train/) traces the subsequent circulation of negative interpretations. Repetition cannot transform an interpretation into a primary-source fact.
 

@@ -9,7 +9,7 @@ description: "No. Riot conceived Seraphine around deep empathy. Read the origina
 
 The sociopath characterisation is one of the most spectacular failures of reasoning in the Seraphine lore controversy. A character explicitly conceived around empathy was recast as someone indifferent to suffering, despite Riot publishing the opposite explanation before her release.
 
-The issue is not whether everyone must like Seraphine. Nobody is obliged to like a fictional character. The issue is whether a moral accusation about that character survives examination of the original source material.
+Which line in Riot’s original lore supports calling Seraphine a sociopath?
 
 ## 12 October 2020 — the evidence was already there
 
@@ -56,7 +56,7 @@ Influencers helped determine which interpretation reached their audiences. By re
 | [Skooch](/seraphine-skooch/) — 16 Oct, 6 Nov and 14 Nov 2020 | [Compares official promotional and biography material](/skooch-how-seraphine-got-worse/); recommends NickyBoi and subsequently collaborates with him. | Omits the developer article's Runeterra narrative and later amplifies the exploitation framing without its corrective context. | Repeated opportunities and documented amplification make selective presentation a credible inference; access to the specific article is not demonstrated. |
 | [Necrit](/seraphine-necrit/) — 14 Oct, 18 Oct and 4 Nov 2020 | [Narrates the original biography](/necrit-was-seraphine-forced-into-runeterra/), including distress, crystal guidance and reconciliation aims, then denies struggle and motivation; later compares two of six revisions. | Omits the developer explanation of empathy, Brackern song and inability to rescue. | Contradiction of material he demonstrably examined supports a selective-framing criticism; deliberate omission of the developer article itself remains an inference. |
 
-**5/5 audited commentators omitted the relevant inability-to-save explanation in the examined lore criticism.** That is a finding about coverage, not a measurement of private intent. The pattern is evidence of cherry-picking, particularly where material from the same article was used and where contrary characterisation was already acknowledged. The degree of support for that deduction differs by commentator.
+All five commentators left out Riot’s explanation that Seraphine couldn’t save the Brackern. The clearest examples of cherry-picking come from videos that used the article’s artwork or quoted other parts of it. Access to the full article is less clear in the other cases.
 
 [Read the complete influencer evidence index](/seraphine-youtube/) · [Champion Insights primary-source examination](/seraphine-champion-insights/) · [All six biography changes](/seraphine-lore-changes/).
 
@@ -95,7 +95,7 @@ On [28 October 2020](https://x.com/MarcMerrill/status/1321595282878996482), Riot
 
 But an awkward line is not the entirety of a character. Nor does a subsequent correction erase the fact that the developer explanation of empathy was already public before the controversy.
 
-The meaningful criticism is that Riot failed to communicate its characterisation consistently. The sociopath interpretation turns that production failure into an accusation about Seraphine herself, without satisfactorily confronting the contrary evidence.
+Riot’s launch material sent conflicting messages. Calling Seraphine a sociopath ignores the empathy Riot described in Champion Insights.
 
 ## DreamSONG and the original biography
 

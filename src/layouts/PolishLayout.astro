@@ -1,4 +1,6 @@
 ---
+import NickyBoiEvidence from '../components/NickyBoiEvidence.astro';
+import { includeNickyBoiFrame } from '../lib/nickyboi-evidence.mjs';
 import TBSkyenResponse from '../components/TBSkyenResponse.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import MicrosoftClarity from '../components/MicrosoftClarity.astro';
@@ -92,6 +94,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
       <article class:list={['container narrow article-body pt-content', { 'report-body': fullInvestigation }]}>
         {fullInvestigation && headings.length > 0 && <nav aria-label="Spis treści" class="pl-investigation-toc"><details open><summary>Spis treści</summary><ul>{headings.filter(h => h.depth <= 3).map(h => <li><a href={'#' + h.slug}>{h.text}</a></li>)}</ul></details></nav>}
         <slot />
+      {includeNickyBoiFrame(Astro.url.pathname) && <NickyBoiEvidence />}
       </article>
       {fullInvestigation && <MarkdownFindingLinks />}
       <BrackernHistoricalContext locale="pl-PL" />

@@ -36,7 +36,7 @@ Read the [original Brackern and DreamSONG comparison](/seraphine-helped-brackern
 
 ## How the selfish interpretation gained influence
 
-The investigation documents NickyBoi's 24 October 2020 characterisation of Seraphine as a <span data-nosnippet="">narcissistic, selfish sociopath</span>, following the use of concept artwork from Riot's developer article. The central objection is not that someone disliked Seraphine, but that the contemporaneous explanation of her motivation was not incorporated into that character assessment.
+In his 24 October 2020 video, NickyBoi showed Riot’s concept art at 10:07. At 10:47–11:32 he called Seraphine a “<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>”. Riot explained her concern for the Brackern in the very article that published those designs.
 
 The [individual video examination](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) preserves the relevant timestamps. The wider [influencer evidence matrix](/seraphine-sociopath/) compares the source coverage of five commentators, including the distinction between demonstrated source access and inferred deliberate selection.
 

@@ -71,7 +71,7 @@ Appropriate content warnings, accessible moderation, privacy-preserving evidence
 
 ## 6. Platform accountability and prevention
 
-Riot's [Patch 25.20 notes](https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-20-notes/) and [Patch 25.24 notes](https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-24-notes/) document the trial and wider removal of allied-hover banning, a mechanic associated in Riot's analysis with adverse player experiences. This is relevant to the repeated complaints about champion selection in the historical register. It does not show that all historical allied bans were malicious, or that removing one mechanic eliminates other forms of bullying.
+Players described teammates banning the champion they’d selected. Riot tested a change in [Patch 25.20](https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-20-notes/) & expanded it in [Patch 25.24](https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-24-notes/). The change addressed that specific form of disruption. The accounts rarely reveal why each teammate banned a champion.
 
 The [Riot Community Pact](https://www.riotgames.com/en/community-pact) sets out expectations for fair and respectful participation. A useful next step for platform accountability is to evaluate whether interventions reduce repeat exposure and whether players can report disruptive behaviour without disproportionate effort. Those outcomes have not been measured by this project.
 

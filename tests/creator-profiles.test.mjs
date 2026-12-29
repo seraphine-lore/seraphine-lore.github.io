@@ -13,8 +13,9 @@ test('seven influencer profiles retain discoverable evidence links and specific 
   for (const slug of creators) {
     const page = read('src/pages/' + slug + '.md');
     assert.ok(entries.includes(slug), slug);
-    assert.match(page, /## Public career and channel background/);
-    assert.match(page, /## Findings and accountability/);
+    if (slug === 'nickyboi') assert.match(page, /^## What NickyBoi Got Wrong About Seraphine Lore$/m);
+    else assert.match(page, /## Public career and channel background/);
+    assert.match(page, /## What the creator said & what the sources show/);
     assert.ok(page.includes('](/seraphine-player-harassment/)'), slug);
     const title = JSON.parse(page.match(/^title: (.+)$/m)[1]);
     const desc = JSON.parse(page.match(/^description: (.+)$/m)[1]);
@@ -22,7 +23,13 @@ test('seven influencer profiles retain discoverable evidence links and specific 
     assert.ok(meta.title.toLowerCase().includes(slug), slug);
     assert.ok(meta.description.trim().length > 0 && meta.description.length <= 200, slug);
     assert.ok(desc.length <= 160, slug);
-    if (slug === 'necrit') {
+    if (slug === 'nickyboi') {
+      assert.equal(title, 'NickyBoi — How Reliable Is His League of Legends Commentary?');
+      assert.ok(page.includes('h1: "' + title + '"'));
+      assert.deepEqual(meta, { title, description: desc });
+      assert.match(page, /07:30:33 GMT/);
+      assert.match(page, /LEAVE HER PLAYERS ALONE/);
+    } else if (slug === 'necrit') {
       assert.equal(title, 'Necrit — How Reliable Is the League of Legends Lore Master?');
       assert.match(page, /^h1: "Necrit — How Reliable Is the “Master of Lore”\?"$/m);
       assert.match(desc, /Necrit on League of Legends lore/);
@@ -31,7 +38,9 @@ test('seven influencer profiles retain discoverable evidence links and specific 
       assert.equal(meta.description, desc);
     } else {
       assert.match(title, /\binfluencer\b/i, slug);
-      assert.match(desc, /\binfluencer\b/i, slug);
+      if (slug === 'proguides') assert.match(desc, /Champion Insights.*08:01–08:17.*12:41–13:14/);
+      else if (slug === 'skooch') assert.match(desc, /14 November 2020.*MILKED HER FOR EVERY SINGLE VIEW/);
+      else assert.match(desc, /\binfluencer\b/i, slug);
       if (slug === 'deicideares') {
         assert.match(page, /^h1: "Ares \(@deicideares\) — .+ views for the claim, .+ for the offer of sources"$/m, slug);
       } else {

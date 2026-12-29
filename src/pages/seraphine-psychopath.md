@@ -11,7 +11,7 @@ The accusation that Seraphine is indifferent to the Brackern contradicts Riot's 
 
 ## Psychopath or sociopath? A different word is not new evidence
 
-The historical influencer quotation documented by this investigation is the *sociopath* comparison, not the word *psychopath*.
+The word NickyBoi used was “sociopath”.
 
 [Is Seraphine a sociopath?](/seraphine-sociopath/) contains the original quotation, timestamped video evidence, the five-influencer Champion Insights omission matrix and the chronology of cross-recommendations. This companion article addresses the related psychopath search question without inventing a separate historical accusation.
 

@@ -41,7 +41,7 @@ Sidhu 也在 [Reddit](https://www.reddit.com/r/SeraphineMains/comments/jkk42b)�
 
 本调查的[原始语音分析（英文）](/seraphine-lore-misinformation-investigation/)将遭遇斯卡纳时的语音表达方式与 Riot 有资料记录的角色塑造相对照。原始开发者说明在争议语音得到处理之前，就已经确立了共情与壳人族歌声的设定。
 
-本调查认为，明知而利用壳人族追求个人名声的指控缺少 Riot Games 一手证据的支持，并与有资料记录的动机相矛盾。
+明知而利用壳人族追求个人名声的指控缺少 Riot Games 一手证据的支持，并与有资料记录的动机相矛盾。
 
 ## 内容创作者证据交叉审查
 

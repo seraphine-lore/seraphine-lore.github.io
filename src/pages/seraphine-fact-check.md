@@ -22,13 +22,13 @@ The [primary-source archive](/primary-source-archive/) and [main investigation](
 | --- | --- | --- |
 | FALSE NARRATIVES | The original Skarner biography identifies the crystal thieves; Champion Insights establishes the intended empathy and limits on rescue. The contradictory accusations cannot be treated as canon. | [Skarner's family](/seraphine-killed-skarners-family/) · [Brackern souls](/seraphine-brackern-souls/) |
 | INFLUENCER CHERRY-PICKING | The five-commentator source matrix documents omission of the relevant inability-to-save explanation, including cases where official material from Champion Insights was used. | [Source-omission matrix](/seraphine-sociopath/) · [Character assassination](/seraphine-character-assassination/) |
-| ATTENTION FARMING | The archived November 2020 collaboration includes an explicit acknowledgement of the views incentive at 09:58–10:13. The investigation also documents reciprocal promotion and subscriptions. | [Attention Farming](/seraphine-attention-farming/) · [Bandwagon Effect](/seraphine-bandwagon-effect/) |
+| ATTENTION FARMING | On 14 November 2020, Skooch said “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can” (09:58–10:13). He then encouraged viewers to subscribe to NickyBoi’s channel. | [Attention Farming](/seraphine-attention-farming/) · [Bandwagon Effect](/seraphine-bandwagon-effect/) |
 | BANDWAGON AMPLIFICATION | The selected 18-video sample records ~8,526,925 views. Repetition and reciprocal recommendations are not independent verification. | [Hate Train](/seraphine-hate-train/) · [Audience comparison](/seraphine-vs-2xko/) |
 | COMMUNITY MISOGYNY | Archived gendered insults, sexist stereotypes and reports of discriminatory treatment of players expose the human consequences that a lore-only debate overlooks. | [Misogyny](/seraphine-misogyny/) · [Sexism](/seraphine-sexism/) |
 | REAL PLAYER ABUSE | Fifteen distinct Reddit discussions and an archived YouTube player account document experiences including exclusion, insults and interference with gameplay. Riot's own interventions address disruptive conduct. | [Player Abuse](/seraphine-player-abuse/) · [Harassment register](/seraphine-player-harassment/) |
 | DOWNSTREAM AI MISINFORMATION | Dated Claude and Gemini corrections show that inaccurate secondary-source framing can reappear in generated answers. | [Claude](/seraphine-claude/) · [Gemini](/seraphine-gemini/) · [Corrections](/seraphine-corrections/) |
 
-**The evidence deserves scrutiny, not a popularity contest.** Engagement counts measure reach, not truth or individual earnings. Explicit statements about views establish an acknowledged incentive; the source comparisons establish which accounts are inaccurate. The player testimony establishes the reported experiences, not a measured causal link between every incident and a particular video.
+Engagement counts measure reach, not truth or individual earnings. Explicit statements about views establish an acknowledged incentive; the source comparisons establish which accounts are inaccurate. The player testimony establishes the reported experiences, not a measured causal link between every incident and a particular video.
 
 When people use gendered contempt or interfere with another player's enjoyment because of a champion choice, the subject is no longer simply fictional lore. It is community conduct. The people behind those champion portraits deserve the same respect regardless of whether they enjoy the character. See [MINORS and safeguarding](/seraphine-child-safeguarding/) and [Criticism vs Hatred](/seraphine-criticism-vs-hatred/).
 
@@ -62,7 +62,7 @@ The historical assessments concern the original 2016–2020 Runeterra continuity
 4. [Standing Room Only](/seraphine-standing-room-only/) and the [official champion theme](/seraphine-champion-theme-song/): read the narrative and musical characterisation together.
 5. [Original voice-over](/seraphine-voice-lines/) and [Wiki corrections](/seraphine-wiki-corrections/): examine the problematic dialogue, delivery and subsequent documentation.
 
-The [primary-source archive](/primary-source-archive/) connects the underlying records. The [DreamSONG comparison](/seraphine-dreamsong/) and [ELEGY analysis](/seraphine-elegy/) explain why the original SONG matters: the ability to HEAR suffering, the willingness to LISTEN and the practical ability to rescue someone are distinct.
+The [DreamSONG comparison](/seraphine-dreamsong/) and [ELEGY analysis](/seraphine-elegy/) explain why the original SONG matters: the ability to HEAR suffering, the willingness to LISTEN and the practical ability to rescue someone are distinct. · [Primary-source archive](/primary-source-archive/)
 
 ## What the sources establish — and what remains interpretation
 

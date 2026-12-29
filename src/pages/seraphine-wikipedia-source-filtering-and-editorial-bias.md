@@ -38,7 +38,7 @@ The Vice article's publication in an established outlet does not make its interp
 
 Riot's 12 October developer explanation states: “She may not be able to save them, but that doesn’t mean she doesn’t care for them”. Narrative writer Daniel Couts explains that Seraphine can hear the Brackern's SONG and connects with one crystal in particular.
 
-The original Camille biography identifies the historical economic beneficiaries of crystal harvesting. Seraphine's use of hextech does not establish that she perpetrated the harvesting, killed Skarner's family or was indifferent to their suffering. The genocide-beneficiary argument is a moral interpretation of her participation in Piltover's society; the historical canon establishes a substantially broader context than that framing conveys.
+The original Camille biography identifies the historical economic beneficiaries of crystal harvesting. Seraphine's use of hextech does not establish that she perpetrated the harvesting, killed Skarner's family or was indifferent to their suffering. Calling Seraphine a beneficiary is a moral judgement about life in Piltover.
 
 [Clan Ferros and Brackern evidence](/clan-ferros-genocide/) · [Seraphine genocide source comparison](/seraphine-genocide/) · [Champion Insights evidence](/seraphine-champion-insights/).
 
@@ -52,6 +52,6 @@ The documented sequence is particularly ironic: international fanart coverage on
 
 **SIX YEARS OF SEO DAMAGE. SOURCE AUTHORITY IS NOT A SUBSTITUTE FOR READING THE ORIGINAL SOURCE.**
 
-A source-platform warning is not proof of intentional suppression of positive reception. The specific failure documented here is that the combined edit containing corrective material did not publish on the captured attempt, whilst the existing article retained the earlier critical framing. This is relevant to the [SEO and downstream AI misinformation investigation](/seraphine-seo/).
+The screenshot shows a warning. The corrections failed to publish on that attempt, so the earlier criticism remained visible. The screenshot gives no reason to infer deliberate suppression. See the [search & AI results](/seraphine-seo/).
 
 [Wikipedia rollback investigation](/seraphine-wikipedia-lore-corrections-rollback/) · [Wiki corrections register](/seraphine-wiki-corrections/) · [Original source archive](/primary-source-archive/) · [Influencer evidence](/seraphine-youtube/).
