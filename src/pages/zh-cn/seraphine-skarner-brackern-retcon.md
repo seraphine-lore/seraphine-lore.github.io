@@ -87,7 +87,7 @@ Riot 在 2020 年 10 月反对浪潮中修订萨勒芬妮的传记与语音。�
 
 斯卡纳 2016 年的 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/)：<q lang="en-GB">I <strong>sing</strong> for my dead kin, so they know what they stole.</q>（译文：我为逝去的族人歌唱，让他们知道自己夺走了什么。）
 
-萨勒芬妮 2020 年的[原始语音](https://wiki.leagueoflegends.com/en-us/Seraphine/History)：<q lang="en-GB">The brackern fuel our city, our future. All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q>（译文：壳人族为我们的城市、我们的未来提供动力。我所能做的，只有为他们唱响挽歌。）
+萨勒芬妮 2020 年的[原始语音](https://wiki.leagueoflegends.com/en-us/Seraphine/History)：<q lang="en-GB">The brackern fuel our city, our future... All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q>（译文：壳人族为我们的城市、我们的未来提供动力。我所能做的，只有为他们唱响挽歌。）
 
 Riot 于 2020 年 10 月 12 日发布的 [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/)：<q lang="en-GB"><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>（译文：歌声对于壳人族十分重要，他们的歌声仍从水晶中延续。）
 

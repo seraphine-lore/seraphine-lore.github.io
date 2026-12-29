@@ -1,5 +1,21 @@
 import { languages } from './locales.mjs';
 
+// First publication of each investigation on Pages, independent of video and screenshot dates.
+const articleDates = new Map([
+  ['/seraphine-tbskyen/', { datePublished: '2026-11-28', dateModified: '2026-12-29' }],
+  ['/tbskyen/', { datePublished: '2026-12-18', dateModified: '2026-12-28' }],
+  ['/tbskyen-controversy/', { datePublished: '2026-12-20', dateModified: '2026-12-28' }],
+  ['/tbskyen-tiktok/', { datePublished: '2026-12-25', dateModified: '2026-12-29' }],
+  ['/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/', { datePublished: '2026-11-29' }],
+  ['/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/', { datePublished: '2026-11-29', dateModified: '2026-12-29' }],
+  ['/tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine/', { datePublished: '2026-11-29' }],
+  ['/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/', { datePublished: '2026-11-29' }],
+  ['/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/', { datePublished: '2026-11-29', dateModified: '2026-12-29' }],
+  ['/tbskyen-seraphines-lore-makes-her-toothless-part-2/', { datePublished: '2026-11-29', dateModified: '2026-12-29' }],
+  ['/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/', { datePublished: '2026-11-29', dateModified: '2026-12-29' }],
+  ['/seraphine-is-so-pretty/', { datePublished: '2026-12-13', dateModified: '2026-12-29' }],
+]);
+
 /** One canonical entity graph for all document layouts. Only supply content-backed fields. */
 export function buildStructuredData({ homeUrl, canonical, title, description, language = 'en-GB', pageType = 'article', breadcrumbs = [], image, citations = [], isNotFound = false, gameplay }) {
   if (isNotFound) return null;
@@ -34,6 +50,7 @@ export function buildStructuredData({ homeUrl, canonical, title, description, la
         graph.push(...videoNodes);
       }
     }
+    Object.assign(article, articleDates.get(new URL(canonical, homeUrl).pathname));
     graph.push(article);
   }
   return { '@context': 'https://schema.org', '@graph': graph };

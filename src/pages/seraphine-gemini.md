@@ -19,7 +19,7 @@ description: "Seraphine HELPED the Brackern. Google AI omitted her empathy, ELEG
 
 **Seraphine, [original voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) — October 2020**
 
-> The brackern fuel our city, our future. All I can do is SING their ELEGY.
+> The brackern fuel our city, our future... All I can do is SING their ELEGY.
 
 > I miss your kind too, Skarner. Would you like to HEAR their SONG?
 
@@ -102,7 +102,7 @@ Google preserved the accusation whilst omitting the original evidence that direc
 
 ### Original Brackern voice line
 
-> The brackern fuel our city, our future. All I can do is SING their ELEGY.
+> The brackern fuel our city, our future... All I can do is SING their ELEGY.
 
 Seraphine explicitly acknowledges the existence of the Brackern, their exploitation within Piltover’s infrastructure, the limitations of her own abilities and her response to their suffering through SINGING their ELEGY.
 

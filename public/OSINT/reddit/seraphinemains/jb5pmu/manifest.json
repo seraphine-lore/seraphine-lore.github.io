@@ -23,6 +23,18 @@
       "width": 1080,
       "height": 2048,
       "publicationStatus": "Supplied WebP preserved without alteration"
+    },
+    {
+      "path": "public/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent.webp",
+      "originalFilename": "screencapture-reddit-r-SeraphineMains-comments-jb5pmu-seraphines-stage-is-canonically-powered-by-the-2026-12-27-16_58_49(1).webp",
+      "sourceUrl": "https://www.reddit.com/r/SeraphineMains/comments/jb5pmu/seraphines_stage_is_canonically_powered_by_the/",
+      "sha256": "341f899c635befacbb5e5511297e8bebaa34fe95eb191b31c2f1eca3162a75c7",
+      "sourceSha256": "341f899c635befacbb5e5511297e8bebaa34fe95eb191b31c2f1eca3162a75c7",
+      "bytes": 177436,
+      "width": 1080,
+      "height": 2048,
+      "publicationStatus": "Supplied WebP preserved without alteration",
+      "variantOf": "public/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-tbskyen-seraphine-stage-reddit-discussion.webp"
     }
   ]
 }

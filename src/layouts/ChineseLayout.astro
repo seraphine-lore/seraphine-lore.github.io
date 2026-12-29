@@ -62,7 +62,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
   </head>
   <body class="article" data-soundtrack-present>
     <a class="skip-link" href="#main">跳转至正文</a>
-    <header class="topbar">
+    <header class="topbar"><div data-nosnippet="">
       <InvestigationUpdate />
       <div class="topbar-inner">
         <a class="wordmark" href="/zh-cn/"><img class="wordmark-icon" src={seraphinePortraitUrl} alt="Seraphine — League of Legends champion icon" width="40" height="40" decoding="async" /> SERAPHINE LORE</a>
@@ -77,7 +77,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
         <LanguageSelector locale="zh-CN" original={original} />
       </div>
       <ResearchQuickLinks locale="zh-CN" placement="header" />
-    </header>
+    </div></header>
     <main id="main" tabindex="-1">
       <header class="simple-hero">
         <div class="container narrow">
@@ -92,7 +92,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
       <BrackernHistoricalContext locale="zh-CN" />
       {original === '/seraphine-tbskyen/' && <TBSkyenResponse />}
     </main>
-    <footer class="footer">
+    <footer class="footer"><div data-nosnippet="">
       <div class="container narrow">
         <h2>资料来源与翻译</h2>
         <p>中文译文供阅读参考，核查确切引文时请参阅原始资料。尚未翻译的文章仍提供英文原文。</p>
@@ -100,7 +100,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
         <p><a href="/zh-cn/">返回简体中文首页</a> · <a href="/">英文首页</a></p>
         <ResearchQuickLinks locale="zh-CN" placement="footer" />
       </div>
-    </footer>
+    </div></footer>
     <HomeSoundtrack />
   </body>
 </html>

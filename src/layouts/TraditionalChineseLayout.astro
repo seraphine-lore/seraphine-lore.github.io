@@ -63,7 +63,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
   </head>
   <body class="article" data-soundtrack-present>
     <a class="skip-link" href="#main">跳至正文</a>
-    <header class="topbar">
+    <header class="topbar"><div data-nosnippet="">
       <InvestigationUpdate />
       <div class="topbar-inner">
         <a class="wordmark" href="/zh-tw/">✧ SERAPHINE LORE</a>
@@ -76,7 +76,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
         <LanguageSelector locale="zh-TW" original={original} />
       </div>
       <ResearchQuickLinks locale="zh-TW" placement="header" />
-    </header>
+    </div></header>
     <main id="main" tabindex="-1">
       <header class="simple-hero">
         <div class="container narrow">
@@ -91,7 +91,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
       <BrackernHistoricalContext locale="zh-TW" />
       {original === '/seraphine-tbskyen/' && <TBSkyenResponse />}
     </main>
-    <footer class="footer">
+    <footer class="footer"><div data-nosnippet="">
       <div class="container narrow">
         <h2>資料來源與翻譯</h2>
         <p>繁體中文譯文僅供閱讀參考，不能取代原始資料。檔案中的其他頁面仍為英文，可使用瀏覽器內建的網頁翻譯功能，或開啟<a href={translateHelp} target="_blank" rel="noopener noreferrer">Google 翻譯（網頁）</a>並輸入網頁網址。</p>
@@ -99,7 +99,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
         <p><a href="/zh-tw/">返回繁體中文閱讀指南</a> · <a href="/">英文首頁</a></p>
         <ResearchQuickLinks locale="zh-TW" placement="footer" />
       </div>
-    </footer>
+    </div></footer>
     <HomeSoundtrack />
   </body>
 </html>

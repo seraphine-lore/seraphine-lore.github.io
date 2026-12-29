@@ -145,7 +145,7 @@ const sections = isFullInvestigation && investigationSections.length ? investiga
         ))}
       </ol>
     </nav>}
-    <nav class="report-related" aria-label="Other research pages">
+    <div data-nosnippet="" style="display:contents"><nav class="report-related" aria-label="Other research pages">
       <span class="report-related-label">RELATED RESEARCH</span>
       <a href="/">Home</a>
       <a href="/seraphine-original-lore/">Original lore</a>
@@ -153,7 +153,7 @@ const sections = isFullInvestigation && investigationSections.length ? investiga
       <a href="/seraphine-misinformation/">Misinformation analysis</a>
       <a href="/seraphine-youtube/">YouTube evidence</a>
       <a href="/sources/">Sources</a>
-    </nav>
+    </nav></div>
     <article class="report-body">
       <slot />
       {isFullInvestigation && <>

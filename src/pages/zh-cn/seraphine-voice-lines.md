@@ -13,7 +13,7 @@ original: "/seraphine-voice-lines/"
 
 如需现行语音、《英雄联盟手游》和《符文之地传说》的语音资料，参阅[萨勒芬妮音频及语音资料库（英文）](/seraphine-audio/)。[League Wiki 历史语音记录](https://wiki.leagueoflegends.com/en-us/Seraphine/History)保存了原始台词：
 
-> The brackern fuel our city, our future. All I can do is sing their elegy.
+> The brackern fuel our city, our future... All I can do is sing their elegy.
 
 译文：壳人族为我们的城市、我们的未来提供动力。我所能做的，只有为他们唱响挽歌。
 

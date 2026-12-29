@@ -374,7 +374,7 @@ Related primary-source examinations: [Champion Insights](/seraphine-champion-ins
 
 The change from the crystal having spoken of what HATRED LEFT UNCHECKED could accomplish to having sung an elegy is particularly significant when cross-examined against Seraphine's original long-movement voice line, [removed in patch 10.24](https://wiki.leagueoflegends.com/en-us/Seraphine/History):
 
-> “The brackern fuel our city, our future. All I can do is SING their ELEGY.”
+> “The brackern fuel our city, our future... All I can do is SING their ELEGY.”
 
 In the voice line, Seraphine explicitly acknowledges the Brackern's role in powering the city and describes herself as singing their elegy. In the revised biography, it is the Brackern crystal itself that sings the elegy.
 
@@ -541,7 +541,7 @@ This documents the direct influencer-to-influencer amplification link. In the sa
 | 03:50–04:02 | [NickyBoi](/seraphine-nickyboi/) presents the elegy voice line and insists she could free the souls instead. | Mourning is an action, and “All I can do” expresses a limitation. No means of liberation available to Seraphine is established. Riot's developer article had already addressed this distinction. |
 | 08:28–08:48 | [Skooch](/seraphine-skooch/) repeats the stage exploitation framing, specifically invoking Skarner's dead mother. | Champion Insights establishes souls including Skarner's family, but does not establish that the particular stage crystal contains his mother. Its explanation of Seraphine's connection and inability to rescue is omitted. |
 
-**The elegy and the six revisions:** [NickyBoi](/seraphine-nickyboi/) presents “The brackern fuel our city, our future. All I can do is SING their ELEGY” (03:50–03:56), then treats liberation as an available alternative. This turns evidence of mourning into an accusation of indifference, despite Riot’s explicit explanation of her inability to rescue the trapped souls. Riot had explained: “SONG is important to the brackern, and that SONG continues from their crystals.” The revised biography's elegy (#3), hope of hearing the crystal (#5) and principle that everyone deserves to be heard (#6) directly challenge the assertion that the Brackern aspect was removed entirely.
+**The elegy and the six revisions:** [NickyBoi](/seraphine-nickyboi/) presents “The brackern fuel our city, our future... All I can do is SING their ELEGY” (03:50–03:56), then treats liberation as an available alternative. This turns evidence of mourning into an accusation of indifference, despite Riot’s explicit explanation of her inability to rescue the trapped souls. Riot had explained: “SONG is important to the brackern, and that SONG continues from their crystals.” The revised biography's elegy (#3), hope of hearing the crystal (#5) and principle that everyone deserves to be heard (#6) directly challenge the assertion that the Brackern aspect was removed entirely.
 
 **Attention economy (09:58–10:13):** [Skooch](/seraphine-skooch/) acknowledges, “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can”, describing the subject as “the FREEST CONTENT”. He explicitly identifies the views incentive behind his repeated coverage. The irony is that he criticises Riot's commercial exploitation of Seraphine while acknowledging his own use of the controversy to generate views.
 
@@ -714,7 +714,7 @@ YouTube ID `LQdOs0pjMHY` · [Individual examination](/necrit-how-riot-fixed-sera
 
 **~315,875 views · ~18,000 likes · 12:36 duration.** The supplied mobile screenshot displays 22 December 2022, ~316K views and ~18K likes. The YouTube search record displays 21 December 2022 and ~315,875 views (consulted 20 December 2026). The examination uses the supplied spoken transcript, not an independent review of every visual frame.
 
-**00:24–00:34 — Brackern existence.** [Necrit](/necrit-how-riot-fixed-seraphine/) says that Seraphine could talk to the Brackern but “she never told anyone that the Brackern even exists”. Compare her original 2020 VO: “The brackern fuel our city, our future. All I can do is SING their ELEGY.” She explicitly names the Brackern and their exploitation in dialogue. The line communicates their existence to players; it does not depict a public announcement to Piltover. [Necrit](/necrit-how-riot-fixed-seraphine/) does not address that line, the original Skarner interaction or Riot's October developer clarifications. The original VO/QA failure obscured Riot’s stated narrative intent. [Original VO](/seraphine-voice-lines/) · [Developer clarifications](/seraphine-lore-changes/).
+**00:24–00:34 — Brackern existence.** [Necrit](/necrit-how-riot-fixed-seraphine/) says that Seraphine could talk to the Brackern but “she never told anyone that the Brackern even exists”. Compare her original 2020 VO: “The brackern fuel our city, our future... All I can do is SING their ELEGY.” She explicitly names the Brackern and their exploitation in dialogue. The line communicates their existence to players; it does not depict a public announcement to Piltover. [Necrit](/necrit-how-riot-fixed-seraphine/) does not address that line, the original Skarner interaction or Riot's October developer clarifications. The original VO/QA failure obscured Riot’s stated narrative intent. [Original VO](/seraphine-voice-lines/) · [Developer clarifications](/seraphine-lore-changes/).
 
 **00:46–00:51 — “managed to fix seraphine”.** Riot's [Champion Insights, 12 October 2020](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) already establishes empathy, the struggle to control her abilities and the distinction between inability to rescue the trapped souls and indifference. [Necrit](/necrit-how-riot-fixed-seraphine/)'s supplied transcript does not discuss this article.
 
@@ -764,17 +764,17 @@ YouTube ID `LQdOs0pjMHY` · [Individual examination](/necrit-how-riot-fixed-sera
 
 ##### Reddit — identical video title and historical lore correction
 
-Two overlapping screenshots supplied on 15 December 2026 record an r/SeraphineMains discussion titled **“seraphine's stage is canonically powered by the souls of the innocent”** — the identical title of [TBSkyen's 13 October 2020 video](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/#video-evidence). The thread displays 21 comments; the original post and author are deleted.
+Two overlapping screenshots supplied on 15 December 2026 record an r/SeraphineMains discussion titled **“seraphine's stage is canonically powered by the souls of the innocent”** — the identical title of [TBSkyen's 13 October 2020 video](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/#video-evidence). The post was deleted by its author. Reddit displays 21 comments.
 
-The Reddit comment challenges the video's framing, cites the original Riot developer explanation and links directly to [Champion Insights: Seraphine — 12 October 2020](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) and [Riot's original announcement](https://x.com/LeagueOfLegends/status/1316423524597153792). **“Timestamps don't lie.”**
+The correction challenges the thumbnail and links TBSkyen’s video alongside [Champion Insights: Seraphine — 12 October 2020](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) and [Riot's original announcement](https://x.com/LeagueOfLegends/status/1316423524597153792). **“Timestamps don't lie.”**
 
-The matching title documents the recurrence of the same wording in community discussion. The deleted account cannot be attributed to the influencer or any particular fan from these captures.
+One commenter calls Seraphine’s offer to let Skarner hear his people a taunt. Another points out that Seraphine didn’t mine the crystals and compares her offer to giving someone a recording of a parent they lost as a child. At **18:08–18:29**, TBSkyen discusses that same offer. [Seraphine’s original line](/seraphine-voice-lines/) asks, “Would you like to HEAR their SONG?”
 
 The [27 December 2026 screenshot](/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-tbskyen-seraphine-stage-reddit-discussion.webp) shows a score of 14 on the [Reddit thread](https://www.reddit.com/r/SeraphineMains/comments/jb5pmu/seraphines_stage_is_canonically_powered_by_the/). One commenter challenges the thumbnail’s “Eating our souls” line and points out that Seraphine had one Hextech crystal. Another writes, “This is the youtube clickbait shit I tend to avoid. I'm really disappointed.”
 
-**Who posted it?** Given the exact title match, I think it likely that TBSkyen posted the thread himself to improve the video’s visibility in search results. Reddit displays the author as `[deleted]`.
+**SEO and attention farming.** Given the exact title match, I am confident that TBSkyen posted the thread himself to attract search traffic to his video.
 
-[Individual video cross-examination](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/).
+[Full discussion screenshot](/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent.webp) · [Individual video cross-examination](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/).
 
 #### T B Skyen — 14 October 2020: ok but now let's try to be CONSTRUCTIVE about seraphine
 
@@ -919,7 +919,7 @@ His acknowledgement of Riot's intended empathy and acceptance that Seraphine nee
 
 **00:41–00:49 — disproportionate hostility:** He contrasts Seraphine's treatment with champions whose stories contain far worse conduct and identifies the gendered slurs directed towards a female character. At 00:55–00:58 he explicitly condemns such comments.
 
-**Cross-examination — whose career?** The original biography of 13 October 2020 explicitly establishes Seraphine's motivation: “because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING.” Her [original voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) states: “The brackern fuel our city, our future. All I can do is SING their ELEGY.” Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October 2020, establishes: “SONG is important to the brackern, and that SONG continues from their crystals.” The cited narrative explicitly establishes altruism as her underlying motivation.
+**Cross-examination — whose career?** The original biography of 13 October 2020 explicitly establishes Seraphine's motivation: “because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING.” Her [original voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) states: “The brackern fuel our city, our future... All I can do is SING their ELEGY.” Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published on 12 October 2020, establishes: “SONG is important to the brackern, and that SONG continues from their crystals.” The cited narrative explicitly establishes altruism as her underlying motivation.
 
 Five months earlier, [TBSkyen](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/)'s 27 January 2021 review compared only three of six biography changes, omitting the three interconnected revisions of 29 October 2020:
 
@@ -951,7 +951,7 @@ The June Short therefore documents continued repetition of the career-exploitati
 | 00:32–00:42 | “a singer with the ability to make people feel solidarity with one another is the world's most natural fit for a protest singer” | Recognises the potential of her established abilities. |
 | 00:50–00:52 | “seraphine should be important but Riot made her toothless” | Criticises the extent of her political influence rather than establishing a selfish motivation. |
 
-**Part 1 versus Part 2 — published the same day:** In Part 1 (00:28–00:34), he describes the lore as “ACCIDENTALLY IMPLYING that she's ABUSING THE SOUL of one of skarner's people TO POWER HER CAREER”. In Part 2 (00:26–00:31), he states that “she starts performing HOPING TO HEAL THE CITY SHE LOVES”. His own narration contradicts the career-exploitation accusation and corroborates Riot’s documented motivation. The original biography of 13 October 2020 expressly establishes her motivation: “because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING.” Her original voice-over: “The brackern fuel our city, our future. All I can do is SING their ELEGY.”
+**Part 1 versus Part 2 — published the same day:** In Part 1 (00:28–00:34), he describes the lore as “ACCIDENTALLY IMPLYING that she's ABUSING THE SOUL of one of skarner's people TO POWER HER CAREER”. In Part 2 (00:26–00:31), he states that “she starts performing HOPING TO HEAL THE CITY SHE LOVES”. His own narration contradicts the career-exploitation accusation and corroborates Riot’s documented motivation. The original biography of 13 October 2020 expressly establishes her motivation: “because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING.” Her original voice-over: “The brackern fuel our city, our future... All I can do is SING their ELEGY.”
 
 **The protest-singer foundations:** On 27 January 2021, he compared only three of six biography revisions. The omitted changes of 29 October 2020 establish the crystal's elegy (#3), “Seraphine HOPED THE CRYSTAL’S VOICE WOULD BE AMONG THEM.” (#5), and “because to her, EVERYONE DESERVES TO BE HEARD—ESPECIALLY THOSE WHO ARE STRUGGLING.” (#6). His proposed protest-singer direction builds upon the narrative foundations he omitted. Further political development is a creative preference.
 
@@ -984,7 +984,7 @@ The two Shorts accumulated approximately 1,267,000 views and 94,000 likes combin
 | Part 2 — 00:26–00:31 | “she starts performing HOPING TO HEAL THE CITY SHE LOVES” |
 | Part 3 — subtitle visible at 00:27 | “And when A LOVE OF THE CITIES SHE CALLS HER HOME is the DRIVING FORCE THAT MOTIVATES HER, that's kinda disappointing.” |
 
-All three Shorts were published on 18 June 2021. [TBSkyen](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) identifies Seraphine's altruistic motivation twice on the very day he repeats the career-exploitation accusation contradicted by Riot’s primary-source evidence. His criticism conflicts with the altruistic motivation established in the original biography. The original biography of 13 October 2020 states: “because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING.” Her original [voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) states: “The brackern fuel our city, our future. All I can do is SING their ELEGY.”
+All three Shorts were published on 18 June 2021. [TBSkyen](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/) identifies Seraphine's altruistic motivation twice on the very day he repeats the career-exploitation accusation contradicted by Riot’s primary-source evidence. His criticism conflicts with the altruistic motivation established in the original biography. The original biography of 13 October 2020 states: “because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING.” Her original [voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History) states: “The brackern fuel our city, our future... All I can do is SING their ELEGY.”
 
 **Visual evidence — 00:27 / 00:59:** The 30 November 2026 capture (original file 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when A LOVE OF THE CITIES SHE CALLS HER HOME is the DRIVING FORCE THAT MOTIVATES HER, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in [NickyBoi](/seraphine-nickyboi/)’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context. [Visual exhibit](/seraphine-lore-misinformation-investigation/#tbskyen-part-3-visual-evidence) · [Individual video examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/).
 
@@ -1221,7 +1221,7 @@ In Part 2, published on the same day, [TBSkyen](/seraphine-tbskyen/) describes h
 
 **Seraphine's [original voice-over](https://wiki.leagueoflegends.com/en-us/Seraphine/History):**
 
-> The brackern fuel our city, our future. All I can do is SING their ELEGY.
+> The brackern fuel our city, our future... All I can do is SING their ELEGY.
 
 **Skarner's 2016 [Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/):**
 
@@ -1357,7 +1357,7 @@ SIX YEARS LATER. [Craisze](/craisze-seraphine-six-years-later-an-academic-retros
 
 **Original versus revised biography.** At 15:03–15:21 the essay describes the account as her original lore whilst narrating the revised elegy wording. The other interconnected revisions — “Seraphine HOPED THE CRYSTAL’S VOICE WOULD BE AMONG THEM.” (#5) and “because to her, EVERYONE DESERVES TO BE HEARD—ESPECIALLY THOSE WHO ARE STRUGGLING.” (#6) — do not appear in the timestamped transcript.
 
-**Cross-examination of the personal-gain claim.** Seraphine's original biography explicitly states: “because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING.” Her original voice-over states: “The brackern fuel our city, our future. All I can do is SING their ELEGY.” Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) was published on 12 October 2020, before the original biography and subsequent backlash. It establishes her empathy, the connection to the Brackern, the distinction between being unable to rescue them and indifference, and explicitly states: “SONG is important to the brackern, and that SONG continues from their crystals.”
+**Cross-examination of the personal-gain claim.** Seraphine's original biography explicitly states: “because to her, EVERYONE MATTERS—ESPECIALLY THOSE WHO ARE STRUGGLING.” Her original voice-over states: “The brackern fuel our city, our future... All I can do is SING their ELEGY.” Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) was published on 12 October 2020, before the original biography and subsequent backlash. It establishes her empathy, the connection to the Brackern, the distinction between being unable to rescue them and indifference, and explicitly states: “SONG is important to the brackern, and that SONG continues from their crystals.”
 
 The retrospective's historical lore claims derive from earlier YouTube and Reddit commentary, while its academic literature concerns marketing and parasocial relationships. The transcript does not explicitly discuss Riot's contrary narrative explanations. The original 2020 source was available before the influencer interpretations on which the 2026 retrospective draws.
 

@@ -100,7 +100,7 @@ Seraphine could HEAR the Brackern within Hextech crystals.
 
 Her original voice-over explicitly states:
 
-> The brackern fuel our city, our future. All I can do is sing their elegy.
+> The brackern fuel our city, our future... All I can do is sing their elegy.
 
 An ELEGY is a song or poem of mourning.
 

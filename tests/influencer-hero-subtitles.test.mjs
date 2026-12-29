@@ -71,3 +71,13 @@ test('both generated and authored influencer routes use the shared hero while pr
     if (existsSync(path)) assert.match(readFileSync(path, 'utf8'), /^layout: "\.\.\/layouts\/InfluencerLayout\.astro"$/m, slug);
   }
 });
+
+test('individual video H1s preserve the original title, including punctuation and Shorts tags', () => {
+  const dynamic = read('src/pages/[slug].astro');
+  assert.ok(dynamic.includes('<h1>{video ? `${video.creator} — ${video.title}` : page.title}</h1>'));
+  assert.ok(read('src/layouts/InfluencerLayout.astro').includes('<h1>{frontmatter.h1}</h1>'));
+  for (const video of videos.filter(v => !v.existing)) {
+    const page = read('src/pages/' + video.slug + '.md');
+    assert.equal(JSON.parse(page.match(/^h1: (.+)$/m)[1]), `${video.creator} — ${video.title}`, video.slug);
+  }
+});

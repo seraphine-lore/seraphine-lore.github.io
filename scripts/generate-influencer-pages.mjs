@@ -185,13 +185,14 @@ for(const video of videos) {
     return '['+item[1]+' consolidated examination](/seraphine-'+slug+'/)';
   });
   const related=videos.filter(v=>v.slug!==video.slug && v.creatorSlugs.some(slug=>video.creatorSlugs.includes(slug)));
-  // The original video title remains verbatim in the evidence table, not as an unqualified search title.
+  // Keep the editorial headline separate from the exact on-page video title.
   const stageClaim = video.slug === 'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent';
   const heading = stageClaim ? 'TBSkyen — Seraphine’s Brackern stage claim: original lore comparison' : video.creator+' — '+video.title;
   const frontmatter={
     layout:'../layouts/InfluencerLayout.astro',
     title:heading+' | Seraphine evidence',
-    h1:heading,
+    headline:heading,
+    h1:video.creator+' — '+video.title,
     description:stageClaim ? 'Riot’s original 12 October 2020 developer explanation establishes Seraphine’s empathy and inability to rescue the trapped Brackern. Examine the 13 October video.' : video.summary,
     name:video.creator,
     evidenceKind:'video',
@@ -217,7 +218,7 @@ for(const video of videos) {
     '## Video evidence',
     metadata.join('\n'),
     '## Primary-source cross-examination',
-    evidence,
+    stageClaim ? evidence.replace(/^### Reddit — /m, '## Reddit — ') : evidence,
     redditExhibits(video),
     ...(video.slug === 'necrit-they-changed-seraphines-lore-is-it-better' ? [
       '## 25 December 2026 — Google AI recommends this incomplete comparison SIX YEARS LATER',

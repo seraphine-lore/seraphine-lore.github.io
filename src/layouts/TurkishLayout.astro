@@ -63,7 +63,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
   </head>
   <body class="article" data-soundtrack-present>
     <a class="skip-link" href="#main">İçeriğe geç</a>
-    <header class="topbar">
+    <header class="topbar"><div data-nosnippet="">
       <InvestigationUpdate />
       <div class="topbar-inner">
         <a class="wordmark" href="/tr-tr/">✧ SERAPHINE LORE</a>
@@ -76,7 +76,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
         <LanguageSelector locale="tr-TR" original={original} />
       </div>
       <ResearchQuickLinks locale="tr-TR" placement="header" />
-    </header>
+    </div></header>
     <main id="main" tabindex="-1">
       <header class="simple-hero">
         <div class="container narrow">
@@ -91,7 +91,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
       <BrackernHistoricalContext locale="tr-TR" />
       {original === '/seraphine-tbskyen/' && <TBSkyenResponse />}
     </main>
-    <footer class="footer">
+    <footer class="footer"><div data-nosnippet="">
       <div class="container narrow">
         <h2>Kaynaklar ve çeviriler</h2>
         <p>Türkçe çeviri okumayı kolaylaştırmak içindir; özgün metnin yerini tutmaz. Diğer belgeler İngilizcedir. Tarayıcınızın sayfa çevirisi özelliğini kullanabilir veya sayfanın adresini <a href={translateHelp} target="_blank" rel="noopener noreferrer">Google Çeviri (web siteleri)</a> aracına girebilirsiniz.</p>
@@ -99,7 +99,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
         <p><a href="/tr-tr/">Türkçe rehbere dön</a> · <a href="/">İngilizce ana sayfa</a></p>
         <ResearchQuickLinks locale="tr-TR" placement="footer" />
       </div>
-    </footer>
+    </div></footer>
     <HomeSoundtrack />
   </body>
 </html>

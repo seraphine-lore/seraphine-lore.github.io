@@ -63,7 +63,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
   </head>
   <body class="article" data-soundtrack-present>
     <a class="skip-link" href="#main">Chuyển đến nội dung</a>
-    <header class="topbar">
+    <header class="topbar"><div data-nosnippet="">
       <InvestigationUpdate />
       <div class="topbar-inner">
         <a class="wordmark" href="/vi-vn/">✧ SERAPHINE LORE</a>
@@ -76,7 +76,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
         <LanguageSelector locale="vi-VN" original={original} />
       </div>
       <ResearchQuickLinks locale="vi-VN" placement="header" />
-    </header>
+    </div></header>
     <main id="main" tabindex="-1">
       <header class="simple-hero">
         <div class="container narrow">
@@ -91,7 +91,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
       <BrackernHistoricalContext locale="vi-VN" />
       {original === '/seraphine-tbskyen/' && <TBSkyenResponse />}
     </main>
-    <footer class="footer">
+    <footer class="footer"><div data-nosnippet="">
       <div class="container narrow">
         <h2>Nguồn và bản dịch</h2>
         <p>Bản dịch tiếng Việt nhằm hỗ trợ người đọc, không thay thế nguyên văn. Các tài liệu còn lại được cung cấp bằng tiếng Anh. Bạn có thể dùng chức năng dịch trang của trình duyệt hoặc nhập địa chỉ trang vào <a href={translateHelp} target="_blank" rel="noopener noreferrer">Google Dịch (trang web)</a>.</p>
@@ -99,7 +99,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
         <p><a href="/vi-vn/">Quay lại hướng dẫn tiếng Việt</a> · <a href="/">Trang chủ tiếng Anh</a></p>
         <ResearchQuickLinks locale="vi-VN" placement="footer" />
       </div>
-    </footer>
+    </div></footer>
     <HomeSoundtrack />
   </body>
 </html>

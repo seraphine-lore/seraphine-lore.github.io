@@ -97,7 +97,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
   </head>
   <body class={pageType === 'home' ? 'home' : 'article'} data-soundtrack-present>
     <a class="skip-link" href="#main">Skip to main content</a>
-    <header class="topbar">
+    <header class="topbar"><div data-nosnippet="">
       <InvestigationUpdate />
       <div class="topbar-inner">
         <a class="wordmark" href={href('')} aria-label={`${siteName} homepage`}>
@@ -118,7 +118,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
       </div>
       <ResearchQuickLinks locale="en-GB" placement="header" />
       <SiteSearch />
-    </header>
+    </div></header>
     <main id="main" tabindex="-1">
       {pageType !== 'home' && (
         <nav class="container site-breadcrumbs" aria-label="Breadcrumb">
@@ -135,7 +135,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
       {pageType !== 'home' && !isNotFound && <BrackernHistoricalContext />}
       {showTBSkyenResponse && <TBSkyenResponse />}
     </main>
-    <footer class="footer">
+    <footer class="footer"><div data-nosnippet="">
       <div class="footer-topline"></div>
       <div class="container footer-grid">
         <div class="footer-intro">
@@ -242,7 +242,7 @@ const { favicon: seraphineFaviconUrl, portrait: seraphinePortraitUrl } = champio
       </div>
       <ResearchQuickLinks locale="en-GB" placement="footer" />
       <div class="container legal-footnote">Independent research by a cross-functional product team spanning engineering, product and design. Not affiliated with or endorsed by Riot Games. <a href={href('achievements/')}>Project achievements</a></div>
-    </footer>
+    </div></footer>
     <HomeSoundtrack />
   </body>
 </html>

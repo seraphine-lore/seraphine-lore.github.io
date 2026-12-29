@@ -16,21 +16,22 @@ test('the supplied thumbnail and signed-out Reddit capture match the evidence re
   assert.equal(record.sourceUrl, video.redditEvidence.url);
   assert.equal(record.authorAsDisplayed, '[deleted]');
   assert.ok(record.captures[0].originalFilename.endsWith('16_58_49.webp'));
-  assert.equal(record.captures.length, 1);
+  assert.equal(record.captures.length, 2);
+  assert.equal(record.captures[1].variantOf, record.captures[0].path);
+  assert.equal(record.captures[1].sourceUrl, record.sourceUrl);
   const additions = video.redditEvidence.images.filter(image => image.captureDate === '2026-12-27');
   assert.equal(additions.length, 1);
-  assert.equal('public' + additions[0].src, record.captures[0].path);
+  assert.equal('public' + additions[0].src, record.captures[1].path);
   assert.equal(video.redditEvidence.images.length, 3);
   assert.equal(video.redditEvidence.images.at(-1), additions[0]);
   const thumbnail = register.find(x => x.path === 'public' + video.thumbnailEvidence.src);
   assert.ok(thumbnail);
-  for (const [i, item] of [record.captures[0], thumbnail].entries()) {
+  assert.equal(additions[0].sha256, record.captures[1].sha256);
+  assert.equal(thumbnail.sha256, video.thumbnailEvidence.sha256);
+  for (const item of [...record.captures, thumbnail]) {
     const buffer = bytes(item.path);
     assert.equal(buffer.length, item.bytes);
     assert.equal(createHash('sha256').update(buffer).digest('hex'), item.sha256);
-    const image = i === 0 ? video.redditEvidence.images.find(x => 'public' + x.src === item.path) : video.thumbnailEvidence;
-    assert.equal(item.path, 'public' + image.src);
-    assert.equal(item.sha256, image.sha256);
     const { width, height } = await sharp(buffer).metadata();
     assert.deepEqual([width, height], [item.width, item.height]);
     assert.deepEqual(register.filter(x => x.path === item.path).map(x => x.sha256), [item.sha256]);
@@ -45,10 +46,33 @@ test('stage evidence opens the article and keeps the Reddit discussion with its 
   for (const slug of [video.slug, 'seraphine-tbskyen']) {
     const page = read('src/pages/' + slug + '.md');
     assert.ok(page.includes(record.sourceUrl));
-    assert.ok(page.includes('I think it likely'));
-    assert.ok(page.includes('[deleted]'));
+    for (const capture of record.captures) assert.ok(page.includes(capture.path.slice(6)));
+    if (slug === video.slug) {
+      assert.match(page, /^## Reddit — identical video title and historical lore correction$/m);
+      assert.ok(page.indexOf('## Reddit —') < page.indexOf('## Related sources'));
+    }
+    assert.ok(page.includes('Given the exact title match, I am confident that TBSkyen posted the thread himself'));
+    assert.ok(!page.includes('Reddit displays the author as'));
     for (const image of video.redditEvidence.images) {
       assert.equal(page.split('![' + image.alt + '](' + image.src + ')').length, 2);
     }
   }
+});
+
+test('the original artwork and the later Reddit discussion remain separate, verifiable exhibits', async () => {
+  const culture = JSON.parse(read('public/OSINT/community-culture/manifest.json'));
+  const post = culture.sources.find(entry => entry.url.includes('/nwb3gd/'));
+  const capture = culture.captures.find(entry => entry.sourceUrl === post.url && entry.captureDate === '2026-12-29');
+  const file = bytes(capture.path);
+  const { width, height } = await sharp(file).metadata();
+  assert.deepEqual([width, height, file.length], [capture.width, capture.height, capture.bytes]);
+  assert.equal(createHash('sha256').update(file).digest('hex'), capture.sha256);
+  assert.equal(capture.sha256, capture.sourceSha256);
+  const registered = JSON.parse(read('public/OSINT/image-register.json')).files.find(item => item.path === capture.path);
+  assert.equal(registered.sha256, capture.sha256);
+  assert.equal(registered.sourceUrl, post.url);
+  const article = read('src/pages/seraphine-is-so-pretty.md');
+  assert.ok(article.includes(post.url));
+  assert.equal(article.split('src="' + capture.path.slice(6) + '"').length, 2);
+  assert.ok(article.includes(culture.captures.find(item => item.type === 'original-artwork-and-engagement').path.slice(6)));
 });

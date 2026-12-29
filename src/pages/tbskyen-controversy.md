@@ -2,7 +2,7 @@
 layout: ../layouts/ReportLayout.astro
 title: "TBSkyen’s personal insult and Patreon block"
 h1: "TBSkyen Controversy"
-description: "Influencer TBSkyen called me a “parasocial weirdo” and blocked me after I invited him to respond to my Seraphine investigation. Read the exchange."
+description: "TBSkyen admitted leveraging parasocial relationships for Patreon subs. I invited his reply on Seraphine lore. He called me a “parasocial weirdo” & blocked me."
 heroSubtitle: "On 4 November 2026 at 08:33, I challenged TBSkyen over his cherry-picking of Riot’s Seraphine material. I gave him the opportunity to answer my questions and share his side of the story before I reported my findings."
 ---
 

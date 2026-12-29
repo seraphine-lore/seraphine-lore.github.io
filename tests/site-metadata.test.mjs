@@ -56,11 +56,11 @@ test('English influencer routes use distinct source-specific search metadata', (
     if (slug === 'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent') {
       assert.match(meta.title, /Hextech Stage: Omitted Brackern Context/);
       assert.doesNotMatch(meta.title, /souls of the innocent/i);
-      assert.match(meta.description, /cares for the Brackern despite being unable to rescue them/);
+      assert.match(meta.description, /DreamSONG & Riot’s Champion Insights.*helped Skarner.*ELEGY/);
     }
   }
   const consolidated = searchMetadata('/seraphine-tbskyen/', '', '').description;
-  for (const phrase of ['13-year-old', 'Patreon', 'THREE of SIX', 'slurs', 'safeguarding']) assert.ok(consolidated.includes(phrase), phrase);
+  for (const phrase of ['13-year-old', 'Seraphine lore', 'in-game harassment', 'MINORS']) assert.ok(consolidated.includes(phrase), phrase);
   const craisze = searchMetadata('/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/', '', '').description;
   assert.match(craisze, /"academic"/);
   assert.match(craisze, /revised biography wording as original lore/);
@@ -103,4 +103,18 @@ test('primary lore descriptions state the original narrative findings', () => {
     assert.match(meta.description, /HEARING/);
     assert.match(meta.description, /SINGING their ELEGY/);
   }
+});
+
+test('TBSkyen articles have distinct search descriptions of up to 160 characters', () => {
+  const read = file => readFileSync(new URL('../src/data/' + file, import.meta.url), 'utf8');
+  const videos = JSON.parse(read('videos.json')).filter(v => v.creator === 'TBSkyen');
+  const tiktok = JSON.parse(read('tbskyen-tiktok.md').match(/^description: (.+)$/m)[1]);
+  const slugs = ['seraphine-tbskyen', 'tbskyen', 'tbskyen-controversy', 'tbskyen-tiktok', ...videos.map(v => v.slug)];
+  const descriptions = slugs.map(slug => {
+    const { description } = searchMetadata('/' + slug + '/', '', slug === 'tbskyen-tiktok' ? tiktok : '');
+    assert.match(description, /TBSkyen/, slug);
+    assert.ok([...description].length <= 160, slug);
+    return description;
+  });
+  assert.equal(new Set(descriptions).size, slugs.length);
 });

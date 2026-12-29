@@ -85,3 +85,17 @@ test('report labels and page types, dynamic citations and source-backed images a
   assert.match(source('src/pages/[slug].astro'),/citations=\{page.references.map\(reference => reference.url\)\}/);
   assert.match(source('src/layouts/SiteLayout.astro'),/existsSync\(resolve\(process.cwd\(\), 'public', imagePath\)\)/);
 });
+
+test('TBSkyen publication dates refer to the articles and stay separate from dated evidence', () => {
+  const article = slug => type(nodes({ canonical: homeUrl + slug + '/' }), 'Article');
+  const main = article('seraphine-tbskyen');
+  assert.equal(main.datePublished, '2026-11-28');
+  assert.equal(main.dateModified, '2026-12-29');
+  const videos = JSON.parse(readFileSync(new URL('../src/data/videos.json', import.meta.url), 'utf8'));
+  for (const video of videos.filter(v => v.creator === 'TBSkyen')) {
+    assert.equal(article(video.slug).datePublished, '2026-11-29', video.slug);
+  }
+  assert.equal(article('tbskyen').datePublished, '2026-12-18');
+  assert.equal(article('tbskyen-controversy').datePublished, '2026-12-20');
+  assert.equal(article('tbskyen-tiktok').datePublished, '2026-12-25');
+});

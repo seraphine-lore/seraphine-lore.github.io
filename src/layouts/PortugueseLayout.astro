@@ -63,7 +63,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
   </head>
   <body class="article" data-soundtrack-present>
     <a class="skip-link" href="#main">Ir para o conteúdo</a>
-    <header class="topbar">
+    <header class="topbar"><div data-nosnippet="">
       <InvestigationUpdate />
       <div class="topbar-inner">
         <a class="wordmark" href="/pt-br/">✧ SERAPHINE LORE</a>
@@ -76,7 +76,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
         <LanguageSelector locale="pt-BR" original={original} />
       </div>
       <ResearchQuickLinks locale="pt-BR" placement="header" />
-    </header>
+    </div></header>
     <main id="main" tabindex="-1">
       <header class="simple-hero">
         <div class="container narrow">
@@ -91,7 +91,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
       <BrackernHistoricalContext locale="pt-BR" />
       {original === '/seraphine-tbskyen/' && <TBSkyenResponse />}
     </main>
-    <footer class="footer">
+    <footer class="footer"><div data-nosnippet="">
       <div class="container narrow">
         <h2>Fontes e traduções</h2>
         <p>As traduções para facilitar a leitura não substituem as fontes originais. As demais páginas do acervo permanecem em inglês. Para traduzi-las, use a tradução de páginas do seu navegador ou abra o <a href={translateHelp} target="_blank" rel="noopener noreferrer">Google Tradutor — Sites</a> e insira o endereço da página.</p>
@@ -99,7 +99,7 @@ const { favicon: seraphineFaviconUrl } = championAssetUrls();
         <p><a href="/pt-br/">Voltar ao guia em português</a> · <a href="/">Página inicial em inglês</a></p>
         <ResearchQuickLinks locale="pt-BR" placement="footer" />
       </div>
-    </footer>
+    </div></footer>
     <HomeSoundtrack />
   </body>
 </html>

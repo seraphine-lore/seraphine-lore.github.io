@@ -26,7 +26,7 @@ test('TBSkyen controversy preserves the original Patreon correspondence and publ
   const description = JSON.parse(page.match(/^description: (.+)$/m)[1]);
   assert.deepEqual(searchMetadata('/tbskyen-controversy/',title,description), {title, description});
   assert.ok(title.length <= 60 && description.length <= 160);
-  assert.match(description, /influencer/i);
+  assert.match(description, /Patreon subs.*invited his reply.*parasocial weirdo.*blocked me/);
   assert.equal(researchGroups.flatMap(g => g.entries).filter(e => e[0] === 'tbskyen-controversy').length,1);
 });
 

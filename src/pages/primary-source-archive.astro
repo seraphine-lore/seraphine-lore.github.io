@@ -1,7 +1,7 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import archive from '../data/archives/primary-sources-v1.json';
-import { provenance } from '../data/provenance';
+import { provenance, displayExcerpts } from '../data/provenance';
 const additions = provenance.filter(source => !archive.sources.some(record => record.id === source.id));
 const title = 'Historical Primary-Source Archive: Seraphine and Skarner Lore';
 const description = 'Versioned extracts of Riot Games lore, developer statements and all six October 2020 Seraphine biography changes, with original source links.';
@@ -30,7 +30,7 @@ const recordLink = (id: string) => '#archive-' + id;
           <p class="eyebrow">{source.date} · {source.kind}</p>
           <h2>{source.title}</h2>
           <p><strong>{source.author}</strong> · {source.publisher}</p>
-          {source.excerpts.map(excerpt => <blockquote><p>{excerpt}</p></blockquote>)}
+          {displayExcerpts(source).map(excerpt => <blockquote><p>{excerpt}</p></blockquote>)}
           <p>{source.significance}</p>
           <p><a href={source.url}>Original source / historical record</a>{'historyUrl' in source && source.historyUrl && <> · <a href={source.historyUrl}>Revision history</a></>}{'additionalSourceUrls' in source && source.additionalSourceUrls?.map(url => <> · <a href={url}>Contemporary Reddit dissemination</a></>)}{'analysisUrl' in source && source.analysisUrl && <> · <a href={source.analysisUrl}>Research analysis</a></>} · <a href={recordLink(source.id)}>Permalink</a></p>
         </section>

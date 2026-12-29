@@ -7,7 +7,8 @@ test('all document layouts place the recommended background context first, befor
   const docs = readdirSync(layouts).filter(name => name.endsWith('.astro')).map(name => [name, readFileSync(new URL(name, layouts), 'utf8')]).filter(([, source]) => source.includes('<title>'));
   assert.ok(docs.length >= 11);
   for (const [name, source] of docs) {
-    assert.match(source, /<header class="topbar">\s*<InvestigationUpdate\s*\/>\s*<div class="topbar-inner">[\s\S]*?<ResearchQuickLinks[^>]*placement="header"[^>]*\/>[\s\S]*?<\/header>/, name);
+    assert.match(source, /<\/div><\/header>\s*<main[^>]*>[\s\S]*?<\/main>\s*<footer class="footer"><div data-nosnippet="">[\s\S]*?<\/div><\/footer>/, name);
+    assert.match(source, /<header class="topbar"><div data-nosnippet="">\s*<InvestigationUpdate\s*\/>\s*<div class="topbar-inner">[\s\S]*?<ResearchQuickLinks[^>]*placement="header"[^>]*\/>[\s\S]*?<\/header>/, name);
   }
 });
 test('Reddit moderation evidence retains its anchor and local capture time', () => {

@@ -3,7 +3,7 @@ title: "TBSkyen TikTok — What His Seraphine Shorts Left Out"
 layout: "../layouts/ReportLayout.astro"
 h1: "TBSkyen TikTok — What His Seraphine Shorts Left Out"
 heroSubtitle: "TBSkyen showed Riot’s concept art in Part 3. The same article explained why Seraphine cared about the Brackern 17 days before Riot changed her biography."
-description: "Six TikTok posts, 13 screenshots and the Seraphine controversy. Compare TBSkyen’s own words with what Riot wrote 17 days before the biography changed."
+description: "TBSkyen cherry-picked Riot’s Champion Insights artwork whilst omitting Seraphine’s empathy for the Brackern. Six TikTok posts & 13 screenshots."
 ---
 
 **25 December 2026 · [Six posts, 13 screenshots and the full comment](#tiktok-screenshots-and-full-comment)**
@@ -47,7 +47,7 @@ On [14 October 2020, at 03:54–04:54](/tbskyen-ok-but-now-lets-try-to-be-constr
 
 You can give a damn about someone and still be powerless to free them. That is the entire bloody point of [her original voice line](/seraphine-tbskyen/).
 
-> The brackern fuel our city, our future. All I can do is SING their ELEGY.
+> The brackern fuel our city, our future... All I can do is SING their ELEGY.
 
 In [Skarner’s DreamSONG, 12 May 2016](https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html), Skarner tries to tell humanity what happened to his people. “The softskins do not SING back. They do not seem to HEAR me…”
 

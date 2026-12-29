@@ -1,5 +1,5 @@
 import { pages } from '../data/research';
-import { provenance } from '../data/provenance';
+import { provenance, displayExcerpts } from '../data/provenance';
 import archive from '../data/archives/primary-sources-v1.json';
 import videos from '../data/videos.json';
 import type { MarkdownInstance } from 'astro';
@@ -49,7 +49,7 @@ export async function GET() {
     const slug = path.replace(/^\.\//, '').replace(/\.md$/, '');
     const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
     const frontmatter = match?.[1] ?? '';
-    const title = field(frontmatter, 'h1') || field(frontmatter, 'title') || slug.replace(/-/g, ' ');
+    const title = field(frontmatter, 'headline') || field(frontmatter, 'h1') || field(frontmatter, 'title') || slug.replace(/-/g, ' ');
     const kind = videoSlugs.has(slug) ? 'Video audit' : slug === 'seraphine-youtube' ? 'Video index' : influencerProfiles.has(slug) ? 'Influencer profile' : 'Research article';
     const body = match ? raw.slice(match[0].length) : raw;
     add(title, '', kind, '/' + slug + '/', field(frontmatter, 'description') + ' ' + body);
@@ -68,7 +68,7 @@ export async function GET() {
   add(archive.title, '', 'Historical archive', '/primary-source-archive/', archive.scope);
   for (const source of archive.sources) {
     add(source.title, source.date, 'Archived source', '/primary-source-archive/#archive-' + source.id,
-      [source.author, source.publisher, source.kind, ...source.excerpts, source.significance].join(' '));
+      [source.author, source.publisher, source.kind, ...displayExcerpts(source), source.significance].join(' '));
   }
   for (const change of archive.biographyComparison.changes) {
     add('Archived biography revision ' + change.id, change.label, 'Historical archive',

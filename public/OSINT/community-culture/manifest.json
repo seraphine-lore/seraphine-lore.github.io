@@ -246,6 +246,26 @@
         "replyAge": "3m",
         "replyText": "what's your GPA? https://seraphine-lore.github.io/seraphine-skarner/"
       }
+    },
+    {
+      "path": "public/OSINT/community-culture/2026-12-29-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.webp",
+      "originalFilename": "screencapture-reddit-r-leagueoflegends-comments-nwb3gd-seraphine-is-so-pretty-which-inspired-me-to-2026-12-29-00_04_58.webp",
+      "sourceUrl": "https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/",
+      "sha256": "b91001190b9fdac58f46ec4bf47f7fa113ad15712e518cf3635faa03d04d3bcc",
+      "sourceSha256": "b91001190b9fdac58f46ec4bf47f7fa113ad15712e518cf3635faa03d04d3bcc",
+      "bytes": 56934,
+      "width": 419,
+      "height": 2047,
+      "publicationStatus": "Supplied WebP preserved without alteration",
+      "filename": "2026-12-29-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.webp",
+      "subreddit": "r/leagueoflegends",
+      "title": "Seraphine is so pretty, which inspired me to design a new skin.",
+      "type": "original-artwork-and-reddit-discussion",
+      "captureDate": "2026-12-29",
+      "deviceTime": "00:04:58",
+      "timeBasis": "Screenshot filename, time zone unspecified.",
+      "format": "WebP",
+      "observation": "The post, artwork and visible comment threads in r/leagueoflegends."
     }
   ]
 }

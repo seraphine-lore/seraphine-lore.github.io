@@ -43,7 +43,7 @@ Riot 的原始开发者文章说明，**歌声对壳人族十分重要**，而�
 
 萨勒芬妮 2020 年[原始语音](https://wiki.leagueoflegends.com/en-us/Seraphine/History)：
 
-> The brackern fuel our city, our future. All I can do is **sing** their **elegy**.
+> The brackern fuel our city, our future... All I can do is **sing** their **elegy**.
 
 译文：壳人族为我们的城市、我们的未来提供动力。我所能做的，只有为它们**唱响挽歌**。
 
