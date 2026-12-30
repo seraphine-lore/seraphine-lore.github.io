@@ -79,7 +79,7 @@ const config = [
       ],
       [
         "Skooch and NickyBoi — 14 November",
-        "Skooch featuring NickyBoi — Can we talk about this? Seraphine"
+        "Skooch featuring NickyBoi — Can We Talk About This? Seraphine"
       ],
       [
         "NickyBoi — 6 January",
@@ -90,10 +90,10 @@ const config = [
   [
     "skooch",
     "Skooch",
-    "Skooch’s Seraphine Lore Misinformation",
-    "Skooch’s Seraphine Misinformation: Selective Evidence and Influencer Amplification",
-    "Examining Skooch’s Seraphine criticism, omitted Riot developer evidence, parasocial marketing arguments and documented amplification of NickyBoi’s narrative.",
-    "Four videos trace the transition from commercial criticism to lore claims, reciprocal recommendations and direct collaboration. The initial marketing video is contextual evidence rather than lore misinformation.",
+    "Skooch — Seraphine Lore Misinformation & Audience Manipulation",
+    "Skooch — Seraphine Lore Misinformation & Audience Manipulation",
+    "Skooch manipulated his audience by omitting Champion Insights. He criticised milking Seraphine for every penny. EIGHT DAYS later he admitted farming views.",
+    "Skooch manipulated his audience by counting K/DA’s artwork whilst omitting Riot’s Runeterra designs. He then promoted NickyBoi’s pre-revision account without explaining a single one of Riot’s SIX changes. Their 14 November collaboration repeated Seraphine lore misinformation & drew ~920,000 views.",
     [
       [
         "Skooch — 12 October",
@@ -109,7 +109,7 @@ const config = [
       ],
       [
         "Skooch and NickyBoi — 14 November",
-        "Can we talk about this? Seraphine"
+        "Can We Talk About This? Seraphine"
       ]
     ]
   ],
@@ -151,17 +151,26 @@ function redditExhibits(video) {
 }
 function creatorEvidence(prefix, video) {
   const evidence = extract(prefix);
+  if (video?.slug === 'skooch-my-final-thoughts-on-seraphine') {
+    return evidence.replace(/^\*\*Champion theme — transcript-confirmed omission:\*\* [^\n]+\n\n/, '');
+  }
   // The creator page and the individual video layout already display theme coverage.
   return video?.slug === 'necrit-they-changed-seraphines-lore-is-it-better'
     ? evidence.replace(/\n\n\*\*The missing champion SONG\.\*\* [^\n]+$/, '')
     : evidence;
 }
+const skoochLinks = {
+  'skooch-the-most-cringe-thing-riot-has-done': '12 October · Parasocial marketing',
+  'skooch-how-seraphine-got-worse': '16 October · Selective evidence & Champion Insights',
+  'skooch-my-final-thoughts-on-seraphine': '6 November · The ELEGY revision',
+  'skooch-can-we-talk-about-this-seraphine': '14 November · Brackern misinformation & negative bandwagon attention farming',
+};
 for(const [slug,name,title,h1,description,lead,sections] of config){
  const featuredImage=videos.find(v=>v.creatorSlugs.includes(slug)&&v.featuredImage)?.featuredImage;
  const frontmatter = {layout:'../layouts/InfluencerLayout.astro',title, h1,description,name,...(featuredImage?{featuredImage}:{})};
  const related=config.filter(x=>x[0]!==slug).map(x=>'- ['+x[1]+'](/seraphine-'+x[0]+'/)').join('\n')+'\n- [Ares (@deicideares) — October 2026 false narrative](/seraphine-deicideares/)';
- const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'[Read the individual video examination](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+[creatorEvidence(prefix, video), redditExhibits(video)].filter(Boolean).join('\n\n'); }).join('\n\n');
- const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+'\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/).\n\n'+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
+ const body=sections.map(([prefix,heading])=>{ const video=videos.find(v=>v.section===prefix); return '## '+heading+'\n\n'+(video?'['+(slug === 'skooch' ? skoochLinks[video.slug] : 'Read the individual video examination')+'](/'+video.slug+'/).\n\n**Champion theme coverage:** '+video.championThemeCoverage.detail+' [Official theme evidence](/seraphine-champion-theme-song/).\n\n':'')+[creatorEvidence(prefix, video), redditExhibits(video)].filter(Boolean).join('\n\n'); }).join('\n\n');
+ const content='---\n'+Object.entries(frontmatter).map(([k,v])=>k+': '+JSON.stringify(v)).join('\n')+'\n---\n\n'+lead+(slug === 'skooch' ? '\n\n[Original lore](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Brackern evidence](/seraphine-helped-brackern-skarner/)\n\n' : '\n\n## Primary-source baseline\n\nRiot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October 2020, establishing empathy, Brackern song and the distinction between inability to rescue trapped souls and indifference. Compare the [original lore](/seraphine-original-lore/), [six biography revisions](/seraphine-lore-changes/) and [Brackern evidence](/seraphine-helped-brackern-skarner/).\n\n')+body+'\n\n[Complete YouTube evidence index](/seraphine-youtube/)\n\n## Related influencer examinations\n\n'+related+'\n\n[Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)\n';
  const page = slug === 'nickyboi'
    ? content.replaceAll('[NickyBoi](/seraphine-nickyboi/)', 'NickyBoi')
        .replaceAll('[Their earlier recommendations](/seraphine-nickyboi/)', 'Their earlier recommendations')
@@ -198,7 +207,7 @@ for(const video of videos) {
       ? rawEvidence.replace(' · [Individual video examination](/' + video.slug + '/)', '')
           .replace('[NickyBoi’s original upload](/' + video.slug + '/)', 'NickyBoi’s original upload')
           .replaceAll('[NickyBoi](/' + video.slug + '/)', 'NickyBoi')
-      : video.slug === 'skooch-my-final-thoughts-on-seraphine'
+      : video.creatorSlugs.includes('skooch')
         ? rawEvidence.replaceAll('[Skooch](/' + video.slug + '/)', 'Skooch')
         : rawEvidence;
   if(video.existing) continue;

@@ -32,7 +32,7 @@ test('subtitles foreground the distinct source findings, quotations and direct f
   for (const [slug, phrases] of Object.entries({
     'seraphine-skooch': ['MILKED HER FOR EVERY SINGLE VIEW', '14 November 2020', 'FOUR VIDEOS'],
     'skooch-how-seraphine-got-worse': ['06:41–06:58', '12 October', 'EMPATHY, SONG'],
-    'skooch-my-final-thoughts-on-seraphine': ['13:38–14:00', 'Eight days', 'SONG'],
+    'skooch-my-final-thoughts-on-seraphine': ['13:38–14:00', 'EIGHT DAYS', 'ZERO of the SIX', 'SONG'],
     'skooch-can-we-talk-about-this-seraphine': ['09:58–10:13', 'Sixteen days', 'ELEGY'],
     'seraphine-necrit': ['NO REAL MOTIVATION', 'TWO of SIX'],
     'necrit-rift-news-seraphine-backlash-ranked-rewards-and-new-skins': ['14:07–14:36', 'NO REAL MOTIVATION'],

@@ -43,6 +43,9 @@ test('solo and guest titles stay distinct and each description fits the project 
   for (const slug of routes) {
     const {title, description} = searchMetadata('/' + slug + '/', '', '');
     assert.ok(title.length > 0 && title.length <= 60, slug);
-    assert.ok(description.includes('Seraphine lore') && description.length <= 160, slug);
+    assert.ok(description.length <= 160, slug);
+    if (slug === guest.slug) assert.match(description, /03:34.*NickyBoi.*Brackern.*born of brackern blood/);
+    else if (slug === 'skooch-my-final-thoughts-on-seraphine') assert.match(description, /13:46.*NickyBoi.*ALL SIX.*Seraphine.*SUNG an ELEGY/);
+    else assert.ok(description.includes('Seraphine lore'), slug);
   }
 });

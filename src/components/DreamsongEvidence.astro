@@ -53,7 +53,7 @@ if (!revisions.table || !interconnected.table) throw new Error('Missing biograph
   <h4>{woman.heading}</h4>
   {woman.paragraphs?.map((paragraph) => <p set:html={paragraph} />)}
   <p><a href="/skarner-dreamsong/">Full Dreamsong analysis and historical sources</a></p>
-  <p>The 29 October 2020 biography revision is distinguished from the original release material.</p>
+  <p>Riot published Seraphine’s biography on 13 October 2020 &amp; revised SIX passages on 29 October.</p>
   <p><a href="https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/">Dreamsong (2016)</a> · <a href="https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html">2016 narrative Q&amp;A</a> · <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">Champion Insights (12 October 2020)</a> · <a href="https://wiki.leagueoflegends.com/en-us/Seraphine/History">Original voice-over history</a> · <a href="/seraphine-lore-changes/">Six biography revisions</a></p>
   <p><a href="/seraphine-helped-brackern-skarner/">Read the full Brackern advocacy evidence</a> · <a href="/seraphine-skarner-brackern-retcon/">Skarner — the original narrative and subsequent retcon</a></p>
 
@@ -64,7 +64,7 @@ if (!revisions.table || !interconnected.table) throw new Error('Missing biograph
   <p><a href="/skarner-biography/">Original Skarner biography — The Crystal Vanguard</a></p>
   <h3>3. Champion Insights: Seraphine — 12 October 2020</h3>
   {insights.paragraphs?.map((paragraph) => <p set:html={paragraph} />)}
-  <p>Riot’s own developer article establishes that her ability to perceive the songs of others is founded on empathy, not personal gain. Its explanation distinguishes the inability to rescue trapped souls from indifference to them.</p>
+  <p>Seraphine’s EMPATHY lets her HEAR the songs of others.</p>
   <p><a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">Read Riot’s original Champion Insights, especially Sing Your Soul’s Song</a></p>
   <h3>4. Original Seraphine biography and voice-over — October 2020</h3>
   <p>The original biography, published 13 October, establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q> The crystal had already communicated a warning about what HATRED LEFT UNCHECKED could accomplish.</p>
@@ -83,7 +83,7 @@ if (!revisions.table || !interconnected.table) throw new Error('Missing biograph
       <tbody>{revisions.table.rows.map((row) => <tr>{row.map((value, index) => index === 0 ? <th scope="row">{value}</th> : <td>{value}</td>)}</tr>)}</tbody>
     </table>
   </div>
-  <p>The three interconnected revisions #3, #5 and #6 are especially important:</p>
+  <h4>Revisions #3, #5 &amp; #6 — the ELEGY, the crystal’s VOICE &amp; who deserves to be heard</h4>
   <div class="table-scroll" role="region" tabindex="0" aria-label="Three interconnected revisions">
     <table class="evidence-table">
       <thead><tr>{interconnected.table.headers.map((header) => <th scope="col">{header}</th>)}</tr></thead>
@@ -94,7 +94,7 @@ if (!revisions.table || !interconnected.table) throw new Error('Missing biograph
   <h3>7. Standing Room Only — 29 October 2020</h3>
   <p>Daniel Couts’s official colour story depicts stage fright, self-doubt and Seraphine’s empathy for Schala and Roland. Her concert provides a temporary shared experience, not a complete solution to Piltover and Zaun’s problems.</p>
   <blockquote><p>I don’t need to solve everything. I’m not here for that. Neither are they, and that’s okay.</p></blockquote>
-  <p>She remains unable to clearly comprehend the crystal but resolves to continue listening. The story supplies evidence of personal struggle, a bounded objective, altruistic motivation and continued concern. Necrit narrated several of these elements on 4 November but discounted their significance in his conclusion; his coverage must not be classified as total omission.</p>
+  <p>Seraphine keeps listening even as she struggles to understand the crystal’s VOICE. On 4 November, Necrit described her stage fright &amp; concern for others, then discounted those struggles in his conclusion.</p>
   <h4>{reciprocal.heading}</h4>
   {reciprocal.paragraphs?.map((paragraph) => <p set:html={paragraph} />)}
   <p><a href="/seraphine-standing-room-only/">Dedicated Standing Room Only analysis</a></p>

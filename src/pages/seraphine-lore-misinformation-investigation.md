@@ -416,21 +416,39 @@ What had Riot published by the date of each video? Which passages did the creato
 
 #### Skooch — 12 October 2020: The Most CRINGE Thing Riot Has Done
 
-[Skooch](/skooch-the-most-cringe-thing-riot-has-done/)’s first video (YouTube ID RpGE6CNkRQE) covered Seraphine’s fictional social media account, parasocial relationships, posts about insecurity, the Ultimate launch skin & K/DA. He barely discussed her Runeterra biography, Skarner or the Brackern.
+[Skooch](/skooch-the-most-cringe-thing-riot-has-done/)’s first video (YouTube ID RpGE6CNkRQE) covered Seraphine’s fictional social media account, parasocial relationships, posts about insecurity, the Ultimate launch skin & K/DA. Riot published her Runeterra biography the following day, 13 October.
 
-[Skooch](/skooch-the-most-cringe-thing-riot-has-done/) describes the marketing as “one of the creepiest and cringe-worthy things that Riot has ever done”, and argues that the fictional account's interaction with followers builds a parasocial connection that Riot can subsequently monetise. He nevertheless acknowledges that the people working on Seraphine's account, music and lore may genuinely care about the character, and that the creative design team may not have intended to appear manipulative, money-hungry or predatory. He also explicitly tells viewers that disagreement about Seraphine need not result in hostility towards one another.
+Skooch called the campaign “one of the creepiest and cringe-worthy things that Riot has ever done”. He argued that Riot could monetise the attachment fans developed through exchanges with Seraphine’s account. He acknowledged that the artists, writers & musicians could genuinely care about her, that the design team might never have intended to manipulate fans & that viewers could disagree without turning on one another.
 
-The video itself uses audience-engagement techniques, including repeated promotion of his Twitter account, a subscription appeal and expressions of affection towards viewers. These techniques provide context for his criticism of parasocial marketing.
+He repeatedly promoted his Twitter account, asked viewers to subscribe & told them how much he cared about them.
 
-**Significance to the investigation:** This video is contextual evidence of pre-existing negative framing, not an example of Brackern lore misinformation. Four days later, [Skooch](/skooch-the-most-cringe-thing-riot-has-done/) extends his criticism into Runeterra characterisation through a comparison that omits Riot's contemporaneous developer article. His 6 November follow-up then documents amplification of [NickyBoi](/seraphine-nickyboi/)'s commentary. The distinction between commercial criticism and the subsequent selective presentation of lore evidence is central to the chronology.
+Riot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on 12 October. **FOUR DAYS later**, [Skooch manipulated his audience](/skooch-how-seraphine-got-worse/) by counting K/DA’s artwork whilst omitting Riot’s own Runeterra stage designs. On [6 November](/skooch-my-final-thoughts-on-seraphine/) he promoted [NickyBoi’s 24 October video](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/). By [14 November](/skooch-can-we-talk-about-this-seraphine/) he was calling the controversy “the FREEST CONTENT”.
 
 #### Skooch — 16 October 2020: How Seraphine got WORSE
 
-In his Seraphine commentary (YouTube video ID: mtDognO_CPM; approximately 02:00), [Skooch](/skooch-how-seraphine-got-worse/) reads sections of the original biography and criticises the use of a Brackern crystal to power her performance stage (\~02:00–05:00). He then scrolls through extensive K/DA promotional material (\~05:13–06:40) before contrasting it with the much shorter Runeterra biography (\~06:41–06:58), arguing that the in-universe character appeared to be an afterthought. Comparison at approximately 06:41 (YouTube video ID: mtDognO_CPM).
+At **~02:00–05:00**, [Skooch](/skooch-how-seraphine-got-worse/) reads Seraphine’s original biography (YouTube ID `mtDognO_CPM`). He quotes “born of brackern blood” & at **03:48–04:14** describes how the stage lets her HEAR others. At **04:39–04:43** he mocks the idea of repurposing Skarner’s relative to power the stage.
 
-That comparison omits Riot's [*Champion Insights: Seraphine*](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published four days earlier on the same official League of Legends website as the biography. In the article, Rayla Heide identifies deep empathy as Seraphine's defining trait; Daniel Couts explains the Brackern souls within hextech crystals, the importance of song to the Brackern and its continuation from their crystals, and Seraphine's connection to a particular crystal that helps her manage overwhelming emotional hearing. Riot expressly distinguishes her inability to save trapped souls from indifference towards them, and explains that she transforms the emotions she hears into music to connect with and uplift others. The article also explains the Piltover/Zaun setting and floating-stage design. Thus the short biography was not the complete published record of Runeterra development. [Skooch](/skooch-how-seraphine-got-worse/)'s comparison could substantiate a disparity in promotional volume, but not the implied absence of this contemporaneous design and narrative work.
+##### What did Skarner want humanity to HEAR?
 
-**Plausible deniability — selective primary-source comparison:** Four days had elapsed since Riot published *Champion Insights: Seraphine*, and three days since the original biography. [Skooch](/skooch-how-seraphine-got-worse/) had already published a substantial examination of Seraphine's commercialisation on 12 October. His 16 October comparison of official K/DA promotional material with the Runeterra biography excludes an entire official developer article detailing her Runeterra characterisation, motivations, magical abilities and relationship with the Brackern. The omission is particularly material because the quantity and substance of Riot's published material form the basis of his argument. **SELECTIVE PRESENTATION OF PRIMARY-SOURCE EVIDENCE.** [Skooch](/skooch-how-seraphine-got-worse/) compared Riot's extensive K/DA promotional material with the Runeterra biography whilst omitting an ENTIRE official developer article published FOUR DAYS earlier. The omission is documented, not hypothetical.
+Rayla Heide wrote [DreamSONG](/skarner-dreamsong/) **FOUR YEARS earlier**.
+
+> I SING for my dead kin, so they know what they stole.
+
+> The softskins do not SING back. They do not seem to HEAR me...
+
+In [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published **FOUR DAYS earlier** on 12 October, Heide identified EMPATHY as Seraphine’s defining trait. Daniel Couts explained that Seraphine was the first person to HEAR the Brackern’s SONG. The crystal helped her cope with hearing other people’s emotions. She cared about the souls trapped in the crystals even though she could not rescue them.
+
+Skooch cited neither source in his spoken commentary.
+
+##### Selective evidence — where did Skooch count Riot’s Runeterra artwork?
+
+At **05:13** Skooch shows the League material. At **05:21** he switches to K/DA. At **05:39–05:50** he counts what Riot published:
+
+> These are drawings. These are covers. This is lore. This is stories. This is everything.
+
+At **06:41–06:58** he contrasts that material with the biography & questions whether Runeterra Seraphine was an afterthought.
+
+Skooch manipulated his audience by counting artwork, music, lore & promotional material for K/DA whilst counting only the biography for Runeterra. On the same League of Legends website, *Champion Insights* showed Anna “Newmilky” Nikonova’s stage designs & explained how Seraphine’s design reflected Piltover & Zaun.
 
 #### NickyBoi — 24 October 2020: selective use of Riot's own development article
 
@@ -492,34 +510,49 @@ In <a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">
 
 **Champion theme — transcript-confirmed omission:** The saved transcript (323 lines, 00:00–24:15) contains no reference to the official Runeterra champion theme. It discusses K/DA and Runeterra characterisation at approximately 04:31–04:49, recommends [NickyBoi](/seraphine-nickyboi/) at 13:38–14:00 and discusses covers and MORE at 17:54–20:13. [Official champion theme evidence](/seraphine-champion-theme-song/).
 
-**05:04–05:30** — [Skooch](/skooch-my-final-thoughts-on-seraphine/) says he does not believe the people who worked on Seraphine had bad intentions. His criticism concerns Riot’s commercialisation.
+At **03:28–03:33**, [Skooch](/skooch-my-final-thoughts-on-seraphine/) acknowledges a change to the lore with “whatever the fuck they retconned by now”.
 
-**13:38–14:00** — On 6 November 2020, he recommends [NickyBoi’s 24 October video](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/), says he will link it & goes on to discuss NickyBoi’s argument about China. [NickyBoi](/seraphine-nickyboi/) had recommended Skooch at 15:09–15:16.
+At **05:04–05:30** he defends the creative team’s intentions. At **09:33–09:40** he imagines someone at Riot deciding to “milk this for every single fucking penny it’s worth”.
 
-Riot’s [original Seraphine lore](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) had been public for 25 days. It had been 21 days since Skooch’s previous lore comparison & **eight days** since Riot’s clarification & [six biography revisions](/seraphine-lore-changes/).
+At **13:38–14:00**, Skooch discusses [NickyBoi’s 24 October video](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) & its argument about China. At **13:46** he recommends it to his audience. [NickyBoi](/seraphine-nickyboi/) had recommended Skooch at **15:09–15:16** on 24 October.
 
-The crystal that “had spoken” now “had SUNG an ELEGY” (#3). Seraphine hoped to HEAR it again (#5). Everyone deserved to be heard (#6). Skooch recommended the pre-revision video without explaining those changes or Riot’s account of her inability to rescue the Brackern.
+##### How many of Riot’s SIX biography revisions did Skooch explain?
 
-#### Skooch and NickyBoi — 14 November 2020: Can we talk about this? Seraphine
+**ZERO.** Riot published [Jeevun Sidhu’s clarification](https://twitter.com/JeevunSidhu/status/1321936795597066241) & [the SIX changes](/seraphine-lore-changes/) on 29 October, **EIGHT DAYS** before this video.
 
-**14 November 2020 · [Skooch](/seraphine-skooch/) featuring [NickyBoi](/nickyboi/) · ~920,000 views** · YouTube ID `b5swQg-G_PI` · Timestamped transcript
+| Revision | What Riot changed | Explained by Skooch? |
+| --- | --- | --- |
+| 1 | Seraphine struggles to HEAR & understand the crystal’s VOICE. | No |
+| 2 | The VOICE rarely speaks clearly. | No |
+| 3 | The crystal that “had spoken” now “had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish”. | No |
+| 4 | Seraphine & her parents give the crystal a new home in the stage. The earlier wording described repurposing it. | No |
+| 5 | Seraphine hopes to HEAR the crystal’s VOICE again. | No |
+| 6 | Everyone deserves to be heard. | No |
 
-**01:23–01:49** — Skooch introduces [NickyBoi](/seraphine-nickyboi/) as his guest to explain Seraphine’s lore. Thirty-three days had passed since Riot published [Seraphine’s original lore](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), 31 since the biography & sixteen since the revisions and developer clarification.
+Riot had published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) 25 days earlier. Skooch had omitted it from [his comparison](/skooch-how-seraphine-got-worse/) 21 days earlier. In [DreamSONG](/skarner-dreamsong/), published **FOUR YEARS** earlier, humans failed to HEAR Skarner’s SONG for the dead. Riot explained that Seraphine could HEAR the Brackern & cared about their suffering but lacked the power to free them.
 
-##### What did NickyBoi tell Skooch’s viewers?
+Skooch manipulated his audience by directing viewers to a critique recorded before the revisions. He acknowledged the retcon, then left out every change that would have let viewers judge NickyBoi’s claims against the revised biography.
+
+#### Skooch and NickyBoi — 14 November 2020: Can We Talk About This? Seraphine
+
+**14 November 2020 · [Skooch](/skooch/) featuring [NickyBoi](/nickyboi/) · ~920,000 views** · YouTube ID `b5swQg-G_PI` · Timestamped transcript
+
+At **01:23–01:49**, Skooch introduces [NickyBoi](/seraphine-nickyboi/) to explain Seraphine’s lore. Riot had published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) 33 days earlier, her biography 32 days earlier & [the SIX revisions](/seraphine-lore-changes/) 16 days earlier.
+
+##### What did NickyBoi & Skooch tell viewers?
 
 | Timecode | Claim or framing | Primary-source comparison |
 | --- | --- | --- |
-| 01:51–02:04 | [NickyBoi](/seraphine-nickyboi/) says Seraphine grew up in Zaun and her family moved to Piltover because of her hearing. | The biography identifies her as born in Piltover to Zaunite parents; her hearing difficulties arose during childhood. |
-| 02:10–02:17 | The crystal's voice is described as crying out for help. | The revised biography establishes communication that is difficult to hear and comprehend, including an elegy, rather than an explicit intelligible request for liberation. |
-| 02:53–03:14 | Seraphine knows the crystals contain conscious souls in pain but chooses a hoverboard and pop stardom instead of freeing them. | Riot's 29 October clarification distinguishes her knowledge from the audience's; Champion Insights explicitly distinguishes inability to save trapped souls from indifference. |
-| 03:34–03:49 | Riot removed the Brackern aspect entirely; [NickyBoi](/seraphine-nickyboi/) acknowledges the reduced clarity of the voice but questions whether the original portrayal was a writing mistake. | Revisions #3, #5 and #6 retain the elegy, the hope of hearing the crystal's voice and the inclusive objective of giving everyone a voice. The Brackern relationship was not removed entirely. |
-| 03:50–04:02 | [NickyBoi](/seraphine-nickyboi/) presents the elegy voice line and insists she could free the souls instead. | Mourning is an action, and “All I can do” expresses a limitation. No means of liberation available to Seraphine is established. Riot's developer article had already addressed this distinction. |
-| 08:28–08:48 | [Skooch](/seraphine-skooch/) repeats the stage exploitation framing, specifically invoking Skarner's dead mother. | Champion Insights establishes souls including Skarner's family, but does not establish that the particular stage crystal contains his mother. Its explanation of Seraphine's connection and inability to rescue is omitted. |
+| 01:51–02:04 | [NickyBoi](/seraphine-nickyboi/) says Seraphine grew up in Zaun & her family moved to Piltover because of her hearing. | Seraphine was born in Piltover to Zaunite parents. Her hearing difficulties began during childhood. |
+| 02:10–02:17 | NickyBoi describes the crystal’s VOICE crying out for help. | The biography describes a VOICE that rarely spoke clearly. It records an ELEGY, with no request for release. |
+| 02:53–03:14 | NickyBoi says Seraphine knew the souls were suffering & chose a hoverboard and pop stardom over freeing them. | [Jeevun Sidhu’s clarification](https://twitter.com/JeevunSidhu/status/1321936795597066241) on 29 October distinguished what players knew from what Seraphine knew. *Champion Insights* had already explained that she cared about the souls but could not save them. |
+| 03:34–03:49 | NickyBoi claims Riot removed the Brackern entirely. | Why did the revised biography still say [“born of brackern blood”](https://www.reddit.com/r/loreofruneterra/comments/jkif9a/)? |
+| 03:50–04:02 | NickyBoi plays the ELEGY line & insists Seraphine could free the souls instead. | Seraphine explicitly limits her power to “SING THEIR ELEGY”. |
+| 08:28–08:48 | [Skooch](/skooch/) invokes Skarner’s dead mother when describing the soul powering Seraphine’s stage. | Daniel Couts wrote “Skarner’s family” about the souls in hextech crystals. Where did Riot identify the soul in her particular crystal as his mother? |
 
-##### Removed entirely?
+##### Who SINGS the ELEGY?
 
-At **03:34–03:49**, NickyBoi discusses the revised biography. He recognises that the crystal’s VOICE is less clear, yet claims Riot removed the Brackern aspect entirely.
+At **03:34–03:49** NickyBoi acknowledges that the crystal’s VOICE became harder to understand & questions whether Riot made a writing mistake. He manipulated Skooch’s audience by claiming the Brackern had disappeared from the story whilst omitting what the crystal actually sang.
 
 [Revision #3, 29 October 2020](/seraphine-lore-changes/)
 
@@ -531,19 +564,27 @@ At **03:50–03:56**, NickyBoi himself presents [Seraphine’s original VOICE li
 
 ##### Could Seraphine have freed the Brackern?
 
-At **03:50–04:02**, NickyBoi treats liberation as an available alternative. **Where exactly did Riot give her that power?** The crystal SINGS its ELEGY in the biography. Seraphine mourns the Brackern in her VOICE line. She still hopes to HEAR the crystal (#5) & wants everyone to have a VOICE (#6).
+In [DreamSONG](/skarner-dreamsong/), Skarner SINGS for his dead kin so humanity will understand what it stole. The humans fail to HEAR him. In [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), Couts identifies Seraphine as the first person who could HEAR the Brackern in the crystals.
 
-NickyBoi had already shown the designs from *Champion Insights* in [his own upload](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) 21 days earlier. Riot explained her inability to rescue the souls on 12 October & clarified the limits of her knowledge on 29 October. His account of her supposed choice omits both explanations.
+The crystal SINGS the warning about hatred in the biography. Seraphine’s VOICE line explains how she helped the Brackern by offering to SING THEIR ELEGY. She still hopes to HEAR the crystal’s VOICE (revision #5) & believes everyone deserves to be heard (#6).
 
-##### Skooch’s own words on farming views
+NickyBoi’s argument at **03:50–04:02** depends on Seraphine being able to free them. **Where exactly did Riot give her that power?**
 
-At **09:58–10:13**, Skooch calls the controversy “the FREEST CONTENT”.
+NickyBoi had shown Riot’s designs from *Champion Insights* at **10:07** in [his own video](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) 21 days earlier. His account of Seraphine’s supposed choice omitted both Riot’s explanation of her inability to rescue the souls on 12 October & [Jeevun Sidhu’s clarification](https://twitter.com/JeevunSidhu/status/1321936795597066241) on 29 October.
+
+##### Negative bandwagon attention farming
+
+On [6 November](/skooch-my-final-thoughts-on-seraphine/) at **09:33–09:40**, Skooch imagined someone at Riot deciding to “milk this for every single fucking penny it’s worth”.
+
+**EIGHT DAYS later**, at **09:58–10:13**, Skooch calls the controversy “the FREEST CONTENT”.
 
 > I know that I have MILKED HER FOR EVERY SINGLE VIEW I can
 
-Skooch criticised Riot for exploiting Seraphine commercially. Here he acknowledges exploiting the coverage for views.
+At **10:13** Skooch immediately promotes NickyBoi again. At **10:13–10:39 & 10:54–11:23** he calls his guest’s video probably the best Seraphine video he has seen, directs viewers to the description & end screen and encourages them to subscribe. [Their earlier recommendations](/seraphine-nickyboi/) came on 24 October & 6 November. Skooch manipulated his audience by endorsing the pre-revision video again after his guest had misrepresented the revised biography.
 
-At **10:13–10:39 & 10:54–11:23**, Skooch describes his guest’s video as probably the best Seraphine video he has seen. He directs viewers to it in the description & end screen and encourages subscriptions to NickyBoi’s channel. [Their earlier recommendations](/seraphine-nickyboi/) came on 24 October & 6 November.
+A fictional teenage girl was accused of exploiting suffering for personal fame whilst the controversy itself was exploited for views.
+
+**To power whose career, exactly?**
 
 #### NickyBoi — 6 January 2022: looking back at the hostility
 

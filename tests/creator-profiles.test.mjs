@@ -29,6 +29,12 @@ test('seven influencer profiles retain discoverable evidence links and specific 
       assert.deepEqual(meta, { title, description: desc });
       assert.match(page, /07:30:33 GMT/);
       assert.match(page, /LEAVE HER PLAYERS ALONE/);
+    } else if (slug === 'skooch') {
+      assert.equal(title, 'Skooch — Seraphine Lore Misinformation & Attention Farming');
+      assert.ok(page.includes('h1: "' + title + '"'));
+      assert.equal(meta.title, title);
+      assert.match(desc, /14 November 2020.*MILKED HER FOR EVERY SINGLE VIEW/);
+      assert.match(meta.description, /DreamSONG.*FOUR YEARS.*Champion Insights/);
     } else if (slug === 'necrit') {
       assert.equal(title, 'Necrit — How Reliable Is the League of Legends Lore Master?');
       assert.match(page, /^h1: "Necrit — How Reliable Is the “Master of Lore”\?"$/m);
@@ -39,7 +45,6 @@ test('seven influencer profiles retain discoverable evidence links and specific 
     } else {
       assert.match(title, /\binfluencer\b/i, slug);
       if (slug === 'proguides') assert.match(desc, /Champion Insights.*08:01–08:17.*12:41–13:14/);
-      else if (slug === 'skooch') assert.match(desc, /14 November 2020.*MILKED HER FOR EVERY SINGLE VIEW/);
       else assert.match(desc, /\binfluencer\b/i, slug);
       if (slug === 'deicideares') {
         assert.match(page, /^h1: "Ares \(@deicideares\) — .+ views for the claim, .+ for the offer of sources"$/m, slug);
