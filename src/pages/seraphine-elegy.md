@@ -51,7 +51,7 @@ The [official champion theme](/seraphine-champion-theme-song/) supplies further 
 
 ## Why the warning about hatred is central
 
-The crystal’s ELEGY warns Seraphine about HATRED LEFT UNCHECKED. The project’s name nightmareELEGY draws on the contrast between that warning and the hostility directed at Seraphine and real players.
+The crystal’s ELEGY warns Seraphine about HATRED LEFT UNCHECKED. That warning also applies to the hostility directed at Seraphine and real players.
 
 Legitimate criticism of writing remains distinct from hostile conduct towards players. See [criticism versus hatred](/seraphine-criticism-vs-hatred/) and the [player harassment register](/seraphine-player-harassment/) for the separate evidence concerning real people.
 

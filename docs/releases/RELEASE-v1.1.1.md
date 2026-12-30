@@ -27,4 +27,4 @@ Major feature development is complete. Sitemap processing, indexing, technical S
 
 **TRUTH >>>>>> ENGAGEMENT through FAKE NEWS, CLICKBAIT, HATE BANDWAGON FARMING & PARASOCIAL EXPLOITATION.**
 
-#JusticeForSeraphine · #JusticeForSkarner · #JusticeForSkarnerPhine · #operation-nightmareELEGY
+#JusticeForSeraphine · #JusticeForSkarner

@@ -266,6 +266,32 @@
       "timeBasis": "Screenshot filename, time zone unspecified.",
       "format": "WebP",
       "observation": "The post, artwork and visible comment threads in r/leagueoflegends."
+    },
+    {
+      "path": "public/OSINT/community-culture/2026-12-29-mrtalkingtree-jojoofthestorm-seraphine-reddit-chat-and-block.webp",
+      "originalFilename": "image(6).webp",
+      "sourceUrl": "https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/",
+      "sha256": "0071e8ee58ed3b0798c76bf211dc96ccfe21e2e9bb296dac295bb2af25d5acd5",
+      "sourceSha256": "0071e8ee58ed3b0798c76bf211dc96ccfe21e2e9bb296dac295bb2af25d5acd5",
+      "bytes": 132382,
+      "width": 1956,
+      "height": 1363,
+      "publicationStatus": "Supplied WebP preserved without alteration",
+      "filename": "2026-12-29-mrtalkingtree-jojoofthestorm-seraphine-reddit-chat-and-block.webp",
+      "subreddit": "r/leagueoflegends",
+      "title": "Seraphine is so pretty, which inspired me to design a new skin.",
+      "type": "reddit-chat-and-blocked-account-view",
+      "captureDate": "2026-12-29",
+      "deviceTime": "22:58",
+      "timeBasis": "Desktop clock on 29 December 2026. Reddit Chat displays 2:12 AM. Time zone unspecified.",
+      "format": "WebP",
+      "observedEngagement": {
+        "displayedNetScore": "29K",
+        "comments": 915,
+        "archived": true
+      },
+      "observation": "The author field reads [deleted]. The title and comments remain visible, but the artwork is absent. The chat with JoJoOfTheStorm shows the post URL and the first four questions asked. No reply is visible in this capture.",
+      "earlierCapture": "public/OSINT/community-culture/2026-12-29-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.webp"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Google AI / Gemini — source framing, correction and feedback, 12 December 2026
 
-**#nightmareELEGY · OSINT evidence record**
+**OSINT evidence record**
 
 - Source: ten original screenshots and [shared Google AI conversation](https://share.google/aimode/XuQYP7dJMGH6Ao4uM).
 - Record date: 12 December 2026 (submission date). Device displays 14:08–14:12; timezone not visible. The question is timestamped 14:06 and the follow-up question 14:08.

@@ -1,5 +1,6 @@
 ---
 layout: ../layouts/ReportLayout.astro
+mrTalkingTreeReply: "summary"
 title: "Seraphine is so pretty — Nearly 30K and the normalisation of graphic hostility"
 h1: "Seraphine is so pretty, which inspired me to design a new skin."
 description: "An evidence-led examination of the June 2021 Seraphine horror artwork, its Reddit reception and its cultural reuse in November 2026."

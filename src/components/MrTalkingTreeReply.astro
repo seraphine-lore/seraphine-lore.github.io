@@ -1,0 +1,68 @@
+---
+interface Props {
+  mode: 'full' | 'summary';
+  heading: { slug: string; label: string };
+}
+
+const { mode, heading } = Astro.props;
+const capture = '/OSINT/community-culture/2026-12-29-mrtalkingtree-jojoofthestorm-seraphine-reddit-chat-and-block.webp';
+---
+<section class="right-of-reply" aria-labelledby={heading.slug}>
+  <h2 id={heading.slug}>{heading.label}</h2>
+  <p>MrTalkingTree was given the right of reply. On <strong>29 December 2026 at 02:12</strong>, the investigator sent u/JoJoOfTheStorm a link to his <a href="https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/">original Reddit post</a> via Reddit Chat.</p>
+  <p>The questions covered ignorance of Skarner’s DreamSONG and Seraphine’s original lore, unconscious bias towards women &amp; how the post helped MrTalkingTree attract clients.</p>
+  <p>The screenshot shows the <strong>first four questions</strong>.</p>
+  {mode === 'full' && (
+    <blockquote>
+      <p>Do you think your artwork of a custom Skarner skin would work if the champion was male or does it only work as per girly feminine character?</p>
+      <p>Do you think the upvotes would be significantly impacted based on gender?</p>
+      <p>What is your IQ/GPA etc?</p>
+      <p>How do you typically assess the credibility of information presented by influencers?</p>
+    </blockquote>
+  )}
+  <p><strong>MrTalkingTree failed to answer any of the questions &amp; blocked the investigator.</strong></p>
+  <p>At <strong>22:58</strong>, Reddit showed <code>[deleted]</code> in place of his username on the investigator’s account. The title, the <strong>29K score</strong>, the <strong>915 comments</strong> &amp; replies such as “This is why Lee sin is blind” remained visible. Reddit hid the artwork.</p>
+  <p><strong>The post was NOT deleted.</strong> The <a href="https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/">public view</a> still showed u/JoJoOfTheStorm’s name &amp; the <a href="/OSINT/community-culture/2026-12-29-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.webp">artwork captured earlier that day</a>.</p>
+  <figure>
+    <a href={capture}><img src={capture} width="1956" height="1363" alt="Reddit shows [deleted] above the archived Seraphine post, a 29K score and 915 comments. The chat with JoJoOfTheStorm shows the first four questions." loading="lazy" decoding="async" /></a>
+    <figcaption>29 December 2026 · 22:58 · View from the blocked account. The chat shows the 02:12 message. No reply is visible.</figcaption>
+  </figure>
+  {mode === 'full' ? (
+    <>
+      <p><strong>MrTalkingTree’s failure to answer the questions, coupled with his choice of Seraphine for this misleading artwork, implies his ignorance of <a href="/skarner-dreamsong/">Skarner’s DreamSONG (2016)</a>.</strong></p>
+      <p>This misleading artwork reached a <a href="/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png">Reddit score of 29.2K</a>. Its popularity &amp; the replies show just how badly misinformation had distorted Seraphine’s role in Skarner’s story. The hatred was directed at the very human who offered to let Skarner <a href="/seraphine-voice-lines/">HEAR his people’s SONG again</a>.</p>
+      <blockquote>
+        <p>If Skarner community doesn't receive love from Riot, I'll do it.</p>
+        <p>— <a href="https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/">MrTalkingTree, June 2021</a>.</p>
+      </blockquote>
+      <p>Taken alongside his artwork, MrTalkingTree’s statement follows the demonstrably FALSE narrative that Seraphine harmed the Brackern and deserved punishment for their suffering.</p>
+      <p><strong>The irony becomes considerably worse when examining who actually wrote Skarner’s original lore.</strong></p>
+      <p>Rayla “Jellbug” Heide, the SAME narrative writer who <a href="https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html">wrote Skarner’s DreamSONG in 2016</a>, subsequently <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">helped develop Seraphine’s original characterisation in 2020</a>.</p>
+      <p><a href="https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html">Skarner’s DreamSONG</a> concludes with him deliberately sparing a human woman because</p>
+      <blockquote>
+        <p>…she has HEARD my DreamSONG, and she has no choice but to SING.</p>
+      </blockquote>
+      <p>Four years later, that SAME writer explicitly explained <a href="/seraphine-champion-insights/">Seraphine’s defining characteristic</a>.</p>
+      <blockquote>
+        <p>I really wanted Seraphine to be deeply empathetic.</p>
+      </blockquote>
+      <p>Seraphine could <a href="/seraphine-helped-brackern-skarner/">HEAR the Brackern</a>, empathised with their suffering &amp; <a href="/seraphine-voice-lines/">SANG THEIR ELEGY</a>.</p>
+      <h3 id="where-was-clan-ferros">Where was Clan Ferros?</h3>
+      <p>If MrTalkingTree’s declaration of “love” for Skarner’s community was sincere, why didn’t he design a skin depicting Skarner exacting revenge against <strong><a href="/clan-ferros-genocide/">CLAN FERROS</a></strong>, the family that amassed its fortune through the harvesting of Brackern crystals generations before Seraphine was even born?</p>
+      <p>Riot’s <a href="https://universe.leagueoflegends.com/en_US/story/champion/camille/">original Camille biography</a> explicitly documents their involvement in that exploitation, including their use of espionage, intimidation &amp; murder to maintain their monopoly.</p>
+      <p>Yet MrTalkingTree chose to depict the mutilation of a fictional teenage girl who mourned the victims of the <a href="/seraphine-genocide/">Brackern genocide</a>.</p>
+      <p>His audience responded with <strong>“Justice for Skarner!”</strong> &amp; <strong>“Retribution”</strong>.</p>
+      <p><strong>Clan Ferros harvested their crystals. Seraphine SANG THEIR ELEGY.</strong></p>
+      <p><strong>Which one did MrTalkingTree choose to punish?</strong></p>
+      <p>That is the satirical irony of “Justice for Skarner”.</p>
+    </>
+  ) : (
+    <p><a href={`/mrtalkingtree/#${heading.slug}`}>Read the questions put to MrTalkingTree &amp; the comparison with Skarner’s DreamSONG</a></p>
+  )}
+</section>
+
+<style>
+  .right-of-reply figure { margin: 1.5rem 0; }
+  .right-of-reply img { display: block; width: 100%; height: auto; }
+  .right-of-reply figcaption { margin-top: .5rem; }
+</style>

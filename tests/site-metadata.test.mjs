@@ -11,7 +11,7 @@ test('all document layouts use concise browser and social titles without the ope
     .filter(([, source]) => /<title>/.test(source));
   assert.equal(documentLayouts.length, 11);
   for (const [name, source] of documentLayouts) {
-    assert.doesNotMatch(source, /const siteTitle = [^\n]*#operation-nightmareELEGY/, name);
+    assert.doesNotMatch(source, /const siteTitle = [^\n]*#operation[-_]\w+/i, name);
     if (name === 'SiteLayout.astro') assert.ok(source.includes('searchMetadata(Astro.url.pathname, title, sourceDescription)'), name);
     else assert.ok(source.includes('searchMetadata(Astro.url.pathname, `${title} | SERAPHINE LORE`, sourceDescription)'), name);
     assert.ok(source.includes('<title>{siteTitle}</title>'), name);
@@ -33,7 +33,7 @@ test('homepage search metadata presents the original lore and safeguarding evide
   assert.ok(meta.description.startsWith(lead));
   assert.ok(readFileSync(new URL('../src/pages/index.astro', import.meta.url), 'utf8').includes('<p class="hero-deck">' + lead));
   assert.match(meta.description, /real-player harassment/);
-  assert.doesNotMatch(meta.title + meta.description, /#operation-nightmareELEGY/);
+  assert.doesNotMatch(meta.title + meta.description, /#operation[-_]\w+/i);
 });
 
 test('English influencer routes use distinct source-specific search metadata', () => {
@@ -48,7 +48,7 @@ test('English influencer routes use distinct source-specific search metadata', (
     assert.notEqual(meta.title, 'Old title', slug);
     assert.ok(meta.description.trim().length > 0 && meta.description.length <= 200, slug);
     assert.notEqual(meta.description, 'Old description', slug);
-    assert.doesNotMatch(meta.title, /#operation-nightmareELEGY/, slug);
+    assert.doesNotMatch(meta.title, /#operation[-_]\w+/i, slug);
     assert.ok(!titles.has(meta.title), slug);
     assert.ok(!descriptions.has(meta.description), slug);
     titles.add(meta.title);

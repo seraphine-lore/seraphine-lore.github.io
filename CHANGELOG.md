@@ -285,10 +285,10 @@ Consolidated website and research change history, grouped by UTC commit date. Re
 
 - Synchronise package and lockfile versions to 1.8.0; publish after successful Pages deployment.
 
-## v1.7.1 — NightmareELEGY: narrative context and build history (19 December 2026, UTC+8)
+## v1.7.1 — Narrative context and build history (19 December 2026, UTC+8)
 
 - Reorder the README opening so readers unfamiliar with League of Legends first understand Runeterra, K/DA, @seradotwav, Skarner, the Brackern and Hextech. Establish the dated 2016 DreamSONG and Clan Ferros sources before Champion Insights (12 October 2020), original voice-over, the October biography revisions and developer clarifications.
-- Explicitly connect Rayla Heide's work on both champions, Seraphine's role in giving the Brackern a voice, and the warning about hatred left unchecked. Move the #JusticeForSkarner meta-satire after the supporting exhibits and introduce the CTO's DreamSONG → NightmareELEGY conclusion. Preserve testimony, evidence tables, screenshot paths, recorded engagement, source links and the distinction between original canon and project meta-satire.
+- Explicitly connect Rayla Heide's work on both champions, Seraphine's role in giving the Brackern a voice, and the warning about hatred left unchecked. Move the #JusticeForSkarner meta-satire after the supporting exhibits. Preserve testimony, evidence tables, screenshot paths, recorded engagement, source links and the distinction between original canon and project meta-satire.
 - Consolidate the successfully deployed PC patch 26.24 and Wild Rift patch 7.3h build updates: role-specific item and rune recommendations, dated ranked evidence and compact build changelogs. Preserve the original 2020–2021 build archives and canonical URLs.
 - Update the README ordering regression and retain the existing source, safeguarding, evidence and delivery checks. Synchronise package and lockfile versions to 1.7.1 without changing dependencies, routes, evidence files or earlier releases. Publish the tag only after the production deployment succeeds.
 
@@ -619,11 +619,7 @@ Love you. <3
 
 #JusticeForSkarner
 
-#JusticeForSkarnerPhine
-
-#operation-nightmareELEGY
-
-## v1.0.0 — #operation-nightmareELEGY (13 December 2026)
+## v1.0.0 — Initial release (13 December 2026)
 
 ### Research and evidence
 
@@ -657,7 +653,7 @@ Love you. <3
 ### Branding and UX
 
 - Standardise the public identity as SERAPHINE-LORE and the package name as `seraphine-lore`; align all 11 document layouts, browser and social titles, structured data, social preview artwork, internal search, README and future release titles.
-- Adopt #operation-nightmareELEGY in active site metadata and update metadata regression assertions. Preserve historical DreamSONG evidence and existing URLs.
+- Update site metadata and its regression tests. Preserve historical DreamSONG evidence and existing URLs.
 - Replace the favicon with a monochrome blackletter S SVG.
 - Remove redundant prerequisite viewing copy while retaining the MGS2 player and video link.
 - Extend shared footer navigation with five dated research articles, the Craisze examination and an expandable list of the remaining 16 dated video examinations.

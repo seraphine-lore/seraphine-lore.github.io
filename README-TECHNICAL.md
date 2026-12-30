@@ -158,7 +158,7 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 | v1.5.2 — TBSkyen search rankings, original lore context and new Instagram evidence | 18 December 2026 (UTC+8) |
 | v1.6.0 — Influencer accountability and player safeguarding | 18 December 2026 (UTC+8) |
 | v1.7.0 — Creator research profiles and favicon fidelity | 18 December 2026 (UTC+8) |
-| v1.7.1 — NightmareELEGY and build history | 19 December 2026 (UTC+8) |
+| v1.7.1 — Narrative context and build history | 19 December 2026 (UTC+8) |
 | v1.8.0 — Source-version milestone: SEXUAL HARASSMENT, creator navigation and DreamSONG | 19 December 2026 (UTC+8) |
 | v1.9.0 — Seraphine Discovery, Gameplay & Skin Collection | 20 December 2026 (UTC+8) |
 | v1.9.1 — Technical SEO context and mobile search polish | 20 December 2026 (UTC+8) |

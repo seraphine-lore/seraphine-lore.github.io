@@ -71,7 +71,7 @@ test('README establishes background before the problem statement and preserves e
   assert.equal((visible.match(/technology-59809774/g) ?? []).length, 1);
 });
 
-test('README establishes the original narrative and evidence before the NightmareELEGY meta-satire', () => {
+test('README establishes the original narrative and evidence before the meta-satire', () => {
   const visible = readFileSync(new URL('../README.md', import.meta.url), 'utf8').replace(/<!--[\s\S]*?-->/g, '');
   const sequence = [
     '## Background Context',
@@ -88,7 +88,7 @@ test('README establishes the original narrative and evidence before the Nightmar
     '## Problem Statement',
     '### 18 December 2026 — Misinformation amplified, factual corrections ignored',
     '### The hypocrisy, tragic meta-irony and meta-satire of #JusticeForSkarner',
-    '**DreamSONG evolves into NightmareELEGY.**',
+    'The ultimate meta-satire:',
     'The cancelled lore now continues in the same universe as',
     '## NPO Objective',
   ];

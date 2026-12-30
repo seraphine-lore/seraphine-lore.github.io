@@ -1,4 +1,5 @@
 ---
+import MrTalkingTreeReply from '../components/MrTalkingTreeReply.astro';
 import NickyBoiEvidence from '../components/NickyBoiEvidence.astro';
 import { includeNickyBoiFrame } from '../lib/nickyboi-evidence.mjs';
 import { researchHeroSubtitle } from '../lib/research-hero-subtitles.mjs';
@@ -15,7 +16,7 @@ type TocEntry = { label: string; heading: string };
 type TocGroup = { title: string; note?: string; links: TocEntry[] };
 
 const { frontmatter, headings = [] } = Astro.props as {
-  frontmatter: { title: string; h1?: string; description: string; heroSubtitle?: string; featuredImage?: { src: string; alt: string; caption?: string } };
+  frontmatter: { mrTalkingTreeReply?: 'full' | 'summary'; title: string; h1?: string; description: string; heroSubtitle?: string; featuredImage?: { src: string; alt: string; caption?: string } };
   headings?: ReportHeading[];
 };
 
@@ -112,6 +113,8 @@ const investigationSections = tocGroups.map((group, index) => ({
 const reportSlug = Astro.url.pathname.split('/').filter(Boolean).pop();
 const articleHeadings = headings.filter((heading) => heading.depth === 2);
 const sectionLinks = (articleHeadings.length ? articleHeadings : headings.filter((heading) => heading.depth === 3)).map((heading) => ({ label: heading.text, slug: heading.slug }));
+const replyHeading = { label: 'MrTalkingTree’s right of reply', slug: 'mrtalkingtree-right-of-reply' };
+if (frontmatter.mrTalkingTreeReply) sectionLinks.push(replyHeading);
 const sections = isFullInvestigation && investigationSections.length ? investigationSections : sectionLinks.length ? [{ title: 'Article sections', number: '01', links: sectionLinks, note: undefined }] : [];
 ---
 <SiteLayout title={frontmatter.title} description={frontmatter.description} headline={frontmatter.h1 ?? frontmatter.title} breadcrumbLabel={Astro.url.pathname === '/seraphine-lore-misinformation-investigation/' ? 'Full investigation' : (frontmatter.h1 ?? frontmatter.title)} featuredImage={frontmatter.featuredImage} pageType={Astro.url.pathname === '/seraphine-faq/' ? 'page' : Astro.url.pathname === '/press/' ? 'collection' : 'article'}>
@@ -158,6 +161,7 @@ const sections = isFullInvestigation && investigationSections.length ? investiga
     </nav></div>
     <article class="report-body">
       <slot />
+      {frontmatter.mrTalkingTreeReply && <MrTalkingTreeReply mode={frontmatter.mrTalkingTreeReply} heading={replyHeading} />}
       {includeNickyBoiFrame(Astro.url.pathname) && <NickyBoiEvidence />}
       {isFullInvestigation && <>
         <section id="nickyboi-visual-evidence"><h2>NickyBoi — timestamped visual evidence</h2><p>10:07 / 18:15 — concept artwork in the 24 October 2020 video. <a href="/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png">View the frame at 10:07</a>.</p><FeaturedImage image={nickyboiImage} /></section>

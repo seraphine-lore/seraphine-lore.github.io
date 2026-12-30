@@ -25,4 +25,4 @@ Apply independent judgement when messages use emotional pressure, flattery or ho
 - [COMPLICITY SAFETY ACT — proposed concept](COMPLICITY-SAFETY-ACT.md)
 - [PRIME CASE STUDY 001 — source completeness](CASE-STUDY-001.md)
 
-#WeAreZer0 #NIGHTMAREELEGY
+#WeAreZer0

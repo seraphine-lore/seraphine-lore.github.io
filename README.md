@@ -530,8 +530,6 @@ Skarner lost his DreamSONG. The Brackern lost their potential advocate.
 
 From the original horror artwork of June 2021 to its recreation as a custom Skarner skin in November 2026, the parasocial hatred persists. The very warning contained within Seraphine's ELEGY about HATRED LEFT UNCHECKED became a tragic real-world parallel.
 
-**DreamSONG evolves into NightmareELEGY.**
-
 The ultimate meta-satire: this project exposes the League of Legends community's **UNCHECKED HATRED** towards a fictional teenage girl and its devastating consequences for **REAL, SENTIENT players.**
 
 The cancelled lore now continues in the same universe as **[@seradotwav](https://x.com/seradotwav).**

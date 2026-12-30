@@ -1,5 +1,6 @@
 ---
 layout: ../layouts/ReportLayout.astro
+mrTalkingTreeReply: "full"
 title: "MrTalkingTree (JoJoOfTheStorm) — “Seraphine is so pretty”"
 h1: "MrTalkingTree (JoJoOfTheStorm) — Seraphine is so pretty, which inspired me to design a new skin."
 description: "MrTalkingTree (JoJoOfTheStorm) opens with “Seraphine is so pretty”. Would the same body-horror joke work with a male champion, or does it rely on misogyny?"
@@ -35,7 +36,7 @@ You could draw Ezreal’s body fused with Skarner’s. Would readers call it **�
 
 Those were two replies in the [original discussion](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/). Other readers were disgusted or amused. For those two commenters, the joke was about punishment.
 
-**That’s where I see the MISOGYNY.** A fictional teenage girl’s prettiness sets up the joke. The destruction of the very features that made her recognisably feminine becomes something to celebrate as justice. What offence was she being punished for?
+**That’s where the MISOGYNY lies.** A fictional teenage girl’s prettiness sets up the joke. The destruction of the very features that made her recognisably feminine becomes something to celebrate as justice. What offence was she being punished for?
 
 **Graphic body horror** · [View the artwork & discussion captured on 29 December 2026](/OSINT/community-culture/2026-12-29-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.webp) · [Source dates & archive records](/OSINT/community-culture/manifest.json)
 
@@ -61,7 +62,7 @@ The [original lore](/seraphine-original-lore/) places the harvesting of Brackern
 
 The [2 December 2026 capture](/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png) shows a **29.2K Reddit score, 915 comments & five crossposts**. Would a post about a handsome Jayce have drawn the same response?
 
-The score alone can’t tell us how many readers saw the image as revenge.
+The score alone can’t show how many readers saw the image as revenge.
 
 The objection to misogyny came from within Skarner’s own community. On **23 October 2020**, months before the artwork appeared, a [SkarnerMains contributor](https://www.reddit.com/r/SkarnerMains/comments/jgw7q8/) wrote about posts supporting Skarner.
 
