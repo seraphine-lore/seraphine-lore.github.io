@@ -78,7 +78,7 @@ The 2024 rework replaced the original crystal-based Brackern story with a differ
 
 An apparent consensus may consist of several accounts repeating the same earlier account rather than independently examining primary sources. This is false corroboration through non-independent sources, including circular reporting.
 
-Our [full investigation](/seraphine-lore-misinformation-investigation/) compares the original dated developer evidence with the public video commentary. The [YouTube evidence register](/seraphine-youtube/) provides the underlying chronology and timestamped comparisons.
+The [full investigation](/seraphine-lore-misinformation-investigation/) compares the original dated developer evidence with the public video commentary. The [YouTube evidence register](/seraphine-youtube/) provides the underlying chronology and timestamped comparisons.
 
 The critical questions are:
 
@@ -123,7 +123,7 @@ Yes. The original developer explanation explicitly distinguishes the limits of h
 
 The original crystal-based narrative was replaced in Skarner's later rework. Historical characterisation must be distinguished from current continuity.
 
-### Where can I find Seraphine's songs, skins and abilities?
+### Where can you find Seraphine's songs, skins and abilities?
 
 Visit the [Seraphine LoL franchise guide](/seraphine-lol/), [SONG catalogue](/seraphine-songs/), [character profile](/seraphine/) or [gameplay guide](/seraphine-guide/).
 

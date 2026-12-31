@@ -142,7 +142,7 @@ Watch [original and modern instructional gameplay](/seraphine-gameplay-videos/) 
 
 **Watch and compare:** [Streamers and learning resources](/seraphine-streamers/) · [Gameplay patch history](/seraphine-patch-history/) · [Seraphine vs Sona — Sona 2.0 and rework](/seraphine-vs-sona/).
 
-## Which role should I learn first?
+## Which role should you learn first?
 
 Choose Support for protection and vision, APC for farming with a partner, and Mid if you specifically want to develop solo-lane wave management. The current Emerald+ sample favours APC over Mid. Check the team damage composition before locking in a farming mage.
 

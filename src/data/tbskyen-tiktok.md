@@ -67,7 +67,7 @@ In his [27 January 2021 review, 17:20–20:09](/tbskyen-whats-the-deal-with-sera
 | #5 | “Seraphine hoped the crystal’s voice would be among them.” |
 | #6 | Her guiding principle became that everyone deserves to be heard, especially those struggling. |
 
-A minute for the crystal’s “new home”. How long for the sentence telling us she wanted to HEAR its voice again?
+A minute for the crystal’s “new home”. How long for the sentence stating that she wanted to HEAR its voice again?
 
 **Zero seconds in that comparison.**
 

@@ -63,7 +63,7 @@ The same standards apply to Seraphine fans as to other communities. Support for 
 
 ## Frequently asked questions
 
-### Where can I find Seraphine fan art and community discussion?
+### Where can you find Seraphine fan art and community discussion?
 
 The [SeraphineMains community](https://www.reddit.com/r/SeraphineMains/) is one public starting point, with artwork, cosplay and gameplay discussions. The dated examples above link to the original posts. Respect creators' permissions before reproducing work.
 
@@ -71,7 +71,7 @@ The [SeraphineMains community](https://www.reddit.com/r/SeraphineMains/) is one 
 
 Players can enjoy her music, visual design, cooperative abilities or personality. The anniversary appreciation post documents one person's connection to her music; it should not be treated as an explanation of every fan's preferences.
 
-### Where can I learn about her character and music?
+### Where can you learn about her character and music?
 
 Start with [Seraphine Facts](/seraphine-facts/), the [audio hub](/seraphine-audio/), [SONGS](/seraphine-songs/) and the [skins catalogue](/seraphine-skins/). For the original narrative, consult the [primary-source archive](/primary-source-archive/).
 

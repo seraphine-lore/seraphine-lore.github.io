@@ -35,7 +35,7 @@ These are selected, documented events across a six-year period. They do not demo
 
 Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) was published on 12 October 2020. Its account of empathy, communication and the inability to rescue the Brackern materially complicates the claim that Seraphine is indifferent to suffering. The original voice-over and biography could still reasonably be criticised for how they conveyed that story.
 
-The [matrix](/seraphine-sociopath/) shows which of five commentators cited Riot, which showed its artwork & where access remains unclear. All five omitted the explanation that Seraphine couldn’t rescue the Brackern. An omission alone doesn’t tell us why.
+The [matrix](/seraphine-sociopath/) shows which of five commentators cited Riot, which showed its artwork & where access remains unclear. All five omitted the explanation that Seraphine couldn’t rescue the Brackern. An omission alone doesn’t explain why.
 
 **If the source contains an explanation that materially weakens your argument, leaving it out does not make your argument stronger. It makes your audience less informed.**
 
@@ -107,13 +107,13 @@ No. The original Skarner biography attributes the historical raid to crystal thi
 
 ### Is the Seraphine hate train over?
 
-The same imagery resurfaced in 2026. The archive can’t tell us how common that hostility is across the player base.
+The same imagery resurfaced in 2026. The archive can’t show how common that hostility is across the player base.
 
 ## Related research
 
 [Seraphine hate — fact-finding matrix](/seraphine-hate/) · [Seraphine controversy — the 2020 release](/seraphine-controversy/).
 
-[Seraphine hate train and lore controversy revived six years later](/seraphine-hate-train-revived/) records my first lore-related Reddit share, the captured discussion and its 25.6k displayed views.
+[Seraphine hate train and lore controversy revived six years later](/seraphine-hate-train-revived/) records the investigator’s first Reddit post about the lore, the captured discussion and its 25.6k displayed views.
 
 [Seraphine parasocial hatred](/seraphine-parasocial-hatred/) · [Seraphine double standards](/seraphine-double-standards/) · [Seraphine harassment](/seraphine-harassment/) · [Seraphine SEO](/seraphine-seo/) · [Primary-source archive](/primary-source-archive/).
 

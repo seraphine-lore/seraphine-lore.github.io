@@ -7,17 +7,17 @@ description: "The first public lore-related Reddit submission, documenting the r
 
 **First lore-related Reddit share**
 
-## The beginning of my public lore discussion
+## The first public lore discussion
 
-This was my first Reddit submission about the Seraphine lore controversy. I posted it in r/loreofleague after encountering the renewed controversy six years after her release.
+This was the investigator’s first Reddit submission about the Seraphine lore controversy. He posted it in r/loreofleague after encountering the renewed controversy six years after her release.
 
 [Original Reddit submission](https://www.reddit.com/r/loreofleague/s/HosB65csuS)
 
-I had started playing League in late 2022 and was not present for the original October 2020 backlash. In my original post, I explained:
+The investigator had started playing League in late 2022 and was not present for the original October 2020 backlash. The original post reads:
 
 > I'm six years late to this lore controversy (I started League in late 2022), so I wasn't around for the original backlash.
 
-I began looking into the older videos and the original source material, including Skarner's DreamSONG. The post raised the question of whether the renewed discussion was repeating earlier interpretations without examining the original lore.
+The investigator began looking into the older videos and the original source material, including Skarner's DreamSONG. The post raised the question of whether the renewed discussion was repeating earlier interpretations without examining the original lore.
 
 <figure>
   <img src="/OSINT/reddit-first-lore-share/first-lore-post-title.png" alt="Original Reddit post title about the Seraphine hate train and lore controversy reviving six years later" width="668" height="223" loading="lazy" />
@@ -32,11 +32,11 @@ Read [original Seraphine lore](/seraphine-original-lore/), [Skarner's DreamSONG]
 
 ## 14 December 2026 — captured discussion
 
-The supplied screenshot displays a device time of 19:21 and a post age of one month. Two distinct comment placeholders display “Removed” and “Comment deleted by user”. The original text of those comments is missing. My later reply directed readers to the project's website. The screenshots do not establish the deletion dates or reasons.
+The supplied screenshot displays a device time of 19:21 and a post age of one month. Two distinct comment placeholders display “Removed” and “Comment deleted by user”. The original text of those comments is missing. The later reply directed readers to the project's website. The screenshots do not establish the deletion dates or reasons.
 
 ## 19:25 — 25.6k views and the Brackern evidence
 
-The follow-up capture displays **25.6k views** on the post. It shows the same two deleted-comment placeholders, a surviving discussion about pre-Arcane Hextech continuity, and my new reply linking directly to the [Seraphine and Brackern evidence](/seraphine-helped-brackern-skarner/). The reply displays an age of one minute and a score of one.
+The follow-up capture displays **25.6k views** on the post. It shows the same two deleted-comment placeholders, a surviving discussion about pre-Arcane Hextech continuity, and the new reply linking directly to the [Seraphine and Brackern evidence](/seraphine-helped-brackern-skarner/). The reply displays an age of one minute and a score of one.
 
 <figure>
   <img src="/OSINT/reddit-first-lore-share/2026-12-14-first-lore-views-and-deletion.png" alt="Reddit displays 25.6 thousand post views and a deleted comment marked Removed" width="677" height="248" loading="lazy" />
@@ -48,7 +48,7 @@ The follow-up capture displays **25.6k views** on the post. It shows the same tw
   <figcaption>CTO HAX: the link to the original lore evidence posted in the subsequent reply.</figcaption>
 </figure>
 
-I recall challenging the earlier argument with the original DreamSONG and Brackern material. The deleted replies can no longer be compared with the source record. Their original contents, exact deletion times and reasons for deletion are not visible.
+The investigator recalls challenging the earlier argument with the original DreamSONG and Brackern material. The deleted replies can no longer be compared with the source record. Their original contents, exact deletion times and reasons for deletion are not visible.
 
 **The original lore still exists.** Riot's dated developer explanation, the biography and Skarner's DreamSONG remain the basis for examining the controversy, regardless of the visibility of individual Reddit comments.
 

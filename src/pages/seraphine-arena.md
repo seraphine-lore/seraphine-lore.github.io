@@ -3,7 +3,7 @@ layout: ../layouts/CharacterLayout.astro
 title: "Seraphine Arena Build: Best Augments & Duos (26.24)"
 h1: "Seraphine Arena — best builds, augments and partners"
 description: "Seraphine Arena build for patch 26.24: Spellwake, Eureka, Dark Blessing, prismatic items, AP and support routes, duo strategy and placement stats."
-intro: "Spellwake is our preferred damage Prismatic augment. Build AP control when your duo needs damage; support your partner when they can carry the round."
+intro: "For damage, prioritise Spellwake as the Prismatic augment. Build AP control when your duo needs damage; support your partner when they can carry the round."
 eyebrow: "LEAGUE OF LEGENDS · ARENA"
 citations:
   - "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/"
@@ -34,7 +34,7 @@ Do not assume item names, costs or effects are identical to Summoner's Rift. Are
 
 ## Best Seraphine Arena augments
 
-| Rarity | Our first options | Other strong choices |
+| Rarity | First choices | Other strong choices |
 | --- | --- | --- |
 | Silver | First-Aid Kit for protection; Witchful Thinking for AP | ADAPt |
 | Gold | Dark Blessing; Sonata for allied utility | Magic Missile for damage |
@@ -113,7 +113,7 @@ Rylai's improves control, but the item cannot replace spacing. The best Echo in 
 
 ### What is the best Prismatic augment for Arena Seraphine?
 
-Spellwake is our damage-first recommendation in the reviewed patch; Eureka and Jeweled Gauntlet are excellent alternatives. Follow the offered choice, duo composition and available item pool.
+For damage, prioritise Spellwake on the reviewed patch. Eureka and Jeweled Gauntlet are excellent alternatives. Follow the offered choice, duo composition and available item pool.
 
 ### Does Arena use normal rune pages?
 

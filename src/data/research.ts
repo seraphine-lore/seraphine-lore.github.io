@@ -4392,7 +4392,7 @@ export const pages: ResearchPage[] = [
         "heading": "K/DA Seraphine in Wild Rift, cosplay and fanart",
         "paragraphs": [
           "Wild Rift's K/DA ALL OUT version belongs to the mobile cosmetic catalogue. The PC mission structure and RP price are not automatically the mobile unlock requirements or price. See <a href=\"https://wildrift.leagueoflegends.com/en-us/champions/seraphine/\">Riot's mobile champion profile</a> and <a href=\"/seraphine-wild-rift-skins/\">Wild Rift skins</a>.",
-          "Indie is our strongest starting point for a beginner cosplay. Superstar suits a full K/DA group performance. <a href=\"/seraphine-cosplay/\">Costume construction guide</a> · <a href=\"/seraphine-fanart/\">Original fan artists</a> · <a href=\"/seraphine-age/\">Age and fictional chronology</a>."
+          "For a first cosplay, start with Indie. Superstar suits a full K/DA group performance. <a href=\"/seraphine-cosplay/\">Costume construction guide</a> · <a href=\"/seraphine-fanart/\">Original fan artists</a> · <a href=\"/seraphine-age/\">Age and fictional chronology</a>."
         ]
       },
       {
@@ -5091,29 +5091,29 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Meta-satire — NightmareSONG (2026)",
         "paragraphs": [
-          "My own wife bears an almost eerily uncanny resemblance to Seraphine. Ironically, we had independently taken remarkably similar photographs to those published on <a href=\"https://twitter.com/seradotwav\">@seradotwav</a>, before I discovered the account in October 2026, around the resurgence of the controversy and subsequent discussions with an esports player via DM."
+          "The investigator’s wife bears an uncanny resemblance to Seraphine. The couple had independently taken remarkably similar photographs to those published on <a href=\"https://twitter.com/seradotwav\">@seradotwav</a>, before the investigator discovered the account in October 2026, around the resurgence of the controversy and subsequent discussions with an esports player via DM."
         ],
         "points": [
-          "Both ENFP, as a personal comparison.",
+          "The investigator compares both personalities to the ENFP type.",
           "Both share the underlying belief expressed in <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus\">Heartsong Seraphine's lore</a>: responding to cruelty with kindness and choosing hope.",
-          "My wife has experienced workplace bullying and difficult experiences in her life. Meanwhile, I have observed what I consider attention farming around the fictional Seraphine IP. Yet my wife continues to believe that every person is kind deep down. I cannot share that belief to the same extent; in this respect, we are opposites. As <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus\">Heartsong Seraphine's lore</a> puts it: <q>When the world was cruel, Seraphine was kind. When her heart grew heavy, she chose to hope.</q> That is the personal parallel I see in her.",
-          "My wife shares her birthday with a significant date in October associated with Seraphine. (Specific date REDACTED for privacy.)",
-          "I have more than 20 photographs on social media, taken across multiple years, that coincidentally resemble photographs from @seradotwav. We took them independently, without prior knowledge of that account on my part."
+          "Despite workplace bullying and other difficulties, the investigator’s wife continues to believe that every person is kind deep down. Her husband, who has documented attention farming around the fictional Seraphine IP, does not share that belief to the same extent. As <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus\">Heartsong Seraphine's lore</a> puts it: <q>When the world was cruel, Seraphine was kind. When her heart grew heavy, she chose to hope.</q>",
+          "The investigator’s wife shares her birthday with a significant date in October associated with Seraphine. (Specific date REDACTED for privacy.)",
+          "The investigator has more than 20 photographs on social media, taken across multiple years, that coincidentally resemble photographs from @seradotwav. The couple took them independently, before the investigator knew of the account."
         ]
       },
       {
         "heading": "Coincidence and independent creation",
         "paragraphs": [
-          "Our exploration of League's wider lore also included the Ashe comic, followed approximately one month later by the Lux comic, as documented in correspondence with a friend on the 31st.",
-          "I first listened to <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">K/DA — MORE</a> around my birthday in late 2026. Its themes also resonate with my ENTJ personality (<a href=\"https://www.personality-database.com/profile/208192/kda-more-ft-madison-beer-gidle-lexie-jaira-burns-seraphine-2020s-songs-mbti-personality-type\">Personality Database community typing of MORE</a>). My wife shares the exact sentiments expressed in Seraphine's verse in MORE. Her own words of gratitude, humble success and personal growth describe our relationship and how her life changed; she expresses those sentiments towards me, rather than an audience. The sentiment expressed in <a href=\"https://www.youtube.com/watch?v=wkFGt-66oeY\"><em>Made Me This Way</em> (Seraphine, 2020)</a> resonates with my experience of our relationship — she has even said those same words to me. To me, the song reflects the similarities I see in our relationship: profound emotional attachment, being shaped by someone you love and finding it difficult to stop thinking about them. <a href=\"/seraphine-made-me-this-way/\">Read my personal interpretation of Made Me This Way</a>. See also <a href=\"/seraphine-heartsong/\">Heartsong Seraphine</a>.",
+          "The couple’s exploration of League's wider lore also included the Ashe comic, followed approximately one month later by the Lux comic, as documented in correspondence with a friend on the 31st.",
+          "The investigator first listened to <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">K/DA — MORE</a> around his birthday in late 2026. Its themes also resonate with his ENTJ personality (<a href=\"https://www.personality-database.com/profile/208192/kda-more-ft-madison-beer-gidle-lexie-jaira-burns-seraphine-2020s-songs-mbti-personality-type\">Personality Database community typing of MORE</a>). His wife shares the exact sentiments expressed in Seraphine's verse in MORE. Her own words of gratitude, humble success and personal growth describe their relationship and how her life changed. She expresses those sentiments to her husband. The sentiment expressed in <a href=\"https://www.youtube.com/watch?v=wkFGt-66oeY\"><em>Made Me This Way</em> (Seraphine, 2020)</a> reflects the couple’s relationship. She has said those same words to her husband. He recognises three themes in the song — profound emotional attachment, being shaped by someone you love and finding it difficult to stop thinking about them. <a href=\"/seraphine-made-me-this-way/\">Made Me This Way — song analysis</a>. See also <a href=\"/seraphine-heartsong/\">Heartsong Seraphine</a>.",
           "Similar appearance. Similar personality. Similar values. More than 20 similar photographs. Even a significant coincidental date.",
-          "So, by the same logic, should I sue Riot Games? ;)",
-          "<strong>Seraphine — K/DA MORE: my ENTJ theme song.</strong> I transcribed these passages from my four lyric-video screenshots.",
+          "So, by the same logic, should the investigator sue Riot Games? ;)",
+          "<strong>Seraphine — K/DA MORE: the investigator’s ENTJ theme song.</strong> The investigator transcribed these passages from four lyric-video screenshots.",
           "<q>Way out <span lang=\"zh-Hans\">感觉犹如海浪</span>, on the wave now <span lang=\"zh-Hans\">不断往前遨游</span>, never weighed down</q><br>English meaning: Way out, feeling like ocean waves, on the wave now, keep swimming forward without stopping, never weighed down.",
           "<q>This is how I do it everyday Wow, wow</q>",
           "<q lang=\"zh-Hans\">这一路上的奇迹 都记住了你的 每一个瞬间, 无比的耀眼</q><br>English meaning: The miracles along this journey remember every moment of yours, incomparably radiant.",
           "<q>I know I know, you want some more <span lang=\"zh-Hans\">准备好就一起走</span></q><br>English meaning: I know, I know, you want some more. When you're ready, let's go together.",
-          "These passages resonate with me personally. See my <a href=\"/cto-legal-statement/#more-integrity-heading\">integrity statement</a> and the <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">original K/DA music video</a>.",
+          "See the investigator’s <a href=\"/cto-legal-statement/#more-integrity-heading\">integrity statement</a> and the <a href=\"https://www.youtube.com/watch?v=3VTkBuxU4yk\">original K/DA music video</a>.",
           "Or does this demonstrate precisely why resemblance and coincidence do not constitute evidence of appropriation?",
           "<strong>God is the best of all planners.</strong>"
         ]

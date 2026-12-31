@@ -94,7 +94,7 @@ Riot presents her in this release as a collaborator, and Axis Studios describes 
 
 No. The K/DA collaboration and [official champion theme](/seraphine-champion-theme-song/) are separate musical works within distinct settings.
 
-### Where can I hear the original SONG?
+### Where can you hear the original SONG?
 
 Use [Riot's official music video](https://www.youtube.com/watch?v=3VTkBuxU4yk), or explore the [full SONG guide](/seraphine-songs/). For another English and Mandarin recording, see [Made Me This Way](/seraphine-made-me-this-way/).
 

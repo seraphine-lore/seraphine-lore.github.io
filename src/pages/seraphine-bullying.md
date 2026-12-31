@@ -85,7 +85,7 @@ No. People can dislike the champion, her writing or her abilities. Bullying conc
 
 Calling an insult a meme does not change the behaviour described in the public player accounts. Context and conduct matter. Humour can exist without making a fellow player's participation conditional on tolerating humiliation.
 
-### How can I report bullying in League of Legends?
+### How can you report bullying in League of Legends?
 
 Use the game's reporting tools for the specific conduct and retain relevant context where available. See [Riot's player reporting guide](https://support.riotgames.com/en-us/league-of-legends/security/player-reporting-guide-and-faq). Avoid retaliatory abuse and calls for mass reporting.
 

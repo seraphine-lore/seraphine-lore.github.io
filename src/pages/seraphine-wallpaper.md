@@ -174,11 +174,11 @@ Do not stretch a wide image into a tall format. Choose the fit or crop setting o
 
 ## Wild Rift Seraphine wallpapers
 
-The mobile game has a separate collection of appearances, including Crystal Rose, Mythmaker and other designs not present in the PC catalogue. Visit [Riot's Wild Rift Seraphine profile](https://wildrift.leagueoflegends.com/en-us/champions/seraphine/) to browse that game's official artwork, and our [Wild Rift skins guide](/seraphine-wild-rift-skins/) for its catalogue.
+The mobile game has a separate collection of appearances, including Crystal Rose, Mythmaker and other designs not present in the PC catalogue. Visit [Riot's Wild Rift Seraphine profile](https://wildrift.leagueoflegends.com/en-us/champions/seraphine/) to browse that game's official artwork, and the [Wild Rift skins guide](/seraphine-wild-rift-skins/) for its catalogue.
 
 ## Official artwork versus fan wallpapers
 
-The images above come from Riot Games. Independent illustrations and custom wallpaper edits are separate creative works. Our [Seraphine fanart guide](/seraphine-fanart/) credits original artists and links directly to their portfolios.
+The images above come from Riot Games. Independent illustrations and custom wallpaper edits are separate creative works. The [Seraphine fanart guide](/seraphine-fanart/) credits original artists and links directly to their portfolios.
 
 Official artwork and fan-made images retain their respective owners' rights. See [Riot's Legal Jibber Jabber policy](https://www.riotgames.com/en/legal) and the original artist's terms before redistributing artwork.
 
@@ -196,7 +196,7 @@ No. The gallery links the original Data Dragon splash files. The dimensions of a
 
 Heartsong, released on 26 August 2026, is the newest appearance in the official PC catalogue reviewed on 20 December 2026.
 
-### Where can I find more Seraphine artwork?
+### Where can you find more Seraphine artwork?
 
 The [fanart collection](/seraphine-fanart/) links original illustrations, including artwork published before the champion's release. The [cosplay page](/seraphine-cosplay/) links Riot's official Star Guardian reference sheets.
 

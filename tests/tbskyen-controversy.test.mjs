@@ -16,7 +16,8 @@ test('TBSkyen controversy preserves the original Patreon correspondence and publ
   assert.ok(response.includes('This account has blocked you.'));
   assert.ok(page.includes('I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.'));
   assert.ok(page.includes('4 November 2026'));
-  assert.ok(page.includes('I believe his reaction to my polite investigative outreach'));
+  assert.ok(page.includes('he called the investigator a “parasocial weirdo” and blocked him without answering the questions.'));
+  assert.doesNotMatch(page, /I believe|In my view|looking for any reason to block/i);
   assert.doesNotMatch(page, /My judgement as CTO/);
   assert.ok(page.includes('share his side of the story'));
   assert.ok(original.includes('id="tbskyen-patreon-outreach"'));
@@ -26,7 +27,7 @@ test('TBSkyen controversy preserves the original Patreon correspondence and publ
   const description = JSON.parse(page.match(/^description: (.+)$/m)[1]);
   assert.deepEqual(searchMetadata('/tbskyen-controversy/',title,description), {title, description});
   assert.ok(title.length <= 60 && description.length <= 160);
-  assert.match(description, /Patreon subs.*invited his reply.*parasocial weirdo.*blocked me/);
+  assert.match(description, /Patreon subs.*Asked about Seraphine.*parasocial weirdo.*blocked him/);
   assert.equal(researchGroups.flatMap(g => g.entries).filter(e => e[0] === 'tbskyen-controversy').length,1);
 });
 

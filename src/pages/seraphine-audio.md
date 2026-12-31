@@ -113,7 +113,7 @@ LoR therefore offers additional characterisation beyond the short interactions p
 
 The thematic index summarises available dialogue categories and their characterisation. Follow the audio-set links above for the individual recordings and transcripts.
 
-| Audio set / trigger | Dialogue in our own words | Meaning and characterisation |
+| Audio set / trigger | Paraphrased dialogue | Meaning and characterisation |
 | --- | --- | --- |
 | Classic — movement and first encounters | She looks for inspiration in strangers and offers music as an alternative to confrontation. | Curiosity and an instinct for connection. |
 | Classic — Camille, Ekko, Jhin and Jinx | Musical metaphors distinguish isolation, timing, disturbing precision and unpredictable energy. | Humour does not prevent her from recognising differences in temperament or morality. |

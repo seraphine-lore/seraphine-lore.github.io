@@ -83,7 +83,7 @@ Compare those musical origins with the [June 2021 community horror artwork](/ser
 
 Artistic interpretation, marketing criticism and factual claims about Runeterra should be assessed on their own evidence. The [official Champion Insights article](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) distinguishes the K/DA persona from the Piltovan musician. The [Runeterra champion theme](/seraphine-champion-theme-song/) and [original lore](/seraphine-original-lore/) are the relevant sources for that setting. The cover does not establish the events of the Brackern story.
 
-Our criticism of [community MISOGYNY](/seraphine-sexism/) and [FALSE NARRATIVES and influencer attention farming](/seraphine-fact-check/) is addressed in the dedicated evidence-led articles. Musical preference remains distinct from abuse or factual misrepresentation; see [Criticism versus Hatred](/seraphine-criticism-vs-hatred/).
+Criticism of [community MISOGYNY](/seraphine-sexism/) and [FALSE NARRATIVES and influencer attention farming](/seraphine-fact-check/) is addressed in the dedicated evidence-led articles. Musical preference remains distinct from abuse or factual misrepresentation; see [Criticism versus Hatred](/seraphine-criticism-vs-hatred/).
 
 ## Frequently asked questions
 
@@ -103,7 +103,7 @@ Jasmine Clarke is credited for the vocals. Ariadne Jenssen and Sebastian Teigen 
 
 No. It belongs to the fictional contemporary music campaign. The official Runeterra theme is [The Starry-Eyed Songstress](/seraphine-champion-theme-song/).
 
-### Where can I find more of Seraphine's music?
+### Where can you find more of Seraphine's music?
 
 The [Seraphine SONG catalogue](/seraphine-songs/) indexes the six core 2020 recordings. [K/DA Seraphine](/seraphine-kda/) explains the campaign and career stages.
 

@@ -3,7 +3,7 @@ layout: ../layouts/CharacterLayout.astro
 title: "Seraphine Runes: Best Support, Mid, APC & ARAM (26.24)"
 h1: "Seraphine runes — best rune pages by role"
 description: "Best Seraphine runes for patch 26.24: complete Support, Mid, APC and ARAM pages, keystones, shards, matchup choices and recorded ranked results."
-intro: "Summon Aery for Support. Arcane Comet for Mid and APC. Comet is also our preferred ARAM keystone; Dark Harvest remains a strong alternative."
+intro: "Summon Aery for Support. Arcane Comet for Mid and APC. For ARAM, prioritise Comet. Dark Harvest remains a strong alternative."
 eyebrow: "LEAGUE OF LEGENDS · GAMEPLAY & HISTORICAL ARCHIVE"
 citations:
   - https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/
@@ -89,7 +89,7 @@ The [METAsrc standard ARAM patch 26.24 snapshot](https://www.metasrc.com/lol/ara
 | Summon Aery + Precision | 51% | 13% |
 | Summon Aery + Resolve | 51% | 3% |
 
-Comet is our default for consistent AP control. The two-percentage-point difference in this snapshot is not a controlled comparison of otherwise identical games. See [Seraphine ARAM builds](/seraphine-aram/) for items, team compositions and mode-specific modifiers. Do not use standard ARAM statistics to rank Mayhem augments.
+Choose Comet for consistent AP control. The two-percentage-point difference in this snapshot is not a controlled comparison of otherwise identical games. See [Seraphine ARAM builds](/seraphine-aram/) for items, team compositions and mode-specific modifiers. Do not use standard ARAM statistics to rank Mayhem augments.
 
 ### Ranked evidence and rune popularity
 

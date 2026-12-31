@@ -102,7 +102,7 @@ Q → W → E is the default support priority. Q provides early lane pressure; W
 | Flash + Heal | 88.1% |
 | Q → W → E | 56% |
 
-The earlier 13 December snapshot contained 8,075 Emerald+ games and a 50.8% win rate, with Helia first in 59% of games. The 16 December snapshot in our [build history](/seraphine-build/) recorded 20,235 games and a 50.3% win rate. These are dated observations, not win-rate promises.
+The earlier 13 December snapshot contained 8,075 Emerald+ games and a 50.8% win rate, with Helia first in 59% of games. The 16 December snapshot in the [build history](/seraphine-build/) recorded 20,235 games and a 50.3% win rate. These are dated observations, not win-rate promises.
 
 ### Laning: levels one to six
 

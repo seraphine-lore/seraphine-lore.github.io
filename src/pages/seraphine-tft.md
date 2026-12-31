@@ -85,7 +85,7 @@ If another champion already supplies reliable anti-heal or resistance reduction,
 
 ## Best TFT comp — Jax and Seraphine reroll
 
-The Jax board is our preferred Seraphine home on this patch: Jax carries sustained frontline combat, Seraphine enables rerolls and covers magic utility, and several inexpensive Bodyguards can reach three stars together.
+On this patch, pair Seraphine with a Jax board. Jax carries sustained frontline combat, Seraphine enables rerolls and covers magic utility, and several inexpensive Bodyguards can reach three stars together.
 
 | Level-eight example | Role | Example items |
 | --- | --- | --- |
@@ -123,7 +123,7 @@ Nasus has his own unlock requirement; check the shop unlock panel before committ
 
 Lower average placement is better. These are two provider-defined board samples and not a controlled comparison. The dated figures may include games before the mid-patch Jax nerf.
 
-**Our recommendation is Jax-centered reroll over forcing Seraphine as the sole carry.** Her trait rewards the whole low-cost board, and Riot's own patch explanation reinforces that intended role.
+**Prioritise a Jax reroll board over forcing Seraphine as the sole carry.** Her trait rewards the whole low-cost board, and Riot's own patch explanation reinforces that intended role.
 
 ## Positioning and augment choices
 
@@ -133,7 +133,7 @@ Take economy or reroll-supporting augments when they help reach the necessary up
 
 ## Frequently asked questions
 
-### How many three-stars do I need for Superstar?
+### How many three-stars do you need for Superstar?
 
 Four three-star champions. A single three-star Seraphine is not enough.
 

@@ -508,6 +508,71 @@
       "width": 1956,
       "height": 1363,
       "publicationStatus": "Supplied WebP preserved without alteration"
+    },
+    {
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-overview-first-result.webp",
+      "originalFilename": "Screenshot_2026-12-31-00-11-52-80_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "originalFormat": "WebP",
+      "archiveFilename": "Screenshot_2026-12-31-00-11-52-80_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "source": "Google AI Overview",
+      "query": "skooch seraphine",
+      "sha256": "1d5fdc21f055ed6e0020fac8044799dc08637b3a47a2c5402617cea4841bd6a1",
+      "bytes": 94298,
+      "width": 939,
+      "height": 2048,
+      "publicationStatus": "Supplied WebP preserved unchanged."
+    },
+    {
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-marketing-lore-brackern.webp",
+      "originalFilename": "Screenshot_2026-12-31-00-11-56-21_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "originalFormat": "WebP",
+      "archiveFilename": "Screenshot_2026-12-31-00-11-56-21_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "source": "Google AI Overview",
+      "query": "skooch seraphine",
+      "sha256": "1d726950f231327bf071e60bb12856b02dbaebb885f538e75a62e2a3ad2cc522",
+      "bytes": 139408,
+      "width": 939,
+      "height": 2048,
+      "publicationStatus": "Supplied WebP preserved unchanged."
+    },
+    {
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-omissions-two-citations.webp",
+      "originalFilename": "Screenshot_2026-12-31-00-12-00-23_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "originalFormat": "WebP",
+      "archiveFilename": "Screenshot_2026-12-31-00-12-00-23_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "source": "Google AI Overview",
+      "query": "skooch seraphine",
+      "sha256": "95d9bede284861c3fa164c0b7ae7145d930132b13c51daf8ccd1ab8e57d0a176",
+      "bytes": 140340,
+      "width": 939,
+      "height": 2048,
+      "publicationStatus": "Supplied WebP preserved unchanged."
+    },
+    {
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-player-harassment.webp",
+      "originalFilename": "Screenshot_2026-12-31-00-12-05-77_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "originalFormat": "WebP",
+      "archiveFilename": "Screenshot_2026-12-31-00-12-05-77_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "source": "Google AI Overview",
+      "query": "skooch seraphine",
+      "sha256": "0e64a10cf39ca039988ee438caabd07ed0422e697184552119215d5151e43b50",
+      "bytes": 116578,
+      "width": 939,
+      "height": 2048,
+      "publicationStatus": "Supplied WebP preserved unchanged."
+    },
+    {
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp",
+      "originalFilename": "Screenshot_2026-12-31-00-12-12-80_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "originalFormat": "WebP",
+      "archiveFilename": "Screenshot_2026-12-31-00-12-12-80_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "source": "Google AI Overview",
+      "query": "skooch seraphine",
+      "sha256": "38874a6a22289fc490d9d8c0c71837d8d8fae86104a8a50058efc585c5a637c5",
+      "bytes": 89320,
+      "width": 939,
+      "height": 2048,
+      "publicationStatus": "Supplied WebP preserved unchanged."
     }
   ]
 }

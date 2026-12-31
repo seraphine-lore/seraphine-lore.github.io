@@ -39,7 +39,7 @@ A cultural allusion is not necessarily a literal statement of a character's beli
 
 The supplied historical comparison (oldid 3146159) is not the verified revision ID of the 2026 lore contribution acknowledged on 30 November. The precise 2026 audio revision IDs remain outstanding. See the [central corrections and before-and-after register](/seraphine-corrections/) and the dedicated [Wiki corrections evidence index](/seraphine-wiki-corrections/).
 
-## Our audio trivia corrections — October and November 2026
+## Audio trivia corrections — October and November 2026
 
 The revision history records two contributions by Master SI: **22 October 2026 at 13:35 (+1,545 bytes)** and **2 November 2026 at 22:21 (+2,286 bytes)**. Times are displayed Wiki times; the timezone is not established.
 

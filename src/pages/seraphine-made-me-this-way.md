@@ -64,9 +64,9 @@ The single is credited to Seraphine and Jasmine Clarke; the latter is credited f
 
 ### Is Made Me This Way Seraphine's champion theme?
 
-No. It is a separate single. For the official champion theme, see our [Runeterra theme article](/seraphine-champion-theme-song/).
+No. It is a separate single. For the official champion theme, see the [Runeterra theme article](/seraphine-champion-theme-song/).
 
-### Where can I hear the song?
+### Where can you hear the song?
 
 Listen to the [distributed YouTube recording](https://www.youtube.com/watch?v=F91ojw4de5U) or the [Spotify single](https://open.spotify.com/album/4dcvCbwzaHHB8lpU6oTPjj). The original lyric-video reference is also retained above.
 

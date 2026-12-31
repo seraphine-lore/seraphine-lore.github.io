@@ -5,7 +5,7 @@ h1: "Seraphine FAQ — Frequently Asked Questions"
 description: "Direct answers to questions about Seraphine, Skarner, Brackern souls, false lore narratives, influencer attention farming, community misogyny, SONG, skins and gameplay, with source-linked evidence."
 ---
 
-New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
+New to the character? Start with the [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
 Compare each claim with its source in [Seraphine Fact Check](/seraphine-fact-check/).
 
@@ -39,7 +39,7 @@ Compare each claim with its source in [Seraphine Fact Check](/seraphine-fact-che
 
 ### Did Seraphine's lore change?
 
-**Yes.** Our historical archive compares six biography revisions, including the ELEGY, understanding and motivation. Read those changes in their dated context rather than treating every revision as a single alteration to her stage. [Historical revisions](/seraphine-lore-changes/).
+**Yes.** The historical archive compares six biography revisions, including the ELEGY, understanding and motivation. Read those changes in their dated context rather than treating every revision as a single alteration to her stage. [Historical revisions](/seraphine-lore-changes/).
 
 ## False narratives and community conduct
 
@@ -61,7 +61,7 @@ Players criticised the marketing, writing & gameplay. Some repeated false claims
 
 ### What is influencer attention farming in the Seraphine controversy?
 
-Skooch promoted NickyBoi’s video, then featured him on 14 November 2020. At 09:58–10:13, Skooch said “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can”. View counts tell us how often the videos played. Earnings remain unknown. [Attention farming](/seraphine-attention-farming/) · [Bandwagon effect](/seraphine-bandwagon-effect/) · [Main investigation](/seraphine-lore-misinformation-investigation/).
+Skooch promoted NickyBoi’s video, then featured him on 14 November 2020. At 09:58–10:13, Skooch said “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can”. View counts show how often the videos played. Earnings remain unknown. [Attention farming](/seraphine-attention-farming/) · [Bandwagon effect](/seraphine-bandwagon-effect/) · [Main investigation](/seraphine-lore-misinformation-investigation/).
 
 ### Is the Seraphine controversy misogynistic?
 
@@ -89,13 +89,13 @@ Skooch promoted NickyBoi’s video, then featured him on 14 November 2020. At 09
 
 **Bisexuality is a supported character interpretation, not an explicitly confirmed official orientation in the reviewed sources.** Her SONG choices and her apparent admiration for Ekko in Legends of Runeterra are relevant to that reading. [LGBT evidence](/seraphine-lgbt/).
 
-### Where can I find Seraphine's audio and quotes?
+### Where can you find Seraphine's audio and quotes?
 
-**The League Wiki audio archive provides recordings and dialogue transcriptions.** Our articles provide selected quotations, original commentary and reference links, including Keanu Reeves and BLACKPINK trivia. [Audio hub](/seraphine-audio/) · [Audio trivia](/seraphine-audio-trivia/) · [Quotes](/seraphine-quotes/) · [League Wiki audio](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio).
+**The League Wiki audio archive provides recordings and dialogue transcriptions.** The articles provide selected quotations, original commentary and reference links, including Keanu Reeves and BLACKPINK trivia. [Audio hub](/seraphine-audio/) · [Audio trivia](/seraphine-audio-trivia/) · [Quotes](/seraphine-quotes/) · [League Wiki audio](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio).
 
 ## Games and cosmetics
 
-### How do I play Seraphine?
+### How do you play Seraphine?
 
 Start with the [gameplay guide](/seraphine-guide/), [beginner guide](/seraphine-beginner-guide/), [kit](/seraphine-kit/) and [role-specific builds](/seraphine-build/).
 
@@ -107,13 +107,13 @@ No. She was released as a new champion with a different kit. Riot originally des
 
 **Yes.** Surround Sound provides shielding and can heal allies; exact mechanics depend on the patch. Her music could also provide relief to Brackern consciousnesses. The original story does not show Surround Sound healing a crystal. [Abilities and healing deduction](/seraphine-abilities/).
 
-### Where can I find all Seraphine skins?
+### Where can you find all Seraphine skins?
 
-**Use our dedicated skins catalogue.** It distinguishes PC League of Legends, Wild Rift, skin forms and alternate-universe lore, with dated release information. [Skins](/seraphine-skins/) · [Heartsong](/seraphine-heartsong/).
+**Use the dedicated skins catalogue.** It distinguishes PC League of Legends, Wild Rift, skin forms and alternate-universe lore, with dated release information. [Skins](/seraphine-skins/) · [Heartsong](/seraphine-heartsong/).
 
 ### Is Seraphine in Riftbound?
 
-**Yes.** Her Radiance Legend uses Mind and Order. Our separate deck guide covers the official Showdown Deck and potential upgrades. [Riftbound](/seraphine-riftbound/) · [Riftbound deck](/seraphine-riftbound-deck/).
+**Yes.** Her Radiance Legend uses Mind and Order. The separate deck guide covers the official Showdown Deck and potential upgrades. [Riftbound](/seraphine-riftbound/) · [Riftbound deck](/seraphine-riftbound-deck/).
 
 ## Corrections and sources
 
@@ -125,7 +125,7 @@ No. She was released as a new champion with a different kit. Riot originally des
 
 **Yes, the archive contains dated Claude and Gemini examples followed by corrections within those conversations.** Their answers are evidence of those outputs, not proof of a permanent model-wide fix. [Claude](/seraphine-claude/) · [Gemini](/seraphine-gemini/) · [Corrections register](/seraphine-corrections/).
 
-### Where should I start if I want primary sources rather than commentary?
+### Where can you find primary sources?
 
 **Start with Riot's original Champion Insights, the historical biography, Skarner's DreamSONG, the short story and the official champion theme.** Check dates and continuity before comparing them with later commentary. [Primary-source archive](/primary-source-archive/) · [Fact Check](/seraphine-fact-check/).
 

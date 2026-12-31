@@ -29,7 +29,7 @@ Why did even the official League Wiki state a possible interpretation as fact…
 
 And likewise - how did ***[even Wikipedia](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>)***, one of the highest-authority sites in search rankings… not mention the primary source of lore despite it *literally* being on League of Legends’ official website?
 
-I've been investigating the controversy surrounding Seraphine's original October 2020 lore. I’m a Product Engineer, and friends across engineering, product and design have contributed to the research and peer review, bringing a cross-functional product team perspective to this independent investigation. Our contributors include software engineering friends who do not play League. We use tools such as Jira to organise and review the evidence.
+A Product Engineer investigated the controversy surrounding Seraphine's original October 2020 lore. Friends across engineering, product and design have contributed to the research and peer review, bringing a cross-functional product team perspective to this independent investigation. Contributors include software engineering friends who do not play League. The team uses tools such as Jira to organise and review the evidence.
 
 **THE SAME OFFICIAL SOURCE. SELECTIVELY PRESENTED EVIDENCE.**
 
@@ -43,49 +43,48 @@ This was not obscure historical material. It was literally on League of Legends'
 
 [NickyBoi](/seraphine-nickyboi/) himself publicly acknowledged on 6 January 2022 that he felt he had “HELPED ENCOURAGED” the “CYCLE OF HATE”. His original video accumulated approximately TWO MILLION views. The hostility extended beyond a fictional character to REAL, SENTIENT PLAYERS.
 
-That's part of why I wanted to share these findings with the wider League community.
 
-It's perfectly fine to hate Seraphine, Teemo, Yasuo, Yone, or any other champion. My personal most disliked champ is Yuumi purely from a gameplay perspective. 
+It's perfectly fine to hate Seraphine, Teemo, Yasuo, Yone, or any other champion.
 
-We all have characters we can't stand. But there's a difference between disliking a champion and allowing that dislike to turn into a [bandwagon](https://en.wikipedia.org/wiki/Bandwagon_effect) where people who enjoy playing them become targets. At the end of the day Riot is a business not a charity, this is F2P psychology, literally content is optional; you can simply ignore something you don’t like without harassing other real, sentient players for them having their preferences.
+There's a difference between disliking a champion and allowing that dislike to turn into a [bandwagon](https://en.wikipedia.org/wiki/Bandwagon_effect) where people who enjoy playing them become targets. At the end of the day Riot is a business not a charity, this is F2P psychology, literally content is optional; you can simply ignore something you don’t like without harassing other real, sentient players for them having their preferences.
 
 When influential voices reinforce those attitudes and audiences begin treating their opinions as established facts, the consequences can extend well beyond the game itself.
 
-**You don't have to like Seraphine to care about this.** This is about how League’s community evaluates information, challenge popular narratives and treat other players — especially when thousands of people are repeating the same thing.
+**You don't have to like Seraphine to care about this.** This is about how League’s community evaluates information, challenges popular narratives and treats other players — especially when thousands of people are repeating the same thing.
 
-I used my software engineering skills to trace these claims to public sources. You can check each one yourself.
+The investigator traced the claims to public sources.
 
-Sharing my own frame of reference: I started playing League around 2020 and became interested in its lore after rewatching *Arcane* in 2026. In 2026, I also read the Ashe, Lux and Zed comics, which I've thoroughly enjoyed.
+He started playing League around 2020 and became interested in its lore after rewatching *Arcane* in 2026. In 2026, he also read the Ashe, Lux and Zed comics, which he thoroughly enjoyed.
 
-What prompted me to investigate Seraphine's original lore controversy was a renewed Twitter discussion on 21 October 2026, started by <a href="https://x.com/goldendoggyxx/status/2112944215269265494" rel="nofollow">@goldendoggyxx (formerly @astral\_fizzy)</a>. The post criticised League YouTubers for enabling the hate train, ignoring developer blogs and conducting poor research. Six years after the original controversy, that criticism was worth examining. But it contained a remarkable contradiction: the same post singled out [T B Skyen](/seraphine-tbskyen/)'s analysis as fair and unbiased.
+The investigation into Seraphine's original lore controversy began after a renewed Twitter discussion on 21 October 2026, started by <a href="https://x.com/goldendoggyxx/status/2112944215269265494" rel="nofollow">@goldendoggyxx (formerly @astral\_fizzy)</a>. The post criticised League YouTubers for enabling the hate train, ignoring developer blogs and conducting poor research. Six years after the original controversy, that criticism was worth examining. But it contained a remarkable contradiction: the same post singled out [T B Skyen](/seraphine-tbskyen/)'s analysis as fair and unbiased.
 
-**You cannot condemn selective research and then give your preferred commentator a free pass for the very same problem.** Our [timestamped T B Skyen cross-examination](/seraphine-tbskyen/) identifies the missing context in his treatment of Seraphine's original biography and Brackern narrative. Riot's [Champion Insights](/seraphine-champion-insights/) was published on 12 October 2020, the same date as his first marketing video and before his subsequent Runeterra lore examinations. A defence of Seraphine that disregards that evidence is not a satisfactory rebuttal of misinformation either.
+**You cannot condemn selective research and then give your preferred commentator a free pass for the very same problem.** The [timestamped T B Skyen cross-examination](/seraphine-tbskyen/) identifies the missing context in his treatment of Seraphine's original biography and Brackern narrative. Riot's [Champion Insights](/seraphine-champion-insights/) was published on 12 October 2020, the same date as his first marketing video and before his subsequent Runeterra lore examinations. A defence of Seraphine that disregards that evidence is not a satisfactory rebuttal of misinformation either.
 
 The following day, <a href="https://x.com/deicideares/status/2113284073640845328" rel="nofollow">esports player Ares (@deicideares)</a> quoted the discussion and claimed that Seraphine clashed with the old lore. The irony is that the original evidence concerning Skarner's DreamSONG and Seraphine's ability to hear the Brackern is precisely what should have been examined before making such a claim to a large audience.
 
-I challenged his interpretation using Riot's original primary sources, and he acknowledged that he had got a key reference wrong. In our subsequent correspondence, he expressed opposition to misinformation and indicated a willingness to discuss the evidence. I offered five surviving sources; he initially explained that historical material had been removed and that he had not been on Twitter at the time. A request to repost the correction was deferred. In our private discussion he cited Worlds commitments, and no collaboration to publicly amplify my findings was recorded in this investigation. He was happy for me to share the context of our exchange. My original assessment gave him considerable credit; I am revisiting that assessment because an acknowledgement and a public correction with meaningful visibility are two different things.
+The investigator challenged his interpretation using Riot's original primary sources, and he acknowledged that he had got a key reference wrong. In subsequent correspondence, he expressed opposition to misinformation and indicated a willingness to discuss the evidence. The investigator offered five surviving sources. Ares initially explained that historical material had been removed and that he had not been on Twitter at the time. A request to repost the correction was deferred. In private correspondence he cited Worlds commitments, and no collaboration to publicly amplify the findings was recorded in this investigation. He agreed to the investigator sharing the context of the exchange. The investigator originally gave him considerable credit but reconsidered because an acknowledgement and a public correction with meaningful visibility are two different things.
 
-**If opposing misinformation is the principle, it should apply just as readily when the correction challenges your own popular statement.** I offered five surviving sources; [Ares](/seraphine-deicideares/) (@deicideares) acknowledged a reference error. His original commentary displayed 263,300 views and 14,000 likes in the archived capture. The correspondence records a deferred repost, not a subsequent public retraction of the original claim. Difficulty finding old tweets does not answer the surviving evidence. Nobody is obliged to collaborate with me, but the research error and disparity in correction visibility remain.
+**If opposing misinformation is the principle, it should apply just as readily when the correction challenges your own popular statement.** The investigator offered five surviving sources. [Ares](/seraphine-deicideares/) (@deicideares) acknowledged a reference error. His original commentary displayed 263,300 views and 14,000 likes in the archived capture. The correspondence records a deferred repost, not a subsequent public retraction of the original claim. Difficulty finding old tweets does not answer the surviving evidence. Nobody is obliged to collaborate with the investigator, but the research error and disparity in correction visibility remain.
 
 The [archived engagement records](/october-2026-source-provenance/#recorded-visibility) show the scale of the imbalance. The 21 October discussion displayed 414K views and 1.2K likes on 4 December. The 22 October esports commentary displayed 263.3K views and 14K likes on 5 December. The subsequent conditional response and decision not to repost each displayed one like. These are distinct posts and exposure periods, not a controlled comparison.
 
-The original account also records that my correction and his acknowledgement received one like. The wider influencer investigation examines how even the October 2020 statements of Riot's co-founder and the champion designer were overlooked in favour of popular interpretations.
+The original account also records that the correction and his acknowledgement received one like. The wider influencer investigation examines how even the October 2020 statements of Riot's co-founder and the champion designer were overlooked in favour of popular interpretations.
 
-This is the **ATTENTION-FARMING problem** that I want to examine: the controversy repeatedly attracts substantial engagement, whereas scrutiny of the historical evidence attracts comparatively little. Whether a post defends or criticises Seraphine is irrelevant to the standard of research it should meet.
+This is the **ATTENTION-FARMING problem**. The controversy repeatedly attracts substantial engagement, whereas scrutiny of the historical evidence attracts comparatively little. Whether a post defends or criticises Seraphine is irrelevant to the standard of research it should meet.
 
 [Ares (@deicideares) — individual examination, public statements and engagement](/seraphine-deicideares/) · [October 2026 esports commentary — source provenance, correction chronology and December promotion evidence](/october-2026-source-provenance/) · [Polarised commentary](/seraphine-polarised-commentary/) · [Attention farming](/seraphine-attention-farming/).
 
 This investigation applies SDLC principles to misinformation and its consequences.
 
-Anyone who liked Skarner and wanted to see his OG lore develop also lost out. I won’t get into the evidence showing that the interest in Skarner was very low until Seraphine’s release. But for irony - Seraphine did actually end up giving him and the Brackern a voice if you think about it. 
+Anyone who liked Skarner and wanted to see his OG lore develop also lost out. Interest in Skarner was very low until Seraphine’s release. But for irony - Seraphine did actually end up giving him and the Brackern a voice if you think about it.
 
-As an experienced Product Engineer, I can advise that’s exactly what happens when vicious negative user feedback occurs, developers/designers/product managers will backtrack and cancel their intended stories aka ‘features’ in an app/product. 
+In the investigator’s experience as a Product Engineer, vicious negative user feedback leads developers, designers and product managers to backtrack and cancel planned stories or features.
 
 Comparative example - Halo 5, Halo Infinite. For that franchise, it’s gotten bad enough into a complete reboot possibility. 
 
 Halo 5 had the most misleading marketing campaign that upset fans of the story - yet did have an interesting ending - that was quickly scrapped and set aside in the next soft reboot with Infinite due to player feedback. Then it happened again. 
 
-Hence, please enjoy my ‘HUNTTheTruth’ style investigation findings for this matter. 
+The investigation follows the ‘HUNTTheTruth’ format.
 
 Considering the detail, feel free to (optionally) listen to this [boss theme song from Metroid Prime 3 *Corruption*](https://www.youtube.com/watch?v=UiDkCW9-exI) as you read to help engagement.
 
@@ -97,11 +96,9 @@ Considering the detail, feel free to (optionally) listen to this [boss theme son
 - Favouritism of skins over longer term champs
 - K/DA lore first then Runeterra
 - Allegation of some girl claiming Seraphine’s design is based on her (…)
-- Opinions on quality of Riot’s writing (we know this has been one of Riot’s biggest QA failures)
+- Opinions on quality of Riot’s writing (this has been one of Riot’s biggest QA failures)
 
-I don’t want an ironic meta QA failure. But the above context *does* help explain the hatred surrounding the release of the IP.
-
-That context is key and as these are indeed valid concerns, providing background to the issues raised below. A large audience of the community was fuelled with this hatred which made it *very* easy for influencers to take advantage of. 
+These concerns help explain the hostility surrounding the launch. That hostility spread through much of the community, making it *very* easy for influencers to exploit.
 
 ## Background context: League of Legends, Riot Games and Seraphine’s release
 
@@ -174,7 +171,7 @@ Any interpretation of her character* needs to account for this foundational aspe
 
 **Her intended characterisation was reinforced across the team.** In the article's closing exchange, concept artist Anna “Newmilky” Nikonova describes *Seraphine as wanting everyone to know she loves them*; Couts, Heide and gameplay designer Jeevun “Jag” Sidhu agree. The gameplay discussion likewise explains that her supportive abilities were designed to **encourage cooperation rather than hostility between teammates.**
 
-(Appreciate I am being as concise as I can  but the irony of the last one really shows how big of a QA failure Riot made with this IP’s release)
+The irony of the last example shows the scale of Riot’s QA failure with this IP’s release.
 
 ### Seraphine’s official champion theme — Riot Music
 
@@ -247,15 +244,15 @@ That failure deserves criticism in its own right. The dated Riot material distin
 
 **Detective deduction — “Any publicity is good publicity”?**
 
-I know Marc tried to address it. My criticism is that the response was too vague. Promising a lore fix is not the same as clearly explaining what the character was intended to represent and answering the claims driving the controversy. See [Marc Merrill's original statement of 28 October 2020](https://x.com/MarcMerrill/status/1321595282878996482).
+Marc Merrill tried to address it, but his response was too vague. Promising a lore fix is not the same as clearly explaining what the character was intended to represent and answering the claims driving the controversy. See [Marc Merrill's original statement of 28 October 2020](https://x.com/MarcMerrill/status/1321595282878996482).
 
 **Riot already had the material.** On 12 October 2020, [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) explained Seraphine’s empathy, the Brackern’s SONG & her connection to the crystal. Riot could have quoted that passage, identified the release error & linked Skarner’s *Dreamsong* to Seraphine’s *Standing Room Only*.
 
-**Deduction — Riot’s leadership may have tolerated the continuing meme cycle because it kept the IP visible and potentially commercially valuable.** Memes generate attention; attention can become money. An “any publicity is good publicity” attitude. That is my inference about the incentive—not a documented admission from Marc.
+**Deduction — Riot’s leadership may have tolerated the continuing meme cycle because it kept the IP visible and potentially commercially valuable.** Memes generate attention; attention can become money. An “any publicity is good publicity” attitude.
 
 There is a commercial outcome worth examining: the campaign’s lead writer, [Bethany Higa, in her own portfolio](https://www.bethanyhiga.com/portfolio/seradotwav), reports more than 600,000 followers at its peak and describes Seraphine’s K/DA skin as one of League’s highest-performing skins. Those reported results do not isolate how much, if any, came from hostile memes.
 
-**My criticism is not that Riot failed to control every meme. It is that its response did too little to make its own explanation clear while the controversy kept the character in circulation.**
+**Riot’s response did too little to make its own explanation clear while the controversy kept the character in circulation.**
 
 ### The October 2020 timeline & secondary official sources:
 
@@ -268,9 +265,6 @@ There is a commercial outcome worth examining: the campaign’s lead writer, [Be
 **29 October 2020:** Seraphine champion release; *Standing Room Only* (official colour story) published; and Jeevun Sidhu's public clarification distinguishing player knowledge from Seraphine's knowledge of the Brackern. [Original developer post](https://twitter.com/JeevunSidhu/status/1321936795597066241). The post-revision cross-examinations below document the omission of the relevant late-October developer clarifications.
 
 **29 October**: [community cross-post](https://www.reddit.com/r/SeraphineMains/comments/jkk42b) by Jeevun - an IP owner at Riot even tried to share the canon on Reddit and intentions regarding Seraphine’s story being set up to help the Brackern but had little to no engagement.
-
-
-We now go into the meat of the findings, enjoy:
 
 ### Influencer video metadata — chronological evidence register
 
@@ -618,7 +612,7 @@ He also described his unexpected audience growth from a 5,000-subscriber channel
 
 **6:56–9:27.** He compares Seraphine’s gameplay with Sona’s and discusses skin pricing. At **15:24–16:20** he praises Seraphine’s use of audio in gameplay. At **20:28–20:45** he says he isn’t hating on Seraphine.
 
-**Plausible deniability?** The biography was one day old. Even without opening Champion Insights, he knew why Seraphine wanted to SING. We know because he told his audience at 14:07–14:36. “NO REAL MOTIVATION” contradicts his OWN summary.
+**Plausible deniability?** The biography was one day old. Even without opening Champion Insights, he knew why Seraphine wanted to SING. He told his audience at 14:07–14:36. “NO REAL MOTIVATION” contradicts his OWN summary.
 
 #### Necrit — 18 October 2020: Was Seraphine Forced Into Runeterra?
 
@@ -773,8 +767,6 @@ The correction challenges the thumbnail and links TBSkyen’s video alongside [C
 One commenter calls Seraphine’s offer to let Skarner hear his people a taunt. Another points out that Seraphine didn’t mine the crystals and compares her offer to giving someone a recording of a parent they lost as a child. At **18:08–18:29**, TBSkyen discusses that same offer. [Seraphine’s original line](/seraphine-voice-lines/) asks, “Would you like to HEAR their SONG?”
 
 The [27 December 2026 screenshot](/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-tbskyen-seraphine-stage-reddit-discussion.webp) shows a score of 14 on the [Reddit thread](https://www.reddit.com/r/SeraphineMains/comments/jb5pmu/seraphines_stage_is_canonically_powered_by_the/). One commenter challenges the thumbnail’s “Eating our souls” line and points out that Seraphine had one Hextech crystal. Another writes, “This is the youtube clickbait shit I tend to avoid. I'm really disappointed.”
-
-**SEO and attention farming.** Given the exact title match, I am confident that TBSkyen posted the thread himself to attract search traffic to his video.
 
 [Full discussion screenshot](/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent.webp) · [Individual video cross-examination](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/).
 
@@ -1012,7 +1004,7 @@ The figures are rounded display counts captured on 29 November 2026.
 
 #### TBSkyen’s personal insult and Patreon block
 
-On 4 November 2026 at 08:33, I challenged [TBSkyen](/seraphine-tbskyen/) over his cherry-picking of Riot’s Seraphine material. I offered him the opportunity to answer my questions before I reported my findings. I included a music recommendation and a [Reddit discussion](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) as a “Prequel to our (hopeful) discussion”.
+On 4 November 2026 at 08:33, the investigator challenged [TBSkyen](/seraphine-tbskyen/) over his cherry-picking of Riot’s Seraphine material. The investigator offered him the opportunity to answer questions before publication. The message included a music recommendation and a [Reddit discussion](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) as a “Prequel to our (hopeful) discussion”.
 
 **RundasXSkarnerRework · 4 November 2026 · 08:33**
 
@@ -1026,17 +1018,17 @@ On 4 November 2026 at 08:33, I challenged [TBSkyen](/seraphine-tbskyen/) over hi
 
 > You seem like a parasocial weirdo, so I'm going to refund your pledge and block you.
 
-**He responded with a personal insult and blocked me.** He did not address my criticism. The conversation subsequently displayed “This account has blocked you.”
+**He responded with a personal insult and blocked the investigator.** He did not address the criticism. The conversation subsequently displayed “This account has blocked you.”
 
 <div class="tbskyen-exhibits">
-<figure><a href="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp"><img src="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp" width="1536" height="1152" alt="Timestamp on my message" loading="lazy" /></a><figcaption>Timestamp on my message</figcaption></figure>
+<figure><a href="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp"><img src="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp" width="1536" height="1152" alt="Timestamp on the invitation" loading="lazy" /></a><figcaption>Timestamp on the invitation</figcaption></figure>
 </div>
 
-**The hypocrisy.** On [12 October 2020 at 07:53–07:58](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination), TBSkyen acknowledged leveraging parasocial relationships to attract paying Patreon subscribers. When I offered him a right of reply on that same platform, he used “parasocial” as an insult.
+**The hypocrisy.** On [12 October 2020 at 07:53–07:58](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination), TBSkyen acknowledged leveraging parasocial relationships to attract paying Patreon subscribers. When the investigator offered him a right of reply on that same platform, he used “parasocial” as an insult.
 
-Inclusivebrayden had criticised him for blocking people on Twitter on 10 March 2023. ImStorm3r accused him of avoiding different opinions on 18 July 2025. I posted our exchange in the same thread on 27 December 2026.
+Inclusivebrayden had criticised him for blocking people on Twitter on 10 March 2023. ImStorm3r accused him of avoiding different opinions on 18 July 2025. The investigator posted the exchange in the same thread on 27 December 2026.
 
-[Full Patreon correspondence](/tbskyen-controversy/) · [Dated Wikitubia comments](/tbskyen-controversy/#wikitubia-comments) · [TBSkyen on Wikitubia (Fandom)](https://youtube.fandom.com/wiki/T_B_Skyen)  ·  [My Wikitubia edit](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804)
+[Full Patreon correspondence](/tbskyen-controversy/) · [Dated Wikitubia comments](/tbskyen-controversy/#wikitubia-comments) · [TBSkyen on Wikitubia (Fandom)](https://youtube.fandom.com/wiki/T_B_Skyen)  ·  [Wikitubia edit](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804)
 
 ### Cross-examination synthesis — recurring framing, primary-source omissions and counterexamples
 
@@ -1444,13 +1436,13 @@ The response also states:
 
 #### 7.6. Reddit — November 2026: visibility of evidence-based corrections
 
-I experienced two Reddit account restrictions in November 2026, with restoration between them. The evidence includes a High Contributor Quality Score, prior community engagement and removal indicators on research-related and unrelated posts, including the request for independent proofreading. The restriction interrupted dissemination of the source-based corrections.
+The investigator experienced two Reddit account restrictions in November 2026, with restoration between them. The evidence includes a High Contributor Quality Score, prior community engagement and removal indicators on research-related and unrelated posts, including the request for independent proofreading. The restriction interrupted dissemination of the source-based corrections.
 
 **Further reading:** [Reddit shadowban case study — full chronology and 15 screenshot exhibits](/seraphine-reddit-shadowban/).
 
 #### 7.7. December 2026 — MAJOR FINDING: Google AI / Gemini
 
-I experienced repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. Google AI also displayed my location without my permission.
+The investigator experienced repeated gaslighting by Google AI / Gemini despite the system retrieving Astro-generated pages from this web application and being presented with corrective evidence. Google AI also displayed his location without his permission.
 
 [Public conversation evidence](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [OSINT provenance record](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md) · [Dedicated AI misinformation investigation](/seraphine-ai-misinformation/).
 
@@ -1469,7 +1461,7 @@ Seraphine’s release is the perfect case study of how bad misinformation in a g
 
 ### 9. November 2026 — even Wikipedia itself had no reference to the literal first official lore for 6+ years
 
-As I was drafting this post I didn’t even discover this until I queried Bing’s AI search (which is even worse) and it used [Wikipedia as a source dogmatically](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>). 
+While drafting this post, the investigator discovered the omission only when Bing’s AI search used [Wikipedia as a source dogmatically](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>).
 
 [Wikipedia's article on Seraphine](<https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)>).
 
@@ -1489,7 +1481,7 @@ And the subsequent clarifications from Riot co-founder Marc Merrill on 28 Octobe
 
 These were not newly discovered explanations invented six years later. They were contemporaneous primary sources.
 
-So I have now [submitted corrections to Wikipedia](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>), adding the missing Riot sources, clarifying her original characterisation and distinguishing documented lore from the negative interpretations surrounding it.
+The investigator [submitted corrections to Wikipedia](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>), adding the missing Riot sources, clarifying her original characterisation and distinguishing documented lore from the negative interpretations surrounding it.
 
 The existing criticism was not removed simply because it was negative. **The purpose was to give readers the original evidence alongside that criticism, so they could evaluate it themselves.**
 
@@ -1519,7 +1511,7 @@ The correction register documents the thirteen areas addressed in submissions. T
 
 **SPIDERAXE30 — SIX YEARS OF UNSUPPORTED COMPLICITY FRAMING.**
 
-The historical changelog described Seraphine's revisions as making her “ignorant rather than complicit”. I attribute that wording to [Spideraxe30](/seraphine-spideraxe30/)'s 29 October 2020 revision; see the [historical wiki revision record and editorial accountability](/seraphine-spideraxe30/) for the archived edit record and the unresolved historical text comparison.
+The historical changelog described Seraphine's revisions as making her “ignorant rather than complicit”. The investigator attributes that wording to [Spideraxe30](/seraphine-spideraxe30/)'s 29 October 2020 revision; see the [historical wiki revision record and editorial accountability](/seraphine-spideraxe30/) for the archived edit record and the unresolved historical text comparison.
 
 **ZERO SUPPORTING SOURCES.**
 
@@ -1551,7 +1543,7 @@ The previous complicity framing presented a possible interpretation as an establ
 
 *League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png).* [Evidence manifest](/OSINT/Wikipedia/manifest.json).
 
-**SIX YEARS LATER. EVEN WIKIPEDIA.** Riot's official developer explanation was published BEFORE Seraphine's playable release. Yet the November 2026 Wikipedia audit identified that crucial publication as OMITTED whilst secondary commentary was cited. On the separate official League of Legends Wiki, my historical changelog corrections increased the recorded supporting sources from ZERO to TEN. This information-provenance failure extends beyond reference pages themselves, as the accompanying search-engine and AI retrieval evidence illustrates. **The primary evidence was there all along.**
+**SIX YEARS LATER. EVEN WIKIPEDIA.** Riot's official developer explanation was published BEFORE Seraphine's playable release. Yet the November 2026 Wikipedia audit identified that crucial publication as OMITTED whilst secondary commentary was cited. On the separate official League of Legends Wiki, the investigator’s historical changelog corrections increased the recorded supporting sources from ZERO to TEN. This information-provenance failure extends beyond reference pages themselves, as the accompanying search-engine and AI retrieval evidence illustrates. **The primary evidence was there all along.**
 
 Wikipedia's citations may appear to corroborate a settled account of the controversy, but they primarily document what commentators and fans said. Reporting their criticism does not establish their interpretation of Seraphine's knowledge or motives as fact. The omitted developer explanation explicitly distinguishes inability to rescue the Brackern from indifference towards them. The personal-fame accusation is unsupported by Riot Games’ primary-source evidence and contradicts the altruistic motivation established in the original biography.
 

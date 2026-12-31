@@ -41,19 +41,30 @@ test('technical SEO context and original MGS2 viewing share a collapsed toggle',
   assert.doesNotMatch(visible, /<details[^>]*\sopen(?:\s|>)/);
 });
 
-test('README establishes background before the problem statement and preserves evidence-led CTO and CPO sections', () => {
+test('README establishes background before the problem statement and links the NPO under Personal Statement', () => {
   const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
   const visible = source.replace(/<!--[\s\S]*?-->/g, '');
   const technical = readFileSync(new URL('../README-TECHNICAL.md', import.meta.url), 'utf8');
   const headings = [...visible.matchAll(/^## (.+)$/gm)].map(match => match[1]);
-  const background = headings.indexOf('Background Context');
-  const context = headings.indexOf('UNDERSTANDING THE CONTROVERSY');
-  const comparison = headings.indexOf('MISOGYNY — THE DISPROPORTIONATE HOSTILITY');
-  assert.ok(context >= 0 && comparison > context && background > comparison, 'Explain the controversy before the comparison and detailed background');
-  assert.deepEqual(headings.slice(background, background + 6), ['Background Context', 'Problem Statement', 'NPO Objective', 'Investigation Overview', 'Business Context and Impact', 'Research Scope and Methodology']);
-  for (const section of ['CTO Breakthroughs', 'CPO Review and Reader Advisory', 'Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
-  for (const fact of ['144', '£362.91', 'CTO BREAKTHROUGH', 'CPO REVIEW', 'COMPLICITY SAFETY ACT']) assert.ok(visible.includes(fact), fact);
-  assert.ok(visible.includes('**CPO REVIEW — estimated minimum reading and review time: 8+ hours.**'));
+  assert.deepEqual(headings.slice(0, 11), [
+    'SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES', 'Project Breakthroughs',
+    'Key Sections in This README', 'UNDERSTANDING THE CONTROVERSY — Background Context',
+    'Problem Statement', 'MISOGYNY — THE DISPROPORTIONATE HOSTILITY',
+    'COMMUNITY MISOGYNY — DOCUMENTED EVIDENCE', 'REAL PLAYER ABUSE — FIRST-HAND ACCOUNTS',
+    'Investigation Overview',
+    'Business Context and Impact', 'Research Scope and Methodology',
+  ]);
+  for (const section of ['Google AI citations', 'Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
+  for (const fact of ['144', '£362.91', 'Project Breakthroughs', 'Recommended background context — MGS2']) assert.ok(visible.includes(fact), fact);
+  assert.doesNotMatch(visible, /CTO BREAKTHROUGH|## CTO Breakthroughs/);
+  assert.doesNotMatch(visible, /NPO Objective|CPO Review|estimated minimum reading and review time|8\+ hours/i);
+  const statement = visible.split('## Personal Statement and Acknowledgements')[1].split('\n## ')[0];
+  const npoLink = '[Further information about the #WeAreZer0 NPO](docs/we-are-zero/PRINCIPLES.md)';
+  assert.equal(visible.split('NPO').length - 1, 1);
+  assert.ok(statement.includes(npoLink));
+  assert.ok(statement.indexOf(npoLink) > statement.indexOf('cto-legal-statement/'));
+  const principles = readFileSync(new URL('../docs/we-are-zero/PRINCIPLES.md', import.meta.url), 'utf8');
+  assert.match(principles, /COMPLICITY SAFETY ACT/);
   const integrity = JSON.parse(readFileSync(new URL('../public/OSINT/integrity/manifest.json', import.meta.url), 'utf8'));
   assert.ok(!Object.hasOwn(integrity, 'time_estimate'));
   assert.doesNotMatch(visible, /\*\*RED NOTICE — FAO: ASHA SHARMA|CTO STATUS: 1 HP|ENDGAME — X months|TE: 1 HR|!\[INVESTIGATION UPDATE/);
@@ -74,8 +85,16 @@ test('README establishes background before the problem statement and preserves e
 test('README establishes the original narrative and evidence before the meta-satire', () => {
   const visible = readFileSync(new URL('../README.md', import.meta.url), 'utf8').replace(/<!--[\s\S]*?-->/g, '');
   const sequence = [
-    '## Background Context',
-    '### League of Legends',
+    '## UNDERSTANDING THE CONTROVERSY — Background Context',
+    '## Problem Statement',
+    'Seraphine is so pretty, which inspired me to design a new skin.',
+    'MrTalkingTree (u/JoJoOfTheStorm)',
+    '## MISOGYNY — THE DISPROPORTIONATE HOSTILITY',
+    'The brackern fuel our city, our future... All I can do is SING THEIR ELEGY.',
+    'MrTalkingTree failed to answer any questions.',
+    '### 18 December 2026 — Misinformation amplified, factual corrections ignored',
+    '## Investigation Overview',
+    '## THE ORIGINAL PRIMARY SOURCES — 2016 AND 2020',
     '### K/DA — music and alternative universes',
     '### Seraphine and @seradotwav — 2020',
     '### Skarner and the Brackern — DreamSONG (May 2016)',
@@ -83,14 +102,10 @@ test('README establishes the original narrative and evidence before the meta-sat
     '### Champion Insights: Seraphine — 12 October 2020',
     'Rayla Heide, the narrative writer behind Skarner',
     'She may not be able to save them, but that doesn’t mean she doesn’t care for them',
-    'The brackern fuel our city, our future. All I can do is SING their ELEGY.',
     'Her hextech crystal had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish.',
-    '## Problem Statement',
-    '### 18 December 2026 — Misinformation amplified, factual corrections ignored',
     '### The hypocrisy, tragic meta-irony and meta-satire of #JusticeForSkarner',
     'The ultimate meta-satire:',
     'The cancelled lore now continues in the same universe as',
-    '## NPO Objective',
   ];
   let previous = -1;
   for (const term of sequence) {
@@ -99,4 +114,16 @@ test('README establishes the original narrative and evidence before the meta-sat
     previous = position;
   }
   assert.doesNotMatch(visible, /NightmareSONG/);
+});
+
+test('the Problem Statement compares the two dated body-horror exhibits side by side', () => {
+  const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  const problem = source.split('## Problem Statement')[1].split('## MISOGYNY —')[0];
+  const row = problem.split('\n').find(line => line.includes('<img'));
+  assert.ok(row?.includes('seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png'));
+  assert.ok(row.includes('2026-it-that-sings-instagram-engagement.jpeg'));
+  assert.match(problem, /content warning: fictional body horror/i);
+  for (const [, path] of row.matchAll(/<img src="([^"]+)"/g)) {
+    assert.ok(readFileSync(new URL('../' + path, import.meta.url)).length > 0);
+  }
 });

@@ -49,7 +49,7 @@ The two platforms have separate cosmetic inventories. The Prestige edition is no
 
 ## Chromas and value
 
-The PC catalogue lists Amethyst, Catseye, Emerald, Obsidian, Pearl, Rose Quartz, Ruby and Sapphire. The original normal design is our recommendation for everyday festival styling at the ordinary Epic price; Prestige is a separate fashion-led collectible. Preview the actual spell visuals and recall before choosing a chroma.
+The PC catalogue lists Amethyst, Catseye, Emerald, Obsidian, Pearl, Rose Quartz, Ruby and Sapphire. Choose the original design for everyday festival styling at the ordinary Epic price; Prestige is a separate fashion-led collectible. Preview the actual spell visuals and recall before choosing a chroma.
 
 The wide group composition also works better as a desktop wallpaper than a narrow portrait crop: the fellow performers provide context. [Official wallpaper gallery](/seraphine-wallpaper/).
 

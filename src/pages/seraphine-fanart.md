@@ -111,7 +111,7 @@ Follow the original artist rather than an uncredited repost. A public image is n
 
 ## Frequently asked questions
 
-### Where can I find the original Seraphine fanart from 2020?
+### Where can you find the original Seraphine fanart from 2020?
 
 The October 2020 Inven Global feature links six artists, while MeiSyren's original POPStar portrait dates to 4 October. The original links above lead directly to those works.
 
@@ -119,13 +119,13 @@ The October 2020 Inven Global feature links six artists, while MeiSyren's origin
 
 No. Riot's commissioned and published game illustrations are official assets. Fanart consists of independently created interpretations, including unofficial skin concepts.
 
-### Can I use fanart as a wallpaper?
+### Can you use fanart as a wallpaper?
 
 Follow the artist's published terms. For official splash images and screen-size guidance, use the [Seraphine wallpaper gallery](/seraphine-wallpaper/).
 
-### Where can I find cosplay references?
+### Where can you find cosplay references?
 
-Our [Seraphine cosplay guide](/seraphine-cosplay/) links Riot's original Star Guardian costume sheets and explains costume construction.
+The [Seraphine cosplay guide](/seraphine-cosplay/) links Riot's original Star Guardian costume sheets and explains costume construction.
 
 ## Sources
 

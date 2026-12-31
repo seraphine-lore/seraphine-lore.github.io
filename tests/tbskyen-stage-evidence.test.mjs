@@ -51,7 +51,8 @@ test('stage evidence opens the article and keeps the Reddit discussion with its 
       assert.match(page, /^## Reddit — identical video title and historical lore correction$/m);
       assert.ok(page.indexOf('## Reddit —') < page.indexOf('## Related sources'));
     }
-    assert.ok(page.includes('Given the exact title match, I am confident that TBSkyen posted the thread himself'));
+    assert.ok(page.includes("the identical title of [TBSkyen's 13 October 2020 video]"));
+    assert.doesNotMatch(page, /TBSkyen posted the thread himself|Given the exact title match, I am confident/);
     assert.ok(!page.includes('Reddit displays the author as'));
     for (const image of video.redditEvidence.images) {
       assert.equal(page.split('![' + image.alt + '](' + image.src + ')').length, 2);

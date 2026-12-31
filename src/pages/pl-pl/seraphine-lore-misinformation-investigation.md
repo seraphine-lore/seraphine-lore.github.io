@@ -12,7 +12,7 @@ Riot Games opublikował kluczowe dowody dotyczące fabuły w źródle pierwotnym
 
 W analizach influencerów przedstawiano materiały pochodzące właśnie z tej publikacji, a jej kluczowe wyjaśnienia fabularne POMINIĘTO.
 
-Moja ocena: to MANIPULOWANIE ODBIORCAMI poprzez WYBIÓRCZE PRZEDSTAWIANIE DOWODÓW i sprzedawanie im mylącej narracji o charakterystyce Seraphine.
+To MANIPULOWANIE ODBIORCAMI poprzez WYBIÓRCZE PRZEDSTAWIANIE DOWODÓW i sprzedawanie im mylącej narracji o charakterystyce Seraphine.
 
 Tymczasem sami influencerzy otwarcie przyznawali, jakie bodźce komercyjne i związane z zaangażowaniem odbiorców towarzyszą ich treściom.
 
@@ -28,7 +28,7 @@ Dlaczego nawet oficjalna League Wiki przedstawiała jedną z możliwych interpre
 
 I podobnie — jak to możliwe, że ***[nawet Wikipedia](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>)***, jedna z witryn o najwyższym autorytecie w wynikach wyszukiwania… nie wspominała o pierwotnym źródle fabuły, chociaż znajdowało się ono *dosłownie* na oficjalnej stronie League of Legends?
 
-Badam kontrowersje wokół pierwotnej historii Seraphine z października 2020 roku. Jestem inżynierem produktu (Product Engineer), a moi znajomi z obszarów inżynierii, produktu i projektowania uczestniczyli w badaniach oraz wzajemnej weryfikacji, wnosząc perspektywę interdyscyplinarnego zespołu produktowego do tej niezależnej analizy. Wśród współpracowników są znajomi inżynierowie oprogramowania, którzy nie grają w League. Do organizowania i weryfikowania dowodów korzystamy z narzędzi takich jak Jira.
+Autor analizy, inżynier produktu (Product Engineer), zbadał kontrowersje wokół pierwotnej historii Seraphine z października 2020 roku. Jego znajomi z obszarów inżynierii, produktu i projektowania uczestniczyli w badaniach oraz wzajemnej weryfikacji, wnosząc perspektywę interdyscyplinarnego zespołu produktowego do tej niezależnej analizy. Wśród współpracowników są znajomi inżynierowie oprogramowania, którzy nie grają w League. Do organizowania i weryfikowania dowodów zespół korzysta z narzędzi takich jak Jira.
 
 **TO SAMO OFICJALNE ŹRÓDŁO. WYBIÓRCZO PRZEDSTAWIONE DOWODY.**
 
@@ -42,49 +42,47 @@ Nie był to trudno dostępny materiał historyczny. Znajdował się dosłownie n
 
 Sam [NickyBoi](/seraphine-nickyboi/) 6 stycznia 2022 roku publicznie przyznał, że czuł, iż „HELPED ENCOURAGED” (POMÓGŁ PODSYCIĆ) „CYCLE OF HATE” (CYKL NIENAWIŚCI). Jego pierwotny film zgromadził około DWÓCH MILIONÓW wyświetleń. Wrogość wykroczyła poza fikcyjną postać i dotknęła PRAWDZIWYCH, CZUJĄCYCH GRACZY.
 
-To jeden z powodów, dla których chciałem podzielić się tymi ustaleniami z szerszą społecznością League.
+Można nienawidzić Seraphine, Teemo, Yasuo, Yone czy dowolnego innego bohatera.
 
-Można nienawidzić Seraphine, Teemo, Yasuo, Yone czy dowolnego innego bohatera. Osobiście najbardziej nie lubię Yuumi, wyłącznie ze względu na rozgrywkę.
-
-Każdy z nas ma postacie, których nie znosi. Istnieje jednak różnica między niechęcią do bohatera a pozwoleniem, by przerodziła się w [efekt owczego pędu](https://en.wikipedia.org/wiki/Bandwagon_effect), w którym osoby lubiące nim grać stają się celem ataków. Ostatecznie Riot to przedsiębiorstwo, a nie organizacja charytatywna. Taka jest psychologia F2P: treści są dosłownie opcjonalne; można po prostu ignorować to, czego się nie lubi, zamiast nękać innych prawdziwych, czujących graczy za ich preferencje.
+Każdy gracz ma postacie, których nie znosi. Istnieje jednak różnica między niechęcią do bohatera a pozwoleniem, by przerodziła się w [efekt owczego pędu](https://en.wikipedia.org/wiki/Bandwagon_effect), w którym osoby lubiące nim grać stają się celem ataków. Ostatecznie Riot to przedsiębiorstwo, a nie organizacja charytatywna. Taka jest psychologia F2P: treści są dosłownie opcjonalne; można po prostu ignorować to, czego się nie lubi, zamiast nękać innych prawdziwych, czujących graczy za ich preferencje.
 
 Gdy wpływowe osoby wzmacniają takie postawy, a odbiorcy zaczynają traktować ich opinie jako ustalone fakty, skutki mogą wykroczyć daleko poza samą grę.
 
-**Nie trzeba lubić Seraphine, żeby ten problem miał dla nas znaczenie.** Chodzi o to, jak społeczność League ocenia informacje, kwestionuje popularne narracje i traktuje innych graczy — zwłaszcza gdy tysiące ludzi powtarzają to samo.
+**Nie trzeba lubić Seraphine, żeby ten problem miał znaczenie.** Chodzi o to, jak społeczność League ocenia informacje, kwestionuje popularne narracje i traktuje innych graczy — zwłaszcza gdy tysiące ludzi powtarzają to samo.
 
-Te ustalenia zasługują na otwartą analizę, z udostępnieniem oryginalnych źródeł, aby każdy mógł je samodzielnie ocenić. Jako inżynier oprogramowania potrafię korzystać z OSINT, ale wszystko jest publicznie i otwarcie dostępne.
+Te ustalenia zasługują na otwartą analizę, z udostępnieniem oryginalnych źródeł, aby każdy mógł je samodzielnie ocenić. Autor wykorzystał metody OSINT do analizy publicznie dostępnych źródeł.
 
-Mój własny punkt odniesienia: zacząłem grać w League około 2020 roku, a jej fabułą zainteresowałem się po ponownym obejrzeniu *Arcane* w 2026 roku. W 2026 roku przeczytałem również komiksy o Ashe, Lux i Zedzie, które bardzo mi się podobały.
+Autor zaczął grać w League około 2020 roku, a jej fabułą zainteresował się po ponownym obejrzeniu *Arcane* w 2026 roku. W 2026 roku przeczytał również komiksy o Ashe, Lux i Zedzie, które bardzo mu się podobały.
 
-Do zbadania kontrowersji wokół pierwotnej historii Seraphine skłoniła mnie odnowiona dyskusja na Twitterze z 21 października 2026 roku, rozpoczęta przez <a href="https://x.com/goldendoggyxx/status/2112944215269265494" rel="nofollow">@goldendoggyxx (dawniej @astral\_fizzy)</a>. Wpis krytykował youtuberów zajmujących się League za umożliwienie fali nienawiści, ignorowanie blogów twórców i nierzetelne badania. Sześć lat po pierwotnej kontrowersji warto było przyjrzeć się tej krytyce. Zawierała jednak niezwykłą sprzeczność: w tym samym wpisie wyróżniono analizę [T B Skyena](/seraphine-tbskyen/) jako sprawiedliwą i bezstronną.
+Do zbadania kontrowersji wokół pierwotnej historii Seraphine skłoniła autora odnowiona dyskusja na Twitterze z 21 października 2026 roku, rozpoczęta przez <a href="https://x.com/goldendoggyxx/status/2112944215269265494" rel="nofollow">@goldendoggyxx (dawniej @astral\_fizzy)</a>. Wpis krytykował youtuberów zajmujących się League za umożliwienie fali nienawiści, ignorowanie blogów twórców i nierzetelne badania. Sześć lat po pierwotnej kontrowersji warto było przyjrzeć się tej krytyce. Zawierała jednak niezwykłą sprzeczność: w tym samym wpisie wyróżniono analizę [T B Skyena](/seraphine-tbskyen/) jako sprawiedliwą i bezstronną.
 
-**Nie można potępiać wybiórczego badania źródeł, a następnie zwalniać ulubionego komentatora z odpowiedzialności za dokładnie ten sam problem.** Nasza [analiza T B Skyena z oznaczeniami czasu](/seraphine-tbskyen/) wskazuje brakujący kontekst w jego omówieniu pierwotnej biografii Seraphine i historii Brackernów. Riot opublikował [Champion Insights](/seraphine-champion-insights/) 12 października 2020 roku, tego samego dnia co jego pierwszy film o marketingu i przed jego późniejszymi analizami historii Runeterry. Obrona Seraphine ignorująca te dowody również nie jest zadowalającym sprostowaniem dezinformacji.
+**Nie można potępiać wybiórczego badania źródeł, a następnie zwalniać ulubionego komentatora z odpowiedzialności za dokładnie ten sam problem.** [Analiza T B Skyena z oznaczeniami czasu](/seraphine-tbskyen/) wskazuje brakujący kontekst w jego omówieniu pierwotnej biografii Seraphine i historii Brackernów. Riot opublikował [Champion Insights](/seraphine-champion-insights/) 12 października 2020 roku, tego samego dnia co jego pierwszy film o marketingu i przed jego późniejszymi analizami historii Runeterry. Obrona Seraphine ignorująca te dowody również nie jest zadowalającym sprostowaniem dezinformacji.
 
 Następnego dnia <a href="https://x.com/deicideares/status/2113284073640845328" rel="nofollow">gracz esportowy Ares (@deicideares)</a> zacytował dyskusję i stwierdził, że Seraphine była sprzeczna ze starą fabułą. Ironia polega na tym, że właśnie pierwotne dowody dotyczące DreamSONG Skarnera i zdolności Seraphine do słyszenia Brackernów należało zbadać przed przedstawieniem takiej tezy szerokiej publiczności.
 
-Zakwestionowałem jego interpretację, korzystając z oryginalnych źródeł pierwotnych Riot, a on przyznał, że błędnie wskazał kluczowe odniesienie. W późniejszej korespondencji wyraził sprzeciw wobec dezinformacji i gotowość do dyskusji o dowodach. Zaoferowałem pięć zachowanych źródeł; początkowo wyjaśnił, że materiały historyczne zostały usunięte i że nie korzystał wówczas z Twittera. Prośbę o ponowne udostępnienie sprostowania odłożono. W prywatnej rozmowie powołał się na zobowiązania związane z Worlds; w tej analizie nie odnotowano współpracy w celu publicznego rozpowszechnienia moich ustaleń. Zgodził się, abym udostępnił kontekst naszej wymiany zdań. Początkowo przyznałem mu wiele uznania; ponownie rozważam tę ocenę, ponieważ przyznanie się do błędu i publiczne sprostowanie o znaczącej widoczności to dwie różne rzeczy.
+Autor analizy zakwestionował jego interpretację, korzystając z oryginalnych źródeł pierwotnych Riot, a on przyznał, że błędnie wskazał kluczowe odniesienie. W późniejszej korespondencji wyraził sprzeciw wobec dezinformacji i gotowość do dyskusji o dowodach. Autor przedstawił pięć zachowanych źródeł. Ares początkowo wyjaśnił, że materiały historyczne zostały usunięte i że nie korzystał wówczas z Twittera. Prośbę o ponowne udostępnienie sprostowania odłożono. W prywatnej rozmowie powołał się na zobowiązania związane z Worlds; w tej analizie nie odnotowano współpracy w celu publicznego rozpowszechnienia ustaleń. Zgodził się na udostępnienie kontekstu rozmowy. Autor początkowo docenił jego reakcję, ale ponownie rozważył tę ocenę ze względu na różnicę między przyznaniem się do błędu a zasięgiem publicznego sprostowania.
 
-**Jeżeli zasadą jest sprzeciw wobec dezinformacji, należy ją stosować równie konsekwentnie, gdy sprostowanie podważa własną popularną wypowiedź.** Zaoferowałem pięć zachowanych źródeł; [Ares](/seraphine-deicideares/) (@deicideares) przyznał się do błędu w odniesieniu. Jego pierwotny komentarz miał 263 300 wyświetleń i 14 000 polubień na zarchiwizowanym zrzucie. Korespondencja dokumentuje odłożone udostępnienie sprostowania, a nie późniejsze publiczne wycofanie pierwotnej tezy. Trudności w znalezieniu starych tweetów nie stanowią odpowiedzi na zachowane dowody. Nikt nie ma obowiązku ze mną współpracować, ale błąd badawczy i dysproporcja widoczności sprostowania pozostają.
+**Jeżeli zasadą jest sprzeciw wobec dezinformacji, należy ją stosować równie konsekwentnie, gdy sprostowanie podważa własną popularną wypowiedź.** Autor przedstawił pięć zachowanych źródeł. [Ares](/seraphine-deicideares/) (@deicideares) przyznał się do błędu w odniesieniu. Jego pierwotny komentarz miał 263 300 wyświetleń i 14 000 polubień na zarchiwizowanym zrzucie. Korespondencja dokumentuje odłożone udostępnienie sprostowania, a nie późniejsze publiczne wycofanie pierwotnej tezy. Trudności w znalezieniu starych tweetów nie stanowią odpowiedzi na zachowane dowody. Nikt nie ma obowiązku współpracować z autorem analizy, ale błąd badawczy i dysproporcja widoczności sprostowania pozostają.
 
 [Zarchiwizowane dane o zaangażowaniu](/october-2026-source-provenance/#recorded-visibility) pokazują skalę dysproporcji. Dyskusja z 21 października miała 414 tys. wyświetleń i 1,2 tys. polubień w dniu 4 grudnia. Komentarz esportowy z 22 października miał 263,3 tys. wyświetleń i 14 tys. polubień w dniu 5 grudnia. Późniejsza warunkowa odpowiedź oraz decyzja o nieudostępnieniu sprostowania miały po jednym polubieniu. To odrębne wpisy i okresy ekspozycji, a nie kontrolowane porównanie.
 
-Pierwotna relacja dokumentuje również, że moje sprostowanie i jego przyznanie się do błędu otrzymały po jednym polubieniu. Szersza analiza influencerów bada, jak nawet wypowiedzi współzałożyciela Riot i projektanta bohaterki z października 2020 roku były pomijane na rzecz popularnych interpretacji.
+Pierwotna relacja dokumentuje również, że sprostowanie autora i jego przyznanie się do błędu otrzymały po jednym polubieniu. Szersza analiza influencerów bada, jak nawet wypowiedzi współzałożyciela Riot i projektanta bohaterki z października 2020 roku były pomijane na rzecz popularnych interpretacji.
 
-To właśnie **PROBLEM POZYSKIWANIA UWAGI (ATTENTION FARMING)**, który chcę zbadać: kontrowersja wielokrotnie przyciąga znaczne zaangażowanie, podczas gdy analiza historycznych dowodów przyciąga go stosunkowo niewiele. Niezależnie od tego, czy wpis broni Seraphine, czy ją krytykuje, powinien spełniać ten sam standard rzetelności.
+To właśnie **PROBLEM POZYSKIWANIA UWAGI (ATTENTION FARMING)**. Kontrowersja wielokrotnie przyciąga znaczne zaangażowanie, podczas gdy analiza historycznych dowodów przyciąga go stosunkowo niewiele. Niezależnie od tego, czy wpis broni Seraphine, czy ją krytykuje, powinien spełniać ten sam standard rzetelności.
 
 [Ares (@deicideares) — indywidualna analiza, publiczne wypowiedzi i zaangażowanie](/seraphine-deicideares/) · [Komentarz esportowy z października 2026 — pochodzenie źródeł, chronologia sprostowania i dowody promocji w grudniu](/october-2026-source-provenance/) · [Spolaryzowane komentarze](/seraphine-polarised-commentary/) · [Pozyskiwanie uwagi](/seraphine-attention-farming/).
 
 Ta analiza stosuje zasady cyklu życia wytwarzania oprogramowania (SDLC) do dezinformacji i jej konsekwencji.
 
-Stracili na tym również wszyscy, którzy lubili Skarnera i chcieli zobaczyć rozwój jego pierwotnej historii. Nie będę tu omawiał dowodów na to, że zainteresowanie Skarnerem było bardzo małe aż do premiery Seraphine. Ale ironia polega na tym, że ostatecznie Seraphine rzeczywiście dała mu i Brackernom głos, jeśli się nad tym zastanowić.
+Stracili na tym również wszyscy, którzy lubili Skarnera i chcieli zobaczyć rozwój jego pierwotnej historii. Zainteresowanie Skarnerem było bardzo małe aż do premiery Seraphine. Ale ironia polega na tym, że ostatecznie Seraphine rzeczywiście dała mu i Brackernom głos, jeśli się nad tym zastanowić.
 
-Jako doświadczony inżynier produktu mogę powiedzieć, że dokładnie tak dzieje się w przypadku zaciekle negatywnych opinii użytkowników: deweloperzy, projektanci i menedżerowie produktu wycofują się i anulują zamierzone historie, czyli „funkcje” aplikacji lub produktu.
+Z doświadczenia autora jako inżyniera produktu wynika, że pod wpływem skrajnie negatywnych opinii użytkowników deweloperzy, projektanci i menedżerowie produktu wycofują się i anulują zamierzone historie, czyli „funkcje” aplikacji lub produktu.
 
 Przykład porównawczy — Halo 5, Halo Infinite. W przypadku tej serii sytuacja stała się na tyle poważna, że możliwy jest całkowity restart.
 
 Halo 5 miało wyjątkowo mylącą kampanię marketingową, która zdenerwowała fanów fabuły — a jednak miało interesujące zakończenie — szybko porzucone i odsunięte na bok w kolejnym miękkim restarcie, Infinite, ze względu na opinie graczy. Potem sytuacja się powtórzyła.
 
-Zapraszam więc do zapoznania się z wynikami mojej analizy w stylu „HUNTTheTruth”.
+Analiza nawiązuje do formatu „HUNTTheTruth”.
 
 Z uwagi na szczegółowość materiału można (opcjonalnie) posłuchać podczas lektury [motywu walki z bossem z Metroid Prime 3 *Corruption*](https://www.youtube.com/watch?v=UiDkCW9-exI), aby ułatwić skupienie.
 
@@ -96,11 +94,9 @@ Z uwagi na szczegółowość materiału można (opcjonalnie) posłuchać podczas
 - Faworyzowanie skórek kosztem bohaterów dostępnych od dawna
 - Najpierw historia K/DA, potem Runeterry
 - Zarzut pewnej dziewczyny twierdzącej, że projekt Seraphine jest na niej wzorowany (…)
-- Opinie o jakości pisarstwa Riot (wiemy, że był to jeden z największych błędów QA Riot)
+- Opinie o jakości pisarstwa Riot (był to jeden z największych błędów QA Riot)
 
-Mam kilka ciekawych opinii na temat niektórych powyższych punktów, ale pomijam je, aby zachować ścisły zakres analizy.
-
-Nie chcę doprowadzić do ironicznego błędu QA na poziomie meta. Powyższy kontekst *pomaga* jednak wyjaśnić nienawiść wokół premiery tego IP.
+Powyższy kontekst *pomaga* wyjaśnić nienawiść wokół premiery tego IP.
 
 Ten kontekst jest kluczowy, a ponieważ są to rzeczywiście uzasadnione obawy, stanowią tło poruszanych poniżej problemów. Nienawiść podsycała znaczną część społeczności, co *bardzo* ułatwiło influencerom wykorzystanie sytuacji.
 
@@ -258,7 +254,7 @@ Marc próbował się do tego odnieść. Odpowiedź była zbyt ogólna. Obietnica
 
 **Riot posiadał już te materiały.** Jego własny [artykuł Champion Insights z 12 października 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) wprost wyjaśniał empatię Seraphine, pieśń Brackernów i jej więź z kryształem. Riot mógł bezpośrednio przywołać to wyjaśnienie w odpowiedzi: wskazać niespójny materiał, wyjaśnić zamierzoną charakterystykę i odróżnić ją od wrogiej interpretacji. Mógł też wprost powiązać *Dreamsong* Skarnera ze *Standing Room Only* Seraphine. Nie wymagałoby to wymyślania nowej historii.
 
-**Dedukcja — kierownictwo Riot mogło tolerować trwający cykl memów, ponieważ utrzymywał widoczność IP i potencjalnie jego wartość komercyjną.** Memy generują uwagę; uwagę można zamienić w pieniądze. Podejście „każdy rozgłos jest dobry”. To moja dedukcja na temat bodźców, a nie udokumentowane przyznanie się Marca.
+**Dedukcja — kierownictwo Riot mogło tolerować trwający cykl memów, ponieważ utrzymywał widoczność IP i potencjalnie jego wartość komercyjną.** Memy generują uwagę; uwagę można zamienić w pieniądze. Podejście „każdy rozgłos jest dobry”.
 
 Istnieje wynik komercyjny, któremu warto się przyjrzeć: główna autorka kampanii, [Bethany Higa, we własnym portfolio](https://www.bethanyhiga.com/portfolio/seradotwav), podaje ponad 600 000 obserwujących w szczytowym okresie i opisuje skórkę K/DA Seraphine jako jedną z najlepiej sprzedających się skórek League. Te wyniki nie pozwalają wyodrębnić, jaka ich część — o ile jakakolwiek — wynikała z wrogich memów.
 
@@ -275,9 +271,6 @@ Istnieje wynik komercyjny, któremu warto się przyjrzeć: główna autorka kamp
 **29 października 2020:** premiera Seraphine; publikacja *Standing Room Only* (oficjalnego opowiadania fabularnego); publiczne wyjaśnienie Jeevuna Sidhu rozróżniające wiedzę graczy od wiedzy Seraphine o Brackernach. [Pierwotny wpis twórcy](https://twitter.com/JeevunSidhu/status/1321936795597066241). Poniższe analizy przeprowadzone po zmianach dokumentują pominięcie odpowiednich wyjaśnień twórców z końca października.
 
 **29 października:** [wpis udostępniony także społeczności](https://www.reddit.com/r/SeraphineMains/comments/jkk42b) przez Jeevuna — osoba odpowiedzialna za IP w Riot próbowała nawet przekazać na Reddicie kanon i intencje dotyczące historii Seraphine, przygotowywanej z myślą o pomocy Brackernom, lecz zaangażowanie było znikome lub żadne.
-
-
-Przechodzimy teraz do sedna ustaleń, miłej lektury:
 
 ### Metadane filmów influencerów — chronologiczny rejestr dowodów
 
@@ -423,9 +416,9 @@ Czytane łącznie zmiany #5 i #6 pokazują, że Brackernowie są uwzględnieni w
 
 Poniższe datowane filmy zestawiono z materiałami Riot dostępnymi w czasie ich publikacji.
 
-***Nie badamy tego, czy influencer miał prawo nie lubić Seraphine.***
+***Prawo influencera do niechęci wobec Seraphine nie budzi wątpliwości.***
 
-Badamy, czy twierdzenia dotyczące faktów i charakterystyki postaci miały oparcie w materiałach pierwotnych Riot dostępnych w dniu publikacji każdego filmu, jaki istotny kontekst POMINIĘTO oraz czy widzom przedstawiono wystarczające dowody pozwalające odróżnić ustaloną charakterystykę od krytyki wykonania Riot. Porównanie śledzi również powtarzające się interpretacje i udokumentowane wzajemne odwołania influencerów.
+Analiza sprawdza, czy twierdzenia dotyczące faktów i charakterystyki postaci miały oparcie w materiałach pierwotnych Riot dostępnych w dniu publikacji każdego filmu, jaki istotny kontekst POMINIĘTO oraz czy widzom przedstawiono wystarczające dowody pozwalające odróżnić ustaloną charakterystykę od krytyki wykonania Riot. Porównanie śledzi również powtarzające się interpretacje i udokumentowane wzajemne odwołania influencerów.
 
 #### Skooch — 12 października 2020: The Most CRINGE Thing Riot Has Done
 
@@ -477,7 +470,7 @@ Jednak film [NickyBoia](/nickyboi-why-seraphine-is-everything-wrong-with-modern-
 
 **Dowód wizualny — 10:07 / 18:15:** Zrzut ekranu (30 listopada 2026; oryginalny plik `1000293780.png`) przedstawia trzy projekty koncepcyjne Seraphine i towarzyszące im warianty platformy pokazane w filmie [NickyBoia](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/), w rozdziale zatytułowanym „LiterallyNoOne - Boondogglery”. Grafiki odpowiadają materiałom projektowym wskazanym w [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) Riot (12 października 2020). [Zobacz oryginalną klatkę w 10:07](/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png). Około 40 sekund później, w przeanalizowanym fragmencie 10:47–11:32, Seraphine określono jako <span data-nosnippet="">narcystyczną, egoistyczną socjopatkę</span>. Zrzut pozwala przypisać użycie grafiki do odtwarzalnego znacznika czasu; kolejność wzmacnia udokumentowany kontrast między wybranym materiałem wizualnym a POMINIĘTYM kontekstem fabularnym. [Dowód wizualny](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Indywidualna analiza filmu](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/).
 
-**CHERRY-PICKING — CZTERDZIEŚCI SEKUND RÓŻNICY.** W **10:07** [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) pokazuje grafikę koncepcyjną pochodzącą z *Champion Insights: Seraphine* Riot. Około CZTERDZIEŚCI SEKUND później (10:47–11:32) określa Seraphine jako „<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH (NARCYSTYCZNĄ, EGOISTYCZNĄ SOCJOPATKĘ)</span>”. Publikacja zawierająca tę grafikę, wydana DWANAŚCIE DNI wcześniej, wprost ustala EMPATIĘ jako fundament jej charakterystyki, wyjaśnia PIEŚŃ Brackernów i jej więź z kryształem oraz rozróżnia niemożność uratowania uwięzionych dusz od obojętności. Ten kluczowy kontekst POMINIĘTO. Moja ocena: to wybiórcze przedstawienie stanowi manipulowanie odbiorcami. Pokazano im grafikę Riot, jednocześnie nie udostępniając w filmie towarzyszącego jej kontekstu fabularnego.
+**CHERRY-PICKING — CZTERDZIEŚCI SEKUND RÓŻNICY.** W **10:07** [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) pokazuje grafikę koncepcyjną pochodzącą z *Champion Insights: Seraphine* Riot. Około CZTERDZIEŚCI SEKUND później (10:47–11:32) określa Seraphine jako „<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH (NARCYSTYCZNĄ, EGOISTYCZNĄ SOCJOPATKĘ)</span>”. Publikacja zawierająca tę grafikę, wydana DWANAŚCIE DNI wcześniej, wprost ustala EMPATIĘ jako fundament jej charakterystyki, wyjaśnia PIEŚŃ Brackernów i jej więź z kryształem oraz rozróżnia niemożność uratowania uwięzionych dusz od obojętności. Ten kluczowy kontekst POMINIĘTO. To wybiórcze przedstawienie stanowi manipulowanie odbiorcami. Pokazano im grafikę Riot, jednocześnie nie udostępniając w filmie towarzyszącego jej kontekstu fabularnego.
 
 Film [NickyBoia](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) **wykorzystuje grafikę koncepcyjną zaczerpniętą bezpośrednio z *Champion Insights: Seraphine* Riot** — dokładnie tego samego artykułu, który **wprost ustalił empatię jako definiującą cechę postaci**, tego samego artykułu, który mówi, że **pieśń jest ważna dla Brackernów i nadal rozbrzmiewa z ich kryształów**.
 
@@ -515,7 +508,7 @@ Ta sama biografia przypisuje też temu filmowi niezwykły wzrost popularności:
 
 **Biografia [NickyBoia](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) w Fandom przypisuje filmowi krytykującemu wykorzystanie więzi paraspołecznych przez Riot potrojenie wielkości jego kanału w ciągu następnych trzech miesięcy, podczas gdy film wzmacniał istniejącą wrogość wobec Seraphine.**
 
-Pamiętajmy, że był to ten sam film, który wykorzystał grafikę koncepcyjną z *Champion Insights* Riot, pomijając wyjaśnienia dotyczące empatii Seraphine, znaczenia pieśni dla Brackernów, jej więzi z kryształem i motywacji.
+Był to ten sam film, który wykorzystał grafikę koncepcyjną z *Champion Insights* Riot, pomijając wyjaśnienia dotyczące empatii Seraphine, znaczenia pieśni dla Brackernów, jej więzi z kryształem i motywacji.
 
 Z perspektywy ***inżynierii społecznej*** mechanizm jest jasny: zidentyfikować istniejącą reakcję emocjonalną odbiorców, wzmocnić ją wybiórczymi informacjami i w zamian otrzymać zaangażowanie oraz aprobatę społeczną. Odbiorcy czują się zrozumiani, influencer zyskuje widoczność, a dominującą narrację coraz trudniej zakwestionować.
 
@@ -795,7 +788,7 @@ Identyczny tytuł dokumentuje powrót tego samego sformułowania w dyskusji spo�
 
 [Zrzut ekranu z 27 grudnia 2026 r.](/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-tbskyen-seraphine-stage-reddit-discussion.webp) pokazuje, że [wpis na Reddicie](https://www.reddit.com/r/SeraphineMains/comments/jb5pmu/seraphines_stage_is_canonically_powered_by_the/) miał 14 punktów. Jedna z osób kwestionuje słowa „Eating our souls” z miniatury i zwraca uwagę, że Seraphine miała jeden kryształ hextech. Inna pisze: „This is the youtube clickbait shit I tend to avoid. I'm really disappointed.”
 
-**Kto opublikował wpis?** Ze względu na identyczny tytuł uważam za prawdopodobne, że sam TBSkyen opublikował wpis, by zwiększyć widoczność filmu w wynikach wyszukiwania. W polu autora Reddit wyświetla `[deleted]`.
+**Kto opublikował wpis?** Tytuł wpisu był identyczny z tytułem filmu. W polu autora Reddit wyświetla `[deleted]`.
 
 [Indywidualna analiza filmu](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/).
 
@@ -834,8 +827,6 @@ Identyczny tytuł dokumentuje powrót tego samego sformułowania w dyskusji spo�
 **Źródła pierwotne:** Riot *Champion Insights: Seraphine* (12 października 2020); pierwotna/zmieniona biografia i *Standing Room Only* (29 października 2020); pierwotne kwestie głosowe bohaterki. Zobacz poniżej porównanie sześciu zmian i szczegółowy audyt.
 
 **Ocena:** Prawidłowe rozpoznanie zamierzonej empatii; istotnie niepełne porównanie zmian (trzy z sześciu); interpretacja wiedzy o Brackernach i bezczynności wykracza poza to, co sam porównywany tekst ustala. Zobacz macierz dowodów z rozróżnieniem ustaleń.
-
-
 
 ##### 1. Podsumowanie macierzy dowodów — styczniowy film a ówczesne materiały Riot
 
@@ -1035,7 +1026,7 @@ Liczby są zaokrąglonymi wartościami widocznymi w zapisie z 29 listopada 2026.
 
 #### TBSkyen — osobista zniewaga i blokada na Patreonie
 
-4 listopada 2026 r. o 08:33 zarzuciłem TBSkyenowi wybiórcze przedstawianie materiałów Riot o Seraphine. Przed publikacją ustaleń dałem mu możliwość odpowiedzi na moje pytania. Poleciłem mu też utwór i przesłałem [dyskusję na Reddicie](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) jako „Prequel to our (hopeful) discussion”.
+4 listopada 2026 r. o 08:33 autor analizy zarzucił TBSkyenowi wybiórcze przedstawianie materiałów Riot o Seraphine. Przed publikacją ustaleń dał mu możliwość odpowiedzi na pytania. Polecił mu też utwór i przesłał [dyskusję na Reddicie](https://www.reddit.com/r/loreofleague/s/HewpPhztg7) jako „Prequel to our (hopeful) discussion”.
 
 **RundasXSkarnerRework · 4 listopada 2026 r. · 08:33**
 
@@ -1051,17 +1042,17 @@ Liczby są zaokrąglonymi wartościami widocznymi w zapisie z 29 listopada 2026.
 
 „Wyglądasz na dziwaka uwikłanego w relację paraspołeczną, więc zwrócę ci wpłatę i cię zablokuję.”
 
-**TBSkyen obraził mnie i zablokował.** Nie odniósł się do mojej krytyki. W rozmowie pojawił się komunikat „This account has blocked you.” (To konto cię zablokowało.)
+**TBSkyen obraził i zablokował autora analizy.** Nie odniósł się do krytyki. W rozmowie pojawił się komunikat „This account has blocked you.” (To konto cię zablokowało.)
 
 <div class="tbskyen-exhibits">
-<figure><a href="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp"><img src="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp" width="1536" height="1152" alt="Data i godzina mojej wiadomości" loading="lazy" /></a><figcaption>Data i godzina mojej wiadomości</figcaption></figure>
+<figure><a href="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp"><img src="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp" width="1536" height="1152" alt="Data i godzina wiadomości" loading="lazy" /></a><figcaption>Data i godzina wiadomości</figcaption></figure>
 </div>
 
-**Hipokryzja.** [12 października 2020 r. (07:53–07:58)](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination) TBSkyen otwarcie przyznał, że wykorzystuje relacje paraspołeczne, aby pozyskiwać subskrybentów na Patreonie. Kiedy na tej samej platformie zaproponowałem mu możliwość odpowiedzi, użył słowa „parasocial”, żeby mnie obrazić.
+**Hipokryzja.** [12 października 2020 r. (07:53–07:58)](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination) TBSkyen otwarcie przyznał, że wykorzystuje relacje paraspołeczne, aby pozyskiwać subskrybentów na Patreonie. Kiedy na tej samej platformie autor analizy zaproponował mu możliwość odpowiedzi, użył słowa „parasocial”, żeby obrazić autora.
 
 Już 10 marca 2023 r. Inclusivebrayden skrytykował TBSkyena na Wikitubii za blokowanie ludzi na Twitterze. 18 lipca 2025 r. ImStorm3r zarzucił mu unikanie odmiennych opinii.
 
-[Pełna dyskusja z datami](/tbskyen-controversy/#wikitubia-comments) · [Wikitubia](https://youtube.fandom.com/wiki/T_B_Skyen) · [Moja edycja](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804) · [Korespondencja na Patreonie](/tbskyen-controversy/)
+[Pełna dyskusja z datami](/tbskyen-controversy/#wikitubia-comments) · [Wikitubia](https://youtube.fandom.com/wiki/T_B_Skyen) · [Edycja autora](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804) · [Korespondencja na Patreonie](/tbskyen-controversy/)
 
 ### Synteza analiz porównawczych — powtarzające się ujęcia, pominięcia źródeł pierwotnych i kontrprzykłady
 
@@ -1176,7 +1167,7 @@ Towarzyszące relacje graczy opisują konkretne formy seksistowskiego nękania. 
 
 Już [18 czerwca 2021](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/#finding-tbskyen-acknowledges-the-hate-train-18-june-2021) [TBSkyen](/seraphine-tbskyen/) opisywał komentarze zawierające obelgi lub brutalne zniewagi, które, jak mówił, usuwał. Podana przez niego przybliżona wartość 80% była jego szacunkiem dotyczącym komentarzy otrzymywanych osobiście. W <a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">publicznym wątku z 6 stycznia 2022</a> [NickyBoi](/seraphine-nickyboi/) wyraził zaniepokojenie swoim udziałem w cyklu nienawiści i poprosił, by zostawiono graczy Seraphine w spokoju. Szczegółowe przyznania i datowane relacje graczy znajdują się poniżej.
 
-**NIELETNI. PRAWDZIWE, CZUJĄCE NASTOLATKI. WSPÓŁODPOWIEDZIALNOŚĆ.** Sam [TBSkyen](/seraphine-tbskyen/) podnosił obawy dotyczące „13-year-old kid” (13-letniego dziecka) śledzącego marketing Seraphine w październiku 2020. Do czerwca 2021 uznawał występowanie obelg i brutalnych zniewag, jednocześnie powtarzając mylącą wersję fabuły. Moja ocena jest prosta: uznawanie podatności młodszych odbiorców przy jednoczesnym wzmacnianiu kontrowersji narażającej ich na wrogość jest niezgodne z zasadami ochrony, na które powoływano się w krytyce Riot. Nastoletnia dziewczyna, która lubiła @seradotwav, muzykę K/DA lub grę Seraphine, miała prawo cieszyć się tym bez prześladowania, seksistowskiego nękania lub nacisku, by zaakceptować niedokładną relację o postaci. Zobacz [ochronę NIELETNICH](/seraphine-child-safeguarding/) i [NIENAWIŚĆ PARASPOŁECZNĄ](/seraphine-parasocial-hatred/).
+**NIELETNI. PRAWDZIWE, CZUJĄCE NASTOLATKI. WSPÓŁODPOWIEDZIALNOŚĆ.** Sam [TBSkyen](/seraphine-tbskyen/) podnosił obawy dotyczące „13-year-old kid” (13-letniego dziecka) śledzącego marketing Seraphine w październiku 2020. Do czerwca 2021 uznawał występowanie obelg i brutalnych zniewag, jednocześnie powtarzając mylącą wersję fabuły. Uznawanie podatności młodszych odbiorców przy jednoczesnym wzmacnianiu kontrowersji narażającej ich na wrogość jest niezgodne z zasadami ochrony, na które powoływano się w krytyce Riot. Nastoletnia dziewczyna, która lubiła @seradotwav, muzykę K/DA lub grę Seraphine, miała prawo cieszyć się tym bez prześladowania, seksistowskiego nękania lub nacisku, by zaakceptować niedokładną relację o postaci. Zobacz [ochronę NIELETNICH](/seraphine-child-safeguarding/) i [NIENAWIŚĆ PARASPOŁECZNĄ](/seraphine-parasocial-hatred/).
 
 Łączne wyświetlenia wybranych filmów ustalają zasięg, a nie liczbę czy wiek odrębnych widzów. Analiza dokumentuje publiczne relacje o nękaniu i przyznania influencerów; nie ustala liczby dotkniętych NIELETNICH ani nie przypisuje każdego poszczególnego incydentu konkretnemu filmowi.
 
@@ -1509,13 +1500,13 @@ W odpowiedzi stwierdzono również:
 
 #### 7.6. Reddit — listopad 2026: widoczność sprostowań opartych na dowodach
 
-W listopadzie 2026 dwukrotnie doświadczyłem ograniczeń konta na Reddicie, z przywróceniem dostępu pomiędzy nimi. Dowody obejmują wysoki wskaźnik Contributor Quality Score, wcześniejsze zaangażowanie w społeczności i oznaczenia usunięcia wpisów związanych z analizą oraz niezwiązanych z nią, w tym prośby o niezależną korektę językową. Ograniczenie przerwało rozpowszechnianie sprostowań opartych na źródłach.
+W listopadzie 2026 r. Reddit dwukrotnie ograniczył dostęp do konta autora analizy, z przywróceniem dostępu pomiędzy nimi. Dowody obejmują wysoki wskaźnik Contributor Quality Score, wcześniejsze zaangażowanie w społeczności i oznaczenia usunięcia wpisów związanych z analizą oraz niezwiązanych z nią, w tym prośby o niezależną korektę językową. Ograniczenie przerwało rozpowszechnianie sprostowań opartych na źródłach.
 
 **Dalsza lektura:** [Studium przypadku shadowbana na Reddicie — pełna chronologia i 15 zrzutów ekranu](/seraphine-reddit-shadowban/).
 
 #### 7.7. Grudzień 2026 — KLUCZOWE USTALENIE: Google AI / Gemini
 
-Wielokrotnie doświadczyłem gaslightingu ze strony Google AI / Gemini, mimo że system pobierał strony generowane przez Astro z tej aplikacji internetowej i przedstawiano mu dowody korygujące. Google AI wyświetliło również moją lokalizację bez mojej zgody.
+Autor analizy wielokrotnie doświadczył gaslightingu ze strony Google AI / Gemini, mimo że system pobierał strony generowane przez Astro z tej aplikacji internetowej i przedstawiano mu dowody korygujące. Google AI wyświetliło również lokalizację autora bez jego zgody.
 
 [Publiczny zapis rozmowy](https://share.google/aimode/0BDNv2yzrcPUD2Ir3) · [Zapis pochodzenia dowodów OSINT](/OSINT/seo/2026-12-06-google-ai-shared-conversation.md) · [Dedykowana analiza dezinformacji AI](/seraphine-ai-misinformation/).
 
@@ -1534,7 +1525,7 @@ Premiera Seraphine to doskonałe studium przypadku pokazujące, jak szkodliwa de
 
 ### 9. Listopad 2026 — nawet sama Wikipedia przez ponad 6 lat nie odwoływała się do dosłownie pierwszego oficjalnego źródła fabuły
 
-I tutaj ta analiza przybiera nieoczekiwany obrót. Kiedy przygotowywałem ten wpis, nie odkryłem tego aż do zadania pytania wyszukiwarce AI Bing (która jest jeszcze gorsza), a ta [dogmatycznie wykorzystała Wikipedię jako źródło](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>).
+Podczas przygotowywania wpisu autor odkrył pominięcie, gdy wyszukiwarka AI Bing [dogmatycznie wykorzystała Wikipedię jako źródło](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>).
 
 [Artykuł Wikipedii o Seraphine](<https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)>).
 
@@ -1554,7 +1545,7 @@ Późniejsze wyjaśnienia współzałożyciela Riot, Marca Merrilla, z 28 paźdz
 
 Nie były to nowo odkryte wyjaśnienia wymyślone sześć lat później. Były to ówczesne źródła pierwotne.
 
-Dlatego [przedłożyłem teraz sprostowania Wikipedii](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>), dodając brakujące źródła Riot, wyjaśniając pierwotną charakterystykę i odróżniając udokumentowaną fabułę od otaczających ją negatywnych interpretacji.
+Autor [przesłał sprostowania do Wikipedii](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>), dodając brakujące źródła Riot, wyjaśniając pierwotną charakterystykę i odróżniając udokumentowaną fabułę od otaczających ją negatywnych interpretacji.
 
 Istniejącej krytyki nie usunięto po prostu dlatego, że była negatywna. **Celem było przekazanie czytelnikom pierwotnych dowodów obok tej krytyki, aby mogli sami ją ocenić.**
 
@@ -1584,7 +1575,7 @@ Rejestr sprostowań dokumentuje trzynaście obszarów poruszonych w przedłożon
 
 **SPIDERAXE30 — SZEŚĆ LAT NIEPOPARTYCH ŹRÓDŁAMI SUGESTII WSPÓŁWINY.**
 
-Historyczny rejestr zmian opisywał zmiany Seraphine jako czyniące ją „ignorant rather than complicit” (nieświadomą zamiast współwinną). Przypisuję to sformułowanie edycji [Spideraxe30](/seraphine-spideraxe30/) z 29 października 2020; zobacz [historyczny zapis edycji wiki i odpowiedzialność redakcyjną](/seraphine-spideraxe30/), zawierający zarchiwizowany zapis edycji i nierozstrzygnięte porównanie historycznego tekstu.
+Historyczny rejestr zmian opisywał zmiany Seraphine jako czyniące ją „ignorant rather than complicit” (nieświadomą zamiast współwinną). Autor analizy przypisuje to sformułowanie edycji [Spideraxe30](/seraphine-spideraxe30/) z 29 października 2020; zobacz [historyczny zapis edycji wiki i odpowiedzialność redakcyjną](/seraphine-spideraxe30/), zawierający zarchiwizowany zapis edycji i nierozstrzygnięte porównanie historycznego tekstu.
 
 **ZERO ŹRÓDEŁ NA POPARCIE.**
 
@@ -1616,7 +1607,7 @@ Wcześniejsze ujęcie współwiny przedstawiało możliwą interpretację jako u
 
 *Powiadomienie League of Legends Wiki o podziękowaniu za edycję, 30 listopada 2026, 17:26 (UTC+7); zrzut ekranu wykonano o 17:31 (1000294468.png).* [Manifest dowodów](/OSINT/Wikipedia/manifest.json).
 
-**SZEŚĆ LAT PÓŹNIEJ. NAWET WIKIPEDIA.** Oficjalne wyjaśnienie twórców Riot opublikowano PRZED premierą grywalnej Seraphine. Jednak audyt Wikipedii z listopada 2026 wykazał, że tę kluczową publikację POMINIĘTO, podczas gdy cytowano komentarze wtórne. W odrębnej oficjalnej League of Legends Wiki moje historyczne sprostowania rejestru zmian zwiększyły odnotowaną liczbę źródeł na poparcie z ZERA do DZIESIĘCIU. Ten błąd dotyczący pochodzenia informacji wykracza poza same strony referencyjne, co ilustrują towarzyszące dowody dotyczące wyszukiwarek i pobierania informacji przez AI. **Dowody pierwotne były tam przez cały czas.**
+**SZEŚĆ LAT PÓŹNIEJ. NAWET WIKIPEDIA.** Oficjalne wyjaśnienie twórców Riot opublikowano PRZED premierą grywalnej Seraphine. Jednak audyt Wikipedii z listopada 2026 wykazał, że tę kluczową publikację POMINIĘTO, podczas gdy cytowano komentarze wtórne. W odrębnej oficjalnej League of Legends Wiki historyczne sprostowania autora rejestru zmian zwiększyły odnotowaną liczbę źródeł na poparcie z ZERA do DZIESIĘCIU. Ten błąd dotyczący pochodzenia informacji wykracza poza same strony referencyjne, co ilustrują towarzyszące dowody dotyczące wyszukiwarek i pobierania informacji przez AI. **Dowody pierwotne były tam przez cały czas.**
 
 Cytowania Wikipedii mogą sprawiać wrażenie potwierdzania ustalonego opisu kontrowersji, lecz dokumentują przede wszystkim wypowiedzi komentatorów i fanów. Przytaczanie ich krytyki nie ustala ich interpretacji wiedzy lub motywów Seraphine jako faktu. Pominięte wyjaśnienie twórców wprost odróżnia niemożność uratowania Brackernów od obojętności wobec nich. Zarzut osobistej sławy nie znajduje oparcia w dowodach ze źródeł pierwotnych Riot Games i jest sprzeczny z altruistyczną motywacją ustaloną w pierwotnej biografii.
 
@@ -1636,7 +1627,7 @@ Znaczenie *ma* zapewnienie, że społeczności wyrażają opinie oparte na wiedz
 
 [TBSkyen](/seraphine-tbskyen/) uznał podatność NIELETNICH, a następnie przyznał występowanie obelg i brutalnych zniewag. [Skooch](/seraphine-skooch/) otwarcie przyznał, że wykorzystywał kontrowersję do wyciągania wyświetleń. [NickyBoi](/seraphine-nickyboi/) publicznie przyznał, że czuł, iż pomógł podsycić cykl nienawiści.
 
-Moja ocena? **WSPÓŁWINA.** Uznawanie konsekwencji dla ludzi przy jednoczesnym dalszym wzmacnianiu mylących narracji o fikcyjnej nastolatce.
+**WSPÓŁWINA.** Uznawanie konsekwencji dla ludzi przy jednoczesnym dalszym wzmacnianiu mylących narracji o fikcyjnej nastolatce.
 
 W końcu… świadome wykorzystywanie czujących istot dla osobistego zysku jest dokładnie tym, o co oskarżali Seraphine.
 

@@ -152,7 +152,7 @@ Yes. Riot's Star Guardian Cosplay Guide, published on 17 July 2022, includes Ser
 
 Treble and Bass.
 
-### Can I cosplay Seraphine without a floating stage?
+### Can you cosplay Seraphine without a floating stage?
 
 Yes. The costume, wig, makeup and microphone are sufficient to represent the character. A static display or a photo background can recreate the stage separately.
 

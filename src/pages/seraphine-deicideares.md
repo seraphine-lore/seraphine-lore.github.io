@@ -13,7 +13,7 @@ featuredImage:
 
 **~263,300 VIEWS. ~14,000 LIKES. 545 REPOSTS. 87 REPLIES. 866 BOOKMARKS.**
 
-Six years after Seraphine's release, esports commentator Ares (@deicideares) claimed that Seraphine clashed with the original lore. The [5 December 2026 engagement capture](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) records the figures above. Compare them with my public offer of FIVE surviving sources: **31 views, one reply and no displayed like count**.
+Six years after Seraphine's release, esports commentator Ares (@deicideares) claimed that Seraphine clashed with the original lore. The [5 December 2026 engagement capture](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) records the figures above. Compare them with the investigator’s public offer of FIVE surviving sources: **31 views, one reply and no displayed like count**.
 
 ## 22 October 2026 — the original claim
 
@@ -49,7 +49,7 @@ The post quotes the <a href="https://x.com/goldendoggyxx/status/2112944215269265
 
 — 22 October 2026, follow-up.
 
-My reply on 23 October:
+Reply on 23 October:
 
 > This is the most valid thing you said, Skarner is great
 
@@ -63,7 +63,7 @@ These statements establish a shared appreciation of Skarner as a champion and @d
 
 ## 29 October 2026 — historical source access
 
-I wrote:
+The investigator wrote:
 
 > I love Skarner so it's sad his OG lore didn't get developed with Sera. I see your popular so you got a lot of engagement in your opinion, but if your open to sharing all the evidence, I think that's fair and sign of u being truth focused, so people can make an informed opinion.
 
@@ -81,7 +81,7 @@ The original promotional material is not the entire historical record. Riot's of
 
 ## 29 October 2026 — FIVE surviving sources offered
 
-My public response:
+Public response:
 
 > I do however have the 5 sources of evidence which is still available and can DM you if open to sharing. It would make for a fun topic perhaps for people to discuss.
 
@@ -93,7 +93,7 @@ Ares (@deicideares):
 
 **28 views · 1 like · 2 replies.**
 
-I also wrote:
+The investigator added:
 
 > Cool - no worries, I will constructively share an analysis of all this, with the lens of a SWE "spike" using your reaction when this was trending as an example of some bias based on popularity (no shade to you)
 
@@ -109,7 +109,7 @@ The five-source offer documents a direct opportunity to examine the surviving ev
 
 ## 30 October 2026 — public correction visibility
 
-I asked:
+The investigator asked:
 
 > Legend!
 >
@@ -129,7 +129,7 @@ Ares (@deicideares):
 
 The [main investigation](/seraphine-lore-misinformation-investigation/) records that Ares acknowledged a reference error, opposed misinformation and cited Worlds commitments. The acknowledgement received one like. Its exact wording is absent from the public captures.
 
-**A reference correction and a public correction with comparable visibility are two different things.** Ares deferred my repost request. The available record shows neither a public retraction nor a later repetition of the claim after the reference correction.
+**A reference correction and a public correction with comparable visibility are two different things.** Ares deferred the repost request. The available record shows neither a public retraction nor a later repetition of the claim after the reference correction.
 
 ## Cross-examination — Riot's original evidence
 
@@ -166,17 +166,17 @@ The latter post displayed two replies, one repost and “Boost paused” at 06:4
 
 The captures were taken on different dates. Rounded counts and ratios are approximate. ‘Not displayed’ means no count was visible.
 
-**ARGUMENTUM AD POPULUM.** Popularity does not establish factual accuracy. My editorial criticism is that the same standard of primary-source verification should apply to commentary regardless of the champion involved or the size of its audience.
+**ARGUMENTUM AD POPULUM.** Popularity does not establish factual accuracy. The same standard of primary-source verification should apply to commentary regardless of the champion involved or the size of its audience.
 
 ## The X reply and block
 
-I challenged Ares to explain how Seraphine hearing the Brackern clashed with Skarner’s DreamSONG.
+The investigator challenged Ares to explain how Seraphine hearing the Brackern clashed with Skarner’s DreamSONG.
 
 **Ares (@deicideares) replying to @SeraDreamSONG on X**
 
 > <span data-nosnippet="">Dude you genuinely have some kind of psychosis, please seek some help I mean this.</span>
 
-X displayed “This author has blocked you, so you can't perform this action”. I quoted his 22 October post. The screenshot shows the following excerpt.
+X displayed “This author has blocked you, so you can't perform this action”. The investigator quoted his 22 October post. The screenshot shows the following excerpt.
 
 > <span data-nosnippet="">@deicideares BLOCKED me like a coward.<br />But Skarner CANNOT BE SILENCED as per<br />"I CANNOT DIE. I AM ETERNAL"</span>
 >
@@ -184,32 +184,32 @@ X displayed “This author has blocked you, so you can't perform this action”.
 
 <div class="tiktok-frames">
   <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp" alt="Ares replies to @SeraDreamSONG on X. The notification confirms the block." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>X reply and block notice</figcaption></figure>
-  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp" alt="My X post quoting Ares’s 22 October claim. The rest of my post is collapsed." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>X quote post</figcaption></figure>
+  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp" alt="X post quoting Ares’s 22 October claim. The rest of the post is collapsed." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>X quote post</figcaption></figure>
 </div>
 
-### My TikTok follow-up comment
+### TikTok follow-up comment
 
-Under Deicide Ares’s gameplay clip dated 3 August 2025, I challenged him again as MrMisfortune. The 14K likes in my comment refer to his October X post.
+Under Deicide Ares’s gameplay clip dated 3 August 2025, the investigator challenged him again as MrMisfortune. The 14K likes in that comment refer to his October X post.
 
 > <span data-nosnippet="">correcting misinformation has nothing to do with MH as per my corrections already being on page 1 of Google and Bing . YOU are complict in real players being harmed. as per DreamSONG i proved you wrong about lore clashes. i bet you can't handle addressing that lil lil eboy, did the 14K likes validate your insecurities?</span>
 
 <div class="tiktok-frames">
   <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp" alt="Deicide Ares’s 3 August 2025 gameplay clip with the overlay “*steals kill*”." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok gameplay clip</figcaption></figure>
-  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp" alt="My comment as MrMisfortune challenging Ares to address DreamSONG." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok follow-up comment</figcaption></figure>
-  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp" alt="TikTok displays “Account not found” and “No posts” for @deicideares." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>@deicideares after my challenge on TikTok</figcaption></figure>
+  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp" alt="Comment by MrMisfortune challenging Ares to address DreamSONG." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok follow-up comment</figcaption></figure>
+  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp" alt="TikTok displays “Account not found” and “No posts” for @deicideares." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>@deicideares after the challenge on TikTok</figcaption></figure>
 </div>
 
 [Five screenshots supplied on 26 December 2026 and their SHA-256 hashes](/OSINT/seo/2026-12-26-deicideares-follow-up.md)
 
 ## DeicideAres — the hypocrisy of opposing misinformation
 
-DeicideAres [expressed his opposition to misinformation in our correspondence](/seraphine-lore-misinformation-investigation/). His subsequent conduct makes that declaration entirely unconvincing.
+DeicideAres [expressed his opposition to misinformation in correspondence with the investigator](/seraphine-lore-misinformation-investigation/). His subsequent conduct makes that declaration entirely unconvincing.
 
-He is himself a prime example of the misinformation he claims to oppose. His <a href="https://x.com/deicideares/status/2113284073640845328" rel="nofollow">false narrative</a> accumulated **[~263,300 views and ~14,000 likes](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)**, whilst my [offer of FIVE surviving primary sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) received just 31 views.
+He is himself a prime example of the misinformation he claims to oppose. His <a href="https://x.com/deicideares/status/2113284073640845328" rel="nofollow">false narrative</a> accumulated **[~263,300 views and ~14,000 likes](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)**, whilst the [offer of FIVE surviving primary sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) received just 31 views.
 
-When challenged directly with Rayla Heide's original [DreamSONG (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/), he resorted to a personal insult, failed to address the factual evidence and [blocked me on X](/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp).
+When challenged directly with Rayla Heide's original [DreamSONG (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/), he resorted to a personal insult, failed to address the factual evidence and [blocked the investigator on X](/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp).
 
-I subsequently [challenged him on TikTok](/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp). He blocked me there too.
+The investigator then [challenged Ares on TikTok](/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp). Ares blocked him there too.
 
 On 22 October 2026, he publicly declared:
 
@@ -217,11 +217,11 @@ On 22 October 2026, he publicly declared:
 
 **[~19,300 views and ~1,400 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)**
 
-Had his concern for Skarner extended to the character's actual narrative, I would have expected him to recognise the significance of DreamSONG, or at the very least engage with the evidence once I presented it directly to him.
+Ares did not address the significance of DreamSONG when the investigator presented it to him directly.
 
 Skarner's fundamental struggle was humanity's inability to HEAR his people. [Seraphine's original characterisation](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) directly addressed that struggle, developed by the SAME narrative writer.
 
-**This was attention farming. His declaration of “I LOVE SKARNER” was an echo chamber rallying cry. He publicly proclaimed his love for Skarner before thousands, yet resorted to a personal insult and blocked me when challenged with Skarner's own DreamSONG.**
+**This was attention farming. His declaration of “I LOVE SKARNER” was an echo chamber rallying cry. He publicly proclaimed his love for Skarner before thousands, yet resorted to a personal insult and blocked the investigator when challenged with Skarner's own DreamSONG.**
 
 ## Source records and related examinations
 

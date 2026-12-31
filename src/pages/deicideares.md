@@ -2,7 +2,7 @@
 layout: "../layouts/CreatorProfileLayout.astro"
 title: "Ares (@deicideares) — Esports Influencer & Seraphine Lore"
 h1: "Ares (@deicideares) — ~263,300 views for the claim, ~31 for the offer of sources"
-description: "On 22 October 2026, influencer @deicideares claimed Seraphine clashed with the old lore. His X post drew ~263,300 views. My five-source offer drew ~31."
+description: "On 22 October 2026, influencer @deicideares claimed Seraphine clashed with the old lore. His X post drew ~263,300 views. The five-source offer drew ~31."
 creator: "Ares (@deicideares)"
 featuredImage:
   src: "/OSINT/seo/seraphine-deicideares-profile.webp"
@@ -28,9 +28,9 @@ Ares (@deicideares) covers League of Legends esports and gameplay. On 22 October
 
 In [DreamSONG (2016)](/skarner-dreamsong/), Skarner sings for his dead kin and humans cannot hear him. Four years later, [Riot Games explained](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) that Seraphine could hear the Brackern in the crystals. Rayla Heide wrote DreamSONG and helped develop Seraphine’s characterisation.
 
-[Ares responded with a personal insult instead of engaging with the facts I presented about DreamSONG, then blocked me on X.](/seraphine-deicideares/#the-x-reply-and-block) After I [challenged him on TikTok](/OSINT/seo/2026-12-26-deicideares-follow-up.md), he blocked me there too.
+[Ares responded with a personal insult instead of engaging with the facts presented about DreamSONG, then blocked the investigator on X.](/seraphine-deicideares/#the-x-reply-and-block) Following a [second challenge on TikTok](/OSINT/seo/2026-12-26-deicideares-follow-up.md), Ares blocked him there too.
 
-**His claim drew ~263,300 views. My offer of five sources drew ~31.** Ares deferred my request to repost the evidence and later acknowledged a reference error.
+**His claim drew ~263,300 views. The offer of five sources drew ~31.** Ares deferred the request to repost the evidence and later acknowledged a reference error.
 
 [DeicideAres — the hypocrisy of opposing misinformation](/seraphine-deicideares/#deicideares--the-hypocrisy-of-opposing-misinformation)
 

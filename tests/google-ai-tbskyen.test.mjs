@@ -45,7 +45,8 @@ test('all nine post-upload copies match the register, SHA-256 manifest and full-
 });
 
 test('the homepage, SEO chronology, achievements and TBSkyen generator link to the gallery', () => {
-  assert.ok(article.includes('## Google AI cites our TBSkyen investigation'));
+  assert.ok(article.includes('## Google AI cites the TBSkyen investigation'));
+  for (const name of ['tbskyen', 'skooch']) assert.ok(article.includes('id="google-ai-cites-our-' + name + '-investigation"'));
   for (const path of ['src/pages/index.astro', 'src/pages/achievements.astro',
     'src/pages/search-rankings.md', 'src/pages/seraphine-seo.md', 'scripts/generate-influencer-pages.mjs']) {
     assert.ok(read(path).includes('seraphine-gemini/#google-ai-cites-our-tbskyen-investigation'), path);

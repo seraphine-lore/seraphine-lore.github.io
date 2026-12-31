@@ -43,7 +43,7 @@ A consistent moral analysis asks who caused the harm, what the character knew, w
 
 ## How selective coverage changes the answer
 
-Five commentators left out Riot’s account of Seraphine’s motivation. The [matrix](/seraphine-sociopath/) shows which of them used other parts of the article. The omission alone tells us little about motive.
+Five commentators left out Riot’s account of Seraphine’s motivation. The [matrix](/seraphine-sociopath/) shows which of them used other parts of the article. The omission alone reveals little about motive.
 
 The [hate train chronology](/seraphine-hate-train/) traces the subsequent circulation of negative interpretations. Repetition cannot transform an interpretation into a primary-source fact.
 

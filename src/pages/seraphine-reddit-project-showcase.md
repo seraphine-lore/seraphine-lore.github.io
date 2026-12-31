@@ -7,9 +7,9 @@ description: "14 December 2026: a dated case study of how a Seraphine research p
 
 **14 December 2026**
 
-The project investigates six years of Seraphine misinformation, community MISOGYNY, parasocial hatred and harassment of real players, including the downstream effects on search and AI systems. It began with a real experience: my wife was sexually harassed in-game for playing Seraphine whilst going through a bereavement.
+The project investigates six years of Seraphine misinformation, community MISOGYNY, parasocial hatred and harassment of real players, including the downstream effects on search and AI systems. It began with a real experience: the investigator’s wife was sexually harassed in-game for playing Seraphine whilst going through a bereavement.
 
-I shared the project in r/coolgithubprojects. I wanted people to understand why I built it.
+The investigator shared the project in r/coolgithubprojects to explain why he built it.
 
 ## 14 December 2026 — the showcase and its reception
 
@@ -32,7 +32,7 @@ The earlier [Reddit moderation archive](/seraphine-reddit-shadowban/) records an
 
 The earlier commenter acknowledged that they had not read the entire submission and characterised the work as an extensive effort to repair the reputation of an online character. That description misses the project's stated human motivation and its wider engineering and information-provenance objectives.
 
-I replied:
+The investigator replied:
 
 > The most important part that wasn't read i presume:
 >

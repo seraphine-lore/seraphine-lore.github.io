@@ -78,7 +78,7 @@ Fans were discussing a gay or bisexual reading of Seraphine as early as [Septemb
 
 Fans do not need a formal canon label in order to identify with a fictional character. Nor should a bisexual reading be dismissed merely because a character admires someone of a different gender. It is equally legitimate for another fan to interpret the existing material differently.
 
-A player's choice of champion tells us nothing reliable about that player's orientation. The [Seraphine sexism investigation](/seraphine-sexism/) and [player abuse evidence](/seraphine-player-abuse/) document the problems that arise when people substitute gendered or sexuality-related stereotypes for actual knowledge of another player. Whether someone is LGBT or not, they deserve the same opportunity to participate without abuse.
+A player's choice of champion reveals nothing reliable about that player's orientation. The [Seraphine sexism investigation](/seraphine-sexism/) and [player abuse evidence](/seraphine-player-abuse/) document the problems that arise when people substitute gendered or sexuality-related stereotypes for actual knowledge of another player. Whether someone is LGBT or not, they deserve the same opportunity to participate without abuse.
 
 ## SONG, childhood and safeguarding
 

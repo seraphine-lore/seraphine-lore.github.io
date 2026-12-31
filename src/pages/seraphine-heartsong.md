@@ -63,9 +63,9 @@ It is an official skin narrative within the Hearts' Chorus setting, distinct fro
 
 The central themes are choosing kindness despite hardship, maintaining hope and connecting with others through music.
 
-### Where can I hear the Heartsong voice lines?
+### Where can you hear the Heartsong voice lines?
 
-Use the Heartsong audio tab in the [League Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio). Our [audio guide](/seraphine-audio/) provides further context.
+Use the Heartsong audio tab in the [League Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio). The [audio guide](/seraphine-audio/) provides further context.
 
 ## Sources and ownership
 

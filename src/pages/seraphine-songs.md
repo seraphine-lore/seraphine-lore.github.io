@@ -5,7 +5,7 @@ h1: "Seraphine Music & Songs"
 description: "All six core Seraphine music releases: Childhood Dreams, POP/STARS, Made Me This Way, MORE, other covers, champion theme, artists and listening links."
 ---
 
-New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
+New to the character? Start with the [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
 ## All Seraphine songs — discography and listening guide
 
@@ -100,7 +100,7 @@ Seraphine's cover of K/DA's debut single is important to the fictional career ch
 
 ## All the Things She Said
 
-Her cover of the t.A.T.u. song brings same-gender romantic themes into the musical catalogue. The choice of material is relevant to discussion of representation, but the narrator of a cover is not automatically identical to the person performing it. The [dedicated All the Things She Said article](/seraphine-all-the-things-she-said/) examines the SONG and its original marketing history. Our [Seraphine LGBT article](/seraphine-lgbt/) examines this evidence alongside her Legends of Runeterra interactions, including Ekko, and the creative team's documented aims.
+Her cover of the t.A.T.u. song brings same-gender romantic themes into the musical catalogue. The choice of material is relevant to discussion of representation, but the narrator of a cover is not automatically identical to the person performing it. The [dedicated All the Things She Said article](/seraphine-all-the-things-she-said/) examines the SONG and its original marketing history. The [Seraphine LGBT article](/seraphine-lgbt/) examines this evidence alongside her Legends of Runeterra interactions, including Ekko, and the creative team's documented aims.
 
 ## Made Me This Way
 
@@ -148,9 +148,9 @@ Jasmine Clarke is associated with her solo recordings and champion theme. Lexie 
 
 No. MORE is the K/DA collaboration. The Starry-Eyed Songstress is the official Runeterra champion theme.
 
-### Where can I read the lyrics and song meanings?
+### Where can you read the lyrics and song meanings?
 
-Use the official music video descriptions and licensed music listings for lyrics where available. Our dedicated [Made Me This Way](/seraphine-made-me-this-way/) and [champion theme](/seraphine-champion-theme-song/) articles provide original thematic commentary.
+Use the official music video descriptions and licensed music listings for lyrics where available. The dedicated [Made Me This Way](/seraphine-made-me-this-way/) and [champion theme](/seraphine-champion-theme-song/) articles provide original thematic commentary.
 
 ## Ownership and sources
 

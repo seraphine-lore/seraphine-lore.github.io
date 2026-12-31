@@ -49,7 +49,7 @@ The cosmetics archive associates the jacket-removal recall with Keria's gesture 
 
 ## Is T1 Seraphine worth collecting?
 
-For a T1 or Keria supporter, this is the strongest esports choice in the catalogue. Choose it for the competitive history and the commemorative design, not the expectation of stronger spells. [Star Guardian](/seraphine-star-guardian/) is our better everyday Epic recommendation if you want a readily recognisable musical fantasy rather than a limited team skin.
+For a T1 or Keria supporter, this is the strongest esports choice in the catalogue. Choose it for the competitive history and the commemorative design, not the expectation of stronger spells. [Star Guardian](/seraphine-star-guardian/) is the better everyday Epic choice if you want a readily recognisable musical fantasy rather than a limited team skin.
 
 ## Sources and related guides
 

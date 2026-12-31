@@ -97,7 +97,7 @@ No next date was confirmed in the reviewed schedule on 20 December 2026. Check R
 
 Both use rapid-fire gameplay rules. ARURF adds all-random champion selection; ordinary URF historically used a different selection system.
 
-### Can I use the same build in ARAM Mayhem?
+### Can you use the same build in ARAM Mayhem?
 
 No. Mayhem adds augments and uses a different map, item environment and balance system. Use the [Seraphine Mayhem guide](/seraphine-aram-mayhem/).
 

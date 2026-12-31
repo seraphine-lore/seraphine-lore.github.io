@@ -42,7 +42,7 @@ Resposta:
 
 "Você parece um esquisito com uma relação parassocial, então vou reembolsar sua contribuição e bloquear você."
 
-Em seguida, fui bloqueado.
+Em seguida, TBSkyen bloqueou o investigador.
 
 ANEXOS Nº 1–2 — Correspondência pelo Patreon. (numeração do texto da missão; consulte o registro original de evidências).
 
@@ -472,17 +472,17 @@ O incentivo comercial foi estabelecido pela própria declaração de TBSkyen em 
 
 ## "Proveniência da informação" (Information Provenance) — "Contaminação dos dados a montante" (Upstream Data Contamination)
 
-Após minhas recentes correções na Wikipedia.org e na League of Legends Wiki:
+Após as correções recentes do investigador na Wikipedia.org e na League of Legends Wiki:
 
 WIKIPEDIA.ORG:
 
-O artigo sobre Seraphine na Wikipédia não continha nenhuma referência ao artigo original "Champion Insights", da Riot Games, publicado em 12 de outubro de 2020, até minhas recentes correções.
+O artigo sobre Seraphine na Wikipédia não continha nenhuma referência ao artigo original "Champion Insights", da Riot Games, publicado em 12 de outubro de 2020, até as correções recentes do investigador.
 
 LEAGUE OF LEGENDS WIKI:
 
 O histórico de alterações da biografia apresentava a interpretação de que Seraphine havia sido tornada "ignorante, em vez de cúmplice" sem citações de fontes primárias que sustentassem essa afirmação.
 
-Após minhas correções, o registro da narrativa histórica e das revisões da biografia agora incorpora dez referências a materiais de fontes primárias provenientes da titular da propriedade intelectual ("IP owner"), a Riot Games.
+Após as correções, o registro da narrativa histórica e das revisões da biografia agora incorpora dez referências a materiais de fontes primárias provenientes da titular da propriedade intelectual ("IP owner"), a Riot Games.
 
 Durante mais de SEIS ANOS, evidências pertinentes de fontes primárias permaneceram ausentes dessas fontes de referência a montante.
 
@@ -550,9 +550,9 @@ Compare com "Dreamsong", de Skarner, de 2016:
 
 "Eles falam, mas ainda não os OUVI CANTAR. Eles aprenderão."
 
-Outros registros de incidentes estão disponíveis publicamente em meu perfil e em r/ShadowBan.
+Outros registros de incidentes estão disponíveis publicamente no perfil do investigador e em r/ShadowBan.
 
-Minha conta apresentava uma pontuação alta de qualidade do colaborador ("Contributor Quality Score", CQS). Após um exame independente do meu perfil por meio de um serviço de terceiros, o colaborador da comunidade u/Wombat_7379 declarou:
+A conta do investigador apresentava uma pontuação alta de qualidade do colaborador ("Contributor Quality Score", CQS). Após um exame independente do perfil do investigador por meio de um serviço de terceiros, o colaborador da comunidade u/Wombat_7379 declarou:
 
 "Não estou vendo absolutamente nada em seu conteúdo que pareça spam."
 
@@ -645,8 +645,8 @@ Compare com a revisão da biografia omitida pelo investigado em 27 de janeiro de
 
 ## Leitura complementar
 
-Leituras complementares, matrizes comparativas de evidências, referências de fontes primárias e registros de "OSINT" (inteligência de fontes abertas) podem ser encontrados em meu perfil do Reddit.
+Leituras complementares, matrizes comparativas de evidências, referências de fontes primárias e registros de "OSINT" (inteligência de fontes abertas) podem ser encontrados no perfil do investigador no Reddit.
 
-Não se trata de autopromoção. O projeto público no GitHub não tem fins comerciais e é financiado com recursos próprios, com um investimento considerável do meu tempo pessoal na investigação, inclusive durante minhas férias.
+Não se trata de autopromoção. O projeto público no GitHub não tem fins comerciais e é financiado com recursos próprios. O investigador dedicou boa parte do seu tempo livre à pesquisa, inclusive durante as férias.
 
 [Acessar a investigação original de TBSkyen (em inglês)](/seraphine-tbskyen/) · [Comparação bilíngue das seis revisões](/pt-br/seraphine-lore-changes/) · [Registro de assédio a jogadores (em inglês)](/seraphine-player-harassment/)

@@ -5,7 +5,7 @@ h1: "Seraphine Abilities"
 description: "Seraphine abilities explained for LoL patch 26.24: Echo, Notes, Q damage, W healing, E roots and stuns, R extension, combos and original Brackern lore."
 ---
 
-New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
+New to the character? Start with the [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
 For builds and detailed practice, see [Seraphine kit](/seraphine-kit/), [combos](/seraphine-combos/), [gameplay guide](/seraphine-guide/) and [Seraphine vs Sona](/seraphine-vs-sona/).
 
@@ -114,7 +114,7 @@ The strongest combo is the one the team can actually follow. Full damage is not 
 
 Source: [official Seraphine abilities rundown](https://www.leagueoflegends.com/en-us/event/seraphine-abilities-rundown/), [current League Wiki mechanics](https://wiki.leagueoflegends.com/en-us/Seraphine), [patch history](https://wiki.leagueoflegends.com/en-us/Seraphine/Patch_history) and Riot's dated patch notes above. [PC kit and historical comparison](/seraphine-kit/) · [Wild Rift kit](/seraphine-wild-rift-kit/).
 
-## What do Seraphine's abilities tell us about her character?
+## What do Seraphine's abilities reveal about her character?
 
 Seraphine's gameplay translates musical perception, performance and cooperation into a playable champion. Her ability to protect and restore allies is especially relevant to her historical relationship with the Brackern: both Skarner's original story and Seraphine's characterisation connect song with suffering, emotional communication and the desire to help.
 

@@ -7,7 +7,7 @@ description: "All Seraphine skins: 14 PC appearances, 11 skin products, release 
 
 **Mobile version:** [Seraphine Wild Rift skins](/seraphine-wild-rift-skins/).
 
-New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
+New to the character? Start with the [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
 ## All Seraphine skins in League of Legends
 
@@ -77,7 +77,7 @@ Dates and tier information are cross-checked against the [League Wiki cosmetics 
 | Best for collectors | Prestige Ocean Song | Mythic cosmetic; acquisition depends on the relevant shop rotation or event rules. |
 | Best esports commemorative design | T1 | The 2025 World Championship connection matters more than its price tier. |
 
-These are our recommendations based on theme, price and character design, not gameplay power. Cosmetic purchases do not improve Seraphine's spell damage, shield values or cooldowns.
+These recommendations reflect theme, price and character design, not gameplay power. Cosmetic purchases do not improve Seraphine's spell damage, shield values or cooldowns.
 
 ### Prices and tiers
 
@@ -139,7 +139,7 @@ The following interpretations compare named themes and documented skin premises 
 
 A useful contrast is Battle Dove. Its [Anima Squad biography](https://wiki.leagueoflegends.com/en-us/Anima_Squad_(Universe)) presents her transition from communications work to a rescue assignment; her hearing is useful to other people. Riot also identifies Battle Dove as an Anima Squad character in its [2024 fan-art event](https://www.leagueoflegends.com/en-us/news/community/anima-squad-fan-art-contest/). This is a separate universe, but the idea of using an unusual sensitivity constructively is a meaningful parallel to her [original empathy](/seraphine-empathy/).
 
-Heartsong is the newest appearance in the official PC catalogue reviewed for this article. Riot's [Patch 26.17 notes](https://www.leagueoflegends.com/en-gb/news/game-updates/league-of-legends-patch-26-17-notes/) confirm the 26 August 2026 release. Read our dedicated [Heartsong lore analysis](/seraphine-heartsong/) for its distinction between emotional hardship and the choice to remain hopeful.
+Heartsong is the newest appearance in the official PC catalogue reviewed for this article. Riot's [Patch 26.17 notes](https://www.leagueoflegends.com/en-gb/news/game-updates/league-of-legends-patch-26-17-notes/) confirm the 26 August 2026 release. Read the dedicated [Heartsong lore analysis](/seraphine-heartsong/) for its distinction between emotional hardship and the choice to remain hopeful.
 
 ## T1 Seraphine — a competitive milestone
 
@@ -153,7 +153,7 @@ Riot's [2023 State of Skins article](https://www.leagueoflegends.com/en-us/news/
 
 ## Audio, splash art and canon
 
-Use the [official PC champion catalogue](https://www.leagueoflegends.com/en-gb/champions/seraphine/) for the splash-art gallery, the [cosmetics archive](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics) for chromas and cosmetic trivia, and our [audio guide](/seraphine-audio/) and [audio trivia](/seraphine-audio-trivia/) for voice-over context. The existence of a separate skin does not necessarily mean it has a completely new spoken dialogue set.
+Use the [official PC champion catalogue](https://www.leagueoflegends.com/en-gb/champions/seraphine/) for the splash-art gallery, the [cosmetics archive](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics) for chromas and cosmetic trivia, and the [audio guide](/seraphine-audio/) and [audio trivia](/seraphine-audio-trivia/) for voice-over context. The existence of a separate skin does not necessarily mean it has a completely new spoken dialogue set.
 
 Official alternate-universe skins are valid evidence of how Riot expresses a character across settings. They do not automatically establish events in the original Runeterra canon. For historical questions about Hextech and the Brackern, the [original lore](/seraphine-original-lore/), [champion theme](/seraphine-champion-theme-song/) and [biography revisions](/seraphine-lore-changes/) remain the appropriate contemporary evidence.
 
@@ -173,7 +173,7 @@ Heartsong Seraphine, released on 26 August 2026, is the newest skin in the offic
 
 Battle Dove and Heartsong are Legendary skins. K/DA ALL OUT is an Ultimate skin with three unlockable forms. Prestige Ocean Song is a separate Mythic cosmetic.
 
-### Where can I see every Seraphine splash art and chroma?
+### Where can you see every Seraphine splash art and chroma?
 
 The official champion profile provides the skin gallery, while the League Wiki cosmetics page provides detailed chroma and cosmetic records. Both are linked above.
 
@@ -185,11 +185,11 @@ Not all mobile designs appear in the PC catalogue. Check the relevant game's off
 
 No skin changes the champion's underlying damage, shielding, cooldown or crowd-control values. Visual clarity is a matter of recognising the effects and animations; test your preferred cosmetic in Practice Tool. Select the design because you enjoy it, not because it supposedly changes the champion's stats.
 
-### How many K/DA forms do I need to buy?
+### How many K/DA forms do you need to buy?
 
 One purchase covers all three forms. The original mission chain unlocks the later appearances permanently. See the [K/DA unlock guide](/seraphine-kda/).
 
-### Where can I see the newest chromas?
+### Where can you see the newest chromas?
 
 The [patch 26.17 cosmetics record](https://wiki.leagueoflegends.com/en-us/V26.17) lists six Heartsong chromas: Catseye, Obsidian, Pearl, Ruby, Sapphire and Tanzanite. Availability and acquisition can change; inspect the in-client collection before purchasing.
 

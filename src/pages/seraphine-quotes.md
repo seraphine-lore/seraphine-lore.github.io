@@ -9,7 +9,7 @@ description: "Explore selected Seraphine quotes from League of Legends, her musi
 
 Seraphine's dialogue is an important part of her characterisation. Her remarks convey curiosity, musical humour, uncertainty, empathy and a desire to connect with other people. They also reflect the different situations in which players encounter her: travelling, protecting teammates, engaging opponents and recovering after a setback.
 
-For the complete recordings and transcripts, use the [League of Legends Wiki — Seraphine Audio](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio). For recording sets and gameplay triggers, see our [Seraphine audio guide](/seraphine-audio/).
+For the complete recordings and transcripts, use the [League of Legends Wiki — Seraphine Audio](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio). For recording sets and gameplay triggers, see the [Seraphine audio guide](/seraphine-audio/).
 
 ## Listening, not merely performing
 
@@ -52,7 +52,7 @@ The following entries are thematic commentary, not a transcript. They provide a 
 
 ## Historical Skarner dialogue
 
-The original encounter with Skarner and the removed Brackern-related line are already examined in the [historical voice-lines investigation](/seraphine-voice-lines/). That article records the disputed wording and developer clarifications, and our [audio trivia corrections](/seraphine-audio-trivia/) records the Wiki evidence. They are particularly important because delivery, trigger, original meaning and subsequent removal are separate questions.
+The original encounter with Skarner and the removed Brackern-related line are already examined in the [historical voice-lines investigation](/seraphine-voice-lines/). That article records the disputed wording and developer clarifications, and the [audio trivia corrections](/seraphine-audio-trivia/) records the Wiki evidence. They are particularly important because delivery, trigger, original meaning and subsequent removal are separate questions.
 
 The original narrative evidence includes [DreamSONG](/seraphine-dreamsong/), [the Brackern elegy](/seraphine-elegy/) and [the historical biography changes](/seraphine-lore-changes/). These sources help explain the intended relationship with the Brackern without relying on one isolated line.
 
@@ -64,7 +64,7 @@ Seraphine's reaction to an allied Ekko being summoned has a different context fr
 
 Official dialogue is useful characterisation evidence, but the continuity and situation matter. A K/DA or Battle Dove quote belongs to its own fictional setting; a competitive match interaction does not automatically establish a historical event in Runeterra. The original theme, biography and developer commentary should be examined together with dialogue. See [Seraphine's champion theme](/seraphine-champion-theme-song/) and [Seraphine abilities](/seraphine-abilities/) for complementary evidence.
 
-## Where can I find all Seraphine voice lines?
+## Where can you find all Seraphine voice lines?
 
 The complete available audio and transcript sets can be browsed at the [League Wiki audio archive](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio). The [Wild Rift audio archive](https://wiki.leagueoflegends.com/en-us/WR%3ASeraphine/Audio) covers mobile recordings, and the [LoR archive](https://wiki.leagueoflegends.com/en-us/LoR%3ASeraphine) covers card interactions. For released songs rather than spoken dialogue, see [Seraphine songs](/seraphine-songs/). For a broader reference to her identity and original lore, see [Seraphine facts](/seraphine-facts/).
 

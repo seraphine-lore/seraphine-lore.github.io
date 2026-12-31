@@ -82,7 +82,7 @@ The eight supplied screenshots are preserved byte-for-byte, with their actual We
 
 [Chronological evidence record](/OSINT/Wikipedia/fixes/audio/record.md) · [SHA-256 manifest](/OSINT/Wikipedia/fixes/audio/manifest.json) · [Live audio trivia](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio#Trivia).
 
-The history also records separate Heartsong transcription contributions by Terrinice on 17 November 2026 at 19:19 and 19:23. These are not attributed to our investigation.
+The history also records separate Heartsong transcription contributions by Terrinice on 17 November 2026 at 19:19 and 19:23. These are not attributed to the investigation.
 
 ## Further verification
 

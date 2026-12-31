@@ -42,7 +42,7 @@ Respuesta:
 
 «Pareces un tipo raro con una relación parasocial, así que voy a reembolsarte tu aportación y bloquearte».
 
-Posteriormente fui bloqueado.
+TBSkyen bloqueó al investigador después de responder.
 
 **ANEXOS N.º 1–2 — Correspondencia por Patreon.** (Numeración del texto de la misión; consulta el registro original de evidencias).
 
@@ -475,17 +475,17 @@ El incentivo comercial queda establecido mediante la propia declaración de TBSk
 
 ## «Procedencia de la información» (Information Provenance) — «Contaminación de datos en origen» (Upstream Data Contamination)
 
-Tras mis recientes correcciones en Wikipedia.org y League of Legends Wiki:
+Tras las correcciones recientes del investigador en Wikipedia.org y League of Legends Wiki:
 
 **Wikipedia.org:**
 
-El artículo sobre Seraphine en Wikipedia no contenía ninguna referencia al artículo original de Riot Games «Champion Insights», publicado el 12 de octubre de 2020, hasta mis recientes correcciones.
+El artículo sobre Seraphine en Wikipedia no contenía ninguna referencia al artículo original de Riot Games «Champion Insights», publicado el 12 de octubre de 2020, hasta las correcciones recientes del investigador.
 
 **League of Legends Wiki:**
 
 El historial de cambios de la biografía presentaba la interpretación de que Seraphine había pasado a ser «ignorante en lugar de cómplice» sin citas de fuentes primarias que respaldaran esa afirmación.
 
-Tras mis correcciones, el registro de la narrativa histórica y de las revisiones de la biografía incorpora diez referencias a material de fuentes primarias procedente del titular de la propiedad intelectual («IP owner»), Riot Games.
+Tras las correcciones, el registro de la narrativa histórica y de las revisiones de la biografía incorpora diez referencias a material de fuentes primarias procedente del titular de la propiedad intelectual («IP owner»), Riot Games.
 
 Durante más de SEIS AÑOS, las evidencias pertinentes de fuentes primarias estuvieron ausentes de estas fuentes de referencia de origen.
 
@@ -555,9 +555,9 @@ Compárese con «Dreamsong», de Skarner (2016):
 
 «Hablan, pero aún no los he OÍDO CANTAR. Aprenderán».
 
-Otros registros de incidentes están disponibles públicamente en mi perfil y en r/ShadowBan.
+Otros registros de incidentes están disponibles públicamente en el perfil del investigador y en r/ShadowBan.
 
-Mi cuenta mostraba una puntuación alta de calidad del colaborador («Contributor Quality Score», CQS). Tras un examen independiente de mi perfil mediante un servicio de terceros, el colaborador de la comunidad u/Wombat_7379 declaró:
+La cuenta del investigador mostraba una puntuación alta de calidad del colaborador («Contributor Quality Score», CQS). Tras un examen independiente de el perfil del investigador mediante un servicio de terceros, el colaborador de la comunidad u/Wombat_7379 declaró:
 
 «No veo absolutamente nada en tu contenido que parezca spam».
 
@@ -650,8 +650,8 @@ Compárese con la revisión de la biografía omitida por el investigado el 27 de
 
 ## Lecturas complementarias
 
-Las lecturas complementarias, matrices comparativas de evidencias, referencias de fuentes primarias y registros de «OSINT» (inteligencia de fuentes abiertas) se pueden encontrar en mi perfil de Reddit.
+Las lecturas complementarias, matrices comparativas de evidencias, referencias de fuentes primarias y registros de «OSINT» (inteligencia de fuentes abiertas) se pueden encontrar en el perfil del investigador en Reddit.
 
-No se trata de autopromoción. El proyecto público en GitHub no tiene fines comerciales y se financia con recursos propios, con una inversión considerable de mi tiempo personal en la investigación, incluso durante mis vacaciones.
+No se trata de autopromoción. El proyecto público en GitHub no tiene fines comerciales y se financia con recursos propios, y el investigador le ha dedicado gran parte de su tiempo libre, incluso durante sus vacaciones.
 
 [Acceder a la investigación original de TBSkyen (en inglés)](/seraphine-tbskyen/) · [Comparación bilingüe de las seis revisiones](/es/seraphine-lore-changes/) · [Registro de acoso a jugadores (en inglés)](/seraphine-player-harassment/)

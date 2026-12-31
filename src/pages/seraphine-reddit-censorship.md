@@ -17,7 +17,7 @@ These incidents raise two connected questions: whether research is allowed to re
 
 [Original Reddit submission](https://www.reddit.com/r/moistcr1tikal/s/Ug2KUjfyKj) · r/moistcr1tikal · screenshots captured on 14 December at 18:25 and 18:26.
 
-I approached the community to ask how to contact Charlie about the self-funded, non-profit engineering project. I explained that the previously published email address was no longer working. I also explicitly asked the moderators to keep an open mind.
+The investigator approached the community to ask how to contact Charlie about the self-funded, non-profit engineering project. He explained that the previously published email address was no longer working. He also explicitly asked the moderators to keep an open mind.
 
 The original title was:
 
@@ -31,7 +31,7 @@ And:
 
 > I've had horrendous experience with mods so please keep an open mind
 
-The post also contained a reference to Skarner as meta satire. The visible body contains no direct GitHub link, payment request or advertisement, although it directs readers towards the project on my profile.
+The post also contained a reference to Skarner as meta satire. The visible body contains no direct GitHub link, payment request or advertisement, although it directs readers towards the project on the investigator’s profile.
 
 <figure>
   <img src="/OSINT/reddit-censorship/2026-12-14-moistcr1tikal-post-removal.webp" alt="The original request to contact Charlie, with Question flair, score zero, seven comments and an explicit notice that subreddit moderators removed the submission" width="709" height="878" loading="lazy" />
@@ -66,7 +66,7 @@ Calling something spam does not explain what made that particular submission spa
 
 A community can restrict promotional submissions, including posts directing people to an author's profile. But a meaningful explanation would identify the applicable rule and the conduct that breached it. The screenshots document the decision and its stated category, not the full moderation history or the moderators' private reasoning.
 
-The irony is that the project examines influencer accountability, misinformation, misogyny and online harassment — precisely the sorts of online controversies that motivated me to approach Charlie in the first place. I wanted him to consider the research; the moderation decision is not a response from Charlie himself.
+The irony is that the project examines influencer accountability, misinformation, misogyny and online harassment — precisely the sorts of online controversies that motivated the investigator to approach Charlie in the first place. The investigator wanted Charlie to consider the research. The moderation decision is not a response from Charlie himself.
 
 **The earlier showcase was explicitly removed by Reddit's filters. This submission was explicitly removed by subreddit moderators, with spam cited as the reason.**
 
@@ -87,7 +87,7 @@ A screenshot of r/Cr1TiKaL, supplied on 14 December 2026, shows the device clock
   <figcaption>14 December 2026 evidence exhibit. Account identifiers, avatars, the author's reply text and its share link are redacted; the displayed scores and removal labels are preserved.</figcaption>
 </figure>
 
-I regarded the personal question as an insult and responded by directing the discussion back to evidence.
+The investigator regarded the personal question as an insult and responded by directing the discussion back to evidence.
 
 ## Finding — address the evidence
 

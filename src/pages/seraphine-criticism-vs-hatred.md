@@ -20,7 +20,7 @@ Criticise Seraphine’s music, design, abilities, writing or launch campaign. Le
 | Is a particular factual claim about the lore accurate? | Identify the relevant continuity, version and original source; correct contradictions. |
 | Is someone mistreating a real player? | Examine the actual conduct and context; use appropriate moderation channels. |
 
-A champion’s popularity tells us nothing about the accuracy of a lore claim.
+A champion’s popularity reveals nothing about the accuracy of a lore claim.
 
 ## 2. Legitimate criticism of Riot Games
 

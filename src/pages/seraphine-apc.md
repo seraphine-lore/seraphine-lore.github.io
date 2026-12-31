@@ -64,7 +64,7 @@ A farming carry should not automatically copy the support quest and low-income e
 
 The item shares are completion frequencies, not full-build win rates. [Invade's bot data](https://invade.lol/champions/seraphine/statistics?role=bot) also records the Blackfire → Rylai's → Mandate route. Both are useful choices; the deciding question is whether Seraphine needs her own damage and defensive mana scaling or further allied follow-up.
 
-**APC is our preferred farming role in this snapshot.** Its 50.8% win rate exceeds Mid's 47.3% in the same provider's dated Emerald+ data. Matchup experience and damage composition still determine whether it is the right pick for a specific draft.
+**APC is the recommended farming role in this snapshot.** Its 50.8% win rate exceeds Mid's 47.3% in the same provider's dated Emerald+ data. Matchup experience and damage composition still determine whether it is the right pick for a specific draft.
 
 ### Best partners for Seraphine APC
 

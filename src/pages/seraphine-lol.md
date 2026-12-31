@@ -153,11 +153,11 @@ Riot's champion profile identifies her as a mage and support. Her original mid-l
 
 Her contemporary music persona collaborates with K/DA on MORE. The Ultimate skin follows her artistic journey. Her Runeterra biography is separate.
 
-### Where can I listen to her official music?
+### Where can you listen to her official music?
 
 Visit the [complete SONG catalogue](/seraphine-songs/) and [official champion theme analysis](/seraphine-champion-theme-song/).
 
-### Where can I read the original Seraphine lore and controversy?
+### Where can you read the original Seraphine lore and controversy?
 
 The [Seraphine League of Legends research guide](/seraphine-league-of-legends/) examines the original lore, Skarner, the Brackern, ELEGY, the historical revisions and misinformation.
 

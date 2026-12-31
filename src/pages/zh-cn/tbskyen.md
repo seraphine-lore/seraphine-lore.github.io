@@ -42,7 +42,7 @@ original: "/seraphine-tbskyen/"
 
 “你看起来像个陷入拟社会关系的怪人，所以我要退还你的赞助款并屏蔽你。”
 
-随后我被屏蔽。
+随后，TBSkyen 屏蔽了调查者。
 
 **附件 1–2 — Patreon 通信。**（任务正文编号；参阅原始证据登记册。）
 
@@ -469,11 +469,11 @@ Riot 的原始角色塑造已经确立她的干预能力存在局限。
 
 ## “信息溯源”（Information Provenance） — “上游数据污染”（Upstream Data Contamination）
 
-在我近期对 Wikipedia.org 及 League of Legends Wiki 进行更正之后：
+在调查者近期对 Wikipedia.org 及 League of Legends Wiki 进行更正之后：
 
 **Wikipedia.org：**
 
-截至我近期更正之前，萨勒芬妮的维基百科条目未引用 Riot Games 于 2020 年 10 月 12 日发布的原始“Champion Insights”文章。
+在调查者近期更正之前，萨勒芬妮的维基百科条目未引用 Riot Games 于 2020 年 10 月 12 日发布的原始“Champion Insights”文章。
 
 **League of Legends Wiki：**
 
@@ -549,9 +549,9 @@ Product Engineer "Skarner" reads and loves DreamSONG 2016. I wish someone could 
 
 “他们会说话，但我还没有听过他们歌唱。他们会学会的。”
 
-其他事件记录可通过我的个人主页与 r/ShadowBan 公开查看。
+其他事件记录可通过调查者的个人主页与 r/ShadowBan 公开查看。
 
-我的账号显示较高的“贡献者质量评分”（Contributor Quality Score，CQS）。社区贡献者 u/Wombat_7379 使用第三方服务独立检查我的个人主页后表示：
+调查者的账号显示较高的“贡献者质量评分”（Contributor Quality Score，CQS）。社区贡献者 u/Wombat_7379 使用第三方服务独立检查调查者的个人主页后表示：
 
 “我完全没有看到你的内容里有什么像垃圾信息的东西。”
 
@@ -644,8 +644,8 @@ Product Engineer "Skarner" reads and loves DreamSONG 2016. I wish someone could 
 
 ## 延伸阅读
 
-更多阅读材料、对照证据矩阵、一手资料引证及“OSINT”（开源情报）记录可通过我的 Reddit 个人主页查阅。
+更多阅读材料、对照证据矩阵、一手资料引证及“OSINT”（开源情报）记录可通过调查者的 Reddit 个人主页查阅。
 
-这不是自我宣传。公开 GitHub 项目为非商业性质，由我自行出资，并投入大量个人时间进行调查，包括在度假期间。
+这不是自我宣传。公开 GitHub 项目为非商业性质，由调查者自行出资，并投入大量个人时间进行调查，包括在度假期间。
 
 [查看 TBSkyen 英文原始调查](/seraphine-tbskyen/) · [六处传记修订中英双语对照](/zh-cn/seraphine-lore-changes/) · [玩家骚扰记录（英文）](/seraphine-player-harassment/)

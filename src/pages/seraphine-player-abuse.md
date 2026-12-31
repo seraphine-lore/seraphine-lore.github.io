@@ -144,7 +144,7 @@ The 6 September 2024 player's attribution of hostility to prominent YouTubers is
 
 ## 9. The participation costs that a scoreboard cannot measure
 
-A win rate does not tell us whether a player dreaded entering champion select. Nor does a mastery score capture how many times someone was mocked for their choice, changed a role to avoid abuse or switched off chat to escape personal attacks.
+A win rate does not show whether a player dreaded entering champion select. Nor does a mastery score capture how many times someone was mocked for their choice, changed a role to avoid abuse or switched off chat to escape personal attacks.
 
 The launch-day writer considers abandoning a champion they enjoy. The September 2024 writer describes lost motivation for League. The June 2025 writer describes dropping mid after ridicule. Harassment drove these players to reconsider their champion, abandon a preferred role or lose motivation to play.
 

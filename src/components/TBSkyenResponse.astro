@@ -37,28 +37,28 @@ const insights = 'https://www.leagueoflegends.com/en-us/news/dev/champion-insigh
     <p>You seem like a parasocial weirdo, so I'm going to refund your pledge and block you.</p>
   </blockquote>
   {full
-    ? <p><strong>TBSkyen answered my invitation with a personal insult and immediately blocked me.</strong> He did not address my criticism of his videos. The <a href="/seraphine-lore-misinformation-investigation/#tbskyen-patreon-outreach">original investigation</a> records the notice “This account has blocked you.”</p>
+    ? <p><strong>TBSkyen answered the invitation with a personal insult and immediately blocked the investigator.</strong> He did not address the criticism of his videos. The <a href="/seraphine-lore-misinformation-investigation/#tbskyen-patreon-outreach">original investigation</a> records the notice “This account has blocked you.”</p>
     : <p><strong>{copy.answer}</strong></p>}
   <div class="tbskyen-exhibits">
     <figure>
       <a href={timestamp}><img src={timestamp} alt={copy.message + ' · ' + copy.timestamp} width="1536" height="1152" loading="lazy" /></a>
-      <figcaption>{full ? 'My message · 4 November 2026 at 08:33' : copy.timestamp}</figcaption>
+      <figcaption>{full ? 'Invitation · 4 November 2026 at 08:33' : copy.timestamp}</figcaption>
     </figure>
   </div>
   {slug === 'seraphine-tbskyen' && <>
     <span id="tbskyen-patreon-outreach"></span>
     <span id="4-november-2026-patreon-outreach-and-response"></span>
-    <h3 id="4-november-2026--what-happened-after-my-invitation">4 November 2026 — What happened after my invitation?</h3>
-    <p>I included a music recommendation and linked to a <a href={reddit}>Reddit discussion</a> as a “Prequel to our (hopeful) discussion”. The conversation subsequently displayed “This account has blocked you.”</p>
-    <p><strong>The hypocrisy.</strong> On <a href="/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination">12 October 2020 at 07:53–07:58</a>, TBSkyen openly acknowledged leveraging parasocial relationships to attract Patreon subscribers. Six years later, he used the same word as a personal insult when I offered him a right of reply through Patreon.</p>
+    <h3 id="4-november-2026--what-happened-after-my-invitation">4 November 2026 — What happened after the invitation?</h3>
+    <p>The invitation included a music recommendation and a link to a <a href={reddit}>Reddit discussion</a> as a “Prequel to our (hopeful) discussion”. The conversation subsequently displayed “This account has blocked you.”</p>
+    <p><strong>The hypocrisy.</strong> On <a href="/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination">12 October 2020 at 07:53–07:58</a>, TBSkyen openly acknowledged leveraging parasocial relationships to attract Patreon subscribers. Six years later, he used the same word as a personal insult when the investigator offered him a right of reply through Patreon.</p>
   </>}
-  {profile && <p>More than three years before I contacted him, Inclusivebrayden had already criticised TBSkyen on Wikitubia for blocking people on Twitter. In July 2025, ImStorm3r accused him of avoiding different opinions.</p>}
+  {profile && <p>More than three years before the Patreon exchange, Inclusivebrayden had already criticised TBSkyen on Wikitubia for blocking people on Twitter. In July 2025, ImStorm3r accused him of avoiding different opinions.</p>}
   {marketing && <>
     <blockquote>
       <strong>TBSkyen · 12 October 2020 · <a href="/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination">07:53–07:58</a></strong>
       <p>I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.</p>
     </blockquote>
-    <p>He openly described how he leveraged a parasocial relationship to attract Patreon subscribers. When I offered him a right of reply through Patreon, he used “parasocial” as an insult. That is extraordinary hypocrisy.</p>
+    <p>He openly described how he leveraged a parasocial relationship to attract Patreon subscribers. When the investigator offered him a right of reply through Patreon, he used “parasocial” as an insult. That is extraordinary hypocrisy.</p>
   </>}
   <p class="sources">
     {!full && <><a href={article}>{copy.full}</a> · </>}
@@ -69,7 +69,7 @@ const insights = 'https://www.leagueoflegends.com/en-us/news/dev/champion-insigh
   {!locale && <>
     {slug === 'tbskyen' && <p>Across seven videos with ~2.92 million sampled views, TBSkyen questioned Seraphine’s empathy, omitted three of Riot’s six biography revisions in his comparison and later acknowledged the abuse in his comments.</p>}
     {slug === 'seraphine-tbskyen' && <p>On 13 October 2020, he questioned whether Seraphine cared about the Brackern. The day before, Riot had already answered that question in <a href={insights}>Champion Insights: Seraphine</a>.</p>}
-    {slug === 'tbskyen-tiktok' && <p>On 25 December 2026, I posted my findings under six TikTok videos. The 13 screenshots above preserve the posts and the full comment.</p>}
+    {slug === 'tbskyen-tiktok' && <p>On 25 December 2026, the investigator posted the findings under six TikTok videos. The 13 screenshots above preserve the posts and the full comment.</p>}
     {marketing && <p>In the wider discussion at <a href="/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination">24:12–24:28</a>, he raised concerns about a 13-year-old following Seraphine’s campaign.</p>}
     {slug === 'tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent' && <p>At 11:45–12:55, TBSkyen questioned whether Seraphine cared about the Brackern. At 16:04–16:40, he acknowledged the writers intended her to be empathetic. He left out <a href={insights}>Riot’s explanation</a> that she cared even though she might be unable to save them.</p>}
     {slug === 'tbskyen-ok-but-now-lets-try-to-be-constructive-about-seraphine' && <p>At 00:42–01:05, TBSkyen raised the idea that Seraphine used a Brackern soul to advance her career. At 07:28–08:13, he described her ability to listen empathetically. How did he reconcile those two accounts?</p>}

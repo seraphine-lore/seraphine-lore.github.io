@@ -3,7 +3,7 @@ layout: ../layouts/CharacterLayout.astro
 title: "Seraphine ARAM Mayhem Build: Best Augments (26.24)"
 h1: "Seraphine ARAM Mayhem — best builds and augments"
 description: "Best Seraphine ARAM Mayhem builds, augment rankings, Infinite Recursion, AP and support item paths, mode balance and patch 26.24 match data."
-intro: "Infinite Recursion is our first-choice Prismatic augment. Build AP control by default; switch to an enchanter route when allies already supply damage."
+intro: "Start with Infinite Recursion as the first Prismatic augment. Build AP control by default; switch to an enchanter route when allies already supply damage."
 eyebrow: "LEAGUE OF LEGENDS · ARAM: MAYHEM"
 citations:
   - "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/"
@@ -46,7 +46,7 @@ The core is a direction, not six mandatory purchases. The [Hextech Mayhem Tool](
 
 [U.GG's patch 26.24 recommendations](https://u.gg/lol/champions/aram-mayhem/seraphine-aram-mayhem) favour Infinite Recursion, Giant Slayer and Eureka among Prismatic choices. Its Gold list includes Shrink Engine, Big Brain, BEES!!!, Sonata and Recursion. METAsrc's recommendations additionally favour repeated projectile damage and cooldown-related effects.
 
-**Infinite Recursion is our default Prismatic choice:** its ability haste grows with champion takedowns. The listed effect grants 60 ability haste initially and another three for each takedown. In a five-versus-five mode with frequent fights, Seraphine can gain considerable value from assists as well as kills. See the [Mayhem augment reference](https://wiki.leagueoflegends.com/en-us/ARAM%3A_Mayhem/Augments?mobileaction=toggle_view_desktop).
+**Start with Infinite Recursion.** Its ability haste grows with champion takedowns. The listed effect grants 60 ability haste initially and another three for each takedown. In a five-versus-five mode with frequent fights, Seraphine can gain considerable value from assists as well as kills. See the [Mayhem augment reference](https://wiki.leagueoflegends.com/en-us/ARAM%3A_Mayhem/Augments?mobileaction=toggle_view_desktop).
 
 | Decision | Pick direction |
 | --- | --- |
@@ -112,13 +112,13 @@ Yes. The reviewed 26.24 providers show a win rate around 51% and rank her betwee
 
 ### Is Infinite Recursion better than Eureka?
 
-Infinite Recursion is our preferred general starting choice. Eureka is an excellent alternative when your AP investment already supports its effect. Use the offer and your existing build rather than assuming both augments will appear.
+Start with Infinite Recursion in most matches. Eureka is an excellent alternative when your AP investment already supports its effect. Use the offer and your existing build rather than assuming both augments will appear.
 
-### Should I build AP or support?
+### Should you build AP or support?
 
 AP control is the default. Build protection when your team has sufficient damage and needs to survive repeated fights. A pure damage route is wasteful when a threatened allied carry already has the damage to win.
 
-### Can I use this guide for standard ARAM?
+### Can you use this guide for standard ARAM?
 
 No. Standard ARAM uses different rules, balance and ordinary rune pages. Follow the [standard Seraphine ARAM guide](/seraphine-aram/).
 

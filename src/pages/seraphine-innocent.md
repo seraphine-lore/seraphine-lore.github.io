@@ -34,13 +34,13 @@ Knowledge of suffering is not identical to the power to end it. Equally, good in
 
 ## The strongest legitimate criticism
 
-The original writing could have confronted the implications of using Hextech more explicitly. The cheerful delivery of the original Skarner interaction also created a genuine tonal problem. Our [audio trivia evidence](/seraphine-audio-trivia/) documents the developer context and subsequent Wiki corrections. Acknowledging these problems is compatible with rejecting the claim that Seraphine killed Skarner's family.
+The original writing could have confronted the implications of using Hextech more explicitly. The cheerful delivery of the original Skarner interaction also created a genuine tonal problem. The [audio trivia evidence](/seraphine-audio-trivia/) documents the developer context and subsequent Wiki corrections. Acknowledging these problems is compatible with rejecting the claim that Seraphine killed Skarner's family.
 
 The [six biography revisions](/seraphine-lore-changes/) compare the 13 and 29 October 2020 texts. Later rewrites changed the continuity.
 
 ## Selective evidence is not a verdict
 
-The [videos](/seraphine-lore-misinformation-investigation/) omitted Riot’s explanation of Seraphine’s empathy & the limits of her powers. The [matrix](/seraphine-sociopath/) identifies each omission. It cannot tell us why a commentator left it out.
+The [videos](/seraphine-lore-misinformation-investigation/) omitted Riot’s explanation of Seraphine’s empathy & the limits of her powers. The [matrix](/seraphine-sociopath/) identifies each omission. It cannot explain why a commentator left it out.
 
 **Criticise the actual ethical conflict. Do not invent a perpetrator to make the conflict easier to explain.**
 

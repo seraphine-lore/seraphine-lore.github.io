@@ -65,7 +65,7 @@ Rylai's can come before Archangel's when your team needs catch or peel immediate
 | Arcane Comet | 62.8% |
 | Flash + Teleport | 81% |
 
-These item shares do not identify the order in which every player bought them. The provider's current common rune page includes Scorch; Gathering Storm remains our scaling alternative.
+These item shares do not identify the order in which every player bought them. The provider's current common rune page includes Scorch; Gathering Storm remains the scaling alternative.
 
 At 47.3%, Mid is not the strongest general recommendation for ranked Seraphine. APC's comparable [current Bot sample](/seraphine-apc/) is 50.8%. Play Mid because you understand its matchups, wave management and teamfight responsibilities, not because the champion was originally designed for that lane.
 

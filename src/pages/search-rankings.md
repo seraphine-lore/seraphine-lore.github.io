@@ -5,6 +5,12 @@ h1: "Search Rankings — The Dark Arts of SEO"
 description: "First-party Google Search Console data: top-ten average position three calendar days after repository creation, 160% growth in web impressions and technical SEO."
 ---
 
+## 31 December 2026 — Google page 1, #1 for skooch seraphine
+
+At 00:12 the [Skooch profile](/skooch/) was the [first organic result above Wikitubia](/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp). Google’s AI Overview also displayed its source card & [linked TWO investigations under “Source omissions”](/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-omissions-two-citations.webp) — the profile & [How Seraphine Got WORSE](/skooch-how-seraphine-got-worse/).
+
+[All five screenshots](/seraphine-gemini/#google-ai-cites-our-skooch-investigation) · [Capture times & SHA-256 hashes](/OSINT/gemini/skooch-seraphine-2026-12-31/record.md)
+
 ## 28 December 2026 — Google AI cites the TBSkyen investigation
 
 On 18 December, Google ranked the [January review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/) #1 and [Part 1](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/) #2 for `tbskyen Seraphine`. TEN DAYS LATER, the project appeared within Google’s answers.
@@ -15,7 +21,7 @@ On 18 December, Google ranked the [January review](/tbskyen-whats-the-deal-with-
 | `tbskyen seraphine` | Voice credits in the snippet. AI Overview linked the investigation beneath it. |
 | `seraphine lore tbskyen` | AI Mode linked the investigation under “Pushback & Lore Context” and discussed the ELEGY and Clan Ferros. |
 
-Both search snippets display **30 November 2026**. That date tells us nothing about when Google last crawled the page.
+Both search snippets display **30 November 2026**. That date reveals nothing about when Google last crawled the page.
 
 [Compare the nine screenshots](/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation) · [18 December rankings](/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings.md)
 

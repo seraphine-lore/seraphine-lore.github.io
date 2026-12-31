@@ -54,7 +54,7 @@ The costume sheets are particularly valuable because they show details omitted b
 
 PC chromas: Emerald, Obsidian, Pearl, Rainbow, Rose Quartz, Ruby, Sapphire and Turquoise. The mobile archive lists a different set including Blue, Green, Pearl, Pink, Purple, Red and Yellow.
 
-**Star Guardian is our best-value Epic recommendation.** Its musical fantasy and distinctive accessories are available at a listed 1,350 RP, 470 less than Battle Dove or Heartsong. The judgement is about the design and its price, not stronger ability statistics.
+**For value in the Epic tier, choose Star Guardian.** Its musical fantasy and distinctive accessories are available at a listed 1,350 RP, 470 less than Battle Dove or Heartsong. The judgement is about the design and its price, not stronger ability statistics.
 
 ## Sources and related guides
 

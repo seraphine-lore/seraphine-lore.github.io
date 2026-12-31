@@ -65,7 +65,7 @@ Empathy was an explicit creative objective. Her unusual hearing can be a burden,
 
 Seraphine’s music grows stronger when allies join her. Her songs explore isolation, confidence & being heard. Each version of Seraphine has its own story.
 
-Explore [Seraphine's personality](/seraphine-personality/), [empathy](/seraphine-empathy/), [quotes](/seraphine-quotes/), [voice lines](/seraphine-voice-lines/) and [audio trivia](/seraphine-audio-trivia/). Her [fanbase](/seraphine-fanbase/) includes music appreciation, [fanart](/seraphine-fanart/) and [cosplay](/seraphine-cosplay/); our [representation](/seraphine-lgbt/) and [accessibility](/seraphine-accessibility/) articles examine additional aspects of the character and the player experience.
+Explore [Seraphine's personality](/seraphine-personality/), [empathy](/seraphine-empathy/), [quotes](/seraphine-quotes/), [voice lines](/seraphine-voice-lines/) and [audio trivia](/seraphine-audio-trivia/). Her [fanbase](/seraphine-fanbase/) includes music appreciation, [fanart](/seraphine-fanart/) and [cosplay](/seraphine-cosplay/); the [representation](/seraphine-lgbt/) and [accessibility](/seraphine-accessibility/) articles examine additional aspects of the character and the player experience.
 
 ## Seraphine and Skarner — the Brackern, DreamSONG and ELEGY
 
@@ -73,7 +73,7 @@ In the original Hextech continuity, the Brackern preserved consciousness within 
 
 Seraphine's 2020 characterisation introduces a human who can hear their SONG. Riot's developer explanation distinguishes her inability to rescue the Brackern from indifference to their suffering. The original attack on the Brackern is attributed to human crystal thieves, not Seraphine.
 
-The historical biography was revised in October 2020, including the passage containing an ELEGY. Our interactive comparison preserves the six identified changes rather than collapsing them into a single retcon.
+The historical biography was revised in October 2020, including the passage containing an ELEGY. The interactive comparison preserves the six identified changes rather than collapsing them into a single retcon.
 
 DreamSONG and ELEGY are complementary narrative themes: a Brackern seeking to be heard and a musician learning to listen. The shared themes suggest a possible storyline. They do not confirm that the two champions met or that Riot published a continuation. Later changes to Skarner and Hextech must be distinguished from the 2020 material.
 
@@ -112,7 +112,7 @@ Read [K/DA Seraphine](/seraphine-kda/), [@seradotwav's original campaign](/serap
 
 **Playing on mobile?** Explore [Seraphine Wild Rift](/seraphine-wild-rift/), [mobile builds](/seraphine-wild-rift-build/), [items](/seraphine-wild-rift-items/), [runes](/seraphine-wild-rift-runes/) and the [Wild Rift gameplay guide](/seraphine-wild-rift-guide/).
 
-**Want to play Seraphine?** Start with our [complete gameplay guide](/seraphine-guide/), [kit](/seraphine-kit/), [builds by role](/seraphine-build/), [items](/seraphine-items/), [runes](/seraphine-runes/), [tips](/seraphine-tips/) and [combos](/seraphine-combos/). Explore [mid](/seraphine-mid/), [APC](/seraphine-apc/), [support](/seraphine-support/) and [Seraphine vs Sona](/seraphine-vs-sona/). Every gameplay guide compares patch 26.24 with the first three months (29 October 2020–29 January 2021). See [gameplay patch history](/seraphine-patch-history/).
+**Want to play Seraphine?** Start with the [complete gameplay guide](/seraphine-guide/), [kit](/seraphine-kit/), [builds by role](/seraphine-build/), [items](/seraphine-items/), [runes](/seraphine-runes/), [tips](/seraphine-tips/) and [combos](/seraphine-combos/). Explore [mid](/seraphine-mid/), [APC](/seraphine-apc/), [support](/seraphine-support/) and [Seraphine vs Sona](/seraphine-vs-sona/). Every gameplay guide compares patch 26.24 with the first three months (29 October 2020–29 January 2021). See [gameplay patch history](/seraphine-patch-history/).
 
 Riot classifies Seraphine as a mage and support. Her spells combine area damage, protective effects and crowd control. Playing near allies is especially relevant to her passive and ultimate.
 
@@ -124,9 +124,9 @@ Riot classifies Seraphine as a mage and support. Her spells combine area damage,
 | E — Beat Drop | Sends a soundwave that can strengthen existing movement impairment into stronger crowd control. |
 | R — Encore | Charms enemies; its range extends when it encounters champions, including allies. |
 
-Her abilities are also relevant to character analysis: the kit rewards cooperation and turns music into protection, healing and influence. The possible healing of Brackern consciousness through music is explored as a narrative deduction in our abilities article, not a confirmed gameplay interaction or story event.
+Her abilities are also relevant to character analysis: the kit rewards cooperation and turns music into protection, healing and influence. The possible healing of Brackern consciousness through music is explored as a narrative deduction in the abilities article, not a confirmed gameplay interaction or story event.
 
-For precise values, current patch mechanics and match-specific builds, consult [Riot's champion profile](https://www.leagueoflegends.com/en-us/champions/seraphine/), [the original abilities rundown](https://www.leagueoflegends.com/en-gb/event/seraphine-abilities-rundown/) and [League Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine). Our [Seraphine abilities guide](/seraphine-abilities/) examines gameplay and lore together.
+For precise values, current patch mechanics and match-specific builds, consult [Riot's champion profile](https://www.leagueoflegends.com/en-us/champions/seraphine/), [the original abilities rundown](https://www.leagueoflegends.com/en-gb/event/seraphine-abilities-rundown/) and [League Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine). The [Seraphine abilities guide](/seraphine-abilities/) examines gameplay and lore together.
 
 ## All Seraphine skins and alternate universes
 
@@ -190,15 +190,15 @@ She collaborates with K/DA in MORE in the fictional music universe. Her original
 
 ### How many Seraphine songs are there?
 
-Our core 2020 discography identifies six recordings: three covers, one original single, MORE and her champion theme. Remixes, live performances and in-game audio are separate.
+The core 2020 discography identifies six recordings: three covers, one original single, MORE and her champion theme. Remixes, live performances and in-game audio are separate.
 
 ### What is Seraphine's official champion theme?
 
 *Seraphine, the Starry-Eyed Songstress*, published by Riot on 29 October 2020. It is not the same recording as K/DA MORE. [Listen on YouTube](https://www.youtube.com/watch?v=O11UcwRctAE).
 
-### Where can I read Seraphine's original lore?
+### Where can you read Seraphine's original lore?
 
-Begin with Riot's [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), then our [historical biography comparison](/seraphine-lore-changes/) and [primary-source archive](/primary-source-archive/).
+Begin with Riot's [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), then the [historical biography comparison](/seraphine-lore-changes/) and [primary-source archive](/primary-source-archive/).
 
 For more direct answers, visit the [Seraphine FAQ](/seraphine-faq/) and [Seraphine Fact Check](/seraphine-fact-check/).
 

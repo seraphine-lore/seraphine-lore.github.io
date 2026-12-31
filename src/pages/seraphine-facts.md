@@ -5,7 +5,7 @@ h1: "Seraphine Facts"
 description: "A source-backed guide to Seraphine's origins, empathy, original Brackern lore, musical career, abilities, skins and appearances across Riot Games, distinguishing documented facts from interpretations."
 ---
 
-New to the character? Start with our [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
+New to the character? Start with the [Seraphine character guide](/seraphine/) for her original lore, music, abilities and other games.
 
 ## Who is Seraphine?
 

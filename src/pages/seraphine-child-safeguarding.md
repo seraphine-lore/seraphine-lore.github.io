@@ -52,7 +52,7 @@ The archived player accounts do not identify their authors’ ages; the engageme
 
 **A child's ability to enjoy a game should not depend on their willingness to tolerate abuse.**
 
-## 1. What the existing evidence tells us
+## 1. What the existing evidence shows
 
 The [player harassment register](/seraphine-player-harassment/) and [supplemental source register](/OSINT/misogyny-player-abuse/2026-12-12-source-register.json) document accounts of hostility towards players, including personal insults, exclusion and disruptive behaviour. These are relevant to safeguarding because the same communication channels may be available to younger users.
 

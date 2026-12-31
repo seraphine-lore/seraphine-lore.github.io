@@ -9,7 +9,7 @@ description: "Would anyone compare Seraphine to Belle Delphine without the pink 
 
 The comparison between Seraphine and Belle Delphine is a remarkably shallow way of analysing a character. A similar hair colour and rhyming names can make for an obvious visual joke. Neither explains a character's narrative, personality, motivations or artistic purpose.
 
-Pink hair tells us nothing about Belle Delphine’s work or Seraphine’s story.
+Pink hair reveals nothing about Belle Delphine’s work or Seraphine’s story.
 
 ## October 2020–February 2021 — the comparison in practice
 
