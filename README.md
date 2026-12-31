@@ -14,50 +14,13 @@ In December 2021, Riot Games, the developer of *League of Legends*, agreed to a 
 
 This investigation began after the investigator’s wife experienced SEXUAL HARASSMENT simply for playing Seraphine following a bereavement.
 
-## Project Breakthroughs
-
-**31 December 2026 — Google AI cited [Seraphine Lore’s NickyBoi investigation](https://seraphine-lore.github.io/seraphine-nickyboi/)** alongside the [3 November Reddit investigation](https://www.reddit.com/r/SeraphineMains/s/GqPKpwS2Xj) and Wikitubia. For `did seraphine fans send nickyboi death threat`, Reddit ranked **#1** and Seraphine Lore ranked **#3 & #4**. [The original Google capture](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/#google-ai-overview) shows the AI Overview found no publicly verified or archived proof linking the threats to Seraphine fans.
-
-**[Did Seraphine Fans Send NickyBoi Death Threats?](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/)** Compare Wikitubia’s “frequently” with [NickyBoi’s own Patreon reply](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/#patreon-reply) on 4 November.
-
-**GOOGLE PAGE 1, RESULT #1 WITHIN TWO WEEKS.** The [DeicideAres fact-check](https://seraphine-lore.github.io/seraphine-deicideares/) went live on [17 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816). On 31 December, [Google ranked it first for `deicideares seraphine`](https://seraphine-lore.github.io/search-rankings/#deicideares-google-first) and cited [BOTH Seraphine Lore pages](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) in its AI Overview.
-
-Ares’s claim that Seraphine clashed with the old lore drew **~263,300 views**. The reply offering FIVE primary sources drew **31**. Under [“The Pushback & Correction”](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-deicideares-investigation), Google explained how Seraphine’s ability to HEAR the Brackern connects to Skarner’s DreamSONG **FOUR YEARS** earlier.
-
-[Search Console](public/OSINT/seo/2026-12-31-deicideares-search-console.json) recorded a generative AI impression for the investigation on **21 December**, just **FOUR DAYS** after publication. The **31 December** screenshots confirm the ranking and Google’s correction at the time of the check. Both may have appeared sooner.
-
-**Within two weeks of the project’s launch on 13 December 2026, Google Search was showing Seraphine Lore’s fact-checks of [TBSkyen](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation) and [Craisze](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-craisze-investigation).**
-
-Seraphine Lore exposes the misinformation spread by TBSkyen and Craisze, including the false claim that Seraphine exploited the Brackern for personal gain. The project shows [how AI systems wrongly present that misinformation as fact](https://seraphine-lore.github.io/seraphine-ai-comparison/) and uses Riot’s original sources to correct those answers.
-
-On [26 November](https://seraphine-lore.github.io/seraphine-ai-misinformation/#finding-google-search-and-ai-overviews-four-query-records), Google’s AI Overview for `seraphine original lore` cited TBSkyen and Necrit. None of the four searches displayed Riot’s *Champion Insights* article.
-
-- **TBSkyen** — On 18 December the two investigations [ranked first and second](public/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings.md) for `tbskyen seraphine`. On 28 December, Google’s AI Mode [opened with TBSkyen’s accusation](public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp) and then [cited Seraphine Lore’s correction](public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp) under “Pushback & Lore Context”. Google’s AI Overview also cited the investigation.
-- **Craisze** — The [31 December screenshot](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) shows both corrections in Google’s answer to `craisze seraphine`. Under “Pushback and fact-checks”, Google cited Seraphine Lore and summarised how Craisze confused revised wording with original lore and attributed a desire for fame to Seraphine that contradicted Riot’s explanation.
-
-**In LESS THAN FIVE DAYS, this independent OSINT fact-finding investigation achieved top-ten Google search visibility.**
-
-The project repository was created on **26 November 2026**. On 29 November, [Google Search Console](public/OSINT/seo/2026-12-13-search-console-performance.json) recorded an average position of **6.5**.
-
-**In LESS THAN TWO WEEKS, Google Search displayed the same finding documented by [this project’s investigation](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/) — Seraphine helped Skarner & the Brackern by SINGING THEIR ELEGY.**
-
-On 6 December 2026, [Google’s AI Overview](public/OSINT/seo/2026-12-06-google-search-correction.md) for `Seraphine lore Skarner` explicitly stated:
-
-> Seraphine did not kill Skarner or his species.
-
-Google AI subsequently cited this investigation’s findings on Seraphine lore misinformation spread by influencers whose coverage attracted MILLIONS of YouTube views. The citations highlighted cherry-picked evidence, omitted primary sources & an admission of “milking” the controversy for views.
-
-The [investigation into negative bandwagon attention farming](#influencer-cross-examination--their-own-words) documents how influencers exploited the controversy for personal gain through YouTube views & subscriber promotion. It also records an influencer’s own account of leveraging a parasocial relationship to attract Patreon subscriptions.
-
-[Google AI citations](#google-ai-citations) · [Search Rankings](#search-rankings) · [Project Achievements](https://seraphine-lore.github.io/achievements/)
-
 ## Key Sections in This README
 
-[Background](#understanding-the-controversy--background-context) · [Problem Statement](#problem-statement) · [Misogyny & the original artwork](#misogyny--the-disproportionate-hostility) · [Investigation overview](#investigation-overview) · [Research methodology](#research-scope-and-methodology)
+[Background](#understanding-the-controversy--background-context) · [Problem Statement](#problem-statement) · [Misogyny & the original artwork](#misogyny--the-disproportionate-hostility) · [Community misogyny](#community-misogyny--documented-evidence) · [Real player abuse](#real-player-abuse--first-hand-accounts)
 
-[Community misogyny](#community-misogyny--documented-evidence) · [Real player abuse](#real-player-abuse--first-hand-accounts) · [Influencer cross-examinations](#influencer-cross-examination--their-own-words) · [Wikipedia, SEO and AI](#wikipedia-seo-and-artificial-intelligence) · [Project Breakthroughs](#project-breakthroughs)
+[Investigation overview](#investigation-overview) · [Project Breakthroughs](#project-breakthroughs) · [Research methodology](#research-scope-and-methodology) · [Original Riot sources](#the-original-primary-sources--2016-and-2020) · [Influencer cross-examinations](#influencer-cross-examination--their-own-words)
 
-[Original Riot sources](#the-original-primary-sources--2016-and-2020) · [Established findings](#established-findings) · [Evidence register](#evidence-register) · [Safeguarding and community impact](#safeguarding-and-community-impact) · [Search Rankings](#search-rankings)
+[Safeguarding and community impact](#safeguarding-and-community-impact) · [Wikipedia, SEO and AI](#wikipedia-seo-and-artificial-intelligence) · [Established findings](#established-findings) · [Evidence register](#evidence-register) · [Search Rankings](#search-rankings)
 
 **[Visit the website](https://seraphine-lore.github.io/) · [Full investigation](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Influencer evidence matrix](https://seraphine-lore.github.io/seraphine-youtube/) · [REAL PLAYER ABUSE](https://seraphine-lore.github.io/seraphine-player-abuse/) · [Seraphine Lore](https://seraphine-lore.github.io/seraphine-lore/) · [Original lore](https://seraphine-lore.github.io/seraphine-original-lore/) · [Research directory](https://seraphine-lore.github.io/research/) · [Primary-source archive](https://seraphine-lore.github.io/primary-source-archive/) · [Technical documentation](README-TECHNICAL.md) · [CHANGELOG](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/CHANGELOG.md)**
 
@@ -243,8 +206,6 @@ The disproportionate influencer coverage, explicit gendered insults, recurring h
 
 **[REAL PLAYER ABUSE](https://seraphine-lore.github.io/seraphine-player-abuse/) · [Consolidated misogyny and player abuse OSINT archive](https://github.com/seraphine-lore/seraphine-lore.github.io/tree/main/public/OSINT/misogyny-player-abuse)**
 
-**REAL PLAYER ABUSE:** [First-hand account of sexist abuse directed at a Seraphine player — 21 July 2025](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/) · [Combined player abuse and misogyny OSINT archive](public/OSINT/misogyny-player-abuse/README.md).
-
 ## Investigation Overview
 
 A cross-functional product team spanning engineering, product and design led the investigation. The investigator’s wife was brand new to [*League of Legends*](https://www.leagueoflegends.com/), having previously played its major mobile competitor, [*Mobile Legends: Bang Bang* (MLBB)](https://play.mobilelegends.com/landingpage/). She had enjoyed Seraphine’s [@seradotwav](https://x.com/seradotwav) social media campaign and the involvement of K-pop artists in [K/DA](https://www.leagueoflegends.com/en-us/event/kda-official-fan-club/)’s [*MORE*](https://www.youtube.com/watch?v=3VTkBuxU4yk), featuring members of (G)I-DLE alongside Madison Beer, Lexie Liu and Jaira Burns, entering the game with no prior awareness of its [notoriously toxic community](https://www.leagueoflegends.com/en-us/news/game-updates/disabling-all-chat/).
@@ -266,6 +227,43 @@ The original 12-video release-period sample alone records ~5,739,260 views. [Nec
 *Metal Gear Solid 2: Sons of Liberty* (2001) explores information control, selective filtering, digital misinformation and the manipulation of public perception through AI. Recommended context for circular reporting, misleading SEO and AI misinformation.
 
 [The Most Profound Moment in Gaming History — Metal Gear Solid 2 | Max Derrat](https://m.youtube.com/watch?v=jIYBod0ge3Y&pp=ygUGTWdzIDIg)
+
+## Project Breakthroughs
+
+**31 December 2026 — Google AI cited [Seraphine Lore’s NickyBoi investigation](https://seraphine-lore.github.io/seraphine-nickyboi/)** alongside the [3 November Reddit investigation](https://www.reddit.com/r/SeraphineMains/s/GqPKpwS2Xj) and Wikitubia. For `did seraphine fans send nickyboi death threat`, Reddit ranked **#1** and Seraphine Lore ranked **#3 & #4**. [The original Google capture](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/#google-ai-overview) shows the AI Overview found no publicly verified or archived proof linking the threats to Seraphine fans.
+
+**[Did Seraphine Fans Send NickyBoi Death Threats?](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/)** Compare Wikitubia’s “frequently” with [NickyBoi’s own Patreon reply](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/#patreon-reply) on 4 November.
+
+**GOOGLE PAGE 1, RESULT #1 WITHIN TWO WEEKS.** The [DeicideAres fact-check](https://seraphine-lore.github.io/seraphine-deicideares/) went live on [17 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816). On 31 December, [Google ranked it first for `deicideares seraphine`](https://seraphine-lore.github.io/search-rankings/#deicideares-google-first) and cited [BOTH Seraphine Lore pages](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) in its AI Overview.
+
+Ares’s claim that Seraphine clashed with the old lore drew **~263,300 views**. The reply offering FIVE primary sources drew **31**. Under [“The Pushback & Correction”](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-deicideares-investigation), Google explained how Seraphine’s ability to HEAR the Brackern connects to Skarner’s DreamSONG **FOUR YEARS** earlier.
+
+[Search Console](public/OSINT/seo/2026-12-31-deicideares-search-console.json) recorded a generative AI impression for the investigation on **21 December**, just **FOUR DAYS** after publication. The **31 December** screenshots confirm the ranking and Google’s correction at the time of the check. Both may have appeared sooner.
+
+**Within two weeks of the project’s launch on 13 December 2026, Google Search was showing Seraphine Lore’s fact-checks of [TBSkyen](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation) and [Craisze](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-craisze-investigation).**
+
+Seraphine Lore exposes the misinformation spread by TBSkyen and Craisze, including the false claim that Seraphine exploited the Brackern for personal gain. The project shows [how AI systems wrongly present that misinformation as fact](https://seraphine-lore.github.io/seraphine-ai-comparison/) and uses Riot’s original sources to correct those answers.
+
+On [26 November](https://seraphine-lore.github.io/seraphine-ai-misinformation/#finding-google-search-and-ai-overviews-four-query-records), Google’s AI Overview for `seraphine original lore` cited TBSkyen and Necrit. None of the four searches displayed Riot’s *Champion Insights* article.
+
+- **TBSkyen** — On 18 December the two investigations [ranked first and second](public/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings.md) for `tbskyen seraphine`. On 28 December, Google’s AI Mode [opened with TBSkyen’s accusation](public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp) and then [cited Seraphine Lore’s correction](public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp) under “Pushback & Lore Context”. Google’s AI Overview also cited the investigation.
+- **Craisze** — The [31 December screenshot](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) shows both corrections in Google’s answer to `craisze seraphine`. Under “Pushback and fact-checks”, Google cited Seraphine Lore and summarised how Craisze confused revised wording with original lore and attributed a desire for fame to Seraphine that contradicted Riot’s explanation.
+
+**In LESS THAN FIVE DAYS, this independent OSINT fact-finding investigation achieved top-ten Google search visibility.**
+
+The project repository was created on **26 November 2026**. On 29 November, [Google Search Console](public/OSINT/seo/2026-12-13-search-console-performance.json) recorded an average position of **6.5**.
+
+**In LESS THAN TWO WEEKS, Google Search displayed the same finding documented by [this project’s investigation](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/) — Seraphine helped Skarner & the Brackern by SINGING THEIR ELEGY.**
+
+On 6 December 2026, [Google’s AI Overview](public/OSINT/seo/2026-12-06-google-search-correction.md) for `Seraphine lore Skarner` explicitly stated:
+
+> Seraphine did not kill Skarner or his species.
+
+Google AI subsequently cited this investigation’s findings on Seraphine lore misinformation spread by influencers whose coverage attracted MILLIONS of YouTube views. The citations highlighted cherry-picked evidence, omitted primary sources & an admission of “milking” the controversy for views.
+
+The [investigation into negative bandwagon attention farming](#influencer-cross-examination--their-own-words) documents how influencers exploited the controversy for personal gain through YouTube views & subscriber promotion. It also records an influencer’s own account of leveraging a parasocial relationship to attract Patreon subscriptions.
+
+[Google AI citations](#google-ai-citations) · [Search Rankings](#search-rankings) · [Project Achievements](https://seraphine-lore.github.io/achievements/)
 
 ## Business Context and Impact
 
@@ -914,9 +912,7 @@ The ultimate meta-satire: this project exposes the League of Legends community's
 
 The cancelled lore now continues in the same universe as **[@seradotwav](https://x.com/seradotwav).**
 
-[Original narrative evidence](https://seraphine-lore.github.io/seraphine-skarner/) · [The Skarner retcon](https://seraphine-lore.github.io/seraphine-skarner-brackern-retcon/)
-
-[DreamSONG and Seraphine — original narrative parallels](https://seraphine-lore.github.io/skarner-dreamsong/) · [#JusticeForSkarner and the retcon](https://seraphine-lore.github.io/seraphine-skarner-brackern-retcon/).
+[Original narrative evidence](https://seraphine-lore.github.io/seraphine-skarner/) · [DreamSONG and Seraphine — original narrative parallels](https://seraphine-lore.github.io/skarner-dreamsong/) · [#JusticeForSkarner and the retcon](https://seraphine-lore.github.io/seraphine-skarner-brackern-retcon/).
 
 **[Full investigation report](https://seraphine-lore.github.io/seraphine-lore-misinformation-investigation/) · [Investigation portal](https://seraphine-lore.github.io/) · [YouTube evidence register](https://seraphine-lore.github.io/seraphine-youtube/) · [Primary-source register](https://seraphine-lore.github.io/sources/) · [Player harassment](https://seraphine-lore.github.io/seraphine-player-harassment/) · [Misogyny and sexist abuse](https://seraphine-lore.github.io/seraphine-misogyny/)**
 

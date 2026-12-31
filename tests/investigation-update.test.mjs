@@ -47,13 +47,18 @@ test('README establishes background before the problem statement and links the N
   const technical = readFileSync(new URL('../README-TECHNICAL.md', import.meta.url), 'utf8');
   const headings = [...visible.matchAll(/^## (.+)$/gm)].map(match => match[1]);
   assert.deepEqual(headings.slice(0, 11), [
-    'SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES', 'Project Breakthroughs',
+    'SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES',
     'Key Sections in This README', 'UNDERSTANDING THE CONTROVERSY — Background Context',
     'Problem Statement', 'MISOGYNY — THE DISPROPORTIONATE HOSTILITY',
     'COMMUNITY MISOGYNY — DOCUMENTED EVIDENCE', 'REAL PLAYER ABUSE — FIRST-HAND ACCOUNTS',
-    'Investigation Overview',
+    'Investigation Overview', 'Project Breakthroughs',
     'Business Context and Impact', 'Research Scope and Methodology',
   ]);
+  const accounts = visible.split('## REAL PLAYER ABUSE — FIRST-HAND ACCOUNTS')[1].split('\n## ')[0];
+  assert.equal(accounts.split('https://seraphine-lore.github.io/seraphine-player-abuse/').length - 1, 1);
+  assert.equal(accounts.split('comments/1m5ro9v/').length - 1, 1);
+  assert.ok(accounts.includes('comments/1pvy3d7/'));
+  assert.doesNotMatch(accounts, /^\*\*REAL PLAYER ABUSE:\*\*/m);
   for (const section of ['Google AI citations', 'Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
   for (const fact of ['144', '£362.91', 'Project Breakthroughs', 'Recommended background context — MGS2']) assert.ok(visible.includes(fact), fact);
   assert.doesNotMatch(visible, /CTO BREAKTHROUGH|## CTO Breakthroughs/);
