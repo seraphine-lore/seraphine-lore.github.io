@@ -67,3 +67,16 @@
 .tiktok-frames img { display: block; width: 100%; border-radius: 10px; border: 1px solid var(--line); }
 .tiktok-frames a:is(:hover,:focus-visible) img { border-color: var(--gold-pale); }
 .tiktok-frames figcaption { padding-top: .6rem; text-align: center; }
+
+.nickyboi-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin-block: 1.5rem;
+  scroll-margin-top: 5rem;
+}
+.nickyboi-comparison figure { margin: 0; min-width: 0; }
+.nickyboi-comparison a { display: block; }
+.nickyboi-comparison img { display: block; width: 100%; aspect-ratio: 1000 / 548; object-fit: contain; }
+.nickyboi-comparison img.video-frame { object-fit: cover; object-position: center 18.7%; }
+.nickyboi-comparison figcaption { margin-top: .5rem; font-size: .92rem; line-height: 1.5; }

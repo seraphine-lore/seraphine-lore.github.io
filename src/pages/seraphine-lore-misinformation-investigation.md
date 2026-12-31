@@ -456,23 +456,58 @@ Skooch manipulated his audience by counting artwork, music, lore & promotional m
 
 ##### 12 October 2020 — What did Riot write in Seraphine’s original lore?
 
-Twelve days before NickyBoi’s upload, Riot Games published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) on its own website. Narrative writer Rayla “Jellbug” Heide explained what she wanted for Seraphine.
+Twelve days before NickyBoi’s upload, Riot Games published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/). Compare [Riot’s original artwork](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f3898be0bd03707fdb6fa512e00539778468520b-1095x600.jpg) with the frame at **10:07**.
+
+<div class="nickyboi-comparison" id="nickyboi-artwork-comparison">
+  <figure>
+    <a href="https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f3898be0bd03707fdb6fa512e00539778468520b-1095x600.jpg"><img src="/OSINT/leagueoflegends.com/2020-10-12-seraphine-champion-insights-designs.png" width="1000" height="548" alt="Riot’s three Seraphine designs with six stage studies above them" loading="lazy" decoding="async" /></a>
+    <figcaption>Riot Games · Champion Insights · 12 October 2020</figcaption>
+  </figure>
+  <figure>
+    <a href="/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png"><img class="video-frame" src="/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png" width="709" height="1536" alt="NickyBoi’s video at 10:07 showing the same three designs and six stage studies. Open the full screenshot." loading="lazy" decoding="async" /></a>
+    <figcaption>NickyBoi · 10:07 of 18:15 · 24 October 2020</figcaption>
+  </figure>
+</div>
+
+**What did he omit from the very same article?**
+
+Under *Sing Your Soul’s Song*, immediately **above the artwork**, narrative writer Rayla “Jellbug” Heide explained why Seraphine could feel other people’s emotions as music.
 
 > I really wanted Seraphine to be deeply empathetic.
 
-Her empathy allows her to experience other people’s emotions as music. Daniel “Istogaiden” Couts explained why the Brackern matter.
+**Immediately below the artwork**, narrative writer Daniel “Istogaiden” Couts identified the souls inside Hextech crystals as Skarner’s family. Most Piltovans were unaware of them. Seraphine was the first person who could HEAR them.
 
 > SONG is important to the brackern, and that SONG continues from their crystals.
 
-Seraphine could HEAR the Brackern through their crystals. She connected with one crystal’s SONG & began learning to manage her own powers. The emotions of Piltover, Zaun & the trapped souls overwhelmed her. Riot explicitly explained that being unable to rescue those souls didn’t mean she didn’t care about them.
+Seraphine connected with one Brackern in particular. By losing herself in its SONG, she learnt to manage her powers. She could HEAR the trapped souls alongside the people of Piltover & Zaun. What did Riot say about the souls she couldn’t rescue?
+
+> She may not be able to save them, but that doesn’t mean she doesn’t care for them—or for her fellow citizens.
+
+##### 11:33–12:28 — What motivated Seraphine?
+
+NickyBoi ridicules her motivations & concludes that she lacks meaningful progression or goals. The paragraph immediately after Riot’s explanation of her concern for the trapped souls spells out her motivation.
+
+> She wants to connect with others and elevate them…
+
+She turned the suffering & joy she could HEAR into music for the people around her. Couts explained that Seraphine could HEAR an individual’s soul-song & SING it back to them.
+
+At the end of the article, concept artist Anna “Newmilky” Nikonova said Seraphine wanted everyone to know she loved them. Both narrative writers, Couts & Heide, agreed. So did senior games designer Jeevun “Jag” Sidhu.
+
+**Which parts of Champion Insights did NickyBoi present to his audience?**
+
+| Evidence from Riot’s article | Presented at 10:07–12:28? |
+| --- | --- |
+| Seraphine’s three concept designs & stage sketches | Yes · 10:07 |
+| Skarner’s family trapped inside Hextech crystals | Yes · 10:47–11:32 |
+| Heide’s explanation of Seraphine’s empathy | No |
+| The importance of SONG to the Brackern | No |
+| Seraphine’s connection with one Brackern through its SONG | No |
+| Riot’s explanation that she cared about the souls she couldn’t rescue | No |
+| Her motivation to connect with others & uplift them through music | No |
 
 Apparently Riot’s original lore was good enough to source his artwork from. **Where was it when he accused her of being selfish?**
 
 **Audience manipulation through [cherry-picking](https://en.wikipedia.org/wiki/Cherry_picking).** Riot deserves criticism for horrendous rushed QA. Turning an inability to free the Brackern into indifference towards them is a [strawman argument](https://en.wikipedia.org/wiki/Straw_man).
-
-##### 11:33–12:28 — What motivated Seraphine?
-
-NickyBoi ridicules her motivations & concludes that she lacks meaningful progression or goals. Riot had already described how she turns the suffering & joy she HEARS into music to connect with others & elevate them. Couts explained that she could HEAR an individual’s soul-song & SING it back. The developers agreed that she wanted people to know she loved them.
 
 ##### 15:09–15:16 — NickyBoi recommends Skooch
 

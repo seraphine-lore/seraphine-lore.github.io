@@ -70,7 +70,7 @@ const config = [
     "NickyBoi",
     "NickyBoi’s 2020 Video, Skooch Appearance & 2022 Response",
     "NickyBoi’s Seraphine Lore Misinformation — Cherry-Picking, Skooch & the CYCLE OF HATE",
-    "On 24 October 2020 NickyBoi called Seraphine selfish. On 14 November, as Skooch’s guest, he said Riot had removed the Brackern from Seraphine lore.",
+    "NickyBoi manipulated his audience. He showed only Champion Insights art, called Seraphine selfish & omitted “She wants to connect with others and elevate them”.",
     "**~2,920,000 cumulative sampled views across one original upload & one guest appearance.** [NickyBoi’s channel & public statements](/nickyboi/)\n\n| Date | What happened |\n| --- | --- |\n| 12 October 2020 | Riot Games publishes [Seraphine’s original lore](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), including her empathy & the Brackern’s SONG. |\n| 13 October 2020 | Riot publishes [Seraphine’s original biography](/seraphine-original-lore/). |\n| 24 October 2020 | [NickyBoi’s upload](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) · ~2,000,000 views. |\n| 29 October 2020 | [Six biography revisions](/seraphine-lore-changes/) & developer clarification. |\n| 6 November 2020 | [Skooch recommends NickyBoi at 13:38–14:00](/skooch-my-final-thoughts-on-seraphine/). |\n| 14 November 2020 | NickyBoi appears as a guest on [Skooch’s channel](/skooch-can-we-talk-about-this-seraphine/) · ~920,000 views. |\n| 6 January 2022 | [NickyBoi asks people to leave Seraphine players alone](#nickyboi-public-thread). |",
     [
       [

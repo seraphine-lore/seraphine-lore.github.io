@@ -14,11 +14,11 @@ On 24 October 2020, NickyBoi published [Why Seraphine is Everything Wrong with M
 
 At **10:07**, he displayed Riot’s official Seraphine concept artwork. **Forty seconds** later, at 10:47–11:32, he characterised Seraphine as a “<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>”.
 
-**Riot Games had already published Seraphine’s original lore on its own website on 12 October 2020, Twelve days before NickyBoi’s video.**
+**Riot Games had already published Seraphine’s original lore on its own website on 12 October 2020, twelve days before NickyBoi’s video.**
 
 [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) established her empathy, her ability to HEAR the Brackern’s SONG & her concern for the trapped souls despite being unable to rescue them.
 
-NickyBoi showed his audience the artwork from that very publication. **Where was that explanation when he accused her of being selfish?**
+In [the side-by-side comparison](/seraphine-nickyboi/#nickyboi-artwork-comparison), the three designs match. Riot published them between its explanation of Seraphine’s empathy & its account of her connection with the Brackern. **Where was that explanation when he accused her of being selfish?**
 
 ## One upload & one guest appearance
 
