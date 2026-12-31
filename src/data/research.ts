@@ -32,7 +32,7 @@ export const pages: ResearchPage[] = [
   {
     "slug": "seraphine-polarised-commentary",
     "title": "Seraphine — Selective Use of Riot’s Sources",
-    "description": "On 21 October 2026, a post challenging Seraphine misinformation endorsed TBSkyen’s analysis. Compare his claims with Riot’s original lore.",
+    "description": "A 21 October post criticised YouTubers for ignoring Riot’s blogs, but praised TBSkyen. Ares quoted it & cited no Riot source for his false Seraphine lore claim.",
     "eyebrow": "INFORMATION INTEGRITY · OCTOBER–DECEMBER 2026",
     "lead": "On 21 October 2026, a post challenging influencer misinformation about Seraphine also endorsed TBSkyen’s analysis. His 13 October 2020 video omitted Riot’s explanation of Seraphine’s empathy towards the Brackern.",
     "sections": [

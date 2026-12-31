@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { searchMetadata } from '../src/lib/search-metadata.mjs';
-import { researchGroups } from '../src/lib/research-navigation.mjs';
+import { creatorNavigation, researchGroups } from '../src/lib/research-navigation.mjs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const videos = JSON.parse(read('src/data/videos.json'));
@@ -42,15 +42,16 @@ test('seven influencer profiles retain discoverable evidence links and specific 
       assert.match(desc, /FOUR of SIX biography revisions/);
       assert.equal(meta.title, title);
       assert.equal(meta.description, desc);
+    } else if (slug === 'deicideares') {
+      assert.equal(title, 'DeicideAres — Farming Seraphine Hate in Skarner’s Name');
+      assert.equal(JSON.parse(page.match(/^h1: (.+)$/m)[1]), title);
+      assert.equal(desc, '“I LOVE SKARNER” — DeicideAres didn’t know DreamSONG. He incorrectly claimed Seraphine clashed with the old lore, yet she could HEAR his kin & SANG their ELEGY.');
+      assert.deepEqual(searchMetadata('/deicideares/', '', ''), { title, description: desc });
     } else {
       assert.match(title, /\binfluencer\b/i, slug);
       if (slug === 'proguides') assert.match(desc, /Champion Insights.*08:01–08:17.*12:41–13:14/);
       else assert.match(desc, /\binfluencer\b/i, slug);
-      if (slug === 'deicideares') {
-        assert.match(page, /^h1: "Ares \(@deicideares\) — .+ views for the claim, .+ for the offer of sources"$/m, slug);
-      } else {
-        assert.match(page, /^h1: .*influencer profile/m, slug);
-      }
+      assert.match(page, /^h1: .*influencer profile/m, slug);
     }
     const rows = videos.filter(v => v.creatorSlugs.includes(slug) || (slug === 'craisze' && v.creator === 'Craisze'));
     for (const v of rows) {
@@ -60,6 +61,13 @@ test('seven influencer profiles retain discoverable evidence links and specific 
   assert.equal(videos.length, 18);
   const tb = read('src/pages/tbskyen.md');
   for (const phrase of ['13-year-old','Patreon','MINORS','#3, #5 and #6','Champion Insights','80%']) assert.ok(tb.includes(phrase), phrase);
+});
+
+test('DeicideAres profile links use the standalone handle', () => {
+  const entry = researchGroups.flatMap(group => group.entries).find(([slug]) => slug === 'deicideares');
+  assert.match(entry[1], /^DeicideAres — /);
+  assert.ok(creatorNavigation.some(([name, , profile]) => name === 'DeicideAres' && profile === 'deicideares'));
+  assert.ok(read('src/pages/seraphine-youtube.md').includes('[DeicideAres](/deicideares/)'));
 });
 
 test('creator profiles and evidence pages keep upload IDs without outbound promotion', () => {

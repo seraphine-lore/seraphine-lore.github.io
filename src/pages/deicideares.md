@@ -1,9 +1,9 @@
 ---
 layout: "../layouts/CreatorProfileLayout.astro"
-title: "Ares (@deicideares) — Esports Influencer & Seraphine Lore"
-h1: "Ares (@deicideares) — ~263,300 views for the claim, ~31 for the offer of sources"
-description: "On 22 October 2026, influencer @deicideares claimed Seraphine clashed with the old lore. His X post drew ~263,300 views. The five-source offer drew ~31."
-creator: "Ares (@deicideares)"
+title: "DeicideAres — Farming Seraphine Hate in Skarner’s Name"
+h1: "DeicideAres — Farming Seraphine Hate in Skarner’s Name"
+description: "“I LOVE SKARNER” — DeicideAres didn’t know DreamSONG. He incorrectly claimed Seraphine clashed with the old lore, yet she could HEAR his kin & SANG their ELEGY."
+creator: "DeicideAres"
 featuredImage:
   src: "/OSINT/seo/seraphine-deicideares-profile.webp"
   alt: "Ares (@deicideares) wearing headphones and a blue jersey"
@@ -26,7 +26,11 @@ Ares (@deicideares) covers League of Legends esports and gameplay. On 22 October
 
 ## What the creator said & what the sources show
 
-In [DreamSONG (2016)](/skarner-dreamsong/), Skarner sings for his dead kin and humans cannot hear him. Four years later, [Riot Games explained](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) that Seraphine could hear the Brackern in the crystals. Rayla Heide wrote DreamSONG and helped develop Seraphine’s characterisation.
+In [DreamSONG (2016)](/skarner-dreamsong/), Skarner sings for his dead kin. Humans cannot HEAR him. That May, [Rayla Heide, the writer of DreamSONG](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html), explained that humans might one day HEAR Skarner’s SONG in their minds.
+
+**FOUR YEARS later**, Heide helped develop Seraphine’s characterisation. On 12 October 2020, [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) identified Seraphine as the first person who could HEAR the Brackern in the crystals. She could [SING their ELEGY](/seraphine-voice-lines/).
+
+At **21:59 on 22 October 2026**, Ares claimed Seraphine clashed with “the old lore”. [**37 minutes later**, he declared “I CARE ABOUT SKARNER I LOVE SKARNER”.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp) Which part of Skarner’s DreamSONG did Seraphine contradict?
 
 [Ares responded with a personal insult instead of engaging with the facts presented about DreamSONG, then blocked the investigator on X.](/seraphine-deicideares/#the-x-reply-and-block) Following a [second challenge on TikTok](/OSINT/seo/2026-12-26-deicideares-follow-up.md), Ares blocked him there too.
 

@@ -2,7 +2,7 @@
 layout: ../layouts/InfluencerLayout.astro
 title: "Seraphine Lore: Ares (@deicideares) — October 2026 False Narrative and Correction"
 h1: "Ares (@deicideares) — Seraphine Lore Cross-Examination"
-description: "Ares’s claim that Seraphine clashed with the old lore drew ~263,300 views. His reply ignored Skarner’s DreamSONG and Riot’s 2020 account of the Brackern."
+description: "DeicideAres was wrong about Seraphine. In 2016, Skarner’s writer said humans might HEAR his SONG. In 2020, Seraphine could HEAR the Brackern & SING their ELEGY."
 name: "Ares (@deicideares)"
 evidenceKind: "social-commentary"
 breadcrumbLabel: "Ares (@deicideares)"
@@ -13,7 +13,7 @@ featuredImage:
 
 **~263,300 VIEWS. ~14,000 LIKES. 545 REPOSTS. 87 REPLIES. 866 BOOKMARKS.**
 
-Six years after Seraphine's release, esports commentator Ares (@deicideares) claimed that Seraphine clashed with the original lore. The [5 December 2026 engagement capture](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) records the figures above. Compare them with the investigator’s public offer of FIVE surviving sources: **31 views, one reply and no displayed like count**.
+Six years after Seraphine's release, esports commentator Ares (@deicideares) falsely claimed that Seraphine clashed with the original lore. The [5 December 2026 engagement capture](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) records the figures above. Compare them with the investigator’s public offer of FIVE surviving sources: **31 views, one reply and no displayed like count**.
 
 ## 22 October 2026 — the original claim
 
@@ -41,7 +41,7 @@ The post quotes the <a href="https://x.com/goldendoggyxx/status/2112944215269265
 
 **~19,300 views · ~1,400 likes · 10 reposts · 4 replies · 4 bookmarks.**
 
-— 22 October 2026, 22:36 as displayed.
+— 22 October 2026, 22:36 as displayed. **37 minutes after his 21:59 claim.**
 
 > HES MY GO TO TANK PICK, WHEN MY TEAM DOESNT PICK A FRONTLINE SKARNER IS THERE FOR ME
 
@@ -136,12 +136,12 @@ The [main investigation](/seraphine-lore-misinformation-investigation/) records 
 **Rayla Heide (Jellbug) wrote Skarner's [DreamSONG in 2016](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) and helped develop [Seraphine's original characterisation in 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).** In both stories, the Brackern communicate through song.
 
 - **2016 — [Skarner's DreamSONG](/skarner-dreamsong/).** Skarner sings for his dead kin. “The softskins do not sing back. They do not seem to hear me”.
-- **2016 — [Rayla Heide's narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html).** Heide explained why the unnamed human survivor mattered. “She's the only one who can pass on Skarner's dreamsong to the other humans.”
+- **2016 — [Rayla Heide's narrative Q&A](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html).** Heide explained why the unnamed human survivor mattered. “She's the only one who can pass on Skarner's dreamsong to the other humans.” Asked how the Brackern communicate, Heide explained that humans “may start hearing Skarner's song in their minds...”
 - **12 October 2020 — [Champion Insights: Seraphine](/seraphine-champion-insights/).** Riot explained that “Seraphine's the first person who can hear the brackern in these crystals.” She cares about the trapped souls despite being unable to rescue them.
 - **October 2020 — [original voice-over](/seraphine-voice-lines/).** Seraphine offers Skarner the chance to HEAR their SONG. “The brackern fuel our city, our future... All I can do is sing their elegy.”
 - **29 October 2020 — [Jeevun Sidhu's clarification](https://twitter.com/JeevunSidhu/status/1321936795597066241), [all SIX biography revisions](/seraphine-lore-changes/) and [Standing Room Only](/seraphine-standing-room-only/).** Riot distinguishes player knowledge from character knowledge and preserves the narrative of mourning, listening and concern.
 
-**Skarner wanted humans to hear his people. Seraphine heard them and sang their ELEGY.** Her ability directly addressed the struggle Heide established in 2016. Riot acknowledged a problem with the execution of the original dialogue. See [how Seraphine helped the Brackern and Skarner](/seraphine-helped-brackern-skarner/) and the [full primary-source archive](/primary-source-archive/).
+**FOUR YEARS before Seraphine’s debut, the writer of DreamSONG had already explained how humans might HEAR Skarner’s SONG.** Seraphine could HEAR the Brackern and SING their ELEGY. How did that clash with “the old lore”? Riot acknowledged a problem with the execution of the original dialogue. See [how Seraphine helped the Brackern and Skarner](/seraphine-helped-brackern-skarner/) and the [full primary-source archive](/primary-source-archive/).
 
 ## ATTENTION AND CORRECTIONS — the recorded disparity
 
@@ -203,25 +203,31 @@ Under Deicide Ares’s gameplay clip dated 3 August 2025, the investigator chall
 
 ## DeicideAres — the hypocrisy of opposing misinformation
 
-DeicideAres [expressed his opposition to misinformation in correspondence with the investigator](/seraphine-lore-misinformation-investigation/). His subsequent conduct makes that declaration entirely unconvincing.
+At **21:59 on 22 October 2026**, DeicideAres <a href="https://x.com/deicideares/status/2113284073640845328" rel="nofollow">claimed Seraphine clashed with “the old lore”</a>. He cited no Riot source. His claim drew [~263,300 views, ~14,000 likes and 545 reposts](/OSINT/seo/2026-12-05-x-commentary-engagement.webp).
 
-He is himself a prime example of the misinformation he claims to oppose. His <a href="https://x.com/deicideares/status/2113284073640845328" rel="nofollow">false narrative</a> accumulated **[~263,300 views and ~14,000 likes](/OSINT/seo/2026-12-05-x-commentary-engagement.webp)**, whilst the [offer of FIVE surviving primary sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) received just 31 views.
-
-When challenged directly with Rayla Heide's original [DreamSONG (2016)](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/), he resorted to a personal insult, failed to address the factual evidence and [blocked the investigator on X](/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp).
-
-The investigator then [challenged Ares on TikTok](/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp). Ares blocked him there too.
-
-On 22 October 2026, he publicly declared:
+At **22:36**, just **37 minutes later**, he declared:
 
 > I CARE ABOUT SKARNER I LOVE SKARNER
 
 **[~19,300 views and ~1,400 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)**
 
-Ares did not address the significance of DreamSONG when the investigator presented it to him directly.
+**How could DeicideAres claim Seraphine clashed with “the old lore” whilst seemingly unaware of Skarner’s own [DreamSONG](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/), despite publicly declaring his love for Skarner?**
 
-Skarner's fundamental struggle was humanity's inability to HEAR his people. [Seraphine's original characterisation](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) directly addressed that struggle, developed by the SAME narrative writer.
+Skarner’s fundamental struggle was humanity’s inability to HEAR his people. The SAME narrative writer, Rayla Heide, helped develop [Seraphine’s original characterisation](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/). Seraphine could HEAR them.
 
-**This was attention farming. His declaration of “I LOVE SKARNER” was an echo chamber rallying cry. He publicly proclaimed his love for Skarner before thousands, yet resorted to a personal insult and blocked the investigator when challenged with Skarner's own DreamSONG.**
+On **29 October**, Ares explained that much of the original material had been taken down. The investigator [offered to send him FIVE surviving primary sources by DM](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp). **31 views.**
+
+On **30 October**, the investigator asked him to repost the evidence. [Ares replied](/OSINT/seo/seraphine-deicideares-2026-10-30-repost-response.webp):
+
+> I won’t for now and I’ll explain why when we talk later tn
+
+DeicideAres subsequently [acknowledged a reference error, expressed opposition to misinformation and cited Worlds commitments](/seraphine-lore-misinformation-investigation/). His acknowledgement received one like. His original accusation remained uncorrected in the public exchange.
+
+When challenged again over DreamSONG, he resorted to a personal insult and [blocked the investigator on X](/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp). The investigator then [challenged Ares on TikTok](/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp). Ares blocked him there too.
+
+**Where was that enthusiasm for Skarner when presented with Skarner’s own original lore?**
+
+**This was attention farming. His declaration of “I LOVE SKARNER” was an echo chamber rallying cry.** He publicly proclaimed his love for Skarner before thousands, yet when presented with Skarner’s own DreamSONG, he never explained which part Seraphine contradicted.
 
 ## Source records and related examinations
 
