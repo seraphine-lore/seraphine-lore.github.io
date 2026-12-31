@@ -1,0 +1,40 @@
+{
+  "article": "/did-seraphine-fans-send-nickyboi-death-threats/",
+  "reddit": "https://www.reddit.com/r/SeraphineMains/s/GqPKpwS2Xj",
+  "query": "did seraphine fans send nickyboi death threat",
+  "exhibits": [
+    {
+      "path": "public/OSINT/nickyboi/death-threats/reddit-comments.webp",
+      "originalFilename": "4th-nov-reddit-nickyboy-death-threats-comments.webp",
+      "originalFormat": "WebP",
+      "source": "r/SeraphineMains",
+      "sha256": "5630970a489c75c13c2f9b830494bf3ba2c1523a4631d255465e99c6e89402ac",
+      "bytes": 65168,
+      "width": 1123,
+      "height": 1150,
+      "eventDate": "2026-11-03"
+    },
+    {
+      "path": "public/OSINT/nickyboi/death-threats/patreon-reply.webp",
+      "originalFilename": "4th-nov-patreon-death-threats-nickyboi-questioning.webp",
+      "originalFormat": "WebP",
+      "source": "Patreon",
+      "sha256": "6a8d40f290b7dfe658b4b48fc55d0967fb91aef02b73e38ba395e174a91496fb",
+      "bytes": 143948,
+      "width": 1840,
+      "height": 1461,
+      "eventDate": "2026-11-04"
+    },
+    {
+      "path": "public/OSINT/nickyboi/death-threats/google-ai-overview.webp",
+      "originalFilename": "4th-nov-reddit-nickyboy-death-threats.webp",
+      "originalFormat": "WebP",
+      "source": "Google Search and AI Overview",
+      "sha256": "f4980b9e8fc633d90c681ce7afe59b1068e25a80a59aeee3ed1d016116493a83",
+      "bytes": 137074,
+      "width": 1039,
+      "height": 1398,
+      "eventDate": "2026-12-31"
+    }
+  ]
+}

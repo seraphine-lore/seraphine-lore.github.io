@@ -5,6 +5,14 @@ h1: "Seraphine HELPED the Brackern — Google AI Amplifies SIX YEARS of Misinfor
 description: "Seraphine HELPED the Brackern. Google AI omitted her empathy, ELEGY and connection to Skarner whilst recommending Necrit’s comparison missing 67% of revisions."
 ---
 
+<span id="nickyboi-death-threats"></span>
+
+## 31 December 2026 — Google AI cites the NickyBoi investigation
+
+Wikitubia used the word **“frequently”**. When asked for evidence, [NickyBoi said he would have to look for screenshots](/did-seraphine-fans-send-nickyboi-death-threats/#patreon-reply). Google’s AI Overview opened with **“There is no publicly verified or archived proof”** and linked [Seraphine Lore’s account of his January 2022 response](/seraphine-nickyboi/#nickyboi-public-thread).
+
+[Did Seraphine Fans Send NickyBoi Death Threats?](/did-seraphine-fans-send-nickyboi-death-threats/) · [Google AI Overview & page-one results](/did-seraphine-fans-send-nickyboi-death-threats/#google-ai-overview)
+
 <span id="google-ai-cites-our-deicideares-investigation"></span>
 
 ## Google #1 on page 1 — the DeicideAres fact-check appears in the AI Overview

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { searchMetadata } from '../src/lib/search-metadata.mjs';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const quote = 'Seraphine heard their anguish, and instead of helping them, she is using it to unite the people of Zaun and Piltover and to build her own fame and success.';
 const files = ['src/pages/index.astro', 'src/pages/seraphine-lore-misinformation-investigation.md', 'src/data/research.ts'];
@@ -81,4 +82,18 @@ test('Seraphine hate fact finding has distinct search intent and source-linked r
   assert.ok(start >= 0 && end > start);
   assert.ok(research.slice(start, end).includes('href="/seraphine-hate/"'));
   assert.ok(research.slice(start, end).includes('href="/seraphine-hate-train/"'));
+});
+
+test('Seraphine hate introduction keeps the accusations out of snippets and the correction available', () => {
+  const source = read('src/pages/seraphine-hate.md');
+  const intro = source.split('## Seraphine hate')[0];
+  const eligible = intro.replace(/<span data-nosnippet="">[^<]*<\/span>/g, '');
+  assert.match(intro, /Since her October 2020 release, Seraphine has been accused of genocide/);
+  assert.doesNotMatch(eligible, /accused of genocide|exploiting Skarner's family|copying another playable champion/);
+  assert.match(eligible, /Why do people hate Seraphine in League of Legends/);
+  const { description } = searchMetadata('/seraphine-hate/', '', '');
+  assert.match(eligible, /Human crystal thieves.*Skarner.*generations before Seraphine’s birth.*HEAR.*SING their ELEGY/);
+  assert.equal(description, source.match(/^description: "(.+)"$/m)[1]);
+  assert.match(description, /^Brackern died.*Clan Ferros.*generations before Seraphine’s birth.*Lore misinformation & misogyny fuelled the hate bandwagon/);
+  assert.ok(description.length <= 160);
 });

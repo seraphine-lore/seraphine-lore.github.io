@@ -5,6 +5,21 @@ h1: "Search Rankings — The Dark Arts of SEO"
 description: "First-party Google Search Console data: top-ten average position three calendar days after repository creation, 160% growth in web impressions and technical SEO."
 ---
 
+<span id="nickyboi-death-threats"></span>
+
+## 31 December 2026 — Reddit #1, Seraphine Lore #3 & #4
+
+For `did seraphine fans send nickyboi death threat`, Google’s AI Overview cited [00Zer000’s Reddit investigation](https://www.reddit.com/r/SeraphineMains/s/GqPKpwS2Xj), Wikitubia and [Seraphine Lore’s NickyBoi investigation](/seraphine-nickyboi/).
+
+| Page 1 | Organic result |
+| --- | --- |
+| #1 | r/SeraphineMains · 3 November 2026 |
+| #2 | NickyBoi · Wikitubia |
+| #3 | [NickyBoi’s 2020 video, Skooch appearance & 2022 response](/seraphine-nickyboi/) |
+| #4 | [Skooch & NickyBoi — Can We Talk About This? Seraphine](/skooch-can-we-talk-about-this-seraphine/) |
+
+[Original Google capture](/did-seraphine-fans-send-nickyboi-death-threats/#google-ai-overview) · [Did Seraphine Fans Send NickyBoi Death Threats?](/did-seraphine-fans-send-nickyboi-death-threats/)
+
 <span id="deicideares-google-first"></span>
 
 ## 31 December 2026 — Google page 1, #1 for deicideares seraphine

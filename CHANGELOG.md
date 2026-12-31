@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-31 (UTC) — [Did Seraphine Fans Send NickyBoi Death Threats?](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/)
+
+- Compare Wikitubia’s claim with the 3 November Reddit investigation and NickyBoi’s 4 November Patreon reply.
+- Document Google’s AI Overview citing Seraphine Lore and the page-one results for `did seraphine fans send nickyboi death threat`.
+- Preserve the [three original screenshots and SHA-256 checksums](public/OSINT/nickyboi/death-threats/manifest.json).
+
 ## 2026-12-28 (UTC) — [v1.9.9](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v1.9.9) — Homepage performance and original lore evidence
 
 - Inline the homepage stylesheets, minified soundtrack controller and 2,146-byte WebP portrait. Keep the original 128×128 favicon and shared assets for internal pages.

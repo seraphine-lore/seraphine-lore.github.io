@@ -634,6 +634,8 @@ A fictional teenage girl was accused of exploiting suffering for personal fame w
 
 He also described his unexpected audience growth from a 5,000-subscriber channel to reaching 100,000 subscribers, condemned attacks on Seraphine players and reported receiving threats himself. He distinguished criticism of fictional characters from attacks on real people and stated that he would continue voicing his opinions.
 
+**[Did Seraphine Fans Send NickyBoi Death Threats?](/did-seraphine-fans-send-nickyboi-death-threats/)** On 3 November 2026, 00Zer000 questioned the attribution to Seraphine fans. The following day NickyBoi said he would have to look for screenshots. [The Patreon exchange](/did-seraphine-fans-send-nickyboi-death-threats/#patreon-reply) records both his offer and his objection to the 72-hour deadline.
+
 #### Necrit — 14 October 2020: Rift News — early characterisation before the dedicated lore analysis
 
 **Source:** *Rift News: Seraphine Backlash, Ranked Rewards & New Skins* (14 October 2020; ≈215,095 views).

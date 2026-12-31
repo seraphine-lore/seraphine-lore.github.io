@@ -37,6 +37,10 @@ One NickyBoi upload & one guest appearance on Skooch’s channel drew **~2,920,0
 
 > I still hate Seraphine and everything she stands for, but ffs LEAVE HER PLAYERS ALONE, accept that there are people who like her
 
+## [Did Seraphine Fans Send NickyBoi Death Threats?](/did-seraphine-fans-send-nickyboi-death-threats/)
+
+Wikitubia claimed it happened **“frequently”**. When asked for evidence on 4 November 2026, NickyBoi replied, “I think have some screenshots of that somewhere in a friend discord”. [Read his full reply and the questions put to him.](/did-seraphine-fans-send-nickyboi-death-threats/#patreon-reply)
+
 ## Player harassment & testimony
 
 [Player harassment register](/seraphine-player-harassment/) · [Community MISOGYNY evidence](/seraphine-misogyny/) · [MINORS safeguarding analysis](/seraphine-child-safeguarding/)

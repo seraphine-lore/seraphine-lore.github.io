@@ -16,6 +16,10 @@ This investigation began after the investigator’s wife experienced SEXUAL HARA
 
 ## Project Breakthroughs
 
+**31 December 2026 — Google AI cited [Seraphine Lore’s NickyBoi investigation](https://seraphine-lore.github.io/seraphine-nickyboi/)** alongside the [3 November Reddit investigation](https://www.reddit.com/r/SeraphineMains/s/GqPKpwS2Xj) and Wikitubia. For `did seraphine fans send nickyboi death threat`, Reddit ranked **#1** and Seraphine Lore ranked **#3 & #4**. [The original Google capture](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/#google-ai-overview) shows the AI Overview found no publicly verified or archived proof linking the threats to Seraphine fans.
+
+**[Did Seraphine Fans Send NickyBoi Death Threats?](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/)** Compare Wikitubia’s “frequently” with [NickyBoi’s own Patreon reply](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/#patreon-reply) on 4 November.
+
 **GOOGLE PAGE 1, RESULT #1 WITHIN TWO WEEKS.** The [DeicideAres fact-check](https://seraphine-lore.github.io/seraphine-deicideares/) went live on [17 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816). On 31 December, [Google ranked it first for `deicideares seraphine`](https://seraphine-lore.github.io/search-rankings/#deicideares-google-first) and cited [BOTH Seraphine Lore pages](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) in its AI Overview.
 
 Ares’s claim that Seraphine clashed with the old lore drew **~263,300 views**. The reply offering FIVE primary sources drew **31**. Under [“The Pushback & Correction”](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-deicideares-investigation), Google explained how Seraphine’s ability to HEAR the Brackern connects to Skarner’s DreamSONG **FOUR YEARS** earlier.

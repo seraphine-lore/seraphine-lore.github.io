@@ -3,10 +3,12 @@ layout: ../layouts/ReportLayout.astro
 title: "Why Is Seraphine Hated? Six Years of Hate, Misogyny & Misinformation"
 h1: "Why Is Seraphine Hated? — Seraphine Hate Fact Check"
 heroSubtitle: "SIX YEARS OF HATRED. ORIGINAL PRIMARY SOURCES. REAL PLAYER CONSEQUENCES."
-description: "Why do people hate Seraphine in League of Legends? Explore six years of influencer attention farming, misinformation, community misogyny and harassment of real players."
+description: "Brackern died in a crystal raid. Clan Ferros harvested crystals generations before Seraphine’s birth. Lore misinformation & misogyny fuelled the hate bandwagon."
 ---
 
-Why do people hate Seraphine in League of Legends? Since her October 2020 release, Seraphine has been accused of genocide, selfishness, exploiting Skarner's family for personal fame and copying another playable champion, Sona.
+Why do people hate Seraphine in League of Legends? [Human crystal thieves attacked Skarner’s kin](/seraphine-killed-skarners-family/). Clan Ferros harvested Brackern crystals generations before Seraphine’s birth. She could HEAR the Brackern & SING their ELEGY.
+
+<span data-nosnippet="">Since her October 2020 release, Seraphine has been accused of genocide, selfishness, exploiting Skarner's family for personal fame and copying another playable champion, Sona.</span>
 
 But how many of these accusations survive examination against Riot Games' original publications?
 
