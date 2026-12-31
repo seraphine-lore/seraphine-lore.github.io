@@ -1,0 +1,94 @@
+{
+  "retrieved": "2026-12-31",
+  "source": "Google Search Console via OpenSEO",
+  "property": "https://seraphine-lore.github.io/",
+  "search_type": "web",
+  "date_timezone": "Pacific Time",
+  "requested_range": [
+    "2026-12-17",
+    "2026-12-31"
+  ],
+  "data_state": "all",
+  "filter": {
+    "dimension": "page",
+    "operator": "contains",
+    "expression": "deicideares"
+  },
+  "dimensions": [
+    "date",
+    "page"
+  ],
+  "overall": [
+    {
+      "keys": [
+        "2026-12-21",
+        "https://seraphine-lore.github.io/seraphine-deicideares/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-12-29",
+        "https://seraphine-lore.github.io/deicideares/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-12-29",
+        "https://seraphine-lore.github.io/seraphine-deicideares/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "2026-12-30",
+        "https://seraphine-lore.github.io/deicideares/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    }
+  ],
+  "generativeAi": [
+    {
+      "keys": [
+        "2026-12-21",
+        "https://seraphine-lore.github.io/seraphine-deicideares/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0
+    },
+    {
+      "keys": [
+        "2026-12-29",
+        "https://seraphine-lore.github.io/deicideares/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0
+    },
+    {
+      "keys": [
+        "2026-12-29",
+        "https://seraphine-lore.github.io/seraphine-deicideares/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0
+    }
+  ],
+  "queryPageRows": [],
+  "note": "Recent dates may be incomplete. The two reports overlap. The 31 December capture record preserves the search-box spelling, autocorrection and wording of the AI Overview."
+}

@@ -5,6 +5,46 @@ h1: "Seraphine HELPED the Brackern — Google AI Amplifies SIX YEARS of Misinfor
 description: "Seraphine HELPED the Brackern. Google AI omitted her empathy, ELEGY and connection to Skarner whilst recommending Necrit’s comparison missing 67% of revisions."
 ---
 
+<span id="google-ai-cites-our-deicideares-investigation"></span>
+
+## Google #1 on page 1 — the DeicideAres fact-check appears in the AI Overview
+
+**WITHIN TWO WEEKS of publication**, [Seraphine Lore’s DeicideAres fact-check](/seraphine-deicideares/) ranked **#1 for `deicideares seraphine`**. The investigation appeared above the AI Overview. Google cited both the investigation and the [DeicideAres profile](/deicideares/) in its answer.
+
+**22 October 2026.** Ares incorrectly claimed Seraphine clashed with “the old lore”. [His post drew ~263,300 views](/OSINT/seo/2026-12-05-x-commentary-engagement.webp). The reply offering [FIVE surviving primary sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) drew **31**.
+
+**31 December 2026.** Google put the correction directly in its AI Overview. Under **“The Pushback & Correction”**, it wrote:
+
+> A community researcher responded to Ares with primary sources from 2016 and 2020—including work by narrative writer Rayla Heide…
+
+### What did Skarner want humans to HEAR?
+
+In [DreamSONG (2016)](/skarner-dreamsong/), Skarner sings for his dead kin. “The softskins do not sing back. They do not seem to hear me.” That May, [Rayla Heide](https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html) explained that humans “may start hearing Skarner's song in their minds...”
+
+**FOUR YEARS later**, [Riot’s Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) identified Seraphine as the first person who could HEAR the Brackern inside the crystals. Her [original voice lines](/seraphine-voice-lines/) offered Skarner the chance to HEAR their SONG and explained what she could do for his kin — SING their ELEGY.
+
+### What Google still got wrong
+
+In [“The Aftermath”](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp), Google put the blocks on X and TikTok **before** Ares acknowledged a reference error. The [article published on 17 December](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/f0ba73f2295f4c79730bf53c4b8da8036f6bc9ee/src/pages/seraphine-deicideares.md) already recorded his acknowledgement. The [26 December follow-up](/OSINT/seo/2026-12-26-deicideares-follow-up.md) documents the subsequent X reply and blocks.
+
+### When did Google show the correction?
+
+[Google Search Console](/OSINT/seo/2026-12-31-deicideares-search-console.json) recorded a generative AI impression for the investigation on **21 December**, four calendar days after [publication](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816). On **29 December**, both pages registered generative AI impressions. The [page-level records](/search-rankings/#deicideares-google-first) omit the search terms.
+
+The [31 December capture](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp) confirms the #1 result and the correction **14 calendar days after publication**. Google may have shown them sooner.
+
+<figure id="deicideares-google-a1">
+  <a href="/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp" alt="Google displays “Including results for deicideares seraphine” above the Seraphine Lore investigation, the first organic result." width="2048" height="1267" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <figcaption>A1 · 17:43 · “Including results for deicideares seraphine”. Seraphine Lore ranks #1 on page 1, above the AI Overview.</figcaption>
+</figure>
+
+<figure id="deicideares-google-a2">
+  <a href="/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp" alt="Two seraphine-lore.github.io source cards for the DeicideAres profile and investigation, with the profile also listed below the AI Overview." width="2048" height="1201" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <figcaption>A2 · 17:44 · Google cites BOTH project pages. The profile also appears as the next organic result, above Reddit.</figcaption>
+</figure>
+
+[Original files, times and SHA-256 hashes](/OSINT/gemini/deicideares-seraphine-2026-12-31/record.md) · [Screenshot manifest](/OSINT/gemini/deicideares-seraphine-2026-12-31/manifest.json) · [Search Console data](/OSINT/seo/2026-12-31-deicideares-search-console.json)
+
 <span id="google-ai-cites-our-craisze-investigation"></span>
 
 ## Google cites Seraphine Lore’s corrections to Craisze’s “academic” retrospective

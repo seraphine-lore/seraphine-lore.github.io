@@ -61,7 +61,8 @@ export const pages: ResearchPage[] = [
         "heading": "22 October — the opposing interpretation resurfaces",
         "paragraphs": [
           "The <a href=\"https://x.com/deicideares/status/2113284073640845328\" rel=\"nofollow\">22 October post by @deicideares</a> repeated the false narrative that Seraphine clashed with Skarner’s original lore. The <a href=\"/seraphine-deicideares/\">individual DeicideAres examination</a> quotes the public statements and compares engagement. The <a href=\"/october-2026-source-provenance/\">October case study</a> records the subsequent discussion, source offer and reported acknowledgement of a reference error.",
-          "The 5 December 2026 screenshot now records 14K likes, 263.3K views, 545 reposts, 87 replies and 866 bookmarks for the esports commentary (07:48 device time). A separate December post linking the research displayed 133 views and paused promotion. These are different measures on different posts."
+          "The 5 December 2026 screenshot now records 14K likes, 263.3K views, 545 reposts, 87 replies and 866 bookmarks for the esports commentary (07:48 device time). A separate December post linking the research displayed 133 views and paused promotion. These are different measures on different posts.",
+          "On 31 December 2026, the <a href=\"/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp\">first result for <code>deicideares seraphine</code></a> was Seraphine Lore’s fact-check. <a href=\"/seraphine-gemini/#google-ai-cites-our-deicideares-investigation\">Google’s AI Overview</a> cited the profile and investigation under the same answer."
         ]
       },
       {
@@ -357,12 +358,18 @@ export const pages: ResearchPage[] = [
               "Google AI Overview — craisze seraphine",
               "31 December 2026",
               "Citation of the Craisze fact-check and its corrections to the biography and personal-gain claims"
+            ],
+            [
+              "Google AI Overview — deicideares seraphine",
+              "31 December 2026",
+              "Google ranked the investigation first and cited both Seraphine Lore pages in its correction of the old-lore claim."
             ]
           ]
         },
         "paragraphs": [
           "<a href=\"#section-2\">Google — four query captures</a> · <a href=\"#section-4\">Claude — recorded self-correction</a> · <a href=\"#section-5\">Primary-source comparison</a>",
-          "<a href=\"/seraphine-gemini/#google-ai-cites-our-craisze-investigation\">31 December — Google cites Seraphine Lore’s corrections to Craisze’s retrospective</a>."
+          "<a href=\"/seraphine-gemini/#google-ai-cites-our-craisze-investigation\">31 December — Google cites Seraphine Lore’s corrections to Craisze’s retrospective</a>.",
+          "<a href=\"/seraphine-gemini/#google-ai-cites-our-deicideares-investigation\">DeicideAres — the DreamSONG correction, both Google citations and the chronology error in “The Aftermath”</a>."
         ]
       },
       {
@@ -1034,7 +1041,8 @@ export const pages: ResearchPage[] = [
         "heading": "What #JusticeForSkarner overlooked",
         "paragraphs": [
           "The narrative tragedy in Dreamsong is not simply the theft of the crystals but the failure of communication and the resulting escalation into hatred. Seraphine’s original ability to hear Brackern songs and her later explicit determination to keep listening provide a complementary avenue of development.",
-          "Singing and hearing had been foundational to the original Skarner story years before Seraphine’s release. Read the <a href=\"/seraphine-skarner-brackern-retcon/\">historical retcon analysis</a> and <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">individual influencer evidence matrix</a>. Why did two readers call <a href=\"/mrtalkingtree/\">MrTalkingTree’s depiction of Skarner & Seraphine</a> “Justice” & “Retribution”?"
+          "Singing and hearing had been foundational to the original Skarner story years before Seraphine’s release. Read the <a href=\"/seraphine-skarner-brackern-retcon/\">historical retcon analysis</a> and <a href=\"/seraphine-youtube/#influencer-evidence-matrix\">individual influencer evidence matrix</a>. Why did two readers call <a href=\"/mrtalkingtree/\">MrTalkingTree’s depiction of Skarner & Seraphine</a> “Justice” & “Retribution”?",
+          "On 31 December 2026, <a href=\"/seraphine-gemini/#google-ai-cites-our-deicideares-investigation\">Google’s AI Overview cited Seraphine Lore’s DeicideAres fact-check</a> and explained how Seraphine’s ability to HEAR the Brackern connected her to this story."
         ]
       }
     ],
@@ -1792,7 +1800,8 @@ export const pages: ResearchPage[] = [
           "At 19:07–19:10 he says he admires the excitement around all three groups. Yet the accusation he revived about Seraphine was already six years old. This time it came with the word “academic” in the title.",
           "Craisze used the renewed interest in K/DA and the Musicverse to revisit the Seraphine controversy. He piled on more Seraphine hate. At 12:32 he replayed a clip calling her <q><span data-nosnippet=\"\">A baseless money-hungry demon</span></q>. At 15:35 he repeated the accusation of personal gain in his own words, citing ZERO canon sources for it.",
           "Ten days after the upload, a <a href=\"/seraphine-deicideares/#22-october-2026--the-original-claim\">21 October Twitter (X) post</a> criticised League YouTubers for ignoring developer blogs and fuelling the hate train. It drew ~414,000 views. On 22 October, Ares quoted that post and wrote, <q>Some people genuinely have no idea how much she clashed with the old lore it’s insane.</q>",
-          "<a href=\"/seraphine-deicideares/#attention-and-corrections--the-recorded-disparity\">The 22 October claim drew ~263,300 views and ~14,000 likes</a>. The <a href=\"/seraphine-deicideares/#29-october-2026--five-surviving-sources-offered\">29 October reply offering FIVE surviving primary sources</a> received 31 views. Craisze’s retrospective had reached ~61,000 views and ~1,300 likes by 29 November."
+          "<a href=\"/seraphine-deicideares/#attention-and-corrections--the-recorded-disparity\">The 22 October claim drew ~263,300 views and ~14,000 likes</a>. The <a href=\"/seraphine-deicideares/#29-october-2026--five-surviving-sources-offered\">29 October reply offering FIVE surviving primary sources</a> received 31 views. Craisze’s retrospective had reached ~61,000 views and ~1,300 likes by 29 November.",
+          "The <a href=\"/seraphine-gemini/#google-ai-cites-our-deicideares-investigation\">31 December AI Overview for <code>deicideares seraphine</code></a> cited the investigation and profile. Google showed the fact-check first on page 1."
         ]
       },
       {
@@ -3069,7 +3078,8 @@ export const pages: ResearchPage[] = [
         "heading": "Seraphine’s abilities address Skarner’s fundamental struggle",
         "paragraphs": [
           "Rayla “Jellbug” Heide, the writer of <em>Dreamsong</em>, explicitly confirmed in the <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html\">May 2016 narrative Q&A</a>: <q>Skarner certainly had trouble communicating with humans.</q> <q>Their minds reach out to each other and SING over great distances</q>. Four years later, Heide contributed to Seraphine’s characterisation in <em>Champion Insights: Seraphine</em>, which established Seraphine's ability to hear the Brackern. The shared narrative writer, established communication mechanics and direct quotations demonstrate how Seraphine's abilities addressed Skarner's communication struggle.",
-          "The revised biography also establishes that Seraphine hopes to hear her crystal’s voice and believes everyone deserves to be heard. Her original biography explicitly grounds her motivation in the belief that everyone matters, especially those who are struggling. These details reinforce the direct quotations above."
+          "The revised biography also establishes that Seraphine hopes to hear her crystal’s voice and believes everyone deserves to be heard. Her original biography explicitly grounds her motivation in the belief that everyone matters, especially those who are struggling. These details reinforce the direct quotations above.",
+          "The <a href=\"/seraphine-gemini/#google-ai-cites-our-deicideares-investigation\">31 December Google AI Overview</a> cited both Seraphine Lore pages when explaining how Heide’s work connects the two champions."
         ]
       },
       {
@@ -3441,7 +3451,8 @@ export const pages: ResearchPage[] = [
       { heading: 'What the original material established', paragraphs: [
         'In the 2020 setting, Hextech crystals were connected to the souls of the Brackern. Riot’s <em>Champion Insights</em> specifically identified Skarner’s family and established that Seraphine could hear the crystal’s song.',
         'The connection was not presented solely as a power supply. The article explained that the crystal helped her manage her otherwise overwhelming perception of emotions and that she could hear songs from souls described as tormented and joyous.',
-        '<strong>Hearing and understanding the Brackern are distinct abilities in the original narrative.</strong> The original biography’s language left room for dispute about the extent of that understanding.'
+        '<strong>Hearing and understanding the Brackern are distinct abilities in the original narrative.</strong> The original biography’s language left room for dispute about the extent of that understanding.',
+          "<a href=\"/seraphine-gemini/#google-ai-cites-our-deicideares-investigation\">Google’s AI Overview on 31 December 2026</a> drew on the DeicideAres fact-check to explain why hearing the Brackern fitted Skarner’s original story."
       ] },
       { heading: 'Brackern communication and Seraphine’s knowledge', table: { headers: ['Question', 'Evidence and distinction'], rows: [
         ['Does Hextech have a Brackern connection?', 'Yes — Riot’s 12 October 2020 developer article explicitly describes the trapped souls.'],
@@ -3795,7 +3806,7 @@ export const pages: ResearchPage[] = [
         'The dated cross-references document how emotionally charged claims propagate through selective framing, argument from popularity and information cascades.'
       ] },
       {"heading":"Six years later — Craisze's academic retrospective","paragraphs":["On 11 October 2026, Craisze published <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, described as originating in a master's degree class. The video had approximately 61,000 views and 1,300 likes at the 29 November capture.","At 12:32–13:25 it uses historical influencer clips; at 14:58–15:02 it explicitly refers back to the influencers before narrating the lore; at 15:52–16:02 it quotes a Redditor. At 15:29–15:35 the influencer claims Seraphine uses the Brackern <q><span data-nosnippet=\"\">to build her own fame and success</span></q>. Compare the original biography: <q>because to her, everyone matters—especially those who are struggling.</q>","The essay narrates the crystal's elegy about hatred left unchecked at 15:14–15:21 whilst describing the revised text as original lore. At 20:17–20:26, Craisze states: <q>I despise the hatred that this fandom has ingrained in them.</q> This is a documented downstream example of recurring lore claims and acknowledged toxicity, separate from the original 2020 release controversy.","<a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Read the complete Craisze retrospective cross-examination</a>.","On 31 December, <a href=\"/seraphine-gemini/#google-ai-cites-our-craisze-investigation\">Google’s AI Overview cited the fact-check</a> and described the discrepancy between Craisze’s account and Riot’s original explanation."]},
-      { heading: 'Further reading — AI misinformation and source provenance', paragraphs: ['Google AI Overview captures from 26 November 2026 and Claude’s 29 November acknowledgement document the recurrence of secondary interpretations in AI outputs.', '<a href="/seraphine-ai-misinformation/">Explore the dedicated AI evidence index, four search queries, Claude’s acknowledgement and original-source comparisons.</a>'] },
+      { heading: 'Further reading — AI misinformation and source provenance', paragraphs: ["The <a href=\"/seraphine-gemini/#google-ai-cites-our-deicideares-investigation\">DeicideAres fact-check</a> ranked #1 for <code>deicideares seraphine</code> on 31 December. Google’s AI Overview cited both project pages and explained the connection between DreamSONG and Champion Insights.", 'Google AI Overview captures from 26 November 2026 and Claude’s 29 November acknowledgement document the recurrence of secondary interpretations in AI outputs.', '<a href="/seraphine-ai-misinformation/">Explore the dedicated AI evidence index, four search queries, Claude’s acknowledgement and original-source comparisons.</a>'] },
       {
         "heading": "Further reading — Reddit shadowban and correction visibility",
         "paragraphs": [

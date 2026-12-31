@@ -5,6 +5,21 @@ h1: "Search Rankings — The Dark Arts of SEO"
 description: "First-party Google Search Console data: top-ten average position three calendar days after repository creation, 160% growth in web impressions and technical SEO."
 ---
 
+<span id="deicideares-google-first"></span>
+
+## 31 December 2026 — Google page 1, #1 for deicideares seraphine
+
+**WITHIN TWO WEEKS** of the [17 December publication](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816), the [DeicideAres investigation](/seraphine-deicideares/) ranked **#1**, above the AI Overview. Google cited [both Seraphine Lore pages](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) and displayed the [profile](/deicideares/) as the next organic result.
+
+| Date | What Google recorded |
+| --- | --- |
+| 21 December | Search Console recorded one impression at position 1 for the investigation. Its generative AI report also recorded one impression for that page. |
+| 29 December | Both the investigation and profile recorded one generative AI impression each. |
+| 31 December, 17:43 | [The search box shows `decideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp). Google displayed **“Including results for deicideares seraphine”** above the investigation at #1. The AI Overview connects DreamSONG to Seraphine’s ability to HEAR the Brackern. |
+| 31 December, 17:44 | [Two source cards and the next organic result](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) show the project’s profile and investigation. |
+
+The [Search Console figures](/OSINT/seo/2026-12-31-deicideares-search-console.json) identify the pages but omit the search terms. The [screenshots](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) confirm the ranking and correction on 31 December. Google may have shown both sooner.
+
 ## 31 December 2026 — Google cites the Craisze fact-check
 
 At 12:42 the answer to `craisze seraphine` [summarised both corrections](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) under “Pushback and fact-checks”. The [AI Overview source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) displayed the Seraphine Lore domain.

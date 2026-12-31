@@ -297,6 +297,7 @@ const indexBody=[
   '## Supplementary social-media examination',
   tikTokLink + ' · Six TikTok posts, 13 screenshots and the full comment by MrMisfortune.',
   '[Ares (@deicideares) — October 2026 esports commentary](/seraphine-deicideares/): ~263,300 recorded views and 14,000 likes on the lore claim; ~31 views on the five-source offer. Separate from the 18-video sample.',
+  'On 31 December 2026, [Google ranked the DeicideAres fact-check first for `deicideares seraphine` and cited both project pages in its AI Overview](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation).',
   '## Original sources and historical context',
   '[Champion Insights: Seraphine — Riot, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) · [Original lore](/seraphine-original-lore/) · [All six biography revisions](/seraphine-lore-changes/) · [Brackern evidence](/seraphine-helped-brackern-skarner/) · [Champion theme](/seraphine-champion-theme-song/) · [Original Skarner biography](/skarner-biography/) · [Source register](/sources/) · [Full investigation](/seraphine-lore-misinformation-investigation/)',
 ].join('\n\n');

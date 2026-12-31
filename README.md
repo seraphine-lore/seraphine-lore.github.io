@@ -16,6 +16,12 @@ This investigation began after the investigator’s wife experienced SEXUAL HARA
 
 ## Project Breakthroughs
 
+**GOOGLE PAGE 1, RESULT #1 WITHIN TWO WEEKS.** The [DeicideAres fact-check](https://seraphine-lore.github.io/seraphine-deicideares/) went live on [17 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816). On 31 December, [Google ranked it first for `deicideares seraphine`](https://seraphine-lore.github.io/search-rankings/#deicideares-google-first) and cited [BOTH Seraphine Lore pages](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) in its AI Overview.
+
+Ares’s claim that Seraphine clashed with the old lore drew **~263,300 views**. The reply offering FIVE primary sources drew **31**. Under [“The Pushback & Correction”](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-deicideares-investigation), Google explained how Seraphine’s ability to HEAR the Brackern connects to Skarner’s DreamSONG **FOUR YEARS** earlier.
+
+[Search Console](public/OSINT/seo/2026-12-31-deicideares-search-console.json) recorded a generative AI impression for the investigation on **21 December**, just **FOUR DAYS** after publication. The **31 December** screenshots confirm the ranking and Google’s correction at the time of the check. Both may have appeared sooner.
+
 **Within two weeks of the project’s launch on 13 December 2026, Google Search was showing Seraphine Lore’s fact-checks of [TBSkyen](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation) and [Craisze](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-craisze-investigation).**
 
 Seraphine Lore exposes the misinformation spread by TBSkyen and Craisze, including the false claim that Seraphine exploited the Brackern for personal gain. The project shows [how AI systems wrongly present that misinformation as fact](https://seraphine-lore.github.io/seraphine-ai-comparison/) and uses Riot’s original sources to correct those answers.
@@ -692,6 +698,8 @@ The original narrative connection between Skarner and Seraphine was established 
 
 **ARGUMENTUM AD POPULUM — treating popularity as proof of truth. SIX YEARS LATER.**
 
+[Google ranked the fact-check first and cited both project pages on 31 December](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-deicideares-investigation).
+
 [Full cross-examination](https://seraphine-lore.github.io/seraphine-deicideares/) · [Original narrative connection](https://seraphine-lore.github.io/seraphine-helped-brackern-skarner/) · [Ares OSINT — X exchange, 22–30 October 2026](public/OSINT/seo/2026-12-17-deicideares-public-exchange.md)
 
 Ares responded with a personal insult instead of engaging with the facts the investigator presented about DreamSONG, then blocked the investigator. [His X reply, the block notice and the investigator’s TikTok follow-up comment](public/OSINT/seo/2026-12-26-deicideares-follow-up.md)
@@ -1044,6 +1052,16 @@ In its subsequent reply, Claude acknowledges that it described the feedback mech
 
 ## Google AI citations
 
+### 31 December 2026 — Google cites both DeicideAres pages
+
+Under [“The Pushback & Correction”](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp), Google summarised the fact-check of Ares’s 22 October post.
+
+> A community researcher responded to Ares with primary sources from 2016 and 2020—including work by narrative writer Rayla Heide…
+
+[The two source cards](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) identify the [profile](https://seraphine-lore.github.io/deicideares/) and [investigation](https://seraphine-lore.github.io/seraphine-deicideares/). Google reversed the order of the acknowledgement and the blocks in “The Aftermath”. The [17 December article](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/f0ba73f2295f4c79730bf53c4b8da8036f6bc9ee/src/pages/seraphine-deicideares.md) already recorded the acknowledgement before the [26 December follow-up](public/OSINT/seo/2026-12-26-deicideares-follow-up.md).
+
+[Compare the AI answer with Riot’s sources](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) · [Capture times and SHA-256 hashes](public/OSINT/gemini/deicideares-seraphine-2026-12-31/record.md)
+
 ### 31 December 2026 — Google cites the corrections to Craisze’s retrospective
 
 The [AI Overview](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) linked “Craisze Seraphine fact-check” and a Reddit discussion. Google summarised the criticism of the older influencer clips and Reddit threads used in the video. It also addressed the [two claims contradicted by Riot’s 2020 sources](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
@@ -1081,6 +1099,7 @@ At 12:41, a Google search for `Seraphine lore Skarner` displayed an r/loreofleag
 
 | Dated search capture | Recorded position |
 | --- | --- |
+| [Google — deicideares seraphine, 31 December 2026](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp) | **Page 1, #1** for the investigation. The [profile followed the AI Overview](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp), which cited both pages. |
 | [Google — craisze seraphine, 31 December 2026](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) | The [Craisze profile](https://seraphine-lore.github.io/craisze/) appeared directly above his YouTube channel. [Google’s AI Overview](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) cited the fact-check. |
 | [Google — skooch seraphine, 31 December 2026](public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp) | **#1 organic result, above Wikitubia** |
 | [Bing SEO breakthrough — 23 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-23-bing-seraphine-lore-ranking-2.webp) | **#2 for Seraphine lore — immediately below Riot Games, ten calendar days after v1.0.0** |

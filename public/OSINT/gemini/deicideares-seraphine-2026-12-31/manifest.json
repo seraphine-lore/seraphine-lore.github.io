@@ -1,0 +1,42 @@
+{
+  "capture_date": "2026-12-31",
+  "query": "deicideares seraphine",
+  "search_box": "decideares seraphine",
+  "autocorrection": "Including results for deicideares seraphine",
+  "handle": "@deicideares",
+  "time_basis": "Desktop clock as displayed on 31 December 2026. The first capture shows both the original search and Google’s spelling correction. The second continues the answer at “The Aftermath”.",
+  "organic_results": [
+    "https://seraphine-lore.github.io/seraphine-deicideares/",
+    "https://seraphine-lore.github.io/deicideares/"
+  ],
+  "ai_source_cards": [
+    "https://seraphine-lore.github.io/deicideares/",
+    "https://seraphine-lore.github.io/seraphine-deicideares/"
+  ],
+  "exhibits": [
+    {
+      "id": "A1",
+      "query": "deicideares seraphine",
+      "displayed_time": "17:43",
+      "archive_filename": "seraphine-decide-ares-page-1-result-1(1).webp",
+      "public_filename": "deicideares-seraphine-google-first-result-and-ai-overview.webp",
+      "description": "“Including results for deicideares seraphine”. Seraphine Lore ranks #1 on page 1, above the AI Overview.",
+      "sha256": "3bcc04eb844208a0c44c6da2637a888976a93ed4ef3f0d47526a3b6971b1da19",
+      "bytes": 141146,
+      "width": 2048,
+      "height": 1267
+    },
+    {
+      "id": "A2",
+      "query": "deicideares seraphine",
+      "displayed_time": "17:44",
+      "archive_filename": "seraphine-decide-ares-page-1-result-2(1).webp",
+      "public_filename": "deicideares-seraphine-google-two-ai-citations-and-profile.webp",
+      "description": "Google cites BOTH project pages. The profile also appears as the next organic result, above Reddit.",
+      "sha256": "91797f39c16b493b67d7ba91f0fda2f93729e89c302189ef86c4fea18749d474",
+      "bytes": 91876,
+      "width": 2048,
+      "height": 1201
+    }
+  ]
+}

@@ -41,6 +41,7 @@ The historical assessments concern the original 2016–2020 Runeterra continuity
 | Claim or search question | Assessment | Evidence and detailed analysis |
 | --- | --- | --- |
 | <span data-nosnippet="">Seraphine killed Skarner's family.</span> | Contradicted by the original account of the attack, which identifies human crystal thieves. | [Skarner's family](/seraphine-killed-skarners-family/) |
+| Did Seraphine clash with Skarner’s old lore? | No. In 2016, Rayla Heide explained that humans might HEAR Skarner’s SONG. FOUR YEARS later, Seraphine could HEAR his kin and SING their ELEGY. | [DeicideAres fact-check](/seraphine-deicideares/) · [Google’s AI Overview and both citations](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) |
 | Seraphine uses Brackern souls. | Requires context: the original Hextech setting includes Brackern consciousness in crystals. Use of the technology does not by itself establish deliberate exploitation for fame. | [Brackern souls](/seraphine-brackern-souls/) |
 | <span data-nosnippet="">Seraphine cannot HEAR the Brackern.</span> | Contradicted by the original developer explanation; understanding the SONG is a separate question. | [Hearing the Brackern](/seraphine-hears-the-brackern/) |
 | <span data-nosnippet="">Seraphine could have rescued the Brackern but refused.</span> | The original developer explanation describes limits on her capacity to rescue them. | [Innocence and responsibility](/seraphine-innocent/) |

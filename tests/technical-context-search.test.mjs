@@ -58,6 +58,12 @@ test('the shared notice opens with dated updates without repeating the investiga
  const active = read('src/components/InvestigationUpdate.astro').split('<style>')[0];
  assert.doesNotMatch(active, /nuclear judgement/i);
  assert.doesNotMatch(active, /INFLUENCER MISINFORMATION AND REAL PLAYER ABUSE|18 VIDEOS\. SIX INFLUENCERS\.|Both omitted revisions #3, #5 and #6|<strong>Real consequences:<\/strong>|>Influencer evidence matrix<\/a>/);
- assert.match(active, /<section class="technical-context"[^>]*>\s*<h2>25 DECEMBER 2026 — GOOGLE AI AMPLIFIES SERAPHINE MISINFORMATION<\/h2>/);
+ const notice = active.match(/<section class="technical-context"[^>]*>([\s\S]*?)<\/section>/)[1].trim();
+ assert.match(notice, /^<h2>\d{1,2} [A-Z]+ \d{4} — /);
+ assert.ok(notice.includes('31 DECEMBER 2026 — GOOGLE PAGE 1, RESULT #1 WITHIN TWO WEEKS'));
+ assert.ok(notice.includes('25 DECEMBER 2026 — GOOGLE AI AMPLIFIES SERAPHINE MISINFORMATION'));
+ const dates = [...notice.matchAll(/<h2>(\d{1,2} [A-Z]+ \d{4}) — /g)].map(([, date]) => Date.parse(date));
+ assert.ok(dates.every(Number.isFinite));
+ assert.deepEqual(dates, dates.toSorted((a, b) => b - a));
  assert.ok(active.includes('24 DECEMBER 2026 — WIKIPEDIA CORRECTIONS RESTORED'));
 });

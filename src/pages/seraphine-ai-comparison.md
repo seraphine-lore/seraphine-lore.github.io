@@ -70,6 +70,8 @@ The [community misogyny research](/seraphine-misogyny/) and [player harassment r
 
 For `craisze seraphine`, Google attributed the criticism to the [Seraphine Lore fact-check and a Reddit discussion](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp). It included the two disputed points in its answer and acknowledged that Craisze condemned harassment. [Compare the answer with the original biography and Riot’s explanation of Seraphine’s motivation](/seraphine-gemini/#google-ai-cites-our-craisze-investigation).
 
+For `deicideares seraphine`, Google cited [the DeicideAres profile and investigation](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp). Under [“The Pushback & Correction”](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation), Google connected the 2016 and 2020 sources. Under “The Aftermath”, it reversed the order of Ares’s acknowledgement and the blocks. The [17 December article](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/f0ba73f2295f4c79730bf53c4b8da8036f6bc9ee/src/pages/seraphine-deicideares.md) already recorded the acknowledgement.
+
 ## Original sources and corrections
 
 The [original 2020 biography](/seraphine-original-lore/) and [six revisions](/seraphine-lore-changes/) preserve the wording before and after 29 October.

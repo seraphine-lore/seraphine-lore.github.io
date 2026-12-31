@@ -229,6 +229,14 @@ When challenged again over DreamSONG, he resorted to a personal insult and [bloc
 
 **This was attention farming. His declaration of “I LOVE SKARNER” was an echo chamber rallying cry.** He publicly proclaimed his love for Skarner before thousands, yet when presented with Skarner’s own DreamSONG, he never explained which part Seraphine contradicted.
 
+## From 31 views on X to Google’s first result
+
+The [offer of FIVE surviving sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) drew **31 views**. On 31 December, two weeks after [publication on 17 December](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816), this fact-check ranked **[#1 on page 1 for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp)**.
+
+Google’s AI Overview cited [both this investigation and the DeicideAres profile](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp). Under “The Pushback & Correction”, it identified Rayla Heide’s work among the sources used to challenge Ares. In DreamSONG, humans could not HEAR Skarner. FOUR YEARS later, Seraphine could HEAR his kin.
+
+[The 31 December screenshots](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) confirm the correction when checked. It may have appeared sooner. [Search Console](/search-rankings/#deicideares-google-first) recorded a generative AI impression for this investigation on 21 December.
+
 ## Source records and related examinations
 
 - [October 2026 — source provenance, original narrative and engagement chronology](/october-2026-source-provenance/)

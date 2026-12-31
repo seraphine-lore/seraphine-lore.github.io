@@ -625,6 +625,32 @@
       "width": 939,
       "height": 2048,
       "publicationStatus": "Supplied WebP preserved unchanged."
+    },
+    {
+      "path": "public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp",
+      "originalFilename": "seraphine-decide-ares-page-1-result-1(1).webp",
+      "originalFormat": "WebP",
+      "archiveFilename": "seraphine-decide-ares-page-1-result-1(1).webp",
+      "source": "Google Search and AI Overview",
+      "query": "deicideares seraphine",
+      "sha256": "3bcc04eb844208a0c44c6da2637a888976a93ed4ef3f0d47526a3b6971b1da19",
+      "bytes": 141146,
+      "width": 2048,
+      "height": 1267,
+      "publicationStatus": "Supplied WebP preserved unchanged."
+    },
+    {
+      "path": "public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp",
+      "originalFilename": "seraphine-decide-ares-page-1-result-2(1).webp",
+      "originalFormat": "WebP",
+      "archiveFilename": "seraphine-decide-ares-page-1-result-2(1).webp",
+      "source": "Google Search and AI Overview",
+      "query": "deicideares seraphine",
+      "sha256": "91797f39c16b493b67d7ba91f0fda2f93729e89c302189ef86c4fea18749d474",
+      "bytes": 91876,
+      "width": 2048,
+      "height": 1201,
+      "publicationStatus": "Supplied WebP preserved unchanged."
     }
   ]
 }
