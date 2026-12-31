@@ -681,6 +681,45 @@
       "bytes": 137074,
       "width": 1039,
       "height": 1398
+    },
+    {
+      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-1.webp",
+      "originalFilename": "decideares-final-questions-tiktok.webp",
+      "originalFormat": "WebP",
+      "source": "TikTok",
+      "sourceUrl": "https://www.tiktok.com/@deicideares/video/7723752373117635861",
+      "displayedTime": "2026-12-31 21:11",
+      "sha256": "72c8ceb74ff2a95464835dd2584aed13c14d3083832ae2c0dd28c39a7421edab",
+      "sourceSha256": "72c8ceb74ff2a95464835dd2584aed13c14d3083832ae2c0dd28c39a7421edab",
+      "bytes": 152616,
+      "width": 2048,
+      "height": 1472
+    },
+    {
+      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-2.webp",
+      "originalFilename": "decideares-final-questions-tiktok-2.webp",
+      "originalFormat": "WebP",
+      "source": "TikTok",
+      "sourceUrl": "https://www.tiktok.com/@deicideares/video/7723752373117635861",
+      "displayedTime": "2026-12-31 21:12",
+      "sha256": "4f1b63c65af4a594a2a790761a7d9939b66574b49bec530d0a1502341e2390d0",
+      "sourceSha256": "4f1b63c65af4a594a2a790761a7d9939b66574b49bec530d0a1502341e2390d0",
+      "bytes": 162980,
+      "width": 2048,
+      "height": 1439
+    },
+    {
+      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-31-youtube-questions.webp",
+      "originalFilename": "image(8).webp",
+      "originalFormat": "WebP",
+      "source": "YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=n8WtvxKeb3c",
+      "displayedAge": "7 seconds ago",
+      "sha256": "1e11de0598bde6f71cfd912a0d26475b83720adf27a68b0a87bccd690c71a2c2",
+      "sourceSha256": "1e11de0598bde6f71cfd912a0d26475b83720adf27a68b0a87bccd690c71a2c2",
+      "bytes": 133014,
+      "width": 1755,
+      "height": 1215
     }
   ]
 }

@@ -708,6 +708,10 @@ The original narrative connection between Skarner and Seraphine was established 
 
 Ares responded with a personal insult instead of engaging with the facts the investigator presented about DreamSONG, then blocked the investigator. [His X reply, the block notice and the investigator’s TikTok follow-up comment](public/OSINT/seo/2026-12-26-deicideares-follow-up.md)
 
+On 31 December 2026, SkarnerDreamSONG asked [SEVEN questions under Deicide Ares’s TikTok recap](https://seraphine-lore.github.io/seraphine-deicideares/#seven-questions-tiktok). The comment challenged Ares to quote the original lore and asked whether he would delete his 22 October tweet. [Screenshots from 21:11 and 21:12 & SHA-256 checksums](public/OSINT/seo/2026-12-31-deicideares-tiktok-questions.md)
+
+On YouTube, @RundasRework posted [the same SEVEN questions under *League of Legends Xin game*](https://seraphine-lore.github.io/seraphine-deicideares/#seven-questions-youtube). [Original YouTube screenshot, video URL & SHA-256 checksum](public/OSINT/seo/2026-12-31-deicideares-youtube-questions.md)
+
 ## COMMUNITY PROPAGANDA AND MISINFORMATION — OCTOBER 2020
 
 On 12 October 2020, the SAME DAY Riot published its official developer article, [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), a Reddit submission entitled [Seraphine and The Brakern Massacre](https://www.reddit.com/r/leagueoflegends/comments/j9yhuy/seraphine_and_the_brakern_massacre/) circulated satirical imagery depicting Seraphine hunting the Brackern for her musical equipment. The comments show the distinction between satire and participants treating the underlying accusation as factual.

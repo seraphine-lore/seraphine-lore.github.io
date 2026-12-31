@@ -237,6 +237,55 @@ Google’s AI Overview cited [both this investigation and the DeicideAres profil
 
 [The 31 December screenshots](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) confirm the correction when checked. It may have appeared sooner. [Search Console](/search-rankings/#deicideares-google-first) recorded a generative AI impression for this investigation on 21 December.
 
+<span id="seven-questions-tiktok"></span>
+
+## 31 December 2026 — SEVEN questions to DeicideAres on TikTok
+
+Under Deicide Ares’s *Memories of 2026* video, **SkarnerDreamSONG** asked him to quote the passage Seraphine contradicted, identify his primary sources and delete the 22 October tweet.
+
+<div data-nosnippet="">
+<blockquote>
+  <p>Ares, on 22 October 2026, you tweeted about Seraphine:</p>
+  <p>“Some people genuinely have no idea how much she clashed with the old lore it’s insane.”</p>
+  <p>1. Which specific passage from Skarner’s original biography or DreamSONG did Seraphine contradict? Can you quote it?</p>
+  <p>2. Just 37 minutes later, you wrote “I CARE ABOUT SKARNER I LOVE SKARNER”. Had you read his original DreamSONG (2016) before publishing that tweet?</p>
+  <p>Skarner SANG for his dead kin:</p>
+  <p>“The softskins do not sing back. They do not seem to hear me.”</p>
+  <p>3. In 2016, Skarner’s writer explained that humans “may start hearing Skarner's song in their minds...” FOUR YEARS later, Seraphine could HEAR the Brackern &amp; SING their ELEGY. Where exactly is the contradiction?</p>
+  <p>4. Were you aware that the SAME narrative writer, Rayla Heide, wrote Skarner’s DreamSONG and helped develop Seraphine’s original characterisation?</p>
+  <p>On 12 October 2020, Riot Games published Champion Insights: Seraphine on its OWN website. It explained that Seraphine could HEAR the Brackern trapped in the crystals and cared about them despite being unable to rescue them.</p>
+  <p>5. Your tweet received ~14K likes, ~263,300 views &amp; 545 reposts. Which primary sources did you consult before making that claim?</p>
+  <p>6. On 29 October 2026, you explained that much of the original material had been taken down. You were offered FIVE surviving sources. That offer received just 31 views. Did you examine any of those sources? If so, which one supports your claim?</p>
+  <p>7. Will you delete your original tweet, which clearly spreads misinformation that dishonours Skarner?</p>
+  <p>On 31 December 2026, our investigation into your lore misinformation ranked PAGE 1, RESULT #1 on Google for “deicideares seraphine”. Google’s AI Overview cited BOTH the investigation and your profile on Seraphine Lore.</p>
+</blockquote>
+</div>
+
+<figure>
+  <a href="/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-1.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-1.webp" alt="The video, comment author, opening quotation, questions 1–4 and the start of question 5." width="2048" height="1472" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <figcaption>21:11 · SkarnerDreamSONG quotes the 22 October tweet and asks which passage Seraphine contradicted.</figcaption>
+</figure>
+
+<figure>
+  <a href="/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-2.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-2.webp" alt="The same comment scrolled to show all seven questions and the closing paragraph." width="2048" height="1439" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <figcaption>21:12 · Question 7 is highlighted. The comment ends with Google’s ranking and both AI Overview citations.</figcaption>
+</figure>
+
+TikTok shows “2s ago” beside the SEVEN questions in the second screenshot. [Video URL, capture times & SHA-256 checksums](/OSINT/seo/2026-12-31-deicideares-tiktok-questions.md)
+
+<span id="seven-questions-youtube"></span>
+
+## 31 December 2026 — SEVEN questions to DeicideAres on YouTube
+
+Under DeicideAres’s *League of Legends Xin game*, **@RundasRework** posted the [same SEVEN questions](#seven-questions-tiktok). Question 1 asks Ares to quote the passage Seraphine contradicted. Question 7 asks whether he will delete the 22 October tweet.
+
+<figure>
+  <a href="/OSINT/seo/seraphine-deicideares-2026-12-31-youtube-questions.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/seraphine-deicideares-2026-12-31-youtube-questions.webp" alt="YouTube comment by @RundasRework under League of Legends Xin game showing questions 1–7 and the closing paragraph about Google’s AI Overview." width="1755" height="1215" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <figcaption>Captured just after @RundasRework posted the SEVEN questions. YouTube shows “7 seconds ago”.</figcaption>
+</figure>
+
+[YouTube video ID, source URL & SHA-256 checksum](/OSINT/seo/2026-12-31-deicideares-youtube-questions.md)
+
 ## Source records and related examinations
 
 - [October 2026 — source provenance, original narrative and engagement chronology](/october-2026-source-provenance/)
@@ -246,3 +295,5 @@ Google’s AI Overview cited [both this investigation and the DeicideAres profil
 - [Influencer attention farming and correction visibility](/seraphine-attention-farming/)
 - [TBSkyen](/seraphine-tbskyen/) · [Necrit](/seraphine-necrit/) · [Skooch](/seraphine-skooch/) · [NickyBoi](/seraphine-nickyboi/) · [ProGuides](/seraphine-proguides/) · [Craisze](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/)
 - [Six years of misinformation](/seraphine-lore-misinformation-six-years-later/) · [YouTube evidence register](/seraphine-youtube/) · [Full investigation](/seraphine-lore-misinformation-investigation/)
+
+*Article updated 31 December 2026.*

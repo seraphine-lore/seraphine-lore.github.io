@@ -42,8 +42,14 @@ At **21:59 on 22 October 2026**, Ares claimed Seraphine clashed with “the old 
 
 On 31 December 2026, [Google placed the investigation first for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp). The AI Overview cited [this profile and the investigation](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp). Under [“The Pushback & Correction”](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation), Google explained how Seraphine’s ability to HEAR the Brackern connected her to Skarner’s original lore.
 
+On 31 December, SkarnerDreamSONG asked [SEVEN questions under Ares’s TikTok recap](/seraphine-deicideares/#seven-questions-tiktok), including “Which specific passage from Skarner’s original biography or DreamSONG did Seraphine contradict? Can you quote it?” [Both screenshots & checksums](/OSINT/seo/2026-12-31-deicideares-tiktok-questions.md)
+
+On YouTube, **@RundasRework** posted [the same SEVEN questions under *League of Legends Xin game*](/seraphine-deicideares/#seven-questions-youtube). [Original screenshot & checksum](/OSINT/seo/2026-12-31-deicideares-youtube-questions.md)
+
 ## Player harassment & testimony
 
 The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/).
 
 **[Full Ares (@deicideares) cross-examination](/seraphine-deicideares/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)
+
+*Article updated 31 December 2026.*

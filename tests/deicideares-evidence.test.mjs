@@ -80,3 +80,53 @@ test('Ares follow-up links the X exchange, TikTok comment and profile to all fiv
     assert.ok(page.includes('src="/OSINT/seo/' + name + '"'), name);
   }
 });
+
+test('31 December TikTok captures preserve one comment, all seven questions and both originals', () => {
+  const page = read('src/pages/seraphine-deicideares.md');
+  const section = page.split('id="seven-questions-tiktok"')[1].split('## Source records')[0];
+  const comment = section.split('<blockquote>')[1].split('</blockquote>')[0];
+  assert.deepEqual([...comment.matchAll(/<p>(\d)\. /g)].map(m => m[1]), [...'1234567']);
+  assert.ok(comment.includes('Will you delete your original tweet, which clearly spreads misinformation that dishonours Skarner?'));
+  assert.ok(comment.trim().endsWith('your profile on Seraphine Lore.</p>'));
+  const record = 'OSINT/seo/2026-12-31-deicideares-tiktok-questions.md';
+  const evidence = read('public/' + record);
+  const url = 'https://www.tiktok.com/@deicideares/video/7723752373117635861';
+  assert.ok(evidence.includes(url));
+  for (const file of ['README.md', 'src/pages/deicideares.md', 'src/pages/seraphine-deicideares.md']) {
+    assert.ok(read(file).includes(record), file);
+  }
+  const captures = JSON.parse(read('public/OSINT/image-register.json')).files.filter(f => f.sourceUrl === url);
+  assert.deepEqual(captures.map(f => f.displayedTime), ['2026-12-31 21:11', '2026-12-31 21:12']);
+  for (const entry of captures) {
+    const bytes = readFileSync(new URL('../' + entry.path, import.meta.url));
+    const digest = createHash('sha256').update(bytes).digest('hex');
+    assert.equal(digest, entry.sha256);
+    assert.equal(digest, entry.sourceSha256);
+    assert.equal(bytes.length, entry.bytes);
+    assert.ok(evidence.includes(entry.originalFilename) && evidence.includes(digest));
+    for (const attr of ['src', 'href']) assert.ok(section.includes(attr + '="' + entry.path.slice(6) + '"'));
+  }
+});
+
+test('YouTube capture links the seven questions to the original video and preserved WebP', () => {
+  const record = 'OSINT/seo/2026-12-31-deicideares-youtube-questions.md';
+  const evidence = read('public/' + record);
+  const url = 'https://www.youtube.com/watch?v=n8WtvxKeb3c';
+  const page = read('src/pages/seraphine-deicideares.md');
+  const section = page.split('id="seven-questions-youtube"')[1].split('## Source records')[0];
+  const entries = JSON.parse(read('public/OSINT/image-register.json')).files.filter(f => f.sourceUrl === url);
+  assert.equal(entries.length, 1);
+  const [entry] = entries;
+  const bytes = readFileSync(new URL('../' + entry.path, import.meta.url));
+  const sha = createHash('sha256').update(bytes).digest('hex');
+  assert.equal(sha, entry.sha256);
+  assert.equal(sha, entry.sourceSha256);
+  assert.equal(bytes.length, entry.bytes);
+  for (const field of [url, entry.originalFilename, sha, '7 seconds ago']) assert.ok(evidence.includes(field));
+  for (const field of ['League of Legends Xin game', '@RundasRework', '#seven-questions-tiktok', '7 seconds ago']) assert.ok(section.includes(field));
+  for (const attr of ['src', 'href']) assert.ok(section.includes(attr + '="' + entry.path.slice(6) + '"'));
+  for (const file of ['README.md', 'src/pages/deicideares.md', 'src/pages/seraphine-deicideares.md']) {
+    const content = read(file);
+    assert.ok(content.includes(record) && content.includes('seven-questions-youtube'), file);
+  }
+});
