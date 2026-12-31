@@ -62,8 +62,10 @@ test('English influencer routes use distinct source-specific search metadata', (
   const consolidated = searchMetadata('/seraphine-tbskyen/', '', '').description;
   for (const phrase of ['13-year-old', 'Seraphine lore', 'in-game harassment', 'MINORS']) assert.ok(consolidated.includes(phrase), phrase);
   const craisze = searchMetadata('/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/', '', '').description;
-  assert.match(craisze, /"academic"/);
-  assert.match(craisze, /revised biography wording as original lore/);
+  assert.match(craisze, /Craisze is factually wrong to claim Seraphine exploited the Brackern for her own fame & success/);
+  assert.match(craisze, /“academic” retrospective cites ZERO canon sources/);
+  assert.doesNotMatch(craisze, /\b\d{1,2}:\d{2}\b/);
+  assert.ok(craisze.length <= 160);
   const generator = readFileSync(new URL('../scripts/generate-influencer-pages.mjs', import.meta.url), 'utf8');
   assert.ok(generator.includes("'| Original video title | '+tableText(video.title)+' |'"));
 });

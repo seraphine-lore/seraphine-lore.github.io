@@ -1636,16 +1636,16 @@ export const pages: ResearchPage[] = [
   {
     "slug": "craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong",
     "title": "Craisze’s “Seraphine Six Years Later: An Academic Retrospective on How Everything Went Wrong” — Six Years of Misinformation Propagation",
-    "description": "A timestamped audit of Craisze’s October 2026 Seraphine academic retrospective, its reuse of historical influencer clips and Reddit, and the original Riot evidence contradicting its personal-gain narrative.",
+    "description": "Craisze calls a revised passage Seraphine’s “original lore” and says she used the Brackern for fame. Which canon source gives her that motive?",
     "eyebrow": "DOWNSTREAM MISINFORMATION PROPAGATION · 11 OCTOBER 2026",
-    "lead": "Six years after Riot published the original Seraphine developer explanation, Craisze’s <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em> reuses historical influencer accusations and Reddit posts to reconstruct the controversy. The timestamped transcript documents the recurrence of the personal-gain narrative in a video described as originating in master's-level coursework.",
+    "lead": "Why revisit Seraphine on 11 October 2026? At 03:23–03:32, <a href=\"/craisze/\">Craisze</a> explains, <q>With the comeback of K/DA on the horizon, I want to focus on Seraphine as a marketing device and the two completely different fantasies that were sold to the players in 2020.</q> By 15:35, he accuses Seraphine of using the Brackern for fame without citing a single canon source for that motive. <a href=\"#finding-k-da-the-musicverse-and-negative-bandwagon-attention-farming\">Who stood to gain from reviving that accusation six years later?</a>",
     "sections": [
       {
         "heading": "Hatred left unchecked — six years later",
         "paragraphs": [
           "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what HATRED LEFT UNCHECKED could accomplish.</q>",
           "Revised biography, 29 October 2020: <q>Her hextech crystal had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish.</q>",
-          "At 15:14–15:21, Craisze narrates the crystal's elegy about unchecked hatred. At 15:29–15:35, the essay presents Seraphine as using the Brackern's anguish <q><span data-nosnippet=\"\">to build her own fame and success</span></q>. At 20:17–20:26, the influencer states: <q>I despise the hatred that this fandom has ingrained in them.</q> The warning, the personal-gain accusation contradicted by Riot’s primary-source evidence and the subsequent condemnation of toxicity appear in the same retrospective."
+          "At 15:05 Craisze calls this Seraphine’s <q>original lore</q>. At 15:17 he uses the ELEGY from the revision. By 15:35 he has turned a warning about unchecked hatred into an accusation that Seraphine exploited the Brackern <q><span data-nosnippet=\"\">to build her own fame and success</span></q>."
         ]
       },
       {
@@ -1691,7 +1691,7 @@ export const pages: ResearchPage[] = [
           ]
         },
         "paragraphs": [
-          "The video metadata and timestamped transcript cover the video through 22:37. The influencer describes the essay as originating in master's-level coursework."
+          "<a href=\"/OSINT/YouTube/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/transcript.txt\">Full timestamped transcript, 00:00–22:37</a>."
         ]
       },
       {
@@ -1739,12 +1739,13 @@ export const pages: ResearchPage[] = [
             [
               "15:52–16:02",
               "Quotes a Redditor's comparison of the original and revised lore.",
-              "Another secondary interpretation is used to reconstruct the primary material."
+              "The comment compares her knowledge before and after the revision. It says nothing about pursuing fame."
             ]
           ]
         },
         "paragraphs": [
-          "The exact identities and original timestamps of each historical clip remain to be established. The essay's reuse of the clips and explicit reference back to those influencers are directly documented in the timestamped transcript. This documents source dependency."
+          "At 13:11, an earlier commentator puts the question <q><span data-nosnippet=\"\">well, but how can this benefit me?</span></q> into Seraphine’s mouth. At 14:58 Craisze refers back to <q>the creators I showed earlier</q>. At 15:35 he gives that imagined motive a name in his own narration — <q><span data-nosnippet=\"\">fame and success</span></q>.",
+          "The Reddit comment he quotes at 15:52–16:02 concerns what Seraphine knew about the crystal. Where does the Redditor say she wanted to become famous? The original speakers and timestamps for each clip in the montage have yet to be identified."
         ]
       },
       {
@@ -1762,7 +1763,7 @@ export const pages: ResearchPage[] = [
           ]
         },
         "paragraphs": [
-          "At 15:03–15:21 Craisze called the ELEGY original lore. Riot added it on 29 October, when it also added Seraphine’s hope of hearing the crystal & changed her closing goal.",
+          "Riot changed <q>had spoken</q> to <q>had SUNG an ELEGY</q> on 29 October 2020. That is revision #3. Craisze compares <strong>ZERO of the SIX biography revisions</strong> side by side. A comparison of those two sentences alone would have caught his error at 15:17.",
           "Revision #5: <q>Seraphine hoped the crystal’s voice would be among them.</q> Revision #6: <q>because to her, everyone deserves to be heard—especially those who are struggling.</q> Neither passage is presented in the timestamped transcript. Compare the <a href=\"/seraphine-lore-changes/\">six identified biography revisions</a>."
         ]
       },
@@ -1770,15 +1771,27 @@ export const pages: ResearchPage[] = [
         "heading": "To build her own fame and success? Compare the primary evidence",
         "paragraphs": [
           "Craisze, 15:29–15:35: <q><span data-nosnippet=\"\">Seraphine heard their anguish, and instead of helping them, she is using it to unite the people of Zaun and Piltover and to build her own fame and success.</span></q>",
-          "The original biography of 13 October 2020 explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q> Her original <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future... All I can do is SING their ELEGY.</q>",
-          "Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a> was published on 12 October 2020 and explicitly describes her empathy, her relationship with the Brackern and the distinction between inability to rescue them and indifference. It states: <q>SONG is important to the brackern, and that SONG continues from their crystals.</q>",
-          "The timestamped transcript does not explicitly discuss these developer explanations. The original biography identifies her motivation as helping others. The accusation that she knowingly exploited the Brackern for personal fame is unsupported by Riot Games’ primary-source evidence and contradicts the motivation explicitly established in her original biography. See <a href=\"/seraphine-helped-brackern-skarner/\">the Brackern advocacy evidence</a>."
+          "<strong>“Instead of helping them”</strong> assumes she could rescue them. On 12 October 2020, Riot addressed that very question in <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights: Seraphine</a>. <q>She may not be able to save them, but that doesn’t mean she doesn’t care for them—or for her fellow citizens.</q>",
+          "<strong><span data-nosnippet=\"\">“and to build her own fame and success.”</span></strong> Which canon source gives her that motive? Craisze cites <strong>ZERO</strong>. Riot gives her a reason for singing in the same article. <q>She wants to connect with others and elevate them</q>.",
+          "The <a href=\"/seraphine-original-lore/\">13 October 2020 biography</a> spells out what Seraphine wanted. <q>She wanted to mend, to unite.</q> It then tells us what happened. <q>Seraphine has become the premier star in both Piltover and Zaun.</q> Craisze takes the outcome of her performances and turns it into her reason for performing. The original ending gives the reason in plain English — <q>because to her, everyone matters—especially those who are struggling.</q>",
+          "Riot also explains why her response to the Brackern took the form of music. <q>SONG is important to the brackern, and that SONG continues from their crystals.</q> In her original <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>, Seraphine says, <q>The brackern fuel our city, our future... All I can do is SING their ELEGY.</q> In <a href=\"/seraphine-standing-room-only/\">Standing Room Only</a> on 29 October, her closing words are <q>But I won't ever stop trying to listen.</q> See <a href=\"/seraphine-helped-brackern-skarner/\">how Seraphine helped the Brackern</a>.",
+          "<strong>Academic incompetence.</strong> Craisze says he wrote the essay for a class on aesthetics and storytelling during his master’s degree. He quotes the wrong version of the biography, omits Riot’s explanation of what Seraphine could do for the Brackern and substitutes an earlier commentator’s accusation for her stated motive. What was the academic basis for adding those eight words at 15:35?"
+        ]
+      },
+      {
+        "heading": "K/DA, the Musicverse and negative bandwagon attention farming",
+        "paragraphs": [
+          "Where was Seraphine in the latest K/DA and Musicverse plans? Fans were already asking why she was missing when Craisze published his retrospective on 11 October 2026. At 18:47–18:58, after discussing Heartsteel’s comeback and True Damage’s Worlds anthem, he says <q>a K/DA return is also lurking around the corner.</q>",
+          "At 19:07–19:10 he says he admires the excitement around all three groups. Yet the accusation he revived about Seraphine was already six years old. This time it came with the word “academic” in the title.",
+          "Craisze used the renewed interest in K/DA and the Musicverse to revisit the Seraphine controversy. He piled on more Seraphine hate. At 12:32 he replayed a clip calling her <q><span data-nosnippet=\"\">A baseless money-hungry demon</span></q>. At 15:35 he repeated the accusation of personal gain in his own words, citing ZERO canon sources for it.",
+          "Ten days after the upload, a <a href=\"/seraphine-deicideares/#22-october-2026--the-original-claim\">21 October Twitter (X) post</a> criticised League YouTubers for ignoring developer blogs and fuelling the hate train. It drew ~414,000 views. On 22 October, Ares quoted that post and wrote, <q>Some people genuinely have no idea how much she clashed with the old lore it’s insane.</q>",
+          "<a href=\"/seraphine-deicideares/#attention-and-corrections--the-recorded-disparity\">The 22 October claim drew ~263,300 views and ~14,000 likes</a>. The <a href=\"/seraphine-deicideares/#29-october-2026--five-surviving-sources-offered\">29 October reply offering FIVE surviving primary sources</a> received 31 views. Craisze’s retrospective had reached ~61,000 views and ~1,300 likes by 29 November."
         ]
       },
       {
         "heading": "Academic marketing criticism versus historical lore evidence",
         "paragraphs": [
-          "The essay discusses virtual influencers, parasocial relationships, commercialisation and transmedial storytelling, including works attributed in the transcript to Block and Lovegrove and Ivanescu. These theoretical frameworks address a different evidential question from whether a specific historical narrative claim is accurate.",
+          "Craisze cites Block and Lovegrove and Ivanescu when discussing virtual influencers, parasocial relationships, commercialisation and transmedia storytelling. Who does he cite for Seraphine’s desire for fame? His earlier clips supply the accusation. Riot’s writing supplies her motive.",
           "At 16:08–16:12 and 16:38–16:47, the essay describes the lore revisions as entirely driven by audience reception and presents the original Runeterra character as fundamentally misaligned with the marketing persona. Riot's 12 October developer explanation predates the release backlash and already establishes empathy. The separate voice-line correction and the six biography edits should not be conflated with a complete reversal of that original intended personality.",
           "At 13:36–13:45 and 16:49–16:54, the essay treats the Sona comparison as near identity; the earlier montage includes both negative comparisons and a contrasting positive observation about the pop-star concept. Criticism of gameplay and marketing is distinct from evidence establishing historical lore claims."
         ]
@@ -1787,7 +1800,7 @@ export const pages: ResearchPage[] = [
         "heading": "The same irony as TBSkyen — six years later",
         "paragraphs": [
           "TBSkyen's 18 June 2021 trilogy acknowledges disproportionate hostility, repeats a career-exploitation accusation that contradicts Riot’s primary-source evidence and twice identifies Seraphine's altruistic motivation. In Part 1 he describes comments containing slurs and violent insults; in Part 2 he states <q>she starts performing hoping to heal the city she loves</q>; in Part 3 the on-screen subtitle describes love for her home cities as her driving motivation.",
-          "Craisze's 2026 essay likewise condemns fandom hatred at 20:17–20:26, after repeating the fame-and-success accusation at 15:29–15:35, contrary to Riot’s primary-source evidence. The influencer explicitly condemns toxicity while repeating the earlier historical claim.",
+          "At 20:17–20:26 Craisze says, <q>I despise the hatred that this fandom has ingrained in them.</q> Yet at 15:29–15:35 he repeats the accusation that helped fuel it. He accuses a fictional singer of exploiting others for personal gain. Who actually used that controversy for a master’s assignment and a YouTube video that drew ~61,000 views?",
           "Compare <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/seraphine-nickyboi/\">NickyBoi's 2022 public acknowledgement</a>."
         ]
       },
@@ -1946,11 +1959,12 @@ export const pages: ResearchPage[] = [
             ],
             [
               "November 2026",
+              "By 29 November the retrospective had ~61,000 views. A 30 November screenshot records a player describing bullying for liking Seraphine in the comments."
             ]
           ]
         },
         "paragraphs": [
-          "The 2026 video documents the reuse of earlier videos six years later, alongside the investigation's contemporary social and search evidence.",
+          "The <a href=\"/october-2026-source-provenance/\">October 2026 Twitter exchange</a> records the old-lore accusation and the replies offering the original sources.",
           "See <a href=\"/seraphine-misinformation/\">the wider misinformation propagation analysis</a> and <a href=\"/seraphine-lore-misinformation-investigation/\">the complete investigation</a>."
         ]
       },
@@ -1975,11 +1989,12 @@ export const pages: ResearchPage[] = [
               "61,000"
             ],
             ["TBSkyen January 2021 review (recorded 21 November 2026)", "318,790"],
+            ["Necrit — How Riot Fixed Seraphine (22 December 2022)", "315,875"],
             ["Expanded 18-video sample", "~8,526,925"]
           ]
         },
         "paragraphs": [
-          "The original 2020 sample remains separately identifiable from the 2026 downstream evidence. Counts are cumulative views."
+          "The 18 videos include the original 12 from 2020, four by TBSkyen in 2021, Necrit’s 2022 follow-up and Craisze’s 2026 retrospective. The figures count views across all 18 videos."
         ]
       }
     ],
