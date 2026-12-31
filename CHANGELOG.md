@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-31 (UTC) — [v2.0.0](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v2.0.0) — Official Release
+
+- Move Project Breakthroughs below Investigation Overview, put the README contents in reading order and consolidate duplicate player abuse and Skarner links.
+- Place the original Brackern chronology first on [Why Is Seraphine Hated?](https://seraphine-lore.github.io/seraphine-hate/).
+- Compare [NickyBoi’s 10:07 video frame](https://seraphine-lore.github.io/seraphine-nickyboi/#nickyboi-artwork-comparison) with the artwork and original narrative published together in Champion Insights.
+- Archive the SEVEN questions to DeicideAres on [TikTok](https://seraphine-lore.github.io/seraphine-deicideares/#seven-questions-tiktok) and [YouTube](https://seraphine-lore.github.io/seraphine-deicideares/#seven-questions-youtube).
+- Record the [31 December Google results and AI citations](https://seraphine-lore.github.io/search-rankings/) for Skooch, Craisze, DeicideAres and NickyBoi.
+
+[Full v2.0.0 release notes](docs/releases/RELEASE-v2.0.0.md)
+
 ## 2026-12-31 (UTC) — [Did Seraphine Fans Send NickyBoi Death Threats?](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/)
 
 - Compare Wikitubia’s claim with the 3 November Reddit investigation and NickyBoi’s 4 November Patreon reply.
