@@ -293,6 +293,7 @@ const indexBody=[
   "- [Necrit](/necrit/)\n- [TBSkyen](/tbskyen/)\n- [Skooch](/skooch/)\n- [NickyBoi](/nickyboi/)\n- [ProGuides](/proguides/)\n- [Craisze](/craisze/)\n- [Ares (@deicideares)](/deicideares/)",
   '<span id="consolidated-creator-examinations" aria-hidden="true"></span>\n\n## Consolidated influencer examinations',
   config.map(([slug,name])=>'- ['+name+'](/seraphine-'+slug+'/)').join('\n')+'\n- [Craisze — downstream retrospective](/'+videos.find(v=>v.creator==='Craisze').slug+'/)',
+  'On 31 December 2026, [Google’s AI Overview cited the Craisze fact-check](/seraphine-gemini/#google-ai-cites-our-craisze-investigation) and summarised the corrections to the biography and personal-gain claims.',
   '## Supplementary social-media examination',
   tikTokLink + ' · Six TikTok posts, 13 screenshots and the full comment by MrMisfortune.',
   '[Ares (@deicideares) — October 2026 esports commentary](/seraphine-deicideares/): ~263,300 recorded views and 14,000 likes on the lore claim; ~31 views on the five-source offer. Separate from the 18-video sample.',

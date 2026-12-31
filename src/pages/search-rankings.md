@@ -5,6 +5,14 @@ h1: "Search Rankings — The Dark Arts of SEO"
 description: "First-party Google Search Console data: top-ten average position three calendar days after repository creation, 160% growth in web impressions and technical SEO."
 ---
 
+## 31 December 2026 — Google cites the Craisze fact-check
+
+At 12:42 the answer to `craisze seraphine` [summarised both corrections](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) under “Pushback and fact-checks”. The [AI Overview source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) displayed the Seraphine Lore domain.
+
+At 12:43 the [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) showed the [Craisze profile](/craisze/) directly above his YouTube channel, followed by the r/coolgithubprojects post.
+
+[Four captures and the disputed passages](/seraphine-gemini/#google-ai-cites-our-craisze-investigation) · [SHA-256 record](/OSINT/gemini/craisze-seraphine-2026-12-31/record.md)
+
 ## 31 December 2026 — Google page 1, #1 for skooch seraphine
 
 At 00:12 the [Skooch profile](/skooch/) was the [first organic result above Wikitubia](/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp). Google’s AI Overview also displayed its source card & [linked TWO investigations under “Source omissions”](/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-omissions-two-citations.webp) — the profile & [How Seraphine Got WORSE](/skooch-how-seraphine-got-worse/).

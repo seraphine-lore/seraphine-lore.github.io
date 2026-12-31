@@ -5,6 +5,58 @@ h1: "Seraphine HELPED the Brackern — Google AI Amplifies SIX YEARS of Misinfor
 description: "Seraphine HELPED the Brackern. Google AI omitted her empathy, ELEGY and connection to Skarner whilst recommending Necrit’s comparison missing 67% of revisions."
 ---
 
+<span id="google-ai-cites-our-craisze-investigation"></span>
+
+## Google cites Seraphine Lore’s corrections to Craisze’s “academic” retrospective
+
+Within two weeks of the project’s launch on 13 December 2026, Google Search was showing Seraphine Lore’s fact-checks of [TBSkyen](/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation) and [Craisze](/craisze/).
+
+Seraphine Lore exposes the misinformation spread by TBSkyen and Craisze, including the false claim that Seraphine exploited the Brackern for personal gain. The project shows [how AI systems wrongly present that misinformation as fact](/seraphine-ai-comparison/) and uses Riot’s original sources to correct those answers.
+
+On [26 November](/seraphine-ai-misinformation/#finding-google-search-and-ai-overviews-four-query-records), Google’s AI Overview for `seraphine original lore` cited TBSkyen and Necrit. None of the four searches displayed Riot’s *Champion Insights* article. On 28 December, Google’s AI Mode [opened with TBSkyen’s accusation](/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp) that Seraphine exploited a Brackern soul to advance her career. Further down, under [“Pushback & Lore Context”](/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp), the same answer cited Seraphine Lore’s correction.
+
+**Google AI Overview captured on 31 December 2026 · 12:42–12:43 · `craisze seraphine`**
+
+Google’s answer to `craisze seraphine` included the corrections to [Craisze’s](/craisze/) account of Seraphine’s original lore and his claim that she exploited the Brackern for fame. Under [“Pushback and fact-checks”](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp), Google’s AI Overview linked **“Craisze Seraphine fact-check”** and a Reddit discussion of the investigation. The [source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) identifies **seraphine-lore.github.io**.
+
+Google summarised the criticism of Craisze’s reliance on older YouTube clips and Reddit threads, then addressed the two claims directly.
+
+> Those critiques contend the video blurs biography revisions with original lore and repeats "personal gain" framing that conflicts with earlier Riot explanations, even while condemning harassment.
+
+### What Craisze got wrong
+
+**The original lore.** At [15:05–15:21](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/#finding-original-lore-versus-revised-lore-a-concrete-version-error), Craisze introduces Seraphine’s “original lore” and describes the crystal singing an elegy. On 13 October 2020 the crystal’s voice **“had spoken”**. Riot changed this to **“had SUNG an ELEGY”** on [29 October 2020, revision #3](/seraphine-lore-changes/).
+
+**The fame accusation.** At [15:35](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/#finding-to-build-her-own-fame-and-success-compare-the-primary-evidence), Craisze adds <span data-nosnippet="">“and to build her own fame and success.”</span> The [biography](/seraphine-original-lore/) says **“She wanted to mend, to unite.”** It describes her fame later, as the outcome of her performances. In [Champion Insights on 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), Riot says she wanted to “connect with others and elevate them”.
+
+At 20:17 Craisze says, “I despise the hatred that this fandom has ingrained in them.” Google’s answer included his condemnation of harassment alongside the criticism of his account.
+
+### Four screenshots of the Google result
+
+At 12:43, the [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) placed the Seraphine Lore profile directly above Craisze’s YouTube channel. The [Reddit project showcase](/seraphine-reddit-project-showcase/) followed the channel.
+
+<figure id="craisze-google-a1">
+  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-overview.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-overview.webp" alt="Google’s AI Overview for “craisze seraphine” identifies the 11 October retrospective and its origins in master’s coursework." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>A1 · 12:42:37 · Google’s AI Overview for “craisze seraphine” identifies the 11 October retrospective and its origins in master’s coursework.</figcaption>
+</figure>
+
+<figure id="craisze-google-a2">
+  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp" alt="Under “Pushback and fact-checks”, Google links the Seraphine Lore fact-check and a Reddit discussion. It summarises the criticism of the video’s sources, the biography revision and the personal-gain claim." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>A2 · 12:42:41 · Under “Pushback and fact-checks”, Google links the Seraphine Lore fact-check and a Reddit discussion. It summarises the criticism of the video’s sources, the biography revision and the personal-gain claim.</figcaption>
+</figure>
+
+<figure id="craisze-google-a3">
+  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp" alt="The source card names seraphine-lore.github.io and shows the Craisze profile alongside the video." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>A3 · 12:42:53 · The source card names seraphine-lore.github.io and shows the Craisze profile alongside the video.</figcaption>
+</figure>
+
+<figure id="craisze-google-a4">
+  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp" alt="The Seraphine Lore profile appears directly above Craisze’s YouTube channel. The r/coolgithubprojects post follows the channel." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>A4 · 12:43:01 · The Seraphine Lore profile appears directly above Craisze’s YouTube channel. The r/coolgithubprojects post follows the channel.</figcaption>
+</figure>
+
+[Capture times and SHA-256 hashes](/OSINT/gemini/craisze-seraphine-2026-12-31/record.md) · [Screenshot manifest](/OSINT/gemini/craisze-seraphine-2026-12-31/manifest.json) · [Full Craisze fact-check](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/)
+
 <span id="google-ai-cites-our-skooch-investigation"></span>
 
 ## Google AI cites the Skooch investigation

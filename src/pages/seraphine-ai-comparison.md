@@ -66,6 +66,10 @@ The [bandwagon analysis](/seraphine-bandwagon-effect/) and [attention-farming ev
 
 The [community misogyny research](/seraphine-misogyny/) and [player harassment register](/seraphine-player-harassment/) document gendered hostility towards real players. The records do not trace every abusive incident to a particular AI response or establish that every commentator acted for the same reason.
 
+### Google AI Overview — 31 December 2026
+
+For `craisze seraphine`, Google attributed the criticism to the [Seraphine Lore fact-check and a Reddit discussion](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp). It included the two disputed points in its answer and acknowledged that Craisze condemned harassment. [Compare the answer with the original biography and Riot’s explanation of Seraphine’s motivation](/seraphine-gemini/#google-ai-cites-our-craisze-investigation).
+
 ## Original sources and corrections
 
 The [original 2020 biography](/seraphine-original-lore/) and [six revisions](/seraphine-lore-changes/) preserve the wording before and after 29 October.

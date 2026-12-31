@@ -13,6 +13,12 @@ description: "Seraphine lore in December 2026. Track search rankings, indexing, 
 
 **+160% web impressions and +217% generative AI impressions** in the seven-day windows around the 3 December indexing milestone. See the [dedicated Search Rankings register](/search-rankings/) for keyword positions, page performance, indexing inspections and engineering milestones.
 
+## 31 December 2026 — Two corrections in Google’s answer for `craisze seraphine`
+
+The [AI Overview](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) linked Seraphine Lore under “Pushback and fact-checks”. Readers could see why the original biography and the accusation of personal gain were disputed before clicking through. The [source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) identified the project. The [organic listing](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) appeared above Craisze’s channel.
+
+[Compare Google’s answer with the two passages in the video](/seraphine-gemini/#google-ai-cites-our-craisze-investigation).
+
 ## 28 December 2026 — From Google #1 and #2 to AI citations
 
 FIVE DAYS after launch, two cross-examinations ranked [#1 and #2 for “tbskyen Seraphine”](/search-rankings/). TEN DAYS LATER, Google linked the investigation in AI Overview for both orders of the names. The [AI Mode answer to “seraphine lore tbskyen”](/seraphine-gemini/#google-ai-cites-our-tbskyen-investigation) addressed Riot’s explanation of Seraphine’s EMPATHY and the history of Clan Ferros.

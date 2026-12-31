@@ -24,6 +24,12 @@ YouTube ID `mFYmIWNxx6w` · [Dated transcript and evidence record](/craisze-sera
 
 **Academic integrity failure.** Craisze uses historical influencer clips and Reddit commentary, presents revised biography material as original lore, and repeats the personal-gain accusation at 15:29–15:35. Riot's original contradictory developer explanation was available six years earlier. The hypocrisy is the use of the controversy for master's-level coursework whilst criticising a fictional character for personal advancement. Academic branding does not repair a misleading source comparison. His stated condemnation of fandom hatred at 20:17–20:26 is retained alongside the omissions. Recycling misinformation to a new audience risks perpetuating the hostility documented by real Seraphine players.
 
+## Google cites the corrections to Craisze’s retrospective
+
+On 31 December 2026, Google’s AI Overview for `craisze seraphine` linked [“Craisze Seraphine fact-check” under “Pushback and fact-checks”](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp). It highlighted the use of revised text as original lore and the conflict between the personal-gain accusation and Riot’s explanation. Google also recorded Craisze’s condemnation of harassment.
+
+[Google’s source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) · [Both corrections and all four screenshots](/seraphine-gemini/#google-ai-cites-our-craisze-investigation)
+
 ## Player harassment & testimony
 
 The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/). Review the public statements and the original material rather than directing hostility towards the influencer or their audience.

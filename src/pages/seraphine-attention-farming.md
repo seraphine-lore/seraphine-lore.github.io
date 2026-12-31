@@ -70,6 +70,8 @@ The [character assassination analysis](/seraphine-character-assassination/) exam
 
 The [Gemini evidence](/seraphine-gemini/) and [Claude evidence](/seraphine-claude/) document specific responses and subsequent corrections. Their explanations of their own outputs are not independent audits of their training datasets.
 
+On 31 December 2026, [Google’s AI Overview for `craisze seraphine`](/seraphine-gemini/#google-ai-cites-our-craisze-investigation) cited Seraphine Lore. Google summarised why the old YouTube clips and Reddit threads failed to substantiate Craisze’s claim that Seraphine exploited the Brackern for fame.
+
 ## Commercial incentives and editorial responsibility
 
 Advertising, sponsorships, subscriptions and promotional opportunities can make audience retention commercially valuable. None of those mechanisms is inherently improper. The question is whether the published work meets a consistent evidence standard regardless of the popularity of its conclusion. Revenue, sponsorship terms and private intentions are not established by the archived engagement figures.

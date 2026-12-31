@@ -64,6 +64,10 @@ The significance of this observation is the gap between the substance of the res
 
 The initial filtering event and the later discussion are separate platform observations. Together they illustrate two different questions worth examining: whether research is visible, and whether its purpose is understood when it is visible.
 
+## 31 December 2026 — Google links the fact-check and a Reddit discussion
+
+[Google’s AI Overview](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) linked a Reddit breakdown alongside the Craisze fact-check when discussing the video’s sources. The [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) also showed this r/coolgithubprojects post below Craisze’s channel. [Read the two corrections Google summarised](/seraphine-gemini/#google-ai-cites-our-craisze-investigation).
+
 ## Evidence and related research
 
 [Reddit censorship and discourse](/seraphine-reddit-censorship/) records the separate r/Cr1TiKaL exchange and the earlier filtering context.

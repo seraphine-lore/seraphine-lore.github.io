@@ -352,11 +352,17 @@ export const pages: ResearchPage[] = [
               "Claude",
               "29 November 2026",
               "Acknowledgement of two inaccurate factual representations"
+            ],
+            [
+              "Google AI Overview — craisze seraphine",
+              "31 December 2026",
+              "Citation of the Craisze fact-check and its corrections to the biography and personal-gain claims"
             ]
           ]
         },
         "paragraphs": [
-          "<a href=\"#section-2\">Google — four query captures</a> · <a href=\"#section-4\">Claude — recorded self-correction</a> · <a href=\"#section-5\">Primary-source comparison</a>"
+          "<a href=\"#section-2\">Google — four query captures</a> · <a href=\"#section-4\">Claude — recorded self-correction</a> · <a href=\"#section-5\">Primary-source comparison</a>",
+          "<a href=\"/seraphine-gemini/#google-ai-cites-our-craisze-investigation\">31 December — Google cites Seraphine Lore’s corrections to Craisze’s retrospective</a>."
         ]
       },
       {
@@ -1643,6 +1649,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Hatred left unchecked — six years later",
         "paragraphs": [
+          "<strong>31 December 2026 — Google cites the corrections to Craisze’s “academic” retrospective.</strong> For <code>craisze seraphine</code>, Google’s AI Overview <a href=\"/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp\">linked the fact-check</a> and explained that the video “blurs biography revisions with original lore”. It also highlighted the conflict between the accusation at 15:35 and Riot’s earlier explanation. <a href=\"/seraphine-gemini/#google-ai-cites-our-craisze-investigation\">See Google’s answer, its source card and the four screenshots</a>.",
           "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what HATRED LEFT UNCHECKED could accomplish.</q>",
           "Revised biography, 29 October 2020: <q>Her hextech crystal had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish.</q>",
           "At 15:05 Craisze calls this Seraphine’s <q>original lore</q>. At 15:17 he uses the ELEGY from the revision. By 15:35 he has turned a warning about unchecked hatred into an accusation that Seraphine exploited the Brackern <q><span data-nosnippet=\"\">to build her own fame and success</span></q>."
@@ -1960,6 +1967,10 @@ export const pages: ResearchPage[] = [
             [
               "November 2026",
               "By 29 November the retrospective had ~61,000 views. A 30 November screenshot records a player describing bullying for liking Seraphine in the comments."
+            ],
+            [
+              "31 December 2026",
+              "Google’s AI Overview cited Seraphine Lore under “Pushback and fact-checks” and summarised both corrections to the retrospective."
             ]
           ]
         },
@@ -3783,7 +3794,7 @@ export const pages: ResearchPage[] = [
         'Selective use of a published source can give a characterisation an apparent evidential basis while excluding passages that complicate it. Repeated presentations by popular commentators can create social proof, especially when a later narrator points approvingly to earlier critics. The documented Necrit–Skyen–Skooch cross-references are a concrete example of this reinforcement network.',
         'The dated cross-references document how emotionally charged claims propagate through selective framing, argument from popularity and information cascades.'
       ] },
-      {"heading":"Six years later — Craisze's academic retrospective","paragraphs":["On 11 October 2026, Craisze published <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, described as originating in a master's degree class. The video had approximately 61,000 views and 1,300 likes at the 29 November capture.","At 12:32–13:25 it uses historical influencer clips; at 14:58–15:02 it explicitly refers back to the influencers before narrating the lore; at 15:52–16:02 it quotes a Redditor. At 15:29–15:35 the influencer claims Seraphine uses the Brackern <q><span data-nosnippet=\"\">to build her own fame and success</span></q>. Compare the original biography: <q>because to her, everyone matters—especially those who are struggling.</q>","The essay narrates the crystal's elegy about hatred left unchecked at 15:14–15:21 whilst describing the revised text as original lore. At 20:17–20:26, Craisze states: <q>I despise the hatred that this fandom has ingrained in them.</q> This is a documented downstream example of recurring lore claims and acknowledged toxicity, separate from the original 2020 release controversy.","<a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Read the complete Craisze retrospective cross-examination</a>."]},
+      {"heading":"Six years later — Craisze's academic retrospective","paragraphs":["On 11 October 2026, Craisze published <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, described as originating in a master's degree class. The video had approximately 61,000 views and 1,300 likes at the 29 November capture.","At 12:32–13:25 it uses historical influencer clips; at 14:58–15:02 it explicitly refers back to the influencers before narrating the lore; at 15:52–16:02 it quotes a Redditor. At 15:29–15:35 the influencer claims Seraphine uses the Brackern <q><span data-nosnippet=\"\">to build her own fame and success</span></q>. Compare the original biography: <q>because to her, everyone matters—especially those who are struggling.</q>","The essay narrates the crystal's elegy about hatred left unchecked at 15:14–15:21 whilst describing the revised text as original lore. At 20:17–20:26, Craisze states: <q>I despise the hatred that this fandom has ingrained in them.</q> This is a documented downstream example of recurring lore claims and acknowledged toxicity, separate from the original 2020 release controversy.","<a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Read the complete Craisze retrospective cross-examination</a>.","On 31 December, <a href=\"/seraphine-gemini/#google-ai-cites-our-craisze-investigation\">Google’s AI Overview cited the fact-check</a> and described the discrepancy between Craisze’s account and Riot’s original explanation."]},
       { heading: 'Further reading — AI misinformation and source provenance', paragraphs: ['Google AI Overview captures from 26 November 2026 and Claude’s 29 November acknowledgement document the recurrence of secondary interpretations in AI outputs.', '<a href="/seraphine-ai-misinformation/">Explore the dedicated AI evidence index, four search queries, Claude’s acknowledgement and original-source comparisons.</a>'] },
       {
         "heading": "Further reading — Reddit shadowban and correction visibility",

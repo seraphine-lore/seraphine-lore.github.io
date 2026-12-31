@@ -38,6 +38,10 @@ A comment repeating the false accusation that Seraphine killed Skarner's family 
 
 **Credit where credit is due: FirstRespawn cites the official lore. The false comment is not the influencer's claim.**
 
+## 31 December 2026 — The corrections appear in Google’s answer
+
+On 11 October, Craisze repeated the accusation that Seraphine exploited the Brackern for fame. On 31 December, [Google’s AI Overview for `craisze seraphine`](/seraphine-gemini/#google-ai-cites-our-craisze-investigation) cited Seraphine Lore and highlighted how that claim conflicted with Riot’s explanation. It also flagged the confusion between the original and revised biography.
+
 ## ARGUMENTUM AD POPULUM — confirmation bias and bandwagon farming
 
 **SIX YEARS LATER.** Riot's original sources identify the human crystal thieves and Clan Ferros's historical exploitation of the Brackern. Yet an accusation that Seraphine killed Skarner's family received 544 likes beneath a fair retelling of her lore. The October retrospective repeated the personal-gain narrative; the Ares lore claim reached 263,300 views against 31 views for the offer of five original sources.

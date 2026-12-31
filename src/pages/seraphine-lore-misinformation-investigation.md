@@ -1363,6 +1363,12 @@ Golden Doggy, using the YouTube handle @typicalphathom, criticises the academic 
 
 [Read the dedicated Craisze examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
+#### 31 December 2026 — Google cites the Craisze fact-check
+
+Google’s AI Overview for `craisze seraphine` summarised the two corrections above. It stated that critics found the video “blurs biography revisions with original lore” and that the personal-gain claim conflicted with Riot’s earlier explanations. The [“Pushback and fact-checks” paragraph](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) linked Seraphine Lore and a Reddit discussion of the investigation.
+
+[Google’s source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) · [Four screenshots and the original evidence](/seraphine-gemini/#google-ai-cites-our-craisze-investigation)
+
 ### 7. SEO, search retrieval and AI
 
 [Search engine optimisation](https://en.wikipedia.org/wiki/Search_engine_optimization) increases discoverability, not factual accuracy. If pages repeating an unsupported interpretation become prominent, retrieval systems may surface those pages when users ask about the topic.

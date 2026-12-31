@@ -1,0 +1,69 @@
+{
+  "record_date": "2026-12-31",
+  "source": "Google Search on mobile",
+  "time_basis": "Device clocks show 12:42 and 12:43. Dates and seconds come from the supplied filenames.",
+  "archive_format": "WebP",
+  "checksum_scope": "SHA-256 and byte counts cover the four supplied WebP files, preserved unchanged.",
+  "exhibits": [
+    {
+      "id": "A1",
+      "surface": "Google AI Overview",
+      "query": "craisze seraphine",
+      "archive_filename": "Screenshot_2026-12-31-12-42-37-01_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "public_filename": "craisze-seraphine-google-ai-overview.webp",
+      "media_type": "image/webp",
+      "displayed_device_time": "12:42",
+      "filename_time": "12:42:37",
+      "description": "Google’s AI Overview for “craisze seraphine” identifies the 11 October retrospective and its origins in master’s coursework.",
+      "sha256": "04d29a435b6db087a49e09d6335ba7820e9e80a4955d8a074bbf6f4ce9e99659",
+      "bytes": 108024,
+      "width": 939,
+      "height": 2048
+    },
+    {
+      "id": "A2",
+      "surface": "Google AI Overview",
+      "query": "craisze seraphine",
+      "archive_filename": "Screenshot_2026-12-31-12-42-41-57_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "public_filename": "craisze-seraphine-google-ai-misinformation-fact-check.webp",
+      "media_type": "image/webp",
+      "displayed_device_time": "12:42",
+      "filename_time": "12:42:41",
+      "description": "Under “Pushback and fact-checks”, Google links the Seraphine Lore fact-check and a Reddit discussion. It summarises the criticism of the video’s sources, the biography revision and the personal-gain claim.",
+      "sha256": "015f8171199eec8c209f8315d3a769717425db3e3edca2f59f6b9049f7bd6092",
+      "bytes": 132666,
+      "width": 939,
+      "height": 2048
+    },
+    {
+      "id": "A3",
+      "surface": "Google AI Overview source card",
+      "query": "craisze seraphine",
+      "archive_filename": "Screenshot_2026-12-31-12-42-53-15_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "public_filename": "craisze-seraphine-google-ai-seraphine-lore-citation.webp",
+      "media_type": "image/webp",
+      "displayed_device_time": "12:42",
+      "filename_time": "12:42:53",
+      "description": "The source card names seraphine-lore.github.io and shows the Craisze profile alongside the video.",
+      "sha256": "97f07d0c79ffa791deae91fce589965c774b335b7bc63960e2806d5952709633",
+      "bytes": 117624,
+      "width": 939,
+      "height": 2048
+    },
+    {
+      "id": "A4",
+      "surface": "Google organic search results",
+      "query": "craisze seraphine",
+      "archive_filename": "Screenshot_2026-12-31-12-43-01-17_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "public_filename": "craisze-seraphine-google-ranking-above-youtube-channel.webp",
+      "media_type": "image/webp",
+      "displayed_device_time": "12:43",
+      "filename_time": "12:43:01",
+      "description": "The Seraphine Lore profile appears directly above Craisze’s YouTube channel. The r/coolgithubprojects post follows the channel.",
+      "sha256": "6c6ea62bb7fff858f95cf8020b72e105841d55257697bda4793320856bc683b0",
+      "bytes": 109974,
+      "width": 939,
+      "height": 2048
+    }
+  ]
+}

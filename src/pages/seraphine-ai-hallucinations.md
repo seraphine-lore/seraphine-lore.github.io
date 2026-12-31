@@ -60,6 +60,8 @@ On 6 December 2026 at 12:41 (displayed device time), the query **Seraphine lore 
 
 [Dated SEO capture record](/OSINT/seo/2026-12-06-google-search-correction.md).
 
+On 31 December 2026, [Google’s AI Overview for `craisze seraphine`](/seraphine-gemini/#google-ai-cites-our-craisze-investigation) linked Seraphine Lore under “Pushback and fact-checks”. It explained that the video confused revised wording with original lore and repeated a personal-gain claim that conflicted with Riot’s account.
+
 ## 7. Real players, real consequences
 
 The investigation documents accounts of [player harassment](/seraphine-player-harassment/) and [misogyny](/seraphine-misogyny/) surrounding a fictional character. Accurate sourcing matters when readers use generated answers to understand the controversy. The evidence of harassment and the evidence of AI errors should be evaluated separately; their existence does not establish a causal link in every individual incident.
