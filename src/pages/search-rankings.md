@@ -87,7 +87,18 @@ Five calendar days after v1.0.0, two mobile Google captures at 20:25 show the in
 
 The first result's snippet summarised Seraphine's empathy rather than the material omissions in TBSkyen's review. The second result already foregrounded the repeated misleading lore and his acknowledgement of slurs or violent insults. Both screenshots preserve the original Google presentation.
 
-[First screenshot](/OSINT/seo/2026-12-18-google-seraphine-tbskyen-ranking-1.png) · [Second screenshot](/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings-1-and-2.png) · [Capture provenance and SHA-256](/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings.md) · [Dedicated TBSkyen investigation](/seraphine-tbskyen/)
+<div class="tiktok-frames">
+<figure>
+  <a href="/OSINT/seo/2026-12-18-google-seraphine-tbskyen-ranking-1.png" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/2026-12-18-google-seraphine-tbskyen-ranking-1.png" alt="Google shows the January character review above the AI Overview for “seraphine tbskyen”." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,300px);height:auto" /></a>
+  <figcaption>18 December 2026 · “seraphine tbskyen” · The character review ranked first.</figcaption>
+</figure>
+<figure>
+  <a href="/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings-1-and-2.png" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings-1-and-2.png" alt="Google lists the character review first and the Part 1 investigation second for “tbskyen Seraphine”." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,300px);height:auto" /></a>
+  <figcaption>18 December 2026 · “tbskyen Seraphine” · Both articles appeared together.</figcaption>
+</figure>
+</div>
+
+[Capture provenance and SHA-256](/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings.md) · [Dedicated TBSkyen investigation](/seraphine-tbskyen/)
 
 ## 18 DECEMBER 2026 — #4 AND #5 FOR SERAPHINE LORE
 

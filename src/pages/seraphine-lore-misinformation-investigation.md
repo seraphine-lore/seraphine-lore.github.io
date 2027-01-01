@@ -806,6 +806,11 @@ One commenter calls Seraphine’s offer to let Skarner hear his people a taunt. 
 
 The [27 December 2026 screenshot](/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-tbskyen-seraphine-stage-reddit-discussion.webp) shows a score of 14 on the [Reddit thread](https://www.reddit.com/r/SeraphineMains/comments/jb5pmu/seraphines_stage_is_canonically_powered_by_the/). One commenter challenges the thumbnail’s “Eating our souls” line and points out that Seraphine had one Hextech crystal. Another writes, “This is the youtube clickbait shit I tend to avoid. I'm really disappointed.”
 
+<figure class="reddit-thread-preview">
+  <a href="/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-tbskyen-seraphine-stage-reddit-discussion.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-tbskyen-seraphine-stage-reddit-discussion.webp" alt="SeraphineMains comments question the thumbnail and discuss the single Hextech crystal." width="1080" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,300px);height:auto" /></a>
+  <figcaption>27 December 2026 · The Reddit discussion displayed a score of 14.</figcaption>
+</figure>
+
 [Full discussion screenshot](/OSINT/reddit/seraphinemains/jb5pmu/2026-12-27-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent.webp) · [Individual video cross-examination](/tbskyen-seraphines-stage-is-canonically-powered-by-the-souls-of-the-innocent/).
 
 #### T B Skyen — 14 October 2020: ok but now let's try to be CONSTRUCTIVE about seraphine

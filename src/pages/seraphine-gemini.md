@@ -636,11 +636,25 @@ At 12:41, the search query **“Seraphine lore Skarner”** returned this Google
 
 > Yes—the training data and web search results used to generate my first answer reflected that exact secondary narrative.
 
-[Original acknowledgement](/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-04.webp)
+<figure>
+  <a href="/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-04.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-04.webp" alt="Google AI Mode attributes its first answer to secondary accounts of Seraphine and Skarner." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,300px);height:auto" /></a>
+  <figcaption>12 December 2026 · Google AI Mode’s acknowledgement.</figcaption>
+</figure>
 
 Google subsequently acknowledged that Seraphine HEARD the Brackern’s SONG, SANG their ELEGY and acted out of empathy. She helped Skarner’s people by giving voice to their suffering.
 
-[Original corrected answer](/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-05.webp) · [Google feedback receipt](/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-10.webp) · [Riot’s original publications](/primary-source-archive/)
+<div class="tiktok-frames">
+<figure>
+  <a href="/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-05.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-05.webp" alt="The revised response discusses Seraphine’s empathy and the Brackern’s elegy." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,300px);height:auto" /></a>
+  <figcaption>The corrected answer to “seraphine and skarner friends”.</figcaption>
+</figure>
+<figure>
+  <a href="/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-10.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-10.webp" alt="Google displays “Thanks for letting us know” above the revised answer." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,300px);height:auto" /></a>
+  <figcaption>Google’s feedback receipt.</figcaption>
+</figure>
+</div>
+
+[Riot’s original publications](/primary-source-archive/)
 
 ### Original conversation references
 

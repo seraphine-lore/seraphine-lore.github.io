@@ -6,7 +6,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from sitemaps import generate, xml_urls, ORIGIN, NS
+from sitemaps import generate, xml_urls, ORIGIN, NS, IMAGE_NS
 
 
 class SitemapTests(unittest.TestCase):
@@ -105,6 +105,34 @@ class SitemapTests(unittest.TestCase):
         self.pages["https://example.org/"] = "test"
         self.fixture([home])
         with self.assertRaisesRegex(ValueError, "Invalid canonical sitemap URL"):
+            generate(self.dist)
+
+    def test_image_sitemap_only_includes_embedded_evidence_on_indexable_pages(self):
+        asset = self.dist / "OSINT" / "test.webp"
+        asset.parent.mkdir()
+        asset.write_bytes(b"example")
+        home = self.page("/")
+        excluded = self.page("/hidden/", '<meta name="robots" content="noindex">')
+        self.fixture([home, excluded])
+        for file in (self.dist / "index.html", self.dist / "hidden/index.html"):
+            file.write_text(file.read_text().replace("Content", (
+                '<img src="/OSINT/test.webp" alt="Example">'
+                '<img src="/OSINT/test.webp?x=1" alt="Duplicate">'
+                '<img src="/OSINT/icon.png" alt="">'
+                '<img src="https://example.org/OSINT/offsite.png" alt="External">'
+                '<a href="/OSINT/linked.png">Link</a>')))
+        generate(self.dist)
+        sitemap = self.dist / "sitemap-images.xml"
+        self.assertEqual(xml_urls(sitemap), [home])
+        locations = ET.parse(sitemap).findall(f".//{{{IMAGE_NS}}}image/{{{IMAGE_NS}}}loc")
+        self.assertEqual([loc.text for loc in locations], [ORIGIN + "/OSINT/test.webp"])
+
+    def test_missing_image_fails_build(self):
+        home = self.page("/")
+        self.fixture([home])
+        page = self.dist / "index.html"
+        page.write_text(page.read_text().replace("Content", '<img src="/OSINT/missing.webp" alt="Missing">'))
+        with self.assertRaisesRegex(ValueError, "Missing evidence image"):
             generate(self.dist)
 
     def test_refuses_overwrite(self):

@@ -150,7 +150,10 @@ function redditExhibits(video) {
   ).join('\n\n');
 }
 function creatorEvidence(prefix, video) {
-  const evidence = extract(prefix);
+  // The dedicated Reddit gallery already contains the full discussion.
+  const evidence = redditExhibits(video)
+    ? extract(prefix).replace(/<figure class="reddit-thread-preview">[\s\S]*?<\/figure>\n\n/, '')
+    : extract(prefix);
   if (video?.slug === 'skooch-my-final-thoughts-on-seraphine') {
     return evidence.replace(/^\*\*Champion theme — transcript-confirmed omission:\*\* [^\n]+\n\n/, '');
   }
