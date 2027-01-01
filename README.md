@@ -718,6 +718,8 @@ On 22 October 2026, [Ares (@deicideares)](https://seraphine-lore.github.io/deici
 
 The original narrative connection between Skarner and Seraphine was established through Riot's publications and their shared narrative writer, Rayla Heide.
 
+The [29 October Champion Insights correction](https://seraphine-lore.github.io/seraphine-deicideares/#x-champion-insights-correction) showed **67 views and one reply**. The original post showed **~263,300 views**, approximately **3,930 times** as many.
+
 **~14,000 likes for a factually false claim. Only ~31 views for the 29 October 2026 reply offering FIVE primary sources.**
 
 **ARGUMENTUM AD POPULUM — treating popularity as proof of truth. SIX YEARS LATER.**
@@ -731,6 +733,8 @@ Ares responded with a personal insult instead of engaging with the facts the inv
 On 31 December 2026, SkarnerDreamSONG asked [SEVEN questions under Deicide Ares’s TikTok recap](https://seraphine-lore.github.io/seraphine-deicideares/#seven-questions-tiktok). The comment challenged Ares to quote the original lore and asked whether he would delete his 22 October tweet. [Screenshots from 21:11 and 21:12 & SHA-256 checksums](public/OSINT/seo/2026-12-31-deicideares-tiktok-questions.md)
 
 On YouTube, @RundasRework posted [the same SEVEN questions under *League of Legends Xin game*](https://seraphine-lore.github.io/seraphine-deicideares/#seven-questions-youtube). [Original YouTube screenshot, video URL & SHA-256 checksum](public/OSINT/seo/2026-12-31-deicideares-youtube-questions.md)
+
+On 1 January 2027, [X confirmed receipt of a Community Note request](https://seraphine-lore.github.io/seraphine-deicideares/#x-community-note-request) citing the 67-view correction. [Full submission, screenshots and checksums](public/OSINT/seo/2027-01-01-deicideares-x-community-note-request.md)
 
 ## COMMUNITY PROPAGANDA AND MISINFORMATION — OCTOBER 2020
 

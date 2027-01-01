@@ -61,6 +61,29 @@ These statements establish a shared appreciation of Skarner as a champion and @d
 
 *Source: public thread capture, 1000297230.webp. The [original October chronology](/october-2026-source-provenance/#recorded-visibility) preserves the corresponding engagement record.*
 
+<span id="x-champion-insights-correction"></span>
+
+## 29 October 2026 — Champion Insights correction
+
+At **15:05**, <a href="https://x.com/RundasRework/status/2115822376042528946" rel="nofollow">@RundasRework replied on X</a> with a screenshot of Riot’s [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/). The reply quoted Seraphine offering to let Skarner HEAR his people’s SONG. In the attached passage, Daniel Couts identifies Seraphine as the first person able to HEAR the Brackern in the crystals.
+
+The 5 December capture of the original post showed **~263,300 views**. That is **~3,930 times** the **67 views** displayed on the correction on 1 January. The separate offer of FIVE sources drew 31 views. The boosted investigation link showed 133 views when promotion was paused.
+
+<figure>
+  <a href="/OSINT/seo/2026-10-29-x-deicideares-champion-insights-correction-01.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/2026-10-29-x-deicideares-champion-insights-correction-01.webp" alt="@RundasRework quotes Seraphine’s offer to let Skarner hear his people’s song and attaches Riot’s Champion Insights." width="939" height="2048" loading="lazy" decoding="async" /></a>
+  <figcaption>1 of 3 · The reply questions the delivery of Seraphine’s voice line to Skarner.</figcaption>
+</figure>
+
+<figure>
+  <a href="/OSINT/seo/2026-10-29-x-deicideares-champion-insights-correction-02.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/2026-10-29-x-deicideares-champion-insights-correction-02.webp" alt="Riot’s Sing Your Soul’s Song section shows Rayla Heide discussing empathy and the original concept artwork." width="939" height="2048" loading="lazy" decoding="async" /></a>
+  <figcaption>2 of 3 · Rayla Heide explains how Seraphine experiences other people’s emotions as music.</figcaption>
+</figure>
+
+<figure>
+  <a href="/OSINT/seo/2026-10-29-x-deicideares-champion-insights-correction-03.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/2026-10-29-x-deicideares-champion-insights-correction-03.webp" alt="Daniel Couts discusses the Brackern’s SONG. X displays 3:05 PM, 29 October 2026, 67 views and one reply." width="939" height="2048" loading="lazy" decoding="async" /></a>
+  <figcaption>3 of 3 · “Song is important to the brackern” is highlighted. X displays 67 views and one reply, with no counts beside the like or repost icons.</figcaption>
+</figure>
+
 ## 29 October 2026 — historical source access
 
 The investigator wrote:
@@ -151,6 +174,7 @@ The [main investigation](/seraphine-lore-misinformation-investigation/) records 
 | 22 Oct — Skarner support | Ares (@deicideares) | ~19,300 | ~1,400 |
 | 22 Oct — preferred tank | Ares (@deicideares) | ~17,000 | 741 |
 | 23 Oct — Skarner reply | Investigator | 467 | 5 |
+| [29 Oct — Champion Insights correction](#x-champion-insights-correction) | @RundasRework | 67 | Not displayed |
 | 29 Oct — informed opinion / evidence request | Investigator | 46 | Not displayed |
 | 29 Oct — historical access | Ares (@deicideares) | 50 | 1 in detail capture |
 | 29 Oct — FIVE-source offer | Investigator | 31 | Not displayed |
@@ -286,6 +310,19 @@ Under DeicideAres’s *League of Legends Xin game*, **@RundasRework** posted the
 
 [YouTube video ID, source URL & SHA-256 checksum](/OSINT/seo/2026-12-31-deicideares-youtube-questions.md)
 
+<span id="x-community-note-request"></span>
+
+## 1 January 2027 — X Community Note request
+
+**REQUEST SUBMITTED** · The investigator requested a Community Note on the 22 October post, citing the [29 October correction](#x-champion-insights-correction) and the [comparison of Skarner’s DreamSONG with Seraphine’s original lore](/seraphine-helped-brackern-skarner/).
+
+<figure>
+  <a href="/OSINT/seo/2027-01-01-x-deicideares-community-note-request-submitted.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/2027-01-01-x-deicideares-community-note-request-submitted.webp" alt="X confirms a Community Note request for DeicideAres’s 22 October 2026 post." width="939" height="2048" loading="lazy" decoding="async" /></a>
+  <figcaption>1 January 2027, 16:56 · “Thank you! Your request was sent”</figcaption>
+</figure>
+
+[Full request as supplied by the investigator, both X links and four screenshot checksums](/OSINT/seo/2027-01-01-deicideares-x-community-note-request.md)
+
 ## Source records and related examinations
 
 - [October 2026 — source provenance, original narrative and engagement chronology](/october-2026-source-provenance/)
@@ -296,4 +333,4 @@ Under DeicideAres’s *League of Legends Xin game*, **@RundasRework** posted the
 - [TBSkyen](/seraphine-tbskyen/) · [Necrit](/seraphine-necrit/) · [Skooch](/seraphine-skooch/) · [NickyBoi](/seraphine-nickyboi/) · [ProGuides](/seraphine-proguides/) · [Craisze](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/)
 - [Six years of misinformation](/seraphine-lore-misinformation-six-years-later/) · [YouTube evidence register](/seraphine-youtube/) · [Full investigation](/seraphine-lore-misinformation-investigation/)
 
-*Article updated 31 December 2026.*
+*Article updated 1 January 2027.*

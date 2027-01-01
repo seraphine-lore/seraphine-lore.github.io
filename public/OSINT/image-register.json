@@ -720,6 +720,58 @@
       "bytes": 133014,
       "width": 1755,
       "height": 1215
+    },
+    {
+      "path": "public/OSINT/seo/2027-01-01-x-deicideares-community-note-request-submitted.webp",
+      "originalFilename": "82311.webp",
+      "originalFormat": "WebP",
+      "source": "X",
+      "sourceUrl": "https://x.com/deicideares/status/2113284073640845328",
+      "displayedTime": "2027-01-01 16:56",
+      "sha256": "d1bb4471f066462492bdbd87e25bf4f546cd14521459beb6d069f8d0dd84f701",
+      "sourceSha256": "d1bb4471f066462492bdbd87e25bf4f546cd14521459beb6d069f8d0dd84f701",
+      "bytes": 62692,
+      "width": 939,
+      "height": 2048
+    },
+    {
+      "path": "public/OSINT/seo/2026-10-29-x-deicideares-champion-insights-correction-01.webp",
+      "originalFilename": "Screenshot_2027-01-01-17-01-15-86_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "originalFormat": "WebP",
+      "source": "X",
+      "sourceUrl": "https://x.com/RundasRework/status/2115822376042528946",
+      "displayedTime": "2027-01-01 17:01",
+      "sha256": "d3a8cfd7a69b57098778861624f9592ea6a7d1c65041fee6e9747d1483cca903",
+      "sourceSha256": "d3a8cfd7a69b57098778861624f9592ea6a7d1c65041fee6e9747d1483cca903",
+      "bytes": 108274,
+      "width": 939,
+      "height": 2048
+    },
+    {
+      "path": "public/OSINT/seo/2026-10-29-x-deicideares-champion-insights-correction-02.webp",
+      "originalFilename": "Screenshot_2027-01-01-17-01-18-71_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "originalFormat": "WebP",
+      "source": "X",
+      "sourceUrl": "https://x.com/RundasRework/status/2115822376042528946",
+      "displayedTime": "2027-01-01 17:01",
+      "sha256": "2cf16eaf58cda648866bd6b089cb5d2348a851fcf5a0b9f532e6cc8a94ca65a9",
+      "sourceSha256": "2cf16eaf58cda648866bd6b089cb5d2348a851fcf5a0b9f532e6cc8a94ca65a9",
+      "bytes": 130928,
+      "width": 939,
+      "height": 2048
+    },
+    {
+      "path": "public/OSINT/seo/2026-10-29-x-deicideares-champion-insights-correction-03.webp",
+      "originalFilename": "Screenshot_2027-01-01-17-01-25-67_e4424258c8b8649f6e67d283a50a2cbc.webp",
+      "originalFormat": "WebP",
+      "source": "X",
+      "sourceUrl": "https://x.com/RundasRework/status/2115822376042528946",
+      "displayedTime": "2027-01-01 17:01",
+      "sha256": "c711d15f472a3b9dfbd2facfe4d77895c0cae7612864ecb06278c2134138f62b",
+      "sourceSha256": "c711d15f472a3b9dfbd2facfe4d77895c0cae7612864ecb06278c2134138f62b",
+      "bytes": 75862,
+      "width": 939,
+      "height": 2048
     }
   ]
 }

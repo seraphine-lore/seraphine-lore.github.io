@@ -20,6 +20,7 @@ Ares (@deicideares) covers League of Legends esports and gameplay. On 22 October
 | Public commentary or correction | Recorded engagement | Source finding | Audience influence |
 | --- | --- | --- | --- |
 | [22 October — old-lore claim](/seraphine-deicideares/) | ~263,300 views; ~14,000 likes; 545 reposts; 87 replies; 866 bookmarks | No primary-source explanation supplied in the post | Wide circulation of an unsupported lore conclusion |
+| [29 October — Champion Insights correction](/seraphine-deicideares/#x-champion-insights-correction) | 67 views, one reply | Riot’s account of Seraphine hearing the Brackern | The original post displayed ~3,930 times as many views |
 | [29 October — five-source offer](/seraphine-deicideares/) | ~31 views | Surviving original material offered | Vastly lower visibility for primary-source evidence |
 | [30 October — deferred repost](/seraphine-deicideares/) | ~39 views; 1 like | Request to share the corrective image deferred | No equivalent public correction in the recorded exchange |
 | [4 December — investigation-link post](/OSINT/seo/2026-12-04-x-correction-boost-paused.md) | ~133 views; 1 like; boost paused | Separate corrective post | Recorded disparity in the visibility of the evidence |
@@ -46,10 +47,12 @@ On 31 December, SkarnerDreamSONG asked [SEVEN questions under Ares’s TikTok re
 
 On YouTube, **@RundasRework** posted [the same SEVEN questions under *League of Legends Xin game*](/seraphine-deicideares/#seven-questions-youtube). [Original screenshot & checksum](/OSINT/seo/2026-12-31-deicideares-youtube-questions.md)
 
+On 1 January 2027, X [confirmed receipt of a Community Note request](/seraphine-deicideares/#x-community-note-request) citing the 29 October correction.
+
 ## Player harassment & testimony
 
 The wider controversy is documented in the [player harassment register](/seraphine-player-harassment/), [community MISOGYNY evidence](/seraphine-misogyny/) and [MINORS safeguarding analysis](/seraphine-child-safeguarding/).
 
 **[Full Ares (@deicideares) cross-examination](/seraphine-deicideares/)** · [Complete video register](/seraphine-youtube/) · [Original Riot sources](/seraphine-original-lore/) · [Six biography revisions](/seraphine-lore-changes/) · [Investigation methodology](/investigation-methodology/)
 
-*Article updated 31 December 2026.*
+*Article updated 1 January 2027.*
