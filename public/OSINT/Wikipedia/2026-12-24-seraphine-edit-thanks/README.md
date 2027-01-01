@@ -8,10 +8,10 @@ Two Wikipedia editors thanked me for [the corrections I made on 24 December 2026
 
 ## 24 December 2026 at 21:09
 
-![Wikipedia thank-you notification for the Seraphine edit, 24 December 2026 at 21:09](seraphine-wikipedia-edit-thanks-2026-12-24-2109.webp)
+![Wikipedia thank-you notification for the Seraphine edit, 24 December 2026 at 21:09](2026-12-24-wikipedia-seraphine-edit-thanks-2109.webp)
 
 ## 27 December 2026 at 10:19
 
-![Wikipedia thank-you notification for the Seraphine edit, 27 December 2026 at 10:19](seraphine-wikipedia-edit-thanks-2026-12-27-1019.webp)
+![Wikipedia thank-you notification for the Seraphine edit, 27 December 2026 at 10:19](2026-12-27-wikipedia-seraphine-edit-thanks-1019.webp)
 
 [Photograph details and SHA-256 checksums](manifest.json) · [Follow-up edit to the voice credits at 21:08 UTC](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&oldid=1393178742)

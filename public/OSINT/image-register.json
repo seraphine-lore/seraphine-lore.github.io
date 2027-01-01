@@ -2,101 +2,101 @@
   "description": "Image file mappings preserved from the research evidence register. Original filenames are included where recorded. This manifest registers paths, not binary availability.",
   "files": [
     {
-      "path": "public/OSINT/reddit-shadowban/initial-shadowban-discussion-high-cqs.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-initial-shadowban-discussion-high-cqs.png",
       "originalFilename": "1000293696.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/community-profile-inspection.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-community-profile-inspection.png",
       "originalFilename": "1000293697.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/incident-resolved-root-cause-undetermined.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-incident-resolved-root-cause-undetermined.png",
       "originalFilename": "1000293698.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/account-ban-notice-22-november.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-account-ban-notice-22-november.png",
       "originalFilename": "1000293699.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/contributor-history-and-support-tickets.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-contributor-history-and-support-tickets.png",
       "originalFilename": "1000293700.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/happened-again-within-a-few-days.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-happened-again-within-a-few-days.png",
       "originalFilename": "1000294389.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
       "originalFilename": "1000294390.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
       "originalFilename": "1000294391.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/you-dont-even-know-him-lux.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-you-dont-even-know-him-lux.png",
       "originalFilename": "1000294392.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/you-dont-even-know-him-leagueofmemes.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-you-dont-even-know-him-leagueofmemes.png",
       "originalFilename": "1000294393.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/happy-birthday-seraphine-interesting-implication-people-missed.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-happy-birthday-seraphine-interesting-implication-people-missed.png",
       "originalFilename": "1000294394.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/sg-sera-has-a-skarner-plushie.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-sg-sera-has-a-skarner-plushie.png",
       "originalFilename": "1000294395.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/just-unsubbed-from-leagueofmemes.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-just-unsubbed-from-leagueofmemes.png",
       "originalFilename": "1000294396.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/hopefully-her-goofiness-is-preserved.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-hopefully-her-goofiness-is-preserved.png",
       "originalFilename": "1000294397.png"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/building-community-top-commenter-achievements.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-30-reddit-building-community-top-commenter-achievements.png",
       "originalFilename": "1000294399.png"
     },
     {
-      "path": "public/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png",
+      "path": "public/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png",
       "originalFilename": "1000294381.png"
     },
     {
-      "path": "public/OSINT/YouTube/images/01-correction-list-introduction.png"
+      "path": "public/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-introduction-01.png"
     },
     {
-      "path": "public/OSINT/YouTube/images/02-correction-list-canonical-history.png"
+      "path": "public/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-canonical-history-02.png"
     },
     {
-      "path": "public/OSINT/YouTube/images/03-correction-list-likeness-chronology.png"
+      "path": "public/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-likeness-chronology-03.png"
     },
     {
-      "path": "public/OSINT/YouTube/images/04-correction-list-ending.png"
+      "path": "public/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-ending-04.png"
     },
     {
-      "path": "public/OSINT/YouTube/images/05-correction-list-ending-newest.png"
+      "path": "public/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-ending-newest-05.png"
     },
     {
-      "path": "public/OSINT/YouTube/images/06-comment-visibility-incident.png"
+      "path": "public/OSINT/YouTube/images/2026-11-30-youtube-craisze-comment-visibility-incident-06.png"
     },
     {
-      "path": "public/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png",
+      "path": "public/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png",
       "originalFilename": "1000293780.png"
     },
     {
-      "path": "public/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png",
+      "path": "public/OSINT/YouTube/images/2021-06-18-youtube-tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png",
       "originalFilename": "1000294167.png"
     },
     {
-      "path": "public/OSINT/LLM/claude-seraphine-youtube-video-contamination.png",
+      "path": "public/OSINT/LLM/2026-11-29-claude-seraphine-youtube-video-contamination.png",
       "originalFilename": "1000293688.png"
     },
     {
-      "path": "public/OSINT/misogyny-player-abuse/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png",
+      "path": "public/OSINT/misogyny-player-abuse/2026-12-18-reddit-as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png",
       "originalFilename": "1000294567.png"
     },
     {
@@ -160,7 +160,7 @@
       "originalFilename": "1000295145.png"
     },
     {
-      "path": "public/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png",
+      "path": "public/OSINT/community-culture/2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png",
       "originalFilename": "1000295385.png"
     },
     {
@@ -169,7 +169,7 @@
       "publicationStatus": "not in public archive"
     },
     {
-      "path": "public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg",
+      "path": "public/OSINT/community-culture/2026-12-02-instagram-it-that-sings-engagement.jpeg",
       "originalFilename": "2026-it-that-sings-instagram-engagement.png.jpeg"
     },
     {
@@ -256,84 +256,84 @@
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp",
+      "path": "public/OSINT/seo/2026-12-26-x-deicideares-reply-and-block.webp",
       "originalFilename": "1000441052.webp",
       "sha256": "3545c3f1c0c8f22bfe11e5bf89838d7d88cb321eeefd88305f52cb946dc42c9a",
       "sourceSha256": "3545c3f1c0c8f22bfe11e5bf89838d7d88cb321eeefd88305f52cb946dc42c9a",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp",
+      "path": "public/OSINT/seo/2026-12-26-x-deicideares-quote-post.webp",
       "originalFilename": "1000441000.webp",
       "sha256": "9f46bd52db55c0d65f71bd0ae1b32399e77881130233a485bdb5efb652deb892",
       "sourceSha256": "9f46bd52db55c0d65f71bd0ae1b32399e77881130233a485bdb5efb652deb892",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp",
+      "path": "public/OSINT/seo/2026-12-26-tiktok-deicideares-gameplay.webp",
       "originalFilename": "1000441063.webp",
       "sha256": "3879dffd31ef878b4d273550764a401c3d35429bda6a9ef384064282d156b58e",
       "sourceSha256": "3879dffd31ef878b4d273550764a401c3d35429bda6a9ef384064282d156b58e",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp",
+      "path": "public/OSINT/seo/2026-12-26-tiktok-deicideares-comment.webp",
       "originalFilename": "1000441064.webp",
       "sha256": "22bb76748507c516704372e79e68280dbb967940857d58c605b0d550d0263073",
       "sourceSha256": "22bb76748507c516704372e79e68280dbb967940857d58c605b0d550d0263073",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp",
+      "path": "public/OSINT/seo/2026-12-26-tiktok-deicideares-account-not-found.webp",
       "originalFilename": "1000441172.webp",
       "sha256": "89b12aad776551a4aa462379629b6365576f6a5fffbe607f662b7b9c8ed32215",
       "sourceSha256": "89b12aad776551a4aa462379629b6365576f6a5fffbe607f662b7b9c8ed32215",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/Wikipedia/2026-12-24-seraphine-edit-thanks/seraphine-wikipedia-edit-thanks-2026-12-24-2109.webp",
+      "path": "public/OSINT/Wikipedia/2026-12-24-seraphine-edit-thanks/2026-12-24-wikipedia-seraphine-edit-thanks-2109.webp",
       "originalFilename": "1000441229.jpg",
       "sha256": "57afc15fc0cccd35a06abc4d41eb8a223fa2df8a949cdf852fb21282798a7822",
       "sourceSha256": "57afc15fc0cccd35a06abc4d41eb8a223fa2df8a949cdf852fb21282798a7822",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/Wikipedia/2026-12-24-seraphine-edit-thanks/seraphine-wikipedia-edit-thanks-2026-12-27-1019.webp",
+      "path": "public/OSINT/Wikipedia/2026-12-24-seraphine-edit-thanks/2026-12-27-wikipedia-seraphine-edit-thanks-1019.webp",
       "originalFilename": "1000441228.jpg",
       "sha256": "eccebdccbb37de2b57036422a3266aa256c0a1f52951d9ff4bd4311eda7386eb",
       "sourceSha256": "eccebdccbb37de2b57036422a3266aa256c0a1f52951d9ff4bd4311eda7386eb",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-personal-insult-and-block.webp",
+      "path": "public/OSINT/patreon/tbskyen/2026-11-04/2026-11-04-patreon-tbskyen-personal-insult-and-block.webp",
       "originalFilename": "image(5).webp",
       "sha256": "a8c841aa084cc8e6f49e87bc16e63de5a8d189c819f6925a438d6f71663a35fb",
       "sourceSha256": "a8c841aa084cc8e6f49e87bc16e63de5a8d189c819f6925a438d6f71663a35fb",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp",
+      "path": "public/OSINT/patreon/tbskyen/2026-11-04/2026-11-04-patreon-tbskyen-message-timestamp.webp",
       "originalFilename": "1000441227.webp",
       "sha256": "8339a9beb98093ebe6cfa49eb5f08e6d8c8db06b5fc111c83a36727f1f098318",
       "sourceSha256": "8339a9beb98093ebe6cfa49eb5f08e6d8c8db06b5fc111c83a36727f1f098318",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-controversy-revision.webp",
+      "path": "public/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-controversy-revision.webp",
       "originalFilename": "screencapture-youtube-fandom-wiki-T-B-Skyen-2026-12-27-11_22_48.webp",
       "sha256": "af91ed287d0ddb9b69e854f2b34286f39869ecb04ccd5ac61bec3e8a951e11ea",
       "sourceSha256": "af91ed287d0ddb9b69e854f2b34286f39869ecb04ccd5ac61bec3e8a951e11ea",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-article-and-comments.webp",
+      "path": "public/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-article-and-comments.webp",
       "originalFilename": "screencapture-youtube-fandom-wiki-T-B-Skyen-2026-12-27-11_39_58.webp",
       "sha256": "bde79462185b66f76fc025c8f0ccdfd5ab53aa3311c72f06c031007678d03a95",
       "sourceSha256": "bde79462185b66f76fc025c8f0ccdfd5ab53aa3311c72f06c031007678d03a95",
       "publicationStatus": "Published supplied WebP attachment without alteration"
     },
     {
-      "path": "public/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-twitter-blocking-comments.webp",
+      "path": "public/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-twitter-blocking-comments.webp",
       "originalFilename": "Screenshot 2026-12-27 115121.webp",
       "sha256": "bef072623aea0d3a95ce83aadf842925d63ca046f421c10152db2c2a5b287be0",
       "sourceSha256": "bef072623aea0d3a95ce83aadf842925d63ca046f421c10152db2c2a5b287be0",
@@ -350,7 +350,7 @@
       "publicationStatus": "Supplied WebP preserved without alteration"
     },
     {
-      "path": "public/OSINT/YouTube/images/tbskyen-seraphine-stage-stop-eating-our-souls.webp",
+      "path": "public/OSINT/YouTube/images/2020-10-13-youtube-tbskyen-seraphine-stage-stop-eating-our-souls.webp",
       "originalFilename": "hq720.webp",
       "sha256": "3751cc87166efdaefa70ba222163b2dd3f31c09138fc07f792c1330244755efa",
       "sourceSha256": "3751cc87166efdaefa70ba222163b2dd3f31c09138fc07f792c1330244755efa",
@@ -382,7 +382,7 @@
       "publicationStatus": "Supplied WebP preserved without alteration"
     },
     {
-      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp",
+      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-career-claim-01.webp",
       "originalFilename": "1000441432.png",
       "originalFormat": "PNG",
       "archiveFilename": "1000441432.webp",
@@ -395,7 +395,7 @@
       "publicationStatus": "Original PNG. Archived WebP copy preserved as received. SHA-256 covers the archived copy."
     },
     {
-      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp",
+      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-empathy-elegy-clan-ferros-02.webp",
       "originalFilename": "1000441433.png",
       "originalFormat": "PNG",
       "archiveFilename": "1000441433.webp",
@@ -408,7 +408,7 @@
       "publicationStatus": "Original PNG. Archived WebP copy preserved as received. SHA-256 covers the archived copy."
     },
     {
-      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-investigation-source.webp",
+      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-investigation-source-03.webp",
       "originalFilename": "1000441434.png",
       "originalFormat": "PNG",
       "archiveFilename": "1000441434.webp",
@@ -421,7 +421,7 @@
       "publicationStatus": "Original PNG. Archived WebP copy preserved as received. SHA-256 covers the archived copy."
     },
     {
-      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-video-results.webp",
+      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-video-results-01.webp",
       "originalFilename": "1000441446.png",
       "originalFormat": "PNG",
       "archiveFilename": "1000441446.webp",
@@ -434,7 +434,7 @@
       "publicationStatus": "Original PNG. Archived WebP copy preserved as received. SHA-256 covers the archived copy."
     },
     {
-      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-investigation-links.webp",
+      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-investigation-links-02.webp",
       "originalFilename": "1000441447.png",
       "originalFormat": "PNG",
       "archiveFilename": "1000441447.webp",
@@ -447,7 +447,7 @@
       "publicationStatus": "Original PNG. Archived WebP copy preserved as received. SHA-256 covers the archived copy."
     },
     {
-      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-hextech.webp",
+      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-brackern-hextech-03.webp",
       "originalFilename": "1000441448.png",
       "originalFormat": "PNG",
       "archiveFilename": "1000441448.webp",
@@ -460,7 +460,7 @@
       "publicationStatus": "Original PNG. Archived WebP copy preserved as received. SHA-256 covers the archived copy."
     },
     {
-      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-omitted-developer-notes.webp",
+      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-omitted-developer-notes-04.webp",
       "originalFilename": "1000441449.png",
       "originalFormat": "PNG",
       "archiveFilename": "1000441449.webp",
@@ -473,7 +473,7 @@
       "publicationStatus": "Original PNG. Archived WebP copy preserved as received. SHA-256 covers the archived copy."
     },
     {
-      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-song-source.webp",
+      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-brackern-song-source-05.webp",
       "originalFilename": "1000441450.png",
       "originalFormat": "PNG",
       "archiveFilename": "1000441450.webp",
@@ -486,7 +486,7 @@
       "publicationStatus": "Original PNG. Archived WebP copy preserved as received. SHA-256 covers the archived copy."
     },
     {
-      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/tbskyen-seraphine-google-ai-overview-voice-credits.webp",
+      "path": "public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-tbskyen-seraphine-ai-overview-voice-credits.webp",
       "originalFilename": "1000441424.png",
       "originalFormat": "PNG",
       "archiveFilename": "1000441424.webp",
@@ -510,7 +510,7 @@
       "publicationStatus": "Supplied WebP preserved without alteration"
     },
     {
-      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-overview-first-result.webp",
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-overview-first-result-01.webp",
       "originalFilename": "Screenshot_2026-12-31-00-11-52-80_e4424258c8b8649f6e67d283a50a2cbc.webp",
       "originalFormat": "WebP",
       "archiveFilename": "Screenshot_2026-12-31-00-11-52-80_e4424258c8b8649f6e67d283a50a2cbc.webp",
@@ -523,7 +523,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-marketing-lore-brackern.webp",
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-marketing-lore-brackern-02.webp",
       "originalFilename": "Screenshot_2026-12-31-00-11-56-21_e4424258c8b8649f6e67d283a50a2cbc.webp",
       "originalFormat": "WebP",
       "archiveFilename": "Screenshot_2026-12-31-00-11-56-21_e4424258c8b8649f6e67d283a50a2cbc.webp",
@@ -536,7 +536,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-omissions-two-citations.webp",
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-omissions-two-citations-03.webp",
       "originalFilename": "Screenshot_2026-12-31-00-12-00-23_e4424258c8b8649f6e67d283a50a2cbc.webp",
       "originalFormat": "WebP",
       "archiveFilename": "Screenshot_2026-12-31-00-12-00-23_e4424258c8b8649f6e67d283a50a2cbc.webp",
@@ -549,7 +549,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-player-harassment.webp",
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-player-harassment-04.webp",
       "originalFilename": "Screenshot_2026-12-31-00-12-05-77_e4424258c8b8649f6e67d283a50a2cbc.webp",
       "originalFormat": "WebP",
       "archiveFilename": "Screenshot_2026-12-31-00-12-05-77_e4424258c8b8649f6e67d283a50a2cbc.webp",
@@ -562,7 +562,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp",
+      "path": "public/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-card-first-organic-result-05.webp",
       "originalFilename": "Screenshot_2026-12-31-00-12-12-80_e4424258c8b8649f6e67d283a50a2cbc.webp",
       "originalFormat": "WebP",
       "archiveFilename": "Screenshot_2026-12-31-00-12-12-80_e4424258c8b8649f6e67d283a50a2cbc.webp",
@@ -575,7 +575,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-overview.webp",
+      "path": "public/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-overview-01.webp",
       "originalFilename": "Screenshot_2026-12-31-12-42-37-01_e4424258c8b8649f6e67d283a50a2cbc.webp",
       "originalFormat": "WebP",
       "archiveFilename": "Screenshot_2026-12-31-12-42-37-01_e4424258c8b8649f6e67d283a50a2cbc.webp",
@@ -588,7 +588,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp",
+      "path": "public/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp",
       "originalFilename": "Screenshot_2026-12-31-12-42-41-57_e4424258c8b8649f6e67d283a50a2cbc.webp",
       "originalFormat": "WebP",
       "archiveFilename": "Screenshot_2026-12-31-12-42-41-57_e4424258c8b8649f6e67d283a50a2cbc.webp",
@@ -601,7 +601,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp",
+      "path": "public/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp",
       "originalFilename": "Screenshot_2026-12-31-12-42-53-15_e4424258c8b8649f6e67d283a50a2cbc.webp",
       "originalFormat": "WebP",
       "archiveFilename": "Screenshot_2026-12-31-12-42-53-15_e4424258c8b8649f6e67d283a50a2cbc.webp",
@@ -614,7 +614,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp",
+      "path": "public/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ranking-above-youtube-channel-04.webp",
       "originalFilename": "Screenshot_2026-12-31-12-43-01-17_e4424258c8b8649f6e67d283a50a2cbc.webp",
       "originalFormat": "WebP",
       "archiveFilename": "Screenshot_2026-12-31-12-43-01-17_e4424258c8b8649f6e67d283a50a2cbc.webp",
@@ -627,7 +627,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp",
+      "path": "public/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp",
       "originalFilename": "seraphine-decide-ares-page-1-result-1(1).webp",
       "originalFormat": "WebP",
       "archiveFilename": "seraphine-decide-ares-page-1-result-1(1).webp",
@@ -640,7 +640,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp",
+      "path": "public/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp",
       "originalFilename": "seraphine-decide-ares-page-1-result-2(1).webp",
       "originalFormat": "WebP",
       "archiveFilename": "seraphine-decide-ares-page-1-result-2(1).webp",
@@ -653,7 +653,7 @@
       "publicationStatus": "Supplied WebP preserved unchanged."
     },
     {
-      "path": "public/OSINT/nickyboi/death-threats/reddit-comments.webp",
+      "path": "public/OSINT/nickyboi/death-threats/2026-11-03-reddit-nickyboi-death-threats-comments.webp",
       "originalFilename": "4th-nov-reddit-nickyboy-death-threats-comments.webp",
       "originalFormat": "WebP",
       "source": "r/SeraphineMains",
@@ -663,7 +663,7 @@
       "height": 1150
     },
     {
-      "path": "public/OSINT/nickyboi/death-threats/patreon-reply.webp",
+      "path": "public/OSINT/nickyboi/death-threats/2026-11-04-patreon-nickyboi-death-threats-reply.webp",
       "originalFilename": "4th-nov-patreon-death-threats-nickyboi-questioning.webp",
       "originalFormat": "WebP",
       "source": "Patreon",
@@ -673,7 +673,7 @@
       "height": 1461
     },
     {
-      "path": "public/OSINT/nickyboi/death-threats/google-ai-overview.webp",
+      "path": "public/OSINT/nickyboi/death-threats/2026-12-31-google-did-seraphine-fans-send-nickyboi-death-threat-ai-overview.webp",
       "originalFilename": "4th-nov-reddit-nickyboy-death-threats.webp",
       "originalFormat": "WebP",
       "source": "Google Search and AI Overview",
@@ -683,7 +683,7 @@
       "height": 1398
     },
     {
-      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-1.webp",
+      "path": "public/OSINT/seo/2026-12-31-tiktok-deicideares-questions-01.webp",
       "originalFilename": "decideares-final-questions-tiktok.webp",
       "originalFormat": "WebP",
       "source": "TikTok",
@@ -696,7 +696,7 @@
       "height": 1472
     },
     {
-      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-2.webp",
+      "path": "public/OSINT/seo/2026-12-31-tiktok-deicideares-questions-02.webp",
       "originalFilename": "decideares-final-questions-tiktok-2.webp",
       "originalFormat": "WebP",
       "source": "TikTok",
@@ -709,7 +709,7 @@
       "height": 1439
     },
     {
-      "path": "public/OSINT/seo/seraphine-deicideares-2026-12-31-youtube-questions.webp",
+      "path": "public/OSINT/seo/2026-12-31-youtube-deicideares-questions.webp",
       "originalFilename": "image(8).webp",
       "originalFormat": "WebP",
       "source": "YouTube",

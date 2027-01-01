@@ -64,7 +64,7 @@ The [dedicated Ares (@deicideares) examination](/seraphine-deicideares/) records
 
 The relevant editorial question is whether corrections receive attention proportionate to the original claims. Acknowledging a mistake and distributing a correction are different actions. A correction should identify the claim, link the primary source and make the revised conclusion easy to find.
 
-**31 views on X. First on Google.** The reply offering FIVE primary sources drew 31 views. When checked on 31 December, the [fact-check ranked #1 for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp). [Google’s AI Overview](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) cited both project pages and explained why Seraphine’s ability to HEAR the Brackern was consistent with Skarner’s DreamSONG.
+**31 views on X. First on Google.** The reply offering FIVE primary sources drew 31 views. When checked on 31 December, the [fact-check ranked #1 for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp). [Google’s AI Overview](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) cited both project pages and explained why Seraphine’s ability to HEAR the Brackern was consistent with Skarner’s DreamSONG.
 
 ## How repetition acquires authority
 

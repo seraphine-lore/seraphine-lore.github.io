@@ -48,7 +48,7 @@ test('public exhibits preserve verified screenshot bytes and the original claim 
   const page = read('src/pages/seraphine-deicideares.md');
   assert.ok(page.includes('<span data-nosnippet="">Some people genuinely have no idea how much she clashed with the old lore it’s insane.</span>'));
   const register = read('public/OSINT/seo/2026-12-17-deicideares-public-exchange.md');
-  for (const [name, sha] of [["seraphine-deicideares-2026-10-22-skarner-engagement.webp","8aafea32f72e13e5d34d7fbe72db43e495cb9e4cc0c8627f06385999f73c773c"],["seraphine-deicideares-2026-10-29-source-offer.webp","681c6ce49c3ac7e6208c888b313f6eb5c920ed4f616d37a58d094e84b588c2e6"],["seraphine-deicideares-2026-10-30-repost-response.webp","ce5656513f86a5ce2d885685b116965755ca82c6bc19c83de4433eeb080fc073"],["seraphine-deicideares-2026-10-29-historical-access.webp","c93d05a930e5876f828273985589baa5873c6b21852aa47f747a0d1dff13d76f"]]) {
+  for (const [name, sha] of [["2026-10-22-x-deicideares-skarner-engagement.webp","8aafea32f72e13e5d34d7fbe72db43e495cb9e4cc0c8627f06385999f73c773c"],["2026-10-29-x-deicideares-source-offer.webp","681c6ce49c3ac7e6208c888b313f6eb5c920ed4f616d37a58d094e84b588c2e6"],["2026-10-30-x-deicideares-repost-response.webp","ce5656513f86a5ce2d885685b116965755ca82c6bc19c83de4433eeb080fc073"],["2026-10-29-x-deicideares-historical-access.webp","c93d05a930e5876f828273985589baa5873c6b21852aa47f747a0d1dff13d76f"]]) {
     const bytes = readFileSync(new URL('../public/OSINT/seo/' + name, import.meta.url));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), sha, name);
     assert.ok(page.includes('/OSINT/seo/' + name), name);
@@ -68,7 +68,7 @@ test('Ares follow-up links the X exchange, TikTok comment and profile to all fiv
   assert.ok(page.includes('“Account not found” and “No posts” for @deicideares'));
   assert.ok(register.includes('1000441172.png'));
   for (const label of ['x-reply-and-block', 'x-quote-post', 'tiktok-gameplay', 'tiktok-comment', 'tiktok-account-not-found']) {
-    const name = 'seraphine-deicideares-2026-12-26-' + label + '.webp';
+    const name = '2026-12-26-' + label.replace('-', '-deicideares-') + '.webp';
     const path = 'public/OSINT/seo/' + name;
     const entries = files.filter(file => file.path === path);
     assert.equal(entries.length, 1, name);

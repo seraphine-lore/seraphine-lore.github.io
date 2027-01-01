@@ -42,7 +42,7 @@ A comment repeating the false accusation that Seraphine killed Skarner's family 
 
 On 11 October, Craisze repeated the accusation that Seraphine exploited the Brackern for fame. On 31 December, [Google’s AI Overview for `craisze seraphine`](/seraphine-gemini/#google-ai-cites-our-craisze-investigation) cited Seraphine Lore and highlighted how that claim conflicted with Riot’s explanation. It also flagged the confusion between the original and revised biography.
 
-The same day, the [DeicideAres investigation ranked first for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp). [Google’s AI Overview](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) cited both project pages and explained how the ability to HEAR the Brackern answered the very problem Skarner faced in DreamSONG.
+The same day, the [DeicideAres investigation ranked first for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp). [Google’s AI Overview](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) cited both project pages and explained how the ability to HEAR the Brackern answered the very problem Skarner faced in DreamSONG.
 
 ## ARGUMENTUM AD POPULUM — confirmation bias and bandwagon farming
 

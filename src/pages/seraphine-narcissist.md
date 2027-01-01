@@ -39,7 +39,7 @@ On 24 October 2020, NickyBoi showed designs from Riot’s Champion Insights at 1
 
 **If the artwork is relevant enough to use, the characterisation accompanying it is relevant enough to examine.**
 
-The [timestamped video audit](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) and [archived screenshot](/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png) allow readers to inspect the comparison. The [five-influencer evidence matrix](/seraphine-sociopath/) compares the documented omissions and source access of the commentators. The investigation criticises selective coverage; the evidence of source use and the reasons for particular omissions are separate questions.
+The [timestamped video audit](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) and [archived screenshot](/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png) allow readers to inspect the comparison. The [five-influencer evidence matrix](/seraphine-sociopath/) compares the documented omissions and source access of the commentators. The investigation criticises selective coverage; the evidence of source use and the reasons for particular omissions are separate questions.
 
 Influential interpretations can become accepted summaries of lore even when the original primary sources contradict them. Repetition cannot replace primary-source research.
 

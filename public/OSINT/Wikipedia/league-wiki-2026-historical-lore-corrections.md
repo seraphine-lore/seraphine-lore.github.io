@@ -18,7 +18,7 @@ Attempts to retrieve the live comparisons and current page on 20 December 2026 r
 ## Distinct records
 
 - Historical comparison [3146159](https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&oldid=3146159): [October 2020 provenance](league-wiki-october-2020-revision-provenance.md).
-- [30 November 2026 community acknowledgement](league-wiki-historical-lore-edit-thanks.png): notification timestamp, not edit timestamp.
+- [30 November 2026 community acknowledgement](2026-11-30-league-wiki-historical-lore-edit-thanks.png): notification timestamp, not edit timestamp.
 - [Separate audio corrections](fixes/audio/record.md): 22 October and 2 November, +3,831 bytes combined.
 - [Wikipedia.org rollback](2026-12-20-main-article-rollback.md): separate article and revision history.
 

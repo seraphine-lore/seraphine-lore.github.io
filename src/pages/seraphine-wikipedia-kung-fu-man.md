@@ -38,7 +38,7 @@ The initial Talk-page topic was entitled “Significant problems contaminating S
 The 30 November correction summary subsequently described original narrative material, six biography revisions, the ELEGY, Clan Ferros' historical exploitation, the likeness allegation's chronology, positive international reception and the distinction between Runeterra and K/DA.
 
 <figure>
-  <a href="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/02-publication-confirmation-and-original-topic.webp"><img src="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/02-publication-confirmation-and-original-topic.webp" alt="Wikipedia Talk page showing the original November discussion and publication confirmation" width="709" height="1536" loading="lazy" decoding="async" /></a>
+  <a href="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-publication-confirmation-and-original-topic-02.webp"><img src="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-publication-confirmation-and-original-topic-02.webp" alt="Wikipedia Talk page showing the original November discussion and publication confirmation" width="709" height="1536" loading="lazy" decoding="async" /></a>
   <figcaption>Exhibit: the original topic as preserved on 21 December.</figcaption>
 </figure>
 
@@ -138,17 +138,17 @@ The publication confirmation is visible. The displayed edit summary reads:
 The formatting adds internal links to the corrective article revision, the editor's username and the four Wikipedia policy shortcuts. It is not another article correction or a new ruling.
 
 <figure>
-  <a href="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/06-formatted-reply-primary-sources.webp"><img src="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/06-formatted-reply-primary-sources.webp" alt="Published Talk-page reply with linked article revision and WP:PRIMARY" width="709" height="1536" loading="lazy" decoding="async" /></a>
+  <a href="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-primary-sources-06.webp"><img src="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-primary-sources-06.webp" alt="Published Talk-page reply with linked article revision and WP:PRIMARY" width="709" height="1536" loading="lazy" decoding="async" /></a>
   <figcaption>Exhibit: formatted source-specific challenge, including the two official Riot publications.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/07-formatted-reply-credits-and-reception.webp"><img src="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/07-formatted-reply-credits-and-reception.webp" alt="Published Talk-page reply addressing credits and international reception with linked policies" width="709" height="1536" loading="lazy" decoding="async" /></a>
+  <a href="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-credits-and-reception-07.webp"><img src="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-credits-and-reception-07.webp" alt="Published Talk-page reply addressing credits and international reception with linked policies" width="709" height="1536" loading="lazy" decoding="async" /></a>
   <figcaption>Exhibit: source-specific corrections and the policy links.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/08-formatted-reply-review-request.webp"><img src="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/08-formatted-reply-review-request.webp" alt="Published Talk-page question and original signed 20 December timestamp" width="709" height="1536" loading="lazy" decoding="async" /></a>
+  <a href="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-review-request-08.webp"><img src="/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-review-request-08.webp" alt="Published Talk-page question and original signed 20 December timestamp" width="709" height="1536" loading="lazy" decoding="async" /></a>
   <figcaption>Exhibit: the request for independent editorial review and the recent-edit footer.</figcaption>
 </figure>
 
@@ -168,14 +168,14 @@ The failure concerned the handling of the individual corrections and the breadth
 
 [Evidence manifest and original SHA-256 values](/OSINT/Wikipedia/2026-12-21-wikipedia-editorial-case.json) · [Complete eight-image Talk-page archive](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/README.md).
 
-- [Edit preview and entered edit summary](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/01-formatting-edit-preview.webp) — original 1000438784.png, 00:40.
-- [Publication confirmation and original 20 November discussion](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/02-publication-confirmation-and-original-topic.webp) — original 1000438785.png, 00:40.
-- [Original topic signature and 30 November corrections, part one](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/03-november-corrections-part-one.webp) — original 1000438786.png, 00:40.
-- [30 November corrections, part two, and original signature](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/04-november-corrections-part-two.webp) — original 1000438787.png, 00:40.
-- [30 November GitHub evidence reference and start of formatted reply](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/05-repository-reference-and-formatted-reply.webp) — original 1000438788.png, 00:41.
-- [Linked revision and editor, official Riot sources and WP:PRIMARY](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/06-formatted-reply-primary-sources.webp) — original 1000438789.png, 00:41.
-- [Employment and illustration chronology, voice actor and international reception; linked WP:NPOV, WP:DUE and WP:NONENG](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/07-formatted-reply-credits-and-reception.webp) — original 1000438790.png, 00:41.
-- [Specific sourcing question, original signed timestamp and recent edit footer](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/08-formatted-reply-review-request.webp) — original 1000438791.png, 00:41.
+- [Edit preview and entered edit summary](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatting-edit-preview-01.webp) — original 1000438784.png, 00:40.
+- [Publication confirmation and original 20 November discussion](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-publication-confirmation-and-original-topic-02.webp) — original 1000438785.png, 00:40.
+- [Original topic signature and 30 November corrections, part one](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-november-corrections-part-one-03.webp) — original 1000438786.png, 00:40.
+- [30 November corrections, part two, and original signature](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-november-corrections-part-two-04.webp) — original 1000438787.png, 00:40.
+- [30 November GitHub evidence reference and start of formatted reply](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-repository-reference-and-formatted-reply-05.webp) — original 1000438788.png, 00:41.
+- [Linked revision and editor, official Riot sources and WP:PRIMARY](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-primary-sources-06.webp) — original 1000438789.png, 00:41.
+- [Employment and illustration chronology, voice actor and international reception; linked WP:NPOV, WP:DUE and WP:NONENG](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-credits-and-reception-07.webp) — original 1000438790.png, 00:41.
+- [Specific sourcing question, original signed timestamp and recent edit footer](/OSINT/Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-review-request-08.webp) — original 1000438791.png, 00:41.
 
 Four earlier original captures were recovered and hashed: the two first-rollback screenshots, the separate Talk-page revision history and the automated warning. Their original binaries are not yet present in the repository. The manifest records their exact checksums and the underlying chronology; the live diff and later response remain outstanding.
 

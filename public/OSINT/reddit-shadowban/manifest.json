@@ -3,7 +3,7 @@
   "captures": [
     {
       "original": "1000294389.png",
-      "filename": "happened-again-within-a-few-days.png",
+      "filename": "2026-11-30-reddit-happened-again-within-a-few-days.png",
       "deviceTime": "16:06",
       "title": "Happened again within a few days",
       "description": "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. An r/ShadowBan post from approximately 26 November 2026 carries the Shadowbanned flair, with two displayed votes and two comments.",
@@ -11,7 +11,7 @@
     },
     {
       "original": "1000294390.png",
-      "filename": "anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
+      "filename": "2026-11-30-reddit-anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
       "deviceTime": "16:06",
       "title": "Seraphine investigation QA and proofreading request",
       "description": "The r/SeraphineMains proofreading request from approximately 25 November 2026 displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon.",
@@ -19,7 +19,7 @@
     },
     {
       "original": "1000294391.png",
-      "filename": "account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
+      "filename": "2026-11-30-reddit-account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
       "deviceTime": "16:06",
       "title": "Original shadowban discussion and unrelated gaming post",
       "description": "The r/ShadowBan discussion from approximately 22 November 2026 displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments.",
@@ -27,7 +27,7 @@
     },
     {
       "original": "1000294392.png",
-      "filename": "you-dont-even-know-him-lux.png",
+      "filename": "2026-11-30-reddit-you-dont-even-know-him-lux.png",
       "deviceTime": "16:07",
       "title": "You don't (even) know him — r/lux",
       "description": "The comic post from approximately 16 November 2026 displays a removal icon, 69 votes and 42 comments.",
@@ -35,7 +35,7 @@
     },
     {
       "original": "1000294393.png",
-      "filename": "you-dont-even-know-him-leagueofmemes.png",
+      "filename": "2026-11-30-reddit-you-dont-even-know-him-leagueofmemes.png",
       "deviceTime": "16:07",
       "title": "You don't (even) know him — r/LeagueOfMemes",
       "description": "The comic post from approximately 14 November 2026 displays a removal icon, 367 votes and 29 comments.",
@@ -43,7 +43,7 @@
     },
     {
       "original": "1000294394.png",
-      "filename": "happy-birthday-seraphine-interesting-implication-people-missed.png",
+      "filename": "2026-11-30-reddit-happy-birthday-seraphine-interesting-implication-people-missed.png",
       "deviceTime": "16:07",
       "title": "Happy Birthday Seraphine — original Riot lore",
       "description": "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured.",
@@ -51,7 +51,7 @@
     },
     {
       "original": "1000294395.png",
-      "filename": "sg-sera-has-a-skarner-plushie.png",
+      "filename": "2026-11-30-reddit-sg-sera-has-a-skarner-plushie.png",
       "deviceTime": "16:07",
       "title": "SG Sera has a Skarner plushie",
       "description": "The r/SeraphineMains post from approximately October 2026 displays a removal icon, 214 votes and nine comments.",
@@ -59,7 +59,7 @@
     },
     {
       "original": "1000294396.png",
-      "filename": "just-unsubbed-from-leagueofmemes.png",
+      "filename": "2026-11-30-reddit-just-unsubbed-from-leagueofmemes.png",
       "deviceTime": "16:11",
       "title": "Just unsubbed from LeagueOfMemes",
       "description": "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The moderation log records the earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
@@ -67,7 +67,7 @@
     },
     {
       "original": "1000294397.png",
-      "filename": "hopefully-her-goofiness-is-preserved.png",
+      "filename": "2026-11-30-reddit-hopefully-her-goofiness-is-preserved.png",
       "deviceTime": "16:11",
       "title": "Hopefully her goofiness is preserved",
       "description": "An r/SeraphineMains comment from approximately 16 November 2026 displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible.",
@@ -75,7 +75,7 @@
     },
     {
       "original": "1000294399.png",
-      "filename": "building-community-top-commenter-achievements.png",
+      "filename": "2026-11-30-reddit-building-community-top-commenter-achievements.png",
       "deviceTime": "16:12",
       "title": "Building Community — contributor achievements",
       "description": "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice.",
@@ -84,27 +84,27 @@
   ],
   "initialIncident": [
     {
-      "path": "public/OSINT/reddit-shadowban/initial-shadowban-discussion-high-cqs.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-initial-shadowban-discussion-high-cqs.png",
       "originalFilename": "1000293696.png",
       "recordedDate": "2026-11-29"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/community-profile-inspection.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-community-profile-inspection.png",
       "originalFilename": "1000293697.png",
       "recordedDate": "2026-11-29"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/incident-resolved-root-cause-undetermined.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-incident-resolved-root-cause-undetermined.png",
       "originalFilename": "1000293698.png",
       "recordedDate": "2026-11-29"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/account-ban-notice-22-november.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-account-ban-notice-22-november.png",
       "originalFilename": "1000293699.png",
       "recordedDate": "2026-11-29"
     },
     {
-      "path": "public/OSINT/reddit-shadowban/contributor-history-and-support-tickets.png",
+      "path": "public/OSINT/reddit-shadowban/2026-11-29-reddit-contributor-history-and-support-tickets.png",
       "originalFilename": "1000293700.png",
       "recordedDate": "2026-11-29"
     }

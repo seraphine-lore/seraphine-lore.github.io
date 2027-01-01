@@ -16,12 +16,12 @@ The screenshots preserve the four official League Wiki correction categories, te
 
 The original uploads have .png filenames but WebP signatures. The archive uses .webp filenames without conversion. SHA-256 digests are in [manifest.json](manifest.json); Git blob IDs also match the original files.
 
-- [01-post-title-and-stage-one.webp](01-post-title-and-stage-one.webp) — Post title, original Stage One Reddit link and Stage Two introduction; original 1000438759.png.
-- [02-official-wiki-historical-lore-correction.webp](02-official-wiki-historical-lore-correction.webp) — Official League Wiki historical changelog: zero to ten sources; original 1000438760.png.
-- [03-official-wiki-audio-corrections.webp](03-official-wiki-audio-corrections.webp) — Audio corrections and start of Wikipedia correction list; original 1000438761.png.
-- [04-wikipedia-original-lore-and-voice-credit.webp](04-wikipedia-original-lore-and-voice-credit.webp) — DreamSONG, biography revisions, voice actor and employment; original 1000438762.png.
-- [05-wikipedia-employment-and-international-reception.webp](05-wikipedia-employment-and-international-reception.webp) — Employment, illustration chronology and positive regional ratings; original 1000438763.png.
-- [06-wikipedia-two-rollbacks.webp](06-wikipedia-two-rollbacks.webp) — Continuing misinformation, references, both rollbacks and stated reasons; original 1000438764.png.
-- [07-wikipedia-genocide-narrative-correction.webp](07-wikipedia-genocide-narrative-correction.webp) — Added correction 10: PC Gamer and Vice coverage, Clan Ferros historical context, Seraphine and the Brackern ELEGY; original 1000438765.png.
-- [08-seo-ai-genocide-narrative.webp](08-seo-ai-genocide-narrative.webp) — Talk page link, SEO and AI propagation, e-thot and genocide narrative; original 1000438766.png.
-- [09-conclusion-and-engagement.webp](09-conclusion-and-engagement.webp) — Conclusion, dedication and displayed engagement; original 1000438767.png.
+- [2026-12-20-reddit-stage-2-post-title-and-stage-one-01.webp](2026-12-20-reddit-stage-2-post-title-and-stage-one-01.webp) — Post title, original Stage One Reddit link and Stage Two introduction; original 1000438759.png.
+- [2026-12-20-reddit-stage-2-official-wiki-historical-lore-correction-02.webp](2026-12-20-reddit-stage-2-official-wiki-historical-lore-correction-02.webp) — Official League Wiki historical changelog: zero to ten sources; original 1000438760.png.
+- [2026-12-20-reddit-stage-2-official-wiki-audio-corrections-03.webp](2026-12-20-reddit-stage-2-official-wiki-audio-corrections-03.webp) — Audio corrections and start of Wikipedia correction list; original 1000438761.png.
+- [2026-12-20-reddit-stage-2-wikipedia-original-lore-and-voice-credit-04.webp](2026-12-20-reddit-stage-2-wikipedia-original-lore-and-voice-credit-04.webp) — DreamSONG, biography revisions, voice actor and employment; original 1000438762.png.
+- [2026-12-20-reddit-stage-2-wikipedia-employment-and-international-reception-05.webp](2026-12-20-reddit-stage-2-wikipedia-employment-and-international-reception-05.webp) — Employment, illustration chronology and positive regional ratings; original 1000438763.png.
+- [2026-12-20-reddit-stage-2-wikipedia-two-rollbacks-06.webp](2026-12-20-reddit-stage-2-wikipedia-two-rollbacks-06.webp) — Continuing misinformation, references, both rollbacks and stated reasons; original 1000438764.png.
+- [2026-12-20-reddit-stage-2-wikipedia-genocide-narrative-correction-07.webp](2026-12-20-reddit-stage-2-wikipedia-genocide-narrative-correction-07.webp) — Added correction 10: PC Gamer and Vice coverage, Clan Ferros historical context, Seraphine and the Brackern ELEGY; original 1000438765.png.
+- [2026-12-20-reddit-stage-2-seo-ai-genocide-narrative-08.webp](2026-12-20-reddit-stage-2-seo-ai-genocide-narrative-08.webp) — Talk page link, SEO and AI propagation, e-thot and genocide narrative; original 1000438766.png.
+- [2026-12-20-reddit-stage-2-conclusion-and-engagement-09.webp](2026-12-20-reddit-stage-2-conclusion-and-engagement-09.webp) — Conclusion, dedication and displayed engagement; original 1000438767.png.

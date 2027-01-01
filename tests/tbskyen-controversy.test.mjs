@@ -46,7 +46,7 @@ test('Patreon and Wikitubia exhibits match the published register and the captur
       assert.equal(bytes.length, capture.bytes);
       assert.equal(createHash('sha256').update(bytes).digest('hex'), capture.sha256);
       assert.deepEqual(register.filter(x => x.path === file).map(x => x.sha256), [capture.sha256]);
-      const displayed = directory !== patreon || capture.filename === 'tbskyen-patreon-message-timestamp.webp';
+      const displayed = directory !== patreon || capture.filename === '2026-11-04-patreon-tbskyen-message-timestamp.webp';
       assert.equal(page.includes(file.slice('public'.length)), displayed, file);
     }
   }
@@ -94,7 +94,7 @@ test('the Patreon challenge follows the evidence, once, with only the timestamp 
   assert.doesNotMatch(read('scripts/generate-influencer-pages.mjs'), /const tbskyenFollowUp/);
   for (const prefix of ['', 'pl-pl/']) {
     const article = read('src/pages/' + prefix + 'seraphine-lore-misinformation-investigation.md');
-    assert.equal(article.match(/<img src="[^"]*tbskyen-patreon-message-timestamp.webp"/g)?.length, 1);
-    assert.doesNotMatch(article, /tbskyen-patreon-personal-insult-and-block.webp/);
+    assert.equal(article.match(/<img src="[^"]*2026-11-04-patreon-tbskyen-message-timestamp.webp"/g)?.length, 1);
+    assert.doesNotMatch(article, /2026-11-04-patreon-tbskyen-personal-insult-and-block.webp/);
   }
 });

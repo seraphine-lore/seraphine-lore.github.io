@@ -64,7 +64,7 @@ On 31 December 2026, [Google’s AI Overview for `craisze seraphine`](/seraphine
 
 ### Google corrected the lore but reversed the sequence of events
 
-On 31 December, [Google’s AI Overview for `deicideares seraphine`](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) explained the connection between Skarner’s DreamSONG and Seraphine’s abilities. In [“The Aftermath”](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp), it placed the acknowledgement of a reference error after the X and TikTok blocks. The [17 December fact-check](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/f0ba73f2295f4c79730bf53c4b8da8036f6bc9ee/src/pages/seraphine-deicideares.md) already documented the acknowledgement. The [screenshots of the blocks](/OSINT/seo/2026-12-26-deicideares-follow-up.md) followed on 26 December.
+On 31 December, [Google’s AI Overview for `deicideares seraphine`](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) explained the connection between Skarner’s DreamSONG and Seraphine’s abilities. In [“The Aftermath”](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp), it placed the acknowledgement of a reference error after the X and TikTok blocks. The [17 December fact-check](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/f0ba73f2295f4c79730bf53c4b8da8036f6bc9ee/src/pages/seraphine-deicideares.md) already documented the acknowledgement. The [screenshots of the blocks](/OSINT/seo/2026-12-26-deicideares-follow-up.md) followed on 26 December.
 
 ## 7. Real players, real consequences
 

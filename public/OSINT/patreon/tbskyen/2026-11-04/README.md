@@ -20,12 +20,12 @@
 
 > You seem like a parasocial weirdo, so I'm going to refund your pledge and block you.
 
-![Patreon exchange](tbskyen-patreon-personal-insult-and-block.webp)
+![Patreon exchange](2026-11-04-patreon-tbskyen-personal-insult-and-block.webp)
 
 ## Timestamp on my message
 
 The tooltip reads “2026-11-04 08:33”. His reply displays “2mo ago”.
 
-![Patreon timestamp](tbskyen-patreon-message-timestamp.webp)
+![Patreon timestamp](2026-11-04-patreon-tbskyen-message-timestamp.webp)
 
 [SHA-256 checksums](manifest.json) · [Full correspondence and Wikitubia comments](https://seraphine-lore.github.io/tbskyen-controversy/)

@@ -66,7 +66,7 @@ The initial filtering event and the later discussion are separate platform obser
 
 ## 31 December 2026 — Google links the fact-check and a Reddit discussion
 
-[Google’s AI Overview](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) linked a Reddit breakdown alongside the Craisze fact-check when discussing the video’s sources. The [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) also showed this r/coolgithubprojects post below Craisze’s channel. [Read the two corrections Google summarised](/seraphine-gemini/#google-ai-cites-our-craisze-investigation).
+[Google’s AI Overview](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp) linked a Reddit breakdown alongside the Craisze fact-check when discussing the video’s sources. The [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ranking-above-youtube-channel-04.webp) also showed this r/coolgithubprojects post below Craisze’s channel. [Read the two corrections Google summarised](/seraphine-gemini/#google-ai-cites-our-craisze-investigation).
 
 ## Evidence and related research
 

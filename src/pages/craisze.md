@@ -26,9 +26,9 @@ YouTube ID `mFYmIWNxx6w` · [Dated transcript and evidence record](/craisze-sera
 
 ## Google cites the corrections to Craisze’s retrospective
 
-On 31 December 2026, Google’s AI Overview for `craisze seraphine` linked [“Craisze Seraphine fact-check” under “Pushback and fact-checks”](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp). It highlighted the use of revised text as original lore and the conflict between the personal-gain accusation and Riot’s explanation. Google also recorded Craisze’s condemnation of harassment.
+On 31 December 2026, Google’s AI Overview for `craisze seraphine` linked [“Craisze Seraphine fact-check” under “Pushback and fact-checks”](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp). It highlighted the use of revised text as original lore and the conflict between the personal-gain accusation and Riot’s explanation. Google also recorded Craisze’s condemnation of harassment.
 
-[Google’s source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) · [Both corrections and all four screenshots](/seraphine-gemini/#google-ai-cites-our-craisze-investigation)
+[Google’s source card](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp) · [Both corrections and all four screenshots](/seraphine-gemini/#google-ai-cites-our-craisze-investigation)
 
 ## Player harassment & testimony
 

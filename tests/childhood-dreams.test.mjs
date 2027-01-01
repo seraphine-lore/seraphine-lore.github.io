@@ -16,8 +16,8 @@ test('Childhood Dreams links the recording, artwork, metadata and both cultural 
 
 test('both archived cultural exhibits match their recorded checksums', () => {
   const { captures } = JSON.parse(read('public/OSINT/community-culture/manifest.json'));
-  for (const filename of ['seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png',
-    '2026-it-that-sings-instagram-engagement.jpeg']) {
+  for (const filename of ['2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png',
+    '2026-12-02-instagram-it-that-sings-engagement.jpeg']) {
     const capture = captures.find(item => item.filename === filename);
     assert.equal(capture.path, 'public/OSINT/community-culture/' + filename);
     const image = readFileSync(new URL('../' + capture.path, import.meta.url));

@@ -468,7 +468,7 @@ Riot udokumentował również, dlaczego pasowała do Piltover i Zaun, jak techno
 
 Jednak film [NickyBoia](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) z 24 października przedstawiał ją jako <span data-nosnippet="">narcystyczną, egoistyczną socjopatkę</span>.
 
-**Dowód wizualny — 10:07 / 18:15:** Zrzut ekranu (30 listopada 2026; oryginalny plik `1000293780.png`) przedstawia trzy projekty koncepcyjne Seraphine i towarzyszące im warianty platformy pokazane w filmie [NickyBoia](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/), w rozdziale zatytułowanym „LiterallyNoOne - Boondogglery”. Grafiki odpowiadają materiałom projektowym wskazanym w [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) Riot (12 października 2020). [Zobacz oryginalną klatkę w 10:07](/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png). Około 40 sekund później, w przeanalizowanym fragmencie 10:47–11:32, Seraphine określono jako <span data-nosnippet="">narcystyczną, egoistyczną socjopatkę</span>. Zrzut pozwala przypisać użycie grafiki do odtwarzalnego znacznika czasu; kolejność wzmacnia udokumentowany kontrast między wybranym materiałem wizualnym a POMINIĘTYM kontekstem fabularnym. [Dowód wizualny](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Indywidualna analiza filmu](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/).
+**Dowód wizualny — 10:07 / 18:15:** Zrzut ekranu (30 listopada 2026; oryginalny plik `1000293780.png`) przedstawia trzy projekty koncepcyjne Seraphine i towarzyszące im warianty platformy pokazane w filmie [NickyBoia](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/), w rozdziale zatytułowanym „LiterallyNoOne - Boondogglery”. Grafiki odpowiadają materiałom projektowym wskazanym w [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) Riot (12 października 2020). [Zobacz oryginalną klatkę w 10:07](/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png). Około 40 sekund później, w przeanalizowanym fragmencie 10:47–11:32, Seraphine określono jako <span data-nosnippet="">narcystyczną, egoistyczną socjopatkę</span>. Zrzut pozwala przypisać użycie grafiki do odtwarzalnego znacznika czasu; kolejność wzmacnia udokumentowany kontrast między wybranym materiałem wizualnym a POMINIĘTYM kontekstem fabularnym. [Dowód wizualny](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Indywidualna analiza filmu](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/).
 
 **CHERRY-PICKING — CZTERDZIEŚCI SEKUND RÓŻNICY.** W **10:07** [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) pokazuje grafikę koncepcyjną pochodzącą z *Champion Insights: Seraphine* Riot. Około CZTERDZIEŚCI SEKUND później (10:47–11:32) określa Seraphine jako „<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH (NARCYSTYCZNĄ, EGOISTYCZNĄ SOCJOPATKĘ)</span>”. Publikacja zawierająca tę grafikę, wydana DWANAŚCIE DNI wcześniej, wprost ustala EMPATIĘ jako fundament jej charakterystyki, wyjaśnia PIEŚŃ Brackernów i jej więź z kryształem oraz rozróżnia niemożność uratowania uwięzionych dusz od obojętności. Ten kluczowy kontekst POMINIĘTO. To wybiórcze przedstawienie stanowi manipulowanie odbiorcami. Pokazano im grafikę Riot, jednocześnie nie udostępniając w filmie towarzyszącego jej kontekstu fabularnego.
 
@@ -1045,7 +1045,7 @@ Liczby są zaokrąglonymi wartościami widocznymi w zapisie z 29 listopada 2026.
 **TBSkyen obraził i zablokował autora analizy.** Nie odniósł się do krytyki. W rozmowie pojawił się komunikat „This account has blocked you.” (To konto cię zablokowało.)
 
 <div class="tbskyen-exhibits">
-<figure><a href="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp"><img src="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp" width="1536" height="1152" alt="Data i godzina wiadomości" loading="lazy" /></a><figcaption>Data i godzina wiadomości</figcaption></figure>
+<figure><a href="/OSINT/patreon/tbskyen/2026-11-04/2026-11-04-patreon-tbskyen-message-timestamp.webp"><img src="/OSINT/patreon/tbskyen/2026-11-04/2026-11-04-patreon-tbskyen-message-timestamp.webp" width="1536" height="1152" alt="Data i godzina wiadomości" loading="lazy" /></a><figcaption>Data i godzina wiadomości</figcaption></figure>
 </div>
 
 **Hipokryzja.** [12 października 2020 r. (07:53–07:58)](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination) TBSkyen otwarcie przyznał, że wykorzystuje relacje paraspołeczne, aby pozyskiwać subskrybentów na Patreonie. Kiedy na tej samej platformie autor analizy zaproponował mu możliwość odpowiedzi, użył słowa „parasocial”, żeby obrazić autora.
@@ -1175,7 +1175,7 @@ Już [18 czerwca 2021](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-pa
 
 #### 2020–2026 — relacje graczy z pierwszej ręki o nękaniu
 
-Zrzut ekranu z 30 listopada 2026 (`1000294381.png`) dokumentuje komentarz pod [filmem Craisze z października 2026](/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png). Komentarz miał sześć polubień i pochodził w przybliżeniu z października 2026:
+Zrzut ekranu z 30 listopada 2026 (`1000294381.png`) dokumentuje komentarz pod [filmem Craisze z października 2026](/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png). Komentarz miał sześć polubień i pochodził w przybliżeniu z października 2026:
 
 > I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)
 >
@@ -1603,7 +1603,7 @@ Wcześniejsze ujęcie współwiny przedstawiało możliwą interpretację jako u
 
 **SPOŁECZNY DOWÓD SŁUSZNOŚCI — niezależne uznanie społeczności.**
 
-![Wiadomość e-mail League of Legends Wiki z podziękowaniem od 1Dawn2Dusk3 za edycję historycznego rejestru zmian fabuły.](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png)
+![Wiadomość e-mail League of Legends Wiki z podziękowaniem od 1Dawn2Dusk3 za edycję historycznego rejestru zmian fabuły.](/OSINT/Wikipedia/2026-11-30-league-wiki-historical-lore-edit-thanks.png)
 
 *Powiadomienie League of Legends Wiki o podziękowaniu za edycję, 30 listopada 2026, 17:26 (UTC+7); zrzut ekranu wykonano o 17:31 (1000294468.png).* [Manifest dowodów](/OSINT/Wikipedia/manifest.json).
 

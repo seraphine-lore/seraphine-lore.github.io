@@ -125,8 +125,8 @@ test('the Problem Statement compares the two dated body-horror exhibits side by 
   const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
   const problem = source.split('## Problem Statement')[1].split('## MISOGYNY —')[0];
   const row = problem.split('\n').find(line => line.includes('<img'));
-  assert.ok(row?.includes('seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png'));
-  assert.ok(row.includes('2026-it-that-sings-instagram-engagement.jpeg'));
+  assert.ok(row?.includes('2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png'));
+  assert.ok(row.includes('2026-12-02-instagram-it-that-sings-engagement.jpeg'));
   assert.match(problem, /content warning: fictional body horror/i);
   for (const [, path] of row.matchAll(/<img src="([^"]+)"/g)) {
     assert.ok(readFileSync(new URL('../' + path, import.meta.url)).length > 0);

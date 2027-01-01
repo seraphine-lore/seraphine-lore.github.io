@@ -57,7 +57,7 @@ The 2020 changelog cited **0 supporting sources** for the “ignorant rather tha
 
 The 30 November acknowledgement records the thank-you notification. It is not the actual edit timestamp. The two permanent revision IDs were supplied on 20 December 2026. Attempts to open the comparisons that day returned access errors.
 
-[Original acknowledgement screenshot](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png) · [Wiki evidence manifest](/OSINT/Wikipedia/manifest.json).
+[Original acknowledgement screenshot](/OSINT/Wikipedia/2026-11-30-league-wiki-historical-lore-edit-thanks.png) · [Wiki evidence manifest](/OSINT/Wikipedia/manifest.json).
 
 ### Historical comparison reference — October 2020
 
@@ -71,14 +71,14 @@ The eight supplied screenshots are preserved byte-for-byte, with their actual We
 
 | Exhibit | Original screenshot |
 | --- | --- |
-| 01 | [1000361385.webp](/OSINT/Wikipedia/fixes/audio/1000361385.webp) |
-| 02 | [1000361386.webp](/OSINT/Wikipedia/fixes/audio/1000361386.webp) |
-| 03 | [1000361387.webp](/OSINT/Wikipedia/fixes/audio/1000361387.webp) |
-| 04 | [1000361388.webp](/OSINT/Wikipedia/fixes/audio/1000361388.webp) |
-| 05 | [1000361389.webp](/OSINT/Wikipedia/fixes/audio/1000361389.webp) |
-| 06 | [1000361390.webp](/OSINT/Wikipedia/fixes/audio/1000361390.webp) |
-| 07 | [1000361391.webp](/OSINT/Wikipedia/fixes/audio/1000361391.webp) |
-| 08 | [1000361392.webp](/OSINT/Wikipedia/fixes/audio/1000361392.webp) |
+| 01 | [2026-12-12-league-wiki-seraphine-audio-correction-01.webp](/OSINT/Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-01.webp) |
+| 02 | [2026-12-12-league-wiki-seraphine-audio-correction-02.webp](/OSINT/Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-02.webp) |
+| 03 | [2026-12-12-league-wiki-seraphine-audio-correction-03.webp](/OSINT/Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-03.webp) |
+| 04 | [2026-12-12-league-wiki-seraphine-audio-correction-04.webp](/OSINT/Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-04.webp) |
+| 05 | [2026-12-12-league-wiki-seraphine-audio-correction-05.webp](/OSINT/Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-05.webp) |
+| 06 | [2026-12-12-league-wiki-seraphine-audio-correction-06.webp](/OSINT/Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-06.webp) |
+| 07 | [2026-12-12-league-wiki-seraphine-audio-correction-07.webp](/OSINT/Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-07.webp) |
+| 08 | [2026-12-12-league-wiki-seraphine-audio-correction-08.webp](/OSINT/Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-08.webp) |
 
 [Chronological evidence record](/OSINT/Wikipedia/fixes/audio/record.md) · [SHA-256 manifest](/OSINT/Wikipedia/fixes/audio/manifest.json) · [Live audio trivia](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio#Trivia).
 

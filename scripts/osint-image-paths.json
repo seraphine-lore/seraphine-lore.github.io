@@ -1,0 +1,538 @@
+{
+  "LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-01.png": {
+    "sha256": "c8bec61651bf13262b606561b365367b3fa52038ea54d1b835caa3142070b640",
+    "to": "LLM/claude-complicity/2026-12-02-claude-seraphine-correction-01.png"
+  },
+  "LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-02.png": {
+    "sha256": "363ee06cd0d5e37c319cf5cf604feb09a8147ac0ea0d9aa1b27667b16bebbdc1",
+    "to": "LLM/claude-complicity/2026-12-02-claude-seraphine-correction-02.png"
+  },
+  "LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-03.png": {
+    "sha256": "37c34d65f2f6990fdfbab6d5ed660f6a4aedb6027b62ff9fc7f68ae078d6b6a3",
+    "to": "LLM/claude-complicity/2026-12-02-claude-seraphine-correction-03.png"
+  },
+  "LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-04.png": {
+    "sha256": "102da21a9b81e86ba01649855a691dd7715fd536ef13cbd6ae496eacded3eed2",
+    "to": "LLM/claude-complicity/2026-12-02-claude-seraphine-correction-04.png"
+  },
+  "LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-05.png": {
+    "sha256": "a611cb76322bb495b48a83b5116fedc0b854599145d4b4ccb9b96aea9d0bb27d",
+    "to": "LLM/claude-complicity/2026-12-02-claude-seraphine-correction-05.png"
+  },
+  "LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-01.png": {
+    "sha256": "24ed0f50748885007bed8cd1d77c6cf9f72da07f2b77b94f59ddb49bb231c151",
+    "to": "LLM/claude-complicity/2026-12-02-claude-seraphine-feedback-01.png"
+  },
+  "LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-02.png": {
+    "sha256": "bd754d0dc8425fff26367b18f554fc2271fc5e891542ae90e109e5e3a92cca1a",
+    "to": "LLM/claude-complicity/2026-12-02-claude-seraphine-feedback-02.png"
+  },
+  "LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-03.png": {
+    "sha256": "2a61403eaa639ae6ba8ef5a72d2fc7857ad1523be561212e8a7112f8a256c249",
+    "to": "LLM/claude-complicity/2026-12-02-claude-seraphine-feedback-03.png"
+  },
+  "LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-04.png": {
+    "sha256": "940c7092436b48a31f6247f56d8eb920c28cd03467ceaeb6ce3134d7688c92d4",
+    "to": "LLM/claude-complicity/2026-12-02-claude-seraphine-feedback-04.png"
+  },
+  "LLM/claude-seraphine-youtube-video-contamination.png": {
+    "sha256": "16a0981b6157b7e6bd4ea493bd4f33d5a7002ff3ba684a11ff8acb194cebc37e",
+    "to": "LLM/2026-11-29-claude-seraphine-youtube-video-contamination.png"
+  },
+  "Wikipedia/2026-12-21-talk-page-formatted-reply/01-formatting-edit-preview.webp": {
+    "sha256": "76b62c019f3278f7d97742482d465a822544f4356fdb06ea13b4a1d11e4f6965",
+    "to": "Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatting-edit-preview-01.webp"
+  },
+  "Wikipedia/2026-12-21-talk-page-formatted-reply/02-publication-confirmation-and-original-topic.webp": {
+    "sha256": "4e2546aff7321e489c99926d41199255c4ac30bbe4dbbb88547177c9fc9515a2",
+    "to": "Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-publication-confirmation-and-original-topic-02.webp"
+  },
+  "Wikipedia/2026-12-21-talk-page-formatted-reply/03-november-corrections-part-one.webp": {
+    "sha256": "cf32bee28ddd87e3ba37ce3295749ead4f3add63a742e56b4e1f84792b94ad02",
+    "to": "Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-november-corrections-part-one-03.webp"
+  },
+  "Wikipedia/2026-12-21-talk-page-formatted-reply/04-november-corrections-part-two.webp": {
+    "sha256": "3aa262993c2372c74887b114dd0802fb4f79497d6eaf5997e819eacf2e20265e",
+    "to": "Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-november-corrections-part-two-04.webp"
+  },
+  "Wikipedia/2026-12-21-talk-page-formatted-reply/05-repository-reference-and-formatted-reply.webp": {
+    "sha256": "0131bd63ab615c701df48a6f9294a6b168cd2b34bacbbf89bd5d361df11a85e2",
+    "to": "Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-repository-reference-and-formatted-reply-05.webp"
+  },
+  "Wikipedia/2026-12-21-talk-page-formatted-reply/06-formatted-reply-primary-sources.webp": {
+    "sha256": "8da4715cfeac0b27c7a0cbc822e74e380042b0d2f7c70841d6c42752d9156e1e",
+    "to": "Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-primary-sources-06.webp"
+  },
+  "Wikipedia/2026-12-21-talk-page-formatted-reply/07-formatted-reply-credits-and-reception.webp": {
+    "sha256": "08ec0605c4a0d45f15f001ef4ef5bd70a80128eb71b76fab46b7945baaf38b4f",
+    "to": "Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-credits-and-reception-07.webp"
+  },
+  "Wikipedia/2026-12-21-talk-page-formatted-reply/08-formatted-reply-review-request.webp": {
+    "sha256": "232a1b14f46b9945ac0c9db7d36f185cb3e4f3c919d54cdb87a4aa8289391551",
+    "to": "Wikipedia/2026-12-21-talk-page-formatted-reply/2026-12-21-wikipedia-talk-formatted-reply-review-request-08.webp"
+  },
+  "Wikipedia/2026-12-24-seraphine-edit-thanks/seraphine-wikipedia-edit-thanks-2026-12-24-2109.webp": {
+    "sha256": "57afc15fc0cccd35a06abc4d41eb8a223fa2df8a949cdf852fb21282798a7822",
+    "to": "Wikipedia/2026-12-24-seraphine-edit-thanks/2026-12-24-wikipedia-seraphine-edit-thanks-2109.webp"
+  },
+  "Wikipedia/2026-12-24-seraphine-edit-thanks/seraphine-wikipedia-edit-thanks-2026-12-27-1019.webp": {
+    "sha256": "eccebdccbb37de2b57036422a3266aa256c0a1f52951d9ff4bd4311eda7386eb",
+    "to": "Wikipedia/2026-12-24-seraphine-edit-thanks/2026-12-27-wikipedia-seraphine-edit-thanks-1019.webp"
+  },
+  "Wikipedia/fixes/audio/1000361385.webp": {
+    "sha256": "6667fb8aa0fc2934fbb1cbdf5485b49a31fe5815b55e756ee99cf51f8ed78394",
+    "to": "Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-01.webp"
+  },
+  "Wikipedia/fixes/audio/1000361386.webp": {
+    "sha256": "2c0a78fffc83b9ab7388ce9a77979eb9655bf63b29222ec94395a00a17cb8f2e",
+    "to": "Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-02.webp"
+  },
+  "Wikipedia/fixes/audio/1000361387.webp": {
+    "sha256": "8451b6254cb070f3055185bbf9d8b5a8c17c9030588698cd92e9a37216888a4f",
+    "to": "Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-03.webp"
+  },
+  "Wikipedia/fixes/audio/1000361388.webp": {
+    "sha256": "d78ff6151ae86a9383c3201b34f7b601a2788253bdc0be3eee4765152b203f74",
+    "to": "Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-04.webp"
+  },
+  "Wikipedia/fixes/audio/1000361389.webp": {
+    "sha256": "3fc10d89ccffb9afe5c130393d413fe540f86adaa612256dbb8594101b0380d0",
+    "to": "Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-05.webp"
+  },
+  "Wikipedia/fixes/audio/1000361390.webp": {
+    "sha256": "921539bddb9bd5c27db75806b2481c9c440fcb7101edfa6f5af2482fd60411f2",
+    "to": "Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-06.webp"
+  },
+  "Wikipedia/fixes/audio/1000361391.webp": {
+    "sha256": "6b971f4082a168492f0e1e8ba839da7df078398bac90a517a4ad2ae53aca840b",
+    "to": "Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-07.webp"
+  },
+  "Wikipedia/fixes/audio/1000361392.webp": {
+    "sha256": "06ae424a7c351d23efadbf5bd0a9683dcbddb351631c3658d2bec6023fbff6ae",
+    "to": "Wikipedia/fixes/audio/2026-12-12-league-wiki-seraphine-audio-correction-08.webp"
+  },
+  "Wikipedia/league-wiki-historical-lore-edit-thanks.png": {
+    "sha256": "4fb22fbdae46b9803da25a8f97d21867583557c409583093c9ca6846998013e0",
+    "to": "Wikipedia/2026-11-30-league-wiki-historical-lore-edit-thanks.png"
+  },
+  "YouTube/images/01-correction-list-introduction.png": {
+    "sha256": "0b347aa6c559b961a0afebf1e19b09b30b570685d17a51b4108de82d988aa272",
+    "to": "YouTube/images/2026-11-30-youtube-craisze-correction-list-introduction-01.png"
+  },
+  "YouTube/images/02-correction-list-canonical-history.png": {
+    "sha256": "e79ad78e2e3e2393fe9de5009de5af40002df1f450c06712f33d26860fdc34be",
+    "to": "YouTube/images/2026-11-30-youtube-craisze-correction-list-canonical-history-02.png"
+  },
+  "YouTube/images/03-correction-list-likeness-chronology.png": {
+    "sha256": "1f7f5f0cf7946846b9ffd859c004f54c98f94c95542483fd346765a502197ef5",
+    "to": "YouTube/images/2026-11-30-youtube-craisze-correction-list-likeness-chronology-03.png"
+  },
+  "YouTube/images/04-correction-list-ending.png": {
+    "sha256": "65589818ce120d964c442e58684c3a11820c6c8d6ebc6474e556104ca3486fb0",
+    "to": "YouTube/images/2026-11-30-youtube-craisze-correction-list-ending-04.png"
+  },
+  "YouTube/images/05-correction-list-ending-newest.png": {
+    "sha256": "bec0e5eea8c213e37315293f89a6d3a3a1bc00ada9c2db0641fcb526947480a9",
+    "to": "YouTube/images/2026-11-30-youtube-craisze-correction-list-ending-newest-05.png"
+  },
+  "YouTube/images/06-comment-visibility-incident.png": {
+    "sha256": "576ab9405a3133766363f00995da72cdaca25d1f4db629919ef9ef6556336e72",
+    "to": "YouTube/images/2026-11-30-youtube-craisze-comment-visibility-incident-06.png"
+  },
+  "YouTube/images/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png": {
+    "sha256": "d9b988d21fcc4c3c7b354611de07ce051d4fdb60907c3386f1c62f9d6d398b1e",
+    "to": "YouTube/images/2026-10-11-youtube-craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png"
+  },
+  "YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png": {
+    "sha256": "5c2446d36cb56687251d8464145bf2584eaabaa92835a459bb8dd3b0ab6d53cd",
+    "to": "YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png"
+  },
+  "YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png": {
+    "sha256": "3423ef01f971169eb5b25edb05e9446035a5acd51a1ed714b79f7f30cb9c5c30",
+    "to": "YouTube/images/2021-06-18-youtube-tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png"
+  },
+  "YouTube/images/tbskyen-seraphine-stage-stop-eating-our-souls.webp": {
+    "sha256": "3751cc87166efdaefa70ba222163b2dd3f31c09138fc07f792c1330244755efa",
+    "to": "YouTube/images/2020-10-13-youtube-tbskyen-seraphine-stage-stop-eating-our-souls.webp"
+  },
+  "YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png": {
+    "sha256": "16990b5a5f9a46e794d796f4aa2cccd0e598ddfb7c671a9ce165516a3e5702b0",
+    "to": "YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png"
+  },
+  "community-culture/2026-it-that-sings-instagram-engagement.jpeg": {
+    "sha256": "da0c8d82a93cab9a1806292425668976e3f5f49452767d30b6a056ff36f87643",
+    "to": "community-culture/2026-12-02-instagram-it-that-sings-engagement.jpeg"
+  },
+  "community-culture/2026-it-that-sings-instagram-engagement.png.jpeg": {
+    "sha256": "da0c8d82a93cab9a1806292425668976e3f5f49452767d30b6a056ff36f87643",
+    "to": "community-culture/2026-12-02-instagram-it-that-sings-engagement.jpeg"
+  },
+  "community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png": {
+    "sha256": "e18a2f5593bb2b7aadba1d2362c1b40eadeffc1fdd4bd2b88b3f9ae50342de3c",
+    "to": "community-culture/2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png"
+  },
+  "fandom/tbskyen/2026-12-27/tbskyen-wikitubia-article-and-comments.webp": {
+    "sha256": "bde79462185b66f76fc025c8f0ccdfd5ab53aa3311c72f06c031007678d03a95",
+    "to": "fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-article-and-comments.webp"
+  },
+  "fandom/tbskyen/2026-12-27/tbskyen-wikitubia-controversy-revision.webp": {
+    "sha256": "af91ed287d0ddb9b69e854f2b34286f39869ecb04ccd5ac61bec3e8a951e11ea",
+    "to": "fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-controversy-revision.webp"
+  },
+  "fandom/tbskyen/2026-12-27/tbskyen-wikitubia-twitter-blocking-comments.webp": {
+    "sha256": "bef072623aea0d3a95ce83aadf842925d63ca046f421c10152db2c2a5b287be0",
+    "to": "fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-twitter-blocking-comments.webp"
+  },
+  "gemini/2026-12-12/1000361288.webp": {
+    "sha256": "6d9e980d294dae9b7e7496278f130d5afd1b0028f0975d3c47617e50999738b2",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-03.webp"
+  },
+  "gemini/2026-12-12/1000361292.webp": {
+    "sha256": "a134ff3d1a8ae7b866f86b4a337065fdcf62f298adda23cc6d93cd3e567dee66",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-06.webp"
+  },
+  "gemini/2026-12-12/1000361293.webp": {
+    "sha256": "0d1914d5cef81ed5304b3512823b574f9b76623b84af754485ff513ab6570201",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-07.webp"
+  },
+  "gemini/2026-12-12/1000361294.webp": {
+    "sha256": "88262a1ce87426f03ae57bc2185fe44b0453164d1c5ec23cefba727e9d302082",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-08.webp"
+  },
+  "gemini/2026-12-12/1000361295.webp": {
+    "sha256": "5f82b1e1f02d9dc12e3655889d6e9f4aa2c73f1c98179eee09ac603c3df078b6",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-09.webp"
+  },
+  "gemini/2026-12-12/1000361296.webp": {
+    "sha256": "d21448a1f95d9224401a711f0d7bfdab5fa43033b5ba75fe603e561d355fc731",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-10.webp"
+  },
+  "gemini/2026-12-12/1000361297.webp": {
+    "sha256": "4d094c35a5ca11a6333e6ee46a9b9131a492222f9dfee7f089a193687ed37f9d",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-01.webp"
+  },
+  "gemini/2026-12-12/1000361298.webp": {
+    "sha256": "d7920fca517d91682d39aabc3e4c6f559a9d8eefdd3eaf97806edffcd9fcd761",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-02.webp"
+  },
+  "gemini/2026-12-12/1000361299.webp": {
+    "sha256": "2782cb5441a00254135f84f9da1cf55b2123982a5a9f7f251892c65eab46a5a2",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-04.webp"
+  },
+  "gemini/2026-12-12/1000361300.webp": {
+    "sha256": "352307cc7b9e4c2ff795fcda64f8201c2f2aad143479a48c22da5b01e2437fe4",
+    "to": "gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-05.webp"
+  },
+  "gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp": {
+    "sha256": "015f8171199eec8c209f8315d3a769717425db3e3edca2f59f6b9049f7bd6092",
+    "to": "gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp"
+  },
+  "gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-overview.webp": {
+    "sha256": "04d29a435b6db087a49e09d6335ba7820e9e80a4955d8a074bbf6f4ce9e99659",
+    "to": "gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-overview-01.webp"
+  },
+  "gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp": {
+    "sha256": "97f07d0c79ffa791deae91fce589965c774b335b7bc63960e2806d5952709633",
+    "to": "gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp"
+  },
+  "gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp": {
+    "sha256": "6c6ea62bb7fff858f95cf8020b72e105841d55257697bda4793320856bc683b0",
+    "to": "gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ranking-above-youtube-channel-04.webp"
+  },
+  "gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp": {
+    "sha256": "3bcc04eb844208a0c44c6da2637a888976a93ed4ef3f0d47526a3b6971b1da19",
+    "to": "gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp"
+  },
+  "gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp": {
+    "sha256": "91797f39c16b493b67d7ba91f0fda2f93729e89c302189ef86c4fea18749d474",
+    "to": "gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp"
+  },
+  "gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-belle-delphine-pikachu.webp": {
+    "sha256": "7ac9dd8b3bf5052b50382aad4172bb7d0086de370f4e424858010130aed051bb",
+    "to": "gemini/seraphine-lore-2026-12-25/2026-12-25-google-seraphine-lore-ai-overview-belle-delphine-pikachu-01.webp"
+  },
+  "gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-reddit-necrit.webp": {
+    "sha256": "0810ff75b40968c5af75a65198da3d412754a4da7d4cce376148e935806a89e3",
+    "to": "gemini/seraphine-lore-2026-12-25/2026-12-25-google-seraphine-lore-ai-overview-reddit-necrit-02.webp"
+  },
+  "gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-marketing-lore-brackern.webp": {
+    "sha256": "1d726950f231327bf071e60bb12856b02dbaebb885f538e75a62e2a3ad2cc522",
+    "to": "gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-marketing-lore-brackern-02.webp"
+  },
+  "gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-overview-first-result.webp": {
+    "sha256": "1d5fdc21f055ed6e0020fac8044799dc08637b3a47a2c5402617cea4841bd6a1",
+    "to": "gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-overview-first-result-01.webp"
+  },
+  "gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-player-harassment.webp": {
+    "sha256": "0e64a10cf39ca039988ee438caabd07ed0422e697184552119215d5151e43b50",
+    "to": "gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-player-harassment-04.webp"
+  },
+  "gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp": {
+    "sha256": "38874a6a22289fc490d9d8c0c71837d8d8fae86104a8a50058efc585c5a637c5",
+    "to": "gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-card-first-organic-result-05.webp"
+  },
+  "gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-omissions-two-citations.webp": {
+    "sha256": "95d9bede284861c3fa164c0b7ae7145d930132b13c51daf8ccd1ab8e57d0a176",
+    "to": "gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-omissions-two-citations-03.webp"
+  },
+  "gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp": {
+    "sha256": "46766d1e963da0fcde1a980f6a170af6efb90ea8381168946261fcf4e7b1547c",
+    "to": "gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-career-claim-01.webp"
+  },
+  "gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp": {
+    "sha256": "bfeeedc857ecea36626b20813bedef502296403e906943a4466afcbe3a6f4755",
+    "to": "gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-empathy-elegy-clan-ferros-02.webp"
+  },
+  "gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-investigation-source.webp": {
+    "sha256": "b59813d35154ade79014c42382139129ace101445448f262e9d697d6f48b0299",
+    "to": "gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-investigation-source-03.webp"
+  },
+  "gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-hextech.webp": {
+    "sha256": "481a3aefdf2d810a5d01fa0d6aa458483fdd115d848eb27cc5c7e8a391ce1d37",
+    "to": "gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-brackern-hextech-03.webp"
+  },
+  "gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-song-source.webp": {
+    "sha256": "7e5ed92d7c6a3bb0cb6aad6f7a03d03717e05c1c48124a3e212594929a5bff38",
+    "to": "gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-brackern-song-source-05.webp"
+  },
+  "gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-investigation-links.webp": {
+    "sha256": "a1c195c8c951814878001840d58b1153be9a892427c03f65dd9df7297649d523",
+    "to": "gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-investigation-links-02.webp"
+  },
+  "gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-omitted-developer-notes.webp": {
+    "sha256": "7da25dab7d3ef416ea9c56d34bb1172acd292656c60a7ff167bb9671ca0f46d8",
+    "to": "gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-omitted-developer-notes-04.webp"
+  },
+  "gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-video-results.webp": {
+    "sha256": "262e36a8958c7e486b83d2d41671bfdfb8652378c35cb7fc3e8cc50fa23266b9",
+    "to": "gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-video-results-01.webp"
+  },
+  "gemini/tbskyen-seraphine-2026-12-28/tbskyen-seraphine-google-ai-overview-voice-credits.webp": {
+    "sha256": "b2e477a4120c219b5a90a330b542449c7e62fcb613c99c4ce9f2ef4695253067",
+    "to": "gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-tbskyen-seraphine-ai-overview-voice-credits.webp"
+  },
+  "misogyny-player-abuse/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png": {
+    "sha256": "c0c50c258ea82f5a7e1e05d012cfa34b21a9c5a15a4d889290902fb5eb7c8050",
+    "to": "misogyny-player-abuse/2026-12-18-reddit-as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png"
+  },
+  "nickyboi/death-threats/google-ai-overview.webp": {
+    "sha256": "f4980b9e8fc633d90c681ce7afe59b1068e25a80a59aeee3ed1d016116493a83",
+    "to": "nickyboi/death-threats/2026-12-31-google-did-seraphine-fans-send-nickyboi-death-threat-ai-overview.webp"
+  },
+  "nickyboi/death-threats/patreon-reply.webp": {
+    "sha256": "6a8d40f290b7dfe658b4b48fc55d0967fb91aef02b73e38ba395e174a91496fb",
+    "to": "nickyboi/death-threats/2026-11-04-patreon-nickyboi-death-threats-reply.webp"
+  },
+  "nickyboi/death-threats/reddit-comments.webp": {
+    "sha256": "5630970a489c75c13c2f9b830494bf3ba2c1523a4631d255465e99c6e89402ac",
+    "to": "nickyboi/death-threats/2026-11-03-reddit-nickyboi-death-threats-comments.webp"
+  },
+  "patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp": {
+    "sha256": "8339a9beb98093ebe6cfa49eb5f08e6d8c8db06b5fc111c83a36727f1f098318",
+    "to": "patreon/tbskyen/2026-11-04/2026-11-04-patreon-tbskyen-message-timestamp.webp"
+  },
+  "patreon/tbskyen/2026-11-04/tbskyen-patreon-personal-insult-and-block.webp": {
+    "sha256": "a8c841aa084cc8e6f49e87bc16e63de5a8d189c819f6925a438d6f71663a35fb",
+    "to": "patreon/tbskyen/2026-11-04/2026-11-04-patreon-tbskyen-personal-insult-and-block.webp"
+  },
+  "reddit-first-lore-share/first-lore-post-title.png": {
+    "sha256": "3e77966091037de3b54a971263bbda42dc7a96bcd4975d1062e977aaaff4f570",
+    "to": "reddit-first-lore-share/2026-12-14-reddit-first-lore-post-title.png"
+  },
+  "reddit-shadowban/account-ban-notice-22-november.png": {
+    "sha256": "fa73d950652d4f41dd79a3e0639b5e56fab803cb19d092de43645c5a35af084a",
+    "to": "reddit-shadowban/2026-11-29-reddit-account-ban-notice-22-november.png"
+  },
+  "reddit-shadowban/account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png": {
+    "sha256": "9fa203b7c46b2c7032ba3e1a16f69de68f9236796e6a38db54ce731b7a7d8166",
+    "to": "reddit-shadowban/2026-11-30-reddit-account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png"
+  },
+  "reddit-shadowban/anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png": {
+    "sha256": "8d2ce71f75b6258e74490f5a948a3051fd87f883fd4eeedd30bc2a465d579179",
+    "to": "reddit-shadowban/2026-11-30-reddit-anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png"
+  },
+  "reddit-shadowban/building-community-top-commenter-achievements.png": {
+    "sha256": "4404513e9f858378b682a660ffa4214c5b0a57f933f43e387ea8364a38b63dee",
+    "to": "reddit-shadowban/2026-11-30-reddit-building-community-top-commenter-achievements.png"
+  },
+  "reddit-shadowban/community-profile-inspection.png": {
+    "sha256": "df0cf763268f7a4d5a88c03a74ec14c6e8613aaa502c5ae9084d4a78d5b818a8",
+    "to": "reddit-shadowban/2026-11-29-reddit-community-profile-inspection.png"
+  },
+  "reddit-shadowban/contributor-history-and-support-tickets.png": {
+    "sha256": "301d12727bcea2f952c6dc56415094f0a8357ccb0c2cbec7b6e7f16c52705c63",
+    "to": "reddit-shadowban/2026-11-29-reddit-contributor-history-and-support-tickets.png"
+  },
+  "reddit-shadowban/happened-again-within-a-few-days.png": {
+    "sha256": "435341c65dd126643321428579a48dd149b2b4c3fe538695ed8a09f229031d90",
+    "to": "reddit-shadowban/2026-11-30-reddit-happened-again-within-a-few-days.png"
+  },
+  "reddit-shadowban/happy-birthday-seraphine-interesting-implication-people-missed.png": {
+    "sha256": "253f0d335ac9cabd248c3b680b4fb8dd1b115f346caae105921e84020820d826",
+    "to": "reddit-shadowban/2026-11-30-reddit-happy-birthday-seraphine-interesting-implication-people-missed.png"
+  },
+  "reddit-shadowban/hopefully-her-goofiness-is-preserved.png": {
+    "sha256": "e1bb961353fbee952205329cb03d3117124d45c114d7ef026a90d109a6797654",
+    "to": "reddit-shadowban/2026-11-30-reddit-hopefully-her-goofiness-is-preserved.png"
+  },
+  "reddit-shadowban/incident-resolved-root-cause-undetermined.png": {
+    "sha256": "585d0aab4a03023bf9982325001b1b453e20cfe26f1f31fbc4708ede0de9f7d4",
+    "to": "reddit-shadowban/2026-11-29-reddit-incident-resolved-root-cause-undetermined.png"
+  },
+  "reddit-shadowban/initial-shadowban-discussion-high-cqs.png": {
+    "sha256": "d1556943c9b3e68994a5e4a9573e0b4f2586d6facbdbcf6b7c11054d208e7c13",
+    "to": "reddit-shadowban/2026-11-29-reddit-initial-shadowban-discussion-high-cqs.png"
+  },
+  "reddit-shadowban/just-unsubbed-from-leagueofmemes.png": {
+    "sha256": "7f8c49f2a225d18fe3e2c823cac996d4646f77964e86bb09b70c32a4e000a01f",
+    "to": "reddit-shadowban/2026-11-30-reddit-just-unsubbed-from-leagueofmemes.png"
+  },
+  "reddit-shadowban/sg-sera-has-a-skarner-plushie.png": {
+    "sha256": "5d666fa94d8f8d396f00c40e0fb833e763724cdfad3f10547751e7816e7364c9",
+    "to": "reddit-shadowban/2026-11-30-reddit-sg-sera-has-a-skarner-plushie.png"
+  },
+  "reddit-shadowban/you-dont-even-know-him-leagueofmemes.png": {
+    "sha256": "1e93201114ec28828c9f059bc98c9358b5d1b839b423a69d4b65f23fdd7ff5b7",
+    "to": "reddit-shadowban/2026-11-30-reddit-you-dont-even-know-him-leagueofmemes.png"
+  },
+  "reddit-shadowban/you-dont-even-know-him-lux.png": {
+    "sha256": "8ff88b10bb5b83874551b869c2dfdf338f87099b3b7fad1a435be1b4f1147ae6",
+    "to": "reddit-shadowban/2026-11-30-reddit-you-dont-even-know-him-lux.png"
+  },
+  "reddit/stage-2/01-post-title-and-stage-one.webp": {
+    "sha256": "7ccc103ace2500f20d742420140988a96df96277a5dd67995ab57cebe0f1b40f",
+    "to": "reddit/stage-2/2026-12-20-reddit-stage-2-post-title-and-stage-one-01.webp"
+  },
+  "reddit/stage-2/02-official-wiki-historical-lore-correction.webp": {
+    "sha256": "7a5f7c0fe7ae316d9640d33f0b4f0896aa5ecc93207b7b72df2f179fd7c3bb94",
+    "to": "reddit/stage-2/2026-12-20-reddit-stage-2-official-wiki-historical-lore-correction-02.webp"
+  },
+  "reddit/stage-2/03-official-wiki-audio-corrections.webp": {
+    "sha256": "c2b8fc0b5e18df4b04ef4b0458588aafdc1e800c998449606e5322b976354772",
+    "to": "reddit/stage-2/2026-12-20-reddit-stage-2-official-wiki-audio-corrections-03.webp"
+  },
+  "reddit/stage-2/04-wikipedia-original-lore-and-voice-credit.webp": {
+    "sha256": "64ac5defaddc959df928e838d5b9cbf78958eba0db997ae243a3da4980a5e3aa",
+    "to": "reddit/stage-2/2026-12-20-reddit-stage-2-wikipedia-original-lore-and-voice-credit-04.webp"
+  },
+  "reddit/stage-2/05-wikipedia-employment-and-international-reception.webp": {
+    "sha256": "9a2be74f642069c2d3662941d88fc306d2de926a415eee993c384a6537c22eea",
+    "to": "reddit/stage-2/2026-12-20-reddit-stage-2-wikipedia-employment-and-international-reception-05.webp"
+  },
+  "reddit/stage-2/06-wikipedia-two-rollbacks.webp": {
+    "sha256": "403819ab258a6004aa51a161b2dbd676984368f1cd62a0c8d5731d092ad9774e",
+    "to": "reddit/stage-2/2026-12-20-reddit-stage-2-wikipedia-two-rollbacks-06.webp"
+  },
+  "reddit/stage-2/07-wikipedia-genocide-narrative-correction.webp": {
+    "sha256": "a7d5fb633a85b5459b15774c96d5bd4376d8949ff6a7d6f3e59edab31404d57e",
+    "to": "reddit/stage-2/2026-12-20-reddit-stage-2-wikipedia-genocide-narrative-correction-07.webp"
+  },
+  "reddit/stage-2/08-seo-ai-genocide-narrative.webp": {
+    "sha256": "95a52af4a13e439f6b4f5f72235743654e028824d4d3c449b41d465b8a112ecf",
+    "to": "reddit/stage-2/2026-12-20-reddit-stage-2-seo-ai-genocide-narrative-08.webp"
+  },
+  "reddit/stage-2/09-conclusion-and-engagement.webp": {
+    "sha256": "55ff7eabc8b1b6c033a2fe2568d84235712c8f2e20e4aa75781673849fc6c586",
+    "to": "reddit/stage-2/2026-12-20-reddit-stage-2-conclusion-and-engagement-09.webp"
+  },
+  "seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp": {
+    "sha256": "8aafea32f72e13e5d34d7fbe72db43e495cb9e4cc0c8627f06385999f73c773c",
+    "to": "seo/2026-10-22-x-deicideares-skarner-engagement.webp"
+  },
+  "seo/seraphine-deicideares-2026-10-29-historical-access.webp": {
+    "sha256": "c93d05a930e5876f828273985589baa5873c6b21852aa47f747a0d1dff13d76f",
+    "to": "seo/2026-10-29-x-deicideares-historical-access.webp"
+  },
+  "seo/seraphine-deicideares-2026-10-29-source-offer.webp": {
+    "sha256": "681c6ce49c3ac7e6208c888b313f6eb5c920ed4f616d37a58d094e84b588c2e6",
+    "to": "seo/2026-10-29-x-deicideares-source-offer.webp"
+  },
+  "seo/seraphine-deicideares-2026-10-30-repost-response.webp": {
+    "sha256": "ce5656513f86a5ce2d885685b116965755ca82c6bc19c83de4433eeb080fc073",
+    "to": "seo/2026-10-30-x-deicideares-repost-response.webp"
+  },
+  "seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp": {
+    "sha256": "89b12aad776551a4aa462379629b6365576f6a5fffbe607f662b7b9c8ed32215",
+    "to": "seo/2026-12-26-tiktok-deicideares-account-not-found.webp"
+  },
+  "seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp": {
+    "sha256": "22bb76748507c516704372e79e68280dbb967940857d58c605b0d550d0263073",
+    "to": "seo/2026-12-26-tiktok-deicideares-comment.webp"
+  },
+  "seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp": {
+    "sha256": "3879dffd31ef878b4d273550764a401c3d35429bda6a9ef384064282d156b58e",
+    "to": "seo/2026-12-26-tiktok-deicideares-gameplay.webp"
+  },
+  "seo/seraphine-deicideares-2026-12-26-x-quote-post.webp": {
+    "sha256": "9f46bd52db55c0d65f71bd0ae1b32399e77881130233a485bdb5efb652deb892",
+    "to": "seo/2026-12-26-x-deicideares-quote-post.webp"
+  },
+  "seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp": {
+    "sha256": "3545c3f1c0c8f22bfe11e5bf89838d7d88cb321eeefd88305f52cb946dc42c9a",
+    "to": "seo/2026-12-26-x-deicideares-reply-and-block.webp"
+  },
+  "seo/seraphine-deicideares-2026-12-31-tiktok-questions-1.webp": {
+    "sha256": "72c8ceb74ff2a95464835dd2584aed13c14d3083832ae2c0dd28c39a7421edab",
+    "to": "seo/2026-12-31-tiktok-deicideares-questions-01.webp"
+  },
+  "seo/seraphine-deicideares-2026-12-31-tiktok-questions-2.webp": {
+    "sha256": "4f1b63c65af4a594a2a790761a7d9939b66574b49bec530d0a1502341e2390d0",
+    "to": "seo/2026-12-31-tiktok-deicideares-questions-02.webp"
+  },
+  "seo/seraphine-deicideares-2026-12-31-youtube-questions.webp": {
+    "sha256": "1e11de0598bde6f71cfd912a0d26475b83720adf27a68b0a87bccd690c71a2c2",
+    "to": "seo/2026-12-31-youtube-deicideares-questions.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/battle-dove-seraphine-could-use-a-little-more-bird-in-the-costume/comment.webp": {
+    "sha256": "c65fc0167b4cd538fd30652e04a8d01cc86ce29e84f7b6bae0a8bae6084b0805",
+    "to": "tiktok/tbskyen/2026-12-25/battle-dove-seraphine-could-use-a-little-more-bird-in-the-costume/2026-12-25-tiktok-tbskyen-battle-dove-seraphine-could-use-a-little-more-bird-in-the-costume-comment.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/battle-dove-seraphine-could-use-a-little-more-bird-in-the-costume/video.webp": {
+    "sha256": "3bb0f8470be73094417f1ad7bf0c358d856878a306e0d741f9cc558f64dfd4b8",
+    "to": "tiktok/tbskyen/2026-12-25/battle-dove-seraphine-could-use-a-little-more-bird-in-the-costume/2026-12-25-tiktok-tbskyen-battle-dove-seraphine-could-use-a-little-more-bird-in-the-costume-video.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/finally-a-pop-star-skin-for-seraphine/comment.webp": {
+    "sha256": "06b7a78e6a08561cf1eb867022bba0a3830712d0c1a1c931ebb82d76b0c92712",
+    "to": "tiktok/tbskyen/2026-12-25/finally-a-pop-star-skin-for-seraphine/2026-12-25-tiktok-tbskyen-finally-a-pop-star-skin-for-seraphine-comment.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/finally-a-pop-star-skin-for-seraphine/video.webp": {
+    "sha256": "94dc6617a43330b0e3d575e70413effc5c4ff3072119a87ad2dcba466274697d",
+    "to": "tiktok/tbskyen/2026-12-25/finally-a-pop-star-skin-for-seraphine/2026-12-25-tiktok-tbskyen-finally-a-pop-star-skin-for-seraphine-video.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/seraphine-seraphinelol-gaming-characterdesign-leaguetiktok/comment.webp": {
+    "sha256": "1ea2f9e39891ae59b7fa3cc02a02693c5a50c64aaf0f4bcdc6aac9079a88520e",
+    "to": "tiktok/tbskyen/2026-12-25/seraphine-seraphinelol-gaming-characterdesign-leaguetiktok/2026-12-25-tiktok-tbskyen-seraphine-seraphinelol-gaming-characterdesign-leaguetiktok-comment.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/seraphine-seraphinelol-gaming-characterdesign-leaguetiktok/video.webp": {
+    "sha256": "3bcdbfa1037e8a16298e77b219a3791cdc46393f4be8943a495ea40da0cbf365",
+    "to": "tiktok/tbskyen/2026-12-25/seraphine-seraphinelol-gaming-characterdesign-leaguetiktok/2026-12-25-tiktok-tbskyen-seraphine-seraphinelol-gaming-characterdesign-leaguetiktok-video.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/seraphine-seraphinelol-seraphinekda-kdaseraphine-kda-gaming/comment.webp": {
+    "sha256": "ab1362196c9bbc0496be917b0e6249343b38c2ed44395876350e09313e255309",
+    "to": "tiktok/tbskyen/2026-12-25/seraphine-seraphinelol-seraphinekda-kdaseraphine-kda-gaming/2026-12-25-tiktok-tbskyen-seraphine-seraphinelol-seraphinekda-kdaseraphine-kda-gaming-comment.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/seraphine-seraphinelol-seraphinekda-kdaseraphine-kda-gaming/video.webp": {
+    "sha256": "90313d1aea342ea274ce34d8fa03e2a7c9e57b2f9d4656159607609d533e6a44",
+    "to": "tiktok/tbskyen/2026-12-25/seraphine-seraphinelol-seraphinekda-kdaseraphine-kda-gaming/2026-12-25-tiktok-tbskyen-seraphine-seraphinelol-seraphinekda-kdaseraphine-kda-gaming-video.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/comment.webp": {
+    "sha256": "a81e0a5cb52d912904848c13146ed2fd12b9ecf32755ea48d8614d846b41261d",
+    "to": "tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/2026-12-25-tiktok-tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take-comment.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/video-secondary.webp": {
+    "sha256": "cf39f7356b62571de399f994561f913b364befc300009ea3b2b6d7c238882d06",
+    "to": "tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/2026-12-25-tiktok-tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take-video-secondary.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/video.webp": {
+    "sha256": "a9652d4cc891a92d2cee5d70b6d1a967e71e6a263edf8991d2c928ece7ef78b9",
+    "to": "tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/2026-12-25-tiktok-tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take-video.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/twitter-suqling-artstation-suqling/comment.webp": {
+    "sha256": "bd6c0f29a28bcc6648ebdadd030cb079165e7ef3ea83e88af496e0dd735a7aef",
+    "to": "tiktok/tbskyen/2026-12-25/twitter-suqling-artstation-suqling/2026-12-25-tiktok-tbskyen-twitter-suqling-artstation-suqling-comment.webp"
+  },
+  "tiktok/tbskyen/2026-12-25/twitter-suqling-artstation-suqling/video.webp": {
+    "sha256": "d69f54ebf6b32fcc9217ba4862e4e83387abf76b13336f1de5e0abab60fe978d",
+    "to": "tiktok/tbskyen/2026-12-25/twitter-suqling-artstation-suqling/2026-12-25-tiktok-tbskyen-twitter-suqling-artstation-suqling-video.webp"
+  }
+}

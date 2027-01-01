@@ -25,7 +25,7 @@ The same article explains the musical expression of her empathy, her desire to e
 
 In [Why Seraphine Is Everything Wrong With Modern League of Legends](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/), NickyBoi uses the characterisation **“<span data-nosnippet="">narcissistic, selfish sociopath</span>”** during the segment at approximately 10:47–11:32.
 
-The investigation's [timestamped capture](/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png) documents the use of concept artwork originating in Riot's developer article at [10:07](/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png), approximately forty seconds before the relevant segment begins.
+The investigation's [timestamped capture](/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png) documents the use of concept artwork originating in Riot's developer article at [10:07](/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png), approximately forty seconds before the relevant segment begins.
 
 | Date or timestamp | Evidence |
 | --- | --- |

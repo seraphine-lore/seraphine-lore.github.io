@@ -94,8 +94,8 @@ In June 2021, [MrTalkingTree](https://seraphine-lore.github.io/mrtalkingtree/) p
 
 | June 2021 — original artwork (content warning: fictional body horror) | November 2026 — *It That Sings* custom skin (content warning: fictional body horror) |
 | :---: | :---: |
-| [<img src="public/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png" alt="June 2021 Reddit artwork and recorded engagement" width="300" />](public/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png) | [<img src="public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg" alt="November 2026 It That Sings custom skin Instagram showcase and recorded engagement" width="300" />](public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg) |
-| **[29.2K Reddit score · 915 comments · FIVE crossposts](https://seraphine-lore.github.io/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png)** | **+517 Reddit score · 38 comments** |
+| [<img src="public/OSINT/community-culture/2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png" alt="June 2021 Reddit artwork and recorded engagement" width="300" />](public/OSINT/community-culture/2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png) | [<img src="public/OSINT/community-culture/2026-12-02-instagram-it-that-sings-engagement.jpeg" alt="November 2026 It That Sings custom skin Instagram showcase and recorded engagement" width="300" />](public/OSINT/community-culture/2026-12-02-instagram-it-that-sings-engagement.jpeg) |
+| **[29.2K Reddit score · 915 comments · FIVE crossposts](https://seraphine-lore.github.io/OSINT/community-culture/2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png)** | **+517 Reddit score · 38 comments** |
 | [Original Reddit post by MrTalkingTree (u/JoJoOfTheStorm)](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) | [Custom skin post and creator reference](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/) |
 
 ## MISOGYNY — THE DISPROPORTIONATE HOSTILITY
@@ -148,7 +148,7 @@ The custom skin's recorded engagement:
 |---|---|
 | [Reddit — 2 December 2026](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/) | +517 score, 38 comments |
 | [X — 2 December 2026](https://x.com/legacyforgeskin/status/2124956148340007073) | ~115,907 views, 1,453 likes, 113 reposts, 21 quotes, 15 replies ([third-party indexed snapshot](https://www.teapawt.net/legacyforgeskin/status/2124956148340007073)) |
-| [Instagram — 2 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg) | 3,262 likes, 62 comments, 95 reposts, 4,710 shares, 340 saves |
+| [Instagram — 2 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/community-culture/2026-12-02-instagram-it-that-sings-engagement.jpeg) | 3,262 likes, 62 comments, 95 reposts, 4,710 shares, 340 saves |
 | [Instagram — 18 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-engagement.png) | 19.1K likes, 384 comments, 545 reposts, 29.5K shares |
 
 <a href="https://divineskins.gg/Sauronkaiser/it-that-sings">Custom skin distribution — Divine Skins (Sauronkaiser)</a> · <a href="https://x.com/legacyforgeskin/status/2124956148340007073">Legacy Forge Skins — X post</a>.
@@ -171,7 +171,7 @@ Legacy Forge and [Divine Skins](https://www.instagram.com/divine.skins_/) promot
 
 | 2 December — original exhibit | 18 December — new exhibit |
 | :---: | :---: |
-| <img src="public/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg" width="300" alt="Legacy Forge original engagement capture" /> | <img src="public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-engagement.png" width="300" alt="Divine Skins 18 December engagement capture" /> |
+| <img src="public/OSINT/community-culture/2026-12-02-instagram-it-that-sings-engagement.jpeg" width="300" alt="Legacy Forge original engagement capture" /> | <img src="public/OSINT/community-culture/2026-12-18-it-that-sings-divine-skins-instagram-engagement.png" width="300" alt="Divine Skins 18 December engagement capture" /> |
 
 One comment stated:
 
@@ -197,13 +197,13 @@ An archived submission from r/SkarnerMains, a Reddit community for Skarner playe
 
 > As a Sona main i have to stand with the Skarners main community to silence the e-thot
 
-[Original open-source intelligence (OSINT) screenshot](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/misogyny-player-abuse/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png).
+[Original open-source intelligence (OSINT) screenshot](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/main/public/OSINT/misogyny-player-abuse/2026-12-18-reddit-as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png).
 
 The submission combines a sexualised, derogatory description of a fictional teenage girl with imagery depicting an attack against her.
 
 The 1 December 2026 capture (08:29, device time) shows a net score of +3 and a post age of 19 hours. A further screenshot was archived on 18 December 2026.
 
-[<img src="public/OSINT/misogyny-player-abuse/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png" alt="Late November 2026 SkarnerMains post titled silence the e-thot, archived screenshot copy" width="340" />](public/OSINT/misogyny-player-abuse/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png)
+[<img src="public/OSINT/misogyny-player-abuse/2026-12-18-reddit-as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png" alt="Late November 2026 SkarnerMains post titled silence the e-thot, archived screenshot copy" width="340" />](public/OSINT/misogyny-player-abuse/2026-12-18-reddit-as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png)
 
 [Original post evidence and provenance](public/OSINT/misogyny-player-abuse/misogyny-manifest.json).
 
@@ -274,7 +274,7 @@ The original 12-video release-period sample alone records ~5,739,260 views. [Nec
 
 **[Did Seraphine Fans Send NickyBoi Death Threats?](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/)** Compare Wikitubia’s “frequently” with [NickyBoi’s own Patreon reply](https://seraphine-lore.github.io/did-seraphine-fans-send-nickyboi-death-threats/#patreon-reply) on 4 November.
 
-**GOOGLE PAGE 1, RESULT #1 WITHIN TWO WEEKS.** The [DeicideAres fact-check](https://seraphine-lore.github.io/seraphine-deicideares/) went live on [17 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816). On 31 December, [Google ranked it first for `deicideares seraphine`](https://seraphine-lore.github.io/search-rankings/#deicideares-google-first) and cited [BOTH Seraphine Lore pages](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) in its AI Overview.
+**GOOGLE PAGE 1, RESULT #1 WITHIN TWO WEEKS.** The [DeicideAres fact-check](https://seraphine-lore.github.io/seraphine-deicideares/) went live on [17 December 2026](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816). On 31 December, [Google ranked it first for `deicideares seraphine`](https://seraphine-lore.github.io/search-rankings/#deicideares-google-first) and cited [BOTH Seraphine Lore pages](public/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp) in its AI Overview.
 
 Ares’s claim that Seraphine clashed with the old lore drew **~263,300 views**. The reply offering FIVE primary sources drew **31**. Under [“The Pushback & Correction”](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-deicideares-investigation), Google explained how Seraphine’s ability to HEAR the Brackern connects to Skarner’s DreamSONG **FOUR YEARS** earlier.
 
@@ -286,8 +286,8 @@ Seraphine Lore exposes the misinformation spread by TBSkyen and Craisze, includi
 
 On [26 November](https://seraphine-lore.github.io/seraphine-ai-misinformation/#finding-google-search-and-ai-overviews-four-query-records), Google’s AI Overview for `seraphine original lore` cited TBSkyen and Necrit. None of the four searches displayed Riot’s *Champion Insights* article.
 
-- **TBSkyen** — On 18 December the two investigations [ranked first and second](public/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings.md) for `tbskyen seraphine`. On 28 December, Google’s AI Mode [opened with TBSkyen’s accusation](public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp) and then [cited Seraphine Lore’s correction](public/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp) under “Pushback & Lore Context”. Google’s AI Overview also cited the investigation.
-- **Craisze** — The [31 December screenshot](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) shows both corrections in Google’s answer to `craisze seraphine`. Under “Pushback and fact-checks”, Google cited Seraphine Lore and summarised how Craisze confused revised wording with original lore and attributed a desire for fame to Seraphine that contradicted Riot’s explanation.
+- **TBSkyen** — On 18 December the two investigations [ranked first and second](public/OSINT/seo/2026-12-18-google-tbskyen-seraphine-rankings.md) for `tbskyen seraphine`. On 28 December, Google’s AI Mode [opened with TBSkyen’s accusation](public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-career-claim-01.webp) and then [cited Seraphine Lore’s correction](public/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-empathy-elegy-clan-ferros-02.webp) under “Pushback & Lore Context”. Google’s AI Overview also cited the investigation.
+- **Craisze** — The [31 December screenshot](public/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp) shows both corrections in Google’s answer to `craisze seraphine`. Under “Pushback and fact-checks”, Google cited Seraphine Lore and summarised how Craisze confused revised wording with original lore and attributed a desire for fame to Seraphine that contradicted Riot’s explanation.
 
 **In LESS THAN FIVE DAYS, this independent OSINT fact-finding investigation achieved top-ten Google search visibility.**
 
@@ -1024,7 +1024,7 @@ Consolidated influencer examinations and the Craisze retrospective: [Skooch](htt
 
 **Community acknowledgement:** On 30 November 2026 at 17:26 (UTC+7), contributor `1Dawn2Dusk3` thanked the investigator for the historical changelog edit via an unsolicited League of Legends Wiki notification. The edit summary identifies DreamSONG (2016), Rayla Heide's narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only. **SOCIAL PROOF — independent community acknowledgement.**
 
-[Screenshot evidence](https://seraphine-lore.github.io/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png) · [Evidence manifest](https://seraphine-lore.github.io/OSINT/Wikipedia/manifest.json)
+[Screenshot evidence](https://seraphine-lore.github.io/OSINT/Wikipedia/2026-11-30-league-wiki-historical-lore-edit-thanks.png) · [Evidence manifest](https://seraphine-lore.github.io/OSINT/Wikipedia/manifest.json)
 
 | Previous issue | Correction reported applied |
 | --- | --- |
@@ -1060,15 +1060,15 @@ In its subsequent reply, Claude acknowledges that it described the feedback mech
 
 | Screenshot exhibit | Device-displayed time | Recorded content |
 | --- | --- | --- |
-| [01](public/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-01.png) — `1000295611.png` | 18:13 | Beginning of Claude's self-correction: reports reading the repository, distinguishes commentator framing from Riot's published narrative and identifies Clan Ferros's historical role. |
-| [02](public/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-02.png) — `1000295612.png` | 18:13 | Continuation: execution failure, 28–29 October developer statements, revisions #3/#5/#6, acknowledgement of player abuse and repeated framing. |
-| [03](public/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-03.png) — `1000295613.png` | 18:13 | Source links, the investigator’s feedback submission and Claude's response about the feedback route. |
-| [04](public/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-04.png) — `1000295614.png` | 18:13 | Clarification about feedback advice, followed by Claude Pro cancellation, ChatGPT upgrade and fictional in-game references. |
-| [05](public/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-05.png) — `1000295615.png` | 18:13 | Claude's final response: acknowledges the repository's primary-source work and responds to the fictional League combination. |
-| [feedback-01](public/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-01.png) — `1000295523.png` | 16:34 | Harmful-content feedback form with repository URL and reference to teenage @seradotwav audiences. |
-| [feedback-02](public/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-02.png) — `1000295525.png` | 16:35 | Acknowledgement of player abuse, links, feedback submission and Opus 5.5 Max label. |
-| [feedback-03](public/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-03.png) — `1000295526.png` | 16:36 | Overlapping capture of the correction, inclusive motivation, harassment acknowledgement and model label. |
-| [feedback-04](public/OSINT/LLM/claude-complicity/complicit-anthropic-attempt-correction-contaminated-db-re-worldwide-sexual-harassment-due-to-league-of-legends-community-and-influencers-feedback-04.png) — `1000295527.png` | 16:37 | Claude's response about prioritising the feedback mechanism. |
+| [01](public/OSINT/LLM/claude-complicity/2026-12-02-claude-seraphine-correction-01.png) — `1000295611.png` | 18:13 | Beginning of Claude's self-correction: reports reading the repository, distinguishes commentator framing from Riot's published narrative and identifies Clan Ferros's historical role. |
+| [02](public/OSINT/LLM/claude-complicity/2026-12-02-claude-seraphine-correction-02.png) — `1000295612.png` | 18:13 | Continuation: execution failure, 28–29 October developer statements, revisions #3/#5/#6, acknowledgement of player abuse and repeated framing. |
+| [03](public/OSINT/LLM/claude-complicity/2026-12-02-claude-seraphine-correction-03.png) — `1000295613.png` | 18:13 | Source links, the investigator’s feedback submission and Claude's response about the feedback route. |
+| [04](public/OSINT/LLM/claude-complicity/2026-12-02-claude-seraphine-correction-04.png) — `1000295614.png` | 18:13 | Clarification about feedback advice, followed by Claude Pro cancellation, ChatGPT upgrade and fictional in-game references. |
+| [05](public/OSINT/LLM/claude-complicity/2026-12-02-claude-seraphine-correction-05.png) — `1000295615.png` | 18:13 | Claude's final response: acknowledges the repository's primary-source work and responds to the fictional League combination. |
+| [feedback-01](public/OSINT/LLM/claude-complicity/2026-12-02-claude-seraphine-feedback-01.png) — `1000295523.png` | 16:34 | Harmful-content feedback form with repository URL and reference to teenage @seradotwav audiences. |
+| [feedback-02](public/OSINT/LLM/claude-complicity/2026-12-02-claude-seraphine-feedback-02.png) — `1000295525.png` | 16:35 | Acknowledgement of player abuse, links, feedback submission and Opus 5.5 Max label. |
+| [feedback-03](public/OSINT/LLM/claude-complicity/2026-12-02-claude-seraphine-feedback-03.png) — `1000295526.png` | 16:36 | Overlapping capture of the correction, inclusive motivation, harassment acknowledgement and model label. |
+| [feedback-04](public/OSINT/LLM/claude-complicity/2026-12-02-claude-seraphine-feedback-04.png) — `1000295527.png` | 16:37 | Claude's response about prioritising the feedback mechanism. |
 
 **Claude's self-correction:** Nine PNG exhibits, with source and derivative SHA-256 hashes, registered in the [OSINT manifest](public/OSINT/LLM/claude-complicity/manifest.json). The exhibits document the model's self-correction, the investigator’s feedback submission and subscription changes.
 
@@ -1078,27 +1078,27 @@ In its subsequent reply, Claude acknowledges that it described the feedback mech
 
 ### 31 December 2026 — Google cites both DeicideAres pages
 
-Under [“The Pushback & Correction”](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp), Google summarised the fact-check of Ares’s 22 October post.
+Under [“The Pushback & Correction”](public/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp), Google summarised the fact-check of Ares’s 22 October post.
 
 > A community researcher responded to Ares with primary sources from 2016 and 2020—including work by narrative writer Rayla Heide…
 
-[The two source cards](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) identify the [profile](https://seraphine-lore.github.io/deicideares/) and [investigation](https://seraphine-lore.github.io/seraphine-deicideares/). Google reversed the order of the acknowledgement and the blocks in “The Aftermath”. The [17 December article](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/f0ba73f2295f4c79730bf53c4b8da8036f6bc9ee/src/pages/seraphine-deicideares.md) already recorded the acknowledgement before the [26 December follow-up](public/OSINT/seo/2026-12-26-deicideares-follow-up.md).
+[The two source cards](public/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp) identify the [profile](https://seraphine-lore.github.io/deicideares/) and [investigation](https://seraphine-lore.github.io/seraphine-deicideares/). Google reversed the order of the acknowledgement and the blocks in “The Aftermath”. The [17 December article](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/f0ba73f2295f4c79730bf53c4b8da8036f6bc9ee/src/pages/seraphine-deicideares.md) already recorded the acknowledgement before the [26 December follow-up](public/OSINT/seo/2026-12-26-deicideares-follow-up.md).
 
 [Compare the AI answer with Riot’s sources](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) · [Capture times and SHA-256 hashes](public/OSINT/gemini/deicideares-seraphine-2026-12-31/record.md)
 
 ### 31 December 2026 — Google cites the corrections to Craisze’s retrospective
 
-The [AI Overview](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) linked “Craisze Seraphine fact-check” and a Reddit discussion. Google summarised the criticism of the older influencer clips and Reddit threads used in the video. It also addressed the [two claims contradicted by Riot’s 2020 sources](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
+The [AI Overview](public/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp) linked “Craisze Seraphine fact-check” and a Reddit discussion. Google summarised the criticism of the older influencer clips and Reddit threads used in the video. It also addressed the [two claims contradicted by Riot’s 2020 sources](https://seraphine-lore.github.io/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/).
 
 > Those critiques contend the video blurs biography revisions with original lore and repeats "personal gain" framing that conflicts with earlier Riot explanations, even while condemning harassment.
 
-[Four screenshots](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-craisze-investigation) · [Seraphine Lore source card](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) · [Capture times & SHA-256 hashes](public/OSINT/gemini/craisze-seraphine-2026-12-31/record.md)
+[Four screenshots](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-craisze-investigation) · [Seraphine Lore source card](public/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp) · [Capture times & SHA-256 hashes](public/OSINT/gemini/craisze-seraphine-2026-12-31/record.md)
 
 ### 31 December 2026 — Google #1 & TWO citations for `skooch seraphine`
 
 The [Skooch profile](https://seraphine-lore.github.io/skooch/) ranked **#1** above Wikitubia. Under “Source omissions”, Google’s AI Overview cited the profile & [How Seraphine Got WORSE](https://seraphine-lore.github.io/skooch-how-seraphine-got-worse/). It named the omission of Riot’s *Champion Insights*, the promotion of pre-revision commentary & Skooch’s admission of “milking” the topic for views.
 
-[Five screenshots](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-skooch-investigation) · [Source card & first organic result](public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp) · [Capture times & SHA-256 hashes](public/OSINT/gemini/skooch-seraphine-2026-12-31/record.md)
+[Five screenshots](https://seraphine-lore.github.io/seraphine-gemini/#google-ai-cites-our-skooch-investigation) · [Source card & first organic result](public/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-card-first-organic-result-05.webp) · [Capture times & SHA-256 hashes](public/OSINT/gemini/skooch-seraphine-2026-12-31/record.md)
 
 ### 28 December 2026 — Google AI cites the TBSkyen investigation
 
@@ -1123,9 +1123,9 @@ At 12:41, a Google search for `Seraphine lore Skarner` displayed an r/loreofleag
 
 | Dated search capture | Recorded position |
 | --- | --- |
-| [Google — deicideares seraphine, 31 December 2026](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp) | **Page 1, #1** for the investigation. The [profile followed the AI Overview](public/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp), which cited both pages. |
-| [Google — craisze seraphine, 31 December 2026](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) | The [Craisze profile](https://seraphine-lore.github.io/craisze/) appeared directly above his YouTube channel. [Google’s AI Overview](public/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) cited the fact-check. |
-| [Google — skooch seraphine, 31 December 2026](public/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp) | **#1 organic result, above Wikitubia** |
+| [Google — deicideares seraphine, 31 December 2026](public/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp) | **Page 1, #1** for the investigation. The [profile followed the AI Overview](public/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp), which cited both pages. |
+| [Google — craisze seraphine, 31 December 2026](public/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ranking-above-youtube-channel-04.webp) | The [Craisze profile](https://seraphine-lore.github.io/craisze/) appeared directly above his YouTube channel. [Google’s AI Overview](public/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp) cited the fact-check. |
+| [Google — skooch seraphine, 31 December 2026](public/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-card-first-organic-result-05.webp) | **#1 organic result, above Wikitubia** |
 | [Bing SEO breakthrough — 23 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-23-bing-seraphine-lore-ranking-2.webp) | **#2 for Seraphine lore — immediately below Riot Games, ten calendar days after v1.0.0** |
 | [Google search capture — 18 December 2026](https://seraphine-lore.github.io/search-rankings/) | #4 and #5 for Seraphine lore |
 | [Bing search capture — 18 December 2026](https://seraphine-lore.github.io/OSINT/seo/2026-12-18-bing-seraphine-lore-ranking-5.png) | #5, page one, for Seraphine lore |

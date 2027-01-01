@@ -20,13 +20,13 @@ The screenshots confirm the result order and answer on 31 December, 14 calendar 
 
 Desktop clock as displayed on 31 December 2026. The first capture shows both the original search and Google’s spelling correction. The second continues the answer at “The Aftermath”.
 
-**[A1 · 17:43](deicideares-seraphine-google-first-result-and-ai-overview.webp)** — “Including results for deicideares seraphine”. Seraphine Lore ranks #1 on page 1, above the AI Overview.
+**[A1 · 17:43](2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp)** — “Including results for deicideares seraphine”. Seraphine Lore ranks #1 on page 1, above the AI Overview.
 
 Original file `seraphine-decide-ares-page-1-result-1(1).webp` · 2048 × 1267 · 141,146 bytes
 
 SHA-256 `3bcc04eb844208a0c44c6da2637a888976a93ed4ef3f0d47526a3b6971b1da19`
 
-**[A2 · 17:44](deicideares-seraphine-google-two-ai-citations-and-profile.webp)** — Google cites BOTH project pages. The profile also appears as the next organic result, above Reddit.
+**[A2 · 17:44](2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp)** — Google cites BOTH project pages. The profile also appears as the next organic result, above Reddit.
 
 Original file `seraphine-decide-ares-page-1-result-2(1).webp` · 2048 × 1201 · 91,876 bytes
 

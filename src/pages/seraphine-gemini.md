@@ -19,7 +19,7 @@ Wikitubia used the word **“frequently”**. When asked for evidence, [NickyBoi
 
 **WITHIN TWO WEEKS of publication**, [Seraphine Lore’s DeicideAres fact-check](/seraphine-deicideares/) ranked **#1 for `deicideares seraphine`**. The investigation appeared above the AI Overview. Google cited both the investigation and the [DeicideAres profile](/deicideares/) in its answer.
 
-**22 October 2026.** Ares incorrectly claimed Seraphine clashed with “the old lore”. [His post drew ~263,300 views](/OSINT/seo/2026-12-05-x-commentary-engagement.webp). The reply offering [FIVE surviving primary sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) drew **31**.
+**22 October 2026.** Ares incorrectly claimed Seraphine clashed with “the old lore”. [His post drew ~263,300 views](/OSINT/seo/2026-12-05-x-commentary-engagement.webp). The reply offering [FIVE surviving primary sources](/OSINT/seo/2026-10-29-x-deicideares-source-offer.webp) drew **31**.
 
 **31 December 2026.** Google put the correction directly in its AI Overview. Under **“The Pushback & Correction”**, it wrote:
 
@@ -33,21 +33,21 @@ In [DreamSONG (2016)](/skarner-dreamsong/), Skarner sings for his dead kin. “T
 
 ### What Google still got wrong
 
-In [“The Aftermath”](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp), Google put the blocks on X and TikTok **before** Ares acknowledged a reference error. The [article published on 17 December](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/f0ba73f2295f4c79730bf53c4b8da8036f6bc9ee/src/pages/seraphine-deicideares.md) already recorded his acknowledgement. The [26 December follow-up](/OSINT/seo/2026-12-26-deicideares-follow-up.md) documents the subsequent X reply and blocks.
+In [“The Aftermath”](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp), Google put the blocks on X and TikTok **before** Ares acknowledged a reference error. The [article published on 17 December](https://github.com/seraphine-lore/seraphine-lore.github.io/blob/f0ba73f2295f4c79730bf53c4b8da8036f6bc9ee/src/pages/seraphine-deicideares.md) already recorded his acknowledgement. The [26 December follow-up](/OSINT/seo/2026-12-26-deicideares-follow-up.md) documents the subsequent X reply and blocks.
 
 ### When did Google show the correction?
 
 [Google Search Console](/OSINT/seo/2026-12-31-deicideares-search-console.json) recorded a generative AI impression for the investigation on **21 December**, four calendar days after [publication](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816). On **29 December**, both pages registered generative AI impressions. The [page-level records](/search-rankings/#deicideares-google-first) omit the search terms.
 
-The [31 December capture](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp) confirms the #1 result and the correction **14 calendar days after publication**. Google may have shown them sooner.
+The [31 December capture](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp) confirms the #1 result and the correction **14 calendar days after publication**. Google may have shown them sooner.
 
 <figure id="deicideares-google-a1">
-  <a href="/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp" alt="Google displays “Including results for deicideares seraphine” above the Seraphine Lore investigation, the first organic result." width="2048" height="1267" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <a href="/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp" alt="Google displays “Including results for deicideares seraphine” above the Seraphine Lore investigation, the first organic result." width="2048" height="1267" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
   <figcaption>A1 · 17:43 · “Including results for deicideares seraphine”. Seraphine Lore ranks #1 on page 1, above the AI Overview.</figcaption>
 </figure>
 
 <figure id="deicideares-google-a2">
-  <a href="/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp" alt="Two seraphine-lore.github.io source cards for the DeicideAres profile and investigation, with the profile also listed below the AI Overview." width="2048" height="1201" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <a href="/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp" alt="Two seraphine-lore.github.io source cards for the DeicideAres profile and investigation, with the profile also listed below the AI Overview." width="2048" height="1201" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
   <figcaption>A2 · 17:44 · Google cites BOTH project pages. The profile also appears as the next organic result, above Reddit.</figcaption>
 </figure>
 
@@ -61,11 +61,11 @@ Within two weeks of the project’s launch on 13 December 2026, Google Search wa
 
 Seraphine Lore exposes the misinformation spread by TBSkyen and Craisze, including the false claim that Seraphine exploited the Brackern for personal gain. The project shows [how AI systems wrongly present that misinformation as fact](/seraphine-ai-comparison/) and uses Riot’s original sources to correct those answers.
 
-On [26 November](/seraphine-ai-misinformation/#finding-google-search-and-ai-overviews-four-query-records), Google’s AI Overview for `seraphine original lore` cited TBSkyen and Necrit. None of the four searches displayed Riot’s *Champion Insights* article. On 28 December, Google’s AI Mode [opened with TBSkyen’s accusation](/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp) that Seraphine exploited a Brackern soul to advance her career. Further down, under [“Pushback & Lore Context”](/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp), the same answer cited Seraphine Lore’s correction.
+On [26 November](/seraphine-ai-misinformation/#finding-google-search-and-ai-overviews-four-query-records), Google’s AI Overview for `seraphine original lore` cited TBSkyen and Necrit. None of the four searches displayed Riot’s *Champion Insights* article. On 28 December, Google’s AI Mode [opened with TBSkyen’s accusation](/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-career-claim-01.webp) that Seraphine exploited a Brackern soul to advance her career. Further down, under [“Pushback & Lore Context”](/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-empathy-elegy-clan-ferros-02.webp), the same answer cited Seraphine Lore’s correction.
 
 **Google AI Overview captured on 31 December 2026 · 12:42–12:43 · `craisze seraphine`**
 
-Google’s answer to `craisze seraphine` included the corrections to [Craisze’s](/craisze/) account of Seraphine’s original lore and his claim that she exploited the Brackern for fame. Under [“Pushback and fact-checks”](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp), Google’s AI Overview linked **“Craisze Seraphine fact-check”** and a Reddit discussion of the investigation. The [source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) identifies **seraphine-lore.github.io**.
+Google’s answer to `craisze seraphine` included the corrections to [Craisze’s](/craisze/) account of Seraphine’s original lore and his claim that she exploited the Brackern for fame. Under [“Pushback and fact-checks”](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp), Google’s AI Overview linked **“Craisze Seraphine fact-check”** and a Reddit discussion of the investigation. The [source card](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp) identifies **seraphine-lore.github.io**.
 
 Google summarised the criticism of Craisze’s reliance on older YouTube clips and Reddit threads, then addressed the two claims directly.
 
@@ -81,25 +81,25 @@ At 20:17 Craisze says, “I despise the hatred that this fandom has ingrained in
 
 ### Four screenshots of the Google result
 
-At 12:43, the [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) placed the Seraphine Lore profile directly above Craisze’s YouTube channel. The [Reddit project showcase](/seraphine-reddit-project-showcase/) followed the channel.
+At 12:43, the [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ranking-above-youtube-channel-04.webp) placed the Seraphine Lore profile directly above Craisze’s YouTube channel. The [Reddit project showcase](/seraphine-reddit-project-showcase/) followed the channel.
 
 <figure id="craisze-google-a1">
-  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-overview.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-overview.webp" alt="Google’s AI Overview for “craisze seraphine” identifies the 11 October retrospective and its origins in master’s coursework." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-overview-01.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-overview-01.webp" alt="Google’s AI Overview for “craisze seraphine” identifies the 11 October retrospective and its origins in master’s coursework." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A1 · 12:42:37 · Google’s AI Overview for “craisze seraphine” identifies the 11 October retrospective and its origins in master’s coursework.</figcaption>
 </figure>
 
 <figure id="craisze-google-a2">
-  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp" alt="Under “Pushback and fact-checks”, Google links the Seraphine Lore fact-check and a Reddit discussion. It summarises the criticism of the video’s sources, the biography revision and the personal-gain claim." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp" alt="Under “Pushback and fact-checks”, Google links the Seraphine Lore fact-check and a Reddit discussion. It summarises the criticism of the video’s sources, the biography revision and the personal-gain claim." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A2 · 12:42:41 · Under “Pushback and fact-checks”, Google links the Seraphine Lore fact-check and a Reddit discussion. It summarises the criticism of the video’s sources, the biography revision and the personal-gain claim.</figcaption>
 </figure>
 
 <figure id="craisze-google-a3">
-  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp" alt="The source card names seraphine-lore.github.io and shows the Craisze profile alongside the video." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp" alt="The source card names seraphine-lore.github.io and shows the Craisze profile alongside the video." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A3 · 12:42:53 · The source card names seraphine-lore.github.io and shows the Craisze profile alongside the video.</figcaption>
 </figure>
 
 <figure id="craisze-google-a4">
-  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp" alt="The Seraphine Lore profile appears directly above Craisze’s YouTube channel. The r/coolgithubprojects post follows the channel." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ranking-above-youtube-channel-04.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ranking-above-youtube-channel-04.webp" alt="The Seraphine Lore profile appears directly above Craisze’s YouTube channel. The r/coolgithubprojects post follows the channel." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A4 · 12:43:01 · The Seraphine Lore profile appears directly above Craisze’s YouTube channel. The r/coolgithubprojects post follows the channel.</figcaption>
 </figure>
 
@@ -111,9 +111,9 @@ At 12:43, the [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/crais
 
 **31 December 2026 · 00:11–00:12 · Google page 1 · #1 organic result for `skooch seraphine`**
 
-The [Skooch profile](/skooch/) ranked [above Wikitubia](/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp) under its earlier title, “Skooch — Gaming videos and Seraphine attention farming”. Google also displayed the profile in its AI Overview source cards.
+The [Skooch profile](/skooch/) ranked [above Wikitubia](/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-card-first-organic-result-05.webp) under its earlier title, “Skooch — Gaming videos and Seraphine attention farming”. Google also displayed the profile in its AI Overview source cards.
 
-Under **“Pushback & context around the coverage”**, Google linked [TWO investigations in one paragraph](/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-omissions-two-citations.webp). It cited the profile & [How Seraphine Got WORSE — Selective Evidence](/skooch-how-seraphine-got-worse/) for the criticism that Skooch “cherry-picked evidence”. Google named the omission of *Champion Insights*, the recommendation of pre-revision commentary & his admission that he was “milking” the subject for views.
+Under **“Pushback & context around the coverage”**, Google linked [TWO investigations in one paragraph](/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-omissions-two-citations-03.webp). It cited the profile & [How Seraphine Got WORSE — Selective Evidence](/skooch-how-seraphine-got-worse/) for the criticism that Skooch “cherry-picked evidence”. Google named the omission of *Champion Insights*, the recommendation of pre-revision commentary & his admission that he was “milking” the subject for views.
 
 ### What counted as evidence for K/DA?
 
@@ -142,27 +142,27 @@ At **10:13**, he promoted NickyBoi again.
 ### Google #1 for skooch seraphine
 
 <figure>
-  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-overview-first-result.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-overview-first-result.webp" alt="Google describes Skooch’s role in the 2020 backlash. The Skooch profile is the first result below the collapsed AI Overview." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-overview-first-result-01.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-overview-first-result-01.webp" alt="Google describes Skooch’s role in the 2020 backlash. The Skooch profile is the first result below the collapsed AI Overview." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A1 · 00:11:52 · Google describes Skooch’s role in the 2020 backlash. The Skooch profile is the first result below the collapsed AI Overview.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-marketing-lore-brackern.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-marketing-lore-brackern.webp" alt="Google summarises Skooch’s criticism of Riot’s marketing, his K/DA comparison &amp; the Brackern lore segment featuring NickyBoi." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-marketing-lore-brackern-02.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-marketing-lore-brackern-02.webp" alt="Google summarises Skooch’s criticism of Riot’s marketing, his K/DA comparison &amp; the Brackern lore segment featuring NickyBoi." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A2 · 00:11:56 · Google summarises Skooch’s criticism of Riot’s marketing, his K/DA comparison &amp; the Brackern lore segment featuring NickyBoi.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-omissions-two-citations.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-omissions-two-citations.webp" alt="Under “Source omissions”, Google links the Skooch profile &amp; the How Seraphine Got WORSE investigation. It names Champion Insights, pre-revision commentary &amp; Skooch’s admission about views." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-omissions-two-citations-03.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-omissions-two-citations-03.webp" alt="Under “Source omissions”, Google links the Skooch profile &amp; the How Seraphine Got WORSE investigation. It names Champion Insights, pre-revision commentary &amp; Skooch’s admission about views." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A3 · 00:12:00 · Under “Source omissions”, Google links the Skooch profile &amp; the How Seraphine Got WORSE investigation. It names Champion Insights, pre-revision commentary &amp; Skooch’s admission about views.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-player-harassment.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-player-harassment.webp" alt="Google discusses harassment of players &amp; developers, acknowledges that Skooch discouraged hostility between viewers &amp; displays Can We Talk About This? Seraphine at ~922,000 views." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-player-harassment-04.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-player-harassment-04.webp" alt="Google discusses harassment of players &amp; developers, acknowledges that Skooch discouraged hostility between viewers &amp; displays Can We Talk About This? Seraphine at ~922,000 views." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A4 · 00:12:05 · Google discusses harassment of players &amp; developers, acknowledges that Skooch discouraged hostility between viewers &amp; displays Can We Talk About This? Seraphine at ~922,000 views.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp" alt="The source card names seraphine-lore.github.io. The Skooch profile ranks first below the AI Overview, ahead of Wikitubia." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-card-first-organic-result-05.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-card-first-organic-result-05.webp" alt="The source card names seraphine-lore.github.io. The Skooch profile ranks first below the AI Overview, ahead of Wikitubia." width="939" height="2048" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A5 · 00:12:12 · The source card names seraphine-lore.github.io. The Skooch profile ranks first below the AI Overview, ahead of Wikitubia.</figcaption>
 </figure>
 
@@ -221,17 +221,17 @@ The opening repeats the career accusation as TBSkyen’s criticism. Scroll down 
 It also states that “Clan Ferros’s exploitation predated her”. Riot’s [2016 Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) traced the family’s wealth to Brackern crystal harvesting [generations before Seraphine was born](/seraphine-double-standards/).
 
 <figure>
-  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-career-claim.webp" alt="seraphine lore tbskyen — Google opens with TBSkyen’s criticism of the launch story and the suggestion that Seraphine exploited a Brackern soul for her career." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-career-claim-01.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-career-claim-01.webp" alt="seraphine lore tbskyen — Google opens with TBSkyen’s criticism of the launch story and the suggestion that Seraphine exploited a Brackern soul for her career." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A1 · Google opens with TBSkyen’s criticism of the launch story and the suggestion that Seraphine exploited a Brackern soul for her career.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-empathy-elegy-clan-ferros.webp" alt="seraphine lore tbskyen — Under “Pushback &amp; Lore Context”, Google links the TBSkyen analysis and discusses the ELEGY, developer intent and Clan Ferros." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-empathy-elegy-clan-ferros-02.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-empathy-elegy-clan-ferros-02.webp" alt="seraphine lore tbskyen — Under “Pushback &amp; Lore Context”, Google links the TBSkyen analysis and discusses the ELEGY, developer intent and Clan Ferros." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A2 · Under “Pushback &amp; Lore Context”, Google links the TBSkyen analysis and discusses the ELEGY, developer intent and Clan Ferros.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-investigation-source.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-lore-tbskyen-google-ai-mode-investigation-source.webp" alt="seraphine lore tbskyen — The AI Mode source card names seraphine-lore.github.io beneath the suggested follow-up questions." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-investigation-source-03.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-lore-tbskyen-ai-mode-investigation-source-03.webp" alt="seraphine lore tbskyen — The AI Mode source card names seraphine-lore.github.io beneath the suggested follow-up questions." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>A3 · The AI Mode source card names seraphine-lore.github.io beneath the suggested follow-up questions.</figcaption>
 </figure>
 
@@ -240,27 +240,27 @@ It also states that “Clan Ferros’s exploitation predated her”. Riot’s [2
 Beneath TBSkyen’s videos, Google’s AI Overview links both “TBSkyen — MINORS, Hate Wagon & COMPLICITY” and “TBSkyen — Influencer, Seraphine, Patreon & MINORS”. Under “Lore scrutiny”, it records the criticism that his videos **“selectively framed or omitted parts of Riot's developer notes and empathy context”**.
 
 <figure>
-  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-video-results.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-video-results.webp" alt="seraphine tbskyen — Google places a block of four videos above the Seraphine Lore result." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-video-results-01.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-video-results-01.webp" alt="seraphine tbskyen — Google places a block of four videos above the Seraphine Lore result." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>B1 · Google places a block of four videos above the Seraphine Lore result.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-investigation-links.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-investigation-links.webp" alt="seraphine tbskyen — The result summarises SEVEN VIDEOS and ~2,921,429 sampled views. The AI Overview below links the investigation and the TBSkyen profile." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-investigation-links-02.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-investigation-links-02.webp" alt="seraphine tbskyen — The result summarises SEVEN VIDEOS and ~2,921,429 sampled views. The AI Overview below links the investigation and the TBSkyen profile." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>B2 · The result summarises SEVEN VIDEOS and ~2,921,429 sampled views. The AI Overview below links the investigation and the TBSkyen profile.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-hextech.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-hextech.webp" alt="seraphine tbskyen — Google summarises TBSkyen’s criticisms of parasocial marketing, Hextech, Piltover and Zaun." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-brackern-hextech-03.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-brackern-hextech-03.webp" alt="seraphine tbskyen — Google summarises TBSkyen’s criticisms of parasocial marketing, Hextech, Piltover and Zaun." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>B3 · Google summarises TBSkyen’s criticisms of parasocial marketing, Hextech, Piltover and Zaun.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-omitted-developer-notes.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-omitted-developer-notes.webp" alt="seraphine tbskyen — Under “Later Takes &amp; Pushback”, Google records both his criticism of the hostility and the challenge to his use of Riot’s developer notes." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-omitted-developer-notes-04.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-omitted-developer-notes-04.webp" alt="seraphine tbskyen — Under “Later Takes &amp; Pushback”, Google records both his criticism of the hostility and the challenge to his use of Riot’s developer notes." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>B4 · Under “Later Takes &amp; Pushback”, Google records both his criticism of the hostility and the challenge to his use of Riot’s developer notes.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-song-source.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/seraphine-tbskyen-google-ai-overview-brackern-song-source.webp" alt="seraphine tbskyen — The seraphine-lore.github.io source card quotes the passage about the importance of SONG to the Brackern." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-brackern-song-source-05.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-seraphine-tbskyen-ai-overview-brackern-song-source-05.webp" alt="seraphine tbskyen — The seraphine-lore.github.io source card quotes the passage about the importance of SONG to the Brackern." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>B5 · The seraphine-lore.github.io source card quotes the passage about the importance of SONG to the Brackern.</figcaption>
 </figure>
 
@@ -269,7 +269,7 @@ Beneath TBSkyen’s videos, Google’s AI Overview links both “TBSkyen — MIN
 Reverse the names and the snippet changes from seven videos to Seraphine’s voice and singing credits. The AI Overview still links the investigation.
 
 <figure>
-  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/tbskyen-seraphine-google-ai-overview-voice-credits.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/tbskyen-seraphine-google-ai-overview-voice-credits.webp" alt="tbskyen seraphine — The search result names Michele Panu and Jasmine Clarke. The AI Overview underneath links the TBSkyen Seraphine Lore Investigation Report." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <a href="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-tbskyen-seraphine-ai-overview-voice-credits.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/tbskyen-seraphine-2026-12-28/2026-12-28-google-tbskyen-seraphine-ai-overview-voice-credits.webp" alt="tbskyen seraphine — The search result names Michele Panu and Jasmine Clarke. The AI Overview underneath links the TBSkyen Seraphine Lore Investigation Report." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
   <figcaption>C1 · The search result names Michele Panu and Jasmine Clarke. The AI Overview underneath links the TBSkyen Seraphine Lore Investigation Report.</figcaption>
 </figure>
 
@@ -321,8 +321,8 @@ Directly beneath it, Google’s AI Overview introduced Seraphine using an image 
 | Search requesting controversy | NO |
 
 <figure>
-  <a href="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-belle-delphine-pikachu.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-belle-delphine-pikachu.webp" alt="Google “seraphine lore” search on 25 December 2026 showing Riot’s official biography above the Belle Delphine–Seraphine composite with surprised Pikachu in the AI Overview." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
-  <figcaption>Exhibit 1 · 25 December 2026, 16:29 — The “seraphine lore” search displays the Belle Delphine–Seraphine composite and surprised Pikachu beneath Riot Games’ official biography. <a href="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-belle-delphine-pikachu.webp" target="_blank" rel="noopener noreferrer">Open the full screenshot</a>.</figcaption>
+  <a href="/OSINT/gemini/seraphine-lore-2026-12-25/2026-12-25-google-seraphine-lore-ai-overview-belle-delphine-pikachu-01.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/seraphine-lore-2026-12-25/2026-12-25-google-seraphine-lore-ai-overview-belle-delphine-pikachu-01.webp" alt="Google “seraphine lore” search on 25 December 2026 showing Riot’s official biography above the Belle Delphine–Seraphine composite with surprised Pikachu in the AI Overview." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>Exhibit 1 · 25 December 2026, 16:29 — The “seraphine lore” search displays the Belle Delphine–Seraphine composite and surprised Pikachu beneath Riot Games’ official biography. <a href="/OSINT/gemini/seraphine-lore-2026-12-25/2026-12-25-google-seraphine-lore-ai-overview-belle-delphine-pikachu-01.webp" target="_blank" rel="noopener noreferrer">Open the full screenshot</a>.</figcaption>
 </figure>
 
 Riot Games explicitly addressed the distinction between Seraphine’s social media persona and her canonical Runeterra character in the opening paragraph of [Champion Insights on 12 October 2020](/OSINT/leagueoflegends.com/2020-10-12-seraphine-champion-insights.txt).
@@ -342,8 +342,8 @@ At 16:30, Google prominently surfaced Reddit opinions and influencer material un
 The source attribution displayed **“YouTube · Necrit +4”**.
 
 <figure>
-  <a href="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-reddit-necrit.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-reddit-necrit.webp" alt="Google “seraphine lore” AI Overview on 25 December 2026 showing Reddit opinions, the Brackern controversy and the recommendation of Necrit’s biography comparison." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
-  <figcaption>Exhibit 2 · 25 December 2026, 16:30 — Google’s “seraphine lore” AI Overview displays Reddit opinions, the hypocrisy accusation, Necrit’s source attribution and the video recommendation. <a href="/OSINT/gemini/seraphine-lore-2026-12-25/seraphine-lore-google-ai-overview-reddit-necrit.webp" target="_blank" rel="noopener noreferrer">Open the full screenshot</a>.</figcaption>
+  <a href="/OSINT/gemini/seraphine-lore-2026-12-25/2026-12-25-google-seraphine-lore-ai-overview-reddit-necrit-02.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/gemini/seraphine-lore-2026-12-25/2026-12-25-google-seraphine-lore-ai-overview-reddit-necrit-02.webp" alt="Google “seraphine lore” AI Overview on 25 December 2026 showing Reddit opinions, the Brackern controversy and the recommendation of Necrit’s biography comparison." width="709" height="1536" loading="lazy" decoding="async" style="display:block;width:min(100%,22rem);height:auto;margin-inline:auto" /></a>
+  <figcaption>Exhibit 2 · 25 December 2026, 16:30 — Google’s “seraphine lore” AI Overview displays Reddit opinions, the hypocrisy accusation, Necrit’s source attribution and the video recommendation. <a href="/OSINT/gemini/seraphine-lore-2026-12-25/2026-12-25-google-seraphine-lore-ai-overview-reddit-necrit-02.webp" target="_blank" rel="noopener noreferrer">Open the full screenshot</a>.</figcaption>
 </figure>
 
 [Both original screenshots and device times](/OSINT/gemini/seraphine-lore-2026-12-25/record.md) · [SHA-256 manifest](/OSINT/gemini/seraphine-lore-2026-12-25/manifest.json)
@@ -636,11 +636,11 @@ At 12:41, the search query **“Seraphine lore Skarner”** returned this Google
 
 > Yes—the training data and web search results used to generate my first answer reflected that exact secondary narrative.
 
-[Original acknowledgement](/OSINT/gemini/2026-12-12/1000361299.webp)
+[Original acknowledgement](/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-04.webp)
 
 Google subsequently acknowledged that Seraphine HEARD the Brackern’s SONG, SANG their ELEGY and acted out of empathy. She helped Skarner’s people by giving voice to their suffering.
 
-[Original corrected answer](/OSINT/gemini/2026-12-12/1000361300.webp) · [Google feedback receipt](/OSINT/gemini/2026-12-12/1000361296.webp) · [Riot’s original publications](/primary-source-archive/)
+[Original corrected answer](/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-05.webp) · [Google feedback receipt](/OSINT/gemini/2026-12-12/2026-12-12-google-seraphine-and-skarner-friends-ai-mode-10.webp) · [Riot’s original publications](/primary-source-archive/)
 
 ### Original conversation references
 

@@ -6,7 +6,7 @@
 
 At 22:00 the heading read “Seraphine lore misinformation, omitted evidence and player harassment”. At 22:11 another editor renamed it “Controversy” and retained the four subsections, table and references.
 
-![Wikitubia revision comparison](tbskyen-wikitubia-controversy-revision.webp)
+![Wikitubia revision comparison](2026-12-27-fandom-tbskyen-wikitubia-controversy-revision.webp)
 
 ## Comments captured on 27 December 2026
 
@@ -28,8 +28,8 @@ At 22:00 the heading read “Seraphine lore misinformation, omitted evidence and
 >
 > He blocks people who calls him out. This is all OSINT, timestamps don't lie: [https://seraphine-lore.github.io/seraphine-tbskyen/](https://seraphine-lore.github.io/seraphine-tbskyen/)
 
-![Wikitubia comments](tbskyen-wikitubia-twitter-blocking-comments.webp)
+![Wikitubia comments](2026-12-27-fandom-tbskyen-wikitubia-twitter-blocking-comments.webp)
 
 ## Full article and discussion
 
-![Wikitubia article and discussion](tbskyen-wikitubia-article-and-comments.webp)
+![Wikitubia article and discussion](2026-12-27-fandom-tbskyen-wikitubia-article-and-comments.webp)

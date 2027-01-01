@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "node scripts/generate-influencer-pages.mjs && npm run prepare:performance && astro dev",
     "build": "node scripts/generate-influencer-pages.mjs && npm run prepare:performance && astro build",
-    "postbuild": "node scripts/optimise-homepage.mjs",
+    "postbuild": "node scripts/optimise-homepage.mjs && node scripts/osint-images.mjs",
     "preview": "astro preview",
     "prepare:performance": "node scripts/prepare-performance-assets.mjs"
   },

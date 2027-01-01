@@ -30,7 +30,7 @@ In [DreamSONG (2016)](/skarner-dreamsong/), Skarner sings for his dead kin. Huma
 
 **FOUR YEARS later**, Heide helped develop Seraphine’s characterisation. On 12 October 2020, [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) identified Seraphine as the first person who could HEAR the Brackern in the crystals. She could [SING their ELEGY](/seraphine-voice-lines/).
 
-At **21:59 on 22 October 2026**, Ares claimed Seraphine clashed with “the old lore”. [**37 minutes later**, he declared “I CARE ABOUT SKARNER I LOVE SKARNER”.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp) Which part of Skarner’s DreamSONG did Seraphine contradict?
+At **21:59 on 22 October 2026**, Ares claimed Seraphine clashed with “the old lore”. [**37 minutes later**, he declared “I CARE ABOUT SKARNER I LOVE SKARNER”.](/OSINT/seo/2026-10-22-x-deicideares-skarner-engagement.webp) Which part of Skarner’s DreamSONG did Seraphine contradict?
 
 [Ares responded with a personal insult instead of engaging with the facts presented about DreamSONG, then blocked the investigator on X.](/seraphine-deicideares/#the-x-reply-and-block) Following a [second challenge on TikTok](/OSINT/seo/2026-12-26-deicideares-follow-up.md), Ares blocked him there too.
 
@@ -40,7 +40,7 @@ At **21:59 on 22 October 2026**, Ares claimed Seraphine clashed with “the old 
 
 ## Google ranked the fact-check first on page 1
 
-On 31 December 2026, [Google placed the investigation first for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp). The AI Overview cited [this profile and the investigation](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp). Under [“The Pushback & Correction”](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation), Google explained how Seraphine’s ability to HEAR the Brackern connected her to Skarner’s original lore.
+On 31 December 2026, [Google placed the investigation first for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp). The AI Overview cited [this profile and the investigation](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp). Under [“The Pushback & Correction”](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation), Google explained how Seraphine’s ability to HEAR the Brackern connected her to Skarner’s original lore.
 
 On 31 December, SkarnerDreamSONG asked [SEVEN questions under Ares’s TikTok recap](/seraphine-deicideares/#seven-questions-tiktok), including “Which specific passage from Skarner’s original biography or DreamSONG did Seraphine contradict? Can you quote it?” [Both screenshots & checksums](/OSINT/seo/2026-12-31-deicideares-tiktok-questions.md)
 

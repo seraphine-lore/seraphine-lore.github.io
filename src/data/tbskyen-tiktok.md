@@ -10,7 +10,7 @@ description: "TBSkyen cherry-picked Riot’s Champion Insights artwork whilst om
 
 “The discourse around her is frankly toxic.” That’s TBSkyen in *The Seraphine hate is wildly disproportionate (Part 1)*. The TikTok dated 25 October 2023 displays **TBSkyenShortss**. Five other Seraphine posts in the archive display **TBSkyen**.
 
-On 20 June 2021, TBSkyen shared a [comic credited to suqling](/OSINT/tiktok/tbskyen/2026-12-25/twitter-suqling-artstation-suqling/video.webp). Seraphine grabs Viktor and demands that he listen to the voice inside the Hexcore in his chest.
+On 20 June 2021, TBSkyen shared a [comic credited to suqling](/OSINT/tiktok/tbskyen/2026-12-25/twitter-suqling-artstation-suqling/2026-12-25-tiktok-tbskyen-twitter-suqling-artstation-suqling-video.webp). Seraphine grabs Viktor and demands that he listen to the voice inside the Hexcore in his chest.
 
 > THE HEXCORE IN YOUR CHEST THAT YOU INSIST IS DEAD IS CALLING OUT…\
 > –BEGGING FOR YOU TO LISTEN!
@@ -73,7 +73,7 @@ A minute for the crystal’s “new home”. How long for the sentence stating t
 
 ## 25 October 2023 — SERAPHINE, Part 1: The Hate
 
-The [TikTok title card](/OSINT/tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/video.webp) identifies Part 1. The [second screenshot](/OSINT/tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/video-secondary.webp) carries his own words.
+The [TikTok title card](/OSINT/tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/2026-12-25-tiktok-tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take-video.webp) identifies Part 1. The [second screenshot](/OSINT/tiktok/tbskyen/2026-12-25/the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take/2026-12-25-tiktok-tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1-design-hot-take-video-secondary.webp) carries his own words.
 
 > And we have to start with this because the discourse around her is frankly toxic and I don’t want people to misconstrue where I’m coming from.
 

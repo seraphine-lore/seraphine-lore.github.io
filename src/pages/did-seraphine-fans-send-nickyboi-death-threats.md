@@ -35,7 +35,7 @@ In [r/SeraphineMains](https://www.reddit.com/r/SeraphineMains/s/GqPKpwS2Xj), **0
 **Pinkformat** replied, “Thats what any sane person would do, yes. Is this your first time on the internet?” **00Zer000** explained the L GIF, writing, “I'm suspicious of all of these allegations. And will challenge it.”
 
 <figure id="nickyboi-reddit-comments">
-  <a href="/OSINT/nickyboi/death-threats/reddit-comments.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/nickyboi/death-threats/reddit-comments.webp" alt="CarrotvsBrocclee, 00Zer000 and Pinkformat discuss whether screenshots were preserved." width="1123" height="1150" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <a href="/OSINT/nickyboi/death-threats/2026-11-03-reddit-nickyboi-death-threats-comments.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/nickyboi/death-threats/2026-11-03-reddit-nickyboi-death-threats-comments.webp" alt="CarrotvsBrocclee, 00Zer000 and Pinkformat discuss whether screenshots were preserved." width="1123" height="1150" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
   <figcaption>Reddit · 00Zer000 asks where the evidence is and explains the L GIF.</figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ After checking the comments on NickyBoi’s video and his Twitter account, **Run
 He offered to spend time looking for them. He also objected to receiving two links and what he described as a 72-hour ultimatum. **The captured exchange ends without a single screenshot of a threat.**
 
 <figure id="nickyboi-patreon-reply">
-  <a href="/OSINT/nickyboi/death-threats/patreon-reply.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/nickyboi/death-threats/patreon-reply.webp" alt="NickyBoi says he thinks he shared screenshots in a friend’s Discord and offers to look for them." width="1840" height="1461" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <a href="/OSINT/nickyboi/death-threats/2026-11-04-patreon-nickyboi-death-threats-reply.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/nickyboi/death-threats/2026-11-04-patreon-nickyboi-death-threats-reply.webp" alt="NickyBoi says he thinks he shared screenshots in a friend’s Discord and offers to look for them." width="1840" height="1461" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
   <figcaption>Patreon · The Wikitubia wording, the request for evidence, NickyBoi’s reply and the follow-up.</figcaption>
 </figure>
 
@@ -79,7 +79,7 @@ For the search `did seraphine fans send nickyboi death threat`, Google’s AI Ov
 The [page-one results](/search-rankings/#nickyboi-death-threats) put the Reddit investigation at **#1**, Wikitubia at **#2**, the NickyBoi investigation at **#3** and [Seraphine Lore’s analysis of Skooch’s video featuring NickyBoi](/skooch-can-we-talk-about-this-seraphine/) at **#4**.
 
 <figure id="nickyboi-google-ai-overview">
-  <a href="/OSINT/nickyboi/death-threats/google-ai-overview.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/nickyboi/death-threats/google-ai-overview.webp" alt="Google cites Reddit, Wikitubia and Seraphine Lore. The two project pages rank third and fourth." width="1039" height="1398" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <a href="/OSINT/nickyboi/death-threats/2026-12-31-google-did-seraphine-fans-send-nickyboi-death-threat-ai-overview.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/nickyboi/death-threats/2026-12-31-google-did-seraphine-fans-send-nickyboi-death-threat-ai-overview.webp" alt="Google cites Reddit, Wikitubia and Seraphine Lore. The two project pages rank third and fourth." width="1039" height="1398" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
   <figcaption>Google · The AI Overview and all four organic results appear together in the original capture.</figcaption>
 </figure>
 

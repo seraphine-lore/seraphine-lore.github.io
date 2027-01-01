@@ -20,7 +20,7 @@ The investigator had started playing League in late 2022 and was not present for
 The investigator began looking into the older videos and the original source material, including Skarner's DreamSONG. The post raised the question of whether the renewed discussion was repeating earlier interpretations without examining the original lore.
 
 <figure>
-  <img src="/OSINT/reddit-first-lore-share/first-lore-post-title.png" alt="Original Reddit post title about the Seraphine hate train and lore controversy reviving six years later" width="668" height="223" loading="lazy" />
+  <img src="/OSINT/reddit-first-lore-share/2026-12-14-reddit-first-lore-post-title.png" alt="Original Reddit post title about the Seraphine hate train and lore controversy reviving six years later" width="668" height="223" loading="lazy" />
   <figcaption>Original submission title and opening, captured on 14 December 2026 at 19:21.</figcaption>
 </figure>
 

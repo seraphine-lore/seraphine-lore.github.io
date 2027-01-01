@@ -9,7 +9,7 @@ const dir = 'public/OSINT/LLM/claude-complicity/';
 const manifest = JSON.parse(read(dir+'manifest.json'));
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 test('Claude index retains November exhibit and all nine December archive hashes', () => {
-  assert.equal(hash(read('public/OSINT/LLM/claude-seraphine-youtube-video-contamination.png')), '16a0981b6157b7e6bd4ea493bd4f33d5a7002ff3ba684a11ff8acb194cebc37e');
+  assert.equal(hash(read('public/OSINT/LLM/2026-11-29-claude-seraphine-youtube-video-contamination.png')), '16a0981b6157b7e6bd4ea493bd4f33d5a7002ff3ba684a11ff8acb194cebc37e');
   assert.equal(manifest.exhibits.length, 9);
   for (const e of manifest.exhibits) {
     const bytes = read(dir+e.filename);

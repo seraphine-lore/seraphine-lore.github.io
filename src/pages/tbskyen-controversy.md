@@ -26,7 +26,7 @@ On 10 March 2023, Inclusivebrayden criticised TBSkyen for blocking people on Twi
 
 On 27 December 2026, the investigator posted the Patreon exchange in that same thread.
 
-[TBSkyen on Wikitubia (Fandom)](https://youtube.fandom.com/wiki/T_B_Skyen)  ·  [Wikitubia edit](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804) · [Original comment screenshot](/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-twitter-blocking-comments.webp)
+[TBSkyen on Wikitubia (Fandom)](https://youtube.fandom.com/wiki/T_B_Skyen)  ·  [Wikitubia edit](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804) · [Original comment screenshot](/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-twitter-blocking-comments.webp)
 
 **Inclusivebrayden · 10 March 2023**
 
@@ -46,7 +46,7 @@ On 27 December 2026, the investigator posted the Patreon exchange in that same t
 >
 > He blocks people who calls him out. This is all OSINT, timestamps don't lie: [https://seraphine-lore.github.io/seraphine-tbskyen/](https://seraphine-lore.github.io/seraphine-tbskyen/)
 
-<figure class="tbskyen-thread"><a href="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-twitter-blocking-comments.webp"><img src="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-twitter-blocking-comments.webp" width="1333" height="1264" alt="Wikitubia · 27 December 2026 · Full thread and attached Patreon exchange" loading="lazy" /></a><figcaption>Wikitubia · 27 December 2026 · Full thread and attached Patreon exchange</figcaption></figure>
+<figure class="tbskyen-thread"><a href="/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-twitter-blocking-comments.webp"><img src="/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-twitter-blocking-comments.webp" width="1333" height="1264" alt="Wikitubia · 27 December 2026 · Full thread and attached Patreon exchange" loading="lazy" /></a><figcaption>Wikitubia · 27 December 2026 · Full thread and attached Patreon exchange</figcaption></figure>
 
 ## What changed on Wikitubia?
 
@@ -64,8 +64,8 @@ In his [27 January 2021 review](/tbskyen-whats-the-deal-with-seraphine-character
 [Original edit](https://youtube.fandom.com/wiki/T_B_Skyen?diff=2183806&oldid=2183804) · [Controversy on Wikitubia](https://youtube.fandom.com/wiki/T_B_Skyen#Controversy)
 
 <div class="tbskyen-exhibits">
-<figure><a href="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-controversy-revision.webp"><img src="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-controversy-revision.webp" width="763" height="2047" alt="24 December · Heading change" loading="lazy" /></a><figcaption>24 December · Heading change</figcaption></figure>
-<figure><a href="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-article-and-comments.webp"><img src="/OSINT/fandom/tbskyen/2026-12-27/tbskyen-wikitubia-article-and-comments.webp" width="584" height="2047" alt="27 December · Article and comments" loading="lazy" /></a><figcaption>27 December · Article and comments</figcaption></figure>
+<figure><a href="/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-controversy-revision.webp"><img src="/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-controversy-revision.webp" width="763" height="2047" alt="24 December · Heading change" loading="lazy" /></a><figcaption>24 December · Heading change</figcaption></figure>
+<figure><a href="/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-article-and-comments.webp"><img src="/OSINT/fandom/tbskyen/2026-12-27/2026-12-27-fandom-tbskyen-wikitubia-article-and-comments.webp" width="584" height="2047" alt="27 December · Article and comments" loading="lazy" /></a><figcaption>27 December · Article and comments</figcaption></figure>
 </div>
 
 [TBSkyen influencer profile](/tbskyen/) · [Full TBSkyen cross-examination](/seraphine-tbskyen/) · [All influencer evidence](/seraphine-youtube/)

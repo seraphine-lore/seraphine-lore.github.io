@@ -1,10 +1,10 @@
 # Google AI Overview — “seraphine lore”, 25 December 2026
 
-## 16:29 — [Official biography and AI Overview image](seraphine-lore-google-ai-overview-belle-delphine-pikachu.webp)
+## 16:29 — [Official biography and AI Overview image](2026-12-25-google-seraphine-lore-ai-overview-belle-delphine-pikachu-01.webp)
 
 The search box reads **seraphine lore**. The first visible result is Riot’s *Seraphine – Biography*. The AI Overview places a Belle Delphine and Seraphine composite with surprised Pikachu beside its description of Seraphine’s Piltovan upbringing.
 
-## 16:30 — [Reddit opinions and Necrit recommendation](seraphine-lore-google-ai-overview-reddit-necrit.webp)
+## 16:30 — [Reddit opinions and Necrit recommendation](2026-12-25-google-seraphine-lore-ai-overview-reddit-necrit-02.webp)
 
 Under “Expanded Versions & The Brackern Retcon”, Google cites r/leagueoflegends for comments about the *Legends of Runeterra* portrayal. The paragraph about the Brackern ends with “an awkward continuity hangover” and the source label “YouTube · Necrit +4”. Google recommends *They Changed Seraphine’s Lore – Is it Better?* for a comparison of Riot’s changes.
 

@@ -62,7 +62,7 @@ export const pages: ResearchPage[] = [
         "paragraphs": [
           "The <a href=\"https://x.com/deicideares/status/2113284073640845328\" rel=\"nofollow\">22 October post by @deicideares</a> repeated the false narrative that Seraphine clashed with Skarner’s original lore. The <a href=\"/seraphine-deicideares/\">individual DeicideAres examination</a> quotes the public statements and compares engagement. The <a href=\"/october-2026-source-provenance/\">October case study</a> records the subsequent discussion, source offer and reported acknowledgement of a reference error.",
           "The 5 December 2026 screenshot now records 14K likes, 263.3K views, 545 reposts, 87 replies and 866 bookmarks for the esports commentary (07:48 device time). A separate December post linking the research displayed 133 views and paused promotion. These are different measures on different posts.",
-          "On 31 December 2026, the <a href=\"/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp\">first result for <code>deicideares seraphine</code></a> was Seraphine Lore’s fact-check. <a href=\"/seraphine-gemini/#google-ai-cites-our-deicideares-investigation\">Google’s AI Overview</a> cited the profile and investigation under the same answer."
+          "On 31 December 2026, the <a href=\"/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp\">first result for <code>deicideares seraphine</code></a> was Seraphine Lore’s fact-check. <a href=\"/seraphine-gemini/#google-ai-cites-our-deicideares-investigation\">Google’s AI Overview</a> cited the profile and investigation under the same answer."
         ]
       },
       {
@@ -249,7 +249,7 @@ export const pages: ResearchPage[] = [
     {
       "heading": "Late November 2026 — sexualised insult in SkarnerMains",
       "image": {
-        "src": "/OSINT/misogyny-player-abuse/as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png",
+        "src": "/OSINT/misogyny-player-abuse/2026-12-18-reddit-as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png",
         "alt": "Reddit screenshot of a SkarnerMains post calling Seraphine an e-thot, with a meme reading silence, capitalist, and a reply referring to Dreamsong.",
         "caption": "Captured 1 December 2026 at 08:29 (device display; UTC+7 context). The post was marked 19 hours old and displayed a net score of 3. Original attachment: 1000294567.png (WebP bytes); converted to PNG for the repository."
       },
@@ -329,7 +329,7 @@ export const pages: ResearchPage[] = [
     "eyebrow": "AI AND SEARCH PROVENANCE · NOVEMBER 2026",
     "lead": "Six years after Riot published Champion Insights, Google’s AI Overview cited influencer videos. Claude acknowledged that it had repeated a secondary interpretation as fact. Compare the screenshots with Riot’s original wording.",
     "featuredImage": {
-      "src": "/OSINT/LLM/claude-seraphine-youtube-video-contamination.png",
+      "src": "/OSINT/LLM/2026-11-29-claude-seraphine-youtube-video-contamination.png",
       "alt": "Claude acknowledges repeating secondary framing as fact in a Seraphine lore conversation.",
       "caption": "Claude, 29 November 2026 — acknowledgement of inaccurate source framing."
     },
@@ -489,7 +489,7 @@ export const pages: ResearchPage[] = [
     description: 'A dated OSINT case study of recurring Reddit account restrictions, removed posts, contributor history and evidence-based Seraphine lore corrections in November–December 2026.',
     eyebrow: 'PLATFORM VISIBILITY · NOVEMBER–DECEMBER 2026',
     lead: "A community contributor, Wombat_7379, inspected the Reddit profile using a third-party service and reported finding no apparent spam: <q>Edit: so I pulled your profile on a 3rd party site and I’m not seeing anything at all in your content that looks spammy.</q> <a href=\"https://www.reddit.com/r/ShadowBan/s/azkMYym2Cg\">Read the original r/ShadowBan discussion</a>. The moderation log records two account restrictions in November 2026, despite a High Contributor Quality Score and prior community engagement. The restrictions interrupted dissemination of source-based corrections.",
-    featuredImage: {"src":"/OSINT/reddit-shadowban/community-profile-inspection.png","alt":"Wombat_7379’s third-party profile inspection reporting no apparent spam.","caption":"Featured evidence — Wombat_7379’s profile inspection in the original r/ShadowBan discussion. Original attachment 1000293697.png."},
+    featuredImage: {"src":"/OSINT/reddit-shadowban/2026-11-29-reddit-community-profile-inspection.png","alt":"Wombat_7379’s third-party profile inspection reporting no apparent spam.","caption":"Featured evidence — Wombat_7379’s profile inspection in the original r/ShadowBan discussion. Original attachment 1000293697.png."},
     sections: [
       {
         "heading": "2 December 2026 — r/SeraphineMains DreamSONG post removed",
@@ -699,7 +699,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000293696.png. Recorded 29 November 2026."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/initial-shadowban-discussion-high-cqs.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-29-reddit-initial-shadowban-discussion-high-cqs.png",
           "alt": "Initial discussion of official-source linking, High CQS and possible moderation triggers.",
           "caption": "Initial Reddit incident — original file 1000293696.png."
         }
@@ -711,7 +711,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000293697.png. Recorded 29 November 2026."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/community-profile-inspection.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-29-reddit-community-profile-inspection.png",
           "alt": "Community contributor reports finding no apparent spam in the profile.",
           "caption": "Initial Reddit incident — original file 1000293697.png."
         }
@@ -723,7 +723,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000293698.png. Recorded 29 November 2026."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/incident-resolved-root-cause-undetermined.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-29-reddit-incident-resolved-root-cause-undetermined.png",
           "alt": "Account restored. Cause unknown.",
           "caption": "Initial Reddit incident — original file 1000293698.png."
         }
@@ -735,7 +735,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000293699.png. Recorded 29 November 2026."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/account-ban-notice-22-november.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-29-reddit-account-ban-notice-22-november.png",
           "alt": "X post dated 22 November showing the Reddit account-ban notice.",
           "caption": "Initial Reddit incident — original file 1000293699.png."
         }
@@ -747,7 +747,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000293700.png. Recorded 29 November 2026."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/contributor-history-and-support-tickets.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-29-reddit-contributor-history-and-support-tickets.png",
           "alt": "X commentary concerning CQS, contribution history, support tickets and possible travel-related filtering.",
           "caption": "Initial Reddit incident — original file 1000293700.png."
         }
@@ -827,7 +827,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294389.png. Capture: 30 November 2026, 16:06 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/happened-again-within-a-few-days.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-happened-again-within-a-few-days.png",
           "alt": "Profile displays 1.5k karma, 440 contributions, 36 achievements and an unavailable account-age field. An r/ShadowBan post from approximately 26 November 2026 carries the Shadowbanned flair, with two displayed votes and two comments.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:06. Original 1000294389.png."
         }
@@ -839,7 +839,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294390.png. Capture: 30 November 2026, 16:06 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-anyone-interested-in-qa-testing-my-seraphine-controversy-investigation.png",
           "alt": "The r/SeraphineMains proofreading request from approximately 25 November 2026 displays a removal icon, three votes and zero comments. The request explicitly identifies the missing original Riot source in Wikipedia. An unrelated Xperia post also displays a removal icon.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:06. Original 1000294390.png."
         }
@@ -851,7 +851,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294391.png. Capture: 30 November 2026, 16:06 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-account-suddenly-shadowbanned-after-security-lock-password-reset-and-unexplained-email-reversion.png",
           "alt": "The r/ShadowBan discussion from approximately 22 November 2026 displays removal and lock icons, one vote and nine comments. An unrelated Ocarina of Time post also displays a removal icon, 16 votes and 41 comments.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:06. Original 1000294391.png."
         }
@@ -863,7 +863,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294392.png. Capture: 30 November 2026, 16:07 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/you-dont-even-know-him-lux.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-you-dont-even-know-him-lux.png",
           "alt": "The comic post from approximately 16 November 2026 displays a removal icon, 69 votes and 42 comments.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294392.png."
         }
@@ -875,7 +875,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294393.png. Capture: 30 November 2026, 16:07 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/you-dont-even-know-him-leagueofmemes.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-you-dont-even-know-him-leagueofmemes.png",
           "alt": "The comic post from approximately 14 November 2026 displays a removal icon, 367 votes and 29 comments.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294393.png."
         }
@@ -887,7 +887,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294394.png. Capture: 30 November 2026, 16:07 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/happy-birthday-seraphine-interesting-implication-people-missed.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-happy-birthday-seraphine-interesting-implication-people-missed.png",
           "alt": "Post displays 186 votes and 33 comments, alongside a screenshot of Rayla Heide’s empathy explanation and concept artwork from Champion Insights. The subreddit header is partially obscured.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294394.png."
         }
@@ -899,7 +899,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294395.png. Capture: 30 November 2026, 16:07 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/sg-sera-has-a-skarner-plushie.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-sg-sera-has-a-skarner-plushie.png",
           "alt": "The r/SeraphineMains post from approximately October 2026 displays a removal icon, 214 votes and nine comments.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:07. Original 1000294395.png."
         }
@@ -911,7 +911,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294396.png. Capture: 30 November 2026, 16:11 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/just-unsubbed-from-leagueofmemes.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-just-unsubbed-from-leagueofmemes.png",
           "alt": "The r/JustUnsubbed post from approximately 20 November 2026 is explicitly marked Removed. The moderation log records the earlier removal of the Lux/Ariel meme, no explanation and a seven-day modmail mute. The earlier reported engagement was 367 upvotes, 23 comments and eight shares; the later capture shows 367 displayed votes and 29 comments.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:11. Original 1000294396.png."
         }
@@ -923,7 +923,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294397.png. Capture: 30 November 2026, 16:11 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/hopefully-her-goofiness-is-preserved.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-hopefully-her-goofiness-is-preserved.png",
           "alt": "An r/SeraphineMains comment from approximately 16 November 2026 displays Top Contributor, 1.4k views and 50 votes, with a positive reply visible.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:11. Original 1000294397.png."
         }
@@ -935,7 +935,7 @@ export const pages: ResearchPage[] = [
           "Original file: 1000294399.png. Capture: 30 November 2026, 16:12 (device time)."
         ],
         "image": {
-          "src": "/OSINT/reddit-shadowban/building-community-top-commenter-achievements.png",
+          "src": "/OSINT/reddit-shadowban/2026-11-30-reddit-building-community-top-commenter-achievements.png",
           "alt": "Top 25%, 10% and 5% Commenter achievements each dated 2 November 2026 and displayed twice; Top 1% Commenter dated 2 November 2026. Repeat Contributor dated 10 November 2026 and displayed twice.",
           "caption": "Reddit visibility evidence — 30 November 2026, 16:12. Original 1000294399.png."
         }
@@ -1434,13 +1434,13 @@ export const pages: ResearchPage[] = [
       {
         "heading": "November 2026 — a player reports bullying for liking Seraphine",
         "paragraphs": [
-          "A screenshot dated 30 November 2026 records a public comment under <a href=\"/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and dates approximately to October 2026.",
+          "A screenshot dated 30 November 2026 records a public comment under <a href=\"/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and dates approximately to October 2026.",
           "<q>I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)</q>",
           "The replies express sympathy and describe a similar experience in the respondent’s household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
           "Original file: 1000294381.png."
         ],
         "image": {
-          "src": "/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png",
+          "src": "/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png",
           "alt": "YouTube comment describing bullying for liking Seraphine.",
           "caption": "Player account under Craisze’s October 2026 retrospective. Screenshot recorded 30 November 2026 (1000294381.png)."
         }
@@ -1491,7 +1491,7 @@ export const pages: ResearchPage[] = [
       {"label":"Reddit — 21 July 2025","url":"https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/"},
       {"label":"Reddit — 26 December 2025","url":"https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/"},
       {"label":"Reddit — 30 March 2026","url":"https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/"},
-      {"label":"Craisze — archived player comment","url":"/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png"},
+      {"label":"Craisze — archived player comment","url":"/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png"},
       {
         "label": "TBSkyen — The Seraphine hate is wildly disproportionate (18 June 2021)",
         "url": "/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/#finding-tbskyen-acknowledges-the-hate-train-18-june-2021"
@@ -1657,7 +1657,7 @@ export const pages: ResearchPage[] = [
       {
         "heading": "Hatred left unchecked — six years later",
         "paragraphs": [
-          "<strong>31 December 2026 — Google cites the corrections to Craisze’s “academic” retrospective.</strong> For <code>craisze seraphine</code>, Google’s AI Overview <a href=\"/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp\">linked the fact-check</a> and explained that the video “blurs biography revisions with original lore”. It also highlighted the conflict between the accusation at 15:35 and Riot’s earlier explanation. <a href=\"/seraphine-gemini/#google-ai-cites-our-craisze-investigation\">See Google’s answer, its source card and the four screenshots</a>.",
+          "<strong>31 December 2026 — Google cites the corrections to Craisze’s “academic” retrospective.</strong> For <code>craisze seraphine</code>, Google’s AI Overview <a href=\"/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp\">linked the fact-check</a> and explained that the video “blurs biography revisions with original lore”. It also highlighted the conflict between the accusation at 15:35 and Riot’s earlier explanation. <a href=\"/seraphine-gemini/#google-ai-cites-our-craisze-investigation\">See Google’s answer, its source card and the four screenshots</a>.",
           "Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what HATRED LEFT UNCHECKED could accomplish.</q>",
           "Revised biography, 29 October 2020: <q>Her hextech crystal had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish.</q>",
           "At 15:05 Craisze calls this Seraphine’s <q>original lore</q>. At 15:17 he uses the ELEGY from the revision. By 15:35 he has turned a warning about unchecked hatred into an accusation that Seraphine exploited the Brackern <q><span data-nosnippet=\"\">to build her own fame and success</span></q>."
@@ -1712,9 +1712,9 @@ export const pages: ResearchPage[] = [
       {
         "heading": "12:29 — Marketing and misalignments: cross-examination",
         "paragraphs": [
-          "The supplied screenshot captures the video at <a href=\"/OSINT/YouTube/images/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png\">12:29 / 22:37 — Marketing and misalignments</a>, immediately before the historical video montage examined below. The visible subtitles introduce the discussion of Seraphine’s lore. The comments panel displays 247 comments and an earlier edited comment questioning the retrospective’s independent scrutiny of historical influencer claims.",
+          "The supplied screenshot captures the video at <a href=\"/OSINT/YouTube/images/2026-10-11-youtube-craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png\">12:29 / 22:37 — Marketing and misalignments</a>, immediately before the historical video montage examined below. The visible subtitles introduce the discussion of Seraphine’s lore. The comments panel displays 247 comments and an earlier edited comment questioning the retrospective’s independent scrutiny of historical influencer claims.",
           "The screenshot is a record of the video position and public discussion. The historical lore claims themselves are examined against Riot’s original publications in the timestamped evidence below.",
-          "Archived screenshot, 12:29 / 22:37 — <code>public/OSINT/YouTube/images/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png</code> (PNG, 1,080 × 2,340 pixels). PNG SHA-256: <code>d9b988d21fcc4c3c7b354611de07ce051d4fdb60907c3386f1c62f9d6d398b1e</code>. Original capture: 1000368657.png (WebP, 709 × 1536 pixels). Original SHA-256: <code>3818d08c491674f0ee8a2bcb89f1f1cbb729b262b247656ea727e1171108f764</code>."
+          "Archived screenshot, 12:29 / 22:37 — <code>public/OSINT/YouTube/images/2026-10-11-youtube-craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png</code> (PNG, 1,080 × 2,340 pixels). PNG SHA-256: <code>d9b988d21fcc4c3c7b354611de07ce051d4fdb60907c3386f1c62f9d6d398b1e</code>. Original capture: 1000368657.png (WebP, 709 × 1536 pixels). Original SHA-256: <code>3818d08c491674f0ee8a2bcb89f1f1cbb729b262b247656ea727e1171108f764</code>."
         ]
       },
       {
@@ -1823,13 +1823,13 @@ export const pages: ResearchPage[] = [
       {
         "heading": "November 2026 — a player reports bullying for liking Seraphine",
         "paragraphs": [
-          "A screenshot dated 30 November 2026 records a public comment under <a href=\"/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and dates approximately to October 2026.",
+          "A screenshot dated 30 November 2026 records a public comment under <a href=\"/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png\">Craisze’s 11 October 2026 retrospective</a>. The comment displays six likes and dates approximately to October 2026.",
           "<q>I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)</q>",
           "The replies express sympathy and describe a similar experience in the respondent’s household. The account appears under the same retrospective that condemns fandom hatred at 20:17–20:26. <a href=\"/seraphine-player-harassment/\">Player harassment evidence</a> · <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Video examination</a>.",
           "Original file: 1000294381.png."
         ],
         "image": {
-          "src": "/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png",
+          "src": "/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png",
           "alt": "YouTube comment describing bullying for liking Seraphine.",
           "caption": "Player account under Craisze’s October 2026 retrospective. Screenshot recorded 30 November 2026 (1000294381.png)."
         }
@@ -1851,32 +1851,32 @@ export const pages: ResearchPage[] = [
           ],
           "rows": [
             [
-              "01-correction-list-introduction.png",
+              "2026-11-30-youtube-craisze-correction-list-introduction-01.png",
               "15:37",
               "Newest comments: @typicalphathom criticises the retrospective; the newly posted reply reports comments being deleted and begins the wiki correction list."
             ],
             [
-              "02-correction-list-canonical-history.png",
+              "2026-11-30-youtube-craisze-correction-list-canonical-history-02.png",
               "15:37",
               "Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction."
             ],
             [
-              "03-correction-list-likeness-chronology.png",
+              "2026-11-30-youtube-craisze-correction-list-likeness-chronology-03.png",
               "15:37",
               "Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception."
             ],
             [
-              "04-correction-list-ending.png",
+              "2026-11-30-youtube-craisze-correction-list-ending-04.png",
               "15:37",
               "End of the correction list and the earlier edited comment challenging the retrospective’s historical analysis."
             ],
             [
-              "05-correction-list-ending-newest.png",
+              "2026-11-30-youtube-craisze-correction-list-ending-newest-05.png",
               "15:37",
               "Newest comments view showing the final two corrections and the earlier edited comment."
             ],
             [
-              "06-comment-visibility-incident.png",
+              "2026-11-30-youtube-craisze-comment-visibility-incident-06.png",
               "15:38",
               "Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view."
             ]
@@ -1889,7 +1889,7 @@ export const pages: ResearchPage[] = [
           "Newest comments: @typicalphathom criticises the retrospective; the newly posted reply reports comments being deleted and begins the wiki correction list."
         ],
         "image": {
-          "src": "/OSINT/YouTube/images/01-correction-list-introduction.png",
+          "src": "/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-introduction-01.png",
           "alt": "Newest comments: @typicalphathom criticises the retrospective; the newly posted reply reports comments being deleted and begins the wiki correction list.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 1 of 6."
         }
@@ -1900,7 +1900,7 @@ export const pages: ResearchPage[] = [
           "Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction."
         ],
         "image": {
-          "src": "/OSINT/YouTube/images/02-correction-list-canonical-history.png",
+          "src": "/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-canonical-history-02.png",
           "alt": "Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 2 of 6."
         }
@@ -1911,7 +1911,7 @@ export const pages: ResearchPage[] = [
           "Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception."
         ],
         "image": {
-          "src": "/OSINT/YouTube/images/03-correction-list-likeness-chronology.png",
+          "src": "/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-likeness-chronology-03.png",
           "alt": "Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 3 of 6."
         }
@@ -1922,7 +1922,7 @@ export const pages: ResearchPage[] = [
           "End of the correction list and the earlier edited comment challenging the retrospective’s historical analysis."
         ],
         "image": {
-          "src": "/OSINT/YouTube/images/04-correction-list-ending.png",
+          "src": "/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-ending-04.png",
           "alt": "End of the correction list and the earlier edited comment challenging the retrospective’s historical analysis.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 4 of 6."
         }
@@ -1933,7 +1933,7 @@ export const pages: ResearchPage[] = [
           "Newest comments view showing the final two corrections and the earlier edited comment."
         ],
         "image": {
-          "src": "/OSINT/YouTube/images/05-correction-list-ending-newest.png",
+          "src": "/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-ending-newest-05.png",
           "alt": "Newest comments view showing the final two corrections and the earlier edited comment.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:37, exhibit 5 of 6."
         }
@@ -1944,7 +1944,7 @@ export const pages: ResearchPage[] = [
           "Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view."
         ],
         "image": {
-          "src": "/OSINT/YouTube/images/06-comment-visibility-incident.png",
+          "src": "/OSINT/YouTube/images/2026-11-30-youtube-craisze-comment-visibility-incident-06.png",
           "alt": "Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view.",
           "caption": "Craisze retrospective comments — 30 November 2026, 15:38, exhibit 6 of 6."
         }
@@ -2019,7 +2019,7 @@ export const pages: ResearchPage[] = [
       }
     ],
     "references": [
-      {"label":"Craisze — archived frame at 12:29 (11 October 2026)","url":"/OSINT/YouTube/images/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png"},
+      {"label":"Craisze — archived frame at 12:29 (11 October 2026)","url":"/OSINT/YouTube/images/2026-10-11-youtube-craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong-12m29s.png"},
       {
         "label": "Riot — Champion Insights: Seraphine (12 October 2020)",
         "url": "https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/"
@@ -2060,7 +2060,7 @@ export const pages: ResearchPage[] = [
     "eyebrow": "INFLUENCER CROSS-EXAMINATION · 18 JUNE 2021",
     "lead": "<strong>SELECTIVE PRESENTATION OF PRIMARY-SOURCE EVIDENCE — 18 June 2021, 00:27.</strong> Over EIGHT MONTHS after Champion Insights, the concept artwork is shown without the article’s crucial Brackern and empathy explanation. In <em>Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts</em>, TBSkyen displays official Seraphine concept artwork and describes love for her home cities as her driving motivation. Compare that acknowledgement with the career-exploitation accusation presented in Part 1 on the very same day, which contradicts Riot’s documented characterisation.",
     "featuredImage": {
-      "src": "/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png",
+      "src": "/OSINT/YouTube/images/2021-06-18-youtube-tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png",
       "alt": "TBSkyen’s Part 3 Short paused at 00:27, showing official Seraphine concept art and subtitles identifying love for her home cities as her driving motivation.",
       "caption": "TBSkyen — 18 June 2021, Part 3 (00:27 / 00:59). Over EIGHT MONTHS after Riot published Champion Insights: Seraphine on 12 October 2020, TBSkyen displays official concept artwork originating from that article whilst omitting its crucial narrative explanations concerning Seraphine’s EMPATHY, the Brackern’s SONG and her inability to rescue them. His own subtitles explicitly acknowledge that LOVE for her home cities is her driving motivation, despite repeating the career-exploitation accusation in Part 1 of the SAME-DAY trilogy. SELECTIVE PRESENTATION OF PRIMARY-SOURCE EVIDENCE. His audience was shown the artwork, but not the accompanying narrative context that directly challenged the exploitation narrative. Approximately 825,000 views on this Short alone; 2.092 million across the trilogy, recorded 29 November 2026. To power whose career, exactly? Screenshot recorded 30 November 2026."
     },
@@ -3700,7 +3700,7 @@ export const pages: ResearchPage[] = [
     eyebrow: 'THE OCTOBER 2020 REVISION RECORD',
     lead: 'Riot’s 29 October 2020 biography revision comprised <strong>six identified textual changes</strong>, rather than just the passages presented by some subsequent commentators. Its <em>official League of Legends article</em> had already established Seraphine’s empathy and Brackern connection on 12 October. The Skarner voice-line correction was separate.',
     sections: [
-      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","The 2020 changelog cited zero supporting sources for “ignorant rather than complicit”. Revisions 4091925 and 4098382 brought the total to ten, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
+      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","The 2020 changelog cited zero supporting sources for “ignorant rather than complicit”. Revisions 4091925 and 4098382 brought the total to ten, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/2026-11-30-league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>."]},
       { heading: 'Six identified changes', paragraphs: [
         'The change register compares the biographies dated 13 and 29 October 2020. Ellipses denote surrounding text.'
@@ -3771,16 +3771,16 @@ export const pages: ResearchPage[] = [
       {"heading":"Clan Ferros — the historical exploitation of the Brackern","paragraphs":["<strong>Generations before Seraphine's birth, Clan Ferros amassed wealth by harvesting Brackern crystals.</strong> The <a href=\"https://universe.leagueoflegends.com/en_US/story/champion/camille/\">original Camille biography</a> and its <a href=\"https://www.surrenderat20.net/2016/11/piltover-story-page.html\">2016 archive</a> describe the early expeditions of Camille's great-great-aunt Elicia Ferros and the family's accumulated fortune. Skarner's <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-amumu-sivir-and.html\">2016 biography</a> describes the mass killing and theft of Brackern life stones by human crystal thieves.","The historical Wiki chronology dates Camille's birth to 916 AN and Seraphine's to 979 AN, 63 years apart. Clan Ferros was already wealthy at Camille's birth. <a href=\"/seraphine-double-standards/\">Historical responsibility, original sources and the dated chronology</a>."]},
       {"heading":"Six years later — October–December 2026","paragraphs":["<a href=\"/seraphine-lore-misinformation-six-years-later/\">Six-year lore misinformation chronology</a>: the October retrospective, November custom skin and FirstRespawn’s fair lore retelling with a false family-killing comment displaying 544 likes on 15 December 2026. Distinguish the influencer’s account from the comments and compare each exhibit with the original Riot sources."]},
       {"heading":"Horror imagery of a fictional feminine teenage girl — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 horror illustration of Seraphine, a fictional, feminine late-teen character. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +517 and 38 comments on 2 December 2026. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, including concerns for teenage girl fans, distinct from evidence of direct player harassment."]},
-      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","The 2020 changelog cited zero supporting sources for “ignorant rather than complicit”. Revisions 4091925 and 4098382 brought the total to ten, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
+      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","The 2020 changelog cited zero supporting sources for “ignorant rather than complicit”. Revisions 4091925 and 4098382 brought the total to ten, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/2026-11-30-league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>, <a href=\"/seraphine-skooch/\">Skooch</a>, <a href=\"/seraphine-proguides/\">ProGuides</a>."]},
       { heading: 'The Riot article published on League’s official website — and omitted from the lore claims', paragraphs: [
         'Riot’s <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/">Champion Insights: Seraphine</a> was public on 12 October 2020. Rayla Heide described the intention to make Seraphine deeply empathetic. Daniel Couts explained her overwhelming perception of other people’s emotions, her special connection with a Brackern crystal and her use of music to connect with and uplift people.',
         'The omitted evidence was on <strong>Riot’s official League of Legends website</strong> before the influencer videos. Skooch did not include it in his promotional comparison; NickyBoi used its artwork but not its narrative explanations; T B Skyen and Necrit omitted its critical context; and ProGuides cited design passages without the explanation that inability to save the Brackern souls was not indifference. The dated evidence appears in the individual influencer audits below.'
       ] },
       {"heading":"Hatred left unchecked — the influencers' own words","paragraphs":["The revised biography of 29 October 2020 states: <q>Her hextech crystal had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish.</q>","Part 1 (18 June 2021, 00:28–00:34): TBSkyen describes the lore as <q>accidentally implying that she's abusing the soul of one of skarner's people to power her career</q>.","Part 2, published the same day (00:26–00:31): <q>she starts performing hoping to heal the city she loves</q>.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q> Her original voice-over states: <q>The brackern fuel our city, our future... All I can do is SING their ELEGY.</q>","In Part 1 (00:35–00:39), TBSkyen acknowledges: <q>when i get comments about seraphine there's like an 80 percent chance that i have to delete them because they contain some kind of slur or violent insult</q>. In his own Part 2 narration, he acknowledges the altruistic motivation established by Riot’s primary sources and contradicted by the career-exploitation accusation.","On 14 November 2020 (09:58–10:13), Skooch stated: <q>I know that I have milked her for every single view I can</q>. On 12 October 2020 (07:38–10:18), TBSkyen acknowledged: <q>I leverage a parasocial relationship with my audience to get people to subscribe to my Patreon.</q>","The fictional character's alleged selfish motivation is unsupported by Riot Games’ primary-source evidence and contradicts her documented motivations. The commentators' audience incentives are documented in their own words.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1 — The Seraphine hate is wildly disproportionate</a> and <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2 — Seraphine's lore makes her toothless</a>."]},
-      {"heading":"TBSkyen and NickyBoi — the same artwork-source pattern","image":{"src":"/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png","alt":"TBSkyen’s Part 3 Short paused at 00:27 of 00:59, displaying official Seraphine concept artwork and subtitles acknowledging love of her home cities as her driving motivation.","caption":"TBSkyen — 18 June 2021, Part 3 (00:27 / 00:59). Over EIGHT MONTHS after Riot published Champion Insights: Seraphine on 12 October 2020, TBSkyen displays official concept artwork originating from that article whilst omitting its crucial narrative explanations concerning Seraphine’s EMPATHY, the Brackern’s SONG and her inability to rescue them. His own subtitles explicitly acknowledge that LOVE for her home cities is her driving motivation, despite repeating the career-exploitation accusation in Part 1 of the SAME-DAY trilogy. SELECTIVE PRESENTATION OF PRIMARY-SOURCE EVIDENCE. His audience was shown the artwork, but not the accompanying narrative context that directly challenged the exploitation narrative. Approximately 825,000 views on this Short alone; 2.092 million across the trilogy, recorded 29 November 2026. To power whose career, exactly? Screenshot recorded 30 November 2026."},"paragraphs":["The 30 November 2026 capture (original file 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context.","Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what HATRED LEFT UNCHECKED could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what HATRED LEFT UNCHECKED could accomplish.</q>","On 18 June 2021, TBSkyen repeated the career-exploitation accusation in Part 1 (00:28–00:34), although Riot Games’ primary-source evidence does not support the accusation and directly contradicts the alleged motivation. In Part 2 (00:26–00:31), he said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified as originating in the same Riot developer article containing the omitted narrative explanations.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>","Skarner's 2016 <a href=\"https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future... All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>","Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."]},
-      { heading: 'NickyBoi: concept art used, narrative context excluded', image: {"src":"/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png","alt":"NickyBoi’s video paused at 10:07 of 18:15, showing three Seraphine concept designs and platform explorations.","caption":"NickyBoi, 24 October 2020 · 10:07 / 18:15. He showed Riot’s concept art & called Seraphine selfish forty seconds later (10:47–11:32). Captured 30 November 2026."}, paragraphs: [
-        'At <a href="/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png">10:07 of 18:15</a>, NickyBoi showed Riot’s concept art. At 10:47–11:32 he called Seraphine selfish. Screenshot 1000293780.png, captured 30 November 2026. Read the <a href="/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/">video transcript & analysis</a>.',
+      {"heading":"TBSkyen and NickyBoi — the same artwork-source pattern","image":{"src":"/OSINT/YouTube/images/2021-06-18-youtube-tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png","alt":"TBSkyen’s Part 3 Short paused at 00:27 of 00:59, displaying official Seraphine concept artwork and subtitles acknowledging love of her home cities as her driving motivation.","caption":"TBSkyen — 18 June 2021, Part 3 (00:27 / 00:59). Over EIGHT MONTHS after Riot published Champion Insights: Seraphine on 12 October 2020, TBSkyen displays official concept artwork originating from that article whilst omitting its crucial narrative explanations concerning Seraphine’s EMPATHY, the Brackern’s SONG and her inability to rescue them. His own subtitles explicitly acknowledge that LOVE for her home cities is her driving motivation, despite repeating the career-exploitation accusation in Part 1 of the SAME-DAY trilogy. SELECTIVE PRESENTATION OF PRIMARY-SOURCE EVIDENCE. His audience was shown the artwork, but not the accompanying narrative context that directly challenged the exploitation narrative. Approximately 825,000 views on this Short alone; 2.092 million across the trilogy, recorded 29 November 2026. To power whose career, exactly? Screenshot recorded 30 November 2026."},"paragraphs":["The 30 November 2026 capture (original file 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context.","Original biography, 13 October 2020: <q>The voice of her hextech crystal had spoken of what HATRED LEFT UNCHECKED could accomplish.</q> Revised biography, 29 October 2020: <q>Her hextech crystal had sung an <strong>elegy</strong> of what HATRED LEFT UNCHECKED could accomplish.</q>","On 18 June 2021, TBSkyen repeated the career-exploitation accusation in Part 1 (00:28–00:34), although Riot Games’ primary-source evidence does not support the accusation and directly contradicts the alleged motivation. In Part 2 (00:26–00:31), he said <q>she starts performing hoping to heal the city she loves</q>, and in Part 3 (subtitle at 00:27) identified <q>a love of the cities she calls her home</q> as her driving motivation. Part 3 also displays official concept artwork identified as originating in the same Riot developer article containing the omitted narrative explanations.","The original biography (13 October 2020) explicitly establishes her motivation: <q>because to her, everyone matters—especially those who are struggling.</q>","Skarner's 2016 <a href=\"https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/\">Dreamsong</a>: <q>I <strong>sing</strong> for my dead kin, so they know what they stole.</q> Seraphine's original 2020 <a href=\"https://wiki.leagueoflegends.com/en-us/Seraphine/History\">voice-over</a>: <q>The brackern fuel our city, our future... All I can do is <strong>sing</strong> their <strong>elegy</strong>.</q> Riot's <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Champion Insights</a>, 12 October 2020: <q><strong>Song</strong> is important to the brackern, and that <strong>song</strong> continues from their crystals.</q>","Champion Insights also records Riot's gameplay rationale of encouraging cooperation between teammates. Compare TBSkyen's own account of slurs and violent insults in his comments (Part 1, 00:35–00:39) and Craisze's condemnation of fandom hatred six years after release.","Read <a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">Part 1</a>, <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Part 2</a>, <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Part 3</a> and <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Craisze's 2026 retrospective</a>."]},
+      { heading: 'NickyBoi: concept art used, narrative context excluded', image: {"src":"/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png","alt":"NickyBoi’s video paused at 10:07 of 18:15, showing three Seraphine concept designs and platform explorations.","caption":"NickyBoi, 24 October 2020 · 10:07 / 18:15. He showed Riot’s concept art & called Seraphine selfish forty seconds later (10:47–11:32). Captured 30 November 2026."}, paragraphs: [
+        'At <a href="/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png">10:07 of 18:15</a>, NickyBoi showed Riot’s concept art. At 10:47–11:32 he called Seraphine selfish. Screenshot 1000293780.png, captured 30 November 2026. Read the <a href="/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/">video transcript & analysis</a>.',
         'In his 24 October 2020 video, at approximately 10:47–11:32, NickyBoi characterises Seraphine as a “<span data-nosnippet="">narcissistic, selfish sociopath</span>”. The video also uses concept art originating in Riot’s 12 October <em>Champion Insights</em> article, yet does not represent its accompanying explanation of empathy, Brackern song and the distinction between inability to save trapped souls and not caring about them.',
         'That is a concrete same-document omission: material useful to a visual-design critique appears, while contrary narrative context published with it does not. The timestamped artwork and accompanying omissions strongly support selective presentation. NickyBoi, 24 October 2020 — YouTube ID: bDa0p_xx_KA.',
         "In public posts dated 6 January 2022, NickyBoi described <q>a viscous cycle of hate for well over a year</q> and said he felt he had <q>helped encouraged</q> it. He urged readers to <q>leave her players alone, accept that there are people who like her</q>. He also stated: <q>The sheer amount of hatred festered from that video keeps me up at night sometimes</q>. <a href=\"https://x.com/NickyBoiYT/status/1478992366577012736\" rel=\"nofollow\">Original Twitter thread — 6 January 2022</a>."
@@ -3837,7 +3837,7 @@ export const pages: ResearchPage[] = [
       {"heading":"Seraphine misogyny — six years of gendered abuse","paragraphs":["Dated community discussions identify misogynistic language before Seraphine’s October 2020 release, including an objection from within SkarnerMains itself. Later player accounts describe sexist harassment; a late November 2026 screenshot records a recurring sexualised insult. <a href=\"/seraphine-misogyny/\">Read the dedicated evidence register</a>."]},
       {"heading":"Horror imagery of a fictional feminine teenage girl — the 2021–2026 custom skin case","paragraphs":["A November 2026 Skarner custom skin, <em>It That Sings</em>, explicitly drew on a 2021 horror illustration of Seraphine, a fictional, feminine late-teen character. The earlier discussion included punitive interpretations of the artwork; the later Reddit post displayed a net score of +517 and 38 comments on 2 December 2026. The creator’s 16 November acknowledgement establishes the direct artistic source dependency. <a href=\"/seraphine-it-that-sings-skarner-custom-skin/\">Read the dated cultural-propagation case study</a>, including concerns for teenage girl fans, distinct from evidence of direct player harassment."]},
       {"heading":"Seraphine’s official champion theme — 29 October 2020","paragraphs":["Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/tags/seraphine/\">official publication chronology</a> records the champion theme and Standing Room Only at the same time: 29 October 2020, 20:00 UTC. <a href=\"https://www.youtube.com/watch?v=O11UcwRctAE\">The Starry-Eyed Songstress</a>, performed by Jasmine Clarke, has music and lyrics credited to Riot Music Team. Its lyrics address isolation, vulnerability, perseverance and acceptance of imperfection.","Riot’s <a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-composing-caitlyn-s-theme/\">2021 Caitlyn composition article</a> specifically identifies Seraphine’s theme as an example of Piltover’s musical identity. Its <a href=\"https://www.riotgames.com/en/news/creating-champion-themes-riot-games-music\">2023 champion-theme development article</a> documents collaboration between music, narrative, design and art teams. Champion themes are official characterisation evidence. <a href=\"/seraphine-champion-theme-song/\">Read the theme and Riot Music source examination</a>."]},
-      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","The 2020 changelog cited zero supporting sources for “ignorant rather than complicit”. Revisions 4091925 and 4098382 brought the total to ten, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
+      {"heading":"League Wiki — community acknowledgement of historical lore corrections","paragraphs":["On 30 November 2026, the League of Legends Wiki sent an unsolicited notification that contributor 1Dawn2Dusk3 sent thanks for the edit to <em>Universe:The Starry-Eyed Songstress</em>. The edit summary identifies Dreamsong (2016), Rayla Heide’s narrative Q&A, Champion Insights, developer clarifications, all six biography revisions, original voice-over and Standing Room Only.","Evidence classification: positive independent community acknowledgement (social proof) of historical source remediation.","The 2020 changelog cited zero supporting sources for “ignorant rather than complicit”. Revisions 4091925 and 4098382 brought the total to ten, six years later. <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4091925\">First historical lore correction — 4091925</a> · <a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?diff=prev&amp;oldid=4098382\">Second historical lore correction — 4098382</a> · <a href=\"/OSINT/Wikipedia/league-wiki-2026-historical-lore-corrections.md\">Permanent revision provenance</a>.","<a href=\"https://wiki.leagueoflegends.com/en-us/Universe:The_Starry-Eyed_Songstress?action=history\">League Wiki revision history</a> · <a href=\"/OSINT/Wikipedia/manifest.json\">Screenshot evidence manifest</a>."],"image":{"src":"/OSINT/Wikipedia/2026-11-30-league-wiki-historical-lore-edit-thanks.png","alt":"League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.","caption":"League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png)."}},
       {"heading":"Related influencer cross-examinations","paragraphs":["Read the relevant individual cross-examinations: <a href=\"/seraphine-necrit/\">Necrit</a>, <a href=\"/seraphine-tbskyen/\">TBSkyen</a>, <a href=\"/seraphine-nickyboi/\">NickyBoi</a>, <a href=\"/seraphine-skooch/\">Skooch</a>, <a href=\"/seraphine-proguides/\">ProGuides</a>."]},
       { heading: 'Official League of Legends developer sources omitted from influencer narratives', table: { headers: ['Published', 'Source', 'What it establishes'], rows: [
         ['12 Oct 2020', 'Champion Insights: Seraphine', 'Narrative intention, empathy, magical hearing, Brackern songs and concept art.'],
@@ -3852,14 +3852,14 @@ export const pages: ResearchPage[] = [
       ] },
       {"heading":"Supplementary video evidence — 18 June 2021 trilogy","paragraphs":["<a href=\"/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/\">The Seraphine hate is wildly disproportionate (Part 1)</a> — approximately 936,000 views and 70,000 likes; <a href=\"/tbskyen-seraphines-lore-makes-her-toothless-part-2/\">Seraphine's lore makes her toothless (Part 2)</a> — approximately 331,000 views and 24,000 likes; <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Seraphine looks out of place in Piltover and Zaun (Part 3)</a> — approximately 825,000 views and 41,000 likes. Captured 29 November 2026.","Part 3 visual evidence: screenshot at 00:27, with official concept art and the on-screen acknowledgement of her altruistic motivation."]},
       {"heading":"Downstream evidence — October 2026 retrospective","paragraphs":["Craisze, <em>Seraphine Six Years Later: An academic retrospective on how everything went wrong</em>, published 11 October 2026; duration 22:38; approximately 61,000 views and 1,300 likes on 29 November 2026. <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">Timestamped examination</a>.","Evidence: metadata screenshot and transcript covering the video through 22:37. Video evidence: <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/#finding-video-evidence-11-october-2026\">Craisze (11 October 2026)</a>. The original historical clip attributions remain unidentified."]},
-      {"heading":"Visual source evidence — NickyBoi, 24 October 2020","image":{"src":"/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png","alt":"NickyBoi’s video paused at 10:07 of 18:15, showing three Seraphine concept designs and platform explorations.","caption":"NickyBoi, 24 October 2020 · 10:07 / 18:15. He showed Riot’s concept art & called Seraphine selfish forty seconds later (10:47–11:32). Captured 30 November 2026."},"paragraphs":["Screenshot 1000293780.png, recorded 30 November 2026. The frame at 10:07 / 18:15 displays three Seraphine concept designs and platform explorations; chapter label: LiterallyNoOne - Boondogglery. <a href=\"/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png\">Archived frame at 10:07</a> · <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Riot developer article</a>.","Evidence classification: timestamped visual source overlap."]},
-      {"heading":"Visual source evidence — TBSkyen Part 3, 18 June 2021","image":{"src":"/OSINT/YouTube/images/seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png","alt":"TBSkyen’s Part 3 Short paused at 00:27 of 00:59, displaying official Seraphine concept artwork and subtitles acknowledging love of her home cities as her driving motivation.","caption":"TBSkyen — 18 June 2021, Part 3 (00:27 / 00:59). Over EIGHT MONTHS after Riot published Champion Insights: Seraphine on 12 October 2020, TBSkyen displays official concept artwork originating from that article whilst omitting its crucial narrative explanations concerning Seraphine’s EMPATHY, the Brackern’s SONG and her inability to rescue them. His own subtitles explicitly acknowledge that LOVE for her home cities is her driving motivation, despite repeating the career-exploitation accusation in Part 1 of the SAME-DAY trilogy. SELECTIVE PRESENTATION OF PRIMARY-SOURCE EVIDENCE. His audience was shown the artwork, but not the accompanying narrative context that directly challenged the exploitation narrative. Approximately 825,000 views on this Short alone; 2.092 million across the trilogy, recorded 29 November 2026. To power whose career, exactly? Screenshot recorded 30 November 2026."},"paragraphs":["The 30 November 2026 capture (original file 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context.","Evidence classification: timestamped visual source overlap and acknowledged motivation. <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Individual video examination</a> · <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Riot developer article</a>."]},
+      {"heading":"Visual source evidence — NickyBoi, 24 October 2020","image":{"src":"/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png","alt":"NickyBoi’s video paused at 10:07 of 18:15, showing three Seraphine concept designs and platform explorations.","caption":"NickyBoi, 24 October 2020 · 10:07 / 18:15. He showed Riot’s concept art & called Seraphine selfish forty seconds later (10:47–11:32). Captured 30 November 2026."},"paragraphs":["Screenshot 1000293780.png, recorded 30 November 2026. The frame at 10:07 / 18:15 displays three Seraphine concept designs and platform explorations; chapter label: LiterallyNoOne - Boondogglery. <a href=\"/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png\">Archived frame at 10:07</a> · <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Riot developer article</a>.","Evidence classification: timestamped visual source overlap."]},
+      {"heading":"Visual source evidence — TBSkyen Part 3, 18 June 2021","image":{"src":"/OSINT/YouTube/images/2021-06-18-youtube-tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3.png","alt":"TBSkyen’s Part 3 Short paused at 00:27 of 00:59, displaying official Seraphine concept artwork and subtitles acknowledging love of her home cities as her driving motivation.","caption":"TBSkyen — 18 June 2021, Part 3 (00:27 / 00:59). Over EIGHT MONTHS after Riot published Champion Insights: Seraphine on 12 October 2020, TBSkyen displays official concept artwork originating from that article whilst omitting its crucial narrative explanations concerning Seraphine’s EMPATHY, the Brackern’s SONG and her inability to rescue them. His own subtitles explicitly acknowledge that LOVE for her home cities is her driving motivation, despite repeating the career-exploitation accusation in Part 1 of the SAME-DAY trilogy. SELECTIVE PRESENTATION OF PRIMARY-SOURCE EVIDENCE. His audience was shown the artwork, but not the accompanying narrative context that directly challenged the exploitation narrative. Approximately 825,000 views on this Short alone; 2.092 million across the trilogy, recorded 29 November 2026. To power whose career, exactly? Screenshot recorded 30 November 2026."},"paragraphs":["The 30 November 2026 capture (original file 1000294167.png) fixes both the official concept artwork and the acknowledgement of altruistic motivation to 00:27 / 00:59. The visible subtitle reads: “And when a love of the cities she calls her home is the driving force that motivates her, that's kinda disappointing.” The pictured design matches the left-hand concept exploration visible in NickyBoi’s 10:07 capture. This documents overlap in visual source material alongside the omitted narrative context.","Evidence classification: timestamped visual source overlap and acknowledged motivation. <a href=\"/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/\">Individual video examination</a> · <a href=\"https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/\">Riot developer article</a>."]},
       {"heading":"Dreamsong — official archive and 2016 developer clarification","paragraphs":["<a href=\"https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/\">Riot’s official archived story</a> · <a href=\"https://www.surrenderat20.net/2016/05/red-post-collection-taliyah-shurima.html\">May 2016 developer Q&A</a> · <a href=\"/skarner-dreamsong/\">Expanded narrative comparison</a>. The source record includes the unnamed survivor, emotional interconnectedness, reciprocal song, healing and hatred.","A <a href=\"https://www.reddit.com/r/loreofleague/comments/jb3jfb\">14 October 2020 r/loreofleague discussion</a> explicitly invokes Dreamsong and the Brackern’s shared singing during debate about Seraphine’s characterisation. It predates several examined influencer videos. The archived search excerpt documents the Dreamsong reference in contemporary community discussion."]},
       {"heading":"AI output evidence — Claude, 29 November 2026","paragraphs":["Screenshot 1000293688.png, recorded 29 November 2026. Claude acknowledges treating a secondary description of Seraphine's stage as a checkable fact and relaying an unsourced wiki formulation as if it resolved the issue.","Evidence category: captured AI output and acknowledgement of earlier errors. The capture records the visible response.","See <a href=\"/seraphine-ai-misinformation/\">the AI misinformation evidence index</a>."]},
       {
         "heading": "Player harassment — public testimony and Reddit chronology",
         "paragraphs": [
-          "30 November 2026: screenshot 1000294381.png records a report of bullying in the comments of <a href=\"/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png\">Craisze’s video</a>. <a href=\"/seraphine-player-harassment/\">Full player harassment evidence register</a>."
+          "30 November 2026: screenshot 1000294381.png records a report of bullying in the comments of <a href=\"/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png\">Craisze’s video</a>. <a href=\"/seraphine-player-harassment/\">Full player harassment evidence register</a>."
         ],
         "points": [
           "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/jl4et7/\">30 October 2020 — original Reddit discussion</a>",
@@ -3871,7 +3871,7 @@ export const pages: ResearchPage[] = [
           "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/\">30 March 2026 — original Reddit discussion</a>"
         ],
         "image": {
-          "src": "/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png",
+          "src": "/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png",
           "alt": "YouTube comment describing bullying for liking Seraphine.",
           "caption": "Player account under Craisze’s October 2026 retrospective. Screenshot recorded 30 November 2026 (1000294381.png)."
         }
@@ -3879,15 +3879,15 @@ export const pages: ResearchPage[] = [
       {
         "heading": "YouTube correction dissemination — 30 November 2026",
         "paragraphs": [
-          "Six captures document the repeated disappearance of the wiki correction list under <a href=\"/OSINT/YouTube/images/01-correction-list-introduction.png\">Craisze’s retrospective</a>. See the <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">complete incident chronology and exhibits</a>."
+          "Six captures document the repeated disappearance of the wiki correction list under <a href=\"/OSINT/YouTube/images/2026-11-30-youtube-craisze-correction-list-introduction-01.png\">Craisze’s retrospective</a>. See the <a href=\"/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/\">complete incident chronology and exhibits</a>."
         ],
         "points": [
-          "01-correction-list-introduction.png — 15:37: Newest comments: @typicalphathom criticises the retrospective; the newly posted reply reports comments being deleted and begins the wiki correction list.",
-          "02-correction-list-canonical-history.png — 15:37: Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction.",
-          "03-correction-list-likeness-chronology.png — 15:37: Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception.",
-          "04-correction-list-ending.png — 15:37: End of the correction list and the earlier edited comment challenging the retrospective’s historical analysis.",
-          "05-correction-list-ending-newest.png — 15:37: Newest comments view showing the final two corrections and the earlier edited comment.",
-          "06-comment-visibility-incident.png — 15:38: Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view."
+          "2026-11-30-youtube-craisze-correction-list-introduction-01.png — 15:37: Newest comments: @typicalphathom criticises the retrospective; the newly posted reply reports comments being deleted and begins the wiki correction list.",
+          "2026-11-30-youtube-craisze-correction-list-canonical-history-02.png — 15:37: Continuation: biography revisions, unsupported complicity framing, original elegy, Standing Room Only, Clan Ferros and accuser employment correction.",
+          "2026-11-30-youtube-craisze-correction-list-likeness-chronology-03.png — 15:37: Continuation: 2019/2020 dating correction, Sidhu’s earlier acknowledgement, Riot response and regional reception.",
+          "2026-11-30-youtube-craisze-correction-list-ending-04.png — 15:37: End of the correction list and the earlier edited comment challenging the retrospective’s historical analysis.",
+          "2026-11-30-youtube-craisze-correction-list-ending-newest-05.png — 15:37: Newest comments view showing the final two corrections and the earlier edited comment.",
+          "2026-11-30-youtube-craisze-comment-visibility-incident-06.png — 15:38: Newest comments: a new short reply reads “My comments keep getting deleted. Log.” with the Reply added confirmation; the long correction-list reply is absent from this visible view."
         ]
       },
       {
@@ -4941,7 +4941,7 @@ export const pages: ResearchPage[] = [
     "sections": [
       {
         "heading": "June 2021 — horror artwork depicting a fictional feminine teenage girl",
-        "image": {"src":"/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png","alt":"Archived June 2021 fictional horror artwork and Reddit engagement figures","caption":"Original Reddit artwork; capture dated 2 December 2026, 09:20. Displayed score: 29.2K; 915 comments."},
+        "image": {"src":"/OSINT/community-culture/2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png","alt":"Archived June 2021 fictional horror artwork and Reddit engagement figures","caption":"Original Reddit artwork; capture dated 2 December 2026, 09:20. Displayed score: 29.2K; 915 comments."},
         "paragraphs": [
           "The archived r/leagueoflegends post titled <em>Seraphine is so pretty, which inspired me to design a new skin</em> links to the artist’s MrTalkingTree account and explicitly frames the work as giving the Skarner community attention it was not receiving from Riot. The Reddit account displayed on the archived post is <a href=\"/mrtalkingtree/\">JoJoOfTheStorm</a>. Japanese outlet LoL Ninja covered the artwork on 14 June 2021; Brazilian outlet Millenium covered it on 17 June and credited MrTalkingTree. Both are coverage of the same underlying work, not independent incidents.",
           "A 2 December 2026 capture at 09:20 records the archived original post at <strong>29.2k displayed Reddit score and 915 comments</strong>, alongside 5 displayed crossposts and 38 views in the preceding seven days. This documents substantial engagement and continuing visibility more than five years after publication, alongside international media coverage. Historical placement on Reddit’s site-wide front page is not established. Original screenshot: 1000295385.png; see the <a href=\"/OSINT/community-culture/manifest.json\">OSINT provenance manifest</a>.",
@@ -5028,11 +5028,11 @@ export const pages: ResearchPage[] = [
       },
       {
         "heading": "Cross-platform dissemination and evidence limits",
-        "image": {"src":"/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg","alt":"Instagram showcase of the fictional It That Sings custom skin and engagement figures","caption":"Legacy Forge Skins Instagram showcase, captured 2 December 2026; 3,262 likes, 62 comments, 95 reposts, 4,710 shares and 340 saves."},
+        "image": {"src":"/OSINT/community-culture/2026-12-02-instagram-it-that-sings-engagement.jpeg","alt":"Instagram showcase of the fictional It That Sings custom skin and engagement figures","caption":"Legacy Forge Skins Instagram showcase, captured 2 December 2026; 3,262 likes, 62 comments, 95 reposts, 4,710 shares and 340 saves."},
         "paragraphs": [
           "The original Reddit post names the <a href=\"https://divineskins.gg/Sauronkaiser/it-that-sings\">Divine Skins distribution listing under Sauronkaiser</a>.",
           "On 23 November 2026, <a href=\"https://x.com/legacyforgeskin/status/2124956148340007073\">Legacy Forge Skins (@legacyforgeskin)</a> promoted the skin, describing Seraphine’s head on a scorpion. The <a href=\"https://www.teapawt.net/legacyforgeskin/status/2124956148340007073\">2 December engagement snapshot</a> records <strong>115,907 views, 1,453 likes, 113 reposts, 21 quotes and 15 replies</strong>.",
-          "The Legacy Forge Skins Instagram showcase, captured on 2 December 2026, credits Sauronkaiser as the skin creator and displays <strong>3,262 likes, 62 comments, 95 reposts, 4,710 shares and 340 saves</strong>. <a href=\"/OSINT/community-culture/2026-it-that-sings-instagram-engagement.jpeg\">Instagram engagement screenshot</a>.",
+          "The Legacy Forge Skins Instagram showcase, captured on 2 December 2026, credits Sauronkaiser as the skin creator and displays <strong>3,262 likes, 62 comments, 95 reposts, 4,710 shares and 340 saves</strong>. <a href=\"/OSINT/community-culture/2026-12-02-instagram-it-that-sings-engagement.jpeg\">Instagram engagement screenshot</a>.",
           "<a href=\"https://divineskins.gg/Sauronkaiser/it-that-sings\">Custom skin listing</a> · <a href=\"https://x.com/legacyforgeskin/status/2124956148340007073\">X promotion</a> · <a href=\"https://www.instagram.com/legacyforgeskins/\">Instagram profile</a>.",
           "This case documents the persistence and reuse of controversy-associated imagery, including explicit punitive interpretations in the 2021 discussion. It does not establish that the 2026 creator intended to harass anyone, that all approving commenters endorse the 2020 lore accusation, or that a particular player was targeted through the modification. First-hand reports of abuse of real, sentient players are maintained in the separate <a href=\"/seraphine-player-harassment/\">player harassment register</a>."
         ]

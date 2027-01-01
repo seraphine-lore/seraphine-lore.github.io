@@ -45,7 +45,7 @@ Criticism of a character, horror art and harassment of real people are distinct.
 
 ## Evidence and related research
 
-[Original Reddit post](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) · [2 December 2026 engagement screenshot](/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png)
+[Original Reddit post](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) · [2 December 2026 engagement screenshot](/OSINT/community-culture/2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png)
 
 <figure>
   <a href="/OSINT/community-culture/2026-12-29-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.webp"><img src="/OSINT/community-culture/2026-12-29-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.webp" width="419" height="2047" loading="lazy" decoding="async" alt="Reddit post showing the Skarner-inspired Seraphine body-horror artwork and the comments below it." /></a>

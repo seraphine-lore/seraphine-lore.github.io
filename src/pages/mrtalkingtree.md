@@ -60,7 +60,7 @@ The [original lore](/seraphine-original-lore/) places the harvesting of Brackern
 
 ## Would a male champion have drawn the same reaction?
 
-The [2 December 2026 capture](/OSINT/community-culture/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png) shows a **29.2K Reddit score, 915 comments & five crossposts**. Would a post about a handsome Jayce have drawn the same response?
+The [2 December 2026 capture](/OSINT/community-culture/2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png) shows a **29.2K Reddit score, 915 comments & five crossposts**. Would a post about a handsome Jayce have drawn the same response?
 
 The score alone can’t show how many readers saw the image as revenge.
 

@@ -10,8 +10,8 @@ Consolidated evidence for the 2020–2026 investigation. The original `misogyny/
 
 ## Existing screenshot evidence
 
-- [SkarnerMains sexualised insult — archived screenshot copy](as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png).
-- [YouTube player testimony — bullying for liking Seraphine](../YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png).
+- [SkarnerMains sexualised insult — archived screenshot copy](2026-12-18-reddit-as-a-sona-main-i-have-to-stand-with-the-skarners-main-community-to-silence-the-e-thot.png).
+- [YouTube player testimony — bullying for liking Seraphine](../YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png).
 - [Public disclosure of sexual harassment](../reddit-showcase/2026-12-14-showcase-disclosure.png) and [associated capture provenance](../reddit-showcase/manifest.json).
 - [Community culture and horror imagery provenance](../community-culture/manifest.json).
 

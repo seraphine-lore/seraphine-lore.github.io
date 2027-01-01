@@ -15,13 +15,13 @@ description: "Seraphine lore in December 2026. Track search rankings, indexing, 
 
 ## Google #1 for deicideares seraphine — 31 December 2026
 
-The [DeicideAres investigation](/seraphine-deicideares/) ranked [first on page 1](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp) two weeks after publication. Google’s AI Overview connected Skarner’s DreamSONG to Seraphine’s ability to HEAR the Brackern. The [two citations](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) led to the investigation and the profile.
+The [DeicideAres investigation](/seraphine-deicideares/) ranked [first on page 1](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp) two weeks after publication. Google’s AI Overview connected Skarner’s DreamSONG to Seraphine’s ability to HEAR the Brackern. The [two citations](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp) led to the investigation and the profile.
 
 [Search Console recorded the first generative AI impression on 21 December](/search-rankings/#deicideares-google-first). The wording and ranking for this search were [confirmed on 31 December](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) and may have appeared earlier.
 
 ## 31 December 2026 — Two corrections in Google’s answer for `craisze seraphine`
 
-The [AI Overview](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) linked Seraphine Lore under “Pushback and fact-checks”. Readers could see why the original biography and the accusation of personal gain were disputed before clicking through. The [source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) identified the project. The [organic listing](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) appeared above Craisze’s channel.
+The [AI Overview](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp) linked Seraphine Lore under “Pushback and fact-checks”. Readers could see why the original biography and the accusation of personal gain were disputed before clicking through. The [source card](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp) identified the project. The [organic listing](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ranking-above-youtube-channel-04.webp) appeared above Craisze’s channel.
 
 [Compare Google’s answer with the two passages in the video](/seraphine-gemini/#google-ai-cites-our-craisze-investigation).
 

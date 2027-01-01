@@ -61,13 +61,13 @@ All ten files retain the exact supplied bytes. The filenames use `.webp` to matc
 
 | Original filename | Device clock | Visible content | Exhibit |
 | --- | --- | --- | --- |
-| 1000361297.png | 14:12 | Initial answer to “seraphine and skarner friends”; prompt time 14:06; Reddit and YouTube source chips visible. | [View original](1000361297.webp) |
-| 1000361298.png | 14:12 | Continuation of initial answer; community memes, custom concepts, cooperative crystal interpretation and moral questions. | [View original](1000361298.webp) |
-| 1000361288.png | 14:08 | Response acknowledges blurred distinction between community memes and canon; states no exploitation or malice. Only the visible portion is transcribed. | [View original](1000361288.webp) |
-| 1000361299.png | 14:12 | Response to database-contamination question (prompt displayed at 14:08); model describes secondary narrative in training data and search retrieval. | [View original](1000361299.webp) |
-| 1000361300.png | 14:12 | Continuation of model response; original empathy and elegy contrasted with current canon. | [View original](1000361300.webp) |
-| 1000361292.png | 14:11 | Feedback form, visible portion of entered text requests correction and links to project. | [View original](1000361292.webp) |
-| 1000361293.png | 14:11 | Feedback form scrolled to project misogyny evidence URL. | [View original](1000361293.webp) |
-| 1000361294.png | 14:11 | Feedback form scrolled to gendered-abuse-directed-at-real-players anchor. | [View original](1000361294.webp) |
-| 1000361295.png | 14:11 | Other category selected; Submit button enabled. | [View original](1000361295.webp) |
-| 1000361296.png | 14:11 | Feedback acknowledgement “Thanks for letting us know”; corrected response visible. | [View original](1000361296.webp) |
+| 1000361297.png | 14:12 | Initial answer to “seraphine and skarner friends”; prompt time 14:06; Reddit and YouTube source chips visible. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-01.webp) |
+| 1000361298.png | 14:12 | Continuation of initial answer; community memes, custom concepts, cooperative crystal interpretation and moral questions. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-02.webp) |
+| 1000361288.png | 14:08 | Response acknowledges blurred distinction between community memes and canon; states no exploitation or malice. Only the visible portion is transcribed. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-03.webp) |
+| 1000361299.png | 14:12 | Response to database-contamination question (prompt displayed at 14:08); model describes secondary narrative in training data and search retrieval. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-04.webp) |
+| 1000361300.png | 14:12 | Continuation of model response; original empathy and elegy contrasted with current canon. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-05.webp) |
+| 1000361292.png | 14:11 | Feedback form, visible portion of entered text requests correction and links to project. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-06.webp) |
+| 1000361293.png | 14:11 | Feedback form scrolled to project misogyny evidence URL. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-07.webp) |
+| 1000361294.png | 14:11 | Feedback form scrolled to gendered-abuse-directed-at-real-players anchor. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-08.webp) |
+| 1000361295.png | 14:11 | Other category selected; Submit button enabled. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-09.webp) |
+| 1000361296.png | 14:11 | Feedback acknowledgement “Thanks for letting us know”; corrected response visible. | [View original](2026-12-12-google-seraphine-and-skarner-friends-ai-mode-10.webp) |

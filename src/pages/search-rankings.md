@@ -24,28 +24,28 @@ For `did seraphine fans send nickyboi death threat`, Google’s AI Overview cite
 
 ## 31 December 2026 — Google page 1, #1 for deicideares seraphine
 
-**WITHIN TWO WEEKS** of the [17 December publication](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816), the [DeicideAres investigation](/seraphine-deicideares/) ranked **#1**, above the AI Overview. Google cited [both Seraphine Lore pages](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) and displayed the [profile](/deicideares/) as the next organic result.
+**WITHIN TWO WEEKS** of the [17 December publication](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816), the [DeicideAres investigation](/seraphine-deicideares/) ranked **#1**, above the AI Overview. Google cited [both Seraphine Lore pages](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp) and displayed the [profile](/deicideares/) as the next organic result.
 
 | Date | What Google recorded |
 | --- | --- |
 | 21 December | Search Console recorded one impression at position 1 for the investigation. Its generative AI report also recorded one impression for that page. |
 | 29 December | Both the investigation and profile recorded one generative AI impression each. |
-| 31 December, 17:43 | [The search box shows `decideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp). Google displayed **“Including results for deicideares seraphine”** above the investigation at #1. The AI Overview connects DreamSONG to Seraphine’s ability to HEAR the Brackern. |
-| 31 December, 17:44 | [Two source cards and the next organic result](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp) show the project’s profile and investigation. |
+| 31 December, 17:43 | [The search box shows `decideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp). Google displayed **“Including results for deicideares seraphine”** above the investigation at #1. The AI Overview connects DreamSONG to Seraphine’s ability to HEAR the Brackern. |
+| 31 December, 17:44 | [Two source cards and the next organic result](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp) show the project’s profile and investigation. |
 
 The [Search Console figures](/OSINT/seo/2026-12-31-deicideares-search-console.json) identify the pages but omit the search terms. The [screenshots](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) confirm the ranking and correction on 31 December. Google may have shown both sooner.
 
 ## 31 December 2026 — Google cites the Craisze fact-check
 
-At 12:42 the answer to `craisze seraphine` [summarised both corrections](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) under “Pushback and fact-checks”. The [AI Overview source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) displayed the Seraphine Lore domain.
+At 12:42 the answer to `craisze seraphine` [summarised both corrections](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp) under “Pushback and fact-checks”. The [AI Overview source card](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp) displayed the Seraphine Lore domain.
 
-At 12:43 the [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ranking-above-youtube-channel.webp) showed the [Craisze profile](/craisze/) directly above his YouTube channel, followed by the r/coolgithubprojects post.
+At 12:43 the [organic results](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ranking-above-youtube-channel-04.webp) showed the [Craisze profile](/craisze/) directly above his YouTube channel, followed by the r/coolgithubprojects post.
 
 [Four captures and the disputed passages](/seraphine-gemini/#google-ai-cites-our-craisze-investigation) · [SHA-256 record](/OSINT/gemini/craisze-seraphine-2026-12-31/record.md)
 
 ## 31 December 2026 — Google page 1, #1 for skooch seraphine
 
-At 00:12 the [Skooch profile](/skooch/) was the [first organic result above Wikitubia](/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-card-first-organic-result.webp). Google’s AI Overview also displayed its source card & [linked TWO investigations under “Source omissions”](/OSINT/gemini/skooch-seraphine-2026-12-31/skooch-seraphine-google-ai-source-omissions-two-citations.webp) — the profile & [How Seraphine Got WORSE](/skooch-how-seraphine-got-worse/).
+At 00:12 the [Skooch profile](/skooch/) was the [first organic result above Wikitubia](/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-card-first-organic-result-05.webp). Google’s AI Overview also displayed its source card & [linked TWO investigations under “Source omissions”](/OSINT/gemini/skooch-seraphine-2026-12-31/2026-12-31-google-skooch-seraphine-ai-source-omissions-two-citations-03.webp) — the profile & [How Seraphine Got WORSE](/skooch-how-seraphine-got-worse/).
 
 [All five screenshots](/seraphine-gemini/#google-ai-cites-our-skooch-investigation) · [Capture times & SHA-256 hashes](/OSINT/gemini/skooch-seraphine-2026-12-31/record.md)
 

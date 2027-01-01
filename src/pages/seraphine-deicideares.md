@@ -57,7 +57,7 @@ Reply on 23 October:
 
 These statements establish a shared appreciation of Skarner as a champion and @deicideares's gameplay preference. Neither establishes the accuracy of the earlier lore claim.
 
-![22–23 October public replies: Skarner support, ~19.3K views and ~1.4K likes; tank preference, ~17K views and 741 likes; reply, 467 views and 5 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)
+![22–23 October public replies: Skarner support, ~19.3K views and ~1.4K likes; tank preference, ~17K views and 741 likes; reply, 467 views and 5 likes.](/OSINT/seo/2026-10-22-x-deicideares-skarner-engagement.webp)
 
 *Source: public thread capture, 1000297230.webp. The [original October chronology](/october-2026-source-provenance/#recorded-visibility) preserves the corresponding engagement record.*
 
@@ -101,9 +101,9 @@ The investigator added:
 
 The five-source offer documents a direct opportunity to examine the surviving evidence. The individual five items are not enumerated in the captured reply; the primary-source comparison below supplies the documented narrative context.
 
-![29 October public thread: historical source-access explanation, 46-view reply and five-source offer showing 31 views.](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp)
+![29 October public thread: historical source-access explanation, 46-view reply and five-source offer showing 31 views.](/OSINT/seo/2026-10-29-x-deicideares-source-offer.webp)
 
-![29 October historical-access post showing 50 views, three replies and one like; SWE spike reply showing 23 views and one like.](/OSINT/seo/seraphine-deicideares-2026-10-29-historical-access.webp)
+![29 October historical-access post showing 50 views, three replies and one like; SWE spike reply showing 23 views and one like.](/OSINT/seo/2026-10-29-x-deicideares-historical-access.webp)
 
 *Sources for the 29 October exchange: 1000297225(1).webp, 1000297226.webp and 1000297228(1).webp; [October exchange chronology](/october-2026-source-provenance/#october-exchange). Original spelling and capitalisation retained.*
 
@@ -123,7 +123,7 @@ Ares (@deicideares):
 
 **39 views · 1 like · 1 reply.**
 
-![29–30 October public replies: 31-view source offer, 28-view conditional DM reply, 23-view repost request and 39-view deferred repost. Personal context redacted.](/OSINT/seo/seraphine-deicideares-2026-10-30-repost-response.webp)
+![29–30 October public replies: 31-view source offer, 28-view conditional DM reply, 23-view repost request and 39-view deferred repost. Personal context redacted.](/OSINT/seo/2026-10-30-x-deicideares-repost-response.webp)
 
 *Source: 1000297226.webp, public thread capture. Unrelated personal context redacted in the public exhibit.*
 
@@ -183,8 +183,8 @@ X displayed “This author has blocked you, so you can't perform this action”.
 > <span data-nosnippet="">YOU clashed with the old lore, all these influencers did. You all liked to use real, sentient souls to amplify your own 'careers' eh?</span>
 
 <div class="tiktok-frames">
-  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp" alt="Ares replies to @SeraDreamSONG on X. The notification confirms the block." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>X reply and block notice</figcaption></figure>
-  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-x-quote-post.webp" alt="X post quoting Ares’s 22 October claim. The rest of the post is collapsed." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>X quote post</figcaption></figure>
+  <figure><a href="/OSINT/seo/2026-12-26-x-deicideares-reply-and-block.webp"><img src="/OSINT/seo/2026-12-26-x-deicideares-reply-and-block.webp" alt="Ares replies to @SeraDreamSONG on X. The notification confirms the block." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>X reply and block notice</figcaption></figure>
+  <figure><a href="/OSINT/seo/2026-12-26-x-deicideares-quote-post.webp"><img src="/OSINT/seo/2026-12-26-x-deicideares-quote-post.webp" alt="X post quoting Ares’s 22 October claim. The rest of the post is collapsed." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>X quote post</figcaption></figure>
 </div>
 
 ### TikTok follow-up comment
@@ -194,9 +194,9 @@ Under Deicide Ares’s gameplay clip dated 3 August 2025, the investigator chall
 > <span data-nosnippet="">correcting misinformation has nothing to do with MH as per my corrections already being on page 1 of Google and Bing . YOU are complict in real players being harmed. as per DreamSONG i proved you wrong about lore clashes. i bet you can't handle addressing that lil lil eboy, did the 14K likes validate your insecurities?</span>
 
 <div class="tiktok-frames">
-  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-gameplay.webp" alt="Deicide Ares’s 3 August 2025 gameplay clip with the overlay “*steals kill*”." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok gameplay clip</figcaption></figure>
-  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp" alt="Comment by MrMisfortune challenging Ares to address DreamSONG." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok follow-up comment</figcaption></figure>
-  <figure><a href="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp"><img src="/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-account-not-found.webp" alt="TikTok displays “Account not found” and “No posts” for @deicideares." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>@deicideares after the challenge on TikTok</figcaption></figure>
+  <figure><a href="/OSINT/seo/2026-12-26-tiktok-deicideares-gameplay.webp"><img src="/OSINT/seo/2026-12-26-tiktok-deicideares-gameplay.webp" alt="Deicide Ares’s 3 August 2025 gameplay clip with the overlay “*steals kill*”." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok gameplay clip</figcaption></figure>
+  <figure><a href="/OSINT/seo/2026-12-26-tiktok-deicideares-comment.webp"><img src="/OSINT/seo/2026-12-26-tiktok-deicideares-comment.webp" alt="Comment by MrMisfortune challenging Ares to address DreamSONG." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>TikTok follow-up comment</figcaption></figure>
+  <figure><a href="/OSINT/seo/2026-12-26-tiktok-deicideares-account-not-found.webp"><img src="/OSINT/seo/2026-12-26-tiktok-deicideares-account-not-found.webp" alt="TikTok displays “Account not found” and “No posts” for @deicideares." width="709" height="1536" loading="lazy" decoding="async" /></a><figcaption>@deicideares after the challenge on TikTok</figcaption></figure>
 </div>
 
 [Five screenshots supplied on 26 December 2026 and their SHA-256 hashes](/OSINT/seo/2026-12-26-deicideares-follow-up.md)
@@ -209,21 +209,21 @@ At **22:36**, just **37 minutes later**, he declared:
 
 > I CARE ABOUT SKARNER I LOVE SKARNER
 
-**[~19,300 views and ~1,400 likes.](/OSINT/seo/seraphine-deicideares-2026-10-22-skarner-engagement.webp)**
+**[~19,300 views and ~1,400 likes.](/OSINT/seo/2026-10-22-x-deicideares-skarner-engagement.webp)**
 
 **How could DeicideAres claim Seraphine clashed with “the old lore” whilst seemingly unaware of Skarner’s own [DreamSONG](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/), despite publicly declaring his love for Skarner?**
 
 Skarner’s fundamental struggle was humanity’s inability to HEAR his people. The SAME narrative writer, Rayla Heide, helped develop [Seraphine’s original characterisation](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/). Seraphine could HEAR them.
 
-On **29 October**, Ares explained that much of the original material had been taken down. The investigator [offered to send him FIVE surviving primary sources by DM](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp). **31 views.**
+On **29 October**, Ares explained that much of the original material had been taken down. The investigator [offered to send him FIVE surviving primary sources by DM](/OSINT/seo/2026-10-29-x-deicideares-source-offer.webp). **31 views.**
 
-On **30 October**, the investigator asked him to repost the evidence. [Ares replied](/OSINT/seo/seraphine-deicideares-2026-10-30-repost-response.webp):
+On **30 October**, the investigator asked him to repost the evidence. [Ares replied](/OSINT/seo/2026-10-30-x-deicideares-repost-response.webp):
 
 > I won’t for now and I’ll explain why when we talk later tn
 
 DeicideAres subsequently [acknowledged a reference error, expressed opposition to misinformation and cited Worlds commitments](/seraphine-lore-misinformation-investigation/). His acknowledgement received one like. His original accusation remained uncorrected in the public exchange.
 
-When challenged again over DreamSONG, he resorted to a personal insult and [blocked the investigator on X](/OSINT/seo/seraphine-deicideares-2026-12-26-x-reply-and-block.webp). The investigator then [challenged Ares on TikTok](/OSINT/seo/seraphine-deicideares-2026-12-26-tiktok-comment.webp). Ares blocked him there too.
+When challenged again over DreamSONG, he resorted to a personal insult and [blocked the investigator on X](/OSINT/seo/2026-12-26-x-deicideares-reply-and-block.webp). The investigator then [challenged Ares on TikTok](/OSINT/seo/2026-12-26-tiktok-deicideares-comment.webp). Ares blocked him there too.
 
 **Where was that enthusiasm for Skarner when presented with Skarner’s own original lore?**
 
@@ -231,9 +231,9 @@ When challenged again over DreamSONG, he resorted to a personal insult and [bloc
 
 ## From 31 views on X to Google’s first result
 
-The [offer of FIVE surviving sources](/OSINT/seo/seraphine-deicideares-2026-10-29-source-offer.webp) drew **31 views**. On 31 December, two weeks after [publication on 17 December](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816), this fact-check ranked **[#1 on page 1 for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-first-result-and-ai-overview.webp)**.
+The [offer of FIVE surviving sources](/OSINT/seo/2026-10-29-x-deicideares-source-offer.webp) drew **31 views**. On 31 December, two weeks after [publication on 17 December](https://github.com/seraphine-lore/seraphine-lore.github.io/actions/runs/49956551816), this fact-check ranked **[#1 on page 1 for `deicideares seraphine`](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-first-result-and-ai-overview-01.webp)**.
 
-Google’s AI Overview cited [both this investigation and the DeicideAres profile](/OSINT/gemini/deicideares-seraphine-2026-12-31/deicideares-seraphine-google-two-ai-citations-and-profile.webp). Under “The Pushback & Correction”, it identified Rayla Heide’s work among the sources used to challenge Ares. In DreamSONG, humans could not HEAR Skarner. FOUR YEARS later, Seraphine could HEAR his kin.
+Google’s AI Overview cited [both this investigation and the DeicideAres profile](/OSINT/gemini/deicideares-seraphine-2026-12-31/2026-12-31-google-deicideares-seraphine-two-ai-citations-and-profile-02.webp). Under “The Pushback & Correction”, it identified Rayla Heide’s work among the sources used to challenge Ares. In DreamSONG, humans could not HEAR Skarner. FOUR YEARS later, Seraphine could HEAR his kin.
 
 [The 31 December screenshots](/seraphine-gemini/#google-ai-cites-our-deicideares-investigation) confirm the correction when checked. It may have appeared sooner. [Search Console](/search-rankings/#deicideares-google-first) recorded a generative AI impression for this investigation on 21 December.
 
@@ -262,12 +262,12 @@ Under Deicide Ares’s *Memories of 2026* video, **SkarnerDreamSONG** asked him 
 </div>
 
 <figure>
-  <a href="/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-1.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-1.webp" alt="The video, comment author, opening quotation, questions 1–4 and the start of question 5." width="2048" height="1472" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <a href="/OSINT/seo/2026-12-31-tiktok-deicideares-questions-01.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/2026-12-31-tiktok-deicideares-questions-01.webp" alt="The video, comment author, opening quotation, questions 1–4 and the start of question 5." width="2048" height="1472" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
   <figcaption>21:11 · SkarnerDreamSONG quotes the 22 October tweet and asks which passage Seraphine contradicted.</figcaption>
 </figure>
 
 <figure>
-  <a href="/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-2.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/seraphine-deicideares-2026-12-31-tiktok-questions-2.webp" alt="The same comment scrolled to show all seven questions and the closing paragraph." width="2048" height="1439" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <a href="/OSINT/seo/2026-12-31-tiktok-deicideares-questions-02.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/2026-12-31-tiktok-deicideares-questions-02.webp" alt="The same comment scrolled to show all seven questions and the closing paragraph." width="2048" height="1439" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
   <figcaption>21:12 · Question 7 is highlighted. The comment ends with Google’s ranking and both AI Overview citations.</figcaption>
 </figure>
 
@@ -280,7 +280,7 @@ TikTok shows “2s ago” beside the SEVEN questions in the second screenshot. [
 Under DeicideAres’s *League of Legends Xin game*, **@RundasRework** posted the [same SEVEN questions](#seven-questions-tiktok). Question 1 asks Ares to quote the passage Seraphine contradicted. Question 7 asks whether he will delete the 22 October tweet.
 
 <figure>
-  <a href="/OSINT/seo/seraphine-deicideares-2026-12-31-youtube-questions.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/seraphine-deicideares-2026-12-31-youtube-questions.webp" alt="YouTube comment by @RundasRework under League of Legends Xin game showing questions 1–7 and the closing paragraph about Google’s AI Overview." width="1755" height="1215" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
+  <a href="/OSINT/seo/2026-12-31-youtube-deicideares-questions.webp" target="_blank" rel="noopener noreferrer"><img src="/OSINT/seo/2026-12-31-youtube-deicideares-questions.webp" alt="YouTube comment by @RundasRework under League of Legends Xin game showing questions 1–7 and the closing paragraph about Google’s AI Overview." width="1755" height="1215" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" /></a>
   <figcaption>Captured just after @RundasRework posted the SEVEN questions. YouTube shows “7 seconds ago”.</figcaption>
 </figure>
 

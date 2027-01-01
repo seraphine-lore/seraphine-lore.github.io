@@ -21,11 +21,11 @@ Exact audio revision IDs are not visible in the screenshots. The original bytes 
 
 ## Original exhibits
 
-- [1000361385.webp](1000361385.webp)
-- [1000361386.webp](1000361386.webp)
-- [1000361387.webp](1000361387.webp)
-- [1000361388.webp](1000361388.webp)
-- [1000361389.webp](1000361389.webp)
-- [1000361390.webp](1000361390.webp)
-- [1000361391.webp](1000361391.webp)
-- [1000361392.webp](1000361392.webp)
+- [2026-12-12-league-wiki-seraphine-audio-correction-01.webp](2026-12-12-league-wiki-seraphine-audio-correction-01.webp)
+- [2026-12-12-league-wiki-seraphine-audio-correction-02.webp](2026-12-12-league-wiki-seraphine-audio-correction-02.webp)
+- [2026-12-12-league-wiki-seraphine-audio-correction-03.webp](2026-12-12-league-wiki-seraphine-audio-correction-03.webp)
+- [2026-12-12-league-wiki-seraphine-audio-correction-04.webp](2026-12-12-league-wiki-seraphine-audio-correction-04.webp)
+- [2026-12-12-league-wiki-seraphine-audio-correction-05.webp](2026-12-12-league-wiki-seraphine-audio-correction-05.webp)
+- [2026-12-12-league-wiki-seraphine-audio-correction-06.webp](2026-12-12-league-wiki-seraphine-audio-correction-06.webp)
+- [2026-12-12-league-wiki-seraphine-audio-correction-07.webp](2026-12-12-league-wiki-seraphine-audio-correction-07.webp)
+- [2026-12-12-league-wiki-seraphine-audio-correction-08.webp](2026-12-12-league-wiki-seraphine-audio-correction-08.webp)

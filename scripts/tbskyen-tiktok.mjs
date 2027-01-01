@@ -13,8 +13,8 @@ const date = value => value.length === 5 ? value : new Intl.DateTimeFormat('en-G
 
 function capture(shot) {
   const url = archive + escape(shot.path);
-  const label = shot.path.endsWith('/comment.webp') ? 'Comment' :
-    shot.path.endsWith('/video-secondary.webp') ? 'Video · subtitles' : 'Video';
+  const label = shot.path.endsWith('-comment.webp') ? 'Comment' :
+    shot.path.endsWith('-video-secondary.webp') ? 'Video · subtitles' : 'Video';
   return `<figure><a href="${url}" target="_blank" rel="noopener noreferrer"><img src="${url}" alt="${escape(shot.alt)}" width="709" height="1536" loading="lazy" decoding="async"></a><figcaption>${label} · ${escape(shot.clock_time)}</figcaption></figure>`;
 }
 

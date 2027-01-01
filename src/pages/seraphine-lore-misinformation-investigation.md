@@ -451,7 +451,7 @@ Skooch manipulated his audience by counting artwork, music, lore & promotional m
 
 ##### 10:07–11:32 — Forty seconds between artwork & accusation
 
-**10:07 / 18:15** — [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) displays three Seraphine designs & sketches of her stage during “LiterallyNoOne - Boondogglery”. [View the frame at 10:07](/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png) · [Visual exhibit](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Individual video examination](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/). Screenshot captured 30 November 2026, original file `1000293780.png`.
+**10:07 / 18:15** — [NickyBoi](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) displays three Seraphine designs & sketches of her stage during “LiterallyNoOne - Boondogglery”. [View the frame at 10:07](/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png) · [Visual exhibit](/seraphine-lore-misinformation-investigation/#nickyboi-visual-evidence) · [Individual video examination](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/). Screenshot captured 30 November 2026, original file `1000293780.png`.
 
 **10:47–11:32** — He invokes the suffering of the Brackern, including Skarner’s family, & calls Seraphine a “<span data-nosnippet="">NARCISSISTIC, SELFISH SOCIOPATH</span>”.
 
@@ -465,7 +465,7 @@ Twelve days before NickyBoi’s upload, Riot Games published [Champion Insights:
     <figcaption>Riot Games · Champion Insights · 12 October 2020</figcaption>
   </figure>
   <figure>
-    <a href="/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png"><img class="video-frame" src="/OSINT/YouTube/images/why-seraphine-is-everything-wrong-with-modern-league-of-legends.png" width="709" height="1536" alt="NickyBoi’s video at 10:07 showing the same three designs and six stage studies. Open the full screenshot." loading="lazy" decoding="async" /></a>
+    <a href="/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png"><img class="video-frame" src="/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png" width="709" height="1536" alt="NickyBoi’s video at 10:07 showing the same three designs and six stage studies. Open the full screenshot." loading="lazy" decoding="async" /></a>
     <figcaption>NickyBoi · 10:07 of 18:15 · 24 October 2020</figcaption>
   </figure>
 </div>
@@ -1059,7 +1059,7 @@ On 4 November 2026 at 08:33, the investigator challenged [TBSkyen](/seraphine-tb
 **He responded with a personal insult and blocked the investigator.** He did not address the criticism. The conversation subsequently displayed “This account has blocked you.”
 
 <div class="tbskyen-exhibits">
-<figure><a href="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp"><img src="/OSINT/patreon/tbskyen/2026-11-04/tbskyen-patreon-message-timestamp.webp" width="1536" height="1152" alt="Timestamp on the invitation" loading="lazy" /></a><figcaption>Timestamp on the invitation</figcaption></figure>
+<figure><a href="/OSINT/patreon/tbskyen/2026-11-04/2026-11-04-patreon-tbskyen-message-timestamp.webp"><img src="/OSINT/patreon/tbskyen/2026-11-04/2026-11-04-patreon-tbskyen-message-timestamp.webp" width="1536" height="1152" alt="Timestamp on the invitation" loading="lazy" /></a><figcaption>Timestamp on the invitation</figcaption></figure>
 </div>
 
 **The hypocrisy.** On [12 October 2020 at 07:53–07:58](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination), TBSkyen acknowledged leveraging parasocial relationships to attract paying Patreon subscribers. When the investigator offered him a right of reply on that same platform, he used “parasocial” as an insult.
@@ -1187,7 +1187,7 @@ The selected videos’ cumulative views establish reach, not the number or ages 
 
 #### 2020–2026 — first-hand player harassment reports
 
-A 30 November 2026 screenshot (`1000294381.png`) records a comment under [Craisze's October 2026 video](/OSINT/YouTube/images/craisze-seraphine-six-years-later-player-harassment-comment.png). The comment displayed six likes and dates approximately to October 2026:
+A 30 November 2026 screenshot (`1000294381.png`) records a comment under [Craisze's October 2026 video](/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png). The comment displayed six likes and dates approximately to October 2026:
 
 > I play the game just for fun, and I love Seraphine ❤️I feel joy when playing with her, cause shes really cute lol, sometimes I feel like its me and her against the world (fanbase. Been bullied a lot for liking her)
 
@@ -1403,9 +1403,9 @@ Golden Doggy, using the YouTube handle @typicalphathom, criticises the academic 
 
 #### 31 December 2026 — Google cites the Craisze fact-check
 
-Google’s AI Overview for `craisze seraphine` summarised the two corrections above. It stated that critics found the video “blurs biography revisions with original lore” and that the personal-gain claim conflicted with Riot’s earlier explanations. The [“Pushback and fact-checks” paragraph](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-misinformation-fact-check.webp) linked Seraphine Lore and a Reddit discussion of the investigation.
+Google’s AI Overview for `craisze seraphine` summarised the two corrections above. It stated that critics found the video “blurs biography revisions with original lore” and that the personal-gain claim conflicted with Riot’s earlier explanations. The [“Pushback and fact-checks” paragraph](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-misinformation-fact-check-02.webp) linked Seraphine Lore and a Reddit discussion of the investigation.
 
-[Google’s source card](/OSINT/gemini/craisze-seraphine-2026-12-31/craisze-seraphine-google-ai-seraphine-lore-citation.webp) · [Four screenshots and the original evidence](/seraphine-gemini/#google-ai-cites-our-craisze-investigation)
+[Google’s source card](/OSINT/gemini/craisze-seraphine-2026-12-31/2026-12-31-google-craisze-seraphine-ai-seraphine-lore-citation-03.webp) · [Four screenshots and the original evidence](/seraphine-gemini/#google-ai-cites-our-craisze-investigation)
 
 ### 7. SEO, search retrieval and AI
 
@@ -1583,7 +1583,7 @@ The previous complicity framing presented a possible interpretation as an establ
 
 **SOCIAL PROOF — independent community acknowledgement.**
 
-![League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.](/OSINT/Wikipedia/league-wiki-historical-lore-edit-thanks.png)
+![League of Legends Wiki email with thanks from 1Dawn2Dusk3 for the historical lore changelog edit.](/OSINT/Wikipedia/2026-11-30-league-wiki-historical-lore-edit-thanks.png)
 
 *League of Legends Wiki edit-thanks notification, 30 November 2026, 17:26 (UTC+7); screenshot captured at 17:31 (1000294468.png).* [Evidence manifest](/OSINT/Wikipedia/manifest.json).
 
