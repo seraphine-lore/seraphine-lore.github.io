@@ -1,0 +1,1004 @@
+{
+  "updated": "2027-01-02",
+  "title": "Seraphine player accounts and champion-select bans, 2020–2026",
+  "scope": "One row per public discussion. Dates refer to the discussion or cited reply, not necessarily the date of play. The YouTube screenshot and the public disclosure use their own dates. Multiple replies in one thread count once.",
+  "counts": {
+    "player_discussions": 86,
+    "existing_player_discussions": 15,
+    "additional_player_discussions": 71,
+    "separate_ban_accounts": 3,
+    "archived_youtube_comments": 1,
+    "project_disclosures": 1,
+    "screenshots_added": 8
+  },
+  "historical_registers": [
+    "2020-2026-original-source-register.json",
+    "2026-12-12-source-register.json"
+  ],
+  "discussions": [
+    {
+      "date": "2026-12-14",
+      "date_basis": "public disclosure date",
+      "id": "disclosure",
+      "category": "project disclosure",
+      "source_type": "Disclosure",
+      "url": "https://seraphine-lore.github.io/OSINT/reddit-showcase/2026-12-14-showcase-disclosure.png",
+      "summary": "The investigator described the sexual harassment his wife experienced while playing Seraphine after a bereavement."
+    },
+    {
+      "date": "2026-11-30",
+      "date_basis": "screenshot date",
+      "id": "yt-comment",
+      "category": "archived YouTube comment",
+      "source_type": "Archived comment",
+      "url": "https://seraphine-lore.github.io/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png",
+      "summary": "A YouTube commenter wrote, “Been bullied a lot for liking her”. This is the date of the screenshot."
+    },
+    {
+      "date": "2026-10-09",
+      "date_basis": "reply date",
+      "id": "1x13sbr",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1x13sbr/",
+      "summary": "A player attributed a drop from Bronze to Iron to a run of teammates deliberately losing after the Seraphine pick.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-09-24",
+      "date_basis": "discussion date",
+      "id": "1womkjw",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1womkjw/",
+      "summary": "A bot-lane player described supports leaving the match, taking minions and gold or trying to take over the carry role.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-08-24",
+      "date_basis": "discussion date",
+      "id": "1vwnz5v",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1vwnz5v/",
+      "summary": "“Every time I lock her in as ADC I get flamed instantly.” Teammates called the pick trolling before the match loaded.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-08-11",
+      "date_basis": "discussion date",
+      "id": "1vle2r4",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1vle2r4/",
+      "summary": "Teammates questioned the pick, pressed the player to switch champions or left the lobby.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-07-28",
+      "date_basis": "discussion date",
+      "id": "1v9dr9t",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1v9dr9t/",
+      "summary": "A Wild Rift player described teammates disrupting matches after a Seraphine carry pick. Responses about PC games varied.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-07-26",
+      "date_basis": "discussion date",
+      "id": "1v7cj13",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1v7cj13/",
+      "summary": "A player recalled insults in chat and teammates leaving the lobby when they tried Seraphine mid.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-07-25",
+      "date_basis": "discussion date",
+      "id": "1v6ae0s",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1v6ae0s/",
+      "summary": "A player described teammates blaming defeats on Seraphine bot and disrupting matches even when they chose support.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-07-06",
+      "date_basis": "reply date",
+      "id": "1ulm2jc",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1ulm2jc/",
+      "summary": "A player described verbal abuse from their regular partner and other teammates for playing mid or APC.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-04-26",
+      "date_basis": "discussion date",
+      "id": "1swawum",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1swawum/",
+      "summary": "A teammate took the player’s preselected champion, then added them after the match and used homophobic slurs.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-04-12",
+      "date_basis": "reply date",
+      "id": "1sip08j",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1sip08j/",
+      "summary": "A player described supports refusing to play alongside Seraphine and sabotaging the lane.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-04-11",
+      "date_basis": "reply date",
+      "id": "1shxfrt",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/ADCMains/comments/1shxfrt/",
+      "summary": "During champion select, the player’s support criticised them for choosing Seraphine instead of a “real adc”.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2026-03-30",
+      "date_basis": "discussion date",
+      "id": "1s7zd7s",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/",
+      "summary": "A player described repeated pings and blame for teammates’ mistakes. Other players described different experiences.",
+      "origin": "2020-2026-original-source-register.json"
+    },
+    {
+      "date": "2026-01-31",
+      "date_basis": "discussion date",
+      "id": "1qrqfjn",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1qrqfjn/",
+      "summary": "A lane partner wanted a tank, gave up from the start and blamed the Seraphine player for ending a winning streak.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2025-12-26",
+      "date_basis": "discussion date",
+      "id": "1pvy3d7",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/the_harassment_you_get_playing_seraphine_is/",
+      "summary": "The author was told women should either stay out of video games or play only support. They also described sexuality-based insults and sabotage when playing mid or APC.",
+      "origin": "2020-2026-original-source-register.json",
+      "images": [
+        {
+          "file": "2025-12-26-reddit-seraphinemains-the-harassment-you-get-playing-seraphine-post-01.webp",
+          "caption": "Post title",
+          "alt": "Reddit post about harassment for playing Seraphine, showing the title and start of the account.",
+          "width": 2048,
+          "height": 1180,
+          "sha256": "86f81dfe030dfa366256d4abcbc705d2881b3f85720983667eef7b2630b88719"
+        },
+        {
+          "file": "2025-12-26-reddit-seraphinemains-the-harassment-you-get-playing-seraphine-post-02.webp",
+          "caption": "Post text",
+          "alt": "The author describes sexism and disruption when playing Seraphine mid or APC. The post shows a score of 478 and 116 comments.",
+          "width": 1812,
+          "height": 1719,
+          "sha256": "232e8d86189b3f40d40bedf08c9f44849aa46cb8b58c629aec981f2bee2a0495"
+        },
+        {
+          "file": "2025-12-26-reddit-seraphinemains-the-harassment-you-get-playing-seraphine-replies.webp",
+          "caption": "Replies",
+          "alt": "The author says they will keep playing. Replies describe different experiences, including a player avoiding the role without a friend.",
+          "width": 1539,
+          "height": 1629,
+          "sha256": "b28b4ac4746cfff71cdcb72c417e4800729b343fc1f844b1147e411ee29b9512"
+        }
+      ],
+      "image_heading": "Harassment for choosing Seraphine mid or APC"
+    },
+    {
+      "date": "2025-12-01",
+      "date_basis": "discussion date",
+      "id": "1pbgzjo",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1pbgzjo/",
+      "summary": "A player welcomed Riot’s proposed change after teammates repeatedly banned Seraphine when they signalled their pick.",
+      "origin": "2026-12-12-source-register.json"
+    },
+    {
+      "date": "2025-11-13",
+      "date_basis": "discussion date",
+      "id": "1ow405j",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1ow405j/",
+      "summary": "A player hid their name after teammates saw its Seraphine reference and banned her.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2025-11-12",
+      "date_basis": "discussion date",
+      "id": "1ouvxxy",
+      "category": "player discussion",
+      "source_type": "Context",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1ouvxxy/",
+      "summary": "A player described rude remarks in ranked games. They did not say whether the remarks concerned their champion choice.",
+      "origin": "2026-12-12-source-register.json"
+    },
+    {
+      "date": "2025-10-17",
+      "date_basis": "discussion date",
+      "id": "1o90xcx",
+      "category": "player discussion",
+      "source_type": "Post and replies",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1o90xcx/",
+      "summary": "The author described teammates leaving the lobby over a mid pick. A respondent described hostility even in support.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2025-08-31",
+      "date_basis": "discussion date",
+      "id": "1n4og5p",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1n4og5p/",
+      "summary": "A teammate objected to the lack of a marksman, quit and told the player to kill themselves over the Seraphine pick.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2025-07-21",
+      "date_basis": "discussion date",
+      "id": "1m5ro9v",
+      "category": "player discussion",
+      "source_type": "Post and replies",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/the_way_you_get_treated_playing_sera_is_crazy/",
+      "summary": "A male player described sexist insults about menstruation, women’s intelligence and ability to play. A separate reply describes threats, blackmail and offline stalking.",
+      "origin": "2020-2026-original-source-register.json",
+      "images": [
+        {
+          "file": "2025-07-21-reddit-seraphinemains-the-way-you-get-treated-playing-sera-is-crazy-post.webp",
+          "caption": "Post",
+          "alt": "Male player describes sexist assumptions made about him when he plays Seraphine. The post shows a score of 101 and 35 comments.",
+          "width": 1488,
+          "height": 1767,
+          "sha256": "ebaab11bbfcbcaec833d0d23f0523ef35f28ea54b41e10f632e68a4f0295093d"
+        },
+        {
+          "file": "2025-07-21-reddit-seraphinemains-the-way-you-get-treated-playing-sera-is-crazy-reply.png",
+          "caption": "Reply · graphic threats",
+          "alt": "Separate reply about sexual threats, blackmail, publication of personal information and stalking beyond the game.",
+          "width": 744,
+          "height": 1710,
+          "sha256": "bd5f4c23b92f7003b4835f6e61777590b43755bdd10214064ea6ccfa4293ceb1",
+          "link_label": "Open the separate reply in a new tab",
+          "warning": "Graphic descriptions of sexual threats"
+        }
+      ],
+      "image_heading": "Sexist insults directed at a male player"
+    },
+    {
+      "date": "2025-07-04",
+      "date_basis": "discussion date",
+      "id": "1lrh8fy",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1lrh8fy/",
+      "summary": "A player described bullying and slurs for playing Seraphine mid. A reply describes avoiding the role for fear of sabotage.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2025-06-19",
+      "date_basis": "discussion date",
+      "id": "1lfchcf",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1lfchcf/",
+      "summary": "A player trying Seraphine mid described ridicule and discouragement, including from other Seraphine players.",
+      "origin": "2026-12-12-source-register.json"
+    },
+    {
+      "date": "2025-06-08",
+      "date_basis": "discussion date",
+      "id": "1l69cui",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1l69cui/",
+      "summary": "A new player feared being reported after a friend told them that simply choosing Seraphine meant deliberately ruining games.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2025-06-03",
+      "date_basis": "discussion date",
+      "id": "1l28hdc",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1l28hdc/",
+      "summary": "The player had only signalled their intended choice when teammates insulted them and the support left.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2025-05-16",
+      "date_basis": "discussion date",
+      "id": "1koeo4m",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1koeo4m/",
+      "summary": "A support player described repeated pings and insults, including being told to kill themselves after dealing damage.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2025-02-10",
+      "date_basis": "discussion date",
+      "id": "1imdfr4",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1imdfr4/",
+      "summary": "Lane partners refused the support item and took over the carry role because they considered Seraphine a support.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2025-01-28",
+      "date_basis": "reply date",
+      "id": "1ic41td",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/supportlol/comments/1ic41td/",
+      "summary": "A player assigned an unfamiliar role described verbal abuse for picking Seraphine as the bot-lane carry.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2024-11-03",
+      "date_basis": "reply date",
+      "id": "1giudoa",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1giudoa/",
+      "summary": "A bot-lane player described toxic comments and support teammates picking champions to disrupt the game.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2024-09-06",
+      "date_basis": "discussion date",
+      "id": "1faqo14",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1faqo14/",
+      "summary": "A player linked the hostility they still faced to popular League YouTubers and described losing motivation to play.",
+      "origin": "2026-12-12-source-register.json"
+    },
+    {
+      "date": "2024-07-28",
+      "date_basis": "discussion date",
+      "id": "1ee6r95",
+      "category": "player discussion",
+      "source_type": "Witness",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1ee6r95/",
+      "summary": "A teammate insulted the writer’s friend for choosing Seraphine support and threatened to give the opposing team kills.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2024-07-28",
+      "date_basis": "reply date",
+      "id": "1eehojy",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1eehojy/",
+      "summary": "A player described repeated allied bans when trying to play Seraphine APC and a 12-hour queue restriction.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2024-06-05",
+      "date_basis": "discussion date",
+      "id": "1d8ex1y",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1d8ex1y/",
+      "summary": "A teammate threatened to disrupt the match in retaliation for the player choosing a mage in the bot lane.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2024-05-19",
+      "date_basis": "discussion date",
+      "id": "1cvveo4",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1cvveo4/",
+      "summary": "The player described supports refusing their support item and taking minions after the Seraphine pick.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2024-04-27",
+      "date_basis": "discussion date",
+      "id": "1cefrin",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1cefrin/",
+      "summary": "A player said others called them an “Egirl” for playing Seraphine as their main champion.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2024-03-13",
+      "date_basis": "discussion date",
+      "id": "1be4uqk",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1be4uqk/",
+      "summary": "The player described teammates assuming a mid or bot pick was deliberate disruption and then going inactive.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2024-03-08",
+      "date_basis": "discussion date",
+      "id": "1b9tpnk",
+      "category": "player discussion",
+      "source_type": "Replies",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/",
+      "summary": "Surviving replies describe sexist insults. The original post was deleted.",
+      "origin": "2020-2026-original-source-register.json"
+    },
+    {
+      "date": "2024-02-15",
+      "date_basis": "discussion date",
+      "id": "1ar29dr",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1ar29dr/",
+      "summary": "A player described blame and disrupted matches when choosing either Seraphine or Swain as the carry.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-12-28",
+      "date_basis": "reply date",
+      "id": "18svu7t",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/18svu7t/",
+      "summary": "A teammate called Seraphine a trolling pick even when the player chose her for support.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-12-01",
+      "date_basis": "discussion date",
+      "id": "18847ve",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/18847ve/",
+      "summary": "Teammates left the lobby or chose another carry because they assumed Seraphine would play support.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-11-12",
+      "date_basis": "discussion date",
+      "id": "17taae6",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/17taae6/",
+      "summary": "A player said their support announced they would take the minions and kills, then deliberately tried to lose.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-10-18",
+      "date_basis": "reply date",
+      "id": "17ak7f6",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/17ak7f6/",
+      "summary": "Teammates took minions from the player on the grounds that “sera mid is a troll pick”.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-10-05",
+      "date_basis": "discussion date",
+      "id": "170677s",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/170677s/",
+      "summary": "A player described blame and calls for reports across three games playing Seraphine bot.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-09-17",
+      "date_basis": "discussion date",
+      "id": "16kmqem",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/16kmqem/",
+      "summary": "The player said a teammate took mid and the team insulted them when they refused to move to bot.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-09-02",
+      "date_basis": "discussion date",
+      "id": "167w5az",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/167w5az/",
+      "summary": "A player in Silver described teammates treating Seraphine as a second support, blaming losses on the pick and deliberately losing games.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-08-06",
+      "date_basis": "discussion date",
+      "id": "15jrquj",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/15jrquj/",
+      "summary": "After losing lane, the player faced calls to report them for choosing Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-08-04",
+      "date_basis": "discussion date",
+      "id": "15i9gmo",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/15i9gmo/",
+      "summary": "A support player chose a marksman and took over the carry role after the author picked Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-06-27",
+      "date_basis": "discussion date",
+      "id": "14k0ohm",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/14k0ohm/",
+      "summary": "Teammates demanded a different support, withheld help or left the lobby.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-06-24",
+      "date_basis": "reply date",
+      "id": "14hnfa0",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/14hnfa0/",
+      "summary": "A respondent described teammates accusing the bot lane of trolling immediately after the Seraphine pick.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-06-22",
+      "date_basis": "discussion date",
+      "id": "14gao2i",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/14gao2i/",
+      "summary": "A support teammate said the Seraphine pick meant the team would lack damage, then chose a marksman.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-05-10",
+      "date_basis": "reply date",
+      "id": "13djopl",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/13djopl/",
+      "summary": "A respondent described rape and death threats in games for playing champions including Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-04-29",
+      "date_basis": "reply date",
+      "id": "132mtz8",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/132mtz8/",
+      "summary": "A player described a support teammate banning Seraphine and using a slur.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-03-19",
+      "date_basis": "discussion date",
+      "id": "11vff99",
+      "category": "player discussion",
+      "source_type": "Post and replies",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/11vff99/",
+      "summary": "Players described bans and sexist, homophobic and transphobic abuse. One reply described rape and death threats for wanting to play Seraphine APC.",
+      "origin": "2020-2026-original-source-register.json"
+    },
+    {
+      "date": "2023-03-17",
+      "date_basis": "discussion date",
+      "id": "11tvc58",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/11tvc58/",
+      "summary": "Comments in champion select affected the player’s performance and made them consider muting chat.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2023-02-20",
+      "date_basis": "reply date",
+      "id": "1172uwc",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/1172uwc/",
+      "summary": "A player described teammates disrupting almost half their Seraphine games and similar treatment when playing Ziggs.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2022-12-03",
+      "date_basis": "discussion date",
+      "id": "zbi3j8",
+      "category": "player discussion",
+      "source_type": "Post and replies",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/zbi3j8/",
+      "summary": "Mockery discouraged the author from using the Superstar skin. A reply recalled Skarner players targeting them and invoking “justice for skarner!”",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2022-10-23",
+      "date_basis": "discussion date",
+      "id": "ybcx62",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/ybcx62/is_this_level_of_abuse_normal/",
+      "summary": "A player with nearly ten years’ experience described unsolicited sexual remarks in an estimated 50–70% of their games during the K/DA ALL OUT missions.",
+      "origin": "2027-01-02",
+      "images": [
+        {
+          "file": "2022-10-23-reddit-seraphinemains-is-this-level-of-abuse-normal-post.webp",
+          "caption": "Post",
+          "alt": "A player describes unsolicited sexual comments during the K/DA ALL OUT Seraphine missions. The post shows a score of 93 and 39 comments.",
+          "width": 2048,
+          "height": 921,
+          "sha256": "1414546c7019552a182dbb3da41c5cdc616ff25a3690793b5b4340de639a1cd0"
+        },
+        {
+          "file": "2022-10-23-reddit-seraphinemains-is-this-level-of-abuse-normal-full-thread.webp",
+          "caption": "Thread overview",
+          "alt": "Full-page overview of the discussion. The separate close-up preserves the readable post.",
+          "width": 397,
+          "height": 2048,
+          "sha256": "b31a387c1801f6b36ed33af7e0ad37323e06ed1f55b7f07f9d28b3eab9d58c10",
+          "link_label": "Open the full discussion screenshot in a new tab"
+        }
+      ],
+      "image_heading": "Sexual harassment during the K/DA ALL OUT missions"
+    },
+    {
+      "date": "2022-07-29",
+      "date_basis": "discussion date",
+      "id": "wb99br",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/wb99br/",
+      "summary": "A player described gendered insults and accusations of online dating after choosing Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2022-05-06",
+      "date_basis": "discussion date",
+      "id": "ujo0k0",
+      "category": "player discussion",
+      "source_type": "Post and replies",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/anyone_else_have_experiences_where_your_team_is/",
+      "summary": "A respondent described sexist slurs from opponents and death threats. Teammates deliberately abandoned them in fights. Opponents picked Skarner to target the Seraphine player and invoked “justice for Skarner” after kills.",
+      "origin": "2020-2026-original-source-register.json",
+      "images": [
+        {
+          "file": "2022-05-06-reddit-seraphinemains-toxic-towards-you-for-playing-seraphine-post-and-replies.webp",
+          "caption": "Post and replies",
+          "alt": "A reply describes opponents targeting a Seraphine player and invoking justice for Skarner after kills. The post shows a score of 86 and 72 comments.",
+          "width": 1128,
+          "height": 1686,
+          "sha256": "055da040634c8272bb9825c8c3219694cf760b572b28f2b7e186f3153cfdc6fd"
+        }
+      ],
+      "image_heading": "Opponents invoking Justice for Skarner after kills"
+    },
+    {
+      "date": "2022-03-25",
+      "date_basis": "reply date",
+      "id": "tngg49",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/tngg49/",
+      "summary": "A player recalled teammates disrupting matches over a carry pick and thought this was why they stopped playing Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2022-03-22",
+      "date_basis": "discussion date",
+      "id": "tk0m6v",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/tk0m6v/",
+      "summary": "A support teammate questioned the mid pick in champion select, then insulted the player and disrupted the match.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2022-03-13",
+      "date_basis": "reply date",
+      "id": "td6er4",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/td6er4/",
+      "summary": "A player recalled hearing “Ew Seraphine player” after selecting her in the bot lane. Other respondents rarely saw abuse.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2022-03-03",
+      "date_basis": "reply date",
+      "id": "t5re4t",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/t5re4t/",
+      "summary": "A player described being insulted until they cried, going inactive and then surrendering.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2021-12-06",
+      "date_basis": "reply date",
+      "id": "ra7zcw",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/ra7zcw/comment/hnhsyis/",
+      "summary": "A player described sexist insults and requests for inappropriate pictures and contact details, especially when playing Seraphine support without friends.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2021-09-08",
+      "date_basis": "discussion date",
+      "id": "pkblhk",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/pkblhk/",
+      "summary": "After repeated mockery on Discord for picking Seraphine, the player decided to stop playing with that group.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2021-09-04",
+      "date_basis": "reply date",
+      "id": "phhjzo",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/phhjzo/",
+      "summary": "A teammate demanded a tank support, then banned Seraphine. The player muted them, switched champions and won.",
+      "origin": "2026-12-12-source-register.json"
+    },
+    {
+      "date": "2021-09-04",
+      "date_basis": "reply date",
+      "id": "phj0ia",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/phj0ia/",
+      "summary": "A player recalled criticism for buying a skin after playing badly, alongside compliments from others.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2021-08-30",
+      "date_basis": "discussion date",
+      "id": "pegmls",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/pegmls/",
+      "summary": "Two teammates insulted the player in champion select and then went inactive, leaving three players against five.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2021-08-02",
+      "date_basis": "reply date",
+      "id": "ovtjsb",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/wildrift/comments/ovtjsb/",
+      "summary": "A player described an angry reaction on Discord after saying they enjoyed playing Seraphine in ARAM.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2021-04-07",
+      "date_basis": "reply date",
+      "id": "mk8ols",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/mk8ols/",
+      "summary": "A player recalled friends mocking them for liking Seraphine and calling her “Sona 2.0”.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2021-02-20",
+      "date_basis": "discussion date",
+      "id": "lo1qjz",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/lo1qjz/",
+      "summary": "A player described backlash over the Seraphine pick affecting how well they played.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2021-01-25",
+      "date_basis": "discussion date",
+      "id": "l4cypi",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/l4cypi/",
+      "summary": "The player said the whole lobby began insulting them as soon as they chose Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2021-01-19",
+      "date_basis": "discussion date",
+      "id": "l0na80",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/l0na80/",
+      "summary": "A teammate banned the player’s intended support pick. The player described personal and disability-related insults.",
+      "origin": "2026-12-12-source-register.json"
+    },
+    {
+      "date": "2021-01-02",
+      "date_basis": "discussion date",
+      "id": "kov0i4",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/kov0i4/",
+      "summary": "A male player described an opponent calling him an “Egirl” and saying he needed to die.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-12-25",
+      "date_basis": "discussion date",
+      "id": "kk4vhx",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/kk4vhx/",
+      "summary": "A former Yuumi player described repeated insults for choosing Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-11-18",
+      "date_basis": "reply date",
+      "id": "jw3yv9",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jw3yv9/",
+      "summary": "A player recalled bans and remarks about the ultimate skin, adding that the bans had since eased.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-11-10",
+      "date_basis": "discussion date",
+      "id": "jretke",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jretke/",
+      "summary": "A new player at account level nine described teammates insulting them for playing Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-11-09",
+      "date_basis": "reply date",
+      "id": "jqxd1k",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jqxd1k/",
+      "summary": "A player described their own team insulting them in champion select for picking Seraphine mid.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-11-06",
+      "date_basis": "discussion date",
+      "id": "jozaox",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jozaox/",
+      "summary": "Teammates banned Seraphine when the player signalled their pick. The player described sabotage and blame when they got to play her.",
+      "origin": "2026-12-12-source-register.json"
+    },
+    {
+      "date": "2020-11-02",
+      "date_basis": "discussion date",
+      "id": "jmn0sn",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jmn0sn/",
+      "summary": "A player described recurring bans by teammates after signalling their intended pick.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-11-02",
+      "date_basis": "discussion date",
+      "id": "jml8ml",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jml8ml/",
+      "summary": "A player said the hostility left them unable to enjoy playing Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-11-02",
+      "date_basis": "discussion date",
+      "id": "jmfwcs",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jmfwcs/",
+      "summary": "The player described being mocked for buying a skin and told to kill themselves for playing Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-11-01",
+      "date_basis": "reply date",
+      "id": "jlxe7g",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jlxe7g/",
+      "summary": "A player described a teammate blocking the pick and using a sexualised slur in the Ultra Rapid Fire game mode.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-10-31",
+      "date_basis": "reply date",
+      "id": "jl7lyo",
+      "category": "player discussion",
+      "source_type": "Reply",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jl7lyo/",
+      "summary": "A player described more than 15 death threats and locking down social media after another player found their Facebook account.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-10-30",
+      "date_basis": "discussion date",
+      "id": "jl4et7",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jl4et7/",
+      "summary": "A player described teammates banning Seraphine, verbal abuse and criticism for buying her skin.",
+      "origin": "2020-2026-original-source-register.json"
+    },
+    {
+      "date": "2020-10-30",
+      "date_basis": "discussion date",
+      "id": "jkn0eh",
+      "category": "ban described by teammate",
+      "source_type": "Ban described by teammate",
+      "url": "https://www.reddit.com/r/SkarnerMains/comments/jkn0eh/",
+      "summary": "The writer said they banned a teammate’s Seraphine pick to honour Skarner and his family."
+    },
+    {
+      "date": "2020-10-29",
+      "date_basis": "discussion date",
+      "id": "jkkte1",
+      "category": "player discussion",
+      "source_type": "Post and replies",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jkkte1/",
+      "summary": "The author described four successive bans after signalling their pick. A reply described a threat to lose deliberately if they chose Seraphine.",
+      "origin": "2027-01-02"
+    },
+    {
+      "date": "2020-10-29",
+      "date_basis": "discussion date",
+      "id": "jkk4gs",
+      "category": "player discussion",
+      "source_type": "Post",
+      "url": "https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/",
+      "summary": "A player described hostility in three launch-day games, repeated pings, disruption and a post-match insult. They considered giving up the champion.",
+      "origin": "2026-12-12-source-register.json"
+    },
+    {
+      "date": "2020-10-29",
+      "date_basis": "discussion date",
+      "id": "jkljyi",
+      "category": "ban described by teammate",
+      "source_type": "Ban described by teammate",
+      "url": "https://www.reddit.com/r/SkarnerMains/comments/jkljyi/",
+      "summary": "The author described banning the support’s pick, making a gendered assumption about the player and celebrating their departure with “Justice for Skarner”."
+    },
+    {
+      "date": "2020-10-29",
+      "date_basis": "discussion date",
+      "id": "jkkyvj",
+      "category": "ban described by teammate",
+      "source_type": "Ban described by teammate",
+      "url": "https://www.reddit.com/r/SkarnerMains/comments/jkkyvj/",
+      "summary": "The author wrote that they banned Seraphine specifically because their support wanted to play her."
+    }
+  ]
+}

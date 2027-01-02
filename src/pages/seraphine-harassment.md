@@ -56,7 +56,7 @@ Graphic imagery requires appropriate content warnings. Riot must provide accessi
 - [Seraphine polarised commentary](/seraphine-polarised-commentary/) — case studies in public discourse.
 - [Seraphine's original narrative and DreamSONG](/seraphine-helped-brackern-skarner/) — the original thematic contrast with unchecked hatred.
 
-For the expanded 12 December 2026 investigation, including eight additional public discussions, Riot’s allied-hover ban reforms and independent research, read [Seraphine Player Abuse](/seraphine-player-abuse/). The [updated player harassment register](/seraphine-player-harassment/) preserves the dated accounts and supplemental source classifications.
+[Seraphine Player Abuse](/seraphine-player-abuse/) brings together 86 player discussions, three posts by teammates who banned Seraphine, Riot’s changes to champion select and independent research. See the [original harassment register](/seraphine-player-harassment/) and the [full timeline](/OSINT/misogyny-player-abuse/2027-01-02-player-accounts.json).
 
 For a research-led examination of recurring hostility, anti-fandom and negative parasocial relationships, see [Seraphine Parasocial Hatred](/seraphine-parasocial-hatred/).
 

@@ -357,23 +357,175 @@ Over SIX YEARS of misinformation, parasocial hatred and MISOGYNY, players have d
 
 The [six-year evidence chronology](https://seraphine-lore.github.io/seraphine-lore-misinformation-six-years-later/) and [real player harassment evidence](https://seraphine-lore.github.io/seraphine-player-harassment/) show how players became targets and why this matters for MINORS.
 
-**What protection do MINORS have when abuse begins in champion select, before the match even starts?**
+**What protection do [MINORS](https://seraphine-lore.github.io/seraphine-child-safeguarding/) have when abuse begins in champion select, before the match even starts?**
 
 What responsibility do influential content creators and online communities have when the hatred they encourage towards a fictional teenage girl extends to **REAL, SENTIENT HUMAN BEINGS?**
 
 ## REAL PLAYER ABUSE — FIRST-HAND ACCOUNTS
 
-**[21 July 2025 — The way you get treated playing Sera is crazy](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/):** A player describes sexist insults concerning menstruation, women's ability to play video games and women's mental capacity, despite identifying himself as male.
+**NickyBoi** was a key influencer in the backlash against Seraphine. His **24 October 2020** video was the **MOST VIEWED** of the [18 videos in this investigation](https://seraphine-lore.github.io/seraphine-youtube/).
 
-**[26 December 2025 — Seraphine player harassment](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/):** A player describes being told women should not play video games or should be confined to support (a gameplay role focused on helping teammates), alongside sexuality-based insults and gameplay disruption.
+**Why Seraphine is Everything Wrong with Modern League of Legends — ~2 MILLION views**
 
-The OSINT register covers 18 Reddit discussions about misogyny and player abuse.
+His public appeal to leave Seraphine’s players alone came **439 DAYS later — OVER A YEAR after the video.**
+
+On [6 January 2022, NickyBoi publicly acknowledged](https://x.com/NickyBoiYT/status/1478992366577012736):
+
+> **It’s been nothing but a viscous CYCLE OF HATE for well over a year now, something I can’t help but feel I HELPED ENCOURAGED**
+
+> **THE SHEER AMOUNT OF HATRED festered from that video KEEPS ME UP AT NIGHT sometimes**
+
+> **I still hate Seraphine and everything she stands for, but ffs LEAVE HER PLAYERS ALONE, accept that there are people who like her**
+
+At [**10:07**](https://seraphine-lore.github.io/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png), NickyBoi showed three designs from Riot’s [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/). **FORTY SECONDS later**, at [**10:47–11:32**](https://seraphine-lore.github.io/seraphine-nickyboi/#nickyboi-artwork-comparison), he called her a **“NARCISSISTIC, SELFISH SOCIOPATH”**.
+
+**A prime example of cherry-picking.** NickyBoi used Riot’s artwork but OMITTED what the same article said about Seraphine. She cared about the Brackern trapped inside the crystals despite being unable to free them.
+
+On [**6 September 2024**](https://www.reddit.com/r/SeraphineMains/comments/1faqo14/), a Seraphine player described harassment in matches and bans by their own teammates.
+
+> **Not to mention the hate train started by big league youtubers. It haunts me to this day when i play her ngl**
 
 **SEXUAL HARASSMENT. Sexist abuse. Bullying. Gameplay disruption.**
+
+In a [6 May 2022 reply](public/OSINT/misogyny-player-abuse/2022-05-06-reddit-seraphinemains-toxic-towards-you-for-playing-seraphine-post-and-replies.webp), a Seraphine player described opponents picking Skarner to target them. After killing the player, the opponents would type something like **“justice for Skarner”** in chat.
+
+The same reply describes sexist slurs, death threats and teammates deliberately abandoning the player during fights.
 
 **MISOGYNY is central to this misinformation.** Influencers devoted disproportionate attention to Seraphine. Community posts paired gendered insults with images of her dismemberment. Players faced sexist abuse for choosing her.
 
 **[REAL PLAYER ABUSE](https://seraphine-lore.github.io/seraphine-player-abuse/) · [Consolidated misogyny and player abuse OSINT archive](https://github.com/seraphine-lore/seraphine-lore.github.io/tree/main/public/OSINT/misogyny-player-abuse)**
+
+### Player accounts — newest first
+
+**86 Reddit discussions** about player experiences, **three posts by teammates who banned Seraphine to stop others choosing her**, one archived YouTube comment and one public disclosure. Dates refer to the post, reply or capture.
+
+In champion select, players can signal which champion they want. An allied ban prevents a teammate from choosing that champion. **Mid** and **bot** are lanes on the map. **APC** and **ADC** refer to magic-damage and attack-damage carries. A **support** helps a teammate in lane.
+
+### 2026
+
+| Date and source | Account |
+| --- | --- |
+| [14 Dec 2026](https://seraphine-lore.github.io/OSINT/reddit-showcase/2026-12-14-showcase-disclosure.png) | **Disclosure** — The investigator described the sexual harassment his wife experienced while playing Seraphine after a bereavement. |
+| [30 Nov 2026](https://seraphine-lore.github.io/OSINT/YouTube/images/2026-11-30-youtube-craisze-seraphine-six-years-later-player-harassment-comment.png) | **Archived comment** — A YouTube commenter wrote, **“Been bullied a lot for liking her”**. This is the date of the screenshot. |
+| [9 Oct 2026](https://www.reddit.com/r/SeraphineMains/comments/1x13sbr/) | **Reply** — A player attributed a drop from Bronze to Iron to a run of teammates deliberately losing after the Seraphine pick. |
+| [24 Sep 2026](https://www.reddit.com/r/SeraphineMains/comments/1womkjw/) | **Post** — A bot-lane player described supports leaving the match, taking minions and gold or trying to take over the carry role. |
+| [24 Aug 2026](https://www.reddit.com/r/SeraphineMains/comments/1vwnz5v/) | **Post** — **“Every time I lock her in as ADC I get flamed instantly.”** Teammates called the pick trolling before the match loaded. |
+| [11 Aug 2026](https://www.reddit.com/r/SeraphineMains/comments/1vle2r4/) | **Post** — Teammates questioned the pick, pressed the player to switch champions or left the lobby. |
+| [28 Jul 2026](https://www.reddit.com/r/SeraphineMains/comments/1v9dr9t/) | **Post** — A Wild Rift player described teammates disrupting matches after a Seraphine carry pick. Responses about PC games varied. |
+| [26 Jul 2026](https://www.reddit.com/r/SeraphineMains/comments/1v7cj13/) | **Post** — A player recalled insults in chat and teammates leaving the lobby when they tried Seraphine mid. |
+| [25 Jul 2026](https://www.reddit.com/r/SeraphineMains/comments/1v6ae0s/) | **Post** — A player described teammates blaming defeats on Seraphine bot and disrupting matches even when they chose support. |
+| [6 Jul 2026](https://www.reddit.com/r/SeraphineMains/comments/1ulm2jc/) | **Reply** — A player described verbal abuse from their regular partner and other teammates for playing mid or APC. |
+| [26 Apr 2026](https://www.reddit.com/r/SeraphineMains/comments/1swawum/) | **Post** — A teammate took the player’s preselected champion, then added them after the match and used homophobic slurs. |
+| [12 Apr 2026](https://www.reddit.com/r/SeraphineMains/comments/1sip08j/) | **Reply** — A player described supports refusing to play alongside Seraphine and sabotaging the lane. |
+| [11 Apr 2026](https://www.reddit.com/r/ADCMains/comments/1shxfrt/) | **Reply** — During champion select, the player’s support criticised them for choosing Seraphine instead of a **“real adc”**. |
+| [30 Mar 2026](https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/) | **Post** — A player described repeated pings and blame for teammates’ mistakes. Other players described different experiences. |
+| [31 Jan 2026](https://www.reddit.com/r/SeraphineMains/comments/1qrqfjn/) | **Post** — A lane partner wanted a tank, gave up from the start and blamed the Seraphine player for ending a winning streak. |
+
+### 2025
+
+| Date and source | Account |
+| --- | --- |
+| [26 Dec 2025](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/the_harassment_you_get_playing_seraphine_is/) | **Post** — The author was told women should either stay out of video games or play only support. They also described sexuality-based insults and sabotage when playing mid or APC. [Post title](public/OSINT/misogyny-player-abuse/2025-12-26-reddit-seraphinemains-the-harassment-you-get-playing-seraphine-post-01.webp) · [Post text](public/OSINT/misogyny-player-abuse/2025-12-26-reddit-seraphinemains-the-harassment-you-get-playing-seraphine-post-02.webp) · [Replies](public/OSINT/misogyny-player-abuse/2025-12-26-reddit-seraphinemains-the-harassment-you-get-playing-seraphine-replies.webp) |
+| [1 Dec 2025](https://www.reddit.com/r/SeraphineMains/comments/1pbgzjo/) | **Post** — A player welcomed Riot’s proposed change after teammates repeatedly banned Seraphine when they signalled their pick. |
+| [13 Nov 2025](https://www.reddit.com/r/SeraphineMains/comments/1ow405j/) | **Post** — A player hid their name after teammates saw its Seraphine reference and banned her. |
+| [12 Nov 2025](https://www.reddit.com/r/SeraphineMains/comments/1ouvxxy/) | **Context** — A player described rude remarks in ranked games. They did not say whether the remarks concerned their champion choice. |
+| [17 Oct 2025](https://www.reddit.com/r/SeraphineMains/comments/1o90xcx/) | **Post and replies** — The author described teammates leaving the lobby over a mid pick. A respondent described hostility even in support. |
+| [31 Aug 2025](https://www.reddit.com/r/SeraphineMains/comments/1n4og5p/) | **Post** — A teammate objected to the lack of a marksman, quit and told the player to kill themselves over the Seraphine pick. |
+| [21 Jul 2025](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/the_way_you_get_treated_playing_sera_is_crazy/) | **Post and replies** — A male player described sexist insults about menstruation, women’s intelligence and ability to play. A separate reply describes threats, blackmail and offline stalking. [Post](public/OSINT/misogyny-player-abuse/2025-07-21-reddit-seraphinemains-the-way-you-get-treated-playing-sera-is-crazy-post.webp) · [Reply · graphic threats](public/OSINT/misogyny-player-abuse/2025-07-21-reddit-seraphinemains-the-way-you-get-treated-playing-sera-is-crazy-reply.png) |
+| [4 Jul 2025](https://www.reddit.com/r/SeraphineMains/comments/1lrh8fy/) | **Post** — A player described bullying and slurs for playing Seraphine mid. A reply describes avoiding the role for fear of sabotage. |
+| [19 Jun 2025](https://www.reddit.com/r/SeraphineMains/comments/1lfchcf/) | **Post** — A player trying Seraphine mid described ridicule and discouragement, including from other Seraphine players. |
+| [8 Jun 2025](https://www.reddit.com/r/SeraphineMains/comments/1l69cui/) | **Post** — A new player feared being reported after a friend told them that simply choosing Seraphine meant deliberately ruining games. |
+| [3 Jun 2025](https://www.reddit.com/r/SeraphineMains/comments/1l28hdc/) | **Post** — The player had only signalled their intended choice when teammates insulted them and the support left. |
+| [16 May 2025](https://www.reddit.com/r/SeraphineMains/comments/1koeo4m/) | **Post** — A support player described repeated pings and insults, including being told to kill themselves after dealing damage. |
+| [10 Feb 2025](https://www.reddit.com/r/SeraphineMains/comments/1imdfr4/) | **Post** — Lane partners refused the support item and took over the carry role because they considered Seraphine a support. |
+| [28 Jan 2025](https://www.reddit.com/r/supportlol/comments/1ic41td/) | **Reply** — A player assigned an unfamiliar role described verbal abuse for picking Seraphine as the bot-lane carry. |
+
+### 2024
+
+| Date and source | Account |
+| --- | --- |
+| [3 Nov 2024](https://www.reddit.com/r/SeraphineMains/comments/1giudoa/) | **Reply** — A bot-lane player described toxic comments and support teammates picking champions to disrupt the game. |
+| [6 Sep 2024](https://www.reddit.com/r/SeraphineMains/comments/1faqo14/) | **Post** — A player linked the hostility they still faced to popular League YouTubers and described losing motivation to play. |
+| [28 Jul 2024](https://www.reddit.com/r/SeraphineMains/comments/1ee6r95/) | **Witness** — A teammate insulted the writer’s friend for choosing Seraphine support and threatened to give the opposing team kills. |
+| [28 Jul 2024](https://www.reddit.com/r/SeraphineMains/comments/1eehojy/) | **Reply** — A player described repeated allied bans when trying to play Seraphine APC and a 12-hour queue restriction. |
+| [5 Jun 2024](https://www.reddit.com/r/SeraphineMains/comments/1d8ex1y/) | **Post** — A teammate threatened to disrupt the match in retaliation for the player choosing a mage in the bot lane. |
+| [19 May 2024](https://www.reddit.com/r/SeraphineMains/comments/1cvveo4/) | **Post** — The player described supports refusing their support item and taking minions after the Seraphine pick. |
+| [27 Apr 2024](https://www.reddit.com/r/SeraphineMains/comments/1cefrin/) | **Post** — A player said others called them an **“Egirl”** for playing Seraphine as their main champion. |
+| [13 Mar 2024](https://www.reddit.com/r/SeraphineMains/comments/1be4uqk/) | **Post** — The player described teammates assuming a mid or bot pick was deliberate disruption and then going inactive. |
+| [8 Mar 2024](https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/) | **Replies** — Surviving replies describe sexist insults. The original post was deleted. |
+| [15 Feb 2024](https://www.reddit.com/r/SeraphineMains/comments/1ar29dr/) | **Post** — A player described blame and disrupted matches when choosing either Seraphine or Swain as the carry. |
+
+### 2023
+
+| Date and source | Account |
+| --- | --- |
+| [28 Dec 2023](https://www.reddit.com/r/SeraphineMains/comments/18svu7t/) | **Reply** — A teammate called Seraphine a trolling pick even when the player chose her for support. |
+| [1 Dec 2023](https://www.reddit.com/r/SeraphineMains/comments/18847ve/) | **Post** — Teammates left the lobby or chose another carry because they assumed Seraphine would play support. |
+| [12 Nov 2023](https://www.reddit.com/r/SeraphineMains/comments/17taae6/) | **Post** — A player said their support announced they would take the minions and kills, then deliberately tried to lose. |
+| [18 Oct 2023](https://www.reddit.com/r/SeraphineMains/comments/17ak7f6/) | **Reply** — Teammates took minions from the player on the grounds that **“sera mid is a troll pick”**. |
+| [5 Oct 2023](https://www.reddit.com/r/SeraphineMains/comments/170677s/) | **Post** — A player described blame and calls for reports across three games playing Seraphine bot. |
+| [17 Sep 2023](https://www.reddit.com/r/SeraphineMains/comments/16kmqem/) | **Post** — The player said a teammate took mid and the team insulted them when they refused to move to bot. |
+| [2 Sep 2023](https://www.reddit.com/r/SeraphineMains/comments/167w5az/) | **Post** — A player in Silver described teammates treating Seraphine as a second support, blaming losses on the pick and deliberately losing games. |
+| [6 Aug 2023](https://www.reddit.com/r/SeraphineMains/comments/15jrquj/) | **Post** — After losing lane, the player faced calls to report them for choosing Seraphine. |
+| [4 Aug 2023](https://www.reddit.com/r/SeraphineMains/comments/15i9gmo/) | **Post** — A support player chose a marksman and took over the carry role after the author picked Seraphine. |
+| [27 Jun 2023](https://www.reddit.com/r/SeraphineMains/comments/14k0ohm/) | **Post** — Teammates demanded a different support, withheld help or left the lobby. |
+| [24 Jun 2023](https://www.reddit.com/r/SeraphineMains/comments/14hnfa0/) | **Reply** — A respondent described teammates accusing the bot lane of trolling immediately after the Seraphine pick. |
+| [22 Jun 2023](https://www.reddit.com/r/SeraphineMains/comments/14gao2i/) | **Post** — A support teammate said the Seraphine pick meant the team would lack damage, then chose a marksman. |
+| [10 May 2023](https://www.reddit.com/r/SeraphineMains/comments/13djopl/) | **Reply** — A respondent described rape and death threats in games for playing champions including Seraphine. |
+| [29 Apr 2023](https://www.reddit.com/r/SeraphineMains/comments/132mtz8/) | **Reply** — A player described a support teammate banning Seraphine and using a slur. |
+| [19 Mar 2023](https://www.reddit.com/r/SeraphineMains/comments/11vff99/) | **Post and replies** — Players described bans and sexist, homophobic and transphobic abuse. One reply described rape and death threats for wanting to play Seraphine APC. |
+| [17 Mar 2023](https://www.reddit.com/r/SeraphineMains/comments/11tvc58/) | **Post** — Comments in champion select affected the player’s performance and made them consider muting chat. |
+| [20 Feb 2023](https://www.reddit.com/r/SeraphineMains/comments/1172uwc/) | **Reply** — A player described teammates disrupting almost half their Seraphine games and similar treatment when playing Ziggs. |
+
+### 2022
+
+| Date and source | Account |
+| --- | --- |
+| [3 Dec 2022](https://www.reddit.com/r/SeraphineMains/comments/zbi3j8/) | **Post and replies** — Mockery discouraged the author from using the Superstar skin. A reply recalled Skarner players targeting them and invoking **“justice for skarner!”** |
+| [23 Oct 2022](https://www.reddit.com/r/SeraphineMains/comments/ybcx62/is_this_level_of_abuse_normal/) | **Post** — A player with nearly ten years’ experience described unsolicited sexual remarks in an estimated 50–70% of their games during the K/DA ALL OUT missions. [Post](public/OSINT/misogyny-player-abuse/2022-10-23-reddit-seraphinemains-is-this-level-of-abuse-normal-post.webp) · [Thread overview](public/OSINT/misogyny-player-abuse/2022-10-23-reddit-seraphinemains-is-this-level-of-abuse-normal-full-thread.webp) |
+| [29 Jul 2022](https://www.reddit.com/r/SeraphineMains/comments/wb99br/) | **Post** — A player described gendered insults and accusations of online dating after choosing Seraphine. |
+| [6 May 2022](https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/anyone_else_have_experiences_where_your_team_is/) | **Post and replies** — A respondent described sexist slurs from opponents and death threats. Teammates deliberately abandoned them in fights. Opponents picked Skarner to target the Seraphine player and invoked **“justice for Skarner”** after kills. [Post and replies](public/OSINT/misogyny-player-abuse/2022-05-06-reddit-seraphinemains-toxic-towards-you-for-playing-seraphine-post-and-replies.webp) |
+| [25 Mar 2022](https://www.reddit.com/r/SeraphineMains/comments/tngg49/) | **Reply** — A player recalled teammates disrupting matches over a carry pick and thought this was why they stopped playing Seraphine. |
+| [22 Mar 2022](https://www.reddit.com/r/SeraphineMains/comments/tk0m6v/) | **Post** — A support teammate questioned the mid pick in champion select, then insulted the player and disrupted the match. |
+| [13 Mar 2022](https://www.reddit.com/r/SeraphineMains/comments/td6er4/) | **Reply** — A player recalled hearing **“Ew Seraphine player”** after selecting her in the bot lane. Other respondents rarely saw abuse. |
+| [3 Mar 2022](https://www.reddit.com/r/SeraphineMains/comments/t5re4t/) | **Reply** — A player described being insulted until they cried, going inactive and then surrendering. |
+
+### 2021
+
+| Date and source | Account |
+| --- | --- |
+| [6 Dec 2021](https://www.reddit.com/r/SeraphineMains/comments/ra7zcw/comment/hnhsyis/) | **Reply** — A player described sexist insults and requests for inappropriate pictures and contact details, especially when playing Seraphine support without friends. |
+| [8 Sep 2021](https://www.reddit.com/r/SeraphineMains/comments/pkblhk/) | **Post** — After repeated mockery on Discord for picking Seraphine, the player decided to stop playing with that group. |
+| [4 Sep 2021](https://www.reddit.com/r/SeraphineMains/comments/phhjzo/) | **Reply** — A teammate demanded a tank support, then banned Seraphine. The player muted them, switched champions and won. |
+| [4 Sep 2021](https://www.reddit.com/r/SeraphineMains/comments/phj0ia/) | **Reply** — A player recalled criticism for buying a skin after playing badly, alongside compliments from others. |
+| [30 Aug 2021](https://www.reddit.com/r/SeraphineMains/comments/pegmls/) | **Post** — Two teammates insulted the player in champion select and then went inactive, leaving three players against five. |
+| [2 Aug 2021](https://www.reddit.com/r/wildrift/comments/ovtjsb/) | **Reply** — A player described an angry reaction on Discord after saying they enjoyed playing Seraphine in ARAM. |
+| [7 Apr 2021](https://www.reddit.com/r/SeraphineMains/comments/mk8ols/) | **Reply** — A player recalled friends mocking them for liking Seraphine and calling her **“Sona 2.0”**. |
+| [20 Feb 2021](https://www.reddit.com/r/SeraphineMains/comments/lo1qjz/) | **Post** — A player described backlash over the Seraphine pick affecting how well they played. |
+| [25 Jan 2021](https://www.reddit.com/r/SeraphineMains/comments/l4cypi/) | **Post** — The player said the whole lobby began insulting them as soon as they chose Seraphine. |
+| [19 Jan 2021](https://www.reddit.com/r/SeraphineMains/comments/l0na80/) | **Post** — A teammate banned the player’s intended support pick. The player described personal and disability-related insults. |
+| [2 Jan 2021](https://www.reddit.com/r/SeraphineMains/comments/kov0i4/) | **Post** — A male player described an opponent calling him an **“Egirl”** and saying he needed to die. |
+
+### 2020
+
+| Date and source | Account |
+| --- | --- |
+| [25 Dec 2020](https://www.reddit.com/r/SeraphineMains/comments/kk4vhx/) | **Post** — A former Yuumi player described repeated insults for choosing Seraphine. |
+| [18 Nov 2020](https://www.reddit.com/r/SeraphineMains/comments/jw3yv9/) | **Reply** — A player recalled bans and remarks about the ultimate skin, adding that the bans had since eased. |
+| [10 Nov 2020](https://www.reddit.com/r/SeraphineMains/comments/jretke/) | **Post** — A new player at account level nine described teammates insulting them for playing Seraphine. |
+| [9 Nov 2020](https://www.reddit.com/r/SeraphineMains/comments/jqxd1k/) | **Reply** — A player described their own team insulting them in champion select for picking Seraphine mid. |
+| [6 Nov 2020](https://www.reddit.com/r/SeraphineMains/comments/jozaox/) | **Post** — Teammates banned Seraphine when the player signalled their pick. The player described sabotage and blame when they got to play her. |
+| [2 Nov 2020](https://www.reddit.com/r/SeraphineMains/comments/jmn0sn/) | **Post** — A player described recurring bans by teammates after signalling their intended pick. |
+| [2 Nov 2020](https://www.reddit.com/r/SeraphineMains/comments/jml8ml/) | **Post** — A player said the hostility left them unable to enjoy playing Seraphine. |
+| [2 Nov 2020](https://www.reddit.com/r/SeraphineMains/comments/jmfwcs/) | **Post** — The player described being mocked for buying a skin and told to kill themselves for playing Seraphine. |
+| [1 Nov 2020](https://www.reddit.com/r/SeraphineMains/comments/jlxe7g/) | **Reply** — A player described a teammate blocking the pick and using a sexualised slur in the Ultra Rapid Fire game mode. |
+| [31 Oct 2020](https://www.reddit.com/r/SeraphineMains/comments/jl7lyo/) | **Reply** — A player described more than 15 death threats and locking down social media after another player found their Facebook account. |
+| [30 Oct 2020](https://www.reddit.com/r/SeraphineMains/comments/jl4et7/) | **Post** — A player described teammates banning Seraphine, verbal abuse and criticism for buying her skin. |
+| [30 Oct 2020](https://www.reddit.com/r/SkarnerMains/comments/jkn0eh/) | **Ban described by teammate** — The writer said they banned a teammate’s Seraphine pick to honour Skarner and his family. |
+| [29 Oct 2020](https://www.reddit.com/r/SeraphineMains/comments/jkkte1/) | **Post and replies** — The author described four successive bans after signalling their pick. A reply described a threat to lose deliberately if they chose Seraphine. |
+| [29 Oct 2020](https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/) | **Post** — A player described hostility in three launch-day games, repeated pings, disruption and a post-match insult. They considered giving up the champion. |
+| [29 Oct 2020](https://www.reddit.com/r/SkarnerMains/comments/jkljyi/) | **Ban described by teammate** — The author described banning the support’s pick, making a gendered assumption about the player and celebrating their departure with **“Justice for Skarner”**. |
+| [29 Oct 2020](https://www.reddit.com/r/SkarnerMains/comments/jkkyvj/) | **Ban described by teammate** — The author wrote that they banned Seraphine specifically because their support wanted to play her. |
 
 ## Investigation Overview
 

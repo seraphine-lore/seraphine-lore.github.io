@@ -6,6 +6,7 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 import BiographyRevisionViewer from '../components/BiographyRevisionViewer.astro';
 import SourceProvenance from '../components/SourceProvenance.astro';
 import FeaturedImage from '../components/FeaturedImage.astro';
+import PlayerAccountScreenshots from '../components/PlayerAccountScreenshots.astro';
 import DreamsongEvidence from '../components/DreamsongEvidence.astro';
 import DreamsongNarrativeContext from '../components/DreamsongNarrativeContext.astro';
 import { pages, type ResearchPage } from '../data/research';
@@ -73,6 +74,7 @@ const relatedPages = page.related.map((slug) => pages.find((p) => p.slug === slu
               </table>
             </div>
           )}
+          {section.playerScreenshots && <PlayerAccountScreenshots />}
           {index === evidenceSection && <NickyBoiEvidence />}
         </section>
       ))}

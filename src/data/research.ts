@@ -2,6 +2,7 @@
 export type Section = {
   heading: string;
   image?: ResearchPage['featuredImage'];
+  playerScreenshots?: boolean;
   paragraphs?: string[];
   points?: string[];
   table?: { headers: string[]; rows: string[][] };
@@ -1382,8 +1383,9 @@ export const pages: ResearchPage[] = [
       },
       {
         "heading": "2020–2026 — first-hand Reddit player accounts",
+        "playerScreenshots": true,
         "paragraphs": [
-          "The public record contains recurring reports of verbal abuse, champion-select bans, gameplay disruption and discriminatory comments. TBSkyen’s June 2021 statement and NickyBoi’s January 2022 acknowledgement connect the release-period discussions to the subsequent player accounts."
+          "The <a href=\"/seraphine-player-abuse/\">full timeline</a> covers 86 Reddit discussions about player experiences and three posts by teammates who deliberately banned Seraphine. The seven original discussions below document verbal abuse, champion-select bans, gameplay disruption and discrimination. TBSkyen acknowledged the hostility in June 2021 and NickyBoi in January 2022."
         ],
         "table": {
           "headers": [
@@ -1392,43 +1394,43 @@ export const pages: ResearchPage[] = [
           ],
           "rows": [
             [
-              "30 October 2020",
-              "Reports champion-select bans, verbal harassment and criticism for buying her skin."
-            ],
-            [
-              "6 May 2022",
-              "Reports repeated champion-specific toxicity; replies describe teammates banning her when hovered."
-            ],
-            [
-              "19 March 2023",
-              "Reports bans and trolling in normal games; replies describe sexist, homophobic and transphobic comments."
-            ],
-            [
-              "8 March 2024",
-              "Surviving replies describe sexist insults; original post deleted."
-            ],
-            [
-              "21 July 2025",
-              "Poster reports sexist abuse and heightened scrutiny when playing Seraphine."
+              "30 March 2026",
+              "Poster reports being singled out as a scapegoat for playing Seraphine."
             ],
             [
               "26 December 2025",
               "Poster reports sexist remarks, sexuality-based insults and gameplay disruption when choosing mid/APC."
             ],
             [
-              "30 March 2026",
-              "Poster reports being singled out as a scapegoat for playing Seraphine."
+              "21 July 2025",
+              "Poster reports sexist abuse and heightened scrutiny when playing Seraphine."
+            ],
+            [
+              "8 March 2024",
+              "Surviving replies describe sexist insults; original post deleted."
+            ],
+            [
+              "19 March 2023",
+              "Reports bans and trolling in normal games; replies describe sexist, homophobic and transphobic comments."
+            ],
+            [
+              "6 May 2022",
+              "Players described allied bans, sexist abuse and death threats. Opponents invoked justice for Skarner after kills."
+            ],
+            [
+              "30 October 2020",
+              "Reports champion-select bans, verbal harassment and criticism for buying her skin."
             ]
           ]
         },
         "points": [
-          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/jl4et7/\">30 October 2020 — original Reddit discussion</a>",
-          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/\">6 May 2022 — original Reddit discussion</a>",
-          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/11vff99/\">19 March 2023 — original Reddit discussion</a>",
-          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/\">8 March 2024 — original Reddit discussion</a>",
-          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/\">21 July 2025 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/\">30 March 2026 — original Reddit discussion</a>",
           "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/\">26 December 2025 — original Reddit discussion</a>",
-          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1s7zd7s/\">30 March 2026 — original Reddit discussion</a>"
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/\">21 July 2025 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1b9tpnk/\">8 March 2024 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/11vff99/\">19 March 2023 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/ujo0k0/\">6 May 2022 — original Reddit discussion</a>",
+          "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/jl4et7/\">30 October 2020 — original Reddit discussion</a>"
         ]
       },
       {
@@ -1459,7 +1461,7 @@ export const pages: ResearchPage[] = [
           "Players described harassment for choosing Seraphine from her release through November 2026."
         ]
       },
-      {"heading": "12 December 2026 research update — additional public player accounts, 2020–2025", "paragraphs": ["Eight more Reddit discussions include accounts from release day and 2021. Seven contain accounts tied to a champion or role. The November 2025 ranked discussion gives context. The register counts discussions, so the number of individual players and incidents remains unknown. The accounts rely on posts and comments without additional match logs. See the <a href=\"/seraphine-player-abuse/\">expanded Seraphine player abuse analysis</a> and <a href=\"/OSINT/misogyny-player-abuse/2026-12-12-source-register.json\">supplemental source register</a>."], "table": {"headers": ["Date / ID", "Account", "Evidence classification"], "rows": [["29 October 2020 · PA-09", "The writer describes hostile comments across three normal matches, repeated pings, teammates taking farm, and post-game personal insults. They say the experience could make them stop playing Seraphine.", "First-hand account; no match logs retrieved."], ["6 November 2020 · PA-10", "A new Seraphine player describes allied bans after hovering, teammates deliberately losing according to their account, and being blamed for losses. They compare their experience unfavourably with other controversial champion picks.", "First-hand account; intent of teammates not independently established."], ["19 January 2021 · PA-11", "A normal-draft support player reports that a teammate banned their hovered Seraphine and directed personal and disability-related insults at them.", "First-hand account; no game-chat records retrieved."], ["4 September 2021 · PA-12", "A commenter recounts an allied ban after being told to play a tank support, nearly dodging the game and subsequently muting the teammate.", "First-hand reply, not the thread author; dated 4 September from reply context."], ["6 September 2024 · PA-13", "A player since launch describes harassment in blind pick and allied bans in draft, and says the experience reduced their motivation to play League. They attribute part of the hostility to YouTube commentary.", "First-hand retrospective; attribution to influencers is the writer’s assessment."], ["19 June 2025 · PA-14", "A player describes ridicule from opponents, teammates and other Seraphine players after trying mid, and returning to support because of the experience.", "First-hand account; includes intra-community conduct."], ["12 November 2025 · PA-15", "A support player describes rude comments in three ranked matches. Replies describe both post-match flaming and supportive teammates.", "Contextual account: the post does not establish that the champion choice caused the insults."], ["1 December 2025 · PA-16", "A player describes frequently having Seraphine banned while hovering her and comments on Riot’s announced change to champion select.", "First-hand retrospective about bans; the platform announcement is independently sourced."]]}, "points": ["<a href=\"https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/\">PA-09 — 29 October 2020: Launch-day account</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/jozaox/\">PA-10 — 6 November 2020: Early-release account</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/l0na80/\">PA-11 — 19 January 2021: Allied ban and personal insults</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/phhjzo/\">PA-12 — 4 September 2021: Ranked role dispute</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1faqo14/\">PA-13 — 6 September 2024: Retrospective participation impact</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1lfchcf/\">PA-14 — 19 June 2025: Role-based harassment including within fandom</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1ouvxxy/\">PA-15 — 12 November 2025: Ranked toxicity and mixed experiences</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1pbgzjo/\">PA-16 — 1 December 2025: Recurring allied bans and response to Riot announcement</a>"]},
+      {"heading": "12 December 2026 research update — additional public player accounts, 2020–2025", "paragraphs": ["Eight more Reddit discussions include accounts from release day and 2021. Seven contain accounts tied to a champion or role. The November 2025 ranked discussion gives context. Each discussion counts once, including threads with several accounts. See the <a href=\"/seraphine-player-abuse/\">expanded Seraphine player abuse analysis</a> and <a href=\"/OSINT/misogyny-player-abuse/2026-12-12-source-register.json\">supplemental source register</a>."], "table": {"headers": ["Date / ID", "Account", "Evidence classification"], "rows": [["1 December 2025 · PA-16", "A player describes frequently having Seraphine banned while hovering her and comments on Riot’s announced change to champion select.", "First-hand retrospective about bans; the platform announcement is independently sourced."], ["12 November 2025 · PA-15", "A support player describes rude comments in three ranked matches. Replies describe both post-match flaming and supportive teammates.", "Contextual account: the post does not establish that the champion choice caused the insults."], ["19 June 2025 · PA-14", "A player describes ridicule from opponents, teammates and other Seraphine players after trying mid, and returning to support because of the experience.", "First-hand account; includes intra-community conduct."], ["6 September 2024 · PA-13", "A player since launch describes harassment in blind pick and allied bans in draft, and says the experience reduced their motivation to play League. They attribute part of the hostility to YouTube commentary.", "First-hand retrospective; attribution to influencers is the writer’s assessment."], ["4 September 2021 · PA-12", "A commenter recounts an allied ban after being told to play a tank support, nearly dodging the game and subsequently muting the teammate.", "First-hand reply, not the thread author; dated 4 September from reply context."], ["19 January 2021 · PA-11", "A normal-draft support player reports that a teammate banned their hovered Seraphine and directed personal and disability-related insults at them.", "First-hand account; no game-chat records retrieved."], ["6 November 2020 · PA-10", "A new Seraphine player describes allied bans after hovering, teammates deliberately losing according to their account, and being blamed for losses. They compare their experience unfavourably with other controversial champion picks.", "First-hand account; intent of teammates not independently established."], ["29 October 2020 · PA-09", "The writer describes hostile comments across three normal matches, repeated pings, teammates taking farm, and post-game personal insults. They say the experience could make them stop playing Seraphine.", "First-hand account; no match logs retrieved."]]}, "points": ["<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1pbgzjo/\">PA-16 — 1 December 2025: Recurring allied bans and response to Riot announcement</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1ouvxxy/\">PA-15 — 12 November 2025: Ranked toxicity and mixed experiences</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1lfchcf/\">PA-14 — 19 June 2025: Role-based harassment including within fandom</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/1faqo14/\">PA-13 — 6 September 2024: Retrospective participation impact</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/phhjzo/\">PA-12 — 4 September 2021: Ranked role dispute</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/l0na80/\">PA-11 — 19 January 2021: Allied ban and personal insults</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/jozaox/\">PA-10 — 6 November 2020: Early-release account</a>", "<a href=\"https://www.reddit.com/r/SeraphineMains/comments/jkk4gs/\">PA-09 — 29 October 2020: Launch-day account</a>"]},
       {"heading": "Riot’s response to allied-hover bans, lobby disruption and abusive communications", "paragraphs": ["Riot’s October 2025 Patch 25.20 notes associate allied-hover bans with increased reports, reduced win rates and a poorer reported experience. The pilot ran in North America and Oceania. Patch 25.24 subsequently announced global removal of allied-hover bans. Patch 26.1 introduced report-triggered detection for lobby hostage-taking, and Riot announced gameplay suspensions for sufficiently severe communications abuse starting in Patch 26.5. These are documented platform-wide interventions, not Seraphine-specific prevalence figures.", "The 1 December 2025 player account above independently illustrates why the hover-ban change mattered to at least one Seraphine player. See the <a href=\"/seraphine-player-abuse/\">analysis of the engineering changes and evidence limitations</a>."], "points": ["<a href=\"https://www.leagueoflegends.com/en-gb/news/game-updates/patch-25-20-notes/\">Riot — Patch 25.20: allied hover ban pilot</a>", "<a href=\"https://www.leagueoflegends.com/en-ph/news/dev/dev-ranked-2026/\">Riot — Ranked 2026 developer update</a>", "<a href=\"https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-24-notes/\">Riot — Patch 25.24: global hover-ban change</a>", "<a href=\"https://www.leagueoflegends.com/en-gb/news/game-updates/patch-26-1-notes/\">Riot — Patch 26.1: lobby hostage detection</a>", "<a href=\"https://www.leagueoflegends.com/en-us/news/dev/dev-bans-for-severely-abusive-chat/\">Riot — Bans for severely abusive chat</a>", "<a href=\"https://support.riotgames.com/en-us/league-of-legends/security/player-reporting-guide-and-faq\">Riot — Player Reporting Guide and FAQ</a>", "<a href=\"https://www.riotgames.com/en/community-pact\">Riot — Community Pact</a>"]},
       {"heading": "Independent research on gendered player harassment", "paragraphs": ["A 2026 Vietnam League of Legends study surveyed 169 female players and interviewed 18 players; its abstract describes verbal abuse, gender stereotyping and reduced belonging. A broader North American survey of 182 women who play online games found that 56.6% reported sexual harassment and 45.6% reported witnessing it. A 2026 conference abstract based on ten interviews describes e-girl stereotyping, sabotage and exclusion. These studies provide context, not measurements of Seraphine-specific abuse."], "points": ["<a href=\"https://pubmed.ncbi.nlm.nih.gov/38712842/\">Zhou and Peterson — Women’s Experiences of Sexual Harassment in Online Gaming (2024 online; 2025 issue)</a>", "<a href=\"https://www.vjol.info.vn/jossh/en/article/view/146250/\">Nguyen et al. — Gender Discrimination in Virtual Gaming Communities: Vietnam’s League of Legends Community (2026)</a>", "<a href=\"https://www.muni.cz/en/research/publications/2557158\">Nguyenová — Harassment of women in the League of Legends community (2026 conference abstract)</a>"]}
     ],

@@ -95,7 +95,7 @@ Community misogyny is not merely a dispute about fictional lore. Gendered stereo
 | Historical biography | Six compared changes, 13–29 October 2020 |
 | Original video sample | 12 videos; 5,739,260 recorded views |
 | Expanded video sample | 18 videos; ~8,526,925 recorded views |
-| Public player evidence | 15 Reddit discussions and one archived YouTube account |
+| Public player evidence | 86 [player discussions](/seraphine-player-abuse/), three posts by teammates who banned Seraphine, one archived YouTube comment and one public disclosure |
 | Official League Wiki historical lore contributions | Two edits, 4091925 and 4098382; supporting sources increased from 0 to 10 |
 | Wiki audio contributions | Two edits; three substantive correction points; +3,831 bytes |
 | AI evidence | Dated Claude and Gemini outputs, corrections and source records |

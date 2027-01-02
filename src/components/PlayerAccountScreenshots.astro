@@ -1,0 +1,39 @@
+---
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+type Screenshot = {
+  file: string;
+  alt: string;
+  width: number;
+  height: number;
+  link_label?: string;
+  warning?: string;
+};
+type Account = { date: string; url: string; image_heading?: string; images?: Screenshot[] };
+
+const folder = '/OSINT/misogyny-player-abuse/';
+const file = resolve('public', folder.slice(1), '2027-01-02-player-accounts.json');
+const { discussions }: { discussions: Account[] } = JSON.parse(readFileSync(file, 'utf8'));
+const date = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
+---
+{discussions.filter(row => row.images?.length).map(row => (
+  <div class="player-account">
+    <h3><a href={row.url} target="_blank" rel="noopener noreferrer"><time datetime={row.date}>{date.format(new Date(row.date))}</time> — {row.image_heading}</a></h3>
+    {row.images?.map(image => image.link_label ? (
+      <p>
+        {image.warning && <strong>{image.warning}. </strong>}
+        <a href={folder + image.file} target="_blank" rel="noopener noreferrer">{image.link_label}</a>.
+      </p>
+    ) : (
+      <a class="capture" href={folder + image.file} target="_blank" rel="noopener noreferrer">
+        <img src={folder + image.file} width={image.width} height={image.height} alt={image.alt} loading="lazy" decoding="async" />
+      </a>
+    ))}
+  </div>
+))}
+<style>
+  .player-account { margin: 2rem 0; }
+  .capture { display: block; max-width: 720px; margin: 1rem auto; }
+  .capture img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+</style>

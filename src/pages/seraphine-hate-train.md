@@ -74,7 +74,7 @@ In the renewed October 2026 discussion, the archived 21 October post displayed 4
 
 In June 2021, TBSkyen estimated that slurs or violent insults accounted for approximately 80% of the Seraphine comments he personally received. In January 2022, NickyBoi voiced concern about contributing to the hate cycle and asked people to leave Seraphine players alone.
 
-The expanded [Seraphine player abuse study](/seraphine-player-abuse/) and [chronological harassment register](/seraphine-player-harassment/) contain fifteen distinct Reddit discussions and one archived YouTube player account. Players described insults, bans in champion select and deliberate disruption as early as release day.
+The [Seraphine player abuse timeline](/seraphine-player-abuse/) includes 86 player discussions, three posts by teammates who banned Seraphine and the [archived YouTube comment](/seraphine-player-harassment/). Players described insults, bans in champion select and deliberate disruption as early as release day.
 
 In 2025, Riot stopped teammates from banning each other’s preselected champions. The change applied across the game.
 
