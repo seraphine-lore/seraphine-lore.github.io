@@ -52,7 +52,7 @@ The following entries are thematic commentary, not a transcript. They provide a 
 
 ## Historical Skarner dialogue
 
-The original encounter with Skarner and the removed Brackern-related line are already examined in the [historical voice-lines investigation](/seraphine-voice-lines/). That article records the disputed wording and developer clarifications, and the [audio trivia corrections](/seraphine-audio-trivia/) records the Wiki evidence. They are particularly important because delivery, trigger, original meaning and subsequent removal are separate questions.
+The [historical voice-lines investigation](/seraphine-voice-lines/) records Seraphine’s original encounter with Skarner, the removed Brackern line and the developers’ explanations. The [audio trivia corrections](/seraphine-audio-trivia/) cover the Wiki’s account of when the lines played.
 
 The original narrative evidence includes [DreamSONG](/seraphine-dreamsong/), [the Brackern elegy](/seraphine-elegy/) and [the historical biography changes](/seraphine-lore-changes/). These sources help explain the intended relationship with the Brackern without relying on one isolated line.
 

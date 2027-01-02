@@ -38,23 +38,21 @@ On 6 January 2022, <a href="https://x.com/NickyBoiYT/status/1478992366577012736"
 
 > I still hate Seraphine and everything she stands for, but ffs LEAVE HER PLAYERS ALONE, accept that there are people who like her
 
-**COMPLICITY & ACCOUNTABILITY.** Continuing to amplify misleading lore and attention-farming narratives, whilst recognising both younger-audience vulnerability and the hostility surrounding the character, is incompatible with the safeguarding standard invoked against Riot. A fictional character cannot experience harassment. Real teenagers who follow her music, enjoy her character and play the game can.
+**COMPLICITY & ACCOUNTABILITY.** TBSkyen raised concerns about a 13-year-old following Seraphine. Eight months later, he described deleting slurs and violent insults from his own comments. The same safeguarding standard he applied to Riot also applies to influencers who amplify misinformation for views.
 
 The [full influencer evidence register](/seraphine-youtube/) documents 18 videos, six influencers, ~8,526,925 cumulative views, eight historical evidence pillars and 144 video–source classifications. The [player abuse investigation](/seraphine-player-abuse/) and [community misogyny research](/seraphine-misogyny/) document the treatment of real, sentient players.
 
 ### Six years later — the safeguarding concern continues
 
-The [2021 horror artwork and 2026 custom skin](/seraphine-it-that-sings-skarner-custom-skin/) document the reuse of dismemberment imagery depicting a fictional feminine teenage girl. The original Reddit post displayed a 29.2K score and 915 comments on 2 December 2026; the later custom-skin showcase displayed 115,907 X views and 4,710 Instagram shares. In October 2026, [renewed X discussions](/october-2026-source-provenance/) displayed 414,000 and 263,300 views. On 15 December, a false family-killing accusation beneath [FirstRespawn's fair retelling of Riot's original biography](/firstrespawn-what-if-you-were-born-as-seraphine/) displayed 544 likes.
+The creator of the [2026 custom skin](/seraphine-it-that-sings-skarner-custom-skin/) cited the 2021 artwork depicting Seraphine’s dismemberment as a reference. The original Reddit post displayed a 29.2K score and 915 comments on 2 December 2026. The custom skin attracted 115,907 X views and 4,710 Instagram shares. In October 2026, [renewed X discussions](/october-2026-source-provenance/) displayed 414,000 and 263,300 views. On 15 December, a false family-killing accusation beneath [FirstRespawn's fair retelling of Riot's original biography](/firstrespawn-what-if-you-were-born-as-seraphine/) displayed 544 likes.
 
 **HATRED LEFT UNCHECKED.** Protect MINORS from harassment and unexpected graphic content. Hold commentary to the same evidential standard as the corporate campaigns it criticises.
-
-The archived player accounts do not identify their authors’ ages; the engagement figures do not count MINORS separately. The safeguarding concern concerns younger audiences' exposure to the documented hostility.
 
 **A child's ability to enjoy a game should not depend on their willingness to tolerate abuse.**
 
 ## 1. What the existing evidence shows
 
-The [player harassment register](/seraphine-player-harassment/) and [supplemental source register](/OSINT/misogyny-player-abuse/2026-12-12-source-register.json) document accounts of hostility towards players, including personal insults, exclusion and disruptive behaviour. These are relevant to safeguarding because the same communication channels may be available to younger users.
+The [player harassment register](/seraphine-player-harassment/) and [supplemental source register](/OSINT/misogyny-player-abuse/2026-12-12-source-register.json) document accounts of hostility towards players, including personal insults, exclusion and disruptive behaviour. Younger players use the same in-game chat and champion selection screens.
 
 | Archived evidence | Safeguarding relevance |
 | --- | --- |
@@ -63,15 +61,15 @@ The [player harassment register](/seraphine-player-harassment/) and [supplementa
 | 6 September 2024 — retrospective player account (PA-13) | Long-term exposure can affect willingness to play; this player describes reduced motivation. |
 | 19 June 2025 — role dispute (PA-14) | Safeguarding expectations apply within fan communities as well as outside them. |
 
-These are first-hand public accounts, not verified match logs or a sample of children's experiences. No ages are inferred from usernames, language, gaming preferences or character choice. See the [player abuse analysis](/seraphine-player-abuse/) for source context and Riot's interventions.
+The [player abuse analysis](/seraphine-player-abuse/) compares these first-hand accounts with Riot’s changes to champion selection and reporting.
 
 ## 2. Graphic content and age-appropriate presentation
 
-The [community-culture case study](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/) documents [MrTalkingTree’s June 2021 horror artwork](/mrtalkingtree/) and its public reception. A preserved capture from 2 December 2026 records a displayed Reddit score of 29.2K and 915 comments. The [November 2026 custom-skin case study](/seraphine-it-that-sings-skarner-custom-skin/) documents the later creative reference to that artwork. The [provenance manifest](/OSINT/community-culture/manifest.json) records the source relationships and engagement snapshots.
+The [community-culture case study](/seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin/) documents [MrTalkingTree’s June 2021 horror artwork](/mrtalkingtree/) and its public reception. The [November 2026 custom-skin case study](/seraphine-it-that-sings-skarner-custom-skin/) includes the creator’s acknowledgement. The [provenance manifest](/OSINT/community-culture/manifest.json) lists the original posts and their engagement figures.
 
 How should moderators handle graphic artwork in spaces open to younger users, especially when commenters describe it as punishment?
 
-No graphic images are embedded. Content notices should explain the nature of sensitive material before a reader chooses whether to view it; thumbnails and social previews should not defeat those notices. The engagement figures above do not establish the ages or motives of the audience.
+Warn readers before they open graphic material. Keep it out of thumbnails and social previews so they can choose whether to see it.
 
 ## 3. Practical safeguards for gaming communities
 
@@ -84,39 +82,39 @@ No graphic images are embedded. Content notices should explain the nature of sen
 | Public circulation of a child's identifying details | Remove identifying material from public exhibits; share necessary evidence through appropriate private channels. |
 | Confusing or inaccessible reporting interfaces | Plain-language instructions, keyboard access and clear confirmation of submission. |
 
-These measures are recommendations, not claims that each risk has been observed in the Seraphine archive. The [NSPCC's online gaming guidance](https://www.nspcc.org.uk/keeping-children-safe/online-safety/online-games) identifies bullying, disruptive gameplay and scams as concerns and encourages trusted-adult support and use of platform controls.
+The [NSPCC's online gaming guidance](https://www.nspcc.org.uk/keeping-children-safe/online-safety/online-games) identifies bullying, disruptive gameplay and scams as concerns and encourages children to speak to a trusted adult and use platform controls.
 
 ## 4. Riot Games — existing reporting and parental controls
 
 Riot's [Player Reporting Guide and FAQ](https://support.riotgames.com/en-us/league-of-legends/security/player-reporting-guide-and-faq), dated 2 June 2026, explains reporting during champion selection, matches and after play. Reports can include specific details about the behaviour. The [Community Pact](https://www.riotgames.com/en/community-pact) sets out conduct expectations and possible sanctions, while acknowledging that enforcement systems can make mistakes.
 
-On 15 July 2026 Riot [announced optional parental controls in the United States](https://www.riotgames.com/en/news/parental-control-features) for League of Legends, VALORANT and Teamfight Tactics on PC. The announced options include disabling or limiting communication, managing friend requests and restricting game access. The US announcement does not establish worldwide availability. Parents and carers should check the settings available in their own region and discuss them with the young person.
+On 15 July 2026 Riot [announced optional parental controls in the United States](https://www.riotgames.com/en/news/parental-control-features) for League of Legends, VALORANT and Teamfight Tactics on PC. The options include disabling or limiting communication, managing friend requests and restricting game access. Parents and carers can check which settings are available in their region and discuss them with the young person.
 
-Controls can reduce unwanted contact but do not replace effective moderation. Players should not be required to surrender ordinary social participation to avoid abusive behaviour. Useful measures of platform performance would include repeat exposure, ease of reporting and accessibility of feedback, rather than report counts alone.
+Players should be able to talk to teammates without enduring abuse. Alongside report counts, Riot should track how often players face further abuse, how easily they can report it and whether they can access the outcome.
 
 ## 5. Evidence handling and safeguarding responsibilities
 
-- Retain relevant original evidence securely where appropriate, with dates and source context.
+- Store original evidence securely with the date and source.
 - Avoid publishing children's names, contact details, account identifiers or private conversations.
 - Use official reporting channels for specific conduct; do not encourage retaliatory abuse or coordinated mass reporting.
 - Encourage younger players to talk to a trusted adult if something online worries or upsets them.
 - Apply the same conduct standards to fans and critics alike.
 
-The [NSPCC reporting guide](https://www.nspcc.org.uk/keeping-children-safe/online-safety/online-reporting/) provides further UK-oriented advice about raising online safety concerns. Safeguarding support should be available irrespective of whether the person affected has publicly disclosed their age, disability or other personal circumstances.
+The [NSPCC reporting guide](https://www.nspcc.org.uk/keeping-children-safe/online-safety/online-reporting/) provides further UK-oriented advice about raising online safety concerns. Players should be able to get help without publicly disclosing their age, disability or personal circumstances.
 
 ## 6. Frequently asked questions
 
 ### Is criticism of Seraphine a child safeguarding issue?
 
-Criticism of lore, character design or gameplay is not inherently a safeguarding issue. The relevant questions concern how people behave towards younger users, what content they can encounter and how effectively platforms respond to harmful conduct.
+Players can criticise Seraphine’s lore, design and gameplay. Safeguarding concerns arise when younger players face harassment or encounter graphic imagery without warning.
 
 ### Does the evidence establish that children were harassed?
 
-The existing accounts establish what players publicly described. Their ages are not recorded in the evidence used here. The project is highlighting a safeguarding concern, not asserting an identified child victim or a measured rate of harm.
+The players described harassment without giving their ages. The engagement figures also give no age breakdown.
 
 ### How can a younger player report abuse in League of Legends?
 
-Use the reporting controls described in Riot's guide, mute or block unwanted communication and speak to a trusted adult when support is needed. Retaliating is neither necessary nor helpful.
+Use the reporting controls described in Riot's guide, mute or block unwanted communication and speak to a trusted adult when support is needed.
 
 ## Related research
 
@@ -126,5 +124,3 @@ Use the reporting controls described in Riot's guide, mute or block unwanted com
 - [Seraphine sexism](/seraphine-sexism/)
 - [Seraphine accessibility](/seraphine-accessibility/)
 - [Seraphine parasocial hatred](/seraphine-parasocial-hatred/)
-
-**Protect real people. Preserve the evidence. Keep criticism focused on the subject and conduct at issue.**

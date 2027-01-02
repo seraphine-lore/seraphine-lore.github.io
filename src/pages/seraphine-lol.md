@@ -41,7 +41,7 @@ These themes inform her gameplay and official champion theme. The contemporary K
 
 Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), published 12 October 2020, explains a character conceived around empathy and connection. Her emotions and her music are closely related: she perceives other people's emotional experiences through SONG.
 
-The gameplay design turns the idea of a collective performance into mechanical interactions. Other champions participate in the effectiveness of her spells rather than merely forming an audience.
+Other champions can extend Seraphine’s ultimate and strengthen her performance in a team fight.
 
 | Ability | Musical design and team interaction |
 | --- | --- |
@@ -65,7 +65,7 @@ Riot's [patch 13.21 notes](https://www.leagueoflegends.com/en-gb/news/game-updat
 | Bot APC | Farming carry with area damage and coordinated teamfight utility. |
 | Support | Protection, crowd control and coordination with a smaller economy. |
 
-A champion's intended launch position is not a restriction on how players can use her. Nor do these three roles perform equally on every patch. Use the [mid-lane](/seraphine-mid/), [APC](/seraphine-apc/) and [support](/seraphine-support/) guides for gameplay details.
+Players use Seraphine in all three roles. Their relative strengths change with each patch. See the [mid-lane](/seraphine-mid/), [APC](/seraphine-apc/) and [support](/seraphine-support/) guides.
 
 ## K/DA Seraphine and the virtual music campaign
 
@@ -119,7 +119,7 @@ The mobile adaptation retains her musical gameplay, with its own item system, ba
 
 ### Legends of Runeterra
 
-Her card-game design expresses musical creativity through spell interactions rather than positioning in a MOBA. The digital card-game adaptation demonstrates how the same character concept can function in a different rules system.
+In Legends of Runeterra, Seraphine’s musical creativity comes through in the way her spells interact.
 
 ### Riftbound
 

@@ -5,7 +5,7 @@ export const screenshots = [
     "title": "Stage Presence — Echo and Notes",
     "src": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0147/ability_0147_P1.jpg",
     "alt": "Seraphine's passive ability demonstration, with blue musical waves in game.",
-    "caption": "Watch how a repeated basic ability and Notes work; track the passive indicator before committing to a trade.",
+    "caption": "Check the passive indicator before trading to see when your next basic ability will repeat.",
     "credit": "Riot Games",
     "source": "https://www.leagueoflegends.com/en-us/champions/seraphine/"
   },
@@ -14,7 +14,7 @@ export const screenshots = [
     "title": "High Note — area damage",
     "src": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0147/ability_0147_Q1.jpg",
     "alt": "In-game demonstration of Seraphine casting High Note.",
-    "caption": "Practise placing Q ahead of moving opponents. Q is an area spell, not an instant guaranteed hit.",
+    "caption": "Aim Q ahead of moving opponents so they enter its area of effect.",
     "credit": "Riot Games",
     "source": "https://www.leagueoflegends.com/en-us/champions/seraphine/"
   },
@@ -23,7 +23,7 @@ export const screenshots = [
     "title": "Surround Sound — team shielding",
     "src": "https://lol.dyn.riotcdn.net/x/videos/champion-abilities/0147/ability_0147_W1.jpg",
     "alt": "Seraphine demonstrating Surround Sound with shield effects visible.",
-    "caption": "Position within reach of allies before casting W; distinguish its shield from the conditional heal.",
+    "caption": "Move within range of allies before casting W. The shield and heal have different conditions.",
     "credit": "Riot Games",
     "source": "https://www.leagueoflegends.com/en-us/champions/seraphine/"
   },
@@ -50,7 +50,7 @@ export const screenshots = [
     "title": "October 2020 — original passive preview",
     "src": "https://1.bp.blogspot.com/-spzDj878hnc/X4esIBnj_qI/AAAAAAABuyw/I12qIOTV2EUXMrUo0jOCtDuNwZqYsqipwCLcBGAsYHQ/s2030/serapassive.png",
     "alt": "Archived October 2020 in-game preview of Seraphine's passive.",
-    "caption": "A release-era reference, rather than a screenshot of the December 2026 client.",
+    "caption": "Stage Presence as it appeared at launch in October 2020.",
     "credit": "Surrender at 20 / Riot Games",
     "source": "https://www.surrenderat20.net/2020/10/seraphine-kda-all-out-content-now.html"
   },
@@ -59,7 +59,7 @@ export const screenshots = [
     "title": "October 2020 — K/DA Surround Sound preview",
     "src": "https://1.bp.blogspot.com/-SgjyQUKBYUs/X4iGvOmT7MI/AAAAAAABu2s/JJg3QUgz9gcxlFQahylhnVs0B_CyHFG0gCLcBGAsYHQ/s1475/sera3w1.png",
     "alt": "Archived in-game K/DA Seraphine W visual effects from October 2020.",
-    "caption": "The original release-era W visualisation; skin effects do not establish numerical balance values.",
+    "caption": "The original K/DA effects for Surround Sound (W).",
     "credit": "Surrender at 20 / Riot Games",
     "source": "https://www.surrenderat20.net/2020/10/seraphine-kda-all-out-content-now.html"
   }
@@ -81,7 +81,7 @@ export const videos = [
     "name": "Original ability preview — pre-release",
     "uploadDate": "2020-10-12",
     "creator": "SkinSpotlights",
-    "description": "Pre-release footage of the original kit; not a ranked match or a final patch balance reference.",
+    "description": "A pre-release demonstration of the original abilities before the final balance changes.",
     "chapters": [
       [
         0,

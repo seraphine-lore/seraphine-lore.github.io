@@ -6,7 +6,7 @@ description: "How common are autism & ADHD in communities devoted to one champio
 
 ## Working Hypothesis
 
-An exploratory research question is whether neurodivergent people are disproportionately represented in particular online gaming and character-focused communities. This requires representative evidence rather than individual encounters.
+Are neurodivergent players disproportionately represented in certain gaming communities or fan groups? This requires representative evidence rather than individual encounters.
 
 ## Autism, ADHD and fandom
 

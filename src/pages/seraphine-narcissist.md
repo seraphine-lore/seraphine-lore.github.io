@@ -29,7 +29,7 @@ The original biography, published on 13 October, connects her musical ambitions 
 | She cannot rescue the Brackern. | The original developer article expressly distinguishes her inability to save them from a lack of concern. |
 | Her original dialogue with Skarner sounds insensitive. | Vocal delivery does not override the original sources' explicit explanation of her empathy and concern. |
 
-Her participation in the historical Hextech system does not establish narcissism. Riot's original developer article explains her compassionate motivations and the limits of her ability to rescue the Brackern.
+Riot explained how deeply Seraphine cared for the Brackern despite her inability to rescue them. Using Hextech hardly makes her a narcissist.
 
 [DreamSONG and the Brackern narrative](/seraphine-helped-brackern-skarner/) · [Six historical biography revisions](/seraphine-lore-changes/).
 
@@ -39,7 +39,7 @@ On 24 October 2020, NickyBoi showed designs from Riot’s Champion Insights at 1
 
 **If the artwork is relevant enough to use, the characterisation accompanying it is relevant enough to examine.**
 
-The [timestamped video audit](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) and [archived screenshot](/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png) allow readers to inspect the comparison. The [five-influencer evidence matrix](/seraphine-sociopath/) compares the documented omissions and source access of the commentators. The investigation criticises selective coverage; the evidence of source use and the reasons for particular omissions are separate questions.
+Compare the [timestamped video audit](/nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends/) and [archived screenshot](/OSINT/YouTube/images/2020-10-24-youtube-nickyboi-why-seraphine-is-everything-wrong-with-modern-league-of-legends.png). The [five-influencer evidence matrix](/seraphine-sociopath/) shows which sources each commentator used and what they omitted.
 
 Influential interpretations can become accepted summaries of lore even when the original primary sources contradict them. Repetition cannot replace primary-source research.
 

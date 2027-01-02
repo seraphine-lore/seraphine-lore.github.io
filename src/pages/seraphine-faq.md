@@ -23,19 +23,19 @@ Compare each claim with its source in [Seraphine Fact Check](/seraphine-fact-che
 
 ### Does Seraphine use Brackern souls?
 
-**The historical Hextech setting includes Brackern consciousness within crystals.** Using that technology raises a genuine ethical question, but does not demonstrate that she deliberately exploits those souls for fame. [Brackern souls and Hextech](/seraphine-brackern-souls/).
+**Her stage uses a Hextech crystal containing Brackern consciousness.** The ethics of Hextech are open to criticism. The accusation that Seraphine deliberately exploited the Brackern for fame goes beyond what Riot wrote. [Brackern souls and Hextech](/seraphine-brackern-souls/).
 
 ### Can Seraphine HEAR the Brackern?
 
-**Yes, in the original lore.** Riot's October 2020 developer explanation describes her hearing their SONG. Hearing, understanding and being able to rescue them are different propositions. [HEARING the Brackern](/seraphine-hears-the-brackern/) · [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).
+**Yes, in the original lore.** Riot explained in October 2020 that Seraphine could HEAR their SONG. She could not fully understand their situation or free them. [HEARING the Brackern](/seraphine-hears-the-brackern/) · [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/).
 
 ### Why did Seraphine not free the Brackern?
 
-**Riot's original developer explanation describes limits on her ability to save them.** Her inability to rescue them does not establish indifference or willingness to exploit them. [Responsibility and capacity](/seraphine-innocent/).
+**She lacked the power to free them.** Riot’s developers explained that Seraphine cared about their suffering. [Responsibility and capacity](/seraphine-innocent/).
 
 ### What is the connection between Seraphine and Skarner's DreamSONG?
 
-**Their original stories share themes of communication through music.** Skarner's story explores the difficulty of being heard; Seraphine's characterisation centres on learning to LISTEN. The connection is analysed across the historical sources rather than asserted as a confirmed meeting. [Seraphine DreamSONG](/seraphine-dreamsong/) · [Skarner DreamSONG](/skarner-dreamsong/) · [ELEGY](/seraphine-elegy/).
+**Skarner wanted humanity to HEAR his people.** Seraphine learnt to LISTEN and sang their ELEGY. Their stories share that connection through music even without a confirmed meeting. [Seraphine DreamSONG](/seraphine-dreamsong/) · [Skarner DreamSONG](/skarner-dreamsong/) · [ELEGY](/seraphine-elegy/).
 
 ### Did Seraphine's lore change?
 
@@ -45,11 +45,11 @@ Compare each claim with its source in [Seraphine Fact Check](/seraphine-fact-che
 
 ### Is Seraphine selfish, a narcissist, a sociopath or a psychopath?
 
-**These labels are not established by the original characterisation.** Riot explicitly identified empathy as a creative objective. The detailed articles assess each accusation against her motivations and the original sources. [Selfish](/seraphine-selfish/) · [Narcissist](/seraphine-narcissist/) · [Sociopath](/seraphine-sociopath/) · [Psychopath](/seraphine-psychopath/).
+**Riot made empathy central to Seraphine’s character.** Compare the accusations with Riot’s account of her motives. [Selfish](/seraphine-selfish/) · [Narcissist](/seraphine-narcissist/) · [Sociopath](/seraphine-sociopath/) · [Psychopath](/seraphine-psychopath/).
 
 ### Is Seraphine evil or a villain?
 
-**Her original narrative does not identify her as the perpetrator of the Brackern attack.** Ethical criticism of Hextech remains legitimate; it is not evidence that she committed the acts attributed to the crystal thieves. [Evil](/seraphine-evil/) · [Villain](/seraphine-villain/) · [Double standards](/seraphine-double-standards/).
+**Human crystal thieves attacked the Brackern.** Seraphine used Hextech, but she took no part in the raid. [Evil](/seraphine-evil/) · [Villain](/seraphine-villain/) · [Double standards](/seraphine-double-standards/).
 
 ### Why is Seraphine misunderstood?
 
@@ -69,7 +69,7 @@ Skooch promoted NickyBoi’s video, then featured him on 14 November 2020. At 09
 
 ### Have real Seraphine players experienced harassment?
 
-**Yes: the evidence register contains dated public accounts of insults, exclusion and disruptive gameplay.** These experiences are documented alongside Riot's moderation interventions and academic research. The register is not a representative survey of harassment prevalence. [Player abuse](/seraphine-player-abuse/) · [Harassment register](/seraphine-player-harassment/) · [MINORS and safeguarding](/seraphine-child-safeguarding/).
+**Yes.** Players describe insults, exclusion and deliberate disruption during matches. The register lists their accounts alongside Riot’s moderation changes and academic research. [Player abuse](/seraphine-player-abuse/) · [Harassment register](/seraphine-player-harassment/) · [MINORS and safeguarding](/seraphine-child-safeguarding/).
 
 ### Is it wrong to criticise Seraphine?
 

@@ -37,7 +37,7 @@ Don't walk into melee range just to hit more champions. If the first target is m
 
 The October 2020 abilities rundown explicitly included the extending range through allies and enemies. The design article connects that feature to cooperation: the audience increases the reach of Seraphine's performance. A November 2020 support guide similarly described aiming through allies and following with E and Q, with warnings about Braum and Yasuo blocking projectiles.
 
-This mechanic was present during 10.22, 10.23, 10.25 and January 11.2. It is not a late addition that made her distinct from Sona. Sona's Crescendo stuns in a line but lacks the equivalent champion-extension mechanic.
+Encore already extended through champions in 10.22, 10.23, 10.25 and January’s 11.2. Sona’s Crescendo stuns enemies in a line without extending its range.
 
 ## Replay drill: the missed Encore
 

@@ -33,7 +33,7 @@ Camille becomes an operative protecting the family's interests and receives Hext
 
 Now compare Riot's [Champion Insights: Seraphine](https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-seraphine/) of 12 October 2020. Its explanation connects her empathy, musical perception and the crystal that helps her manage her ability. It addresses her inability to save the trapped Brackern rather than portraying her as their original captor.
 
-The ethical question about using Hextech remains legitimate. But an argument that assigns the history of the entire extractive system to the singer, whilst ignoring the documented system itself, has misplaced its explanatory focus.
+Why hold a singer responsible for generations of crystal extraction while ignoring the people who built and profited from the Hextech industry?
 
 **If the concern is the exploitation of the Brackern, start with the people who extracted their crystals. Do not mistake the person who hears their song for the person who caused their suffering.**
 
@@ -57,9 +57,9 @@ The contrast illustrates why the [sociopath](/seraphine-sociopath/), [psychopath
 
 ## Singed: agency, means and responsibility
 
-The [official Singed profile](https://www.leagueoflegends.com/en-us/champions/singed/) portrays a scientist pursuing experimentation with disregard for the consequences of his work. The currently published profile references shimmer; it is a separate example of fictional moral agency, not evidence about the original 2020 Hextech supply chain.
+The [official Singed profile](https://www.leagueoflegends.com/en-us/champions/singed/) portrays a scientist pursuing experimentation with disregard for the consequences of his work. Riot’s current profile mentions shimmer.
 
-Compare this deliberate pursuit of experimentation with Seraphine's original circumstances. A character's access to power, knowledge of consequences, ability to intervene and decision to cause or prevent harm are separate questions. Flattening them into an accusation of selfishness obscures the actual ethical issues.
+Singed chose to continue his experiments despite the consequences. Seraphine could HEAR the Brackern and cared about their suffering, but she could not free them. What power did she have to stop the harvesting that began generations before her birth?
 
 ## Comparative evidence matrix
 
@@ -71,25 +71,25 @@ Compare this deliberate pursuit of experimentation with Seraphine's original cir
 | Jhin | Artistic motivation combined with intentional violence | Distinguish performance itself from the deliberate infliction of harm. |
 | Singed | Experiments pursued despite their harmful consequences | Examine choices and knowledge, rather than assuming equivalent moral responsibility across unrelated stories. |
 
-These are qualitative comparisons of published characterisation, not a numerical assessment of comparative fan hostility.
+The table compares the characters’ actions. It gives no measure of fan hostility.
 
 ## Keep the historical continuity straight
 
 Riot's [12 October 2023 development update](https://www.leagueoflegends.com/en-au/news/dev/tl-dw-champs-lore-more-dev-update/) acknowledges inconsistencies in earlier lore, including Hextech, and announces a shared canon for new storytelling. It specifically identifies Skarner, Seraphine and Camille as characters affected by continuing narrative integration.
 
-The Clan Ferros and Brackern comparison here concerns the historical continuity relevant to the October 2020 controversy. The official champion profiles provide additional characterisation comparisons. They must not be used to silently replace the original narrative with later continuity. See the [six biography revisions](/seraphine-lore-changes/) and [primary-source archive](/primary-source-archive/).
+The comparison between Clan Ferros and the Brackern uses the lore available in October 2020. The official champion profiles add detail about each character. Compare the [six biography revisions](/seraphine-lore-changes/) with the [primary-source archive](/primary-source-archive/) to see what changed.
 
 ## From fictional judgement to real player treatment
 
-There is a second, more consequential standard: people are entitled to enjoy a champion without being personally abused for doing so. The [player harassment register](/seraphine-player-harassment/) and [player abuse investigation](/seraphine-player-abuse/) document accounts of hostility towards players, including gameplay disruption and gendered insults.
+Players describe teammates disrupting matches and directing gendered insults at them for their champion choice. See the [player harassment register](/seraphine-player-harassment/) and [player abuse investigation](/seraphine-player-abuse/).
 
-These examples support scrutiny of the conduct described. They do not measure harassment rates across every champion's fanbase. A rigorous comparative study would need comparable exposure periods, representative samples, consistent definitions and independent coding of criticism, personal insults and gameplay sabotage. Raw engagement figures alone cannot supply that comparison.
+To compare harassment rates across fanbases, researchers would need representative samples over similar periods and independent reviewers using the same definitions of criticism, personal insults and gameplay sabotage. Engagement figures alone cannot answer that question.
 
-The distinction nevertheless holds without a survey: disliking a character does not justify mistreating a player. That standard applies regardless of whether the champion is a heroic musician, a morally compromised operative or an explicitly written villain.
+Nobody deserves abuse for playing a heroic musician, a morally compromised operative or an outright villain.
 
 ## Verdict
 
-The primary sources demonstrate why context, agency and motivation matter. Criticism of Seraphine's original writing or her use of Hextech is entirely compatible with recognising the contradictions in the broader setting. The problem arises when an interpretation is presented as canon while the evidence of her motivation is excluded.
+Criticise the writing or Seraphine’s use of Hextech. But how can anyone present a verdict on her motives as canon while leaving out what Riot wrote about them?
 
 **Apply the same evidential standard to every champion. Apply the same standard of respect to every player.**
 

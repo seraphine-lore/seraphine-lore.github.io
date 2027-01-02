@@ -12,7 +12,7 @@ const recordLink = (id: string) => '#archive-' + id;
     <div class="container narrow">
       <p class="eyebrow">HISTORICAL EVIDENCE · ARCHIVE V1</p>
       <h1>{title}</h1>
-      <p>Selected original-source extracts, developer statements and historical biography wording preserved in a versioned evidence record.</p>
+      <p>Extracts from Riot’s original stories, developer statements and the wording of all six biography changes.</p>
       <p><a href="/primary-source-archive/v1.json" download>Download archive v1 (JSON)</a> · <a href="/sources/#primary-source-provenance">Source provenance library</a></p>
     </div>
   </header>
@@ -32,7 +32,7 @@ const recordLink = (id: string) => '#archive-' + id;
           <p><strong>{source.author}</strong> · {source.publisher}</p>
           {displayExcerpts(source).map(excerpt => <blockquote><p>{excerpt}</p></blockquote>)}
           <p>{source.significance}</p>
-          <p><a href={source.url}>Original source / historical record</a>{'historyUrl' in source && source.historyUrl && <> · <a href={source.historyUrl}>Revision history</a></>}{'additionalSourceUrls' in source && source.additionalSourceUrls?.map(url => <> · <a href={url}>Contemporary Reddit dissemination</a></>)}{'analysisUrl' in source && source.analysisUrl && <> · <a href={source.analysisUrl}>Research analysis</a></>} · <a href={recordLink(source.id)}>Permalink</a></p>
+          <p><a href={source.url}>Original source / historical record</a>{'historyUrl' in source && source.historyUrl && <> · <a href={source.historyUrl}>Revision history</a></>}{'additionalSourceUrls' in source && source.additionalSourceUrls?.map(url => <> · <a href={url}>Reddit post from the time</a></>)}{'analysisUrl' in source && source.analysisUrl && <> · <a href={source.analysisUrl}>Research analysis</a></>} · <a href={recordLink(source.id)}>Permalink</a></p>
         </section>
       ))}
       {additions.map(source => <section class="research-section archive-record" id={"archive-" + source.id}><p class="eyebrow">{source.date} · {source.kind}</p><h2>{source.title}</h2><p><strong>{source.author}</strong> · {source.publisher}</p><p>{source.significance}</p><p><a href={source.url}>Original source / historical record</a>{source.analysisUrl && <> · <a href={source.analysisUrl}>Research analysis</a></>} · <a href={recordLink(source.id)}>Permalink</a></p></section>)}
@@ -52,7 +52,7 @@ const recordLink = (id: string) => '#archive-' + id;
       </section>
       <section class="research-section" id="archive-provenance">
         <h2>Archive provenance</h2>
-        <p>Version {archive.version} preserves the selected extracts and comparison from the <a href={'https://github.com/seraphine-lore/seraphine-lore.github.io/tree/' + archive.sourceRepositoryRevision}>repository evidence revision</a>. Complete publications and audio are linked to their source records. The JSON contains the archived text, not full copies of the external publications.</p>
+        <p>Version {archive.version} preserves extracts and the biography comparison from this <a href={'https://github.com/seraphine-lore/seraphine-lore.github.io/tree/' + archive.sourceRepositoryRevision}>repository revision</a>. The JSON contains the extracts. The source records link to the full publications and audio.</p>
         <p><a href="/primary-source-archive/v1.json" download>Download archive v1 (JSON)</a></p>
       </section>
     </article>

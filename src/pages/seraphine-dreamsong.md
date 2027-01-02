@@ -7,9 +7,9 @@ description: "Explore how Seraphine's original 2020 characterisation complements
 
 ## What is the connection between Seraphine and DreamSONG?
 
-Dreamsong is Skarner's original 2016 short story, written by Rayla Heide. It establishes song as an essential means of Brackern communication. Skarner seeks to convey the suffering of his people to humans who cannot understand his plea. Four years later, Riot introduced Seraphine with the ability to hear the consciousness of Brackern trapped in Hextech crystals. This is the connection at the heart of the original investigation: one character wants humanity to hear his people; the other can listen to them and express emotion through music.
+In Rayla Heide’s 2016 DreamSONG, Skarner SANG to tell humans how his people were suffering. At first, the humans he encountered did not seem to HEAR him. FOUR YEARS later, Riot introduced Seraphine, a musician who could HEAR the Brackern trapped inside Hextech crystals.
 
-[Seraphine Lore](/seraphine-lore/) · Read [Riot's archived Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) and the [complete Skarner DreamSONG analysis](/skarner-dreamsong/) for the earlier story on its own terms.
+[Seraphine Lore](/seraphine-lore/) · Read [Riot's archived Dreamsong](https://universe.leagueoflegends.com/en_GB/story/skarner-dreamsong-archive/) and the [complete Skarner DreamSONG analysis](/skarner-dreamsong/).
 
 ## From 2016 to 2020 — the evidence
 
@@ -24,7 +24,7 @@ Dreamsong is Skarner's original 2016 short story, written by Rayla Heide. It est
 
 ## SING, HEAR, SONG, ELEGY
 
-The connection is functional as well as thematic. Music is not merely an aesthetic similarity between two champions. In the original Brackern narrative, song conveys emotional experience. Seraphine's unusual hearing offers a means of receiving that experience. Her musical expression can make suffering intelligible to others, even though she cannot directly liberate the souls.
+The Brackern communicate grief, memory and hope through SONG. Seraphine could HEAR them and SING THEIR ELEGY. Her music could convey their suffering to others even though she could not free them.
 
 | Narrative question | Skarner | Seraphine |
 | --- | --- | --- |
@@ -37,13 +37,13 @@ The connection is functional as well as thematic. Music is not merely an aesthet
 
 ## The human intermediary — what the story establishes
 
-Heide's 2016 Q&A explains that the unnamed surviving woman can convey Skarner's experience to other humans. She explicitly identifies the woman as someone other than a champion. Seraphine therefore cannot be identified as that survivor on the basis of the published sources.
+In the 2016 Q&A, Heide explained that the unnamed survivor could tell other humans what Skarner had experienced. She also confirmed that the woman was not a champion, ruling out Seraphine.
 
-DreamSONG had already given a human survivor a role in carrying the Brackern’s SONG. Seraphine's later ability to hear the Brackern within Hextech offers a complementary means of communication. The idea that Skarner might eventually communicate with her through a crystal is a narrative possibility, not an event depicted in either story. Nor is the consciousness within her crystal identified as Skarner himself.
+Seraphine heard the Brackern through Hextech. Could Skarner have reached her through a crystal? Neither story depicts such an exchange or identifies the VOICE in her crystal as Skarner’s.
 
 ## Why the connection matters to the original controversy
 
-An account which describes Seraphine only as a performer using Hextech omits the very capacity that makes her relevant to Skarner's original narrative. This does not resolve the ethical questions surrounding the extraction and use of namestones. It does mean that a reading of her intentions must account for both her concern and the practical limits described by Riot.
+Describing Seraphine only as a performer who used Hextech leaves out what Skarner wanted most. Seraphine could HEAR the Brackern trapped in Hextech crystals. The ethics of extracting namestones remain in question, but Riot explained how much Seraphine cared for the Brackern and why she could not rescue them.
 
 [Compare the videos](/seraphine-lore-misinformation-investigation/) with Riot’s 2016 & 2020 texts. The [Brackern advocacy analysis](/seraphine-helped-brackern-skarner/) quotes both. The later [retcon](/seraphine-skarner-brackern-retcon/) changed Skarner’s story.
 
@@ -51,11 +51,11 @@ An account which describes Seraphine only as a performer using Hextech omits the
 
 ### Is DreamSONG a Seraphine song?
 
-No. Dreamsong is the title of Skarner's original short story. The connection to Seraphine concerns the narrative function of Brackern song, not a released track bearing that title. For Riot's official music, see the [champion theme](/seraphine-champion-theme-song/).
+No. DreamSONG is Skarner’s original short story. For Riot’s official music, see the [champion theme](/seraphine-champion-theme-song/).
 
 ### Did Seraphine and Skarner meet in Dreamsong?
 
-No meeting between the two is established in the short story. The relationship discussed here is the documented thematic and functional connection across the historical narratives.
+No. DreamSONG depicts no meeting between Skarner and Seraphine.
 
 ### How does the elegy relate to DreamSONG?
 

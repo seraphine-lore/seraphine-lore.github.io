@@ -49,15 +49,13 @@ This makes a possible romantic subtext worth discussing. Scratch's reaction is n
 
 In [Rell's League of Legends dialogue](https://wiki.leagueoflegends.com/en-us/Rell/Audio), Rell calls Seraphine cute. That line belongs to Rell, not Seraphine. It is evidence of Rell's interest, not of reciprocal attraction. Similarly, Millie, the Fanclub President, is shy around Seraphine and gives her a pin. Seraphine responds warmly to her. A character can be affectionate towards a fan without that affection being romantic.
 
-There is a difference between two characters being associated, one expressing interest and both being romantically interested in each other. Collapsing those three propositions is exactly the kind of attribution error this investigation seeks to avoid.
-
 ## 5. The writer's stated creative intention
 
-The strongest evidence that LGBTQ+ representation was relevant to the social-media project comes from the person who wrote it. In her [Seraphine portfolio](https://www.bethanyhiga.com/portfolio/seradotwav), Bethany Higa identifies women, LGBTQ+ people and the second-generation Asian diaspora among the underrepresented audiences she wanted to address. She describes the character's creative foundation in empathy, kindness and solidarity.
+In her [Seraphine portfolio](https://www.bethanyhiga.com/portfolio/seradotwav), Bethany Higa identifies women, LGBTQ+ people and the second-generation Asian diaspora among the underrepresented audiences she wanted to address. She describes the character's creative foundation in empathy, kindness and solidarity.
 
-This is a first-person account from the campaign's writer, rather than a fan inference from costume colours. It establishes an explicit representational aim for the project. It does not specify Seraphine's orientation.
+Higa named the audiences she wanted to reach. She did not specify Seraphine’s orientation.
 
-Riot's [Champion Insights, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) expressly distinguishes the contemporary K/DA musical persona from the Piltovan singer. Both portrayals can inform a comparative reading, but it would be misleading to assume every event or attribute in one continuity automatically applies to the other.
+Riot's [Champion Insights, 12 October 2020](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/) expressly distinguishes the contemporary K/DA musical persona from the Piltovan singer.
 
 Riot's [2021 statement on LGBTQIA+ storytelling](https://www.leagueoflegends.com/en-us/news/dev/ask-riot-more-new-items-when/) also explains that voice lines may provide clues and that characters may have emerging interests. That is a useful framework for interpreting these hints; it is not a Seraphine-specific confirmation.
 

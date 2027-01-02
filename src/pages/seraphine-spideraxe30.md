@@ -95,8 +95,6 @@ Sidhu distinguished player knowledge from Seraphine's own understanding.
 
 Did the entry accurately describe what Seraphine knew, why she sang & how she felt about the Brackern?
 
-The complete evidence deserves considerably more examination than an unsupported moral distinction.
-
 ## The SIX biography revisions
 
 The revisions cannot adequately be explained through ignorance and complicity alone.
@@ -132,10 +130,6 @@ Official branding should increase editorial standards, not insulate community-au
 Claude acknowledged repeating the wiki’s unsourced phrase “ignorant rather than complicit” as fact.
 
 [Preserved Claude evidence](/seraphine-claude/).
-
-An unsupported editorial formulation had been repeated by an AI system answering questions about Seraphine's lore.
-
-This is a concrete example of an information-provenance failure.
 
 When a reference site leaves out the source, an AI answer can repeat the error.
 

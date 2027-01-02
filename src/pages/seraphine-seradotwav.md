@@ -51,7 +51,7 @@ A [10 November 2020 contemporary commentary](https://aerinie.substack.com/p/how-
 
 The 2021 artwork and 2026 custom skin are separate from the reported graphic alterations of @seradotwav posts in 2020. The latter lack an authenticated original in the current archive. See [the dedicated gore-edit evidence review](/seraphine-gore/) for that distinction. No graphic images are embedded here.
 
-**MINORS safeguarding:** a campaign featuring childhood musical aspirations and aimed at underrepresented audiences deserves responsible moderation. Younger fans should be able to enjoy music and games without sexual harassment, bullying or unexpected graphic imagery. The ages of individual players and viewers are not established by these examples. See [MINORS safeguarding](/seraphine-child-safeguarding/) and the [Press briefing](/press/).
+**MINORS safeguarding.** The campaign invited young fans to share an aspiring musician’s journey. Those fans should be able to enjoy her music and play League without facing sexual harassment, bullying or unexpected graphic imagery. See [MINORS safeguarding](/seraphine-child-safeguarding/) and the [Press briefing](/press/).
 
 ## Creative representation, not a licence for abuse
 

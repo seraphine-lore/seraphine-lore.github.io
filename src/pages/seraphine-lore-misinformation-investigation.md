@@ -48,9 +48,9 @@ It's perfectly fine to hate Seraphine, Teemo, Yasuo, Yone, or any other champion
 
 There's a difference between disliking a champion and allowing that dislike to turn into a [bandwagon](https://en.wikipedia.org/wiki/Bandwagon_effect) where people who enjoy playing them become targets. At the end of the day Riot is a business not a charity, this is F2P psychology, literally content is optional; you can simply ignore something you don’t like without harassing other real, sentient players for them having their preferences.
 
-When influential voices reinforce those attitudes and audiences begin treating their opinions as established facts, the consequences can extend well beyond the game itself.
+When thousands repeat an influencer’s opinion as fact, players can face abuse beyond the game itself.
 
-**You don't have to like Seraphine to care about this.** This is about how League’s community evaluates information, challenges popular narratives and treats other players — especially when thousands of people are repeating the same thing.
+**You don't have to like Seraphine to care about this.** How does League’s community check popular claims and treat players who challenge them?
 
 The investigator traced the claims to public sources.
 
@@ -66,7 +66,7 @@ The investigator challenged his interpretation using Riot's original primary sou
 
 **If opposing misinformation is the principle, it should apply just as readily when the correction challenges your own popular statement.** The investigator offered five surviving sources. [Ares](/seraphine-deicideares/) (@deicideares) acknowledged a reference error. His original commentary displayed 263,300 views and 14,000 likes in the archived capture. The correspondence records a deferred repost, not a subsequent public retraction of the original claim. Difficulty finding old tweets does not answer the surviving evidence. Nobody is obliged to collaborate with the investigator, but the research error and disparity in correction visibility remain.
 
-The [archived engagement records](/october-2026-source-provenance/#recorded-visibility) show the scale of the imbalance. The 21 October discussion displayed 414K views and 1.2K likes on 4 December. The 22 October esports commentary displayed 263.3K views and 14K likes on 5 December. The subsequent conditional response and decision not to repost each displayed one like. These are distinct posts and exposure periods, not a controlled comparison.
+The [archived engagement records](/october-2026-source-provenance/#recorded-visibility) show the scale of the imbalance. The 21 October discussion displayed 414K views and 1.2K likes on 4 December. The 22 October esports commentary displayed 263.3K views and 14K likes on 5 December. The subsequent conditional response and decision not to repost each displayed one like.
 
 The original account also records that the correction and his acknowledgement received one like. The wider influencer investigation examines how even the October 2020 statements of Riot's co-founder and the champion designer were overlooked in favour of popular interpretations.
 
@@ -141,7 +141,7 @@ Seraphine is a music-themed champion designed around empathy, emotional percepti
 
 The coordinated music campaign, PC champion release and mobile launch are consistent with a cross-product audience acquisition strategy. Riot was introducing shared intellectual property into a mobile market where Mobile Legends already had a substantial audience.
 
-The commercial context explains the product strategy and the conditions in which the backlash developed. It does not establish the accusation of knowing exploitation for personal fame, which contradicts the original characterisation explicitly documented in Riot Games’ primary-source evidence.
+Riot’s commercial strategy helps explain the backlash. The claim that Seraphine knowingly exploited the Brackern for personal fame contradicts Riot’s original account of her motives.
 
 Further background:
 
@@ -218,7 +218,7 @@ The intention documented above does not excuse what Riot allowed into Seraphine'
 
 > “I miss your kind too, Skarner… Would **you like** to **HEAR** their **SONG**?”
 
-That is the [historically documented line](https://wiki.leagueoflegends.com/en-us/Seraphine/History) which was the most controversial due to it’s *delivery* was subsequently removed in patch 10.24. Disclaimer: some people mentioned that regardless of delivery, that line is ‘sociopathic’. 
+The *delivery* of this [voice line](https://wiki.leagueoflegends.com/en-us/Seraphine/History) caused the most controversy. Some listeners called the line ‘sociopathic’ regardless of its delivery. Riot removed it in patch 10.24.
 
 The experiment to determine this is simple - ask real people at work who don’t like League etc to remove bias, say something like you made a song with a friend of theirs, their friend passed away and you said the same line empathetically when they were grieving. You can then find out how people would normally perceive that the words themselves are empathetic. This is exactly in line with the character defining trait of the IP, and song is specifically mentioned as per Champion Insights.
 
@@ -291,7 +291,7 @@ Approximate cumulative views recorded November 2026. Every title links to its in
 
 **Supplementary evidence — 18 June 2021:** [TBSkyen](/seraphine-tbskyen/) Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, YouTube ID `htpGH8LQ6tg`, approximately 936,000 views and 70,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Part 2 — 18 June 2021:** [TBSkyen](/seraphine-tbskyen/) Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, approximately 331,000 views and 24,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). **Part 3 — 18 June 2021:** [TBSkyen](/seraphine-tbskyen/) Shorts, *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*, approximately 825,000 views and 41,000 likes (captured 29 November 2026). [Dedicated examination](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/). **Downstream evidence — 11 October 2026:** [Craisze](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), *Seraphine Six Years Later: An academic retrospective on how everything went wrong*, approximately 61,000 views and 1,300 likes (captured 29 November 2026). [Dedicated examination](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/). **December 2022 follow-up:** [Necrit — How Riot Fixed Seraphine](/necrit-how-riot-fixed-seraphine/) adds ~315,875 views. The expanded 18-video sample totals **~8,526,925 cumulative views**. The original twelve-video 2020 publication sample remains separately identifiable.
 
-*Editorial note: Capitalisation within quotations highlights the words under examination; the original source wording is retained.*
+*Capitalisation highlights the words under examination. The original wording is unchanged.*
 
 ### Evidence baseline for influencer cross-examinations — original developer intent and subsequent biography revisions
 
@@ -1080,7 +1080,7 @@ Inclusivebrayden had criticised him for blocking people on Twitter on 10 March 2
 
 **REPEATED PRIMARY-SOURCE OMISSIONS AND CONTRADICTIONS.** The individual cross-examinations document influencers omitting crucial developer explanations, discounting evidence they personally narrated and reinforcing one another's incomplete interpretations. Riot's contemporaneous *Champion Insights* explains both Seraphine's intended empathy and her inability to save the trapped souls. The evidence differs by influencer: some demonstrably consulted the relevant developer article, others demonstrably read the biography or acknowledged Riot's intended characterisation, and access to the specific article cannot be assumed in every case. The detailed audits above preserve these distinctions and the dates on which sources became available.
 
-The distinction is between criticising a narrative decision and presenting an interpretation of the character's motives as an established fact. The accusation of knowing Brackern exploitation for personal gain is unsupported by Riot Games’ primary-source evidence and contradicts her documented motivations. The [ProGuides](/seraphine-proguides/) audit provides a contrasting examination: it challenges the Sona-copy bandwagon, recognises Seraphine's positive personality and Riot's design rationale, yet still omits the inability-to-save explanation when discussing the Brackern.
+The accusation that Seraphine exploited the Brackern for personal gain contradicts the motives Riot Games published for her. The [ProGuides](/seraphine-proguides/) audit provides a contrasting examination: it challenges the Sona-copy bandwagon, recognises Seraphine's positive personality and Riot's design rationale, yet still omits the inability-to-save explanation when discussing the Brackern.
 
 [Skooch](/seraphine-skooch/)'s 14 November video adds direct collaboration to the previously documented reciprocal recommendations: [NickyBoi](/seraphine-nickyboi/) presents the lore narrative, [Skooch](/seraphine-skooch/) repeats its exploitation framing and endorses [NickyBoi](/seraphine-nickyboi/)'s analysis. Their contributions cannot be counted as independent corroboration. The video also repeats the accusations after Riot's revisions and clarification.
 
@@ -1179,17 +1179,17 @@ Child safeguarding concerns for teenage audiences, including MINORS, were explic
 
 His argument concerns **potential commercial exploitation**. His own [concessions at 25:55–26:38](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination) matter: he acknowledges that Riot had been careful, that Seraphine had not directly asked followers to buy merchandise to support her personal journey, and that the campaign was probably fine. Earlier, at [07:53–07:58](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/#primary-source-cross-examination), he had described using a parasocial relationship with his own audience to attract Patreon subscribers. The emotional attachment and commercial incentives he examined therefore applied to commentators as well as corporate campaigns.
 
-In his [27 January 2021 character review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/), at 1:13:46–1:14:10, he again discusses audience engagement and promotes his Patreon, merchandise and tip jar, whilst expressly telling viewers they need not contribute. The same review compares three of the six October biography revisions, omitting the crystal’s warning about unchecked hatred, Seraphine’s continuing hope of hearing it and her inclusive closing motivation. The source comparison and the commercial context can both be examined without treating a voluntary appeal for support as evidence of exploitation.
+In his [27 January 2021 character review](/tbskyen-whats-the-deal-with-seraphine-character-review-league-of-legends/), at 1:13:46–1:14:10, he again discusses audience engagement and promotes his Patreon, merchandise and tip jar, whilst expressly telling viewers they need not contribute. The same review compares three of the six October biography revisions, omitting the crystal’s warning about unchecked hatred, Seraphine’s continuing hope of hearing it and her inclusive closing motivation.
 
-The concern about young audiences also intersects with the controversy’s gendered hostility. A [28 November 2022 SeraphineMains discussion](https://www.reddit.com/r/SeraphineMains/comments/z6lvuy/) explicitly connected the backlash to mockery of **what teenage girls like**, questioning hostility towards a highly feminine character and her female or queer fans. 
+A [28 November 2022 SeraphineMains discussion](https://www.reddit.com/r/SeraphineMains/comments/z6lvuy/) explicitly connected the backlash to mockery of **what teenage girls like**, questioning hostility towards a highly feminine character and her female or queer fans.
 
-The accompanying player accounts describe concrete forms of sexist abuse. In the [21 July 2025 discussion](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/), a player identifying himself as male reports insults invoking menstruation and women’s supposed inability to play games. The [26 December 2025 account](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/the_harassment_you_get_playing_seraphine_is/) reports gender-based exclusion, sexuality-related insults and gameplay disruption. These accounts describe how choosing a feminine champion can become the basis for assumptions about a player’s identity and discriminatory treatment.
+In the [21 July 2025 discussion](https://www.reddit.com/r/SeraphineMains/comments/1m5ro9v/), a player identifying himself as male reports insults invoking menstruation and women’s supposed inability to play games. The [26 December 2025 account](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/the_harassment_you_get_playing_seraphine_is/) reports gender-based exclusion, sexuality-related insults and gameplay disruption. These accounts describe how choosing a feminine champion can become the basis for assumptions about a player’s identity and discriminatory treatment.
 
-By [18 June 2021](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/#finding-tbskyen-acknowledges-the-hate-train-18-june-2021), [TBSkyen](/seraphine-tbskyen/) was already describing comments containing slurs or violent insults, which he said he deleted. His approximate 80% figure was his estimate about comments he personally received. In his <a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">6 January 2022 public thread</a>, [NickyBoi](/seraphine-nickyboi/) expressed concern about his contribution to the cycle of hatred and asked people to leave Seraphine’s players alone. The detailed acknowledgements and dated player reports follow below.
+By [18 June 2021](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/#finding-tbskyen-acknowledges-the-hate-train-18-june-2021), [TBSkyen](/seraphine-tbskyen/) was already describing comments containing slurs or violent insults, which he said he deleted. His approximate 80% figure was his estimate about comments he personally received. In his <a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">6 January 2022 public thread</a>, [NickyBoi](/seraphine-nickyboi/) expressed concern about his contribution to the cycle of hatred and asked people to leave Seraphine’s players alone.
 
 **MINORS. REAL, SENTIENT TEENAGERS. COMPLICITY.** [TBSkyen](/seraphine-tbskyen/) himself raised concerns about a “13-year-old kid” following Seraphine's marketing in October 2020. By June 2021, he acknowledged slurs and violent insults whilst repeating misleading lore. Recognising younger audiences' vulnerability whilst amplifying the controversy that exposes them to hostility is incompatible with the safeguarding principles invoked against Riot. A teenage girl who enjoyed @seradotwav, K/DA’s music or playing Seraphine was entitled to enjoy those things without bullying, sexist abuse or pressure to accept an inaccurate account of the character. See [MINORS safeguarding](/seraphine-child-safeguarding/) and [PARASOCIAL HATRED](/seraphine-parasocial-hatred/).
 
-The selected videos’ cumulative views establish reach, not the number or ages of distinct viewers. The investigation documents public harassment reports and influencer acknowledgements; it does not establish the number of affected MINORS or attribute every individual incident to a particular video.
+The number of MINORS affected remains unknown. The accounts do not always identify a specific video.
 
 [Full player harassment evidence register](/seraphine-player-harassment/) · [Misogyny and sexist abuse](/seraphine-misogyny/) · [Timestamped examination of TBSkyen’s 12 October video](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/).
 
@@ -1313,7 +1313,7 @@ The Brackern's warning concerned the consequences of hatred. The community's tre
 
 #### Persistent community hostility — horror imagery of a fictional feminine teenage girl
 
-The horror imagery depicts Seraphine, a fictional feminine late-teen girl (the [League Wiki lists her as 18](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine); Riot's [official profile](https://www.leagueoflegends.com/en-us/champions/seraphine/) does not state a numerical age). This is distinct from the real teenage fans, including MINORS, who may identify with her character. The investigation raises CHILD SAFEGUARDING CONCERNS without establishing the ages of individual affected players. The [June 2021 Seraphine–Skarner artwork](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) explicitly invoked the Skarner community and attracted comments framing the imagery as justice or retribution. Japanese and Brazilian gaming outlets covered the same artwork. A 2 December 2026 capture of the archived original post records **29.2k displayed Reddit score and 915 comments**, alongside 5 crossposts and 38 views in the preceding seven days, documenting its substantial engagement and continuing visibility more than five years later.
+The horror imagery depicts Seraphine, a fictional feminine late-teen girl (the [League Wiki lists her as 18](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine); Riot's [official profile](https://www.leagueoflegends.com/en-us/champions/seraphine/) does not state a numerical age). Graphic depictions of her dismemberment raise CHILD SAFEGUARDING CONCERNS for young fans, including MINORS. The [June 2021 Seraphine–Skarner artwork](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) explicitly invoked the Skarner community and attracted comments framing the imagery as justice or retribution. Japanese and Brazilian gaming outlets covered the same artwork. A 2 December 2026 capture of the archived original post records **29.2k displayed Reddit score and 915 comments**, alongside 5 crossposts and 38 views in the preceding seven days, documenting its substantial engagement and continuing visibility more than five years later.
 
 On 12 November 2026, a custom Skarner skin called *It That Sings* was presented in [r/SkarnerMains](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/); the 2 December screenshot confirms u/Sauronkaiser as the submitting account and displays **+517 score and 38 comments**. On 16 November, in response to a link to the original artwork, the creator expressly identified it as a principal reference. The relationship documents cultural reuse over more than five years, from fan illustration to playable modification. This is distinct from direct harassment of real, sentient players; the punitive reception of the earlier artwork and the later design provenance are the relevant findings.
 
@@ -1347,7 +1347,7 @@ Riot's 20 August 2026 announcement identified December as the end of active deve
 | Seraphine — original 2020 sample | 12 | 5,739,260 |
 | Seraphine — expanded 2020–2026 sample | 18 | ~8,526,925 |
 
-The original Seraphine sample accumulated approximately **6.29 times** the views of the expanded 2XKO sample. These selected samples have different accumulation periods; the comparison demonstrates their recorded audience scale, not total topic-wide coverage or unique viewers. The 2XKO aggregate comes from the 29 November 2026 comparison record; the complete individual video evidence register remains outstanding.
+By 29 November 2026, the 12 Seraphine videos from 2020 had drawn approximately **6.29 times** as many views as the 14 2XKO videos from 2026. The figures count repeat views within each sample. The 2XKO record lacks a full breakdown by video.
 
 [Read the dedicated Seraphine versus 2XKO product-scope and attention-economy analysis](/seraphine-vs-2xko/).
 
@@ -1399,7 +1399,7 @@ The retrospective's historical lore claims derive from earlier YouTube and Reddi
 
 **Six-year propagation — direct evidence.** The historical clips and the explicit reference to those influencers establish a concrete dependency on earlier commentary; the Reddit quotation further documents secondary-source reuse. Alongside the contemporary November 2026 social-media discourse, Google and AI source-attribution captures and [Wikipedia source-omission analysis](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>), this establishes the persistence of the framing over six years.
 
-This is downstream evidence, analytically separate from the original release-period influencer sample. The influencer's explicit condemnation of hostility is preserved. The original video and transcript through 22:37 form the evidence record. Historical clip attribution and bibliography remain research tasks.
+Craisze explicitly condemned the hostility in his 2026 retrospective. The video and transcript through 22:37 are separate from the release-period sample. The sources of the historical clips and the full bibliography remain unconfirmed.
 
 #### 30 November 2026 — correction dissemination in the video comments
 
@@ -1466,7 +1466,7 @@ Four Google Trends comparisons covering January 2020 to November 2026 were also 
 
 Some alternatives, including `seraphine history` and `seraphine crystal`, also attracted searches unrelated to the original controversy.
 
-These results inform the published independent investigation and its evidence register, with separate pages addressing the original lore, Brackern controversy, October 2020 revisions and subsequent information propagation.
+The evidence register groups these searches by the original lore, the Brackern, the October 2020 revisions and how the claims spread.
 
 #### 7.5. Claude — 29 November 2026: secondary framing reproduced as fact
 
@@ -1601,7 +1601,7 @@ Wikipedia's citations may appear to corroborate a settled account of the controv
 
 AI retrieval of Wikipedia and multiple dependent secondary sources can reproduce the same incomplete interpretation.
 
-**[Wikipedia's historical Seraphine article](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) omitted Riot's original developer explanation for approximately SIX YEARS, despite relying on the champion biography hosted on the SAME official League of Legends website.** The original primary source was publicly available on 12 October 2020. This was a source-completeness failure, not a shortage of available evidence.
+**[Wikipedia's historical Seraphine article](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) omitted Riot's original developer explanation for approximately SIX YEARS, despite relying on the champion biography hosted on the SAME official League of Legends website.** Riot published the missing explanation on 12 October 2020.
 
 The evidence was there all along.
 
@@ -1627,4 +1627,4 @@ After all… knowingly exploiting sentient beings for personal gain is precisely
 
 ## Six years later — October–December 2026
 
-The [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) brings together three distinct exhibits: the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/), and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn credits Riot's official biography; a false family-killing accusation in its comments displayed 544 likes on 15 December. The influencer's fair retelling is distinct from the comment. **ARGUMENTUM AD POPULUM — engagement is not evidence of factual accuracy.**
+The [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) covers the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/), and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn accurately retold the lore and credited Riot’s official biography. By 15 December, a comment falsely accusing Seraphine of killing Skarner’s family had 544 likes. **ARGUMENTUM AD POPULUM — engagement is not evidence of factual accuracy.**

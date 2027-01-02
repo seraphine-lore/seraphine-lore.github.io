@@ -33,9 +33,9 @@ The investigation began after a player was sexually harassed for playing Seraphi
 
 ## Influencer discourse and its consequences
 
-The existing archive documents TBSkyen's June 2021 description of toxic discourse, including his estimate that approximately 80% of the Seraphine comments he personally received required deletion because of slurs or violent insults. NickyBoi's January 2022 public statement describes his concern about contributing to a hate cycle and asks people to leave Seraphine players alone. 
+In June 2021, TBSkyen estimated he had to delete approximately 80% of the Seraphine comments he received because they contained slurs or violent insults. In January 2022, NickyBoi expressed concern about contributing to a cycle of hatred and asked people to leave Seraphine players alone.
 
-The [five-commentator Champion Insights matrix](/seraphine-sociopath/) examines the omissions from the underlying lore coverage separately. The creators’ own acknowledgements document the hostility surrounding their coverage. The player accounts document its human context. 
+The [five-commentator Champion Insights matrix](/seraphine-sociopath/) shows which parts of Riot’s account each commentator left out. Players describe the abuse they experienced in matches.
 
 ## Criticism is not harassment
 
@@ -45,7 +45,7 @@ Selecting a feminine champion is not an invitation for sexist or sexuality-based
 
 ## Accessibility and safeguarding
 
-Younger players and disabled or neurodivergent players should be able to participate in gaming communities without being singled out for the characters they enjoy. The age of a fictional character is distinct from the age of a real player. The archived examples do not establish the ages of individual participants.
+Younger players and disabled or neurodivergent players should be free to choose a champion without being singled out.
 
 Graphic imagery requires appropriate content warnings. Riot must provide accessible harassment-reporting processes. See [Seraphine accessibility](/seraphine-accessibility/) for the project's communication and accessibility objectives.
 

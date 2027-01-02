@@ -152,7 +152,7 @@ For dates, skin prices, the PC and Wild Rift catalogues and individual character
 
 Her 2020 introduction produced discussion of the K/DA marketing campaign, the price and design of her Ultimate skin, her place in Piltover and Zaun, her gameplay and the ethical implications of Hextech in the original story.
 
-Incomplete coverage of Riot’s original developer explanation, biography and later revisions contributed to false claims about Seraphine. The historical Brackern attack, the ability to hear the crystals and the capacity to free their occupants are separate questions. The original sources should be read together.
+Incomplete accounts of Riot’s original developer explanation, biography and later revisions obscured two facts. Human crystal thieves attacked the Brackern. Seraphine could HEAR the Brackern trapped in the crystals but could not free them.
 
 The research also documents gendered hostility and harassment directed at real players. Criticism of character design, writing or monetisation is legitimate; factual accuracy and the treatment of players are distinct concerns.
 
@@ -162,7 +162,7 @@ Start with [Why is Seraphine controversial?](/seraphine-controversy/), [release 
 
 The full investigation compares the original Riot sources with commentary published between 2020 and 2026. Its source-provenance research includes the omission of the 12 October 2020 Champion Insights article from Wikipedia's citation history before the November 2026 correction effort, as well as examples of AI answers repeating incomplete secondary narratives.
 
-This is an information-quality problem beyond the original game: accurate primary material can be displaced by frequently repeated claims. AI retrieval can amplify those claims when the relevant primary source is absent or not retrieved. An inaccurate answer alone does not identify a model's training data.
+When a search retrieves several copies of the same claim but misses Riot’s original publication, an AI system can repeat the error. The answer alone cannot reveal which sources the model trained on.
 
 See [the full misinformation investigation](/seraphine-lore-misinformation-investigation/), [YouTube evidence register](/seraphine-youtube/), [Spideraxe30 — historical wiki revision record](/seraphine-spideraxe30/), [Wikipedia corrections](/seraphine-wiki-corrections/), [AI hallucinations](/seraphine-ai-hallucinations/), [AI comparison](/seraphine-ai-comparison/), [SEO research](/seraphine-seo/) and [investigation methodology](/investigation-methodology/).
 

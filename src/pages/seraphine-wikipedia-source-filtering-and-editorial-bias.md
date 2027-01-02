@@ -14,21 +14,19 @@ At approximately 17:02 on the device clock (UTC+8), the Wikipedia preview displa
 
 [OSINT capture register and exact file checksum](/OSINT/Wikipedia/2026-12-20-source-filter-warning.md).
 
-**Recorded result:** the combined corrective edit was not published on that attempt. The warning did not identify which URL triggered it. There is no evidence that Inven Global itself was rejected, nor does the screenshot establish a permanent block. The significance is the interruption of a corrective edit whilst the existing article continued to include the genocide commentary.
+The edit failed on that attempt. The warning did not identify which URL triggered it. The genocide commentary stayed in the article.
 
 ## Positive international reception — BEFORE playable release
 
 On **9 October 2020**, Inven Global published Matt B.'s [FanArtFriday — League of Legend's rising star, Seraphine](https://www.invenglobal.com/articles/12446/fanartfriday-league-of-legends-rising-star-seraphine). The feature celebrated six pieces of fan artwork and identified artists from Taiwan to Mexico City. The virtual influencer had inspired international creative engagement before her playable release and before the October lore controversy.
 
-This is contemporary, independently published evidence of positive reception of the @seradotwav campaign. It is not a global approval survey. It is nevertheless relevant evidence when an article generalises reception as negative. See the [international Champion Spotlight research](/seraphine-champion-spotlight/) and [2020 fanart coverage](/seraphine-fanart/).
+Inven Global documented a positive response to @seradotwav before Seraphine was playable. See the [international Champion Spotlight research](/seraphine-champion-spotlight/) and [2020 fanart coverage](/seraphine-fanart/).
 
 ## GENOCIDE — the source chain behind the published criticism
 
 On **15 October 2020**, Gita Jackson published [League of Legends' Fake Anime Pop Star Is Sad Tweeting About Genocide](https://www.vice.com/en/article/league-of-legends-fake-anime-pop-star-is-sad-tweeting-about-genocide/) in Vice. The article describes Seraphine as a beneficiary of a genocide in the fictional game's continuity. Its linked sources for this part of the argument were Reddit and the former League of Legends Fandom Wiki, not Riot's original developer explanation.
 
 Wikipedia's controversies section attributes this criticism to Jackson. The article also includes later commentary from TheGamer referring to genocide. See [Wikipedia's controversies section](https://en.wikipedia.org/wiki/Seraphine_(League_of_Legends)#Controversies) and the [27 December 2025 historical article revision](https://en.wikipedia.org/w/index.php?title=Seraphine_(League_of_Legends)&oldid=1329750868).
-
-The Vice article's publication in an established outlet does not make its interpretation of fictional lore authoritative. The underlying source chain must be checked.
 
 | Original evidence | What it establishes |
 | --- | --- |
@@ -44,9 +42,9 @@ The original Camille biography identifies the historical economic beneficiaries 
 
 ## NUCLEAR JUDGEMENT — authority is not factual accuracy
 
-This is a further example of the same structural problem documented throughout the six-year investigation: an established publication can repeat an incomplete narrative originating in community sources, whilst an attempt to add corrective context encounters an automated publishing obstacle.
+Vice drew on Reddit and the former Fandom Wiki. Wikipedia cited Vice. When an editor tried to add the missing context, Wikipedia’s filter interrupted the edit.
 
-Wikipedia's own [reliable sources guidance](https://en.wikipedia.org/wiki/Wikipedia:Reliable_sources#Editorial_and_opinion_commentary) distinguishes factual reporting from attributed commentary. It does not guarantee that every claim published by an established outlet is accurate. The appropriate comparison is between the actual statements and their original evidence.
+Wikipedia's own [reliable sources guidance](https://en.wikipedia.org/wiki/Wikipedia:Reliable_sources#Editorial_and_opinion_commentary) distinguishes factual reporting from attributed commentary. Check the published claim against the source it cites.
 
 The documented sequence is particularly ironic: international fanart coverage on 9 October, original developer context on 12 October, genocide commentary on 15 October, then a wholesale rollback of corrective additions on 1 December 2026 and an unsuccessful corrective submission on 20 December.
 

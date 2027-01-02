@@ -29,7 +29,7 @@ For individual reasons for hatred and their primary-source verdicts, read [Why I
 | November 2026 | A custom skin explicitly draws on the June 2021 artwork. An archived player comment describes bullying for liking Seraphine. | [Custom skin evidence](/seraphine-it-that-sings-skarner-custom-skin/) · [Harassment register](/seraphine-player-harassment/) |
 | November–December 2026 | Claude and Google AI outputs are challenged against original sources; subsequent corrections are recorded. | [Claude](/seraphine-claude/) · [Gemini](/seraphine-gemini/) |
 
-These are selected, documented events across a six-year period. They do not demonstrate uninterrupted hostility by the same people, nor do they identify one cause for every player experience.
+The six-year chronology records separate incidents involving different people. The reasons for each player’s experience may differ.
 
 ## 1. The source that should have changed the conversation
 
@@ -56,15 +56,15 @@ NickyBoi recommended Skooch on 24 October. Skooch returned the favour on 6 Novem
 | Recurring imagery | Whether later artwork acknowledges an earlier reference | That every artist or viewer has the same motivation |
 | AI reproduction | Whether a generated answer repeats a secondary claim and later corrects it | That the model's internal training corpus has been audited |
 
-A source graph is more useful than a source count. Follow each claim back to the developer document, identify which later sources depend on each other and record what the primary source actually says.
+Trace each claim back to Riot’s wording. Check which commentators relied on each other before counting them as independent sources.
 
 ## 3. The attention economy: measure reach, not truth
 
-The main investigation's selected twelve-video 2020 sample accumulated approximately **5,739,260 views** at the recorded capture dates. Its separate fourteen-video 2XKO comparison sample accumulated approximately 912,333 views. The ratio is about 6.29 to one. The samples have different accumulation periods and are not a census of either topic or a measure of unique viewers. See the [complete comparison and its limitations](/seraphine-vs-2xko/).
+By 29 November 2026, twelve videos covering Seraphine’s 2020 release had attracted approximately **5,739,260 views**. Fourteen videos about 2XKO in 2026 had approximately 912,333. That’s **6.29 times** as many views for one optional champion. [Seraphine vs 2XKO](/seraphine-vs-2xko/).
 
-On 14 November 2020, Skooch said “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can” (09:58–10:13). He was speaking for himself. See the [attention farming analysis](/seraphine-attention-farming/).
+On 14 November 2020, Skooch said “I know that I have MILKED HER FOR EVERY SINGLE VIEW I can” (09:58–10:13). See the [attention farming analysis](/seraphine-attention-farming/).
 
-In the renewed October 2026 discussion, the archived 21 October post displayed 414K views on 4 December; the 22 October response displayed 263.3K views and 14K likes on 5 December. A separate correction-post capture showed 133 views and paused promotion. The posts and exposure periods differ, so the counts cannot establish a controlled comparison of algorithmic treatment. They do demonstrate the recorded visibility of different contributions to the controversy.
+In the renewed October 2026 discussion, the archived 21 October post displayed 414K views on 4 December. The 22 October response displayed 263.3K views and 14K likes on 5 December. A separate correction-post capture showed 133 views and paused promotion.
 
 [Original engagement log](/OSINT/seo/2026-12-04-october-discussion-engagement.md) · [Further engagement log](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md) · [Correction-post record](/OSINT/seo/2026-12-04-x-correction-boost-paused.md).
 
@@ -72,11 +72,11 @@ In the renewed October 2026 discussion, the archived 21 October post displayed 4
 
 ## 4. When a hate train reaches real players
 
-The June 2021 commentary archived in the main investigation describes a large proportion of comments personally received by the commentator as containing slurs or violent insults. The approximate 80% figure refers to that commentator's own comments, not the whole League of Legends community. The January 2022 public statement acknowledges concern about contributing to a cycle of hatred and expressly asks people not to harass Seraphine players. Both are important public condemnations of abuse.
+In June 2021, TBSkyen estimated that slurs or violent insults accounted for approximately 80% of the Seraphine comments he personally received. In January 2022, NickyBoi voiced concern about contributing to the hate cycle and asked people to leave Seraphine players alone.
 
-The expanded [Seraphine player abuse study](/seraphine-player-abuse/) and [chronological harassment register](/seraphine-player-harassment/) contain fifteen distinct Reddit discussions and one archived YouTube player account. They document public accounts of insults, unwanted champion-select bans and disruption, including accounts dating back to the playable release. They are not a representative survey or adjudicated incident count.
+The expanded [Seraphine player abuse study](/seraphine-player-abuse/) and [chronological harassment register](/seraphine-player-harassment/) contain fifteen distinct Reddit discussions and one archived YouTube player account. Players described insults, bans in champion select and deliberate disruption as early as release day.
 
-Riot's 2025 allied-hover ban intervention independently documents a broader game-wide mechanism associated with poor player experiences. It does not establish that Seraphine players suffered more than players of other champions. The player accounts are valuable precisely because they describe experiences the engagement metrics cannot measure.
+In 2025, Riot stopped teammates from banning each other’s preselected champions. The change applied across the game.
 
 Criticism of game design is not abuse. Criticism of a character's fictional actions is not a justification for abuse. The standard applies equally to supporters and critics: no personal insults, coordinated retaliation or unwanted contact with commentators or other players.
 
@@ -123,4 +123,4 @@ For the dated evidence from 2016 to December 2026, see the [Seraphine Investigat
 
 ## Six years later — October–December 2026
 
-The [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) brings together three distinct exhibits: the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/), and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn credits Riot's official biography; a false family-killing accusation in its comments displayed 544 likes on 15 December. The creator's fair retelling is distinct from the comment. **ARGUMENTUM AD POPULUM — engagement is not evidence of factual accuracy.**
+The [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) covers the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/) and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn credited Riot’s official biography. A commenter falsely accused Seraphine of killing Skarner’s family and received **544 likes** by 15 December. **ARGUMENTUM AD POPULUM — engagement is not evidence of factual accuracy.**

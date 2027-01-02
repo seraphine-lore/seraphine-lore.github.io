@@ -46,11 +46,11 @@ test('README establishes background before the problem statement and links the N
   const visible = source.replace(/<!--[\s\S]*?-->/g, '');
   const technical = readFileSync(new URL('../README-TECHNICAL.md', import.meta.url), 'utf8');
   const headings = [...visible.matchAll(/^## (.+)$/gm)].map(match => match[1]);
-  assert.deepEqual(headings.slice(0, 11), [
+  assert.deepEqual(headings.slice(0, 10), [
     'SIX YEARS OF MISINFORMATION — REAL CONSEQUENCES',
     'Key Sections in This README', 'UNDERSTANDING THE CONTROVERSY — Background Context',
     'Problem Statement', 'MISOGYNY — THE DISPROPORTIONATE HOSTILITY',
-    'COMMUNITY MISOGYNY — DOCUMENTED EVIDENCE', 'REAL PLAYER ABUSE — FIRST-HAND ACCOUNTS',
+    'REAL PLAYER ABUSE — FIRST-HAND ACCOUNTS',
     'Investigation Overview', 'Project Breakthroughs',
     'Business Context and Impact', 'Research Scope and Methodology',
   ]);
@@ -59,8 +59,9 @@ test('README establishes background before the problem statement and links the N
   assert.equal(accounts.split('comments/1m5ro9v/').length - 1, 1);
   assert.ok(accounts.includes('comments/1pvy3d7/'));
   assert.doesNotMatch(accounts, /^\*\*REAL PLAYER ABUSE:\*\*/m);
-  for (const section of ['Google AI citations', 'Search Rankings', 'Financial Transparency']) assert.ok(headings.includes(section), section);
-  for (const fact of ['144', '£362.91', 'Project Breakthroughs', 'Recommended background context — MGS2']) assert.ok(visible.includes(fact), fact);
+  for (const section of ['Google AI citations', 'Search Rankings']) assert.ok(headings.includes(section), section);
+  for (const fact of ['144', 'Project Breakthroughs', 'Recommended background context — MGS2']) assert.ok(visible.includes(fact), fact);
+  assert.doesNotMatch(source, /^## Financial Transparency$|^\*\*Financial transparency —/im);
   assert.doesNotMatch(visible, /CTO BREAKTHROUGH|## CTO Breakthroughs/);
   assert.doesNotMatch(visible, /NPO Objective|CPO Review|estimated minimum reading and review time|8\+ hours/i);
   const statement = visible.split('## Personal Statement and Acknowledgements')[1].split('\n## ')[0];
@@ -92,12 +93,17 @@ test('README establishes the original narrative and evidence before the meta-sat
   const sequence = [
     '## UNDERSTANDING THE CONTROVERSY — Background Context',
     '## Problem Statement',
+    '### COMMUNITY PROPAGANDA AND MISINFORMATION — OCTOBER 2020',
+    '### A QUESTION FOR THE READER — INFORMATION INTEGRITY',
+    '## MISOGYNY — THE DISPROPORTIONATE HOSTILITY',
     'Seraphine is so pretty, which inspired me to design a new skin.',
     'MrTalkingTree (u/JoJoOfTheStorm)',
-    '## MISOGYNY — THE DISPROPORTIONATE HOSTILITY',
     'The brackern fuel our city, our future... All I can do is SING THEIR ELEGY.',
-    'MrTalkingTree failed to answer any questions.',
     '### 18 December 2026 — Misinformation amplified, factual corrections ignored',
+    'MrTalkingTree failed to answer any questions.',
+    '### One optional champion',
+    '### The satirical irony of',
+    '## REAL PLAYER ABUSE — FIRST-HAND ACCOUNTS',
     '## Investigation Overview',
     '## THE ORIGINAL PRIMARY SOURCES — 2016 AND 2020',
     '### K/DA — music and alternative universes',
@@ -108,6 +114,9 @@ test('README establishes the original narrative and evidence before the meta-sat
     'Rayla Heide, the narrative writer behind Skarner',
     'She may not be able to save them, but that doesn’t mean she doesn’t care for them',
     'Her hextech crystal had SUNG an ELEGY of what HATRED LEFT UNCHECKED could accomplish.',
+    '## Root Cause Analysis',
+    '| Technical mechanism | Potential consequence |',
+    '## Information Propagation Timeline',
     '### The hypocrisy, tragic meta-irony and meta-satire of #JusticeForSkarner',
     'The ultimate meta-satire:',
     'The cancelled lore now continues in the same universe as',
@@ -121,14 +130,45 @@ test('README establishes the original narrative and evidence before the meta-sat
   assert.doesNotMatch(visible, /NightmareSONG/);
 });
 
-test('the Problem Statement compares the two dated body-horror exhibits side by side', () => {
+test('the merged misogyny section compares the two dated body-horror exhibits side by side', () => {
   const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
-  const problem = source.split('## Problem Statement')[1].split('## MISOGYNY —')[0];
-  const row = problem.split('\n').find(line => line.includes('<img'));
+  const section = source.split('## MISOGYNY —')[1].split('## REAL PLAYER ABUSE —')[0];
+  const row = section.split('\n').find(line => line.includes('<img'));
   assert.ok(row?.includes('2026-12-02-reddit-seraphine-is-so-pretty-which-inspired-me-to-design-a-new-skin.png'));
   assert.ok(row.includes('2026-12-02-instagram-it-that-sings-engagement.jpeg'));
-  assert.match(problem, /content warning: fictional body horror/i);
+  assert.match(section, /content warning: fictional body horror/i);
   for (const [, path] of row.matchAll(/<img src="([^"]+)"/g)) {
     assert.ok(readFileSync(new URL('../' + path, import.meta.url)).length > 0);
+  }
+});
+
+test('README keeps the October evidence and the reader questions in the Problem Statement', () => {
+  const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  const problem = source.split('\n## Problem Statement\n')[1].split('\n## ')[0];
+  assert.deepEqual([...problem.matchAll(/^### (.*)$/gm)].map(match => match[1]), [
+    'COMMUNITY PROPAGANDA AND MISINFORMATION — OCTOBER 2020',
+    'A QUESTION FOR THE READER — INFORMATION INTEGRITY',
+  ]);
+  assert.equal((source.match(/^#{2,3} COMMUNITY PROPAGANDA AND MISINFORMATION/gm) ?? []).length, 1);
+  assert.equal((source.match(/^#{2,3} A QUESTION FOR THE READER/gm) ?? []).length, 1);
+  assert.ok(problem.includes('comments/j9yhuy/') && problem.includes('comments/jdb590/'));
+  const analysis = source.split('\n## Root Cause Analysis\n')[1].split('\n## ')[0];
+  assert.equal((analysis.match(/^### /gm) ?? []).length, 6);
+  const table = '| Technical mechanism | Potential consequence |';
+  assert.equal(source.split(table).length, 2);
+  assert.ok(analysis.includes(table));
+  assert.doesNotMatch(source, /#community-misogyny--documented-evidence/);
+});
+
+test('README formats inline quotes and block quotations in bold', () => {
+  const source = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  for (const line of source.split('\n')) {
+    if (line.startsWith('> ')) assert.match(line, /^> \*\*.+\*\*\s*$/);
+    const text = line.replace(/<[^>]*>|`[^`]+`|\]\([^)]+\)/g, '');
+    for (const match of text.matchAll(/“[^”]+”|"[^"]+"/g)) {
+      const preceding = text.slice(0, match.index);
+      assert.equal((preceding.match(/\*\*/g) ?? []).length % 2, 1, match[0]);
+      assert.ok(!match[0].includes('**') && text.slice(match.index + match[0].length).includes('**'), match[0]);
+    }
   }
 });

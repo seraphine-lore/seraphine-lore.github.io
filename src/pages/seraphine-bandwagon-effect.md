@@ -27,7 +27,7 @@ A false factual claim is not the same thing as a subjective judgement about whet
 
 ## Views as an explicitly acknowledged incentive
 
-In the [14 November 2020 collaboration](/skooch-can-we-talk-about-this-seraphine/), Skooch discusses his coverage at 09:58–10:13 and acknowledges having “MILKED HER FOR EVERY SINGLE VIEW”. The archive records approximately 920,000 views for that video. This is direct evidence of a stated views incentive, not merely a deduction from the popularity of the video.
+In the [14 November 2020 collaboration](/skooch-can-we-talk-about-this-seraphine/), Skooch discusses his coverage at 09:58–10:13 and acknowledges having “MILKED HER FOR EVERY SINGLE VIEW”. The archive records approximately 920,000 views for that video.
 
 The same video includes NickyBoi's lore segment at 01:23–04:02 and repeats the exploitation framing at 08:28–08:48. By then the original developer explanation had been available for 33 days and the revised biography for 16 days. The source comparison above is relevant precisely because the commentary was not produced before the clarifications existed.
 
@@ -48,7 +48,7 @@ Check the claim before repeating it for views. See [Attention Farming](/seraphin
 | Information cascade | Subsequent coverage can rely on earlier commentary instead of independent source examination. | Trace citations and shared premises, rather than counting URLs. |
 | Downstream reproduction | Search and generated answers can reproduce inaccurate secondary accounts. | [Claude corrections](/seraphine-claude/) and [Gemini corrections](/seraphine-gemini/) |
 
-These mechanisms explain how an inaccurate account can acquire the appearance of consensus. They are analytical concepts, not diagnoses of individual creators or viewers. A claim's independence must be demonstrated by its sources, not assumed because it appears on another channel.
+When several channels cite the same account, a single error can look like a consensus. Follow their citations back to the original source.
 
 ## The attention disparity in numbers
 
@@ -63,7 +63,7 @@ These mechanisms explain how an inaccurate account can acquire the appearance of
 
 Sources: [audience comparison](/seraphine-vs-2xko/), [October discussion capture](/OSINT/seo/2026-12-04-october-discussion-engagement.md), [October commentary capture](/OSINT/seo/2026-12-05-x-reporting-and-engagement.md), [correction capture](/OSINT/seo/2026-12-04-x-correction-boost-paused.md).
 
-These are selected samples and distinct posts with different exposure periods. The totals are not unique viewers, revenue estimates or controlled measurements of ranking algorithms. They document the scale of the attention opportunity and the recorded disparity in visibility. The explicit views acknowledgement above is stronger evidence of a stated incentive than the counts alone.
+The figures show how widely the posts circulated. Skooch explained in his own words why he kept covering Seraphine.
 
 ## Consequences and correction
 

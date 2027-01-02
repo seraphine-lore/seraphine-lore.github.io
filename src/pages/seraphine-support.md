@@ -130,7 +130,7 @@ W can activate its delayed healing if Seraphine is already shielded. Do not wast
 
 Recall with your lane partner when possible. Once the support quest provides wards, use Oracle Lens as appropriate and establish safe vision before major objectives. Enter unlit river or jungle paths with a teammate rather than alone.
 
-Your job is to make the next fight playable. A ward is not worth a death immediately before a dragon or Baron. Preserve your ultimate if the next objective requires it and the current opponent cannot be caught safely.
+Avoid risking a death for a ward just before dragon or Baron. If you can’t catch the opponent safely and you need your ultimate for the next objective, save it.
 
 ### Best allies and difficult opponents
 

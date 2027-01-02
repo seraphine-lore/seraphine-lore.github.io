@@ -6,7 +6,7 @@ const sources = ids ? provenance.filter(source => ids.includes(source.id)) : pro
 ---
 <section class="research-section provenance" id="primary-source-provenance">
   <h2>Primary-source provenance</h2>
-  <p>Original publishers, authors, historical versions and the evidence each source establishes. <a href="/primary-source-archive/">Historical primary-source archive</a>.</p>
+  <p>Authors, publishers, historical versions and what each source confirms. <a href="/primary-source-archive/">Historical primary-source archive</a>.</p>
   <div class="source-grid">
     {sources.map(source => (
       <article class="source-card" id={'source-' + source.id}>

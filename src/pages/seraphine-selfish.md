@@ -28,7 +28,7 @@ Riot explicitly addresses the moral distinction at the centre of this controvers
 | Does she possess the means to rescue the trapped souls? | Riot's October developer explanation expressly addresses the limits of her ability to save them. |
 | Is public recognition inherently selfish? | No. Recognition and concern for other people can coexist. The biography and developer article provide evidence of her social motivations. |
 
-Seraphine's platform exists within the historical Hextech system. That ethical conflict does not establish that she lacks empathy. Riot's original explanation establishes the opposite: her connection with a Brackern crystal and her concern for the souls around her.
+Seraphine’s platform uses Hextech. Riot also describes her connection with a Brackern crystal and her concern for the trapped souls.
 
 **Confusing the limitations of the writing with the motivations of the character is a category error.**
 
@@ -52,7 +52,7 @@ The same distinction between individual performance and collective benefit also 
 
 The categorical claim that Seraphine is fundamentally selfish contradicts Riot's original documented characterisation. Riot establishes her empathy, concern for others and the limits of her power to intervene. The FALSE NARRATIVE cannot erase that official evidence.
 
-A criticism that ignores the very evidence of motivation it purports to assess is incomplete. **Read the source, not merely the adjective.**
+**Read the source, not merely the adjective.**
 
 Related questions: [Is Seraphine a narcissist?](/seraphine-narcissist/) · [Is Seraphine a sociopath?](/seraphine-sociopath/) · [Is Seraphine a psychopath?](/seraphine-psychopath/) · [Why is Seraphine controversial?](/seraphine-controversy/).
 

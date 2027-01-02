@@ -1,5 +1,15 @@
 # Changelog
 
+## 2027-01-02 (UTC) — [v2.1.0](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v2.1.0) — Seraphine lore, misinformation and community MISOGYNY
+
+- Connect Skarner’s 2016 [DreamSONG](https://seraphine-lore.github.io/skarner-dreamsong/) with the Brackern crystal’s warning and Seraphine’s ELEGY FOUR YEARS later.
+- Move the 12 and 18 October 2020 Reddit discussions and the questions about Wikipedia and AI into the [Problem Statement](README.md#problem-statement).
+- Trace the 2021 artwork to the 2026 custom skin. Keep the screenshots, the 544-like [FirstRespawn comment](https://seraphine-lore.github.io/firstrespawn-what-if-you-were-born-as-seraphine/) and the Seraphine versus 2XKO comparison together before the first-hand player accounts.
+- Expand [Root Cause Analysis](README.md#root-cause-analysis) into six subsections, including the seven ways misinformation can surface in search results and AI answers.
+- Record the [DeicideAres Community Note request and original correction](https://seraphine-lore.github.io/seraphine-deicideares/#x-community-note-request) separately from the promoted post.
+
+[Full v2.1.0 release notes](docs/releases/RELEASE-v2.1.0.md)
+
 ## 2026-12-31 (UTC) — [v2.0.0](https://github.com/seraphine-lore/seraphine-lore.github.io/releases/tag/v2.0.0) — Official Release
 
 - Move Project Breakthroughs below Investigation Overview, put the README contents in reading order and consolidate duplicate player abuse and Skarner links.

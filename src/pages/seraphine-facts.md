@@ -11,7 +11,7 @@ New to the character? Start with the [Seraphine character guide](/seraphine/) fo
 
 Seraphine, the Starry-Eyed Songstress, is a musical champion in League of Legends. Her official profile identifies Piltover as her birthplace and Zaun as her parents' place of origin. Her unusual perception of other people's emotions is expressed through music; her performances seek to connect the two cities. She joined the playable roster on 29 October 2020 in patch 10.22.
 
-This facts register is a starting point for readers who want to understand the character rather than begin with the controversy. Each entry identifies the relevant setting, source or existing detailed article. Historical Runeterra material is labelled as such, rather than silently presented as the latest continuity.
+Each entry links to its source or a detailed article and identifies the setting. Historical Runeterra lore is labelled separately.
 
 Sources: [Riot's champion profile](https://www.leagueoflegends.com/en-us/champions/seraphine/) and [patch 10.22](https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-22-notes/).
 

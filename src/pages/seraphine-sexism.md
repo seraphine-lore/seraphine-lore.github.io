@@ -9,7 +9,7 @@ description: "An evidence-led analysis of sexism surrounding Seraphine in League
 
 Some of it demonstrably is. The archived discussions include sexualised insults, contempt for femininity and accounts of players being judged by gender rather than performance. The evidence dates back to the original October 2020 controversy, before Seraphine was even playable.
 
-This does not make every negative opinion about the champion sexist. Criticism of Riot's marketing, the ultimate skin, balance, ability design or narrative execution deserves to be considered on its own merits. The problem is replacing such criticism with stereotypes about women and then treating the stereotype as an argument.
+Players can criticise Riot’s marketing, the ultimate skin, balance, ability design or writing. Stereotypes about women tell us nothing about any of those choices.
 
 **Pink hair is not a moral failing. Femininity is not a gameplay defect. Neither tells you whether a human being is capable of playing League of Legends.**
 
@@ -50,9 +50,9 @@ What players experienced
 | 26 December 2025 | [A player describes exclusionary comments](https://www.reddit.com/r/SeraphineMains/comments/1pvy3d7/) about women playing games or being confined to support, alongside sexuality-related abuse. | Policing gender, role and participation. |
 | Approx. 30 November 2026 | An archived post uses a sexualised insult in the context of a meme about Seraphine. [Exhibit register](/OSINT/misogyny-player-abuse/misogyny-manifest.json). | Recurrence of gendered character-directed hostility; distinct from an in-game incident. |
 
-The July 2025 account is particularly instructive. The writer identifies himself as male. Sexist stereotypes can be used to degrade anyone associated with a feminine character, regardless of the person's actual gender. That is not evidence that all players experience the same treatment; it is evidence that the stereotype is being applied independently of the person's demonstrated skill or stated identity.
+The July 2025 account came from a man. Other players used sexist stereotypes against him simply because he chose a feminine champion.
 
-The December account exposes a further contradiction. Whether a champion is suitable for mid, APC or support is a gameplay question. A claim that women should only play a particular role is a discriminatory restriction on participation, not an analysis of wave management, team composition or balance.
+Whether Seraphine works best in mid, APC or support depends on wave management, team composition and balance. In December 2025, a player described comments suggesting women should only play support.
 
 **A champion portrait does not tell you the gender, sexuality, intelligence or skill of the person behind the keyboard.**
 
@@ -66,7 +66,7 @@ The December account exposes a further contradiction. Whether a champion is suit
 | Champion balance or role viability | Declaring a role unsuitable for someone because of their gender. |
 | An individual player's decisions | Attacking their actual or assumed gender rather than discussing their play. |
 
-The [double standards article](/seraphine-double-standards/) compares documented fictional conduct across champions. Such comparisons can expose inconsistent reasoning. They cannot establish gender as the cause of every inconsistency without a controlled comparison. Similarly, the [hate train chronology](/seraphine-hate-train/) records amplification, but popularity alone does not measure sexism.
+The [double standards article](/seraphine-double-standards/) compares the judgements made about different champions. The [hate train chronology](/seraphine-hate-train/) tracks the spread of those claims. The gendered insults are direct evidence of sexism.
 
 ## 5. Independent research: this is a player-welfare issue
 
@@ -76,11 +76,11 @@ Three studies examined similar behaviour. The abstracts were checked on 12 Decem
 - **Hong Nhung Nguyenová (2026):** [Harassment of women in the League of Legends community](https://www.muni.cz/en/research/publications/2557158). This conference abstract reports ten interviews, identifies the e-girl stereotype and discusses verbal abuse, interference with gameplay and withdrawal from participation.
 - **Yiyao Zhou and Zoë D Peterson (2025; online publication 7 May 2024):** [Women's Experiences of Sexual Harassment in Online Gaming](https://pubmed.ncbi.nlm.nih.gov/38712842/). Among 182 North American women surveyed, 56.6% reported experiencing sexual harassment and 45.6% reported witnessing it.
 
-These studies concern their respective samples and are not estimates of Seraphine-specific harassment. Their importance is that the mechanisms in the project's archive — stereotyping, exclusion, interference and reduced participation — also appear in independent research. The third study concerns sexual harassment specifically, a narrower subject than all forms of sexist conduct.
+Independent researchers also documented stereotyping, exclusion, interference and withdrawal from play. The third study focused specifically on sexual harassment. None measured harassment rates among Seraphine players.
 
 ## 6. MINORS, accessibility and responsibility
 
-Younger participants should be able to enjoy a game without being subjected to discriminatory language or pressured into particular roles. The age of a fictional character is distinct from the age of a real player; the collected accounts do not identify the ages of individual writers. This is a general safeguarding concern, not an assertion that any particular incident involved a child.
+Younger players should be free to choose their role without facing discriminatory language or pressure from teammates.
 
 Clear reporting processes and moderation feedback can help players participate without having to conceal their identities or abandon the champions they enjoy. The [accessibility article](/seraphine-accessibility/) addresses practical communication and navigation requirements. Riot's [Community Pact](https://www.riotgames.com/en/community-pact) sets out expectations of cooperation, fair play and respect.
 
@@ -90,7 +90,7 @@ For a separate examination of the character’s LGBT representation, song choice
 
 ## Conclusion
 
-The archive establishes recurring examples of gendered hostility across the investigation period, including objections from the very beginning and accounts of discriminatory treatment of real players. Independent research gives further reasons to take these experiences seriously. The record does not establish a population-wide prevalence or a single explanation for every negative reaction to Seraphine.
+Players challenged gendered hostility before Seraphine’s release and later described discrimination in their own matches. The accounts document recurring abuse without measuring its frequency across the whole player base or explaining every negative reaction.
 
 **Dislike a champion if you wish. But a woman's right to participate in a game is not a balance debate, and a player's choice of champion is not permission to abuse them.**
 

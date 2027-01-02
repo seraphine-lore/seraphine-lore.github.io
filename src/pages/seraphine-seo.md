@@ -88,7 +88,7 @@ The 3 December record documents a Google Search Console notification validating 
 
 ## Social engagement is a separate measurement
 
-The December archive includes link-sharing discussions, displayed engagement counts, promotion status and acknowledgements of platform reports. These describe specific captured events. Engagement counts relate to different posts and exposure periods; they are not interchangeable with search impressions, indexing or historical accuracy. An acknowledgement confirms receipt of a report, rather than its final disposition.
+The December archive records where people shared the links, how much engagement each post attracted and whether promotion was active. The report receipts confirm when the platform received the reports.
 
 ## 6 December 2026 — corrective visibility
 
@@ -99,7 +99,7 @@ The search capture was recorded at **12:41**, as displayed on the device, for th
 
 > Seraphine did not kill Skarner or his species
 
-The screenshot binary is retained separately and is not included in the published evidence record.
+The archive retains the screenshot separately from the public record.
 
 [Read the dated capture record](/OSINT/seo/2026-12-06-google-search-correction.md).
 

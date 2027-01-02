@@ -7,13 +7,13 @@ description: "No. Riot's original 2020 lore portrays Seraphine as empathetic and
 
 ## No — the original characterisation is not that of a malicious person
 
-Riot's October 2020 narrative presents Seraphine as a musician whose ability to perceive emotions informs her desire to connect with others. The ethical controversy surrounding Hextech is real within the historical fictional setting, but it does not turn every user of that technology into a deliberately malicious character.
+In Riot’s original October 2020 lore, Seraphine could HEAR other people’s emotions as music. In Piltover, she discovered that she could also HEAR the Brackern trapped in Hextech crystals.
 
 **An uncomfortable moral question is not a licence to invent an answer.**
 
 ## What did Riot actually intend?
 
-[Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), dated 12 October 2020, explains her empathetic characterisation and her relationship with a Brackern crystal. The developers distinguish her inability to rescue the trapped consciousnesses from a lack of concern. That distinction was available before her playable release.
+[Champion Insights: Seraphine](https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/), dated 12 October 2020, explained before her release that Seraphine cared about the Brackern even though she could not rescue them.
 
 The [original lore archive](/seraphine-original-lore/) and [Champion Insights analysis](/seraphine-champion-insights/) preserve the context. The [six biography revisions](/seraphine-lore-changes/) also document her elegy and continuing wish to listen to the crystal.
 
@@ -21,11 +21,11 @@ The [original lore archive](/seraphine-original-lore/) and [Champion Insights an
 
 | Question | Historical evidence | Assessment |
 | --- | --- | --- |
-| Did she attack Skarner's people? | The 2016 biography identifies human crystal thieves. | The killing accusation misattributes responsibility. |
+| Did she attack Skarner's people? | The 2016 biography identifies human crystal thieves. | The attacks predated Seraphine’s birth. |
 | Does she benefit from Hextech? | Her original stage uses the technology. | A legitimate ethical issue, not proof of malice. |
 | Can she hear the trapped consciousness? | Champion Insights describes her ability to hear the Brackern in crystals. | Awareness alone does not establish malicious intent. |
-| Could she rescue them? | The developer explanation addresses the limits of her ability to save them. | Inability and unwillingness are different propositions. |
-| Does she express concern? | Her biography and developer commentary describe listening, empathy and an elegy. | Contrary evidence to a categorical claim of cruelty. |
+| Could she rescue them? | Riot said she could not save them. | She still cared about their suffering. |
+| Does she express concern? | Her biography and developer commentary describe listening, empathy and an elegy. | She SANG THEIR ELEGY. |
 
 Read the detailed [Skarner family fact-check](/seraphine-killed-skarners-family/), [Brackern souls analysis](/seraphine-brackern-souls/) and [hearing the Brackern](/seraphine-hears-the-brackern/).
 

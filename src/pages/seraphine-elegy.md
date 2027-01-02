@@ -45,15 +45,15 @@ The [historical audio corrections](/seraphine-audio-trivia/) document the voice-
 
 The colour story [Standing Room Only](/seraphine-standing-room-only/) depicts Seraphine's efforts to understand the crystal and her continuing willingness to listen. The performance brings communities together temporarily. Read together, the biography and story connect concern for suffering with an effort to reduce division through song.
 
-The [official champion theme](/seraphine-champion-theme-song/) supplies further emotional characterisation. It is official music, but the available evidence does not establish that it is the specific Brackern elegy mentioned in her voice-over. Nor should the alternate-universe [Heartsong](/seraphine-heartsong/) skin be treated as an event in the original Brackern continuity.
+Riot published the [official champion theme](/seraphine-champion-theme-song/) separately. No source here identifies it as the Brackern elegy in her voice-over. The [Heartsong](/seraphine-heartsong/) skin belongs to another universe.
 
-**An elegy is an act of remembrance, not a claim that the suffering has already been resolved.**
+**Seraphine’s ELEGY honours the Brackern even as they continue to suffer.**
 
 ## Why the warning about hatred is central
 
 The crystal’s ELEGY warns Seraphine about HATRED LEFT UNCHECKED. That warning also applies to the hostility directed at Seraphine and real players.
 
-Legitimate criticism of writing remains distinct from hostile conduct towards players. See [criticism versus hatred](/seraphine-criticism-vs-hatred/) and the [player harassment register](/seraphine-player-harassment/) for the separate evidence concerning real people.
+See [criticism versus hatred](/seraphine-criticism-vs-hatred/) and the [player harassment register](/seraphine-player-harassment/) for accounts of hostility towards players.
 
 ## Frequently asked questions
 
@@ -67,6 +67,6 @@ The reviewed historical material does not identify a separately released recordi
 
 ### Did the elegy free the Brackern?
 
-The original sources describe musical expression and concern, not a completed physical rescue. The distinction between listening and rescue is central to [Seraphine's original Hextech ethics](/seraphine-brackern-souls/).
+Seraphine could hear the Brackern and sing for them, but she could not free them. That distinction shapes [Seraphine's original Hextech ethics](/seraphine-brackern-souls/).
 
 Related: [Seraphine empathy](/seraphine-empathy/) · [Did Seraphine kill Skarner's family?](/seraphine-killed-skarners-family/) · [Seraphine audio](/seraphine-audio/).

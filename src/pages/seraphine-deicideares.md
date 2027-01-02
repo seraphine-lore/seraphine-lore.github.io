@@ -188,9 +188,9 @@ The [main investigation](/seraphine-lore-misinformation-investigation/) records 
 
 The latter post displayed two replies, one repost and “Boost paused” at 06:45 on 4 December. [Dated correction-post capture and evidence record](/OSINT/seo/2026-12-04-x-correction-boost-paused.md).
 
-The captures were taken on different dates. Rounded counts and ratios are approximate. ‘Not displayed’ means no count was visible.
+‘Not displayed’ means no count was visible.
 
-**ARGUMENTUM AD POPULUM.** Popularity does not establish factual accuracy. The same standard of primary-source verification should apply to commentary regardless of the champion involved or the size of its audience.
+**ARGUMENTUM AD POPULUM.** Which passage from Riot’s original lore supports the claim?
 
 ## The X reply and block
 

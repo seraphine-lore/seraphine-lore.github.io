@@ -8,7 +8,7 @@ description: "Compare Seraphine Champion Spotlight ratings and international rec
 
 Vocal English-language hostility did not represent universal rejection of Seraphine. Her official Champion Spotlight attracted exceptional positive engagement alongside record dislikes.
 
-The [League of Legends Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine) records Seraphine as the third most liked Champion Spotlight behind Sett and Yasuo before YouTube hid public dislike counts in November 2021. The historical ranking is not a current leaderboard.
+Before YouTube hid public dislike counts in November 2021, Seraphine’s Champion Spotlight ranked third by likes behind Sett and Yasuo, according to the [League of Legends Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine).
 
 ## International engagement
 
@@ -23,7 +23,7 @@ The [League of Legends Wiki](https://wiki.leagueoflegends.com/en-us/Seraphine) r
 
 The [Arena Esports comparison](https://arenaesports.com.br/league-of-legends/lol-video-de-lancamento-de-seraphine-ultrapassa-os-80-mil-dislikes/) records the Brazilian figures alongside 42,000 likes and 80,000 dislikes on the English edition on 6 November 2020. The [official English Spotlight](https://www.youtube.com/watch?v=hiNN2WKkR3Q) displayed 68,000 likes and 3,135,955 views in the December 2026 search observation.
 
-The [VietnamNet comparison](https://vietnamnet.vn/lmht-seraphine-nhan-danh-hieu-vi-tuong-bi-cam-ghet-nhat-lich-su-ig40923.html) and [Chinese commercial coverage](https://news.pedaily.cn/202012/463266.shtml) document different forms of engagement. The observations concern platform audiences, not national opinion polls.
+The [VietnamNet comparison](https://vietnamnet.vn/lmht-seraphine-nhan-danh-hieu-vi-tuong-bi-cam-ghet-nhat-lich-su-ig40923.html) and [Chinese commercial coverage](https://news.pedaily.cn/202012/463266.shtml) describe engagement on specific platforms. Neither surveyed national opinion.
 
 ## Cross-language propagation
 

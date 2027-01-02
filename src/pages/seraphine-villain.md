@@ -37,11 +37,11 @@ The ethical conflict surrounding Hextech does not establish a villainous motive.
 
 ## Consistent comparisons
 
-The [double standards article](/seraphine-double-standards/) compares Seraphine with champions whose histories explicitly describe exploitation or deliberate cruelty. The purpose is to compare narrative evidence, not to condemn players who enjoy morally complicated characters. The same standard should apply to every champion: identify the conduct, establish its context, and distinguish the character's motivations from the audience's reaction.
+The [double standards article](/seraphine-double-standards/) compares Seraphine’s actions and motives with those of champions whose biographies describe exploitation or deliberate cruelty. The choice to play a champion says nothing about a player’s approval of those acts.
 
 ## Why the label spread
 
-The [character assassination analysis](/seraphine-character-assassination/) and [hate train chronology](/seraphine-hate-train/) examine how selective coverage and repeated interpretations shaped discussion. The [influencer evidence matrix](/seraphine-sociopath/) identifies specific omissions of the original developer explanation. Those omissions weaken categorical assessments of her character; they do not independently establish each commentator's private motives.
+The [character assassination analysis](/seraphine-character-assassination/) and [hate train chronology](/seraphine-hate-train/) trace how selective coverage shaped discussion. The [influencer evidence matrix](/seraphine-sociopath/) shows which parts of Riot’s explanation each commentator omitted. Those gaps weaken their verdicts on Seraphine’s character but leave their private motives unclear.
 
 ## Related questions
 
@@ -50,7 +50,7 @@ The [character assassination analysis](/seraphine-character-assassination/) and 
 - [Is Seraphine a narcissist?](/seraphine-narcissist/)
 - [Is Seraphine a psychopath?](/seraphine-psychopath/)
 
-The original narrative supports an empathetic musician in a morally complicated setting, rather than a character written as a villain. Criticism of Riot's execution remains compatible with that conclusion. Later changes to the Brackern and Hextech continuity should be assessed separately from the October 2020 material.
+Riot wrote Seraphine as an empathetic musician caught in the ethical conflict over Hextech. Readers can question how well Riot told that story. Later changes to the Brackern and Hextech belong to a different version of the lore.
 
 For a specific assessment of culpability, see [Is Seraphine innocent?](/seraphine-innocent/).
 

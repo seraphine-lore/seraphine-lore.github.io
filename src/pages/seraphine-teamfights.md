@@ -40,7 +40,7 @@ W healing no longer has the old ally-count multiplier, but a well-positioned cas
 
 ## First three months — 29 October 2020 to 29 January 2021
 
-Cooperative teamfighting is part of the original design, not an accident of subsequent support play. Riot's launch article described Encore extending through any champion and the original W heal benefiting from a nearby group. The November S10 support guide describes aiming R through teammates and following with E/Q. A mid Seraphine in October could therefore bring allied utility without having been designed exclusively as a support.
+Riot designed Seraphine for mid lane with team fights in mind from her October release. At launch, Encore extended through any champion and W healed more when allies gathered nearby. The November S10 support guide recommends aiming R through teammates and following up with E/Q.
 
 From 10.23 onward, Mythic options introduced new ways to specialise in damage or allied utility. In December 10.25 the stronger personal shield improved solo survivability. The January window still used the original group-scaled W; 25.19 eventually removed the per-target ally-count multiplier.
 

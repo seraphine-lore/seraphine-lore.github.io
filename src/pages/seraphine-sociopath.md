@@ -19,7 +19,7 @@ Riot's official [Champion Insights: Seraphine](https://www.leagueoflegends.com/e
 
 Daniel Couts explains that she can hear the Brackern through their crystals, and that her connection with one of them helped her learn to manage her abilities. Riot then makes the distinction which the sociopath comparison fails to accommodate: inability to rescue the trapped souls is not equivalent to indifference towards them.
 
-The same article explains the musical expression of her empathy, her desire to elevate others and the cooperative rationale behind her gameplay. This is not a retrospective excuse written after the disputed biography changes. It is the original development explanation, published on League of Legends' official website.
+Riot explained how Seraphine expresses empathy through music, why she wants to lift others up and how that shaped her cooperative gameplay. Riot published this explanation on the official League of Legends website before revising her biography.
 
 ## 24 October 2020 — using the artwork whilst excluding the explanation
 
@@ -69,11 +69,11 @@ All five commentators left out Riot’s explanation that Seraphine couldn’t sa
 | 6 November 2020 | Skooch recommends NickyBoi at 13:38–14:00, eight days after Riot's biography revisions and clarification. |
 | 14 November 2020 | [Direct Skooch–NickyBoi collaboration](/skooch-can-we-talk-about-this-seraphine/): NickyBoi delivers the lore segment, Skooch repeats the exploitation framing and endorses the analysis. |
 
-The 14 November discussion also records Skooch acknowledging that he had milked the subject for views (09:58–10:13). This establishes his stated incentive for repeated coverage; it does not establish a shared motive for every other commentator.
+On 14 November (09:58–10:13), Skooch acknowledged milking the subject for views. He spoke for himself.
 
 **Popularity is not provenance.** Repeating a claim through several influential channels does not repair its evidential defects. If the evidence contradicting the accusation is left outside the discussion, a million more views will not make the accusation more accurate.
 
-That is why the original developer article matters: it is the primary source that the audience should have been given alongside the criticism, not an inconvenient footnote to be ignored.
+Viewers deserved to hear what Riot wrote about Seraphine alongside the criticism.
 
 ## The argument collapses under basic distinctions
 
@@ -111,7 +111,7 @@ The 29 October revisions and [Standing Room Only](/seraphine-standing-room-only/
 
 In his <a href="https://x.com/NickyBoiYT/status/1478992366577012736" rel="nofollow">6 January 2022 public thread</a>, NickyBoi acknowledged feeling that he had helped encourage the cycle of hatred and asked people to leave her players alone. That acknowledgement matters. It is not an admission that every later instance of harassment was caused by his video, nor a reason to harass him in return.
 
-The public discussion should be held to a basic standard: represent the source fairly, distinguish the fictional character from the company's commercial decisions, and correct errors instead of allowing an unsupported moral label to become accepted lore.
+Correct the factual errors. Judging Riot’s commercial decisions tells us little about Seraphine’s motives.
 
 **FALSE** — as per <a href="https://www.leagueoflegends.com/en-us/news/dev/champion-insights-seraphine/" target="_blank" rel="noopener noreferrer">Champion Insights: Seraphine (Riot Games, 12 October 2020)</a>, deep empathy and concern for the Brackern define Seraphine's original characterisation. The sociopath label is **OBJECTIVELY WRONG** as a description of that narrative. The FALSE NARRATIVE excludes the relevant narrative context of the very official source whose artwork appears in the critique.
 

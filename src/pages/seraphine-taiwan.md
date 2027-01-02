@@ -16,8 +16,6 @@ On the same date, [Taiwanese esports coverage](https://esportstw.com/news/93221/
 
 A [Dcard player account](https://www.dcard.tw/f/lol/p/234960646) describes enjoying Seraphine's pink hair, musical identity and accessible Wild Rift gameplay before encountering negative coverage when researching her online. The writer discusses gendered insults directed at the fictional champion and expresses sympathy.
 
-One player independently enjoyed Seraphine before discovering the online controversy. This is individual testimony, not a Taiwanese approval poll.
-
 See [original lore](/seraphine-original-lore/) and [AI misinformation](/seraphine-ai-misinformation/).
 
 ## International reception research

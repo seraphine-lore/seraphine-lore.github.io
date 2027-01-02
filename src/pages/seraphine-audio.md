@@ -39,7 +39,7 @@ The [Wiki correction record](/seraphine-wiki-corrections/) documents Terrinice�
 
 Everyone else fights for a chance to speak. Seraphine fights to LISTEN.
 
-Other movement dialogue explores the difficulty of understanding herself, the uncertainty of her future, the interplay of joy and sorrow, and inspiration drawn from other people's lives. These themes deserve to be considered alongside the [original Riot characterisation](/seraphine-personality/), rather than reduced to a claim about a pop star seeking attention.
+As Seraphine moves, she reflects on her uncertain future, her own conflicting emotions and the inspiration she finds in other people’s lives. How does the accusation that she only wants attention fit those lines or the [original Riot characterisation](/seraphine-personality/)?
 
 Her musical wit also matters. In her first encounter with Ekko, she plays on his association with time through the language of musical timing. Her encounters with Jhin and Jinx similarly use rhythm and song to express her reactions to their personalities. The joke and the character-specific context are part of the writing.
 
@@ -51,15 +51,15 @@ See the [complete Classic audio set](https://wiki.leagueoflegends.com/en-us/Sera
 
 The archived first-encounter line explicitly offers Skarner a connection with the song of his kin. The other removed line concerns the use of Brackern crystals in the city and Seraphine's elegy for them. The historical wiki records removal of these lines in patch 10.24.
 
-The [original voice-lines investigation](/seraphine-voice-lines/) preserves the historical context, both disputed lines and the developers' clarifications. The two remarks should be examined with the original [DreamSONG narrative](/skarner-dreamsong/), [Brackern advocacy evidence](/seraphine-helped-brackern-skarner/) and [six biography revisions](/seraphine-lore-changes/).
+The [original voice-lines investigation](/seraphine-voice-lines/) quotes both disputed lines and the developers’ clarifications. Compare them with the [DreamSONG narrative](/skarner-dreamsong/), [Brackern advocacy evidence](/seraphine-helped-brackern-skarner/) and [six biography revisions](/seraphine-lore-changes/).
 
-The disputed line's removal is not a reason to erase the historical record. Equally, a historical line is not evidence that it is still present in the current game. Record the version and the trigger before comparing the dialogue with a later portrayal.
+Riot removed the disputed line. Check the game version and the event that triggered it before comparing the original recording with later dialogue.
 
 ## K/DA ALL OUT — the musician's journey
 
-The K/DA audio set depicts a musician at different stages of her career. The three forms provide a useful contrast between creating music, developing confidence and performing as an established artist. Listen for changes in the presentation of ambition, gratitude, artistic experimentation and audience interaction.
+Across the three K/DA forms, Seraphine moves from experimenting with music to performing as an established artist. Listen to how her confidence grows, how she thanks others and how she addresses the audience.
 
-The K/DA universe and the original Piltover/Zaun narrative are distinct settings. A line spoken by the contemporary musician should not automatically be treated as an event in Runeterra history. See [Seraphine and K/DA](/seraphine-kda/) for the separate musical context.
+The contemporary musician in [Seraphine and K/DA](/seraphine-kda/) belongs to a separate universe from the singer in Piltover and Zaun.
 
 ## Battle Dove — courage, kindness and Anima Squad
 
@@ -67,11 +67,11 @@ The K/DA universe and the original Piltover/Zaun narrative are distinct settings
 
 Battle Dove's dialogue combines the character's musical identity with her responsibilities within Anima Squad. Her movement lines reflect hope and solidarity, while her encounters with other squad members reveal humour, admiration and concern. The encounter with Yasuo stresses that he need not face his difficulties alone; the encounter with Riven expresses her friends' desire to have her return.
 
-These exchanges illustrate how a recognisable character trait can be adapted to a different fictional setting. Combat ability and feminine presentation are not opposing qualities. See the [Battle Dove recordings](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio) and the [gender-stereotype analysis](/seraphine-sexism/).
+Battle Dove keeps Seraphine’s femininity and shows her skill in combat. See the [Battle Dove recordings](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio) and the [gender-stereotype analysis](/seraphine-sexism/).
 
 ## Heartsong — separate audio evidence
 
-Heartsong has its own audio tab in the main archive. Use the original recording set when examining individual lines, and distinguish music, sound effects and spoken dialogue.
+The audio archive lists Heartsong’s recordings under a separate tab. Check whether each clip contains speech, music or sound effects.
 
 ## Wild Rift — music in match interactions
 
@@ -140,7 +140,7 @@ The thematic index summarises available dialogue categories and their characteri
 
 See the dedicated [Seraphine audio trivia index](/seraphine-audio-trivia/) for cultural references and Wiki contribution provenance.
 
-Seraphine's dialogue also contains jokes and musical allusions. These deserve their own index because an isolated phrase may be a cultural reference rather than a literal statement of her motives. The [League Wiki audio trivia](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio#Trivia) identifies the following parallels. They are source-attributed identifications, not independently confirmed statements of writer intent.
+A joke or musical reference can sound like a literal statement of intent in isolation. The [League Wiki audio trivia](https://wiki.leagueoflegends.com/en-us/Seraphine/Audio#Trivia) lists the parallels below. The writers’ intentions remain unconfirmed.
 
 | Reference | Audio context / allusion | Meaning |
 | --- | --- | --- |
@@ -161,9 +161,9 @@ These references reinforce the importance of listening in context. A joke, a mus
 
 ## Why voice delivery matters to the investigation
 
-A complete examination of Seraphine's characterisation should consider the speaker, the recipient, the trigger, the continuity and the game version. It should also distinguish the actual voice recording from a fan's transcription or interpretation. A hostile paraphrase of a line is not the line itself. Neither is an alternate-universe skin a substitute for the original biography.
+Listen to the recording before relying on a fan’s transcription or paraphrase. Who is speaking, to whom and in response to what? Check the game version and whether the line belongs to Runeterra or an alternate skin universe.
 
-The audio material complements, rather than replaces, Riot's written sources. The appropriate question is whether a particular claim about Seraphine's motives accounts for the complete relevant evidence, including the passages and recordings that contradict it.
+Compare the recording with Riot’s writing. Which lines contradict the accusation about Seraphine’s motives?
 
 See [Is Seraphine selfish?](/seraphine-selfish/), [Is Seraphine a narcissist?](/seraphine-narcissist/), [Is Seraphine a sociopath?](/seraphine-sociopath/) and [Can Seraphine hear the Brackern?](/seraphine-hears-the-brackern/) for the individual source comparisons.
 

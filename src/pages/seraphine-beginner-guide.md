@@ -47,7 +47,7 @@ The November Mythic shop replaced the October shop two weeks after release. The 
 
 In game one, concentrate on using the correct Echo. In game two, concentrate on not walking into an unwarded area alone. In game three, watch for one safe R extension and one useful defensive W. If you have difficulty processing the amount of information on screen, practise a single skill at a time, use the accessibility options available in your client and choose a low-pressure mode.
 
-You can revisit the [accessibility article](/seraphine-accessibility/) for the broader player-experience context.
+Further reading · [accessibility article](/seraphine-accessibility/)
 
 ## Sources and further reading
 

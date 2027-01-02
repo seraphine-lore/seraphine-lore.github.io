@@ -50,7 +50,7 @@ Riot's [Champion Insights](https://www.leagueoflegends.com/en-us/news/dev/champi
 
 Riot also created a music system connected to the presence of allies. This makes sound part of her cooperative design: the musical performance changes with the people around her.
 
-The voice-over is therefore not restricted to spoken jokes or champion interactions. Its performance and subsequent sound processing contribute to the identity of her abilities. Compare the [abilities guide](/seraphine-abilities/) with the original [developer explanation](/seraphine-champion-insights/).
+The actor’s performance and the way Riot processed her voice also shape how Seraphine’s abilities sound. Compare the [abilities guide](/seraphine-abilities/) with the [developer explanation](/seraphine-champion-insights/).
 
 ## Who sings Seraphine's songs?
 
@@ -65,7 +65,7 @@ The voice-over is therefore not restricted to spoken jokes or champion interacti
 
 The [official champion theme](https://www.youtube.com/watch?v=O11UcwRctAE), released 29 October 2020, also credits Cameron Stone on cello, Paul Cartwright on violin and Riot Music Team for the music and lyrics.
 
-The [official MORE video](https://www.youtube.com/watch?v=3VTkBuxU4yk) is a separate ensemble recording. Lexie Liu performs alongside Madison Beer, SOYEON, MIYEON and Jaira Burns. Being credited on that collaboration does not make Lexie Liu the English dialogue actor.
+In the [official MORE video](https://www.youtube.com/watch?v=3VTkBuxU4yk), Lexie Liu sings alongside Madison Beer, SOYEON, MIYEON and Jaira Burns. Michele Panu voices Seraphine’s English dialogue.
 
 [Full discography and recording credits](/seraphine-songs/) · [K/DA career and skin forms](/seraphine-kda/).
 
@@ -73,7 +73,7 @@ The [official MORE video](https://www.youtube.com/watch?v=3VTkBuxU4yk) is a sepa
 
 Localised game editions have separate voice casts. The [Portuguese cast register](https://wiki.leagueoflegends.com/en-us/Voice_cast_%28League_of_Legends%29/pt) credits Luiza Caspary for the original champion, K/DA forms, Battle Dove and Heartsong.
 
-An English PC casting credit does not automatically establish who voices every Wild Rift or Legends of Runeterra recording. The exact platform, language and cosmetic should be identified before assigning a credit.
+Check the game, language and skin before crediting an actor. Wild Rift and Legends of Runeterra may have different casts from the English PC game.
 
 ## Voice actor or narrative writer?
 

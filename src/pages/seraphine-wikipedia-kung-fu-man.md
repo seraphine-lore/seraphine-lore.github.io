@@ -110,7 +110,7 @@ PC Gamer's contemporary report explicitly states:
 
 > The woman, named Stephanie, was in a brief relationship with a Riot employee in 2019.
 
-This is a concrete distinction in the source already available to the article's editors. Correctly attributing the employment status does not require resolving the merits of the likeness allegation.
+Editors could correct the employment record using the source they already cited, regardless of the outcome of the likeness dispute.
 
 ### International reception — actual figures, not a universal approval poll
 
@@ -119,13 +119,13 @@ This is a concrete distinction in the source already available to the article's 
 | Brazilian Portuguese | 11,000 | 2,800 | 79.7% |
 | English | 42,000 | 80,000 | 34.4% |
 
-Both figures are from the same Arena Esports article dated 6 November 2020. Its reporting is critical overall but explicitly distinguishes the more positive Brazilian engagement. The figures describe ratings on two videos, not all players or residents of either region. Negative and positive engagement are both part of the documented history.
+On 6 November 2020, Arena Esports criticised the launch but recorded a higher share of positive ratings on the Brazilian Portuguese video than on the English one.
 
 ## Genocide commentary and the omitted historical context
 
-The source dispute also concerns the difference between attributed media criticism and fictional canon. [Vice's 15 October 2020 commentary](https://www.vice.com/en/article/league-of-legends-fake-anime-pop-star-is-sad-tweeting-about-genocide/) discussed Seraphine as benefiting from genocide. The original [Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) places historical crystal harvesting and the resulting wealth with Clan Ferros. Riot's original developer article describes Seraphine's concern for the Brackern; her original voice-over refers to their ELEGY.
+[Vice's 15 October 2020 commentary](https://www.vice.com/en/article/league-of-legends-fake-anime-pop-star-is-sad-tweeting-about-genocide/) discussed Seraphine as benefiting from genocide. The original [Camille biography](https://universe.leagueoflegends.com/en_US/story/champion/camille/) places historical crystal harvesting and the resulting wealth with Clan Ferros. Riot's original developer article describes Seraphine's concern for the Brackern; her original voice-over refers to their ELEGY.
 
-A source's reputation does not transform its moral interpretation into an established event in the fictional canon. Criticism of her participation in Piltover's hextech economy is different from asserting that she killed the Brackern. [Full source-filter comparison](/seraphine-wikipedia-source-filtering-and-editorial-bias/) · [Clan Ferros historical evidence](/clan-ferros-genocide/).
+Benefiting from Piltover’s Hextech economy and killing the Brackern are two different accusations. [Full source-filter comparison](/seraphine-wikipedia-source-filtering-and-editorial-bias/) · [Clan Ferros historical evidence](/clan-ferros-genocide/).
 
 ## 20–21 December — the published request for an explanation
 

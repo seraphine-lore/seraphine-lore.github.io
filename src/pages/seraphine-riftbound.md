@@ -11,7 +11,7 @@ description: "Explore Seraphine in Riot Games' Riftbound trading card game: the 
 
 Seraphine joins Riot Games' trading card game, Riftbound, as a playable Legend in its fifth set, **Radiance**, released on 23 October 2026. Riot features Seraphine and Ekko on the set's booster display and pairs Seraphine with Evelynn in its Showdown Decks product.
 
-Radiance celebrates performance and mastery, making Seraphine's musical identity particularly appropriate for the set. This is a welcome opportunity to appreciate the character through another game rather than reducing her identity to the controversy of October 2020.
+Radiance celebrates performance and mastery, a natural fit for Seraphine’s music. The set gives players a welcome chance to explore her character beyond the October 2020 controversy.
 
 Sources: [Riot — Products and Sets into 2027](https://playriftbound.com/en-us/news/announcements/products-and-sets-into-2027/) and [The Radiance Overview, updated 16 October 2026](https://playriftbound.com/en-us/news/announcements/the-radiance-overview/).
 
@@ -30,11 +30,11 @@ See the [official Riftbound card gallery](https://playriftbound.com/en-us/card-g
 
 ## Starry-Eyed Songstress — a performance built together
 
-The Legend allows the player to exhaust the Legend and three friendly units as an additional spell cost to reduce the spell's energy cost by two. This creates a meaningful choice: use available units to support a spell or retain them for other plays.
+To reduce a spell’s energy cost by two, exhaust the Legend and three friendly units as an additional cost. Weigh that saving against what those units could do later in the turn.
 
 **Seraphine, Inspiring** reinforces coordinated play by rewarding the simultaneous exhaustion of at least three friendly units with an optional draw, limited to once per turn. Her Disarm ability also reduces an opposing unit's Might when she attacks.
 
-**Seraphine, Not Alone** rewards an established group of allies. She produces 1-Might Recruit tokens when played or exhausted, and other exhausted units increase her own Might. Those mechanics suggest a performer whose strength grows through participation, rather than a character defined by isolation.
+**Seraphine, Not Alone** produces 1-Might Recruit tokens when played or exhausted. Other exhausted units increase her Might, so she grows stronger as more allies take part.
 
 **Encore** offers four different kinds of support and interaction, from recruiting allies to card selection. Riot's [Radiance Pre-Rift guidance](https://playriftbound.com/en-us/news/announcements/preparing-for-the-radiance-pre-rift/) clarifies that the two selected options must differ.
 
@@ -42,13 +42,11 @@ The Legend allows the player to exhaust the Legend and three friendly units as a
 
 Riot's [original Champion Insights: Seraphine, published 12 October 2020](https://www.leagueoflegends.com/en-au/news/dev/champion-insights-seraphine/) places empathy, music and connection at the centre of her design. Her [official champion profile](https://www.leagueoflegends.com/en-us/champions/seraphine/) describes her use of music to bring people together across Piltover and Zaun.
 
-The Riftbound design is thematically consistent with those ideas: cooperation, inspiration, a growing audience and abilities that benefit from allies acting together. The comparison concerns character design; trading-card mechanics cannot independently settle disputed historical lore.
-
-The **Starry-Eyed Songstress** has a mechanical identity that rewards coordination and makes the collective performance matter.
+Riftbound connects cooperation, inspiration and a growing audience through the way allies play together. The cards reflect those themes without settling disputes about the original lore.
 
 ## Showdown Deck — Seraphine versus Evelynn
 
-The official Radiance product includes a preconstructed Seraphine deck with her Legend, both champion-unit options, Encore, Mind and Order runes, battlefields and tokens. It offers an accessible starting point for learning her mechanics. The [Seraphine Riftbound Deck guide](/seraphine-riftbound-deck/) covers the full list, gameplay decisions and possible upgrades; this overview does not assert a competitive tier or recommend an untested tournament list.
+The preconstructed Radiance deck includes Seraphine’s Legend, both champion-unit options, Encore, Mind and Order runes, battlefields and tokens. The [Seraphine Riftbound Deck guide](/seraphine-riftbound-deck/) covers the full decklist, how to play it and possible upgrades.
 
 ## Sources and further reading
 

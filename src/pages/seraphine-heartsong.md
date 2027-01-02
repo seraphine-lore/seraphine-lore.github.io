@@ -9,15 +9,15 @@ description: "Explore Heartsong Seraphine's 2026 release, Hearts' Chorus univers
 
 Heartsong Seraphine is a Legendary League of Legends skin released on 26 August 2026. Riot announced its availability in [Patch 26.17](https://www.leagueoflegends.com/en-gb/news/game-updates/league-of-legends-patch-26-17-notes/). The [League Wiki cosmetics record](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics) lists six chromas; the [champion record](https://wiki.leagueoflegends.com/en-us/Seraphine) records the 1,820 RP price.
 
-The skin belongs to the [Hearts' Chorus universe](https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus), a distinct fictional setting. Its story is not a new chapter of the original Piltover and Zaun biography. Rather, it offers another official expression of the character's enduring themes: music, compassion and connection.
+The skin belongs to the [Hearts' Chorus universe](https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus), a setting separate from Piltover and Zaun. Both versions of Seraphine use music to connect with others.
 
 ## Kindness and hope are choices
 
 The skin's biography opens with a contrast: **“When the world was cruel, Seraphine was kind. When her heart grew heavy, she chose to hope.”** ([Hearts' Chorus lore](https://wiki.leagueoflegends.com/en-us/Universe:Hearts%27_Chorus).)
 
-The important feature of this description is not that Seraphine never encounters hardship. It is that her response to hardship defines her. The magical heart gem gives visible form to the strength she derives from compassion. Her musical performances express a desire for a gentler world, rather than a desire to dominate the audience.
+Seraphine responds to hardship with compassion. The magical heart gem gives visible form to the strength she draws from it. She performs because she wants a gentler world, with no desire to dominate her audience.
 
-Kindness is not the absence of conflict, and hope is not the absence of pain. A character can acknowledge suffering while choosing a constructive response to it. This is also why a purely superficial reading of Seraphine's cheerful presentation misses so much of what the writing is trying to communicate.
+Her cheerful appearance can obscure how much that hope costs her.
 
 ## How Heartsong relates to the original character
 
@@ -29,7 +29,7 @@ Kindness is not the absence of conflict, and hope is not the absence of pain. A 
 | Hope | [Standing Room Only](/seraphine-standing-room-only/) and reciprocal encouragement. | Music becomes a means of imagining and encouraging change. |
 | Musical identity | The [official champion theme](/seraphine-champion-theme-song/) and her performances. | The magical setting makes the symbolism of music and connection visible. |
 
-These are thematic parallels across distinct fictional continuities. The 2026 skin does not retrospectively alter the original 2020 Brackern narrative. That narrative must be read through the contemporary sources, including [DreamSONG and the elegy](/seraphine-helped-brackern-skarner/) and the [historical biography revisions](/seraphine-lore-changes/).
+For the original Brackern story, see [DreamSONG and the elegy](/seraphine-helped-brackern-skarner/) and the [historical biography revisions](/seraphine-lore-changes/).
 
 See the [complete Seraphine skins catalogue](/seraphine-skins/) for release dates, tiers and the distinction between PC and Wild Rift.
 
@@ -57,7 +57,7 @@ Heartsong returns to the musical themes of hope and connection found in earlier 
 
 ### Is Heartsong Seraphine canon?
 
-It is an official skin narrative within the Hearts' Chorus setting, distinct from the original Runeterra storyline. It is relevant as comparative characterisation, not as evidence of new events in the original Hextech continuity.
+Heartsong Seraphine belongs to Riot’s Hearts’ Chorus universe. Its events take place outside the original Runeterra storyline.
 
 ### What does Heartsong Seraphine represent?
 

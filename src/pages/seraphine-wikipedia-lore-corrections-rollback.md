@@ -49,7 +49,7 @@ The meta-satire is that after SIX YEARS of misinformation, the Wikipedia revisio
 
 The rollback interrupted the opportunity for search engines to recrawl and index the expanded, source-corrected article. Nineteen calendar days later, the 20 December capture still displays the old voice attribution and employment wording. The restored article can therefore continue to supply inaccurate or incomplete information to search results, derivative articles and [AI retrieval systems](/seraphine-ai-misinformation/).
 
-This is a lost opportunity for the corrected information to propagate, not a measured estimate of lost rankings or traffic. The [Dark Arts of SEO](/seraphine-seo/) investigation explains the source-provenance mechanism. The rollback itself has become part of the ongoing meta-satire: SIX YEARS of errors, followed by the restoration of factual errors when corrective sources were finally supplied.
+The [Dark Arts of SEO](/seraphine-seo/) investigation explains how the restored wording can reach search results. The rollback itself has become part of the ongoing meta-satire: SIX YEARS of errors, followed by the restoration of factual errors when corrective sources were finally supplied.
 
 **FACTUAL ACCURACY ABOVE EDITORIAL CONVENIENCE. TRUTH >>>>>> ENGAGEMENT.**
 

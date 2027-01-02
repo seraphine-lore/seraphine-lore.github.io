@@ -7,7 +7,7 @@ description: "Why bullying Seraphine players is not legitimate champion criticis
 
 ## Why are Seraphine players bullied?
 
-A champion is a fictional character. The person selecting that champion is not. Criticism of a character's biography, marketing, appearance or balance does not justify making a real player the subject of repeated humiliation or exclusion.
+Criticism of Seraphine’s biography, marketing, appearance or balance never justifies humiliating or excluding someone for choosing her.
 
 How does repeated abuse change the way people play? The [player harassment register](/seraphine-player-harassment/) records accounts from launch onwards. The [player abuse investigation](/seraphine-player-abuse/) compares those accounts with Riot’s interventions and independent research.
 
@@ -15,7 +15,7 @@ How does repeated abuse change the way people play? The [player harassment regis
 
 ## 1. Bullying is about conduct, not champion preference
 
-A disagreement becomes a welfare concern when the response targets the person rather than the gameplay decision. Repetition, unequal social power and the participation of multiple teammates can make hostile encounters particularly difficult to escape. A single abusive incident is also worth addressing even if the available evidence does not establish a repeated bullying pattern.
+Repeated attacks can be hard to escape when several teammates join in or one player has more influence over the group. A single incident of abuse also warrants attention.
 
 | Situation | Constructive response | Conduct that warrants concern |
 | --- | --- | --- |
@@ -25,11 +25,11 @@ A disagreement becomes a welfare concern when the response targets the person ra
 | Criticism of Seraphine's lore | Compare the writing with original sources | Treating a player as responsible for fictional events |
 | Disagreement within a fanbase | Respect different builds, opinions and preferences | Mocking or ostracising members who do not conform |
 
-These are distinctions between types of conduct, not a finding that every example occurred in every archived match. A lost match is not proof of sabotage, and an isolated disagreement is not proof of bullying.
+A lost match alone cannot prove sabotage. An isolated disagreement alone cannot prove bullying.
 
 ## 2. Documented participation costs
 
-The following examples are drawn from the existing [supplemental source register](/OSINT/misogyny-player-abuse/2026-12-12-source-register.json). They are public player accounts; the project has not obtained the underlying match logs.
+The [supplemental source register](/OSINT/misogyny-player-abuse/2026-12-12-source-register.json) records players’ own accounts. The investigation has no underlying match logs.
 
 | Publication date | Experience described | Participation cost |
 | --- | --- | --- |
@@ -43,9 +43,9 @@ The launch-day account is particularly instructive: hostility can begin before a
 
 ## 3. Group behaviour and the responsibility of bystanders
 
-A teammate need not share an insult to help normalise it. Laughing along, adding an unrelated complaint to an existing pile-on or refusing to cooperate with a player because others dislike the champion can reinforce the social pressure. Equally, a bystander may have missed the exchange, muted chat or chosen silence to avoid escalation. Silence alone does not establish approval.
+Laughing along, piling on with an unrelated complaint or refusing to cooperate can encourage further abuse. A silent teammate may have missed the exchange, muted chat or wanted to avoid making things worse.
 
-In a team game, the useful intervention is often the simplest: keep communication relevant to the match, refuse to join personal attacks and support the targeted person's ability to continue playing. Nobody is obliged to enter a confrontation with abusive strangers. Official reporting and moderation are preferable to retaliatory insults or a public naming campaign.
+Keep chat focused on the match and help the targeted player continue playing. Nobody has to confront abusive strangers. Report the behaviour through the game’s tools and avoid retaliatory insults or public naming campaigns.
 
 | Role | Practical response |
 | --- | --- |
@@ -65,25 +65,25 @@ The [accessibility article](/seraphine-accessibility/) describes practical impro
 
 ## 5. MINORS and community safeguarding
 
-Younger participants should be able to enjoy ordinary multiplayer games without being singled out for a character preference. Age is not established for the individuals in the archived player accounts, and the fictional character's age cannot establish a real fan's age.
+Younger players should be free to choose a champion without being singled out.
 
-Appropriate content warnings, accessible moderation, privacy-preserving evidence handling and trusted-adult support where needed are practical measures. Public criticism of harmful conduct should not republish identifying details about affected children or recruit others to confront alleged offenders.
+Warn readers about graphic material, make moderation accessible and help younger players reach a trusted adult when needed. Protect children’s identities and never recruit others to confront someone accused of abuse.
 
 ## 6. Platform accountability and prevention
 
 Players described teammates banning the champion they’d selected. Riot tested a change in [Patch 25.20](https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-20-notes/) & expanded it in [Patch 25.24](https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-24-notes/). The change addressed that specific form of disruption. The accounts rarely reveal why each teammate banned a champion.
 
-The [Riot Community Pact](https://www.riotgames.com/en/community-pact) sets out expectations for fair and respectful participation. A useful next step for platform accountability is to evaluate whether interventions reduce repeat exposure and whether players can report disruptive behaviour without disproportionate effort. Those outcomes have not been measured by this project.
+The [Riot Community Pact](https://www.riotgames.com/en/community-pact) sets out expectations for fair and respectful participation. How easily can players report abuse, and how often do they face it again after Riot intervenes?
 
 ## 7. Frequently asked questions
 
 ### Is disliking Seraphine bullying?
 
-No. People can dislike the champion, her writing or her abilities. Bullying concerns harmful conduct towards people, not a requirement to like a fictional character.
+No. Disliking Seraphine, her writing or her abilities gives nobody a reason to bully her players.
 
 ### Is bullying Seraphine players just a meme?
 
-Calling an insult a meme does not change the behaviour described in the public player accounts. Context and conduct matter. Humour can exist without making a fellow player's participation conditional on tolerating humiliation.
+Calling an insult a meme does nothing to excuse the treatment players describe. Nobody should have to tolerate humiliation to take part.
 
 ### How can you report bullying in League of Legends?
 

@@ -11,7 +11,7 @@ Riot's original Seraphine is a young musician who struggles with overwhelming pe
 
 **Criticise the writing that exists. Do not replace it with writing that does not exist and then congratulate yourself for criticising it.**
 
-Here, character assassination refers to the distortion of a fictional character's established personality through selective presentation. Individual criticism alone does not establish coordination.
+Selective quotations can distort a character’s personality even when critics act independently.
 
 ## The evidence was available before the accusations
 
@@ -19,7 +19,7 @@ Riot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en
 
 The original biography followed, and Riot subsequently clarified her knowledge of the Brackern and revised the biography on 29 October. Read the [original lore](/seraphine-original-lore/), [Champion Insights analysis](/seraphine-champion-insights/) and [all six biography revisions](/seraphine-lore-changes/) together.
 
-A legitimate review can argue that Riot failed to convey those intentions effectively. The contradiction between intention and execution is itself worth examining. It is not a licence to omit the intentions entirely when making claims about her personality.
+How well did Riot convey those intentions? That question deserves scrutiny. Leaving them out altogether distorts the account of Seraphine’s personality.
 
 ## The anatomy of a misleading characterisation
 
@@ -31,13 +31,11 @@ A legitimate review can argue that Riot failed to convey those intentions effect
 | <span data-nosnippet="">She hears a Brackern, therefore she knows everything Skarner knows.</span> | The sources distinguish hearing from understanding. | [Can Seraphine hear the Brackern?](/seraphine-hears-the-brackern/) |
 | <span data-nosnippet="">Her stage uses Hextech, therefore she killed Skarner's family.</span> | The original Skarner biography attributes the raid to crystal thieves. | [Did Seraphine kill Skarner's family?](/seraphine-killed-skarners-family/) |
 
-The missing premises are not minor technicalities. They are the difference between what the source says and what the accusation requires it to say.
-
 ## Influencer coverage — the omitted source and its amplification
 
 All five commentators omitted Riot’s explanation that Seraphine cared about the souls she couldn’t save. The [matrix](/seraphine-sociopath/) shows who quoted the article, who used its artwork & where access remains unclear.
 
-For example, the 24 October NickyBoi video displays concept artwork from the developer article shortly before its sociopath comparison. ProGuides explicitly cites the article for design discussion whilst omitting the rescue context. TBSkyen acknowledges the intended positive characterisation in his October coverage, yet continues criticising the implications of the crystal relationship. The individual audits preserve these distinctions, rather than treating every commentator as having made the same claim.
+On 24 October, NickyBoi showed concept artwork from the developer article shortly before comparing Seraphine to a sociopath. ProGuides cited the article’s design discussion but left out the passage about rescuing the Brackern. TBSkyen acknowledged Riot’s intentions in October while continuing to criticise the implications of Seraphine’s relationship with the crystal.
 
 Cherry-picking primary-source context made a distorted interpretation easier to repeat. Cross-recommendations and the later Skooch–NickyBoi collaboration gave the framing further exposure. A recommendation is not a new primary source; several videos repeating the same interpretation are not several independent confirmations of the underlying lore.
 
@@ -45,9 +43,9 @@ See the [complete video evidence index](/seraphine-youtube/) and [main investiga
 
 ## From a fictional accusation to real player harassment
 
-A fictional character cannot experience the consequences of name-calling. Real players can. In January 2022, NickyBoi publicly acknowledged feeling that he had contributed to the cycle of hatred and asked people to leave Seraphine players alone. The [player-harassment register](/seraphine-player-harassment/) documents that acknowledgement alongside other evidence of hostility towards players.
+In January 2022, NickyBoi publicly acknowledged feeling that he had contributed to the cycle of hatred and asked people to leave Seraphine players alone. The [player-harassment register](/seraphine-player-harassment/) records his statement alongside accounts of abuse.
 
-The record does not assign every incident to a particular video. It does show why accurate character criticism and responsible treatment of an audience matter. Disliking Seraphine is not misconduct; abusing a person for liking her is a different matter entirely.
+Players describe what happened to them in matches. Their accounts cannot trace every incident back to a particular video.
 
 ## A better standard for criticism
 

@@ -46,11 +46,11 @@ Można nienawidzić Seraphine, Teemo, Yasuo, Yone czy dowolnego innego bohatera.
 
 Każdy gracz ma postacie, których nie znosi. Istnieje jednak różnica między niechęcią do bohatera a pozwoleniem, by przerodziła się w [efekt owczego pędu](https://en.wikipedia.org/wiki/Bandwagon_effect), w którym osoby lubiące nim grać stają się celem ataków. Ostatecznie Riot to przedsiębiorstwo, a nie organizacja charytatywna. Taka jest psychologia F2P: treści są dosłownie opcjonalne; można po prostu ignorować to, czego się nie lubi, zamiast nękać innych prawdziwych, czujących graczy za ich preferencje.
 
-Gdy wpływowe osoby wzmacniają takie postawy, a odbiorcy zaczynają traktować ich opinie jako ustalone fakty, skutki mogą wykroczyć daleko poza samą grę.
+Gdy tysiące osób powtarzają opinię influencera jako fakt, gracze mogą doświadczać nękania także poza grą.
 
-**Nie trzeba lubić Seraphine, żeby ten problem miał znaczenie.** Chodzi o to, jak społeczność League ocenia informacje, kwestionuje popularne narracje i traktuje innych graczy — zwłaszcza gdy tysiące ludzi powtarzają to samo.
+**Nie trzeba lubić Seraphine, żeby ten problem miał znaczenie.** Jak społeczność League sprawdza popularne twierdzenia i traktuje graczy, którzy je kwestionują?
 
-Te ustalenia zasługują na otwartą analizę, z udostępnieniem oryginalnych źródeł, aby każdy mógł je samodzielnie ocenić. Autor wykorzystał metody OSINT do analizy publicznie dostępnych źródeł.
+Autor przeanalizował publicznie dostępne źródła, korzystając z metod OSINT.
 
 Autor zaczął grać w League około 2020 roku, a jej fabułą zainteresował się po ponownym obejrzeniu *Arcane* w 2026 roku. W 2026 roku przeczytał również komiksy o Ashe, Lux i Zedzie, które bardzo mu się podobały.
 
@@ -64,7 +64,7 @@ Autor analizy zakwestionował jego interpretację, korzystając z oryginalnych �
 
 **Jeżeli zasadą jest sprzeciw wobec dezinformacji, należy ją stosować równie konsekwentnie, gdy sprostowanie podważa własną popularną wypowiedź.** Autor przedstawił pięć zachowanych źródeł. [Ares](/seraphine-deicideares/) (@deicideares) przyznał się do błędu w odniesieniu. Jego pierwotny komentarz miał 263 300 wyświetleń i 14 000 polubień na zarchiwizowanym zrzucie. Korespondencja dokumentuje odłożone udostępnienie sprostowania, a nie późniejsze publiczne wycofanie pierwotnej tezy. Trudności w znalezieniu starych tweetów nie stanowią odpowiedzi na zachowane dowody. Nikt nie ma obowiązku współpracować z autorem analizy, ale błąd badawczy i dysproporcja widoczności sprostowania pozostają.
 
-[Zarchiwizowane dane o zaangażowaniu](/october-2026-source-provenance/#recorded-visibility) pokazują skalę dysproporcji. Dyskusja z 21 października miała 414 tys. wyświetleń i 1,2 tys. polubień w dniu 4 grudnia. Komentarz esportowy z 22 października miał 263,3 tys. wyświetleń i 14 tys. polubień w dniu 5 grudnia. Późniejsza warunkowa odpowiedź oraz decyzja o nieudostępnieniu sprostowania miały po jednym polubieniu. To odrębne wpisy i okresy ekspozycji, a nie kontrolowane porównanie.
+[Zarchiwizowane dane o zaangażowaniu](/october-2026-source-provenance/#recorded-visibility) pokazują skalę dysproporcji. Dyskusja z 21 października miała 414 tys. wyświetleń i 1,2 tys. polubień w dniu 4 grudnia. Komentarz esportowy z 22 października miał 263,3 tys. wyświetleń i 14 tys. polubień w dniu 5 grudnia. Późniejsza warunkowa odpowiedź oraz decyzja o nieudostępnieniu sprostowania miały po jednym polubieniu.
 
 Pierwotna relacja dokumentuje również, że sprostowanie autora i jego przyznanie się do błędu otrzymały po jednym polubieniu. Szersza analiza influencerów bada, jak nawet wypowiedzi współzałożyciela Riot i projektanta bohaterki z października 2020 roku były pomijane na rzecz popularnych interpretacji.
 
@@ -143,7 +143,7 @@ Seraphine to bohaterka o tematyce muzycznej zaprojektowana wokół empatii, odcz
 
 Skoordynowana kampania muzyczna, premiera bohaterki na PC i start gry mobilnej są zgodne ze strategią pozyskiwania odbiorców między produktami. Riot wprowadzał wspólną własność intelektualną na rynek mobilny, na którym Mobile Legends posiadało już znaczną publiczność.
 
-Kontekst komercyjny wyjaśnia strategię produktową i warunki, w których rozwinęła się fala krytyki. Nie uzasadnia jednak zarzutu świadomego wykorzystywania Brackernów dla osobistej sławy, sprzecznego z pierwotną charakterystyką jednoznacznie udokumentowaną w źródłach pierwotnych Riot Games.
+Strategia komercyjna Riot pomaga wyjaśnić falę krytyki. Zarzut, że Seraphine świadomie wykorzystywała Brackernów dla własnej sławy, przeczy temu, jak Riot pierwotnie opisał jej motywację.
 
 Dalszy kontekst:
 
@@ -222,7 +222,7 @@ Udokumentowane powyżej intencje nie usprawiedliwiają tego, co Riot dopuścił 
 >
 > „Tęsknię też za twoim ludem, Skarnerze… Czy **chciałbyś USŁYSZEĆ** ich **PIEŚŃ**?”
 
-To [historycznie udokumentowana kwestia](https://wiki.leagueoflegends.com/en-us/Seraphine/History), która budziła największe kontrowersje ze względu na sposób jej *wypowiedzenia* i została następnie usunięta w aktualizacji 10.24. Zastrzeżenie: niektórzy stwierdzali, że niezależnie od sposobu wypowiedzenia ta kwestia jest „socjopatyczna”.
+Największe kontrowersje wzbudził *sposób wypowiedzenia* tej [kwestii](https://wiki.leagueoflegends.com/en-us/Seraphine/History). Niektórzy słuchacze uznali ją za „socjopatyczną” niezależnie od tonu głosu. Riot usunął ją w aktualizacji 10.24.
 
 Eksperyment pozwalający to ustalić jest prosty — zapytaj prawdziwych ludzi w pracy, którzy nie lubią League itp., aby wyeliminować stronniczość; przedstaw sytuację, w której nagrałeś piosenkę z ich przyjacielem, przyjaciel zmarł, a ty z empatią wypowiedziałeś tę samą kwestię, gdy pogrążeni byli w żałobie. Można wtedy sprawdzić, jak ludzie zazwyczaj odbieraliby same słowa jako empatyczne. Jest to dokładnie zgodne z definiującą cechą postaci tego IP, a o pieśni wprost wspomniano w Champion Insights.
 
@@ -297,7 +297,7 @@ Przybliżone łączne wyświetlenia odnotowane w listopadzie 2026 roku. Każdy t
 
 **Dowody uzupełniające — 18 czerwca 2021:** [TBSkyen](/seraphine-tbskyen/) Shorts, *The Seraphine hate is wildly disproportionate (Part 1) || design hot take #shorts*, identyfikator YouTube `htpGH8LQ6tg`, około 936 000 wyświetleń i 70 000 polubień (zapis z 29 listopada 2026). [Dedykowana analiza](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-part-1/). **Część 2 — 18 czerwca 2021:** [TBSkyen](/seraphine-tbskyen/) Shorts, *Seraphine's lore makes her toothless (Part 2) || design hot take #shorts*, około 331 000 wyświetleń i 24 000 polubień (zapis z 29 listopada 2026). [Dedykowana analiza](/tbskyen-seraphines-lore-makes-her-toothless-part-2/). **Część 3 — 18 czerwca 2021:** [TBSkyen](/seraphine-tbskyen/) Shorts, *Seraphine looks out of place in Piltover and Zaun (Part 3) || #shorts*, około 825 000 wyświetleń i 41 000 polubień (zapis z 29 listopada 2026). [Dedykowana analiza](/tbskyen-seraphine-looks-out-of-place-in-piltover-and-zaun-part-3/). **Dowód późniejszego rozpowszechniania — 11 października 2026:** [Craisze](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), *Seraphine Six Years Later: An academic retrospective on how everything went wrong*, około 61 000 wyświetleń i 1300 polubień (zapis z 29 listopada 2026). [Dedykowana analiza](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/). **Kontynuacja z grudnia 2022:** [Necrit — How Riot Fixed Seraphine](/necrit-how-riot-fixed-seraphine/) dodaje ~315 875 wyświetleń. Rozszerzona próba 18 filmów osiąga łącznie **~8 526 925 wyświetleń**. Pierwotna próba dwunastu filmów opublikowanych w 2020 roku nadal jest odrębnie identyfikowalna.
 
-*Uwaga redakcyjna: wielkie litery w cytatach wyróżniają analizowane słowa; zachowano oryginalne brzmienie źródeł.*
+*Wielkie litery w cytatach wyróżniają analizowane słowa. Oryginalne brzmienie cytatów zachowano.*
 
 ### Podstawa dowodowa analiz influencerów — pierwotne intencje twórców i późniejsze zmiany biografii
 
@@ -1169,7 +1169,7 @@ Już [18 czerwca 2021](/tbskyen-the-seraphine-hate-is-wildly-disproportionate-pa
 
 **NIELETNI. PRAWDZIWE, CZUJĄCE NASTOLATKI. WSPÓŁODPOWIEDZIALNOŚĆ.** Sam [TBSkyen](/seraphine-tbskyen/) podnosił obawy dotyczące „13-year-old kid” (13-letniego dziecka) śledzącego marketing Seraphine w październiku 2020. Do czerwca 2021 uznawał występowanie obelg i brutalnych zniewag, jednocześnie powtarzając mylącą wersję fabuły. Uznawanie podatności młodszych odbiorców przy jednoczesnym wzmacnianiu kontrowersji narażającej ich na wrogość jest niezgodne z zasadami ochrony, na które powoływano się w krytyce Riot. Nastoletnia dziewczyna, która lubiła @seradotwav, muzykę K/DA lub grę Seraphine, miała prawo cieszyć się tym bez prześladowania, seksistowskiego nękania lub nacisku, by zaakceptować niedokładną relację o postaci. Zobacz [ochronę NIELETNICH](/seraphine-child-safeguarding/) i [NIENAWIŚĆ PARASPOŁECZNĄ](/seraphine-parasocial-hatred/).
 
-Łączne wyświetlenia wybranych filmów ustalają zasięg, a nie liczbę czy wiek odrębnych widzów. Analiza dokumentuje publiczne relacje o nękaniu i przyznania influencerów; nie ustala liczby dotkniętych NIELETNICH ani nie przypisuje każdego poszczególnego incydentu konkretnemu filmowi.
+Z relacji graczy nie wynika, ilu NIELETNICH doświadczyło nękania. Nie każdy przypadek można powiązać z konkretnym filmem.
 
 [Pełny rejestr dowodów nękania graczy](/seraphine-player-harassment/) · [Mizoginia i seksistowskie nękanie](/seraphine-misogyny/) · [Analiza filmu TBSkyena z 12 października ze znacznikami czasu](/tbskyen-lets-think-out-loud-about-seraphine-and-what-shes-selling-for-28-minutes/).
 
@@ -1323,7 +1323,7 @@ Ostrzeżenie Brackernów dotyczyło konsekwencji nienawiści. Traktowanie Seraph
 
 #### Trwająca wrogość społeczności — makabryczne przedstawienia fikcyjnej kobiecej nastolatki
 
-Makabryczne przedstawienia ukazują Seraphine, fikcyjną kobiecą postać w późnym wieku nastoletnim ([League Wiki podaje, że ma 18 lat](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine); [oficjalny profil](https://www.leagueoflegends.com/en-us/champions/seraphine/) Riot nie podaje wieku liczbowo). Należy ją odróżnić od prawdziwych nastoletnich fanów, w tym NIELETNICH, którzy mogą utożsamiać się z jej postacią. Analiza podnosi KWESTIE OCHRONY DZIECI, nie ustalając wieku poszczególnych dotkniętych graczy. [Grafika Seraphine–Skarner z czerwca 2021](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) wprost odwoływała się do społeczności Skarnera i przyciągnęła komentarze przedstawiające grafikę jako sprawiedliwość lub odwet. Japońskie i brazylijskie media o grach opisywały tę samą grafikę. Zapis zarchiwizowanego pierwotnego wpisu z 2 grudnia 2026 dokumentuje **29,2 tys. widocznych punktów Reddit i 915 komentarzy**, a także 5 crosspostów i 38 wyświetleń w poprzednich siedmiu dniach, dokumentując znaczne zaangażowanie i trwającą widoczność ponad pięć lat później.
+Makabryczne przedstawienia ukazują Seraphine, fikcyjną kobiecą postać w późnym wieku nastoletnim ([League Wiki podaje, że ma 18 lat](https://wiki.leagueoflegends.com/en-us/Universe:Seraphine); [oficjalny profil](https://www.leagueoflegends.com/en-us/champions/seraphine/) Riot nie podaje wieku liczbowo). Drastyczne obrazy rozczłonkowania Seraphine budzą obawy o bezpieczeństwo młodych fanów, w tym NIELETNICH. [Grafika Seraphine–Skarner z czerwca 2021](https://www.reddit.com/r/leagueoflegends/comments/nwb3gd/seraphine_is_so_pretty_which_inspired_me_to/) wprost odwoływała się do społeczności Skarnera i przyciągnęła komentarze przedstawiające grafikę jako sprawiedliwość lub odwet. Japońskie i brazylijskie media o grach opisywały tę samą grafikę. Zapis zarchiwizowanego pierwotnego wpisu z 2 grudnia 2026 dokumentuje **29,2 tys. widocznych punktów Reddit i 915 komentarzy**, a także 5 crosspostów i 38 wyświetleń w poprzednich siedmiu dniach, dokumentując znaczne zaangażowanie i trwającą widoczność ponad pięć lat później.
 
 12 listopada 2026 przedstawiono niestandardową skórkę Skarnera zatytułowaną *It That Sings* na [r/SkarnerMains](https://www.reddit.com/r/SkarnerMains/comments/1xuj3wr/i_made_this_custom_skin_for_skarner_for_halloween/); zrzut z 2 grudnia potwierdza konto u/Sauronkaiser jako autora wpisu i pokazuje **+517 punktów i 38 komentarzy**. 16 listopada, odpowiadając na odsyłacz do pierwotnej grafiki, twórca wprost wskazał ją jako jedno z głównych źródeł inspiracji. Powiązanie dokumentuje kulturowe ponowne wykorzystanie na przestrzeni ponad pięciu lat, od ilustracji fana po grywalną modyfikację. Jest to odrębne od bezpośredniego nękania prawdziwych, czujących graczy; istotnymi ustaleniami są odwetowy odbiór wcześniejszej grafiki i pochodzenie późniejszego projektu.
 
@@ -1357,7 +1357,7 @@ Ogłoszenie Riot z 20 sierpnia 2026 wskazało grudzień jako koniec aktywnego ro
 | Seraphine — pierwotna próba z 2020 | 12 | 5 739 260 |
 | Seraphine — rozszerzona próba 2020–2026 | 18 | ~8 526 925 |
 
-Pierwotna próba Seraphine zgromadziła około **6,29 razy** więcej wyświetleń niż rozszerzona próba 2XKO. Wybrane próby mają różne okresy gromadzenia wyświetleń; porównanie pokazuje odnotowaną skalę publiczności, a nie całość relacji dotyczących tematu ani unikalnych widzów. Łączny wynik 2XKO pochodzi z zapisu porównania z 29 listopada 2026; pełny rejestr dowodów poszczególnych filmów nadal pozostaje do uzupełnienia.
+Do 29 listopada 2026 r. 12 filmów o Seraphine z 2020 r. zgromadziło około **6,29 razy** tyle wyświetleń co 14 filmów o 2XKO z 2026 r. Wyniki obu prób obejmują wielokrotne wyświetlenia. W zestawieniu dotyczącym 2XKO brakuje pełnych danych dla poszczególnych filmów.
 
 [Przeczytaj dedykowaną analizę zakresu produktu i ekonomii uwagi — Seraphine kontra 2XKO](/seraphine-vs-2xko/).
 
@@ -1413,7 +1413,7 @@ Historyczne twierdzenia retrospektywy dotyczące fabuły pochodzą z wcześniejs
 
 **Sześcioletnie rozprzestrzenianie się — bezpośrednie dowody.** Historyczne fragmenty filmów i jednoznaczne odwołanie do tych influencerów ustalają konkretną zależność od wcześniejszych komentarzy; cytat z Reddita dodatkowo dokumentuje ponowne wykorzystanie źródeł wtórnych. Wraz ze współczesnym dyskursem w mediach społecznościowych z listopada 2026, zapisami wskazywania źródeł przez Google i AI oraz [analizą pominięć źródeł w Wikipedii](<https://en.wikipedia.org/wiki/Talk:Seraphine_(League_of_Legends)#h-Significant_problems_contaminating_SEO_over_6+_years.-20261120032500>) ustala to trwanie tego ujęcia przez sześć lat.
 
-Są to dowody dotyczące dalszego rozpowszechniania informacji, analitycznie odrębne od pierwotnej próby influencerów z okresu premiery. Zachowano jednoznaczne potępienie wrogości przez influencera. Oryginalny film i transkrypcja do 22:37 stanowią zapis dowodowy. Przypisanie autorstwa historycznych fragmentów i bibliografia pozostają zadaniami badawczymi.
+W retrospektywie z 2026 r. Craisze jednoznacznie potępił wrogość. Film i jego transkrypcję do 22:37 przeanalizowano oddzielnie od materiałów z okresu premiery. Źródła archiwalnych fragmentów oraz pełna bibliografia pozostają niepotwierdzone.
 
 #### 30 listopada 2026 — rozpowszechnianie sprostowań w komentarzach pod filmem
 
@@ -1474,7 +1474,7 @@ Spośród badanych fraz `seraphine lore` wykazywała najbardziej trwałe mierzal
 
 Niektóre alternatywy, w tym `seraphine history` i `seraphine crystal`, przyciągały również wyszukiwania niezwiązane z pierwotną kontrowersją.
 
-Wyniki te stanowią podstawę opublikowanej niezależnej analizy i jej rejestru dowodów, z odrębnymi stronami dotyczącymi pierwotnej fabuły, kontrowersji związanej z Brackernami, zmian z października 2020 oraz późniejszego rozprzestrzeniania się informacji.
+Rejestr dowodów grupuje wyszukiwania dotyczące pierwotnej fabuły, Brackernów, zmian z października 2020 r. i późniejszego rozpowszechniania twierdzeń.
 
 #### 7.5. Claude — 29 listopada 2026: wtórne ujęcie powielone jako fakt
 
@@ -1639,5 +1639,5 @@ W końcu… świadome wykorzystywanie czujących istot dla osobistego zysku jest
 
 ## Sześć lat później — październik–grudzień 2026
 
-[Sześcioletnia chronologia dezinformacji fabularnej](/seraphine-lore-misinformation-six-years-later/) łączy trzy odrębne eksponaty: [retrospektywę z 11 października 2026](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), [niestandardową skórkę It That Sings z 12 listopada 2026 i jej odniesienie do grafiki z 2021](/seraphine-it-that-sings-skarner-custom-skin/) oraz [przedstawienie fabuły przez FirstRespawn z 25 listopada 2026](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn wskazuje oficjalną biografię Riot; fałszywe oskarżenie o zabicie rodziny w komentarzach pod filmem miało 544 polubienia 15 grudnia. Rzetelne przedstawienie fabuły przez influencera jest odrębne od komentarza. **ARGUMENTUM AD POPULUM — zaangażowanie nie jest dowodem poprawności faktograficznej.**
+[Sześcioletnia chronologia dezinformacji fabularnej](/seraphine-lore-misinformation-six-years-later/) obejmuje [retrospektywę z 11 października 2026](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), [niestandardową skórkę It That Sings z 12 listopada 2026 i jej odniesienie do grafiki z 2021](/seraphine-it-that-sings-skarner-custom-skin/) oraz [przedstawienie fabuły przez FirstRespawn z 25 listopada 2026](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn rzetelnie przedstawił fabułę, powołując się na oficjalną biografię Riot. Do 15 grudnia komentarz fałszywie oskarżający Seraphine o zabicie rodziny Skarnera zyskał 544 polubienia. **ARGUMENTUM AD POPULUM — zaangażowanie nie jest dowodem poprawności faktograficznej.**
 

@@ -71,7 +71,7 @@ Riot 的[官方终极皮肤说明](https://www.leagueoflegends.com/en-us/news/ga
 
 ## 保存的 Childhood Dreams 证据
 
-本调查既有的 [YouTube 搜索截图](/images/seraphine-childhood-dreams.jpg)保留在仓库原始位置。[来源元数据](/images/seraphine-childhood-dreams.source.json)记录 JPEG 尺寸、字节数、Git blob 校验值及聆听链接。它记录后来的搜索观察，而不是 2020 年 7 月的发布或创作者意图的声明。
+存档的 [YouTube 搜索截图](/images/seraphine-childhood-dreams.jpg)记录的是后来的搜索结果，无法据此判断 2020 年 7 月的首发情况或创作者的意图。[来源元数据](/images/seraphine-childhood-dreams.source.json)列出 JPEG 尺寸、字节数、Git blob 校验值及聆听链接。
 
 ## 童年音乐起点与恐怖图像的对照
 

@@ -9,7 +9,7 @@ description: "A critical examination of the November 2026 custom Skarner skin, i
 
 In November 2026, an unofficial Skarner skin titled *It That Sings* transformed the earlier Seraphine body-horror concept into a playable modification. The design is grotesque and a particularly poor tribute to the original Seraphine–Skarner narrative.
 
-The technical effort involved in producing a custom skin is not the question. A technically accomplished design can still be artistically distasteful, thematically incoherent and deserving of criticism.
+Technical skill cannot make up for an artistically distasteful and thematically incoherent design.
 
 ## The creator's own acknowledgement
 
@@ -34,24 +34,22 @@ The platform metrics are distinct and must not be added together as unique viewe
 
 ## The Skarner skin — the narrative contradiction
 
-The original Brackern narrative involves song, memory, suffering and the difficulty of communication with humanity. Riot's [12 October 2020 Champion Insights](https://www.leagueoflegends.com/en-au/news/dev/champion-insights-seraphine/) explains Seraphine's connection to a Brackern crystal and makes clear that her inability to save the trapped souls does not mean indifference to their suffering.
+Skarner struggled to make humans HEAR his people. Riot’s [12 October 2020 Champion Insights](https://www.leagueoflegends.com/en-au/news/dev/champion-insights-seraphine/) explains how Seraphine connected with a Brackern crystal and cared about the trapped souls despite being unable to rescue them.
 
-The [DreamSONG narrative comparison](/seraphine-helped-brackern-skarner/) and [historical biography revisions](/seraphine-lore-changes/) provide the underlying evidence. The revised narrative uses the Brackern elegy to communicate the consequences of unchecked hatred.
+Compare the [DreamSONG narrative comparison](/seraphine-helped-brackern-skarner/) with the [historical biography revisions](/seraphine-lore-changes/). In the revised biography, the crystal’s ELEGY warns Seraphine about unchecked hatred.
 
 **What a contradiction:** an opportunity to represent a species whose song humanity struggles to understand becomes a grotesque portrayal of the human character who could hear that song.
 
-The title *It That Sings* makes that contradiction particularly striking. Singing is not a superficial accessory to the original story; it is central to the relationship between Seraphine's powers and the Brackern's suffering.
+The title *It That Sings* borrows the very thing that connected Seraphine to the Brackern. She could HEAR their SONG.
 
 ## Critical assessment of the maker's choices
-
-The creator chose to draw on the 2021 artwork. The creator chose to carry that concept into a new modification. Those choices can and should be criticised on their artistic and narrative merits.
 
 - **Narrative depth:** A shocking silhouette does not communicate the original Brackern tragedy or develop Skarner's character.
 - **Originality:** Acknowledging an existing concept is proper attribution, but it does not make the borrowed premise more insightful.
 - **Thematic coherence:** Turning the empathetic songstress into an element of horror is a reductive treatment of the very relationship the original narrative made interesting.
 - **Community responsibility:** Artists and distributors can consider the context in which imagery is received, particularly where a controversy has also generated abuse of real players.
 
-Halloween explains the horror aesthetic. It does not exempt the creative decision from criticism. Nor does technical competence transform an aesthetically disturbing and narratively disappointing concept into a thoughtful tribute.
+Halloween explains the horror. Why choose Seraphine’s dismemberment as a tribute to Skarner?
 
 ## A better tribute to Skarner
 

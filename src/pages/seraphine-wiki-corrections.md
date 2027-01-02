@@ -21,7 +21,7 @@ The [Wiki revision history](https://wiki.leagueoflegends.com/en-us/Seraphine/Aud
 | Intended characterisation | The displayed surrounding text discusses the removed dialogue and Hextech without the additional Champion Insights explanation. | The 2 November revision adds the original developers' explanations of empathy, her ability to HEAR the Brackern SONG, surviving consciousness, her concern for the Brackern and her musical connection with others. |
 | Vocal delivery | The additional comparison between the empathetic intention and the delivery is absent from the displayed surrounding text. | The 2 November revision contrasts the cheerful delivery with the subject of loss and identifies a possible delivery mistake during the release period. |
 
-These are comparisons of documented editorial context and additions, not invented verbatim reconstructions of missing historical text.
+The comparison summarises the edits where the original wording is missing.
 
 ## Dated revision history
 

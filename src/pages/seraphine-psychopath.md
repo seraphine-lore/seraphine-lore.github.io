@@ -32,13 +32,13 @@ The [original biography](/seraphine-champion-biography/) of 13 October 2020 plac
 | <span data-nosnippet="">Public performance proves that she only cares about herself.</span> | The original biography gives her a motivation centred on helping others and bridging divisions. |
 | <span data-nosnippet="">The disputed voice line is the whole story.</span> | The [historical dialogue and biography revisions](/seraphine-lore-changes/) need to be assessed alongside the pre-release developer explanation. |
 
-The historical Hextech premise does not establish the psychopath characterisation. Riot's primary sources establish her empathy and concern for the trapped souls; the accusation omits the very evidence that contradicts it.
+The accusation overlooks Riot’s account of Seraphine’s empathy and concern for the trapped souls. Her use of Hextech cannot support that label on its own.
 
 ## Why was the original explanation sidelined?
 
-The existing [influencer evidence matrix](/seraphine-sociopath/) documents selective coverage of Riot's original explanation across five commentators. Their source use and the material they omitted are separately assessed. The [complete YouTube evidence register](/seraphine-youtube/) provides the underlying audits.
+The [influencer evidence matrix](/seraphine-sociopath/) shows what five commentators included and omitted from Riot’s original explanation. See the [complete YouTube evidence register](/seraphine-youtube/) for individual comparisons.
 
-A widely repeated interpretation does not become primary-source evidence merely because it has a larger audience than the original developer article.
+Repetition cannot turn commentary into a primary source.
 
 **Repetition is not verification. A harsher adjective is not a stronger argument.**
 

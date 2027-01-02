@@ -149,13 +149,13 @@ The [Patch 26.14 cosmetics record](https://wiki.leagueoflegends.com/en-us/V26.14
 
 [Riot's Wild Rift champion profile](https://wildrift.leagueoflegends.com/en-us/champions/seraphine/) lists Classic, K/DA ALL OUT, Star Guardian, Mythmaker, Ocean Song, Crystal Rose, Garden Party, Summer Party, Petals of Spring and Prestige Petals of Spring as of this review. These are ten listed appearances including the original. The mobile catalogue should not be added directly to the PC skin count, because some designs appear in both games and the K/DA implementation is not identical to the PC three-form listing.
 
-Riot's [2023 State of Skins article](https://www.leagueoflegends.com/en-us/news/dev/dev-state-of-skins-2023/) explicitly identifies Star Guardian Seraphine as one of the skins brought from Wild Rift into League in patch 13.13. Cross-platform catalogue differences are therefore important when discussing release dates and availability.
+Riot's [2023 State of Skins article](https://www.leagueoflegends.com/en-us/news/dev/dev-state-of-skins-2023/) explicitly identifies Star Guardian Seraphine as one of the skins brought from Wild Rift into League in patch 13.13.
 
 ## Audio, splash art and canon
 
-Use the [official PC champion catalogue](https://www.leagueoflegends.com/en-gb/champions/seraphine/) for the splash-art gallery, the [cosmetics archive](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics) for chromas and cosmetic trivia, and the [audio guide](/seraphine-audio/) and [audio trivia](/seraphine-audio-trivia/) for voice-over context. The existence of a separate skin does not necessarily mean it has a completely new spoken dialogue set.
+Use the [official PC champion catalogue](https://www.leagueoflegends.com/en-gb/champions/seraphine/) for the splash-art gallery, the [cosmetics archive](https://wiki.leagueoflegends.com/en-us/Seraphine/Cosmetics) for chromas and cosmetic trivia, and the [audio guide](/seraphine-audio/) and [audio trivia](/seraphine-audio-trivia/) for voice-over context. Some skins reuse existing dialogue.
 
-Official alternate-universe skins are valid evidence of how Riot expresses a character across settings. They do not automatically establish events in the original Runeterra canon. For historical questions about Hextech and the Brackern, the [original lore](/seraphine-original-lore/), [champion theme](/seraphine-champion-theme-song/) and [biography revisions](/seraphine-lore-changes/) remain the appropriate contemporary evidence.
+Riot reimagines Seraphine in alternative universes. For the Runeterra account of Hextech and the Brackern, see the [original lore](/seraphine-original-lore/), [champion theme](/seraphine-champion-theme-song/) and [biography revisions](/seraphine-lore-changes/).
 
 [It That Sings](/seraphine-it-that-sings-skarner-skin/) is a fan-made skin inspired by the artwork. The official catalogue below contains no graphic images.
 

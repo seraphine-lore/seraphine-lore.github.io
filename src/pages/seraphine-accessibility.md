@@ -11,9 +11,9 @@ Readers need to be able to reach the original evidence, navigate the findings an
 
 ## Neurodiversity and communication
 
-People communicate in different ways. ADHD and autism can affect attention, information processing, executive functioning and communication, with substantial individual variation. Spelling, unusual capitalisation, direct language and a preference for written communication do not, on their own, establish a person's intentions or the accuracy of their argument.
+ADHD and autism can affect attention, information processing, executive functioning and communication, with substantial individual variation. Spelling, unusual capitalisation, direct language and a preference for written communication do not, on their own, establish a person's intentions or the accuracy of their argument.
 
-When a person requests a particular communication adjustment, address the practical requirement. Respond to the actual question, avoid requiring unnecessary repetition and distinguish a disagreement about evidence from a judgement about the person presenting it.
+Respect the person’s requested communication adjustments. Answer their question without making them repeat it. Challenge the evidence without attacking the person presenting it.
 
 See the [neurodiversity research article](/seraphine-neurodiversity/) for related research questions.
 
@@ -21,13 +21,11 @@ See the [neurodiversity research article](/seraphine-neurodiversity/) for relate
 
 Long, disorganised threads, unexplained abbreviations, inaccessible screenshots, rapid discussion and hostile personal replies can make participation more difficult. These barriers may affect anyone, including neurodivergent and disabled players. Criticism of a fictional character or an argument can be expressed without attacking the real person who enjoys that character or holds a different interpretation.
 
-Useful communication practices include answering the point actually raised, making supporting sources easy to locate, offering text alternatives to image-only explanations and respecting individual requests for accessible communication. Avoid guessing a person's diagnosis or motives from a single interaction.
+Link directly to sources and provide text alternatives for screenshots. Avoid guessing a person's diagnosis or motives from a single interaction.
 
-Safeguarding also matters: younger players should be able to participate in gaming communities without being exposed to targeted hostility. The age of a fictional character and the age of a real community member are separate questions.
+Younger players should be able to join discussions without becoming targets for abuse.
 
 ## ADHD-friendly evidence presentation
-
-The following are design objectives, not assumptions about every reader with ADHD:
 
 - Lead with the central finding and make the supporting evidence available immediately afterwards.
 - Use descriptive headings, short paragraphs and clearly labelled links.
@@ -36,7 +34,7 @@ The following are design objectives, not assumptions about every reader with ADH
 - Provide optional detail without forcing every reader through the same long sequence.
 - Avoid relying on colour alone to communicate meaning.
 
-A concise summary should not replace the original evidence. Readers should be able to move between the summary, full explanation and source archive.
+Link the summary to the full explanation and original evidence.
 
 ## Website accessibility — technical requirements
 

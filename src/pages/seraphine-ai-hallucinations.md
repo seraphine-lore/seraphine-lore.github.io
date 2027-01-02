@@ -21,7 +21,7 @@ The [main investigation](/seraphine-lore-misinformation-investigation/) and [AI 
 | 13 October 2020 | [Original biography and voice-over](/seraphine-original-lore/) | Establishes her motivation and original narrative context. |
 | 28–29 October 2020 | [Developer clarifications and six revisions](/seraphine-lore-changes/) | Distinguishes the original material, its execution problems and subsequent revisions. |
 
-The original voice-over describes singing an elegy for the Brackern. The developer explanation distinguishes inability to rescue them from indifference. These are important distinctions when assessing allegations of deliberate exploitation for fame.
+In the original voice-over, Seraphine sings an elegy for the Brackern. Riot explained that she cared about them even though she could not rescue them. Both details challenge the accusation that she exploited them for fame.
 
 **SING. HEAR. SONG. ELEGY.** [Full narrative comparison](/seraphine-helped-brackern-skarner/).
 
@@ -68,7 +68,7 @@ On 31 December, [Google’s AI Overview for `deicideares seraphine`](/seraphine-
 
 ## 7. Real players, real consequences
 
-The investigation documents accounts of [player harassment](/seraphine-player-harassment/) and [misogyny](/seraphine-misogyny/) surrounding a fictional character. Accurate sourcing matters when readers use generated answers to understand the controversy. The evidence of harassment and the evidence of AI errors should be evaluated separately; their existence does not establish a causal link in every individual incident.
+The [player harassment](/seraphine-player-harassment/) and [misogyny](/seraphine-misogyny/) records describe abuse surrounding the character. The cause of each incident cannot be traced from the AI answers alone.
 
 ## 8. Acceptance criteria for a corrected AI answer
 

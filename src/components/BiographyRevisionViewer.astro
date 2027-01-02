@@ -3,11 +3,11 @@ import { pages } from '../data/research';
 const rows = pages.find(p => p.slug === 'seraphine-lore-changes')?.sections.find(s => s.heading === 'Six identified changes')?.table?.rows;
 if (!rows || rows.length !== 6) throw new Error('Expected six historical biography revisions');
 const significance = [
-  'Explicitly narrows the clarity of the crystal’s voice.',
+  'Makes the crystal’s voice less distinct.',
   'Distinguishes clear speech from the influence of the crystal’s song.',
   'Recasts the warning about unchecked hatred as an elegy, consistent with Brackern song and Seraphine’s original dialogue.',
-  'Changes the description of the crystal’s incorporation into the platform from repurposing to a new home.',
-  'Expressly records her hope of hearing the crystal’s voice among the audience.',
+  'Describes the platform as a new home for the crystal instead of saying the crystal was repurposed.',
+  'Seraphine hopes to HEAR the crystal’s VOICE in the crowd.',
   'Changes the closing statement from everyone mattering to everyone deserving to be heard.',
 ];
 const necrit = ['Covered · 02:14–02:26','Covered · 02:26–02:42','Omitted','Omitted','Omitted in comparison; related colour-story evidence narrated later','Omitted'];

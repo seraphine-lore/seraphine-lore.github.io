@@ -17,7 +17,7 @@ The Brazilian edition's positive share was approximately 2.32 times the English 
 
 ## K/DA cosplay
 
-[4 December 2020 Dexerto coverage](https://www.dexerto.com/cosplay/league-of-legends-cosplayer-serenades-the-crowd-as-stunning-k-da-seraphine-1474373/) of Brazilian cosplayer KitsuneRaposa documented a Riot Brazil-commissioned K/DA ALL OUT Seraphine recreation. This is an example of positive cultural engagement, not a population-level measure.
+Riot Brazil commissioned Brazilian cosplayer KitsuneRaposa to recreate K/DA ALL OUT Seraphine. See the [4 December 2020 Dexerto coverage](https://www.dexerto.com/cosplay/league-of-legends-cosplayer-serenades-the-crowd-as-stunning-k-da-seraphine-1474373/).
 
 See the [international Spotlight comparison](/seraphine-champion-spotlight/) and [K/DA research](/seraphine-kda/).
 

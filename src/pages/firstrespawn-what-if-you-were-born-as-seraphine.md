@@ -42,11 +42,11 @@ The publication year follows the December 2026 capture and the displayed relativ
 
 ## A false accusation beneath a fair retelling
 
-One comment asks about the supposed killing of Skarner's family. It had 544 likes at capture. The historical [Skarner biography](/skarner-biography/) identifies human crystal thieves as responsible for the raid, not Seraphine.
+On 15 December 2026, the investigator found that the Reel’s **MOST-LIKED COMMENT** accused Seraphine of killing Skarner’s family. It had **544 likes**. The original [Skarner biography](/skarner-biography/) identifies the attackers as human crystal thieves.
 
-**ARGUMENTUM AD POPULUM.** Engagement does not establish factual accuracy. The popularity of this comment illustrates the persistence of a false narrative six years after Seraphine's release, even beneath content that credits Riot's official biography.
+**ARGUMENTUM AD POPULUM.** SIX YEARS after Seraphine’s release, the false accusation drew hundreds of likes beneath a video that credited Riot’s own biography.
 
-The comment's origin is distinct from the influencer's retelling; the screenshots do not identify the source from which the commenter learned the claim.
+The accusation came from a commenter whose source is unknown.
 
 <figure>
   <a href="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.png"><img src="/OSINT/Instagram/2026-11-25-firstrespawn-what-if-you-were-born-as-seraphine-lore-comment-misinformation.png" alt="Comment beneath FirstRespawn (@firstrespawn) Instagram Reel What If You Were Born as Seraphine? — false Seraphine lore accusation about Skarner’s family, with 544 likes" loading="lazy" decoding="async" style="max-width:100%;height:auto" /></a>
@@ -64,4 +64,4 @@ The comment's origin is distinct from the influencer's retelling; the screenshot
 
 ## Six years later — October–December 2026
 
-The [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) brings together three distinct exhibits: the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/), and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/). FirstRespawn credits Riot's official biography; a false family-killing accusation in its comments displayed 544 likes on 15 December. The influencer's fair retelling is distinct from the comment. **ARGUMENTUM AD POPULUM — engagement is not evidence of factual accuracy.**
+See the [six-year lore misinformation chronology](/seraphine-lore-misinformation-six-years-later/) for the [11 October 2026 retrospective](/craisze-seraphine-six-years-later-an-academic-retrospective-on-how-everything-went-wrong/), the [12 November 2026 It That Sings custom skin and its 2021 artwork reference](/seraphine-it-that-sings-skarner-custom-skin/) and [FirstRespawn’s 25 November 2026 lore retelling](/firstrespawn-what-if-you-were-born-as-seraphine/).

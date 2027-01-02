@@ -19,7 +19,7 @@ Pink hair reveals nothing about Belle Delphine’s work or Seraphine’s story.
 | 17–18 February 2021 | A meme discussion equates the two, whilst a dissenting commenter points out differences in facial features, careers and personalities, and questions the importance of pink hair. [Original discussion](https://www.reddit.com/r/LeagueOfMemes/comments/llx3td/). |
 | 1–2 March 2021 | The comparison appears again in a cosplay discussion; a respondent specifically challenges the idea that Belle Delphine owns pink hair. [Original discussion](https://www.reddit.com/r/SeraphineMains/comments/lv8f3h/). |
 
-These examples establish that the comparison circulated. They are illustrative examples, not a representative survey of the player base.
+These examples document the comparison’s circulation. Its popularity across the whole player base remains unknown.
 
 ## Change the hair colour. What is left?
 
@@ -40,7 +40,7 @@ Riot's [official champion profile](https://www.leagueoflegends.com/en-us/champio
 | Social-media presentation | A possible comparison of marketing conventions, not equivalence between a real person and a fictional character. |
 | Musical and narrative characterisation | Must be assessed against Seraphine's actual design and narrative sources. |
 
-A critique of Riot's commercial decisions can be perfectly legitimate. But importing the associations surrounding an internet personality into the moral characterisation of a fictional musician is not a substitute for reading the source material.
+Criticise Riot’s marketing decisions, but judge Seraphine’s character by what she does in the story. What does another person’s online reputation tell us about her motives?
 
 ## A superficial comparison is not character analysis
 

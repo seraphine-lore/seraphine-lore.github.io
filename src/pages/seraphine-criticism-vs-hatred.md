@@ -39,7 +39,7 @@ Riot published [Champion Insights: Seraphine](https://www.leagueoflegends.com/en
 
 | Common argument | Evidence-led criticism |
 | --- | --- |
-| <span data-nosnippet="">The launch voice line was badly written, therefore Seraphine is indifferent to suffering.</span> | The delivery and the intended personality are separate questions. Read the [sociopath rebuttal](/seraphine-sociopath/). |
+| <span data-nosnippet="">The launch voice line was badly written, therefore Seraphine is indifferent to suffering.</span> | Riot explicitly said she cared about the Brackern even though she could not save them. Read the [sociopath rebuttal](/seraphine-sociopath/). |
 | <span data-nosnippet="">She uses Hextech, therefore she killed Skarner's family.</span> | The original biography attributes the historical raid to crystal thieves. See the [culpability analysis](/seraphine-killed-skarners-family/). |
 | <span data-nosnippet="">She performs on a stage, therefore her only motive is personal fame.</span> | Performance and motive are not equivalent. See the [selfishness](/seraphine-selfish/) and [narcissism](/seraphine-narcissist/) analyses. |
 | <span data-nosnippet="">A popular commentator said it, therefore the original lore confirms it.</span> | Follow the source chain and compare the actual wording with the claim. See the [character assassination analysis](/seraphine-character-assassination/). |
@@ -61,15 +61,15 @@ The [player harassment register](/seraphine-player-harassment/) and [supplementa
 | Creating horror fan art | An artistic choice that can be criticised; its existence alone does not establish harassment of a real person. |
 | Directing unwanted hostile messages at a person | Examine the actual messages, frequency and context; use suitable moderation and support. |
 
-Riot's 2025 intervention concerning allied-hover bans documents a game-wide mechanism associated with poor player experiences. It is not a measurement of Seraphine-specific abuse. The archived player accounts describe particular experiences and should not be treated as a representative prevalence survey.
+Riot’s 2025 change to allied-hover bans applied across the game. The archived accounts describe individual incidents. Neither source measures how often Seraphine players face abuse.
 
-The existing [sexism](/seraphine-sexism/), [bullying](/seraphine-bullying/) and [child safeguarding](/seraphine-child-safeguarding/) articles address related risks. Neither a player's gender nor their disability needs to be established before personal abuse can be challenged. Younger players also deserve appropriate safeguards, without assuming the ages of individuals in the evidence.
+Players can challenge personal abuse without knowing someone’s gender, disability or age. See the reports on [sexism](/seraphine-sexism/), [bullying](/seraphine-bullying/) and [child safeguarding](/seraphine-child-safeguarding/).
 
 ## 5. A consistent standard for the investigation and its critics
 
-An evidence-led disagreement should identify a specific claim, link the original source, explain the contradiction and acknowledge material counter-evidence. If a correction is necessary, record it accurately. Do not confuse engagement metrics with proof of accuracy, or a failure to agree with proof of malicious intent.
+Quote the claim, link the original source and explain the contradiction. Address counter-evidence and record any correction. A popular claim can still be wrong, and disagreement alone tells us little about intent.
 
-The same standard applies when defending Seraphine. Criticism of a commentator's published reasoning should not become an invitation to contact, insult or retaliate against that person. People can disagree, decline a discussion or change their minds. Corrections can stand on their evidence without requiring anyone to endorse them.
+When challenging a commentator’s argument, do not encourage unwanted contact, insults or retaliation. Nobody has to join a discussion or endorse a correction.
 
 ## Frequently asked questions
 

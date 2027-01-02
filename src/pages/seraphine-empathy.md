@@ -82,7 +82,7 @@ Yes. Champion Insights establishes the design premise before her playable releas
 
 ### Does empathy mean that Seraphine could save the Brackern?
 
-No. The original developer explanation distinguishes the ability to hear the consciousness from the ability to rescue it. The narrative presents an ethical conflict, not a completed rescue.
+No. Riot explained that Seraphine could hear the Brackern inside the crystals but lacked the power to free them.
 
 ### Is empathy the same as selflessness?
 
@@ -91,8 +91,6 @@ No. Empathy involves understanding or sharing another's experience; selflessness
 ## Conclusion — everyone deserves to be heard
 
 Seraphine's empathy is not a secondary detail of her original design. It explains her struggles, her approach to music and her interest in the experiences of others. Listening is the recurring link between the developer explanation, the biography, Standing Room Only, DreamSONG and her musical identity.
-
-The sources do not require readers to like Seraphine. They do provide a more complete starting point for understanding her than an isolated accusation or a single line taken outside its broader narrative context.
 
 **The original story is about learning to listen. That is a characterisation worth understanding on its own terms.**
 

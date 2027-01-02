@@ -43,7 +43,7 @@ However, a problematic line does not erase the developer article's explanation o
 | [Is Seraphine a psychopath?](/seraphine-psychopath/) | A stronger label does not provide stronger narrative evidence. |
 | [Is Seraphine evil?](/seraphine-evil/) | The original ethical conflict should be examined without inventing malicious conduct. |
 | [Is Seraphine a villain?](/seraphine-villain/) | Her narrative role is distinct from the people responsible for the original exploitation. |
-| [Is Seraphine innocent?](/seraphine-innocent/) | Responsibility for the historical attack and participation in Hextech society are separate questions. |
+| [Is Seraphine innocent?](/seraphine-innocent/) | Seraphine lived in a city powered by Hextech. The attacks on the Brackern predated her birth. |
 
 ## How the misunderstanding spread
 

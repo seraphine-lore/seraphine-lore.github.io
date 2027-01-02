@@ -20,7 +20,7 @@ Begin with the original publication, not a commentator's summary of it. The [pri
 | Engagement and platform records | Establish recorded reach, visible activity or acknowledgement at a particular date. |
 | AI outputs and deductions | Record specific generated claims or reasoned interpretations; neither replaces primary evidence. |
 
-Historical Runeterra, revised lore, alternate skin universes, music and gameplay mechanics must remain distinguishable. The relevance of a champion theme to characterisation does not establish every proposed in-world event. See [Fact Check](/seraphine-fact-check/).
+Separate original Runeterra lore from revisions, alternate skin universes, music and gameplay. A champion theme can reveal character traits without confirming a specific event in Runeterra. See [Fact Check](/seraphine-fact-check/).
 
 ## 2. OSINT: preservation and provenance
 
@@ -32,13 +32,13 @@ The [Wiki audio evidence register](/OSINT/Wikipedia/fixes/audio/record.md) and [
 
 For each claim, identify its precise wording and context, locate the relevant primary material, compare the two, and record whether the claim is supported, contradicted, incomplete or interpretive. Where a video supplies timestamps, use them to make the comparison reproducible. The [main investigation](/seraphine-lore-misinformation-investigation/) and [source-omission matrix](/seraphine-sociopath/) illustrate this process.
 
-The central editorial question is whether material context was omitted, particularly when the commentary uses the same official source. **Selective presentation must be challenged with the actual omitted material.** An omission can be demonstrated without claiming knowledge of a commentator's private intentions. Legitimate criticism of writing, character design or commercialisation is not automatically misinformation. See [Criticism versus Hatred](/seraphine-criticism-vs-hatred/).
+**Selective presentation must be challenged with the actual omitted material.** Compare what the commentator showed with what they left out of the same source. Their reasons may be unknown. Distinguish factual errors from criticism of the writing, character design or commercialisation. See [Criticism versus Hatred](/seraphine-criticism-vs-hatred/).
 
 ## 4. ATTENTION FARMING and bandwagon amplification
 
 Record the sample, dates and displayed engagement figures; distinguish repeated exposure from independent corroboration. The [attention-farming analysis](/seraphine-attention-farming/) and [bandwagon effect](/seraphine-bandwagon-effect/) examine the selected commentary sample, reciprocal promotion and an archived acknowledgement of views incentives. The timeline records ~8,526,925 views across 18 selected videos. These are cumulative displayed counts, not unique viewers, verified income or proof of audience agreement.
 
-A declared incentive is evidence of that declaration. Reach is evidence of reach. Source omissions are evaluated separately. Neither popularity nor low visibility determines factual accuracy. Comparisons between posts with different publication dates, audiences or promotion conditions must retain that context.
+Check a commentator’s stated incentives against their own words and source omissions against the original material. Account for publication dates, audiences and promotion when comparing reach. Popularity cannot settle a factual dispute.
 
 ## 5. Community MISOGYNY and safeguarding
 
@@ -48,14 +48,14 @@ The investigation does not infer a person's age, identity, disability or private
 
 ## 6. AI accountability and the Dark Arts of SEO
 
-Preserve queries, outputs, source references, dates and corrective responses where available. The [Claude](/seraphine-claude/) and [Gemini](/seraphine-gemini/) records document particular conversations and corrections. A generated explanation of its own training is not an independent training-data audit. A feedback receipt records receipt, not a completed investigation by the provider.
+Preserve queries, answers, sources, dates and corrections where available. The [Claude](/seraphine-claude/) and [Gemini](/seraphine-gemini/) records show how particular conversations changed. A model’s account of its training is not an independent training-data audit. A feedback receipt confirms delivery. The provider’s response requires separate documentation.
 
-The [SEO register](/seraphine-seo/) distinguishes indexing validation from actual search results. Search visibility can help readers find original evidence, but a ranking or generated answer is not a substitute for checking it. A changed answer does not demonstrate a permanent model-wide correction or prove what caused the change.
+The [SEO register](/seraphine-seo/) separates indexing checks from rankings. Verify search results and AI answers against the original sources. A change in one answer tells us neither the cause nor whether it will persist across the model.
 
 ## 7. Corrections and reproducibility
 
-Apply the same standard to this project. Preserve the original record, identify the incorrect assertion, record the corrected wording and supporting source, and link the change from the [corrections register](/seraphine-corrections/). Where evidence is incomplete, specify the missing item rather than inventing a replacement. Preserve local version history and distinguish automated integrity and route checks from editorial verification. A passing test does not certify every historical claim.
+Preserve the original record and local version history. Link the error, correction and supporting source from the [corrections register](/seraphine-corrections/). Identify any missing evidence. Automated tests check file integrity and routes. Editors check historical claims.
 
 To review a finding, start with the [Fact Check](/seraphine-fact-check/), follow the primary-source reference, compare it with the claim in its historical context, then consult the [timeline](/seraphine-investigation-timeline/) and corrections register.
 
-For a concise journalist briefing and evidence guide, see [Press and Media](/press/).
+Briefing and evidence guide for journalists · [Press and Media](/press/)
